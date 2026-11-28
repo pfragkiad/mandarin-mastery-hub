@@ -33,7 +33,7 @@ describe('Versioned Level 2 replacement', () => {
       expect(entry.categoryId).toBe(entry.categoryIds?.[0]);
       expect(entry.categoryIds?.map(id => vocabularyData.categories.find(c => c.id === id)?.name)).toEqual(recorded.topic_ids.map(id => topics.get(id)));
       expect(partOfSpeechList(words.find(w => w.id === entry.id)!)).toEqual(recorded.pos_ids.map(id => pos.get(id)));
-      expect(entry.secondarySources?.some(s => s.sourceName === 'HSK3_Level2_200_Official_IDs_POS_Examples_Classified.xlsx')).toBe(true);
+      expect(entry.secondarySources?.every(s => s.sourceId === String(recorded.id))).toBe(true);
     }
   });
 
@@ -51,7 +51,7 @@ describe('Versioned Level 2 replacement', () => {
         expect(example.register).toBe(supplied.register);
         expect(example.notes).toBe(supplied.note);
         expect(example.reviewStatus).toBe(supplied.review_status);
-        expect(example.source).toEqual({ sourceName: 'hsk3_level2_1.1.3.json', sourceVersion: '1.1.2', sourceId: String(recorded.id) });
+        expect(example.source).toEqual({ sourceName: 'hsk3_level2_1.1.3.json', sourceVersion: source.data_version, sourceId: String(recorded.id) });
         expect(example.tokens.map(t => t.text).join('')).toBe(supplied.hanzi);
         const pairing = alignPhrasePinyin(supplied.hanzi, supplied.pinyin, inventory)!;
         expect(pairing).not.toBeNull();

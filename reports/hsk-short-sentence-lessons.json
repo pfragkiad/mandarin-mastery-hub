@@ -1,0 +1,27 @@
+{
+  "schema_version": "hsk-short-sentence-lesson-sync/1.0.0",
+  "copied_examples": 2,
+  "lessons": [
+    {
+      "lesson": "topic-planning-a-journey",
+      "path": "src/data/study_lessons/lessons/hsk3/level2/TOPIC_LESSON_TRAVEL_TRANSPORT/TOPIC_LESSON_TRAVEL_TRANSPORT.json",
+      "examples": [
+        {
+          "id": 335,
+          "style": "written"
+        }
+      ]
+    },
+    {
+      "lesson": "topic-events-culture-influence",
+      "path": "src/data/study_lessons/lessons/hsk3/level3/TOPIC_LESSON_ABSTRACT_CONCEPTS_EVENTS_RELATIONS/TOPIC_LESSON_ABSTRACT_CONCEPTS_EVENTS_RELATIONS.json",
+      "examples": [
+        {
+          "id": 839,
+          "style": "conversational"
+        }
+      ]
+    }
+  ],
+  "lesson_question_and_progress_ids_preserved": true
+}

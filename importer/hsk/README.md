@@ -266,3 +266,23 @@ Current handoff SHA-256 values:
 - Level 3 v1.1.3: `0013c3aab12f576f2334db92e5e7aa135b0029e3e64302dbd89cdc9f8de38a4e`
 - Level 4 v1.1.2: `11e78e9f9774229c2d2d985b158bdf09af6ce125d81c208d9c94a1f4a4c3eabd`
 - Level 5 v1.0.6: `e3c39b5c543f52aed90ae9c9cd0f2bd5be50879839513ebf6a171eeda35c29d1`
+
+## Current sentence-length releases
+
+| Level | Current handoff | Revised examples |
+| --- | --- | ---: |
+| 2 | [hsk3_level2_1.1.3.json](hsk3_level2_1.1.3.json) | 1 |
+| 3 | [hsk3_level3_1.1.4.json](hsk3_level3_1.1.4.json) | 1 |
+| 4 | [hsk3_level4_1.1.3.json](hsk3_level4_1.1.3.json) | 1 |
+| 5 | [hsk3_level5_1.0.7.json](hsk3_level5_1.0.7.json) | 29 |
+
+These releases supersede the preceding numbered releases for active imports.
+Every conversational example in Levels 1-5 is now <=16 characters; every written
+example is <=20, including punctuation. Only the 32 reported outliers changed,
+with matching pinyin/English. IDs, lexical content and recordings remain exact.
+The [replacement report](../../reports/hsk-short-sentence-replacements.md) and
+[input guide](../data/hsk-sentence-length/README.md) record all revisions.
+- Level 2 source SHA-256: `e9aded46f97e1d7872a470c89011c9d7b20b10ba37339274650f71790dc57252`
+- Level 3 source SHA-256: `8b246cf67c28570c904f594eda29f6b5a2e8fdf9800afb37dedf9814b6e8e57c`
+- Level 4 source SHA-256: `810e528082c3f74ec2ab3fbb2ae30485de4bed489a75b8a99d3f261e17b783c4`
+- Level 5 source SHA-256: `117ff6624e327d27eec026e9b4db98c18a1547e97eafb78f335aa5da3afe961f`

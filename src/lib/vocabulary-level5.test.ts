@@ -30,7 +30,7 @@ describe('Level 5 draft terms', () => {
     }
   });
   it('attaches word audio only to exact source matches and reviewed supplemental clips', () => {
-    const manifest = JSON.parse(readFileSync('importer/data/hsk-audio/level5-manifest-1.0.6.json', 'utf-8'));
+    const manifest = JSON.parse(readFileSync('importer/data/hsk-audio/level5-manifest-1.0.7.json', 'utf-8'));
     const rows = new Map<number, { status: string; recording?: { sha256: string } }>(
       manifest.entries.map((row: { hskIndex: number }) => [row.hskIndex, row]));
     const supplement = JSON.parse(readFileSync('importer/data/missing-audio/manifest.json', 'utf-8'));

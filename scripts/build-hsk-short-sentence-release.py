@@ -113,7 +113,13 @@ classifications and recordings are unchanged; examples remain editorial drafts.
 '''
     for c in changes:
         report += f"| {c['level']} / {c['id']} / {c['headword']} | {c['style']} | {c['before_chars']} -> {c['after_chars']} | {c['before']['hanzi']} | {c['after']['hanzi']} |\n"
-    report += '\n[Machine audit](hsk-short-sentence-release.json) contains both full language triples and exact source hashes.\n'
+    report += '''
+[Machine audit](hsk-short-sentence-release.json) contains both full language
+triples and exact source hashes. [Runtime validation](hsk-short-sentence-validation.json)
+checks every Level 1-5 example and records preservation of word identities and
+recordings. [Lesson synchronization](hsk-short-sentence-lessons.json) records the
+two exact lesson copies updated with matching language.
+'''
     outputs[REPORT] = report.encode('utf-8')
     return outputs
 

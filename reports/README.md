@@ -102,3 +102,12 @@ The [sentence validation](hsk-level7-0.0.1-sentence-validation.json) records all
 remain editorial drafts and English word meanings/classifications remain pending.
 
 [Current app-reference audit](hsk-current-app-references.md) and [machine results](hsk-current-app-references.json) verify all runtime HSK identities, current lesson/course/manifest labels and removal of app historical-ID fields.
+
+## Shortened HSK examples
+
+[Replacement report](hsk-short-sentence-replacements.md),
+[source build](hsk-short-sentence-release.json),
+[runtime validation](hsk-short-sentence-validation.json) and
+[lesson sync](hsk-short-sentence-lessons.json) cover all 32 over-ceiling examples,
+new versioned sources and preservation checks. Counts include punctuation;
+written examples of 17-20 characters remain unchanged.

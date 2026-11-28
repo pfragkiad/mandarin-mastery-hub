@@ -42,4 +42,8 @@ classifications and recordings are unchanged; examples remain editorial drafts.
 | 5 / 3588 / 足够 | written | 22 -> 18 | 为了确保项目顺利推进，公司准备了足够的资金。 | 公司准备了足够的资金，保障项目推进。 |
 | 5 / 3595 / 最初 | written | 21 -> 20 | 这项研究最初只涉及三个城市，后来逐步扩大。 | 这项研究最初仅涉及三个城市，后来扩大了。 |
 
-[Machine audit](hsk-short-sentence-release.json) contains both full language triples and exact source hashes.
+[Machine audit](hsk-short-sentence-release.json) contains both full language
+triples and exact source hashes. [Runtime validation](hsk-short-sentence-validation.json)
+checks every Level 1-5 example and records preservation of word identities and
+recordings. [Lesson synchronization](hsk-short-sentence-lessons.json) records the
+two exact lesson copies updated with matching language.

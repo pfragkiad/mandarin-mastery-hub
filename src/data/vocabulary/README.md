@@ -94,8 +94,8 @@ Reimports preserve UUIDs/audio while keeping historical numbering outside app da
 
 ## Current Levels 1-5 numbering migration
 
-Active source versions are Level 1 **1.7.2**, Level 2 **1.1.2**, Level 3 **1.1.3**,
-Level 4 **1.1.2** and Level 5 **1.0.6**. Earlier version descriptions above record
+Active source versions are Level 1 **1.7.2**, Level 2 **1.1.3**, Level 3 **1.1.4**,
+Level 4 **1.1.3** and Level 5 **1.0.7**. Earlier version descriptions above record
 the preceding sentence-review releases. The current files update 1,092 official
 indices while preserving every UUID, order, lexical reading and all 2,988 pre-migration word
 recordings. Six POS assignments and the two adverbial 白 examples are corrected.
@@ -103,7 +103,7 @@ All lesson and curriculum bindings use current official indices directly;
 `syllabusPinyin` preserves official citation readings separately from recorded speech.
 
 Each entry occupies one compact JSON line. After reference cleanup,
-UTF-8 sizes are 1,182,128 / 780,324 / 1,931,468 / 3,971,631 / 7,307,447 bytes for
+UTF-8 sizes are 1,182,128 / 780,081 / 1,931,223 / 3,970,866 / 7,295,677 bytes for
 Levels 1-5; no split is needed. See the
 [runtime import audit](../../../reports/hsk-level1-5-official-numbering-import.json)
 and [migration report](../../../reports/hsk-level1-5-official-numbering-migration.md).
@@ -123,3 +123,13 @@ without a pronunciation match and both non-neutral 呀 candidates remain unattac
 official-ID validators preserve these additions and every older attachment.
 
 The [whole-app reference audit](../../../reports/hsk-current-app-references.md) checks all 5,400 words, 100 lessons, curriculum and neutral-audio bindings. No historical HSK IDs are exported to the browser.
+
+## Sentence-length revisions
+
+Current sources are Level 2 **1.1.3**, Level 3 **1.1.4**, Level 4 **1.1.3** and
+Level 5 **1.0.7**. Their 32 revised examples meet the 16-character conversational
+and 20-character written ceilings, counting punctuation. Chinese, pinyin and
+English change together; word UUIDs, official IDs, meanings, classifications and
+all 4,530 word recordings remain exact. The other 10,768 example IDs stay exact.
+Changed examples have new IDs and no inherited audio. All parts remain compact
+and below 9 MB. [Replacement report](../../../reports/hsk-short-sentence-replacements.md).

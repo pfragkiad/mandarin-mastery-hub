@@ -127,6 +127,43 @@
       "currentId": 63
     }
   ],
+  "sourceSentenceNormalizations": [
+    {
+      "lesson": "topic-events-culture-influence",
+      "examples": [
+        {
+          "level": 3,
+          "id": 839,
+          "headword": "受到",
+          "style": "conversational",
+          "before_chars": 17,
+          "after_chars": 13,
+          "before": {
+            "style": "conversational",
+            "register": "neutral_spoken",
+            "hanzi": "我来中国以后，受到了很多人的帮助。",
+            "pinyin": "wǒ lái Zhōngguó yǐhòu, shòudào le hěn duō rén de bāngzhù.",
+            "english": "A lot of people helped me after I came to China.",
+            "note": "Short everyday spoken use of 受到.",
+            "review_status": "editorial_not_native_certified",
+            "provenance": "newly_authored",
+            "linguistic_source": "editorial_enrichment"
+          },
+          "after": {
+            "style": "conversational",
+            "register": "neutral_spoken",
+            "hanzi": "来中国后，我受到很多帮助。",
+            "pinyin": "Lái Zhōngguó hòu, wǒ shòudào hěn duō bāngzhù.",
+            "english": "I received a lot of help after coming to China.",
+            "note": "Shortened to the owner-requested punctuation-inclusive ceiling; original editorial draft, requiring language review.",
+            "review_status": "editorial_not_native_certified",
+            "provenance": "newly_authored",
+            "linguistic_source": "editorial_enrichment"
+          }
+        }
+      ]
+    }
+  ],
   "lessons": {
     "topic-events-culture-influence": {
       "directory": "src/data/study_lessons/lessons/hsk3/level3/TOPIC_LESSON_ABSTRACT_CONCEPTS_EVENTS_RELATIONS",

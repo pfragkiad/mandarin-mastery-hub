@@ -93,3 +93,12 @@ from the validated current official mapping. The [frozen binding guide](data/hsk
 and [migration report](../reports/hsk-level1-5-official-numbering-migration.md)
 record 1,092 changed serials, corrected POS/adverbial examples and preservation of
 all 3,600 UUIDs and 2,988 recordings. Historical handoffs/packages remain exact.
+
+## Short-sentence releases
+
+The [short-sentence input guide](data/hsk-sentence-length/README.md) pins all
+32 punctuation-inclusive outliers and their revised Chinese/pinyin/English.
+New active handoffs are Level 2 1.1.3, Level 3 1.1.4, Level 4 1.1.3 and Level 5
+1.0.7. The existing CLIs import them, preserving word identities/audio. The
+[replacement report](../reports/hsk-short-sentence-replacements.md) and
+[runtime validation](../reports/hsk-short-sentence-validation.json) record results.

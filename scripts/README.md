@@ -101,3 +101,13 @@ See the [migration report](../reports/hsk-level1-5-official-numbering-migration.
 - `reconcile-lesson-hsk-labels.py --write` / `--check` updates only numeric labels in exported HTML/Markdown, preserving all lesson wording/layout.
 - `import-lessons-hsk3.py` validates the supplied Level 3 source package, normalizes exact source ID/headword/reading tuples offline, validates every combined course placement against current lesson refs, and normalizes companion labels before writing. It never adds an app compatibility map.
 - `hsk-runtime-references.test.mjs` guards preservation of corpus sentence IDs, recordings and language content during HSK metadata cleanup.
+
+## Short HSK example releases
+
+- `build-hsk-short-sentence-release.py --write` / `--check` reproduces four new handoffs, versioned audio bindings and the complete before/after replacement report from frozen inputs.
+- `sync-hsk-short-sentence-lessons.py --write` / `--check` updates only exact borrowed example triples and their HTML/Markdown copies, preserving local IDs/progress.
+- `validate-hsk-sentence-lengths.mjs` checks every Level 1-5 example against punctuation-inclusive 16/20 ceilings and independently aligns all 32 new readings. `--before <snapshot-directory>` verifies preserved word identities/audio and all 10,768 unchanged example IDs; `--report <path>` saves results.
+
+Active versions: Level 1 1.7.2; Level 2 1.1.3; Level 3 1.1.4; Level 4 1.1.3;
+Level 5 1.0.7; Level 6 1.0.1. Word-number migration checks use the current
+sentence release registry without changing the frozen original numbering audit.

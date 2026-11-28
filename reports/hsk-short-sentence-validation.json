@@ -1,0 +1,80 @@
+{
+  "schema_version": "hsk-short-sentence-validation/1.0.0",
+  "counting": "Unicode characters including punctuation",
+  "ceilings": {
+    "conversational": 16,
+    "written": 20
+  },
+  "levels": {
+    "1": {
+      "examples": 600,
+      "over_ceiling": 0
+    },
+    "2": {
+      "examples": 400,
+      "over_ceiling": 0
+    },
+    "3": {
+      "examples": 1000,
+      "over_ceiling": 0
+    },
+    "4": {
+      "examples": 2000,
+      "over_ceiling": 0
+    },
+    "5": {
+      "examples": 3200,
+      "over_ceiling": 0
+    }
+  },
+  "rewritten_examples": 32,
+  "rewritten_readings_aligned": 32,
+  "preservation": {
+    "word_uuids_order_readings_meanings_classifications_and_audio": true,
+    "changed_example_ids": 32,
+    "preserved_example_ids": 10768,
+    "preserved_word_recordings": 4530
+  },
+  "parts": [
+    {
+      "path": "level-1.json",
+      "entries": 300,
+      "bytes": 1182128
+    },
+    {
+      "path": "unlevelled.json",
+      "entries": 1,
+      "bytes": 778
+    },
+    {
+      "path": "level-2.json",
+      "entries": 200,
+      "bytes": 780081
+    },
+    {
+      "path": "level-3.json",
+      "entries": 500,
+      "bytes": 1931223
+    },
+    {
+      "path": "level-4.json",
+      "entries": 1000,
+      "bytes": 3970866
+    },
+    {
+      "path": "level-5.json",
+      "entries": 1600,
+      "bytes": 7295677
+    },
+    {
+      "path": "level-6-part-1.json",
+      "entries": 900,
+      "bytes": 5002504
+    },
+    {
+      "path": "level-6-part-2.json",
+      "entries": 900,
+      "bytes": 5136351
+    }
+  ]
+}

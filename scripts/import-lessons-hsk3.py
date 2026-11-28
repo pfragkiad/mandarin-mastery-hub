@@ -5,6 +5,7 @@ Audit by default; --write applies only after the complete handoff passes.
 """
 import argparse
 import copy
+import html
 import importlib.util
 import json
 from pathlib import Path
@@ -22,6 +23,9 @@ spec_h.loader.exec_module(h)
 spec_labels = importlib.util.spec_from_file_location('current_labels', Path(__file__).with_name('reconcile-lesson-hsk-labels.py'))
 labels = importlib.util.module_from_spec(spec_labels)
 spec_labels.loader.exec_module(labels)
+spec_renderer = importlib.util.spec_from_file_location('lesson_pair_renderer', CORE / 'generate_lesson.py')
+renderer = importlib.util.module_from_spec(spec_renderer)
+spec_renderer.loader.exec_module(renderer)
 
 sys.path.insert(0, str(CORE))
 import validate_core
@@ -81,6 +85,9 @@ def audit():
     introduced_ids = set()
     lesson_report = {}
     reference_changes = []
+    sentence_changes = []
+    short_path = ROOT / 'reports/hsk-short-sentence-release.json'
+    short_examples = {(c['id'], c['style']): c for c in json.loads(short_path.read_bytes())['changes']} if short_path.exists() else {}
 
     for member in members:
         stem = Path(member).stem
@@ -90,6 +97,18 @@ def audit():
         doc = json.loads(files[stem + '.json'])
         doc, changes, previous = current_references(doc, entries)
         reference_changes.extend(changes)
+        # Only exact, already approved source triples may be upgraded to a newer
+        # vocabulary sentence release; unknown differences still fail check_words.
+        revised_examples = []
+        for item in doc['sections']['vocabulary']['items']:
+            for ref in item.get('syllabus_refs', []):
+                for example in item.get('examples', []):
+                    patch = short_examples.get((ref['entry_id'], example['style']))
+                    if patch and all(example[k] == patch['before'][k] for k in ('hanzi', 'pinyin', 'english')):
+                        example.update({k: patch['after'][k] for k in ('hanzi', 'pinyin', 'english')})
+                        revised_examples.append(patch)
+        if revised_examples:
+            sentence_changes.append({'lesson': doc['lesson_id'], 'examples': revised_examples})
         h.require(doc['schema_version'] == 'mandarin-topic-lesson/3.4.0', f'{stem}: expected mandarin-topic-lesson/3.4.0')
 
         validate_core.checks_lesson(doc, catalog)
@@ -110,8 +129,12 @@ def audit():
         h.require(doc['lesson_id'] not in docs, f'Duplicate lesson_id {doc["lesson_id"]}')
         docs[doc['lesson_id']] = doc
         writes.update({directory / name: data for name, data in files.items()})
-        if changes:
-            writes[directory / (stem + '.json')] = (json.dumps(doc, ensure_ascii=False, indent=2) + '\n').encode('utf-8')
+        if changes or revised_examples:
+            normalized_json = (json.dumps(doc, ensure_ascii=False, indent=2) + '\n').encode('utf-8')
+            original_json = files[stem + '.json']
+            if original_json.count(b'\r\n') and original_json.count(b'\r\n') == original_json.count(b'\n'):
+                normalized_json = normalized_json.replace(b'\n', b'\r\n')
+            writes[directory / (stem + '.json')] = normalized_json
         lesson_report[doc['lesson_id']] = {
             'directory': directory.relative_to(ROOT).as_posix(),
             'schema_version': doc['schema_version'],
@@ -163,6 +186,20 @@ def audit():
         doc = json.loads(writes[path.with_suffix('.json')])
         items = doc.get('sections', {}).get('vocabulary', {}).get('items', [])
         updated = labels.normalize_companion(raw.decode('utf-8'), path.suffix, items, path).encode('utf-8')
+        text = updated.decode('utf-8')
+        for change in sentence_changes:
+            if change['lesson'] != doc['lesson_id']:
+                continue
+            for patch in change['examples']:
+                before, after = patch['before'], patch['after']
+                if path.suffix == '.html':
+                    refs = doc.get('catalog_character_refs', {})
+                    text = text.replace(renderer.pair(before['hanzi'], before['pinyin'], refs), renderer.pair(after['hanzi'], after['pinyin'], refs))
+                    text = text.replace(html.escape(before['english']), html.escape(after['english']))
+                else:
+                    for key in ('hanzi', 'pinyin', 'english'):
+                        text = text.replace(before[key], after[key])
+        updated = text.encode('utf-8')
         if updated != raw:
             normalized.append(path.relative_to(ROOT).as_posix())
         writes[path] = updated
@@ -179,6 +216,7 @@ def audit():
         },
         'normalizedCompanionLabels': normalized,
         'sourceReferenceNormalizations': reference_changes,
+        'sourceSentenceNormalizations': sentence_changes,
         'lessons': lesson_report,
     }
     return report, writes

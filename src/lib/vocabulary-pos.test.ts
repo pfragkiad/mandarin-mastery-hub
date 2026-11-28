@@ -3,7 +3,7 @@ import { vocabularyData, entryToWord } from './data-contract';
 
 describe('HSK recorded parts of speech', () => {
   const l1 = vocabularyData.entries.filter(e => e.partOfSpeechSource?.sourceName === 'hsk3_level1_1.7.2.json');
-  const l2 = vocabularyData.entries.filter(e => e.partOfSpeechSource?.sourceName === 'hsk3_level2_1.1.2.json');
+  const l2 = vocabularyData.entries.filter(e => e.partOfSpeechSource?.sourceName === 'hsk3_level2_1.1.3.json');
   it('enriches all 300 HSK 1 and 200 HSK 2 entries without adding duplicates', () => {
     expect(l1).toHaveLength(300);
     expect(l2).toHaveLength(200);

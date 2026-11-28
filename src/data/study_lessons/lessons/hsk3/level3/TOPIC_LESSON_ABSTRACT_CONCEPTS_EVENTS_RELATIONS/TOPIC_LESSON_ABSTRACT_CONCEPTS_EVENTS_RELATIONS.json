@@ -475,9 +475,9 @@
               "id": "ex-0839-1",
               "style": "conversational",
               "register": "neutral_spoken",
-              "hanzi": "我来中国以后，受到了很多人的帮助。",
-              "pinyin": "wǒ lái Zhōngguó yǐhòu, shòudào le hěn duō rén de bāngzhù.",
-              "english": "A lot of people helped me after I came to China.",
+              "hanzi": "来中国后，我受到很多帮助。",
+              "pinyin": "Lái Zhōngguó hòu, wǒ shòudào hěn duō bāngzhù.",
+              "english": "I received a lot of help after coming to China.",
               "teaching_note": "Short everyday spoken use of 受到."
             },
             {

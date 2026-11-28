@@ -42,3 +42,7 @@ hsk-level7-0.0.1-sentence-review.md -text
 hsk-level7-0.0.1-sentence-validation.json -text
 hsk-current-app-references.json -text
 hsk-current-app-references.md -text
+hsk-short-sentence-release.json -text
+hsk-short-sentence-replacements.md -text
+hsk-short-sentence-lessons.json -text
+hsk-short-sentence-validation.json -text

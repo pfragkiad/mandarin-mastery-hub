@@ -98,3 +98,13 @@ and source citations live only under importer-only inputs and reports.
 Audit with `node scripts/reconcile-hsk-app-references.mjs --check` and
 `python scripts/reconcile-lesson-hsk-labels.py --check`. See the
 [complete reference audit](../../../reports/hsk-current-app-references.md).
+
+## Shortened vocabulary copies
+
+Two borrowed vocabulary examples are synchronized with the short-sentence
+releases (Level 2 current ID 335, written; Level 3 current ID 839, conversational).
+Lesson JSON, HTML and Markdown agree; local word/example/question/progress IDs
+remain exact. `scripts/sync-hsk-short-sentence-lessons.py --check` validates the
+copies. The Level 3 source importer applies only these exact approved source
+triples before validating against current vocabulary; unexpected differences
+still fail before writing.
