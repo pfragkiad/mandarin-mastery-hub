@@ -1,7 +1,7 @@
 import type { CharacterScript } from "./learning-preferences";
 import { pinyinReadingMatches } from "./pinyin-tones";
 import { speakTts, SLOW_RATE, NORMAL_RATE, type AudioAttachment } from "./audio";
-import { entryToWord, categoryName, loadVocabularyData, sentencePhraseEntries, phraseStyle, PHRASE_STYLES, type Entry } from "./data-contract";
+import { entryToWord, categoryName, loadVocabularyData, sentencePhraseEntries, phraseStyle, PHRASE_STYLES, vocabularyData, type Entry } from "./data-contract";
 export type Word = {
   id: string;
   hanzi: string;
@@ -38,6 +38,39 @@ export const collections: string[] = [];
 let vocabularyLoaded = false;
 let pendingVocabulary: Promise<Word[]> | null = null;
 export const isVocabularyLoaded = () => vocabularyLoaded;
+
+export type VocabularySummary = { wordCount: number; phraseCount: number; seedWords: Word[] };
+let cachedSummary: VocabularySummary | null = null;
+let pendingSummary: Promise<VocabularySummary> | null = null;
+export const getVocabularySummary = () => cachedSummary;
+
+/** Load the compact Level 1–3 seed + exact word/phrase counts for the Start screen (~30 KB gzipped),
+ *  deferring the full 45+ MB vocabulary download until Vocabulary, Flashcards, Games, or Search opens. */
+export function loadVocabularySummary(): Promise<VocabularySummary> {
+  if (cachedSummary) return Promise.resolve(cachedSummary);
+  if (!pendingSummary) {
+    const loadRaw = async (): Promise<{ wordCount: number; phraseCount: number; seedEntries: Entry[] }> => {
+      if (import.meta.env?.['VITEST']) {
+        const { readFile } = await import('node:fs/promises');
+        const { resolve } = await import('node:path');
+        return JSON.parse(await readFile(resolve(process.cwd(), 'public/data/vocabulary/vocabulary-summary.json'), 'utf8'));
+      }
+      const res = await fetch('/data/vocabulary/vocabulary-summary.json');
+      if (!res.ok) throw new Error(`Failed to load vocabulary summary (${res.status})`);
+      return res.json();
+    };
+    pendingSummary = loadRaw().then(({ wordCount, phraseCount, seedEntries }) => {
+      const seedWords = [...seedEntries, ...sentencePhraseEntries(seedEntries)].map((e) => entryToWord(e, vocabularyData.categories));
+      cachedSummary = { wordCount, phraseCount, seedWords };
+      return cachedSummary;
+    }).catch((err) => {
+      pendingSummary = null;
+      throw err;
+    });
+  }
+  return pendingSummary;
+}
+
 /** Lazily load and cache the split vocabulary parts once in memory. */
 export function loadVocabulary(): Promise<Word[]> {
   if (vocabularyLoaded) return Promise.resolve(words);

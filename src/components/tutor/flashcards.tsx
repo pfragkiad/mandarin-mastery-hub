@@ -35,7 +35,7 @@ import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { referenceCatalog, libraryEntries, savedGlyphEntry, savedGlyphDestination, type LibraryEntry, type LibraryKind, type ReferenceKind } from '@/lib/character-library';
 import { cardMeaning } from '@/lib/glyph-presentation';
 import { characterMeaning } from '@/lib/vocabulary-meaning';
-import { useWorkspace } from './workspace';
+import { useEnsureVocabulary, useWorkspace } from './workspace';
 import { UNRANKED, usageGroupLabel, usageGroups, usageRank, usageRankMatches, parseGameUsageFilter, usageRankMaximum } from '@/lib/usage-frequency';
 
 type Card = FlashCard;
@@ -51,6 +51,7 @@ const FINISH_PAUSE_MS = 450;
 const idiomBandRangeLabel = (band: IdiomRankClass) => `${band.from.toLocaleString('en-US')}–${band.to.toLocaleString('en-US')}`;
 
 export function FlashcardsPage({ category: controlledCategory, collection: controlledCollection, subtopic: controlledSubtopic, level: controlledLevel, pos: controlledPos, usage: controlledUsage, strokes: controlledStrokes, saved: controlledSaved, usageUpTo: controlledUsageUpTo, strokesUpTo: controlledStrokesUpTo, style: controlledStyle, course: controlledCourse, lesson: controlledLesson, onFiltersChange }: Partial<FlashcardFilters> & { onFiltersChange?: (filters: FlashcardFilters) => void } = {}) {
+  useEnsureVocabulary();
   const { items, preferences, saved, toggleSaved, catalogVersion } = useWorkspace();
   const [idiomWords, setIdiomWords] = useState<Word[]>([]);
   const [idiomRankClasses, setIdiomRankClasses] = useState<IdiomRankClass[]>([]);

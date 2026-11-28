@@ -39,7 +39,7 @@ import { SourceInfo } from './source-info';
 import { ToneContour, usePinyinPlayer, sound, type PinyinPlayer } from './pinyin-shared';
 import { SentenceHints } from './sentence-section';
 import type { HintWord } from './lesson-hints';
-import { useWorkspace } from './workspace';
+import { useEnsureVocabulary, useWorkspace } from './workspace';
 import { useOneLineTitle } from './one-line-title';
 import { ExpandableCharacterGrid } from './expandable-character-grid';
 import { SmallGridMeaning } from './small-grid-meaning';
@@ -110,6 +110,7 @@ export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMod
   const chipPlayer = usePinyinPlayer(chartData, slow);
   const chipStop = useRef(chipPlayer.stop);
   chipStop.current = chipPlayer.stop;
+  useEnsureVocabulary();
   const { vocabularyVersion } = useWorkspace();
   const pair = search.pair ?? DEFAULT_PAIR;
   const rule = resolveToneRule(data, search.rule ?? DEFAULT_RULE, search.example);
@@ -298,6 +299,7 @@ function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onP
   onPlay: () => void; onPick: (id: string) => void; chips: SyllableChips;
   slow: boolean; onSlow: (slow: boolean) => void;
 }) {
+  useEnsureVocabulary();
   const { vocabularyVersion } = useWorkspace();
   const changed = tonesChanged(row);
   const wordsById = useMemo(() => new Map(vocabularyWords.map(word => [word.id, word])), [vocabularyVersion]);

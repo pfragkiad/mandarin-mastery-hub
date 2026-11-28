@@ -25,9 +25,12 @@ import { useWorkspace } from './workspace';
  */
 export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChange: (open: boolean) => void }) {
   const navigate = useNavigate();
-  const { preferences, items, catalogVersion } = useWorkspace();
+  const { preferences, items, catalogVersion, ensureVocabulary } = useWorkspace();
   const [expanded, setExpanded] = useState(false);
-  useEffect(() => { if (!open) setExpanded(false); }, [open]);
+  useEffect(() => {
+    if (open) ensureVocabulary();
+    else setExpanded(false);
+  }, [open, ensureVocabulary]);
   const [query, setQuery] = useState('');
   // Pinyin/Exact toggles inside the global search box, mirroring the library filters.
   const [py, setPy] = useState<GlobalPinyinMode>('any');

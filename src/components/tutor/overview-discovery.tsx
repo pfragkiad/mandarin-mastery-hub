@@ -8,7 +8,7 @@ import { openDetailsHint } from '@/lib/tile-hints';
 import { Bookmark, ChevronDown, ChevronRight, Shuffle, Volume2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useWorkspace } from './workspace';
-import { vocabularyKind, type Word } from '@/lib/mandarin';
+import { isVocabularyLoaded, vocabularyKind, type Word } from '@/lib/mandarin';
 import { randomOverviewWord, randomOverviewIdiom, overviewWordDestination, randomOverviewCharacter, overviewCharacterDestination } from '@/lib/overview';
 import { loadIdioms, type IdiomRankClass } from '@/lib/idioms';
 import { catalog, characterAudioRequest, characterRecording, playCharacter } from '@/lib/catalog-store';
@@ -128,7 +128,7 @@ export function DiscoveryRowList({ groups, renderSound }: { groups: DiscoveryGro
 /** One tile per category: the total count plus a live random record from that category. */
 export function DiscoveryTile({ category, open = false, onToggle = () => {} }: { category: DiscoveryCategory; open?: boolean; onToggle?: () => void }) {
   const meta = CATEGORY_META[category];
-  const { items, preferences, catalogVersion, saved, toggleSaved } = useWorkspace();
+  const { items, preferences, catalogVersion, vocabularyVersion, vocabularySummary, saved, toggleSaved } = useWorkspace();
   const navigate = useNavigate();
   const [selectedId, setSelectedId] = useState<string>();
   const [audioError, setAudioError] = useState<string | null>(null);
@@ -159,7 +159,7 @@ export function DiscoveryTile({ category, open = false, onToggle = () => {} }: {
     else if (isVocabulary(category)) setSelectedId(randomOverviewWord(items, undefined, Math.random, category)?.id);
     else setSelectedId(randomOverviewCharacter(entries)?.id);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [category, catalogVersion, idioms]);
+  }, [category, catalogVersion, vocabularyVersion, vocabularySummary, idioms]);
   // Remember the current pick (including shuffles) for this history entry; see picksByEntry.
   useEffect(() => { if (selectedId) picksByEntry.set(pickKey(category), selectedId); }, [category, selectedId]);
 
@@ -169,7 +169,7 @@ export function DiscoveryTile({ category, open = false, onToggle = () => {} }: {
   const count = category === 'idiom'
     ? (idioms?.total ?? null)
     : isVocabulary(category)
-    ? vocabularyPool.length
+    ? (isVocabularyLoaded() ? vocabularyPool.length : (category === 'word' ? (vocabularySummary?.wordCount ?? null) : (vocabularySummary?.phraseCount ?? null)))
     : catalogVersion
       ? category === 'Characters'
         ? catalog.characters.length
