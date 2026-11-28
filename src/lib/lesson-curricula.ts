@@ -139,4 +139,20 @@ export const courses: Course[] = Object.keys(manifests).sort().flatMap(path => {
 }).sort((a, b) => rank(a.id) - rank(b.id));
 export const projectIndependentLessons = independentLessons(courses, lessonSummaries);
 export const positionsOf = (lessonId: string) => lessonPositions(courses, lessonId);
+/** Presentation-only course pills from exact placements. Some manifests record the HSK
+ * level only in their section title; read that explicit label, never vocabulary, audience,
+ * directory names or section order. A conversational course's level is not an HSK level. */
+export function lessonCoursePills(lessonId: string, all: Course[] = courses): { key: string; label: string; title: string; hsk: boolean }[] {
+  const seen = new Set<string>();
+  return lessonPositions(all, lessonId).flatMap(({ course, section }) => {
+    const hsk = COURSE_SYLLABUS[course.id] != null;
+    const namedLevel = section.title.match(/^HSK\s+(?:\d+\.\d+\s+)?Level\s+(\d+)\b/i)?.[1];
+    const level = hsk ? section.level ?? (namedLevel ? Number(namedLevel) : null) : null;
+    const label = hsk && level != null ? `HSK L${level}` : course.id === 'conversational-mandarin' ? 'Conversational' : course.title;
+    const key = `${course.id}:${hsk ? section.id : ''}`;
+    if (seen.has(key)) return [];
+    seen.add(key);
+    return [{ key, label, title: `${course.title} · ${section.title}`, hsk }];
+  });
+}
 export const lessonsForWord = (word: SyllabusWord) => wordLessonPlacements(courses, word);

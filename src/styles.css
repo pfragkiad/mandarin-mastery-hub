@@ -4378,6 +4378,7 @@ html .game-setup :is(.filter-select, .saved-filter-toggle) { height: var(--game-
 .lessons-path > li + li::before { content: ''; position: absolute; left: -14px; top: 50%; width: 14px; border-top: 2px solid var(--border); }
 .lesson-index-number { font-family: var(--font-display); font-size: 30px; color: var(--primary); }
 .lesson-index-tags { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 4px; }
+.lesson-index-tags .word-hsk-id { font-size: var(--card-head-size); line-height: var(--card-head-line); letter-spacing: 0; padding: var(--card-pill-pad-y) var(--card-pill-pad-x); }
 .lesson-topic-filters { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 10px 0 4px; }
 .lesson-topic-filters .filter-select { min-width: min(100%, 300px); }
 .lesson-tag-chip { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; padding: 3px 10px; border: 1px solid var(--border); border-radius: 999px; background: transparent; color: var(--muted-foreground); cursor: pointer; transition: color .15s, border-color .15s, background .15s; }
