@@ -215,7 +215,8 @@ export function WordCard({ word, list = false, initiallyOpen = false, open: cont
   const tileFit = wordTileFit(word.hanzi);
   // Phrases: up to 12 glyphs per line, breaking after punctuation or at matched word edges
   // (the same textual word matching as the phrase breakdown); CSS sizes the box from the longest line.
-  const phraseLines = useMemo(() => isPhrase ? phraseTileLines(word.hanzi, matchedWordSpans(phraseParts(word, vocabularyWords).map(part => ({ text: part.text, matched: Boolean(part.word) })))) : [], [isPhrase, word]);
+  const { vocabularyVersion } = useWorkspace();
+  const phraseLines = useMemo(() => isPhrase ? phraseTileLines(word.hanzi, matchedWordSpans(phraseParts(word, vocabularyWords).map(part => ({ text: part.text, matched: Boolean(part.word) })))) : [], [isPhrase, word, vocabularyVersion]);
   const phraseLongest = Math.max(1, ...phraseLines.map(line => Array.from(line).length));
   // Phrase cards pair each box character with its pinyin syllable on hover; line glyphs are
   // indexed through the whole headword so the pairing survives the box's line breaks.

@@ -1,5 +1,5 @@
 import { cardMeaning, cardReadingSplit } from './glyph-presentation';
-import { vocabularyKind, words, type Word } from './mandarin';
+import { isVocabularyLoaded, vocabularyKind, words, type Word } from './mandarin';
 import { TRANSLATION_SEPARATOR } from './data-contract';
 
 /**
@@ -18,6 +18,7 @@ import { TRANSLATION_SEPARATOR } from './data-contract';
  */
 let index: Map<string, Word[]> | null = null;
 function vocabularyWords(glyph: string): Word[] {
+  if (!isVocabularyLoaded()) return [];
   if (!index) {
     index = new Map();
     for (const word of words) {

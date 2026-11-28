@@ -110,9 +110,10 @@ export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMod
   const chipPlayer = usePinyinPlayer(chartData, slow);
   const chipStop = useRef(chipPlayer.stop);
   chipStop.current = chipPlayer.stop;
+  const { vocabularyVersion } = useWorkspace();
   const pair = search.pair ?? DEFAULT_PAIR;
   const rule = resolveToneRule(data, search.rule ?? DEFAULT_RULE, search.example);
-  const pool = useMemo(() => data ? toneExamplesByHsk(mode === 'pairs' ? pairPool(data, pair) : rulePool(data, rule), vocabularyWords) : [], [data, mode, pair, rule]);
+  const pool = useMemo(() => data ? toneExamplesByHsk(mode === 'pairs' ? pairPool(data, pair) : rulePool(data, rule), vocabularyWords) : [], [data, mode, pair, rule, vocabularyVersion]);
   const row = selectedExample(pool, search.example);
   /* The window's middle-top ‹ › walk the matrix cells themselves, in the grid's reading order
      (first tone down the side, second across the top), skipping any pair with no words so a
@@ -297,8 +298,9 @@ function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onP
   onPlay: () => void; onPick: (id: string) => void; chips: SyllableChips;
   slow: boolean; onSlow: (slow: boolean) => void;
 }) {
+  const { vocabularyVersion } = useWorkspace();
   const changed = tonesChanged(row);
-  const wordsById = useMemo(() => new Map(vocabularyWords.map(word => [word.id, word])), []);
+  const wordsById = useMemo(() => new Map(vocabularyWords.map(word => [word.id, word])), [vocabularyVersion]);
   const toneCaption = (t: Tone) => (t === 5 ? 'Neutral' : `Tone ${t}`);
   // Written and spoken rows stay aligned by syllable occurrence. Only the authored
   // draft supplies spoken contours/readings; a changed tile never implies listening

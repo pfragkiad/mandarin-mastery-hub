@@ -49,19 +49,21 @@ export const categoryName = (name: string) => name.replace(/^\d+\s+/, '');
 
 /** Imported vocabulary (exported from the Mandarin Tutor SQLite database in exact API shape). */
 const index: { categories: Category[]; parts: string[]; entryOrder?: string[] } = vocabularyIndex;
-export const vocabularyData = { categories: index.categories, entries: joinVocabularyParts() };
+export const vocabularyData = { categories: index.categories, entries: [] as Entry[] };
 
 /** The vocabulary is stored split by HSK level (src/data/vocabulary/level-N.json, written by
- *  scripts/vocabulary_store.py / vocabulary-store.mjs). The index records part order and,
- *  when levels are interleaved, exact entry order. Missing or invalid data fails loudly. */
-function joinVocabularyParts(): Entry[] {
-  const parts = import.meta.glob<Entry[]>('../data/vocabulary/*.json', { eager: true, import: 'default' });
-  const entries = index.parts.flatMap(name => {
-    const part = parts[`../data/vocabulary/${name}`];
-    if (!part) throw new Error(`Vocabulary part missing: ${name}`);
-    return part;
-  });
-  return orderVocabularyEntries(entries, index.entryOrder);
+ *  scripts/vocabulary_store.py / vocabulary-store.mjs). Loaded lazily so Cloudflare Workers /
+ *  SSR bundles never parse 45+ MB of vocabulary JSON at startup. Missing or invalid data fails loudly. */
+const partLoaders = import.meta.glob<Entry[]>('../data/vocabulary/*.json', { import: 'default' });
+export async function loadVocabularyData(): Promise<{ categories: Category[]; entries: Entry[] }> {
+  const loaded = await Promise.all(index.parts.map(async name => {
+    const load = partLoaders[`../data/vocabulary/${name}`];
+    if (!load) throw new Error(`Vocabulary part missing: ${name}`);
+    return load();
+  }));
+  const ordered = orderVocabularyEntries(loaded.flat(), index.entryOrder);
+  vocabularyData.entries.splice(0, vocabularyData.entries.length, ...ordered);
+  return vocabularyData;
 }
 
 export function orderVocabularyEntries(entries: Entry[], order?: string[]): Entry[] {

@@ -1,7 +1,7 @@
 import type { CharacterScript } from "./learning-preferences";
 import { pinyinReadingMatches } from "./pinyin-tones";
 import { speakTts, SLOW_RATE, NORMAL_RATE, type AudioAttachment } from "./audio";
-import { entryToWord, categoryName, vocabularyData, sentencePhraseEntries, phraseStyle, PHRASE_STYLES, type Entry } from "./data-contract";
+import { entryToWord, categoryName, loadVocabularyData, sentencePhraseEntries, phraseStyle, PHRASE_STYLES, type Entry } from "./data-contract";
 export type Word = {
   id: string;
   hanzi: string;
@@ -23,8 +23,8 @@ export type Word = {
   idiomMeta?: { rank: number; traditional?: string; score?: number; docFreq?: number; cumPct?: number; source?: string };
 };
 export const vocabularyKind = (word: Word): "word" | "idiom" | "phrase" => word.entry?.entryKind ?? word.entryKind ?? "word";
-// Real vocabulary imported from the Mandarin Tutor database, adapted through the API contract.
-export const words: Word[] = [...vocabularyData.entries, ...sentencePhraseEntries(vocabularyData.entries)].map((e) => entryToWord(e, vocabularyData.categories));
+// Real vocabulary imported from the Mandarin Tutor database, adapted lazily through the API contract.
+export const words: Word[] = [];
 /** Primary and secondary recorded topics share the same library/game filters. */
 export const wordCollections = (word: Word): string[] => word.collections?.length ? word.collections : [word.collection];
 export const UNCLASSIFIED_TOPIC = 'Unclassified';
@@ -33,11 +33,37 @@ export const matchesTopic = (word: Word, topic: string): boolean =>
   !topic || topic === 'All collections' || (topic === UNCLASSIFIED_TOPIC
     ? !wordCollections(word).some(label => label.trim())
     : wordCollections(word).includes(topic));
-export const collections = vocabularyData.categories
-  .map((c) => categoryName(c.name))
-  .filter((name) => words.some((w) => wordCollections(w).includes(name)))
-  .filter((name, index, names) => names.indexOf(name) === index)
-  .sort((a, b) => a.localeCompare(b));
+export const collections: string[] = [];
+
+let vocabularyLoaded = false;
+let pendingVocabulary: Promise<Word[]> | null = null;
+export const isVocabularyLoaded = () => vocabularyLoaded;
+/** Lazily load and cache the split vocabulary parts once in memory. */
+export function loadVocabulary(): Promise<Word[]> {
+  if (vocabularyLoaded) return Promise.resolve(words);
+  if (!pendingVocabulary) {
+    pendingVocabulary = loadVocabularyData().then(({ categories, entries }) => {
+      const loaded = [...entries, ...sentencePhraseEntries(entries)].map((e) => entryToWord(e, categories));
+      words.splice(0, words.length, ...loaded);
+      const loadedCollections = categories
+        .map((c) => categoryName(c.name))
+        .filter((name) => words.some((w) => wordCollections(w).includes(name)))
+        .filter((name, index, names) => names.indexOf(name) === index)
+        .sort((a, b) => a.localeCompare(b));
+      collections.splice(0, collections.length, ...loadedCollections);
+      vocabularyLoaded = true;
+      return words;
+    }).catch((err) => {
+      pendingVocabulary = null;
+      throw err;
+    });
+  }
+  return pendingVocabulary;
+}
+
+if (import.meta.env?.VITEST) {
+  await loadVocabulary();
+}
 /** Collections that actually contain records of the given list (e.g. only Words or only Phrases), keeping the global order. */
 export const collectionOptions = (items: Word[]): string[] =>
   [...collections.filter((name) => name && items.some((w) => wordCollections(w).includes(name))),

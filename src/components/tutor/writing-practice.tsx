@@ -967,9 +967,9 @@ type CharFact = { pinyin: string; meaning: string; kind: ReferenceKind; note: st
 
 // Vocabulary and the reference catalog each describe characters. Merge the two so the
 // practice page can show pinyin and a translation for whatever the reader arrives with.
-let factsCache: { version: number; index: Record<string, CharFact> } | null = null;
+let factsCache: { version: number; wordCount: number; index: Record<string, CharFact> } | null = null;
 function charFacts(): Record<string, CharFact> {
-  if (factsCache?.version === catalog.version) return factsCache.index;
+  if (factsCache?.version === catalog.version && factsCache?.wordCount === words.length) return factsCache.index;
   const index: Record<string, CharFact> = {};
   for (const { kind, entries } of referenceCatalog) {
     for (const [hanzi, pinyin, meaning, note] of entries) index[hanzi] = { pinyin, meaning, kind, note };
@@ -984,7 +984,7 @@ function charFacts(): Record<string, CharFact> {
       ? { ...known, word: known.word ?? { pinyin: word.pinyin, meaning: word.meaning } }
       : { pinyin: word.pinyin, meaning: word.meaning, kind: 'Character', note: `${word.type} · ${word.collection}` };
   }
-  factsCache = { version: catalog.version, index };
+  factsCache = { version: catalog.version, wordCount: words.length, index };
   return index;
 }
 
@@ -1004,8 +1004,8 @@ export function StrokesPage({ initialCharacter = '我', focus = 0, family, varia
   // characters that have no handwriting data, keeping only drawable Hanzi tiles.
   const hanChars = isWord ? rawChars.filter(ch => /\p{Script=Han}/u.test(ch)) : rawChars;
   const wordChars = hanChars.length > 0 ? hanChars : rawChars;
-  const wordFact = isWord ? words.find(w => w.hanzi === initialCharacter) : undefined;
-  const { preferences } = useWorkspace();
+  const { preferences, vocabularyVersion } = useWorkspace();
+  const wordFact = useMemo(() => isWord ? words.find(w => w.hanzi === initialCharacter) : undefined, [isWord, initialCharacter, vocabularyVersion]);
   const navigate = useNavigate();
   const character = wordChars[focus] ?? wordChars[0] ?? '我';
   const setCharacter = (i: number) => { navigate({ to: '/strokes', search: { character: initialCharacter, mode, ...(i > 0 ? { focus: i } : {}) }, resetScroll: false }); }; // switching word characters stays in place

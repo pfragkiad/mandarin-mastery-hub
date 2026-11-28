@@ -20,13 +20,21 @@ const KEEP_FINAL_PERIOD = /(?:\b(?:etc|e\.g|i\.e|cf|esp|approx|lit|fig|abbr|usu|
  * Translations of recorded vocabulary entries whose Chinese ends with sentence punctuation
  * (我姓王。) are full sentences, so their final period is kept. Exact text match only.
  */
-const SENTENCE_TRANSLATIONS = new Set(vocabularyData.entries
-  .filter(entry => /[。！？.!?]$/.test(entry.simplified.trim()))
-  .flatMap(entry => [...entry.meanings.map(meaning => meaning.trim()), entry.meanings.join(' · ').trim(), entry.meanings.join('; ').trim()]));
+let sentenceTranslations: Set<string> | null = null;
+let sentenceTranslationCount = -1;
+function getSentenceTranslations(): Set<string> {
+  if (!sentenceTranslations || sentenceTranslationCount !== vocabularyData.entries.length) {
+    sentenceTranslationCount = vocabularyData.entries.length;
+    sentenceTranslations = new Set(vocabularyData.entries
+      .filter(entry => /[。！？.!?]$/.test(entry.simplified.trim()))
+      .flatMap(entry => [...entry.meanings.map(meaning => meaning.trim()), entry.meanings.join(' · ').trim(), entry.meanings.join('; ').trim()]));
+  }
+  return sentenceTranslations;
+}
 
 export function trimTranslationPeriod(text: string): string {
   const trimmed = text.trimEnd();
-  if (SENTENCE_TRANSLATIONS.has(trimmed)) return trimmed;
+  if (getSentenceTranslations().has(trimmed)) return trimmed;
   return trimmed.endsWith('.') && !KEEP_FINAL_PERIOD.test(trimmed) ? trimmed.slice(0, -1).trimEnd() : trimmed;
 }
 

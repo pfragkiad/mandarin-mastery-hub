@@ -131,9 +131,9 @@ let loading: Promise<TonePairData> | null = null;
 /** Lazily load the sidecar; a failed load can be retried. */
 export function loadTonePairs(): Promise<TonePairData> {
   loading ??= Promise.all([
-    import('@/data/pinyin/tone-pairs.json'), import('./mandarin'),
+    import('@/data/pinyin/tone-pairs.json'), import('./mandarin').then(m => m.loadVocabulary()),
     import('./pinyin-guide').then(m => m.loadSyllableInventory()), import('./tone-pair-vocabulary'),
-  ]).then(([m, vocabulary, syllables, adapter]) => adapter.enrichTonePairs(m.default as unknown as TonePairData, vocabulary.words, syllables))
+  ]).then(([m, vocabularyWords, syllables, adapter]) => adapter.enrichTonePairs(m.default as unknown as TonePairData, vocabularyWords, syllables))
     .catch(error => { loading = null; throw error; });
   return loading;
 }
