@@ -1,5 +1,8 @@
 # Roadmap
 
+## Topic lesson level pills
+- [x] Show recorded HSK L1–L4 pills at the bottom of By topic cards; Conversational never receives an HSK assignment. Verified exact lesson opening, pills and no overflow at 1416/390px; 21 curriculum tests pass and preview build is clean.
+
 ## Tone changes navigator fit
 - [x] Fit previous/next tone-change labels in the shared detail header, wrapping when narrow and reserving Close space; verified both arrows at 2418/390/320px, 29 related tests and clean preview build.
 

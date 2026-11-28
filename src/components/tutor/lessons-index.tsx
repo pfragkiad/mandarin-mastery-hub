@@ -4,7 +4,7 @@ import { ChevronDown, FlaskConical, Library, Search, Tags, X } from 'lucide-reac
 import { Button } from '@/components/ui/button';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { lessonCategories, lessonSummaries, lessonSummary, type LessonSummary } from '@/lib/lessons';
-import { courses, projectIndependentLessons, sectionPlacements, type Course } from '@/lib/lesson-curricula';
+import { courses, lessonCoursePills, projectIndependentLessons, sectionPlacements, type Course } from '@/lib/lesson-curricula';
 import { LessonText } from './lesson-text';
 import { FilterSelect } from './filter-select';
 import { useOneLineTitle } from './one-line-title';
@@ -270,7 +270,7 @@ function TopicView({ category, tag, onSearch, progress }: { category: string | u
     {groups.map(g => <section key={g.id} className="lessons-group" aria-labelledby={`lessons-${g.id}`}>
       <h2 id={`lessons-${g.id}`}>{g.label}</h2>
       {g.description && <p className="lesson-note">{g.description}</p>}
-      <div className="lessons-grid">{g.lessons.map(s => <LessonCard key={s.id} lesson={s} progress={progress} onTag={t => onSearch(t === tag ? { view: 'topic', ...(category ? { category } : {}) } : { view: 'topic', ...(category ? { category } : {}), tag: t })} activeTag={tag}/>)}</div>
+      <div className="lessons-grid">{g.lessons.map(s => <LessonCard key={s.id} lesson={s} progress={progress} showCourse onTag={t => onSearch(t === tag ? { view: 'topic', ...(category ? { category } : {}) } : { view: 'topic', ...(category ? { category } : {}), tag: t })} activeTag={tag}/>)}</div>
     </section>)}
   </>;
 }
@@ -308,7 +308,7 @@ function LessonGlyph({ lesson, number }: { lesson: LessonSummary; number?: numbe
  * and tag buttons sit beside it (never nested interactive elements).
  * Inputs: `progress` (cookie map) gives the state; `upNext` highlights the course's next lesson.
  */
-export function LessonCard({ lesson, number, after = [], onTag, activeTag, extra, progress, upNext = false }: { lesson: LessonSummary; number?: number; after?: LessonSummary[]; onTag?: (tag: string) => void; activeTag?: string | undefined; extra?: React.ReactNode; progress?: LessonProgressMap; upNext?: boolean }) {
+export function LessonCard({ lesson, number, after = [], onTag, activeTag, extra, progress, upNext = false, showCourse = false }: { lesson: LessonSummary; number?: number; after?: LessonSummary[]; onTag?: (tag: string) => void; activeTag?: string | undefined; extra?: React.ReactNode; progress?: LessonProgressMap; upNext?: boolean; showCourse?: boolean }) {
   const { state, fraction } = lessonState(progress?.[lesson.id]);
   const stateLabel = state === 'done' ? 'Done' : state === 'in-progress' ? 'In progress' : upNext ? 'Up next' : '';
   const dim = number !== undefined && state === 'not-started' && !upNext && progress !== undefined;
@@ -317,6 +317,8 @@ export function LessonCard({ lesson, number, after = [], onTag, activeTag, extra
   const shown = displayTags(lesson.tags, Infinity);
   const tags = activeTag && lesson.tags.includes(activeTag) ? [activeTag, ...shown.filter(t => t !== activeTag)].slice(0, 3) : shown.slice(0, 3);
   const subtitle = displaySubtitle(lesson.subtitle);
+  // Topic browsing mixes levels; course browsing already supplies the surrounding headings.
+  const coursePills = showCourse ? lessonCoursePills(lesson.id) : [];
   return <div className={`lesson-index-item is-${state}${upNext ? ' is-next' : ''}${dim ? ' is-dim' : ''}`}>
     <Link to="/lessons/$lessonId" params={{ lessonId: lesson.id }} className="lesson-index-card">
       <LessonGlyph lesson={lesson} number={number}/>
@@ -333,6 +335,9 @@ export function LessonCard({ lesson, number, after = [], onTag, activeTag, extra
       {progress && <ProgressBar fraction={fraction}/>}
       {onTag && tags.length > 0 && <div className="lesson-index-tags" aria-label={`Tags for ${lesson.title}`}>
         {tags.map(t => <button key={t} type="button" className={`lesson-tag-chip${activeTag === t ? ' is-active' : ''}`} aria-pressed={activeTag === t} onClick={() => onTag(t)}>#{t}</button>)}
+      </div>}
+      {coursePills.length > 0 && <div className="lesson-index-tags" aria-label={`Course levels for ${lesson.title}`}>
+        {coursePills.map(pill => <span key={pill.key} className={`word-hsk-id ${pill.hsk ? 'hsk-level-pill' : 'phrase-style-pill'}`} title={pill.title}>{pill.label}</span>)}
       </div>}
     </div>
   </div>;

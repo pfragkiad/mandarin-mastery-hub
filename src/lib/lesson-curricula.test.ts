@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { buildCourse, courses, independentLessons, lessonPositions, projectIndependentLessons, sectionPlacements, unresolvedPlacements, wordLessonPlacements } from './lesson-curricula';
+import { buildCourse, courses, independentLessons, lessonCoursePills, lessonPositions, projectIndependentLessons, sectionPlacements, unresolvedPlacements, wordLessonPlacements } from './lesson-curricula';
 import { loadLesson, lessonSummaries, syllabusEntryFor, type LessonSummary } from './lessons';
 import { words } from './mandarin';
 
@@ -7,6 +7,24 @@ import { words } from './mandarin';
 // referenced (never copied), unknown lesson IDs fail closed, and lessons outside every course
 // are the independent ones. Topic-lesson words resolve to Vocabulary only by HSK entry + headword.
 const summary = (id: string) => ({ id, title: id }) as LessonSummary;
+
+describe('topic card recorded course levels', () => {
+  it.each([
+    ['topic-personal-pronouns', 1],
+    ['topic-introducing-people-by-name', 2],
+    ['topic-people-and-backgrounds', 3],
+    ['topic-hsk4-people-roles-and-backgrounds', 4],
+  ])('keeps %s in HSK level %s', (id, level) => {
+    expect(lessonCoursePills(String(id)).map(p => [p.label, p.hsk])).toEqual([[`HSK L${level}`, true]]);
+  });
+  it('never treats the conversational course level 1 as HSK L1', () => {
+    expect(lessonCoursePills('convm-food-drinks').map(p => [p.label, p.hsk])).toEqual([['Conversational', false]]);
+  });
+  it('assigns no course level to an independent or absent lesson', () => {
+    expect(lessonCoursePills('char-6B21')).toEqual([]);
+    expect(lessonCoursePills('missing')).toEqual([]);
+  });
+});
 
 describe('HSK 3.0 Level 1 course', () => {
   it('places all 21 topic lessons in manifest order and resolves every placement', () => {
