@@ -30,10 +30,13 @@ export function vocabularyParts(entries) {
   for (const [name, rows] of levels) {
     if (Buffer.byteLength(dumpEntries(rows)) < MAX_PART_BYTES) parts.set(name, rows);
     else {
-      const middle = Math.ceil(rows.length / 2);
-      for (const [i, half] of [rows.slice(0, middle), rows.slice(middle)].entries()) {
-        if (!half.length || Buffer.byteLength(dumpEntries(half)) >= MAX_PART_BYTES) throw new Error(`Vocabulary part exceeds ${MAX_PART_BYTES} bytes: ${name}`);
-        parts.set(`${name.slice(0, -5)}-part-${i + 1}.json`, half);
+      const totalBytes = Buffer.byteLength(dumpEntries(rows));
+      const count = Math.max(2, Math.ceil(totalBytes / 8_000_000));
+      const chunkSize = Math.ceil(rows.length / count);
+      for (let i = 0; i < count; i++) {
+        const chunk = rows.slice(i * chunkSize, (i + 1) * chunkSize);
+        if (!chunk.length || Buffer.byteLength(dumpEntries(chunk)) >= MAX_PART_BYTES) throw new Error(`Vocabulary part exceeds ${MAX_PART_BYTES} bytes: ${name}`);
+        parts.set(`${name.slice(0, -5)}-part-${i + 1}.json`, chunk);
       }
     }
   }

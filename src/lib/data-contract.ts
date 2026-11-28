@@ -41,7 +41,7 @@ export type Page<T> = { items: T[]; total: number; page: number; pageSize: numbe
 /** Alternative translations of one record are joined with "; " everywhere (vocabulary words,
  *  glyph cards, Practice), matching the glyph sources' own sense separator. */
 export const TRANSLATION_SEPARATOR = '; ';
-export const levelLabel = (e: Pick<Entry, 'hskLevel' | 'hskVersion'>) => (e.hskLevel && e.hskVersion ? `HSK ${e.hskVersion} · ${e.hskLevel}` : 'Unclassified');
+export const levelLabel = (e: Pick<Entry, 'hskLevel' | 'hskVersion'>) => (e.hskLevel && e.hskVersion ? `HSK ${e.hskVersion} · ${e.hskLevel === 7 ? '7–9' : e.hskLevel}` : 'Unclassified');
 export const posLabel = (pos: string | null) => pos?.trim() || 'Unspecified';
 
 /** Display name without the database's sort prefix ("01 Numbers & quantities" → "Numbers & quantities"). */
