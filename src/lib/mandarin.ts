@@ -61,7 +61,7 @@ export function loadVocabulary(): Promise<Word[]> {
   return pendingVocabulary;
 }
 
-if (import.meta.env?.VITEST) {
+if (import.meta.env?.['VITEST']) {
   await loadVocabulary();
 }
 /** Collections that actually contain records of the given list (e.g. only Words or only Phrases), keeping the global order. */
