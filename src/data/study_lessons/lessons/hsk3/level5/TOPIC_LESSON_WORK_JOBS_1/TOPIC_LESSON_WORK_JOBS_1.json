@@ -1,0 +1,1947 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-professions-and-workplace",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Professions, Careers & Workplace Roles",
+    "subtitle": "Careers, industries, contracts, entrepreneurship, and clients",
+    "description": "Discuss starting a business, resigning, taking on roles, contracts, skills, CVs, industries, and serving clients.",
+    "slug": "hsk5-professions-and-workplace"
+  },
+  "classification": {
+    "primary_topic_id": "work-jobs",
+    "topic_ids": [
+      "work-jobs"
+    ],
+    "tags": [
+      "work",
+      "careers",
+      "business"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Talk about job moves and resumes: 创业, 辞职, 担任, 技能, 简历, and 就业.",
+    "Name professions and industries: 保安, 产业, 飞行员, 工程, 工程师, 工业, 工艺, 机构, 客服, and 客户.",
+    "Discuss business operations: 产量, 合同, 合作, 建设, and 经营."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "业": "Characters:业",
+    "两": "Characters:两",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "丰": "Characters:丰",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "举": "Characters:举",
+    "么": "Characters:么",
+    "习": "Characters:习",
+    "了": "Characters:了",
+    "于": "Characters:于",
+    "五": "Characters:五",
+    "交": "Characters:交",
+    "产": "Characters:产",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "介": "Characters:介",
+    "从": "Characters:从",
+    "仔": "Characters:仔",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "任": "Characters:任",
+    "企": "Characters:企",
+    "伐": "Characters:伐",
+    "会": "Characters:会",
+    "传": "Characters:传",
+    "但": "Characters:但",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "促": "Characters:促",
+    "保": "Characters:保",
+    "信": "Characters:信",
+    "倍": "Characters:倍",
+    "候": "Characters:候",
+    "借": "Characters:借",
+    "做": "Characters:做",
+    "入": "Characters:入",
+    "公": "Characters:公",
+    "具": "Characters:具",
+    "兼": "Characters:兼",
+    "写": "Characters:写",
+    "决": "Characters:决",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "凭": "Characters:凭",
+    "出": "Characters:出",
+    "划": "Characters:划",
+    "刚": "Characters:刚",
+    "创": "Characters:创",
+    "初": "Characters:初",
+    "利": "Characters:利",
+    "到": "Characters:到",
+    "制": "Characters:制",
+    "前": "Characters:前",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "医": "Characters:医",
+    "升": "Characters:升",
+    "厂": "Characters:厂",
+    "历": "Characters:历",
+    "厉": "Characters:厉",
+    "原": "Characters:原",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "又": "Characters:又",
+    "友": "Characters:友",
+    "双": "Characters:双",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "口": "Characters:口",
+    "司": "Characters:司",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "员": "Characters:员",
+    "呢": "Characters:呢",
+    "和": "Characters:和",
+    "咨": "Characters:咨",
+    "哪": "Characters:哪",
+    "善": "Characters:善",
+    "回": "Characters:回",
+    "因": "Characters:因",
+    "团": "Characters:团",
+    "图": "Characters:图",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "型": "Characters:型",
+    "城": "Characters:城",
+    "增": "Characters:增",
+    "备": "Characters:备",
+    "复": "Characters:复",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "始": "Characters:始",
+    "学": "Characters:学",
+    "守": "Characters:守",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "室": "Characters:室",
+    "害": "Characters:害",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "富": "Characters:富",
+    "对": "Characters:对",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "居": "Characters:居",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "己": "Characters:己",
+    "已": "Characters:已",
+    "市": "Characters:市",
+    "布": "Characters:布",
+    "师": "Characters:师",
+    "希": "Characters:希",
+    "带": "Characters:带",
+    "帮": "Characters:帮",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "幸": "Characters:幸",
+    "店": "Characters:店",
+    "府": "Characters:府",
+    "度": "Characters:度",
+    "座": "Characters:座",
+    "建": "Characters:建",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "弟": "Characters:弟",
+    "当": "Characters:当",
+    "很": "Characters:很",
+    "徒": "Characters:徒",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "志": "Characters:志",
+    "忙": "Characters:忙",
+    "快": "Characters:快",
+    "态": "Characters:态",
+    "怎": "Characters:怎",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "户": "Characters:户",
+    "所": "Characters:所",
+    "手": "Characters:手",
+    "才": "Characters:才",
+    "扎": "Characters:扎",
+    "打": "Characters:打",
+    "找": "Characters:找",
+    "技": "Characters:技",
+    "把": "Characters:把",
+    "投": "Characters:投",
+    "担": "Characters:担",
+    "招": "Characters:招",
+    "择": "Characters:择",
+    "按": "Characters:按",
+    "挺": "Characters:挺",
+    "换": "Characters:换",
+    "掌": "Characters:掌",
+    "措": "Characters:措",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "收": "Characters:收",
+    "改": "Characters:改",
+    "政": "Characters:政",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "施": "Characters:施",
+    "旅": "Characters:旅",
+    "既": "Characters:既",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "易": "Characters:易",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "服": "Characters:服",
+    "望": "Characters:望",
+    "期": "Characters:期",
+    "木": "Characters:木",
+    "机": "Characters:机",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "构": "Characters:构",
+    "林": "Characters:林",
+    "果": "Characters:果",
+    "枫": "Characters:枫",
+    "查": "Characters:查",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "核": "Characters:核",
+    "格": "Characters:格",
+    "检": "Characters:检",
+    "楼": "Characters:楼",
+    "款": "Characters:款",
+    "正": "Characters:正",
+    "步": "Characters:步",
+    "每": "Characters:每",
+    "毕": "Characters:毕",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "求": "Characters:求",
+    "沟": "Characters:沟",
+    "游": "Characters:游",
+    "满": "Characters:满",
+    "点": "Characters:点",
+    "热": "Characters:热",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "熟": "Characters:熟",
+    "爱": "Characters:爱",
+    "现": "Characters:现",
+    "用": "Characters:用",
+    "由": "Characters:由",
+    "画": "Characters:画",
+    "留": "Characters:留",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "直": "Characters:直",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "研": "Characters:研",
+    "离": "Characters:离",
+    "种": "Characters:种",
+    "积": "Characters:积",
+    "程": "Characters:程",
+    "稳": "Characters:稳",
+    "究": "Characters:究",
+    "突": "Characters:突",
+    "第": "Characters:第",
+    "筑": "Characters:筑",
+    "签": "Characters:签",
+    "简": "Characters:简",
+    "算": "Characters:算",
+    "粮": "Characters:粮",
+    "精": "Characters:精",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "终": "Characters:终",
+    "绍": "Characters:绍",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "统": "Characters:统",
+    "绿": "Characters:绿",
+    "缺": "Characters:缺",
+    "老": "Characters:老",
+    "考": "Characters:考",
+    "耐": "Characters:耐",
+    "职": "Characters:职",
+    "联": "Characters:联",
+    "肯": "Characters:肯",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "良": "Characters:良",
+    "色": "Characters:色",
+    "艺": "Characters:艺",
+    "营": "Characters:营",
+    "虑": "Characters:虑",
+    "虽": "Characters:虽",
+    "行": "Characters:行",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "规": "Characters:规",
+    "解": "Characters:解",
+    "计": "Characters:计",
+    "订": "Characters:订",
+    "认": "Characters:认",
+    "训": "Characters:训",
+    "许": "Characters:许",
+    "设": "Characters:设",
+    "访": "Characters:访",
+    "识": "Characters:识",
+    "试": "Characters:试",
+    "诚": "Characters:诚",
+    "询": "Characters:询",
+    "详": "Characters:详",
+    "说": "Characters:说",
+    "调": "Characters:调",
+    "负": "Characters:负",
+    "责": "Characters:责",
+    "资": "Characters:资",
+    "赢": "Characters:赢",
+    "起": "Characters:起",
+    "跟": "Characters:跟",
+    "软": "Characters:软",
+    "轻": "Characters:轻",
+    "辞": "Characters:辞",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "适": "Characters:适",
+    "选": "Characters:选",
+    "通": "Characters:通",
+    "造": "Characters:造",
+    "道": "Characters:道",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "酒": "Characters:酒",
+    "采": "Characters:采",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "队": "Characters:队",
+    "际": "Characters:际",
+    "院": "Characters:院",
+    "需": "Characters:需",
+    "青": "Characters:青",
+    "面": "Characters:面",
+    "项": "Characters:项",
+    "顺": "Characters:顺",
+    "须": "Characters:须",
+    "题": "Characters:题",
+    "飞": "Characters:飞",
+    "食": "Characters:食",
+    "验": "Characters:验",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "First HSK 5 work and career lesson covering 21 workplace, industry, and employment words.",
+      "focus": "Contrast 工业 (manufacturing industry) with 产业 (economic sector/industry) and 工艺 (craftsmanship/process)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2024",
+          "hanzi": "保安",
+          "pinyin": "bǎo’ān",
+          "meaning_en": "security guard",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2024-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "门口有保安吗？",
+              "pinyin": "Ménkǒu yǒu bǎo'ān ma?",
+              "english": "Is there a security guard at the entrance?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2024-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "保安每天晚上检查大门。",
+              "pinyin": "Bǎo'ān měi tiān wǎnshang jiǎnchá dà mén.",
+              "english": "The security guard checks the gate every evening.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2024
+            }
+          ]
+        },
+        {
+          "id": "w-2105",
+          "hanzi": "产量",
+          "pinyin": "chǎnliàng",
+          "meaning_en": "output",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2105-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今年产量高吗？",
+              "pinyin": "Jīnnián chǎnliàng gāo ma?",
+              "english": "Is output high this year?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2105-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "由于天气良好，今年的粮食产量增加了。",
+              "pinyin": "Yóuyú tiānqì liánghǎo, jīnnián de liángshi chǎnliàng zēngjiā le.",
+              "english": "Thanks to good weather, grain output increased this year.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2105
+            }
+          ]
+        },
+        {
+          "id": "w-2107",
+          "hanzi": "产业",
+          "pinyin": "chǎnyè",
+          "meaning_en": "industry",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs",
+            "society-government-law"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2107-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你了解这个产业吗？",
+              "pinyin": "Nǐ liǎojiě zhège chǎnyè ma?",
+              "english": "Do you know this industry?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2107-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "旅游产业为当地创造了许多工作机会。",
+              "pinyin": "Lǚyóu chǎnyè wèi dāngdì chuàngzào le xǔduō gōngzuò jīhuì.",
+              "english": "The tourism industry has created many local jobs.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2107
+            }
+          ]
+        },
+        {
+          "id": "w-2191",
+          "hanzi": "创业",
+          "pinyin": "chuàngyè",
+          "meaning_en": "to begin an undertaking",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2191-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你想自己创业吗？",
+              "pinyin": "Nǐ xiǎng zìjǐ chuàngyè ma?",
+              "english": "Do you want to start a business?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2191-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "很多年轻人毕业后选择创业。",
+              "pinyin": "Hěn duō niánqīng rén bìyè hòu xuǎnzé chuàngyè.",
+              "english": "Many young people choose to start businesses after graduation.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2191
+            }
+          ]
+        },
+        {
+          "id": "w-2195",
+          "hanzi": "辞职",
+          "pinyin": "cízhí",
+          "meaning_en": "to resign",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2195-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你真的打算辞职？",
+              "pinyin": "Nǐ zhēn de dǎsuàn cízhí?",
+              "english": "Are you really planning to resign?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2195-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他因个人原因向公司提出辞职。",
+              "pinyin": "Tā yīn gèrén yuányīn xiàng gōngsī tíchū cízhí.",
+              "english": "He resigned from the company for personal reasons.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2195
+            }
+          ]
+        },
+        {
+          "id": "w-2238",
+          "hanzi": "担任",
+          "pinyin": "dānrèn",
+          "meaning_en": "to take a position; to serve as",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2238-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你担任什么职务？",
+              "pinyin": "Nǐ dānrèn shénme zhí wù?",
+              "english": "What position do you hold?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2238-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她担任这所学校的校长。",
+              "pinyin": "Tā dānrèn zhè suǒ xuéxiào de xiàozhǎng.",
+              "english": "She serves as principal of the school.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2238
+            }
+          ]
+        },
+        {
+          "id": "w-2346",
+          "hanzi": "飞行员",
+          "pinyin": "fēixíngyuán",
+          "meaning_en": "pilot",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2346-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你认识飞行员吗？",
+              "pinyin": "Nǐ rènshi fēixíngyuán ma?",
+              "english": "Do you know a pilot?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2346-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "那位飞行员有多年的经验。",
+              "pinyin": "Nà wèi fēixíngyuán yǒu duō nián de jīngyàn.",
+              "english": "That pilot has many years of experience.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2346
+            }
+          ]
+        },
+        {
+          "id": "w-2407",
+          "hanzi": "工程",
+          "pinyin": "gōngchéng",
+          "meaning_en": "engineering",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2407-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这项工程什么时候完成？",
+              "pinyin": "Zhè xiàng gōngchéng shénme shíhou wánchéng?",
+              "english": "When will this project be completed?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2407-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这项工程正在按计划进行。",
+              "pinyin": "Zhè xiàng gōngchéng zhèngzài àn jìhuà jìnxíng.",
+              "english": "The project is progressing according to plan.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2407
+            }
+          ]
+        },
+        {
+          "id": "w-2408",
+          "hanzi": "工程师",
+          "pinyin": "gōngchéngshī",
+          "meaning_en": "engineer",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2408-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你是工程师吗？",
+              "pinyin": "Nǐ shì gōngchéngshī ma?",
+              "english": "Are you an engineer?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2408-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她是一名经验丰富的工程师。",
+              "pinyin": "Tā shì yī míng jīngyàn fēngfù de gōngchéngshī.",
+              "english": "She is an experienced engineer.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2408
+            }
+          ]
+        },
+        {
+          "id": "w-2410",
+          "hanzi": "工业",
+          "pinyin": "gōngyè",
+          "meaning_en": "industry",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2410-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里的工业很发达。",
+              "pinyin": "Zhèlǐ de gōngyè hěn fādá.",
+              "english": "Industry is well developed here.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2410-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "当地工业发展带动了就业增长。",
+              "pinyin": "Dāngdì gōngyè fāzhǎn dàidòng le jiùyè zēngzhǎng.",
+              "english": "Industrial development in the area has increased employment.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2410
+            }
+          ]
+        },
+        {
+          "id": "w-2411",
+          "hanzi": "工艺",
+          "pinyin": "gōngyì",
+          "meaning_en": "arts and crafts",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2411-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这种工艺真精细。",
+              "pinyin": "Zhè zhǒng gōngyì zhēn jīng xì.",
+              "english": "This craftsmanship is very intricate.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2411-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "传统工艺需要经过长期学习才能掌握。",
+              "pinyin": "Chuántǒng gōngyì xūyào jīngguò chángqī xuéxí cái néng zhǎngwò.",
+              "english": "Traditional crafts require years of study to master.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2411
+            }
+          ]
+        },
+        {
+          "id": "w-2477",
+          "hanzi": "合同",
+          "pinyin": "hétóng",
+          "meaning_en": "(business) contract",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2477-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "合同签好了吗？",
+              "pinyin": "Hétóng qiān hǎo le ma?",
+              "english": "Has the contract been signed?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2477-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "双方按照合同规定完成了交易。",
+              "pinyin": "Shuāngfāng ànzhào hétóng guīdìng wánchéng le jiāoyì.",
+              "english": "Both parties completed the transaction according to the contract.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2477
+            }
+          ]
+        },
+        {
+          "id": "w-2479",
+          "hanzi": "合作",
+          "pinyin": "hézuò",
+          "meaning_en": "to cooperate",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2479-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我想跟你合作。",
+              "pinyin": "Wǒ xiǎng gēn nǐ hézuò.",
+              "english": "I'd like to work with you.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2479-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "两家企业将开展长期合作。",
+              "pinyin": "Liǎng jiā qǐyè jiāng kāizhǎn chángqī hézuò.",
+              "english": "The two companies will establish long-term cooperation.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2479
+            }
+          ]
+        },
+        {
+          "id": "w-2520",
+          "hanzi": "机构",
+          "pinyin": "jīgòu",
+          "meaning_en": "mechanism",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2520-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是哪家机构？",
+              "pinyin": "Zhè shì nǎ jiā jīgòu?",
+              "english": "What organization is this?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2520-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究机构公布了新的调查结果。",
+              "pinyin": "Yánjiū jīgòu gōngbù le xīn de diàochá jiéguǒ.",
+              "english": "The research institute published new survey findings.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2520
+            }
+          ]
+        },
+        {
+          "id": "w-2548",
+          "hanzi": "技能",
+          "pinyin": "jìnéng",
+          "meaning_en": "skill; technical ability",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2548-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "学一门新技能吧。",
+              "pinyin": "Xué yī mén xīn jìnéng ba.",
+              "english": "Let's learn a new skill.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2548-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "熟练的专业技能对求职很重要。",
+              "pinyin": "Shúliàn de zhuānyè jìnéng duì qiúzhí hěn zhòngyào.",
+              "english": "Strong professional skills are important when looking for a job.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2548
+            }
+          ]
+        },
+        {
+          "id": "w-2570",
+          "hanzi": "简历",
+          "pinyin": "jiǎnlì",
+          "meaning_en": "curriculum vitae (CV)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2570-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的简历准备好了吗？",
+              "pinyin": "Nǐ de jiǎnlì zhǔnbèi hǎo le ma?",
+              "english": "Is your résumé ready?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2570-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她在简历中详细介绍了工作经历。",
+              "pinyin": "Tā zài jiǎnlì zhōng xiángxì jièshào le gōngzuò jīnglì.",
+              "english": "She described her work experience in detail on her résumé.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2570
+            }
+          ]
+        },
+        {
+          "id": "w-2574",
+          "hanzi": "建设",
+          "pinyin": "jiànshè",
+          "meaning_en": "to build; to construct; to establish; to develop; to institute",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2574-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里正在建设新医院。",
+              "pinyin": "Zhèlǐ zhèngzài jiànshè xīn yīyuàn.",
+              "english": "A new hospital is being built here.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2574-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "城市建设需要考虑居民的实际需求。",
+              "pinyin": "Chéngshì jiànshè xūyào kǎolǜ jūmín de shíjì xūqiú.",
+              "english": "Urban development should consider residents' actual needs.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2574
+            }
+          ]
+        },
+        {
+          "id": "w-2622",
+          "hanzi": "经营",
+          "pinyin": "jīngyíng",
+          "meaning_en": "to engage in (business etc); to run; to operate",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2622-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你打算怎么经营这家店？",
+              "pinyin": "Nǐ dǎsuàn zěnme jīngyíng zhè jiā diàn?",
+              "english": "How do you plan to run this shop?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2622-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公司通过改善服务提升了经营水平。",
+              "pinyin": "Gōngsī tōngguò gǎishàn fúwù tíshēng le jīngyíng shuǐpíng.",
+              "english": "The company improved its operations by improving service.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2622
+            }
+          ]
+        },
+        {
+          "id": "w-2631",
+          "hanzi": "就业",
+          "pinyin": "jiùyè",
+          "meaning_en": "to get a job",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2631-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个专业毕业后容易就业吗？",
+              "pinyin": "Zhège zhuānyè bìyè hòu róngyì jiùyè ma?",
+              "english": "Is it easy to find a job after graduating in this field?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2631-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "当地政府采取措施促进青年就业。",
+              "pinyin": "Dāngdì zhèngfǔ cǎiqǔ cuòshī cùjìn qīngnián jiùyè.",
+              "english": "Local government took measures to promote youth employment.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2631
+            }
+          ]
+        },
+        {
+          "id": "w-2668",
+          "hanzi": "客服",
+          "pinyin": "kèfú",
+          "meaning_en": "customer service",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2668-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我想联系一下客服。",
+              "pinyin": "Wǒ xiǎng liánxì yíxià kèfú.",
+              "english": "I would like to contact customer service.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2668-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "客服人员会帮助解决问题。",
+              "pinyin": "Kèfú rényuán huì bāngzhù jiějué wèntí.",
+              "english": "Customer-service staff will help resolve the issue.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2668
+            }
+          ]
+        },
+        {
+          "id": "w-2670",
+          "hanzi": "客户",
+          "pinyin": "kèhù",
+          "meaning_en": "client",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2670-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "客户什么时候来？",
+              "pinyin": "Kèhù shénme shíhou lái?",
+              "english": "When is the client coming?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2670-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公司定期向客户了解服务满意度。",
+              "pinyin": "Gōngsī dìngqī xiàng kèhù liǎojiě fúwù mǎnyì dù.",
+              "english": "The company regularly asks customers about satisfaction with its services.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2670
+            }
+          ]
+        },
+        {
+          "id": "w-1252",
+          "hanzi": "工资",
+          "pinyin": "gōngzī",
+          "meaning_en": "salary; wages",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-1252-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "工资发了吗？",
+              "pinyin": "Gōngzī fā le ma?",
+              "english": "Have you received your salary?",
+              "teaching_note": "Short Anki-focused spoken use of 工资; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1252-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个月的工资已经到了。",
+              "pinyin": "Zhège yuè de gōngzī yǐjīng dào le.",
+              "english": "This month's salary has already arrived.",
+              "teaching_note": "Plain descriptive or narrative use of 工资; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1252
+            }
+          ]
+        },
+        {
+          "id": "w-1409",
+          "hanzi": "举",
+          "pinyin": "jǔ",
+          "meaning_en": "raise; lift",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-1409-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "举起手吧！",
+              "pinyin": "Jǔ qǐ shǒu ba!",
+              "english": "Raise your hand!",
+              "teaching_note": "Short Anki-focused spoken use of 举; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1409-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "听到问题后她举起了手。",
+              "pinyin": "Tīng dào wèntí hòu tā jǔ qǐ le shǒu.",
+              "english": "She raised her hand after hearing the question.",
+              "teaching_note": "Plain descriptive or narrative use of 举; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1409
+            }
+          ]
+        },
+        {
+          "id": "w-1510",
+          "hanzi": "面试",
+          "pinyin": "miànshì",
+          "meaning_en": "job interview",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1510-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "面试几点开始？",
+              "pinyin": "Miànshì jǐ diǎn kāishǐ?",
+              "english": "What time is the interview?",
+              "teaching_note": "Short Anki-focused spoken use of 面试; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1510-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她明天去公司参加面试。",
+              "pinyin": "Tā míngtiān qù gōngsī cānjiā miànshì.",
+              "english": "She has a job interview at the company tomorrow.",
+              "teaching_note": "Plain descriptive or narrative use of 面试; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1510
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 保安 (bǎo’ān)",
+        "explanation": "保安 (bǎo’ān) means “security guard” (verb).",
+        "example_id": "ex-2024-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 产量 (chǎnliàng)",
+        "explanation": "产量 (chǎnliàng) means “output” (noun).",
+        "example_id": "ex-2105-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2024-1",
+      "ex-2105-1",
+      "ex-2107-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What two roles did Lin Feng have to handle himself in the early days of running his studio?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Drawing designs and acting as customer service to communicate with clients.",
+          "explanation": "Paragraph 2 says 既要画图设计，又要自己做客服跟客户沟通需求."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 简历, 技能, and 合同 or 合作.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "他在简历中重点介绍了自己的工程技能，入职后很快就和团队合作签下了第一个大合同。",
+          "explanation": "Combine job-search and workplace vocabulary."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"curriculum vitae (CV)\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "合同",
+              "pinyin": "hétóng",
+              "meaning_en": "contract"
+            },
+            {
+              "id": "b",
+              "hanzi": "简历",
+              "pinyin": "jiǎnlì",
+              "meaning_en": "CV/resume"
+            },
+            {
+              "id": "c",
+              "hanzi": "技能",
+              "pinyin": "jìnéng",
+              "meaning_en": "skill"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "简历 means CV or resume."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb means \"to resign\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "创业",
+              "pinyin": "chuàngyè",
+              "meaning_en": "start a business"
+            },
+            {
+              "id": "b",
+              "hanzi": "辞职",
+              "pinyin": "cízhí",
+              "meaning_en": "resign"
+            },
+            {
+              "id": "c",
+              "hanzi": "担任",
+              "pinyin": "dānrèn",
+              "meaning_en": "serve as"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "辞职 means to resign."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which noun means \"client / customer\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "客户",
+              "pinyin": "kèhù",
+              "meaning_en": "client"
+            },
+            {
+              "id": "b",
+              "hanzi": "保安",
+              "pinyin": "bǎo’ān",
+              "meaning_en": "security guard"
+            },
+            {
+              "id": "c",
+              "hanzi": "机构",
+              "pinyin": "jīgòu",
+              "meaning_en": "organization"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "客户 means client or customer."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Changing Careers and Starting a Studio",
+        "context_en": "Two friends catch up over coffee about resigning from a job, launching a design business, and signing a contract.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "听说你从原公司辞职后自己创业了，现在经营得怎么样？",
+            "pinyin": "Tīngshuō nǐ cóng yuán gōngsī cízhí hòu zìjǐ chuàngyè le, xiànzài jīngyíng de zěnmeyàng?",
+            "english": "I heard after resigning from your old company you started your own business—how is it running now?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "刚起步挺忙的，我不仅担任主设计师，还兼着客服回复客户咨询。幸好以前在工程机构积累了不少技能！",
+            "pinyin": "Gāng qǐbù tǐng máng de, wǒ bùjǐn dānrèn zhǔ shèjìshī, hái jiānzhe kèfú huífù kèhù zīxún. Xìnghǎo yǐqián zài gōngchéng jīgòu jīlěi le bùshǎo jìnéng!",
+            "english": "Just starting out is busy—I not only serve as lead designer, I also double as customer service replying to client inquiries. Luckily I built up lots of skills at an engineering organization before!"
+          },
+          {
+            "speaker": "A",
+            "hanzi": "太厉害了！我表弟是学工艺的，刚写好简历准备就业，你们团队缺人吗？",
+            "pinyin": "Tài lìhai le! Wǒ biǎodì shì xué gōngyì de, gāng xiěhǎo jiǎnlì zhǔnbèi jiùyè, nǐmen tuánduì quē rén ma?",
+            "english": "Awesome! My cousin studied crafts/technology and just finished his CV to enter the job market—does your team need people?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "正缺人呢！昨天我们刚跟一家大型制造企业签了合作合同，以后产量大了肯定需要更多工程师。",
+            "pinyin": "Zhèng quē rén ne! Zuótiān wǒmen gāng gēn yì jiā dàxíng zhìzào qǐyè qiān le hézuò hétóng, yǐhòu chǎnliàng dà le kěndìng xūyào gèng duō gōngchéngshī.",
+            "english": "We actually do! Yesterday we just signed a cooperation contract with a large manufacturing firm; once output grows we’ll definitely need more engineers."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Taking positions and signing agreements: 担任 + Role / 签 + 合同",
+          "explanation_en": "Use 担任 (\"serve as / hold the post of\") with formal titles, and 签(订)合同 (\"sign a contract\") with 合作 (\"cooperation\").",
+          "pattern_hanzi": "担任 + <Position> / 与 + <Partner> + 签 + 合作合同",
+          "pattern_pinyin": "dānrèn + <Position> / yǔ + <Partner> + qiān + hézuò hétóng",
+          "pattern_pseudo_translation": "serve as + <Position> / with + <Partner> + sign + cooperation contract",
+          "examples": [
+            {
+              "hanzi": "这位经验丰富的工程师将担任新项目的负责人。",
+              "pinyin": "Zhè wèi jīngyàn fēngfù de gōngchéngshī jiāng dānrèn xīn xiàngmù de fùzérén.",
+              "english": "This experienced engineer will serve as the lead for the new project."
+            },
+            {
+              "hanzi": "双方仔细核对条款后，正式签订了长期合作合同。",
+              "pinyin": "Shuāngfāng zǐxì héduì tiáokuǎn hòu, zhèngshì qiāndìng le chángqī hézuò hétóng.",
+              "english": "After checking the terms carefully, both sides formally signed a long-term cooperation contract."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Talking about jobs, skills, and industries: 简历 / 就业 / 技能 / 产业",
+          "explanation_en": "Use 投简历 (\"submit a CV\"), 顺利就业 (\"find employment smoothly\"), 掌握技能 (\"master a skill\"), and 发展……产业 (\"develop an industry\").",
+          "pattern_hanzi": "掌握 + <Skill> / 发展 + <Sector> + 产业",
+          "pattern_pinyin": "zhǎngwò + <Skill> / fāzhǎn + <Sector> + chǎnyè",
+          "pattern_pseudo_translation": "master + <Skill> / develop + <Sector> + industry",
+          "examples": [
+            {
+              "hanzi": "要想顺利就业，简历上不仅要写学历，更要突出实际技能。",
+              "pinyin": "Yàoxiǎng shùnlì jiùyè, jiǎnlì shàng bùjǐn yào xiě xuélì, gèng yào tūchū shíjì jìnéng.",
+              "english": "To find a job smoothly, your CV should list not only your education but highlight practical skills."
+            },
+            {
+              "hanzi": "从传统工业到绿色产业，这座城市正在加快建设步伐。",
+              "pinyin": "Cóng chuántǒng gōngyè dào lǜsè chǎnyè, zhè zuò chéngshì zhèngzài jiākuài jiànshè bùfá.",
+              "english": "From traditional manufacturing to green industries, this city is speeding up development."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 保安, 飞行员, 产量, 经营, and 客服.",
+        "model": {
+          "hanzi": "大楼门口的保安每天都认真核对来访人员。",
+          "pinyin": "Dàlóu ménkǒu de bǎo’ān měitiān dōu rènzhēn héduì láifǎng rényuán.",
+          "english": "The security guard at the building entrance carefully checks visitors every day."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say becoming an airline pilot requires strict training.",
+            "model_answer": {
+              "hanzi": "想成为一名合格的飞行员，必须经过严格的训练。",
+              "pinyin": "Xiǎng chéngwéi yì míng hégé de fēixíngyuán, bìxū jīngguò yángé de xùnliàn.",
+              "english": "To become a qualified pilot, one must go through strict training."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say after upgrading the equipment, the factory’s output doubled.",
+            "model_answer": {
+              "hanzi": "更换新设备以后，工厂的产量提高了一倍。",
+              "pinyin": "Gēnghuàn xīn shèbèi yǐhòu, gōngchǎng de chǎnliàng tígāo le yí bèi.",
+              "english": "After replacing the equipment, the factory’s output doubled."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say good customer service helps a small shop keep loyal clients.",
+            "model_answer": {
+              "hanzi": "耐心的客服能帮小店留住更多老客户。",
+              "pinyin": "Nàixīn de kèfú néng bāng xiǎodiàn liúzhù gèng duō lǎo kèhù.",
+              "english": "Patient customer service helps a small shop keep more loyal clients."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "From Employee to Craft Studio Founder",
+        "paragraphs": [
+          {
+            "hanzi": "林枫大学毕业后在一家建筑工程机构工作了五年。虽然收入稳定，但他一直热爱传统木工工艺，最终决定辞职创业，开一家自己的手工家具工作室。",
+            "pinyin": "Lín Fēng dàxué bìyè hòu zài yì jiā jiànzhù gōngchéng jīgòu gōngzuò le wǔ nián. Suīrán shōurù wěndìng, dàn tā yìzhí rè’ài chuántǒng mùgōng gōngyì, zuìzhōng juédìng cízhí chuàngyè, kāi yì jiā zìjǐ de shǒugōng jiājù gōngzuòshì.",
+            "english": "After graduating from college, Lin Feng worked at a civil engineering firm for five years. Though his income was stable, he had always loved traditional woodworking craftsmanship and finally decided to resign and start his own handmade furniture studio."
+          },
+          {
+            "hanzi": "经营初期，他既要画图设计，又要自己做客服跟客户沟通需求。凭借扎实的专业技能和诚实守信的态度，工作室很快就和几家酒店签下了长期合作合同，如今还招了几名年轻学徒，帮助他们顺利就业。",
+            "pinyin": "Jīngyíng chūqī, tā jì yào huàtú shèjì, yòu yào zìjǐ zuò kèfú gēn kèhù gōutōng xūqiú. Píngjiè zhāshí de zhuānyè jìnéng hé chéngshí shǒuxìn de tàidù, gōngzuòshì hěn kuài jiù gēn jǐ jiā jiǔdiàn qiānxià le chángqī hézuò hétóng, rújīn hái zhāo le jǐ míng niánqīng xuétú, bāngzhù tāmen shùnlì jiùyè.",
+            "english": "In the early days of running it, he had to both draw designs and handle customer service himself to discuss client needs. Relying on solid professional skills and an honest, trustworthy attitude, the studio soon signed long-term cooperation contracts with several hotels and has now hired a few young apprentices, helping them find employment smoothly."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "Why did Lin Feng decide to resign from the engineering firm?",
+            "answer_en": "Because he had always loved traditional woodworking craftsmanship and wanted to start his own studio."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What helped his studio quickly sign long-term contracts with several hotels?",
+            "answer_en": "His solid professional skills and honest, trustworthy attitude."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe a career goal or job search step using 简历, 技能, and 就业.",
+          "model_answer": {
+            "hanzi": "准备就业前，我把实习经历和掌握的软件技能都写进了简历里，希望能找到合适的工作。",
+            "pinyin": "Zhǔnbèi jiùyè qián, wǒ bǎ shíxí jīnglì hé zhǎngwò de ruǎnjiàn jìnéng dōu xiějìn le jiǎnlì lǐ, xīwàng néng zhǎodào héshì de gōngzuò.",
+            "english": "Before job hunting, I put my internship experience and software skills into my CV, hoping to find a suitable job."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Talk about entrepreneurship or teamwork using 创业, 合作, and 客户.",
+          "model_answer": {
+            "hanzi": "如果以后有机会创业，我想和志同道合的朋友合作，一起用好服务赢得客户信任。",
+            "pinyin": "Rúguǒ yǐhòu yǒu jīhuì chuàngyè, wǒ xiǎng hé zhìtóng-dàohé de péngyou hézuò, yìqǐ yòng hǎo fúwù yíngdé kèhù xìnrèn.",
+            "english": "If I get a chance to start a business later, I’d like to partner with like-minded friends and earn client trust through great service."
+          }
+        }
+      ],
+      "common_pitfall": "辞职 (\"resign permanently from a job\") differs from 离职 (\"leave a position / depart a company\", often used in HR/admin contexts).",
+      "pronunciation_focus": "合同 (hétóng) uses two rising second tones; 简历 (jiǎnlì) moves from 3rd to 4th tone.",
+      "review": {
+        "can_do": [
+          "Talk about CVs, skills, resigning, and starting a business.",
+          "Name professions like 保安, 飞行员, 工程师, and 客服.",
+          "Discuss contracts, output, and industries."
+        ],
+        "entry_ids": [
+          2024,
+          2105,
+          2107,
+          2191,
+          2195,
+          2238,
+          2346,
+          2407,
+          2408,
+          2410,
+          2411,
+          2477,
+          2479,
+          2520,
+          2548,
+          2570,
+          2574,
+          2622,
+          2631,
+          2668,
+          2670
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-professions-and-workplace--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-professions-and-workplace--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-professions-and-workplace--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-professions-and-workplace--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Taking positions and signing agreements: 担任 + Role / 签 + 合同",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-professions-and-workplace--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Talking about jobs, skills, and industries: 简历 / 就业 / 技能 / 产业",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-professions-and-workplace--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-professions-and-workplace--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say becoming an airline pilot requires strict training.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-professions-and-workplace--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say after upgrading the equipment, the factory’s output doubled.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-professions-and-workplace--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say good customer service helps a small shop keep loyal clients.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-professions-and-workplace--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-professions-and-workplace--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: Why did Lin Feng decide to resign from the engineering firm?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-professions-and-workplace--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What helped his studio quickly sign long-term contracts with several hotels?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-professions-and-workplace--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-professions-and-workplace--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe a career goal or job search step using 简历, 技能, and 就业.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-professions-and-workplace--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Talk about entrepreneurship or teamwork using 创业, 合作, and 客户.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-professions-and-workplace--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-professions-and-workplace--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-professions-and-workplace--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-professions-and-workplace--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-professions-and-workplace--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-professions-and-workplace--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"curriculum vitae (CV)\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-professions-and-workplace--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to resign\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-professions-and-workplace--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"client / customer\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-professions-and-workplace--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-professions-and-workplace--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 24
+}

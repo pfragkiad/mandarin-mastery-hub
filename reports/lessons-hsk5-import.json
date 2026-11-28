@@ -1,0 +1,1024 @@
+{
+  "source": {
+    "file": "Mandarin_HSK_Level5_Lessons_v3.6.1_taxonomy-v2.0.0_vocab-v1.1.2.zip",
+    "sha256": "56bd13962973f1cd4f5e38a32b4a99d5aef483a6fd99e216bd4005ea93716101"
+  },
+  "checks": {
+    "level5LessonsValidated": 84,
+    "introducedHsk5Entries": 1600,
+    "exactHskWordBindingsMatched": 1852,
+    "threeLinePatterns": 168,
+    "curriculumValidated": true,
+    "currentOfficialIdsOnly": true
+  },
+  "lessons": {
+    "topic-hsk5-abstract-concepts-part-1": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_ABSTRACT_CONCEPTS_1",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "fc38861404951ea93a5ea68a4f73ebac3c97f2175a96fbfbe7cdfc7be862d236",
+      "files": {
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_1.json": "60332fa2c0831688435aec74f39e39ab363fbc586d429650bc5653e0c2994795",
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_1.html": "9ca27b1c6963e34bf51b363af2ed899765a28892e506fa9f4ecd263e11846c57",
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_1.md": "d9b31cc707abf3ec72fe074b138887aef08e53f84e565845fd4a3a9a5d5aad60",
+        "report.md": "2e5b401753c5d78466e3d0252f6905c101b7c819afe489f5c6f24bddbb531bf6"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-abstract-concepts-part-10": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_ABSTRACT_CONCEPTS_10",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "22404b9df7e00029aa994db8fdbc10e3a044b8e2709d74ff8f04282448d436da",
+      "files": {
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_10.json": "80335ff495af37eaa53298bebe50e5b79138538cb0d1c69cf11f4266d12c8bec",
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_10.html": "8d1088b762ece35cd0c197ff6b9dede43c64a03aa84f834e1f52eeb5960d4890",
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_10.md": "bda43e1ad30d7b3b0d9011d631051d683b7323adb7978d69a842981b844517b8",
+        "report.md": "378a2acd28f928ad6d91abf0e7e1f4c64cd5b169987f903f1f40f2bb55a0a4f5"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-abstract-concepts-part-11": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_ABSTRACT_CONCEPTS_11",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "53d5a0e2afeeeee82bd9c6579ad8b895fe483937c5939deb81f3f23d1d7009c4",
+      "files": {
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_11.json": "6bbee6aa76ed0fc2090f3c233590ac5f0161d24d16cd432d35eeb5c5d9f72653",
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_11.html": "fef671f9e4d8945600670edec4426e2c830273cf836f3adb991c94cabbb43a3b",
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_11.md": "20ae22f73374e2aab139f21d7b79aee0aa81da2fa2f0d40cc4d38e1cbb8a9c32",
+        "report.md": "5df2fb4fa94c0f65cc363f835dd863437392b87df4e5184c1db8969a7100bff8"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-abstract-concepts-part-12": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_ABSTRACT_CONCEPTS_12",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "ab8540d8dd7e7dcea7a0e14994aef8deaab730368009a7e4c6b0c941094fec17",
+      "files": {
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_12.json": "32c9ed61fe6e2126731f7aa80a5bd26734aeb43794f22ae0753cbe03a6717a94",
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_12.html": "ce48502a83f2dc97fdddb7849f573300109ac39c15ebc7141aee5b984fe57cc9",
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_12.md": "4666880e6ba1dbb7b6394839f7fc7ee3dbd031d19de6b22352c6138aa25bd950",
+        "report.md": "df2f35b8f98a39f4132ac0c966c3a7d665482b1e761696e96f32f7510f25680d"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-abstract-concepts-part-13": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_ABSTRACT_CONCEPTS_13",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "847b797024390d175ccdcb0e2223181238fddcfecd08e5dacd5b5da095eee7ef",
+      "files": {
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_13.json": "839bb8d5712be476d38969fcb70ce644bb2572ca7dd77ff0326f9186a89df547",
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_13.html": "cf0f1192e386900e7265292dccbae2772a7345ac0642208284c4f58d64a6b6b0",
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_13.md": "0a0624c7d95ae8846fcf9b176d7a80c48ab8a2040a5bd9cf14cbcc95eaee2e7f",
+        "report.md": "e1238c70796cc3bcfa50cf784061c24972b14a9ab7e0368884aac8400924b96d"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-abstract-concepts-part-2": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_ABSTRACT_CONCEPTS_2",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "98528b91c94ce37fb2f050479f09ba6968a64bd3aac6c308a011d32709b86a38",
+      "files": {
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_2.json": "60a031ee6630b083cbb17e6d155e40bcfffd718d860f2d281b995d5d4e3028c4",
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_2.html": "3d1c2f1cdcc291c9fa9531629f3a723f22ef6b454378a4c31afa831db11f5604",
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_2.md": "fe1e4b04ba7403c56d4028843b8877b4a892c99c3dcd0164edd0adedc8537574",
+        "report.md": "029eccaed39a01fcf79b153a45223ced86dbacd16c7c773341fe4943fb0b3c78"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-abstract-concepts-part-3": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_ABSTRACT_CONCEPTS_3",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "8a675ef045eb12ca9b566ac6706b5b70b70bd26c12a2f294b048e0478288ba52",
+      "files": {
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_3.json": "64f424b40ce92bba68d28b10311c549b9f867fb319f271fa85da91875b18e08a",
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_3.html": "368150a4915c4c469e82a301497dd1c6c43b0e43a3c815af0a9a0f48bcc0d499",
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_3.md": "c6e6597d79aa1db60da261ad9d2bf94c54a6193bf7e06e3ac93385bf2450c124",
+        "report.md": "af21f2d0ce1f2575d75d8e825a04f3114350d5ce57a1a275fa1cfbfed26f8e94"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-abstract-concepts-part-4": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_ABSTRACT_CONCEPTS_4",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "88a752624e36295cb9f786855c542a2891debba3177b6b8d994cd5be56b4f487",
+      "files": {
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_4.json": "50d70db6ae19ba7b8acf7f9ac8b1cbef562dbe2c9c217ac4afc47d0658f73d90",
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_4.html": "df626964537e804e774936f17e2ceee4a40ebca6fa660beda4c2a5eb9849e379",
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_4.md": "79aea1681486dda7ee059cd27bb2798b9018e6223d5847cc4abb1cd8e084cf3e",
+        "report.md": "8c4bd4cff67c04acbb5ad4e4dc704d4b32717d82cd1502363dfe1aedd7383419"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-abstract-concepts-part-5": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_ABSTRACT_CONCEPTS_5",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "b788acb29c61b44ad7756fc0f552f7fa525c5a5184ae5cf03e2dfbc8914e5b30",
+      "files": {
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_5.json": "208026be61d5253e7a94df5981c0bf80d079a666e713a64b008c8433997394e2",
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_5.html": "376251162584126e0f13f6315c9795072bd917b19ba9b0e30f92d18d3f4e7483",
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_5.md": "d42c220f01b59f1d6527f8e6a9abd1ec93d789677ccf65eabea98805a3fc271e",
+        "report.md": "945c90e22c3624cbadea87a127ba6fccaf01c8658e7a3cba7bb6a04b5c4ce5de"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-abstract-concepts-part-6": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_ABSTRACT_CONCEPTS_6",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "a3973a97740b05104f2ab5cc63e4d7c7be449b6b96dc60cc702cdcf07d0df285",
+      "files": {
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_6.json": "f3ac5cfbeebb00d0e3924ea56a6df04c18caa683ffcac1635e834bd3e2f5ddc8",
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_6.html": "53559366024474caa3514dd65833999d728ebe31a319a2e1eb6b97320191eb05",
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_6.md": "eace1c24ee25b37a797ccd81c0cb23b0c495ad24b0c3aaad814128d8575fb958",
+        "report.md": "1c13c3379b993e71b7b1004a059276c351fbc27ae20499d5090af2abb4a67b4e"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-abstract-concepts-part-7": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_ABSTRACT_CONCEPTS_7",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "1ab639c4945c9d3d9de84932498a5ed4db0fd12558aae94d6d4d9b68519b7ad3",
+      "files": {
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_7.json": "cc5bb4942bc414bf9b03b8d1342f83fcda62d3bc1298c42057d9e65fb7fc790c",
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_7.html": "ae2c4d6068929539f34967f7f598cfc373993563ac87cbec8612ffb8c0d1524a",
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_7.md": "371b9f2f8b1735d801787f1b5d4e76212a0ab87e9881e80eafc79e9a9e57b1df",
+        "report.md": "f4206a2722cf870c939736fd56dde53ddc7f16e476f1e7ea32511d059ffa7cdd"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-abstract-concepts-part-8": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_ABSTRACT_CONCEPTS_8",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "50b778b4c50146b185ae7ac56403c1bc21bd451c2c7332c3c0b68c6c65915e60",
+      "files": {
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_8.json": "b6d8faceefa0bdd0f9289ef3e5567f88826f73923d3e2aaccdbab58cabe3cf2b",
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_8.html": "e7a5e0b6373179920ab2a20c58b34da874d511e6333d212089af90adfeea3322",
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_8.md": "bfd8ac2a6aeaf1e9b41879e5a7aff71bceb62dbd6e2adec498bedf333eb819b3",
+        "report.md": "c49a33b8a46ee7a99fadeaa288c48f6fa83be6ac7ed92003c895b0d18e49349b"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-abstract-concepts-part-9": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_ABSTRACT_CONCEPTS_9",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "f5df289db8ccd544831a88f7137967b232a78cc2a012f3ebf7fa198ae0e391aa",
+      "files": {
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_9.json": "de663537dad700e9749afd394eda9ebc8b3d8fd2e69c250872ecee9dcdee4ac6",
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_9.html": "f354f08a0c62e9f36468d49eff1ebe1e51f555f89d383d0b78990a75453f17d3",
+        "TOPIC_LESSON_ABSTRACT_CONCEPTS_9.md": "7ff0bb656209322ce0eb60ed30f67949bb0eed0e7d21d1903cdc1246b9f2c9db",
+        "report.md": "f69924dd73319b6002cb5d4cb2f32c83fdacdee7b37c64d3f3ce032d8980d3bb"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-wildlife-weather-and-seasons": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_ANIMALS_WEATHER_CLIMATE",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "df170ae38ecf4c7462ecc4f86ac33ff87314400a2f6b76f1d1c2fd9830632869",
+      "files": {
+        "TOPIC_LESSON_ANIMALS_WEATHER_CLIMATE.json": "87a870c6fa0115ebd39128255e1703a3c725e4990fd86a7ffb1bca4e4f0b6604",
+        "TOPIC_LESSON_ANIMALS_WEATHER_CLIMATE.html": "d7673164e1c3d163fee24d312193a6cceb417006dd5bf0ba0b1093443cbfe326",
+        "TOPIC_LESSON_ANIMALS_WEATHER_CLIMATE.md": "4377e4052dfd0cce0365f52390e7191d57affa3d9bcc051e4fcd9b49c97af418",
+        "report.md": "72ceb118b6bb8cbdde216476308dac340ffd910148a2f2352ac7556ce49df56c"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-ecology-resources-and-nature": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_ANIMALS_WEATHER_ECOLOGY",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "0b9d5d9b2ac1850b2a7b0d114d5036c716785038965e4d3870a54a3b1e4f93c5",
+      "files": {
+        "TOPIC_LESSON_ANIMALS_WEATHER_ECOLOGY.json": "3ff2cb3057ca1d07943f8919beee5d570d496e80aef080cbd348aa14b527e9e9",
+        "TOPIC_LESSON_ANIMALS_WEATHER_ECOLOGY.html": "bd2547cd34be7846f1531791f15e41d6ba0b973208cc0dcb76c06b75b6439760",
+        "TOPIC_LESSON_ANIMALS_WEATHER_ECOLOGY.md": "d0b30f5887d43258ba731f63842516b7dfca99f5157159ae3e9e641f73b4c982",
+        "report.md": "e2acc2647a66482312da82e66ff54544121532012a9611333881efd8b9c99064"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-speech-debate-and-persuasion": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_COMMUNICATION_SOCIAL_1",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "bc7d3000037fe419ed95305c3d11e98c45e530787bc48164179819bad3e5dcae",
+      "files": {
+        "TOPIC_LESSON_COMMUNICATION_SOCIAL_1.json": "3bb0b8faaad37335947cb3fc7f702bd8bdd52342872224338b9eecd288690c3d",
+        "TOPIC_LESSON_COMMUNICATION_SOCIAL_1.html": "49d05778a0c1d3967cba9b8c7228e02421de09662496b57c83275a6ce46f0001",
+        "TOPIC_LESSON_COMMUNICATION_SOCIAL_1.md": "a8e505c28058b8e8e640ea51657a13fa80b221a3675c836db508ac257b6462b4",
+        "report.md": "72fe499fe2fa2c0842bc401c240714c2b198444487e82a18b17746e25aa0e6b1"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-inquiry-replies-and-interaction": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_COMMUNICATION_SOCIAL_2",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "f0a3f8e4cec80c06bfaf8c0de58d0ba67c4155151c48da72ddd9569689c72f75",
+      "files": {
+        "TOPIC_LESSON_COMMUNICATION_SOCIAL_2.json": "5fe0ab06d421bfea9d1f02fdba6446937adeb998df28552db0d2c73e085e134b",
+        "TOPIC_LESSON_COMMUNICATION_SOCIAL_2.html": "6ca336ace34b9822dd2360c275eeadd709332e626b794d9b28b59fcbd558b7f5",
+        "TOPIC_LESSON_COMMUNICATION_SOCIAL_2.md": "7d51399559c80f61a99696b357961a7ef817e0e7778ee6f726413ccdfbe7a9fd",
+        "report.md": "112a113a51edb5966228d4d1cee4334bd3ff56a69d11ca3aaaa107da48bcdaef"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-physical-movement-and-handling": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_DAILY_ACTIONS_PHYSICAL",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "a7395f724265a1cb4a2cfce346d13dd601348e430dbb1e71c234370ac72d7405",
+      "files": {
+        "TOPIC_LESSON_DAILY_ACTIONS_PHYSICAL.json": "60826da1eab30035577399e9b36fb437680f19e9444b7ac3a768da74bcaa6a58",
+        "TOPIC_LESSON_DAILY_ACTIONS_PHYSICAL.html": "5d0700df2e1b815659b1d5c3d63b3aa3134ba6f633d25518a95a4df8f3d9eaf8",
+        "TOPIC_LESSON_DAILY_ACTIONS_PHYSICAL.md": "d796af0d2b6bc9a27f962c7835e4ea9d660c957282850b1f8e2cd8cede37a7bb",
+        "report.md": "0a381d013b85bff74654878ced64703ffe6cc0bbabbe840a1eaa892a5fb07e78"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-change-growth-and-transformation": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_DAILY_ACTIONS_PROCESSES",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "e09d2c5ba953969cf200ec95c78ad07b159b8d81b15c598bd3751f98040cd132",
+      "files": {
+        "TOPIC_LESSON_DAILY_ACTIONS_PROCESSES.json": "9ef3d7ab0d191e905b650c31ee53a80c28aa1d7fdf00c9b8268c8b336074a8e5",
+        "TOPIC_LESSON_DAILY_ACTIONS_PROCESSES.html": "a689279285bf6032bd2a0011e55d303c42a9f7990eeaaa609c206b17116db1a5",
+        "TOPIC_LESSON_DAILY_ACTIONS_PROCESSES.md": "b796600e67266c6cbd3a4b1ab6be75bdffefc9f1c7b6c0787c208f6ba26cf586",
+        "report.md": "d57bce7f0bb288628a914b74f9c0d10e10fbfb34b239a9b77e641e4a64e711cc"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-daily-actions-part-1": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_1",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "6cf12c5189a44cd238064d2f08b08fcfe1ad0237a07b16cf109f79d898282521",
+      "files": {
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_1.json": "1e0fe167f1692e82194af407d3df2628742e6ce4844a1a7441ff2ece0859001f",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_1.html": "d89f55e344f5142d546800f3625318f4bf5e5a6854ec5b8cdf8be0d56522e9e8",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_1.md": "3b084b45d2670307383643ee1158d071ba96a412ca8f080877cedf0b1f9918b4",
+        "report.md": "8e9d2c2399b7758ae36e694ae441c6194b1fd9722021069eda951ebfa705ca6f"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-daily-actions-part-10": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_10",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "9117e6d27fb46ec0b94314dca72f2b63ee1796fdcd71f1ba70149582ca63f43f",
+      "files": {
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_10.json": "1a4eb01a1253d489d49aa5503417881521ecc4f7e3e48bf58c1110aaf3fff945",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_10.html": "3e24bb875d239743ac1fb33ef9a9a54fe6ef0695e0103fa7e78125e43d473f1a",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_10.md": "768e7e91ab5be124c25b01e7c39f74401e32aae68d6147d6b49cccb24c21eda7",
+        "report.md": "7d0f277e528964ea0fc1673260a705628b0a6f4ceb58624ff6740bdc297e8359"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-daily-actions-part-11": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_11",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "e0e657dd8f57e797c63ae86d238ea92eefbd16f61876e27e79e09a5792405df4",
+      "files": {
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_11.json": "f0216dae0a0229fe4e61cfdac7386f32469246651f851dc992bd93f0e1d56412",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_11.html": "dd8b7337230ac75060f1c9af91c9b11a563db2d753b2fe8842b96fd68db9be07",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_11.md": "40156c4386377ac8c976fb38b919e9e2fbbe070a1e56ba7ce36fecaf1e6aa03f",
+        "report.md": "b14c4bef830165593923bc16edbb6a8bb16d9ea3836764224f7b3fb02b694b60"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-daily-actions-part-12": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_12",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "77898ec9ba3c9d9b5d5aa65a50ebed6e39ed458627a458adfce33d4b8c546363",
+      "files": {
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_12.json": "9a64c5a67040ddadb26af26a2f3cc0275cb39207d514c528102a19fd8a0b7482",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_12.html": "932f57c74dda24c3a2f3b0c4a17f7ef681ba0564f99c4895807a95d5cb6dd5aa",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_12.md": "0ec746303ce91d1a4228daac0ed41c8b9793589355011d5a029393147a2f5e81",
+        "report.md": "7230f7ec6e0ec6323911d35dd24aa0c37f0c99042dce23c388c75668064c11d7"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-daily-actions-part-13": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_13",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "dfc7c84af3c9dc736ee3bc64e6f7b400abb7c2fb7e5a771d513042921476a013",
+      "files": {
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_13.json": "c1c192d617f4109ef9a2e7872e9cc03e322d6380341fbb5d2aa76be44a19d10c",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_13.html": "8256b253c314266d5073a3235d8f5db6962558ece70666ffe481bd6d09c91dcc",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_13.md": "cf2fdc9c60e0303a54ab71641d4e9a4e430db1a8ad2c18cf719a70dc69557813",
+        "report.md": "b0f11e2c120abffb0c6b3ebba833af3c3dbd2a44888389f3138e4cde941ba658"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-daily-actions-part-14": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_14",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "5d9435607abc652f23b367a2cfdd1bc127c97fc64b58e4af36ac18ab71184276",
+      "files": {
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_14.json": "8b81cbb775783aa6b2e1762a0b4a3b9cfe664a6db228a0fb4b74fc2f54a25f81",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_14.html": "7a455550a5ec77dc73fa263cea3bef437c60c0ea37a3f50a872b7300c5037bc9",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_14.md": "97bed827710c408efd2f3b396ad6f19a029896356df8eb571e0daa267f76cd94",
+        "report.md": "34424732815df8efd7591de166833073e90c22644409088675a3af0e7ef25a42"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-daily-actions-part-15": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_15",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "531ca230a4347da80a47138eb8e563a6842c389d455681de16173c3adee28f0c",
+      "files": {
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_15.json": "4224f4e1a66e7e78ad5d9820689bf1659f48d8b73ff05354ea2a63ca6a7b4c74",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_15.html": "6d0cff88589ea79148e99aa17bd3ff48092122dde265a5ebcd346cad6643898c",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_15.md": "768c57505be102df141359fb49efb7b309d448a0307daa010c4ab646cdf95ba5",
+        "report.md": "1ae78e2758920f332971e8df950c133de2457247abe872caeb8fb6d040320f6f"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-daily-actions-part-16": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_16",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "bc833d0d5c8dc0e50c66a61c6a1dec32b88d887b4e35f3b7df96fe7d239aa412",
+      "files": {
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_16.json": "1c041a221b735e9b0c6299197e985edc063cf12a10f3cc309812e5da59f07193",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_16.html": "3895c5f8da61938a6c7edd0bfa5b31cfa3807dbec786e0344276393325ffbc01",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_16.md": "266e18636ea689a9903faae27d1e667c149587297f0bdcc51a1004219a95bda4",
+        "report.md": "0c38bc6d01b1f4c1dd17fcf4a539f055c9fd90f175c19d1782fca338ab8c5e59"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-daily-actions-part-17": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_17",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "8d27018adfb8ef6bfb4e8595335e5f7f0124d745b3eb3dd090d451e273923c65",
+      "files": {
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_17.json": "4955047da1ea6eebd2e0151dcdcb49a5f2ca8911af4529369dc9befa7ac2fe48",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_17.html": "3c262813576dbf5026553c80fddcabf881860570f661aca01d6e0b8997f0ed39",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_17.md": "3bca68f02bf2ebe1d9c2fbfd99fe6531f8477e67a10155a514a67ba1b1e4b450",
+        "report.md": "4955e14a4dff4f4acb80378e1a67d740ccd06c13ec5cd12f51352922dc178fb1"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-daily-actions-part-18": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_18",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "285922482e396cf15ead8b1c4c0da046d0857c0498180a1624f1a2e7c58075ac",
+      "files": {
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_18.json": "78f7171effaf4162fea5b4b201d206fe88341895a542ad6002a51ce5795ea78c",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_18.html": "103a7cc3fe722f6ed5f89cec59b5471d532988d5382981d269798ce16d8bd9f2",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_18.md": "7c9a5d7473cf5fa8460e58c41402e4ff2312c9cd8847e848088003052ab96a93",
+        "report.md": "ab1e90b1ee71b6ecd158d224a66f7a0927715547f290f3ab40cecba1b3a3bfad"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-daily-actions-part-19": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_19",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "af8ba9162294feaa6b4336bf32db3c51881cb0b80addd5daba850a124f2c4571",
+      "files": {
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_19.json": "e3246e1d8f6880bb08e20a5244131114a34b69d00907eed67dbd49cf325af999",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_19.html": "3830130b7cce8072ae6b4efbf17974393ba1b9dc4f8954548702179a1804440f",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_19.md": "27d2551fbfd5e95057dfb694d4e9ba3acfcd55875c33aa84e16926e60ff6a55e",
+        "report.md": "4d5d62759b6411f25d679e1474e4914a56b424f2160538bc27c3f66bd47875c4"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-daily-actions-part-2": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_2",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "0c38144b661aabb47572c60cc53c7abbce64ee9577dde8ef535177ce8c4005f9",
+      "files": {
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_2.json": "acf071f7e6bf7fdfa45117ed08f6051d138c5eebf31d87d601443daef3654905",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_2.html": "9d403ab254f60ec3e56923289ae5e5d49b29117d6ae4b77593a1c1885d3d9e7e",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_2.md": "5bb35a4720523d47c1ba9adaf4d8f7b1cc70df790e02459750bf3be330e90ec1",
+        "report.md": "a747785d4afdbe03c676a8f812ad0a3a58cc4c6fa25828e087ec3f06ace22c3c"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-daily-actions-part-20": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_20",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "7e4c56bd95d8de78babeed6d2474cbb27e21f110e3d972c6d64e2e7a9a83e8bc",
+      "files": {
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_20.json": "8595a07f890eb09aa1739aed04cce6017fa6c35b9f784d37da8be58b3ca09d29",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_20.html": "799bf2b9cb6e2e1ced1c8d41beb8d147a6425418867109624121a59692dd58fa",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_20.md": "8bf4d28a2a0a926317655f2dda21d998d9b604cc765036f493ce057eb8b8f85e",
+        "report.md": "6733d06b61f3ef34f844105a271ab10f7505f86278b494ba7729fe511aefd831"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-daily-actions-part-3": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_3",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "e2eb5143d21da76c613ffba535f1364712c25d610f5a5f6a94e02b34eb95686d",
+      "files": {
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_3.json": "ad030070c47a6c7d0b21edbaa3fb4ab5e333f1bdb403c32e51aa55e675095ecc",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_3.html": "3016509948700a764013abbe373883426d353e251f0b84f42f8f4e8142e34411",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_3.md": "bba29a6f0c42cb844b6127f1212ec5e8319378ec2cd292a1c0e707d38a783914",
+        "report.md": "6bc64a8c247c4823f970baf1cf8d91032f6bbe74f5ae0f6232eead3a177eada7"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-daily-actions-part-4": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_4",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "5058a53116733d7bd8a60823bc4a561055fc174380896813f6a9c94d07a6b741",
+      "files": {
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_4.json": "a9f7512d650ae7e2085b7e382bbf8a876e823475c7d2b9563f43ab0ecce330e1",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_4.html": "9323a6b31a7b4538d977f75d7b2688d0fd6cbe8c228bacd771a9903a1e3c39f1",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_4.md": "3a201d92dd95c2b4cd12c078b5f3963825a311eb63e33e393edb2aa6f7cf8053",
+        "report.md": "91fdd56eb78a75a509d0ecb13fc2ca87917bd73a0db08d8d6e9510d7b2fa5774"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-daily-actions-part-5": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_5",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "73b62e6d2ab36d859ae1a60917080c845be1d903d27d846aa8ab3755785fe02a",
+      "files": {
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_5.json": "ad97e168e54240c9881b2b6db905b6f70822b7d1498ae1c294e998f15d3b9413",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_5.html": "00e9e8c5b2799c78a4146508507b04d2b2458d19c61f185d7909370dd49d382b",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_5.md": "80e5690ade6183a07026139713408c6c687c38b8a4ef4d6788f9f319f45e8e12",
+        "report.md": "d435711dfc46ac1593e14dff344203a67a1370e50938eb568bbc3868b8a5d80c"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-daily-actions-part-6": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_6",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "e8e0a7713b53518629c03254e534b8363b92cfc59b1f360ea12ace1dbe6ab0e3",
+      "files": {
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_6.json": "66b78296543b5e0298543717e2d758a795baba988c9811bcf787b100e5cd36c8",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_6.html": "19c604bd9a0624d6d6805536d2ce588a88c2a5f0193ec5a69751194dbc3df07c",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_6.md": "93ce79a73ab6fb5895cae5fb3a4cfbf29d190b078107a3c854d5a2a42e6df611",
+        "report.md": "ad7a2d1eb03e5f0913be2a0446fdb6acf953cab1726232361ce1dd69b512a618"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-daily-actions-part-7": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_7",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "8d572b6b83a729a3a3197b71a6ba1ad1b60cd7b384e4bae462bd43e25906991d",
+      "files": {
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_7.json": "1c5b66d6b39d76faf78d712459b610c79e7a7f5f634e0877c3fdc83a5bd41da2",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_7.html": "ce128c85cbab156aecc30993556f8719a372144332706b39025b8a35f4fb1692",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_7.md": "0f934f9f88562c64831ee646c29d69d024c8f88d1c6afffaf78a99348d63f5f6",
+        "report.md": "d06d04b20464c463337f2cadb3f817e91456d64836c61dbcee981e398c1cd262"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-daily-actions-part-8": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_8",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "e426b204d87e12bf7b38a77a3a03440cdb9eed1a9c4d1cfbd58aa570c660403a",
+      "files": {
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_8.json": "26af2190e8543dfefba201138e93a20274cb17ec9ec5df03eb6358acbc3bb7b8",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_8.html": "ef86b9381f2cd0dd54e929120ca3f45935419df3cdfba21c38b159f7c09a11f4",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_8.md": "9981abea10078f6b42995a0260ba387aaf230126bdf7a1f3c2392fddb0a964be",
+        "report.md": "49ffea4ff13778690ceef7e5eeae9afab67288629dbf4bc105068cb0b57318ae"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-daily-actions-part-9": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_9",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "bfd1e5c4bc7b36df76b0595ff8091d8c0c4dfa22395e0572e02633e4e2b1631f",
+      "files": {
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_9.json": "2e44dac4c0bd45f4240bdb36118484310121faf1375c886d6fadf6da0b247ca0",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_9.html": "3e1bbaae62cb57ab97857129026fe2db6e5cd0dc6a9d84355c321b6eec663402",
+        "TOPIC_LESSON_DAILY_ACTIONS_ROUTINES_9.md": "bbe38d571f4e873f3ef04835d362b7b7b3221a3316618466e335f01b516c77e2",
+        "report.md": "86e221c0e62804143ae6f5f735fc8f7a50be5ff65191d3b1dc7fcba46b86ac6d"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-family-ties-and-generations": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_FAMILY_RELATIONSHIPS",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "95352e4609eb6a4fd49c98016bfbc0739e7564ae45be7fc3168af6b5302cde28",
+      "files": {
+        "TOPIC_LESSON_FAMILY_RELATIONSHIPS.json": "0b14aab15df0173db1ca181f5038111678ffc90d616b081e2f859d76850f7e19",
+        "TOPIC_LESSON_FAMILY_RELATIONSHIPS.html": "9656a33de04564d371fd8e4dcffb9cb958225df40f3b43a3f5347799d3c9afc8",
+        "TOPIC_LESSON_FAMILY_RELATIONSHIPS.md": "6a23e0efe794db112f1cd3228f00cac75f856ae47f950ab9a6d8f666a7190f66",
+        "report.md": "f245d7587f8a1f1945f235312f24278369d2ae239d74914552c27e1a9290cc53"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-ingredients-dishes-and-flavors": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_FOOD_DRINK_1",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "852d86142ca2122fe8cd4e849d2fda7cc82a86238a00d93a699a907f9301e9d6",
+      "files": {
+        "TOPIC_LESSON_FOOD_DRINK_1.json": "62287c530e8516c282f0b6ebd708dd7a03985e5df24a2ccccecfda09ed5651ff",
+        "TOPIC_LESSON_FOOD_DRINK_1.html": "1212a92769ac2548e0ae982eb120efd09094f892e5025918cccf2a91d6314a14",
+        "TOPIC_LESSON_FOOD_DRINK_1.md": "5d17ecbcb62fe905c30a85f0a5f1af89f557d05388988d91c442ef959feaa4c2",
+        "report.md": "2ab9a2ed28b21bbc348220ed21f8ddd791fe90d9dbbd0c19d2c28fdf497b2ad9"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-dining-beverages-and-nutrition": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_FOOD_DRINK_2",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "fc5ad6bd1208a90596dc3d1a911631f2819793338823f97d27bf4b60f3d8fed4",
+      "files": {
+        "TOPIC_LESSON_FOOD_DRINK_2.json": "c57a501b597ecc28f212b16510238c3a5cac849c24c1730525c9a7223327c593",
+        "TOPIC_LESSON_FOOD_DRINK_2.html": "c23bcaea64c821012b063f17b1c4a31cf35830fdd57912f229a31592fff2593d",
+        "TOPIC_LESSON_FOOD_DRINK_2.md": "0322e99c840e6bb58718f0d8fbf78920a6ba8ec1c038606d8b01e73addb367c6",
+        "report.md": "b68f26fe080d0b3943c57693b02f93f74bef3b1e691627321fb9f8b60b017c67"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-conjunctions-and-clause-links": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_GRAMMAR_FUNCTIONS_1",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "b6dbce0aaf02a632cb9f4a1c4298814252f60420a584d96c6331f3697c60958b",
+      "files": {
+        "TOPIC_LESSON_GRAMMAR_FUNCTIONS_1.json": "c0e51c360504b1c8890cea42eecb710064a2d924e21f14a809be71c73ecf7f08",
+        "TOPIC_LESSON_GRAMMAR_FUNCTIONS_1.html": "49663c93347a698bc21511f86489841b78907e084a22da2c89fe83c7e42e7f34",
+        "TOPIC_LESSON_GRAMMAR_FUNCTIONS_1.md": "7e75ea5791d183b4a26a84c52b64dc6666e49d274ec1027d6c6b4cda124638be",
+        "report.md": "7588457faf3b1516e340845a0b13806279cfae906e27278d3fcfb777de3affde"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-adverbs-particles-and-structure": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_GRAMMAR_FUNCTIONS_2",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "16b97ed9c8b366b650cf2a64aa317ca6aaa62abf733543b55f5d0b811eff151c",
+      "files": {
+        "TOPIC_LESSON_GRAMMAR_FUNCTIONS_2.json": "897d13457cb5a59418180df4484df6340ca551fe9156cddc659acba2f31a081e",
+        "TOPIC_LESSON_GRAMMAR_FUNCTIONS_2.html": "5cda9b808072ba32374aec991d02dc6b3c05a8b20c2b2803e38ca7f8d717c61a",
+        "TOPIC_LESSON_GRAMMAR_FUNCTIONS_2.md": "fac5ca0134b5b9f4a2988b4a34b5cc06e59a04de33ed3fd1dfdc0960dbf6c5f9",
+        "report.md": "c79b946aff5c4efa9f51375ee094c0741f8f3d77787c5a90014e623feaa263f7"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-body-illness-and-treatment": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_HEALTH_WELLBEING_1",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "b06f22b2962fc447b3c0f042edc5cd645703e593784fb2eeff8f89f1481e4673",
+      "files": {
+        "TOPIC_LESSON_HEALTH_WELLBEING_1.json": "e779f86fb7f8248c9c41a2d309e57d665ceae4d76070b6aea387af4a0cb93413",
+        "TOPIC_LESSON_HEALTH_WELLBEING_1.html": "870348d85b6e0a1052412b934d89fd4857395b19015ed874ca8449902bb53b14",
+        "TOPIC_LESSON_HEALTH_WELLBEING_1.md": "f99da95dc5beda7e8464e80a97d6a63ce4bab0edd30e3fff5ae4848eec62e858",
+        "report.md": "d2b2500227588fc92e2651e26dd204b130174802c3cd5f7500dfc5bb71b93f44"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-health-nutrition-and-recovery": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_HEALTH_WELLBEING_2",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "67169fe0bf1e4817792a053f85357804b2b8f44749a9a002f6a9231011080dd9",
+      "files": {
+        "TOPIC_LESSON_HEALTH_WELLBEING_2.json": "b0d3bc2b32c1e2b402c4c15fb94352ac6922d04f9b7580aaccce85a08e98192f",
+        "TOPIC_LESSON_HEALTH_WELLBEING_2.html": "ef7cb85ac37c17f997652bae80dd0e3a333bf0ba55dce851125444749c7d2b19",
+        "TOPIC_LESSON_HEALTH_WELLBEING_2.md": "0e46a3ea5fba42714d01555b81f8f2050567462eb8e35627908617a59735cf79",
+        "report.md": "94e061d3256a19b082cab8c5376486f0579b443338419f04cdd854ce1e777818"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-everyday-tools-and-items": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_HOME_OBJECTS_EVERYDAY",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "86ab53f07fd64eabcf6a34d71d2fb94811c2cb82a7a7ef3be8b1f19156f56efb",
+      "files": {
+        "TOPIC_LESSON_HOME_OBJECTS_EVERYDAY.json": "7a4371081ef4f99be1e15f1e64c2be18f190fefd62c26d83c5d4b58d11df8f06",
+        "TOPIC_LESSON_HOME_OBJECTS_EVERYDAY.html": "fd9ee7ca8409dbc0d35499fd6ce7541fa675403cafefee025fff3d323aca7c27",
+        "TOPIC_LESSON_HOME_OBJECTS_EVERYDAY.md": "1a721fe85489f86a7c037aaa733ec96b9ce4cd8dfd5f1eec1572b29743cb1575",
+        "report.md": "3a2b690a2a46940cfe85c8b45e29cfb74c74a72d55160d11035d05f4c8c29a66"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-rooms-furniture-and-attire": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_HOME_OBJECTS_HOUSEHOLD_CLOTHING",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "84b5b999f3fb6beb3e2c425af2352424f90458df02cf5d2a961cb598b79ca18e",
+      "files": {
+        "TOPIC_LESSON_HOME_OBJECTS_HOUSEHOLD_CLOTHING.json": "f01a74e6b8579dc9b199a3c30c28f3d1aafc15ce3e0fcdc12ce86054e6bf3c5f",
+        "TOPIC_LESSON_HOME_OBJECTS_HOUSEHOLD_CLOTHING.html": "607cc8909a764d2640931c293d48a44c35b10ab4b21532dfd24375e17fba1e70",
+        "TOPIC_LESSON_HOME_OBJECTS_HOUSEHOLD_CLOTHING.md": "aa2b31362ac3a0d0ee291d8624ee17ff1857149fad82edaa702bc783ba599300",
+        "report.md": "e28193b236865821bf9fd38e071972730d44eed4b2ecf3a665e4b137254c7224"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-arts-music-and-stage": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_LEISURE_MEDIA_ARTS",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "e90575eb924af694c718ed6934e10ada71afa08c6fb3accd3a6ace75d8fcdcec",
+      "files": {
+        "TOPIC_LESSON_LEISURE_MEDIA_ARTS.json": "de86c6c19edbe9c043cffc3a21a9312a40984122e97c7ae414a9bc5fa2edf278",
+        "TOPIC_LESSON_LEISURE_MEDIA_ARTS.html": "cb51d16be01975188d5eb7de83cec3aac703094b9df24bb77dd00b14f699b829",
+        "TOPIC_LESSON_LEISURE_MEDIA_ARTS.md": "f1ea3b43c4b7c9a29b5780417841d3cdf04fa800a589e08bfc94a8bf326e52a1",
+        "report.md": "29e7eb2a7a473feecbf3d99c8087869e16a7459e2719297d4352f3b2ab3c206d"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-sports-press-and-leisure": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_LEISURE_MEDIA_SPORTS_MEDIA",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "a4dc53836635bde54906eccf979b39a14246ceecf32cd953371928f91275dc5a",
+      "files": {
+        "TOPIC_LESSON_LEISURE_MEDIA_SPORTS_MEDIA.json": "e3538f2ae00825cafae86f66fb51c1112b2548b8df7545804d72d796c777883b",
+        "TOPIC_LESSON_LEISURE_MEDIA_SPORTS_MEDIA.html": "cb5c2eb97f3bada72a0a23eafa62220f049f2e349da4fa5a3828704bb0bcd673",
+        "TOPIC_LESSON_LEISURE_MEDIA_SPORTS_MEDIA.md": "0edc21f96352e6cb1ef01563fc0f76ef0064ae929c22485daf49325ae61d9d07",
+        "report.md": "e7c5afd8dffcc673d0ef84cd1ffeba84ef34203846c06bf4e8c589bf4480db40"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-quantities-measures-and-proportions": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_NUMBERS_QUANTITIES_1",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "80bf44728070b517681bebb7eb60e9ca5a99248c2d17e841a4216437e425962f",
+      "files": {
+        "TOPIC_LESSON_NUMBERS_QUANTITIES_1.json": "34e2e096cd498c11b99486052a273e67dae4f3571bcccf546fbeb612b13d764d",
+        "TOPIC_LESSON_NUMBERS_QUANTITIES_1.html": "22d67ed06c2e885511af2af5d815734fbb214892397085e2e77ba66f8511fcb6",
+        "TOPIC_LESSON_NUMBERS_QUANTITIES_1.md": "8ea2c02589941d8783ac8d845cba1ab4a2fbe8bda71dbcebe18e6f98e7420151",
+        "report.md": "15b1c9752c731c81411808b7eec83200395861db4745bbbfc96668374aed3f3f"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-classifiers-and-ranges": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_NUMBERS_QUANTITIES_2",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "4c2c597a6d1cdc9a4e621b29b0f260c8328a12d398ed15df72c027ca4cdc9dc4",
+      "files": {
+        "TOPIC_LESSON_NUMBERS_QUANTITIES_2.json": "f0c17ad33f031ac7115e59ff5bf149dd413492ed67b89261668236704b9d4bb7",
+        "TOPIC_LESSON_NUMBERS_QUANTITIES_2.html": "b076b3caa6aaa330baee95817c2a6e3dd2ed7bd308144745ec8cdc5b69433eca",
+        "TOPIC_LESSON_NUMBERS_QUANTITIES_2.md": "2d61b4f99d065cb44ba7a1904440ddde3132ff1ea40930aeb43f673ee123648a",
+        "report.md": "b22a2aae00f213202aec80fc8c92b97c2d21ad80817026c727d7f555059ec238"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-people-roles-and-status": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_PEOPLE_IDENTITY_1",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "48c4f00f7db9b5090a7ed34e5913fd9c247d3e30bc836ddeae569b9b1a3c8ba2",
+      "files": {
+        "TOPIC_LESSON_PEOPLE_IDENTITY_1.json": "db881bea1997baf1f04c7d2c4221eb4c1e6f655571a72b985d71ed11aa447997",
+        "TOPIC_LESSON_PEOPLE_IDENTITY_1.html": "77e21837f3ff7a17b81edf1693759cfd9227ccd1e7da2da06277472a94fde6fe",
+        "TOPIC_LESSON_PEOPLE_IDENTITY_1.md": "561d8c5c1ae82a4279603cea176f47f3892ce8bfacb003615bc8ce55bab446ff",
+        "report.md": "7b6a19388abe62d0b4fb4e520bee77ba19f07dfa50d0b779c12e090a1cd89fa2"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-people-traits-and-groups": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_PEOPLE_IDENTITY_2",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "69319d740ec3c281689b49884458b9ab09ff7400e203abe34e91778e2755f3bd",
+      "files": {
+        "TOPIC_LESSON_PEOPLE_IDENTITY_2.json": "b696702f7f4db3ba6083c84a2ee7ff00e04c0c993c6d823178b900e3de978be5",
+        "TOPIC_LESSON_PEOPLE_IDENTITY_2.html": "d762b82df6854ea40c2f38856e6a64a03401b5fd97f21174a67e807e8f7a9362",
+        "TOPIC_LESSON_PEOPLE_IDENTITY_2.md": "9786e36072418a2a465eb969775232f4a7f62b6c0e5c362f71a15fa315277bf9",
+        "report.md": "2b5ac0171e7ffae5a5916a42b816cb921aec7c8600bf8c46fbb6ecbc1f641bc2"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-regions-cities-and-venues": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_PLACES_DIRECTIONS_GEOGRAPHY_1",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "946800d16455fe86e92a232ff65a21f38a3abbc3b4c7331905b1812ee7acf495",
+      "files": {
+        "TOPIC_LESSON_PLACES_DIRECTIONS_GEOGRAPHY_1.json": "ffb68f6bacc8911f599a0ddd28fe315213ec988b4c7e10278c54c1cbab6617f9",
+        "TOPIC_LESSON_PLACES_DIRECTIONS_GEOGRAPHY_1.html": "181842ecb2458dc5f1e570d3ea54fe26041c9f806d5c73956d7cbc739bac8933",
+        "TOPIC_LESSON_PLACES_DIRECTIONS_GEOGRAPHY_1.md": "4532964c35d3ae064ae596b8232be08baa6f7a0fb7aeed293bd8f43aec91f70b",
+        "report.md": "75dd2e4fb8bcf182e75c2a71d7f4c57388b94e6289f7d600284729ff3bc843e5"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-landscapes-borders-and-sites": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_PLACES_DIRECTIONS_GEOGRAPHY_2",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "24387e13241175835340ee5a6397aa9358fc3331b8556dcc76bba60a38c3b2ed",
+      "files": {
+        "TOPIC_LESSON_PLACES_DIRECTIONS_GEOGRAPHY_2.json": "6b20bee2207d77e0af3542a5e50216bd9138379d7676e2824c7e79f064cbdb34",
+        "TOPIC_LESSON_PLACES_DIRECTIONS_GEOGRAPHY_2.html": "c8c24965f7f648d457e7002895a35ab0c33f7432265ec381d58e93f518f58f1d",
+        "TOPIC_LESSON_PLACES_DIRECTIONS_GEOGRAPHY_2.md": "f9256b779406578d5cc5723feab4e9d263b39a26ba0ca4401e53f77b97aeab79",
+        "report.md": "3a36d5b04d4a67a6d59d08dcdd8a7807eecc4f5be39e37976fdafb8f2d562f2f"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-spatial-positions-and-angles": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_PLACES_DIRECTIONS_POSITION",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "d030968ac988c7909e9f55cc17333d494f53bdb8166973e12717ee5d9e686bd8",
+      "files": {
+        "TOPIC_LESSON_PLACES_DIRECTIONS_POSITION.json": "dfb5977955a13cfa8d7cd178293c6af4ed12d49e2d70ecacd957ee9343a17a0c",
+        "TOPIC_LESSON_PLACES_DIRECTIONS_POSITION.html": "ba6d54da96bb768f7234569b55786062555d7c103d7c01df971e402856be4d29",
+        "TOPIC_LESSON_PLACES_DIRECTIONS_POSITION.md": "0dd0d69aefe805f8319ca445a3a353bf5efd132f7e80cb7d8193c9cba7d1f715",
+        "report.md": "e8afe7a309fb72ed77f2af0e3d55efbc2051dc24fbbfbad69b629ee1f4ac5eb6"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-emotions-and-inner-feelings": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_QUALITIES_FEELINGS_EMOTIONS",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "4f56a32da24cf975be263a162ccecd4618065337cad797353c3b102ef9afefeb",
+      "files": {
+        "TOPIC_LESSON_QUALITIES_FEELINGS_EMOTIONS.json": "f89ce64cb57a675c3a8ad5cd96143d47dd3a9a30699ff9b79e971e4e02b1ba42",
+        "TOPIC_LESSON_QUALITIES_FEELINGS_EMOTIONS.html": "fd72b3f60a62b8f1901458babbac8db43e0d47c5e7a4400d2fd2121182ea44e2",
+        "TOPIC_LESSON_QUALITIES_FEELINGS_EMOTIONS.md": "6223e3940f80c41b2e7e0d81b163b8fd01603f6d04fa055aeac12b1435eadd7d",
+        "report.md": "285edc0ef4da58cab28ac8edb955d561d597026530c37959f55ceeab0c54e85d"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-qualities-and-evaluations-part-1": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_QUALITIES_FEELINGS_JUDGMENTS_1",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "0dbee5c84d9d5cd5e7f6f3a8c8531bfca2c2243fd8c7a7b228951f869d78180e",
+      "files": {
+        "TOPIC_LESSON_QUALITIES_FEELINGS_JUDGMENTS_1.json": "d035014186eda7113373517dfda76bc8dc3683e230133028e69f5dbdef1350ae",
+        "TOPIC_LESSON_QUALITIES_FEELINGS_JUDGMENTS_1.html": "25fd68b487e7e093231429714e307b8e2130eb5c598ccd2d82ad0e13dc63be86",
+        "TOPIC_LESSON_QUALITIES_FEELINGS_JUDGMENTS_1.md": "ac92dc05f4d43c08af67a586bab72d72393d15455007bae4666b160f61fb261e",
+        "report.md": "97baf30a75bb5c46374d17259fcef3c3617eaa4b2aefdde31910ac379f2b614b"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-qualities-and-evaluations-part-2": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_QUALITIES_FEELINGS_JUDGMENTS_2",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "7c48c79abcd2d4e2e50ae2c3eb38808fd37331be55cffcb874ada93e29c4425b",
+      "files": {
+        "TOPIC_LESSON_QUALITIES_FEELINGS_JUDGMENTS_2.json": "56bf536264531c54db2706243b0772cac7aa4b1629721b07f3d2a76198a32b28",
+        "TOPIC_LESSON_QUALITIES_FEELINGS_JUDGMENTS_2.html": "139c38fee3e81fa8959bf81cc0efa4c62f5bfeb61aa904afa9cc2d3a3f8b5713",
+        "TOPIC_LESSON_QUALITIES_FEELINGS_JUDGMENTS_2.md": "305be67fa0a1391b2d3de3268cffe568c5ad9824fbbe805e8cbc46593e6228d7",
+        "report.md": "32aa3a4e962f59f1ac58899e6c046c3170b3e1224fc519ab7df607f64291789a"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-qualities-and-evaluations-part-3": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_QUALITIES_FEELINGS_JUDGMENTS_3",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "33765bd33e0b52db6a73a89fc9bdc8f1f9f54afcfcc83b9d9ab4fbbbea3fe5f8",
+      "files": {
+        "TOPIC_LESSON_QUALITIES_FEELINGS_JUDGMENTS_3.json": "84447bb23aa36c629950c5b0bbea699e582dfacf01be64ad7f2d113731f434b3",
+        "TOPIC_LESSON_QUALITIES_FEELINGS_JUDGMENTS_3.html": "04e3fc8f3f1811820b953cbc43b87b8f510af0dd864afffb7468d1c1ac8f6016",
+        "TOPIC_LESSON_QUALITIES_FEELINGS_JUDGMENTS_3.md": "627f513851d7a4c31e88652682c7c24a3bf31803934146845e16fe57bf409456",
+        "report.md": "de499a4b17e0f3cc25a0a30fe35a662c2bc7dba6979db9c5e92f17578295959f"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-qualities-and-evaluations-part-4": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_QUALITIES_FEELINGS_JUDGMENTS_4",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "9bc50755d0d68577372cee8b503fd8be6f2a08d455050b4db0ca9edbbe5acc3f",
+      "files": {
+        "TOPIC_LESSON_QUALITIES_FEELINGS_JUDGMENTS_4.json": "0c5a793f91de89854b164c86e43c7d4b80c3d219929572945e18124ba4cf72dc",
+        "TOPIC_LESSON_QUALITIES_FEELINGS_JUDGMENTS_4.html": "5a6b19fcade13162ffc9bc0e249c351bfbc15d7a47df4f6b4cd9f5c0fe83070d",
+        "TOPIC_LESSON_QUALITIES_FEELINGS_JUDGMENTS_4.md": "3c9492444789d1ca32b207ed6eaaeb4539634972633e2410815f628de385b982",
+        "report.md": "ecc0364225a10357eb117820dcb0ab75d2e25bdd74f793d6e9bf17137854c79d"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-qualities-and-evaluations-part-5": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_QUALITIES_FEELINGS_JUDGMENTS_5",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "fc838f5f8b7cd643f9beebfb2c8fb09251b03148fad37e6ccd33460364eaa81a",
+      "files": {
+        "TOPIC_LESSON_QUALITIES_FEELINGS_JUDGMENTS_5.json": "b1148f95cbc9253a800c889b79d3cd64a5c30704ee5db161adcfa938c64ce499",
+        "TOPIC_LESSON_QUALITIES_FEELINGS_JUDGMENTS_5.html": "24c72e10d2b15bde50c75e091054148c318177e500f83c7ade50ac4dd9dbd390",
+        "TOPIC_LESSON_QUALITIES_FEELINGS_JUDGMENTS_5.md": "66c4290d6b28d73a9a51d237c61ed3a6e88c30eea41ea1347898de4caacb60e7",
+        "report.md": "109abda5570b85cf2a4eef384dab6fdaf6565bad7e5beef89e49096e91fb9ae3"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-qualities-and-evaluations-part-6": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_QUALITIES_FEELINGS_JUDGMENTS_6",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "9ea3ea5f20fb25ee737f961dbdea266dca916a6f2fd80147e6afd4d53e21cba7",
+      "files": {
+        "TOPIC_LESSON_QUALITIES_FEELINGS_JUDGMENTS_6.json": "3a1d89bcb691cc3cee8e5cbdb3efbf9ff225d7a2babba5e173a138936f67cc35",
+        "TOPIC_LESSON_QUALITIES_FEELINGS_JUDGMENTS_6.html": "f2db54c836a9e0a4023d24de028440ff558bfded599f75b7e6dcaeb9a58da5e9",
+        "TOPIC_LESSON_QUALITIES_FEELINGS_JUDGMENTS_6.md": "36304c9af249fe11ead4a02677a116b83f34523a22665e9bbe3028befb82de8f",
+        "report.md": "17f84c6ceec47c8a7efc402fd0a9c0d3617d40e16274780851b3c27c045d9db6"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-qualities-and-evaluations-part-7": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_QUALITIES_FEELINGS_JUDGMENTS_7",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "0f64da5b1256c485db80c188dabb03181d90d296006e18c045ce3fbe5d55a3f0",
+      "files": {
+        "TOPIC_LESSON_QUALITIES_FEELINGS_JUDGMENTS_7.json": "172cd044ecab0faaf3109de6a2094dcb44672aec14fcb24bdb7164db2affdd34",
+        "TOPIC_LESSON_QUALITIES_FEELINGS_JUDGMENTS_7.html": "09eb05a0eca86b7cb15dce235bc1c847dcb82c81ec78314a1849a9b8926d0b2e",
+        "TOPIC_LESSON_QUALITIES_FEELINGS_JUDGMENTS_7.md": "b3ecace5ee9017bc5db5f3f589d520cc08271d49cd4557c05bec1322d0a43096",
+        "report.md": "d57c01270f409ecf451f1943319a34ba03c602d1958ee8a310ae558750fe529c"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-qualities-and-evaluations-part-8": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_QUALITIES_FEELINGS_JUDGMENTS_8",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "78fdf8e49635200eb1e35994b1f66a5b9ff467621951f6aad50e1cb0ac802538",
+      "files": {
+        "TOPIC_LESSON_QUALITIES_FEELINGS_JUDGMENTS_8.json": "0c78fbe60e348c1e9208d005b767e4c8dd4587d15807dfab18a7a944949320df",
+        "TOPIC_LESSON_QUALITIES_FEELINGS_JUDGMENTS_8.html": "5eb77d352de680be010b4d94551a52b153fad946196be76306e117a491b22fcf",
+        "TOPIC_LESSON_QUALITIES_FEELINGS_JUDGMENTS_8.md": "1f74420dd1bbe79ae7651d03930fab72ea9f1bd9420710a0071a65b49758b1bb",
+        "report.md": "62648a275e0dc661e07f4b1ec1a12b64359c88e3349a7c989093fafc45f97eec"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-physical-traits-and-textures": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_QUALITIES_FEELINGS_PHYSICAL_1",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "d37d86e72bd30c7150789fd7ed37abe55ec6797ae851a9a819088ea159ae73db",
+      "files": {
+        "TOPIC_LESSON_QUALITIES_FEELINGS_PHYSICAL_1.json": "299d93b0ab0e5305ce4f57f12c51c6d8a11838d5bd51a12aae3bf3cf56f22da0",
+        "TOPIC_LESSON_QUALITIES_FEELINGS_PHYSICAL_1.html": "29e015ebefa2e90591d403fa29429c8dfddf76d2b518be32873ce8c9a929d878",
+        "TOPIC_LESSON_QUALITIES_FEELINGS_PHYSICAL_1.md": "ec2737f95b2029bab98c652d2b2e5e426b9ee772ca7c7a9f3b8260f8f050d1f8",
+        "report.md": "f7de066ec5b77f2a4d30b07150dd1984f25bb35dfd42a095ce6f97b964a3c509"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-size-brightness-and-states": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_QUALITIES_FEELINGS_PHYSICAL_2",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "e0c8a7e3be3cc38aaa7b62ebd4ea2e215546cba1f4ad58e9bca3b83dea7f4643",
+      "files": {
+        "TOPIC_LESSON_QUALITIES_FEELINGS_PHYSICAL_2.json": "4a7dc6a3e12fae09e105bd4b4210fe8beab4cf1cc284b77d422f9fe4f1365048",
+        "TOPIC_LESSON_QUALITIES_FEELINGS_PHYSICAL_2.html": "644287c7237cf51064be02927a6940826c62cd8b542da20cadd367df5e08053f",
+        "TOPIC_LESSON_QUALITIES_FEELINGS_PHYSICAL_2.md": "0252aeb4bd1eae2982decc8b23133abe5cfe67c457d8856f010fd132469bd3ce",
+        "report.md": "2c70f3e30f66182391f078875283944fbad1412be00921c6f348405fede01c36"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-reference-and-pronouns": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_REFERENCE_QUESTIONS",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "09a26267a1b5548f37a87ac9ec6f39bd6063a4097ea31422ec94ca6d246bf98d",
+      "files": {
+        "TOPIC_LESSON_REFERENCE_QUESTIONS.json": "6bce71ec5fe6a59651cde84a9d8b2e6d931e0418f15e9c1caaf858c7ebe6d257",
+        "TOPIC_LESSON_REFERENCE_QUESTIONS.html": "f5b62b46dc7e01ffdfd5db807bf905ee55d33f6dadb4fcac8a1f1d5546ff582e",
+        "TOPIC_LESSON_REFERENCE_QUESTIONS.md": "99a31a578bbd7f9a396c940ef3bd547215361eb86cfc8b50c15b61e003333127",
+        "report.md": "7ab4f451cd452c10e11c6ccb65051b3b2ffb9c61c62dd931d3355185521ced8f"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-education-study-and-academics": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_SCHOOL_LANGUAGE_1",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "fcc7ff6c36a346955c845c2fbcbf8680a2a367cca7cc4441cf0898e0aef7fc9a",
+      "files": {
+        "TOPIC_LESSON_SCHOOL_LANGUAGE_1.json": "0e84294094c3ddbe9813e2e9a66dc434dc3ec5fa3ccfb43b2b805fdb3ec38b03",
+        "TOPIC_LESSON_SCHOOL_LANGUAGE_1.html": "5f3430b28e9881c6039fb059f377467b28ef2e1e8c56508185e2a639fa457d5c",
+        "TOPIC_LESSON_SCHOOL_LANGUAGE_1.md": "050cf341038ccf2c003e62fb33522b65010c3dd6947ffa6ad1e74658acbeadc0",
+        "report.md": "533bbeccda8e6aebaa803934e862bac7ccfe05657d638c5d00fc056e524c79ef"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-language-writing-and-learning": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_SCHOOL_LANGUAGE_2",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "cf87c79b390cdcd31c46103024e3f27fb73e0db965f1f69a6dbca64454ac3a79",
+      "files": {
+        "TOPIC_LESSON_SCHOOL_LANGUAGE_2.json": "ed784a98b8b572c5c619896a4ad115fd2847743c04cf6f61f517f0f145266791",
+        "TOPIC_LESSON_SCHOOL_LANGUAGE_2.html": "a051c6cbe50b602bdf72058ed0908ff0e3d45a79689ec51a23e50af7555c4d1b",
+        "TOPIC_LESSON_SCHOOL_LANGUAGE_2.md": "594e158155046d8e6f2eb16f79128807747893381325cfb95c7994cfd4942a0f",
+        "report.md": "4237ff2eb68ca27b3710fc081a69df42eea7a65f6c97ed0a1e2b442bff138432"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-digital-tech-and-networks": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_SCIENCE_TECHNOLOGY_DIGITAL",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "ef3b2a737e200fd5a60e2289e4f7691fd96e18b17f4c1910f161b2a8db8c379e",
+      "files": {
+        "TOPIC_LESSON_SCIENCE_TECHNOLOGY_DIGITAL.json": "1282ae526e35c8bca821655cc7bf4b4142f4169e84f9471c7d494945f412ed57",
+        "TOPIC_LESSON_SCIENCE_TECHNOLOGY_DIGITAL.html": "8ee93814aaeda25c7a2682c9cad1dd48b6c721a505f8785ba7ceb33c28ce9ed9",
+        "TOPIC_LESSON_SCIENCE_TECHNOLOGY_DIGITAL.md": "10fd0e03e4db6f2126041b5326d73d15fa9b0a0378af68770cbf54e4ea8807ea",
+        "report.md": "5dcbe5b29a19fb81a50fb47e73cfc0a1474eb24bf2b8097890b1056a737f5ea1"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-engineering-devices-and-tools": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_SCIENCE_TECHNOLOGY_ENGINEERING",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "e7895241133ddc77ddbe62878b572d6b871ec70fb8a9bcc1e8d0269b965c4cf9",
+      "files": {
+        "TOPIC_LESSON_SCIENCE_TECHNOLOGY_ENGINEERING.json": "31ecba9494d80525bcef04712457a1bd2e3a6cae61900d4fd2c9d47bec6b2632",
+        "TOPIC_LESSON_SCIENCE_TECHNOLOGY_ENGINEERING.html": "ea48c19b55c6524449cadf98254de8da55371919b33c5cdf4f8c381214aef6ec",
+        "TOPIC_LESSON_SCIENCE_TECHNOLOGY_ENGINEERING.md": "b978f8ba3697de71c39ffd253f7684932df4fbcd22c7fe83a3d3557fe48820eb",
+        "report.md": "ba9fe2b0fc91caae54cc0efab377694057da7a6041f202f3a00e20836c4045ab"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-science-and-research": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_SCIENCE_TECHNOLOGY_RESEARCH",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "fea980c147b091de577248314ff6cd1f13014b8c5cd9698ee091b461d64d811f",
+      "files": {
+        "TOPIC_LESSON_SCIENCE_TECHNOLOGY_RESEARCH.json": "2bea508b31d93dcf93d41e6bd93dc02d87dc06a519601322a6d88e3a317e4a46",
+        "TOPIC_LESSON_SCIENCE_TECHNOLOGY_RESEARCH.html": "fd8a71b1d102e1c9543223ded7a249b9f83f124a057fc08d66166880588c93b4",
+        "TOPIC_LESSON_SCIENCE_TECHNOLOGY_RESEARCH.md": "0104207fb31d0c89ed106f4060851abcd37d157cf9fdbbc3dd8e57d269873c36",
+        "report.md": "d3a083e03a789a18b2ed53cbc47cd1e3f547204584c64768c793ba5d0db28cfc"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-trade-brands-and-markets": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_SHOPPING_MONEY_COMMERCE_1",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "291cd3b77af7f20c43d44b03264f11acddf4df0ae43e6e4479886a80b982a8c0",
+      "files": {
+        "TOPIC_LESSON_SHOPPING_MONEY_COMMERCE_1.json": "8261e87d06f163a405bb7c4aa1aa1af47edd8eec666769297ef4e77277eba88d",
+        "TOPIC_LESSON_SHOPPING_MONEY_COMMERCE_1.html": "b6eb26830f0c7e8a9faf9b948847bd28e3a4dd2e40c62e79c9016bb5a77c0a1d",
+        "TOPIC_LESSON_SHOPPING_MONEY_COMMERCE_1.md": "bf64a6ef92e52aa7fffa5e6562ec09f6a904ad971ed0830b84eb14b8d27bc926",
+        "report.md": "f9325082854ce1078ab30afabadd9165d63f886653bb395caa6cf677ac58d744"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-sales-services-and-retail": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_SHOPPING_MONEY_COMMERCE_2",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "a9ff72142038f18d55563db15d26319ab6a6594aedc7e20e8e792665af38d241",
+      "files": {
+        "TOPIC_LESSON_SHOPPING_MONEY_COMMERCE_2.json": "766ec74886cceba349eb1cddc285e594c97c0956de2111c95bd58ad16cf2ef94",
+        "TOPIC_LESSON_SHOPPING_MONEY_COMMERCE_2.html": "55e8d10b8448bd7916df9f5f94714772f4de0e8c5c3c65b44d3954359545baf3",
+        "TOPIC_LESSON_SHOPPING_MONEY_COMMERCE_2.md": "ee95a9121953b45034251c1c87ed3f753a1433eeb7dbb01acdc61558ac629976",
+        "report.md": "589384e121f71ab46e0f78f3466f6ed2f9da39dfc03a844aa1352fe350c8a8b6"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-finance-budgets-and-value": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_SHOPPING_MONEY_FINANCE",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "77f452a9434610c33f2a4d170f96cfb09fedfff84c733d9911732c765dbe8f7d",
+      "files": {
+        "TOPIC_LESSON_SHOPPING_MONEY_FINANCE.json": "922290108a6c3e2b9ab504e1f57a7f91cdc33f426dfbf98b512fc36b6c17e956",
+        "TOPIC_LESSON_SHOPPING_MONEY_FINANCE.html": "b3a1adf90bd3654ef34cc96c514e4a71f1a7f8890c1b321eb09f2f1c305a3010",
+        "TOPIC_LESSON_SHOPPING_MONEY_FINANCE.md": "4d991577b4b7cf77b0e6dcafaa20ad652b4d89d108cb7c11f8148eac51fc6897",
+        "report.md": "1ba11bd93f53d1ec238868576a250c6ae933c4ab60e8d9f412e853979107ec37"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-society-culture-and-public-life": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_SOCIETY_COMMUNITY",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "b973b6fefcb0d72f7f7794e620f6466b543b9785eeb19b1afb9fdb5afbb4cf4e",
+      "files": {
+        "TOPIC_LESSON_SOCIETY_COMMUNITY.json": "890eedff94191ddf8324b1acd416f891bde9c4aa5e29798c8455daea4c0daa22",
+        "TOPIC_LESSON_SOCIETY_COMMUNITY.html": "faddc22f5cbc936cb7e69b08785f4c94856388d3db241e5387730e9cdd868a8c",
+        "TOPIC_LESSON_SOCIETY_COMMUNITY.md": "ee827219556158042a15acbf71d400b9bb05d83f6caff9ee873c6d6cda2569cb",
+        "report.md": "bdd7885824b1190b1c4adbe5c6db5bed70344f457ba792f9bbfd33f0b40f70cb"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-government-law-and-rights": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_SOCIETY_GOVERNMENT_LAW",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "a9eaa73b2dbdd71a0823729ab98732a984155712a3fe7ded6d7805100331dfb1",
+      "files": {
+        "TOPIC_LESSON_SOCIETY_GOVERNMENT_LAW.json": "8927fd72f1557fb98f9fd1a5df2e4d29d69b6bdaf501b5a0078999170163e6b5",
+        "TOPIC_LESSON_SOCIETY_GOVERNMENT_LAW.html": "de44eecd640b064824a0af7c83f4e981ce41cddf6544df9861c6a719a1626290",
+        "TOPIC_LESSON_SOCIETY_GOVERNMENT_LAW.md": "5509eb55a2412f124446b175a3c9eca3d496d518384769c51704b611cc18b8b3",
+        "report.md": "7d08720b6f1c79b13d908a43cb83acb4b102a645750364572fac8a80bf1e4bf9"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-time-periods-and-eras": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_TIME_CALENDAR_1",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "19432f7b72c296e33161585c0b475946f2e8d04d324fa33c72bfface3345e20f",
+      "files": {
+        "TOPIC_LESSON_TIME_CALENDAR_1.json": "eeeafac2050a8455d7a937d51ff956a34f647f4d82672f2808f72c7452c9a0e7",
+        "TOPIC_LESSON_TIME_CALENDAR_1.html": "fc80940c7653bc1b2d9c928dd2aeaa6eb4bd4d2e794639fb167d011fdbcef7f9",
+        "TOPIC_LESSON_TIME_CALENDAR_1.md": "eb9d1a046639e3449aba131934321218b4e3620950696c83611ce5b0c8da6762",
+        "report.md": "58ac8f10b691b14aeaa56eb93ef1f392a295c7d2b2f559afa65bd7f8d9106d79"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-frequency-duration-and-timing": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_TIME_CALENDAR_2",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "9d85c543505bc634b01c7db4a7046d1dd6fa5d2fa48cffbf37aaf987847bc8b2",
+      "files": {
+        "TOPIC_LESSON_TIME_CALENDAR_2.json": "0005456c91913f0dee7c28a3e9a11c22f4f27ddf1e15412d6143579f3ebaa26c",
+        "TOPIC_LESSON_TIME_CALENDAR_2.html": "7feda6651cf9f896bcfc0e4f9b1e9b8a60ef28671d64134a8827f8f22b617429",
+        "TOPIC_LESSON_TIME_CALENDAR_2.md": "e5eeb453e1a53b416b1bb98a3252d57bbd597eefdbe72cc057baee7201213547",
+        "report.md": "837dc45aac92150a1a0739d488a6a02b5ff83e005d7029d98e82761b3473f221"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-travel-routes-and-transit": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_TRAVEL_TRANSPORT",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "8005b93ebb7441563746536c904509989fbb009696b7f460366ae48f592d5d19",
+      "files": {
+        "TOPIC_LESSON_TRAVEL_TRANSPORT.json": "0b41147fb77a952de8b320a08ec14f851d13dd26c78d87c3ce09a377e23b0f33",
+        "TOPIC_LESSON_TRAVEL_TRANSPORT.html": "e22f0cf54d1a708b440ee55925eb7042d0e1869a8da8db0481da5eea7ffd270c",
+        "TOPIC_LESSON_TRAVEL_TRANSPORT.md": "75b150f5fa7e411463624736608052d891f0fc4f299defee163a33a53a48090a",
+        "report.md": "65112b7269e004221c2436b40e4489c3790e9d988bdd7618f65177f672eaef4d"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-professions-and-workplace": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_WORK_JOBS_1",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "0b8b988a9004cecb67a8eec66a4024e932b32210abb81751915c72c42b3617ef",
+      "files": {
+        "TOPIC_LESSON_WORK_JOBS_1.json": "33bcb9731974059806a0027a40263e86e563c7a9203ab00d0fe52254ae1f7c49",
+        "TOPIC_LESSON_WORK_JOBS_1.html": "8627cbff8a9c65f0ea45ea1f111bf6d04e58ad2849d450414ba438be5a2270a2",
+        "TOPIC_LESSON_WORK_JOBS_1.md": "cd8499a64416463b1ad560e50b7485a87071cf0b0627231fc03c67d2eb9a7b82",
+        "report.md": "6560ae9adf8903408c9ac338f3474ff83d51c03ea364e224540e96e9001f0661"
+      },
+      "patterns": 2
+    },
+    "topic-hsk5-employment-management-and-tasks": {
+      "directory": "src/data/study_lessons/lessons/hsk3/level5/TOPIC_LESSON_WORK_JOBS_2",
+      "schema_version": "mandarin-topic-lesson/3.4.0",
+      "nestedSha256": "732f5848f3019fc851d38df3bafa1cbaea16a74605d6ca9f4835df02029a1b6f",
+      "files": {
+        "TOPIC_LESSON_WORK_JOBS_2.json": "2ff1ef6886c845f3cdeb0c0b71648e8dd94947b6274f63eadaf0ff663ad2e3be",
+        "TOPIC_LESSON_WORK_JOBS_2.html": "89c11edbeb41d39b64e9c33a7b57533a8dd73d54fed1ba0d24d4c468318c42f6",
+        "TOPIC_LESSON_WORK_JOBS_2.md": "e9fb5473ce94465b9ce7b82b7d1965d05ce533d0ba4cc73b6fe62cde679e3146",
+        "report.md": "a68e1208130faf4993fb095667f1f40ee2f53d942a94889905fa0c5e3dfb9f34"
+      },
+      "patterns": 2
+    }
+  }
+}

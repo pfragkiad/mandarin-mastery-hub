@@ -1,0 +1,1777 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-dining-beverages-and-nutrition",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Dining, Beverages & Nutrition",
+    "subtitle": "Vegetables, staple foods, calories, barbecue, and cooking",
+    "description": "Talk about vegetables, staple foods, barbecue, Western food, desserts, calories, moisture, boiling, and healthy eating.",
+    "slug": "hsk5-dining-beverages-and-nutrition"
+  },
+  "classification": {
+    "primary_topic_id": "food-drink",
+    "topic_ids": [
+      "food-drink"
+    ],
+    "tags": [
+      "food",
+      "nutrition",
+      "cooking"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Name foods and dishes: 美味, 面, 烧烤, 蔬菜, 桃, 甜品, 土豆, 西餐, 油条, 玉米, and 主食.",
+    "Discuss nutrition and cooking verbs: 热量, 食用, 水分, 喂, 咬, 饮食, and 煮."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "丰": "Characters:丰",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "举": "Characters:举",
+    "么": "Characters:么",
+    "也": "Characters:也",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "于": "Characters:于",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "份": "Characters:份",
+    "会": "Characters:会",
+    "传": "Characters:传",
+    "伤": "Characters:伤",
+    "但": "Characters:但",
+    "低": "Characters:低",
+    "体": "Characters:体",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "供": "Characters:供",
+    "保": "Characters:保",
+    "候": "Characters:候",
+    "做": "Characters:做",
+    "健": "Characters:健",
+    "偶": "Characters:偶",
+    "儿": "Characters:儿",
+    "充": "Characters:充",
+    "先": "Characters:先",
+    "入": "Characters:入",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "养": "Characters:养",
+    "再": "Characters:再",
+    "写": "Characters:写",
+    "农": "Characters:农",
+    "准": "Characters:准",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "刚": "Characters:刚",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "制": "Characters:制",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "办": "Characters:办",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "包": "Characters:包",
+    "午": "Characters:午",
+    "南": "Characters:南",
+    "厅": "Characters:厅",
+    "去": "Characters:去",
+    "又": "Characters:又",
+    "友": "Characters:友",
+    "发": "Characters:发",
+    "受": "Characters:受",
+    "口": "Characters:口",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "吃": "Characters:吃",
+    "合": "Characters:合",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "吸": "Characters:吸",
+    "告": "Characters:告",
+    "员": "Characters:员",
+    "呢": "Characters:呢",
+    "周": "Characters:周",
+    "味": "Characters:味",
+    "和": "Characters:和",
+    "咬": "Characters:咬",
+    "咱": "Characters:咱",
+    "品": "Characters:品",
+    "哈": "Characters:哈",
+    "响": "Characters:响",
+    "啊": "Characters:啊",
+    "喂": "Characters:喂",
+    "喜": "Characters:喜",
+    "喝": "Characters:喝",
+    "回": "Characters:回",
+    "园": "Characters:园",
+    "国": "Characters:国",
+    "土": "Characters:土",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "均": "Characters:均",
+    "坐": "Characters:坐",
+    "备": "Characters:备",
+    "夏": "Characters:夏",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "失": "Characters:失",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妈": "Characters:妈",
+    "始": "Characters:始",
+    "子": "Characters:子",
+    "存": "Characters:存",
+    "学": "Characters:学",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "宜": "Characters:宜",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "尔": "Characters:尔",
+    "尝": "Characters:尝",
+    "就": "Characters:就",
+    "居": "Characters:居",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "己": "Characters:己",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "并": "Characters:并",
+    "店": "Characters:店",
+    "康": "Characters:康",
+    "建": "Characters:建",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "引": "Characters:引",
+    "当": "Characters:当",
+    "影": "Characters:影",
+    "很": "Characters:很",
+    "律": "Characters:律",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "忙": "Characters:忙",
+    "怎": "Characters:怎",
+    "情": "Characters:情",
+    "惊": "Characters:惊",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "手": "Characters:手",
+    "扑": "Characters:扑",
+    "把": "Characters:把",
+    "括": "Characters:括",
+    "持": "Characters:持",
+    "挺": "Characters:挺",
+    "换": "Characters:换",
+    "控": "Characters:控",
+    "推": "Characters:推",
+    "提": "Characters:提",
+    "搭": "Characters:搭",
+    "摄": "Characters:摄",
+    "撑": "Characters:撑",
+    "放": "Characters:放",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "既": "Characters:既",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "末": "Characters:末",
+    "材": "Characters:材",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "松": "Characters:松",
+    "果": "Characters:果",
+    "标": "Characters:标",
+    "树": "Characters:树",
+    "样": "Characters:样",
+    "根": "Characters:根",
+    "桃": "Characters:桃",
+    "棵": "Characters:棵",
+    "植": "Characters:植",
+    "欢": "Characters:欢",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "民": "Characters:民",
+    "水": "Characters:水",
+    "汁": "Characters:汁",
+    "汗": "Characters:汗",
+    "汤": "Characters:汤",
+    "没": "Characters:没",
+    "油": "Characters:油",
+    "注": "Characters:注",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "浆": "Characters:浆",
+    "混": "Characters:混",
+    "火": "Characters:火",
+    "炒": "Characters:炒",
+    "点": "Characters:点",
+    "烤": "Characters:烤",
+    "烧": "Characters:烧",
+    "热": "Characters:热",
+    "然": "Characters:然",
+    "煮": "Characters:煮",
+    "爱": "Characters:爱",
+    "片": "Characters:片",
+    "物": "Characters:物",
+    "特": "Characters:特",
+    "狗": "Characters:狗",
+    "猫": "Characters:猫",
+    "玉": "Characters:玉",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "瓜": "Characters:瓜",
+    "甜": "Characters:甜",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "白": "Characters:白",
+    "的": "Characters:的",
+    "盛": "Characters:盛",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "秋": "Characters:秋",
+    "种": "Characters:种",
+    "科": "Characters:科",
+    "签": "Characters:签",
+    "米": "Characters:米",
+    "粉": "Characters:粉",
+    "精": "Characters:精",
+    "糖": "Characters:糖",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "统": "Characters:统",
+    "维": "Characters:维",
+    "美": "Characters:美",
+    "聚": "Characters:聚",
+    "肴": "Characters:肴",
+    "能": "Characters:能",
+    "腹": "Characters:腹",
+    "自": "Characters:自",
+    "至": "Characters:至",
+    "菜": "Characters:菜",
+    "营": "Characters:营",
+    "蒸": "Characters:蒸",
+    "蔬": "Characters:蔬",
+    "虽": "Characters:虽",
+    "行": "Characters:行",
+    "衡": "Characters:衡",
+    "补": "Characters:补",
+    "袋": "Characters:袋",
+    "被": "Characters:被",
+    "西": "Characters:西",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "规": "Characters:规",
+    "议": "Characters:议",
+    "记": "Characters:记",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "豆": "Characters:豆",
+    "赛": "Characters:赛",
+    "起": "Characters:起",
+    "越": "Characters:越",
+    "足": "Characters:足",
+    "身": "Characters:身",
+    "轻": "Characters:轻",
+    "较": "Characters:较",
+    "过": "Characters:过",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "迟": "Characters:迟",
+    "选": "Characters:选",
+    "通": "Characters:通",
+    "那": "Characters:那",
+    "邻": "Characters:邻",
+    "郊": "Characters:郊",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "量": "Characters:量",
+    "锅": "Characters:锅",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "院": "Characters:院",
+    "除": "Characters:除",
+    "雨": "Characters:雨",
+    "露": "Characters:露",
+    "面": "Characters:面",
+    "顿": "Characters:顿",
+    "颗": "Characters:颗",
+    "题": "Characters:题",
+    "食": "Characters:食",
+    "餐": "Characters:餐",
+    "饭": "Characters:饭",
+    "饮": "Characters:饮",
+    "饱": "Characters:饱",
+    "香": "Characters:香",
+    "高": "Characters:高",
+    "鲜": "Characters:鲜",
+    "黄": "Characters:黄",
+    "鼻": "Characters:鼻"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Second HSK 5 food lesson covering 18 nutrition, cooking, and dish terms.",
+      "focus": "Contrast 食用 (\"eat / consume / edible\", formal) with 饮食 (\"diet / eating and drinking\"), and 煮 (\"boil in water\") with 烤 / 烧烤 (\"roast/barbecue\")."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2759",
+          "hanzi": "美味",
+          "pinyin": "měiwèi",
+          "meaning_en": "delicious",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2759-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个汤真美味。",
+              "pinyin": "Zhège tāng zhēn měiwèi.",
+              "english": "This soup is delicious.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2759-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "当地餐厅以新鲜食材制作美味菜肴。",
+              "pinyin": "Dāngdì cāntīng yǐ xīnxiān shí cái zhìzuò měiwèi cài yáo.",
+              "english": "Local restaurants make delicious dishes from fresh ingredients.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2759
+            }
+          ]
+        },
+        {
+          "id": "w-2767",
+          "hanzi": "面",
+          "pinyin": "miàn",
+          "meaning_en": "flour; wheat flour",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2767-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我买了两袋面。",
+              "pinyin": "Wǒ mǎi le liǎng dài miàn.",
+              "english": "I bought two bags of flour.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2767-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "做面包前，他先把面和水混合起来。",
+              "pinyin": "Zuò miàn bāo qián, tā xiān bǎ miàn hé shuǐ hùn hé qǐlái.",
+              "english": "Before baking bread, he mixed flour with water.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2767
+            }
+          ]
+        },
+        {
+          "id": "w-2914",
+          "hanzi": "热量",
+          "pinyin": "rèliàng",
+          "meaning_en": "heat",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2914-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这种食物热量高吗？",
+              "pinyin": "Zhè zhǒng shíwù rèliàng gāo ma?",
+              "english": "Is this food high in calories?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2914-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "营养标签上写着食物的热量。",
+              "pinyin": "Yíngyǎng biāo qiān shàng xiě zhe shíwù de rèliàng.",
+              "english": "The nutrition label shows the food’s calorie content.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2914
+            }
+          ]
+        },
+        {
+          "id": "w-2968",
+          "hanzi": "烧烤",
+          "pinyin": "shāokǎo",
+          "meaning_en": "barbecue",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2968-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今晚一起吃烧烤吧。",
+              "pinyin": "Jīn wǎn yìqǐ chī shāokǎo ba.",
+              "english": "Let's have barbecue tonight.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2968-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "露天烧烤活动吸引了不少居民。",
+              "pinyin": "Lù tiān shāokǎo huódòng xīyǐn le bù shǎo jūmín.",
+              "english": "The outdoor barbecue event attracted many residents.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2968
+            }
+          ]
+        },
+        {
+          "id": "w-3025",
+          "hanzi": "食用",
+          "pinyin": "shíyòng",
+          "meaning_en": "to eat; to consume",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3025-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这种植物可以食用吗？",
+              "pinyin": "Zhè zhǒng zhíwù kěyǐ shíyòng ma?",
+              "english": "Is this plant edible?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3025-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "食用不新鲜的食品可能影响健康。",
+              "pinyin": "Shíyòng bù xīnxiān de shípǐn kěnéng yǐngxiǎng jiànkāng.",
+              "english": "Eating spoiled food may affect your health.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3025
+            }
+          ]
+        },
+        {
+          "id": "w-3060",
+          "hanzi": "蔬菜",
+          "pinyin": "shūcài",
+          "meaning_en": "vegetables",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3060-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "多吃点儿蔬菜吧。",
+              "pinyin": "Duō chī diǎn ér shūcài ba.",
+              "english": "Eat more vegetables.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3060-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "营养学家建议每天摄入足够的蔬菜。",
+              "pinyin": "Yíngyǎng xué jiā jiànyì měi tiān shè rù zúgòu de shūcài.",
+              "english": "Nutritionists recommend eating enough vegetables each day.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3060
+            }
+          ]
+        },
+        {
+          "id": "w-3071",
+          "hanzi": "水分",
+          "pinyin": "shuǐfèn",
+          "meaning_en": "moisture content",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3071-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这种水果水分很多。",
+              "pinyin": "Zhè zhǒng shuǐguǒ shuǐfèn hěn duō.",
+              "english": "This fruit contains lots of moisture.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3071-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "长时间保存会使蔬菜失去部分水分。",
+              "pinyin": "Cháng shíjiān bǎocún huì shǐ shūcài shīqù bùfen shuǐfèn.",
+              "english": "Long storage can cause vegetables to lose moisture.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3071
+            }
+          ]
+        },
+        {
+          "id": "w-3105",
+          "hanzi": "桃",
+          "pinyin": "táo",
+          "meaning_en": "peach",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3105-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喜欢吃桃吗？",
+              "pinyin": "Nǐ xǐhuan chī táo ma?",
+              "english": "Do you like eating peaches?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3105-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "院子里的一棵桃树结了很多桃。",
+              "pinyin": "Yuànzi lǐ de yī kē táo shù jié le hěn duō táo.",
+              "english": "The peach tree in the yard bore many peaches.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3105
+            }
+          ]
+        },
+        {
+          "id": "w-3126",
+          "hanzi": "甜品",
+          "pinyin": "tiánpǐn",
+          "meaning_en": "dessert; sweet snack",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3126-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你要点甜品吗？",
+              "pinyin": "Nǐ yào diǎn tiánpǐn ma?",
+              "english": "Would you like to order dessert?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3126-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家餐厅有多种甜品。",
+              "pinyin": "Zhè jiā cāntīng yǒu duō zhǒng tiánpǐn.",
+              "english": "This restaurant offers several desserts.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3126
+            }
+          ]
+        },
+        {
+          "id": "w-3154",
+          "hanzi": "土豆",
+          "pinyin": "tǔdòu",
+          "meaning_en": "potato",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3154-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你想吃土豆吗？",
+              "pinyin": "Nǐ xiǎng chī tǔdòu ma?",
+              "english": "Do you want to eat potatoes?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3154-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "土豆可以煮着吃，也可以炒着吃。",
+              "pinyin": "Tǔdòu kěyǐ zhǔ zhe chī, yě kěyǐ chǎo zhe chī.",
+              "english": "Potatoes can be boiled or stir-fried.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3154
+            }
+          ]
+        },
+        {
+          "id": "w-3198",
+          "hanzi": "喂",
+          "pinyin": "wèi",
+          "meaning_en": "to feed; to give food to",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3198-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喂猫了吗？",
+              "pinyin": "Nǐ wèi māo le ma?",
+              "english": "Have you fed the cat?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3198-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员每天定时给动物喂食。",
+              "pinyin": "Gōngzuò rényuán měi tiān dìng shí gěi dòngwù wèi shí.",
+              "english": "Staff feed the animals at scheduled times each day.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3198
+            }
+          ]
+        },
+        {
+          "id": "w-3221",
+          "hanzi": "西餐",
+          "pinyin": "xīcān",
+          "meaning_en": "Western-style food",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3221-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今天想吃西餐吗？",
+              "pinyin": "Jīntiān xiǎng chī xīcān ma?",
+              "english": "Want Western food today?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3221-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家餐厅主要提供西餐和饮品。",
+              "pinyin": "Zhè jiā cāntīng zhǔyào tígōng xīcān hé yǐn pǐn.",
+              "english": "This restaurant mainly serves Western-style food and drinks.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3221
+            }
+          ]
+        },
+        {
+          "id": "w-3337",
+          "hanzi": "咬",
+          "pinyin": "yǎo",
+          "meaning_en": "to bite",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3337-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "小心，狗会咬人。",
+              "pinyin": "Xiǎoxīn, gǒu huì yǎo rén.",
+              "english": "Careful, dogs can bite!",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3337-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "受惊的动物可能会咬伤人。",
+              "pinyin": "Shòu jīng de dòngwù kěnéng huì yǎo shāng rén.",
+              "english": "Startled animals may bite people.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3337
+            }
+          ]
+        },
+        {
+          "id": "w-3375",
+          "hanzi": "饮食",
+          "pinyin": "yǐnshí",
+          "meaning_en": "eating and drinking",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3375-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你最近饮食规律吗？",
+              "pinyin": "Nǐ zuìjìn yǐnshí guīlǜ ma?",
+              "english": "Have you been eating regularly lately?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3375-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "均衡饮食有助于维持身体健康。",
+              "pinyin": "Jūn héng yǐnshí yǒuzhùyú wéichí shēntǐ jiànkāng.",
+              "english": "A balanced diet helps maintain physical health.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3375
+            }
+          ]
+        },
+        {
+          "id": "w-3407",
+          "hanzi": "油条",
+          "pinyin": "yóutiáo",
+          "meaning_en": "fried dough stick",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3407-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "早餐来根油条吧。",
+              "pinyin": "Zǎocān lái gēn yóutiáo ba.",
+              "english": "Let's have a fried dough stick for breakfast.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3407-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "传统早餐通常包括豆浆和油条。",
+              "pinyin": "Chuántǒng zǎocān tōngcháng bāokuò dòujiāng hé yóutiáo.",
+              "english": "Traditional breakfasts often include soy milk and fried dough sticks.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3407
+            }
+          ]
+        },
+        {
+          "id": "w-3421",
+          "hanzi": "玉米",
+          "pinyin": "yùmǐ",
+          "meaning_en": "corn",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3421-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喜欢吃玉米吗？",
+              "pinyin": "Nǐ xǐhuan chī yùmǐ ma?",
+              "english": "Do you like corn?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3421-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "农民今年种植了大片玉米。",
+              "pinyin": "Nóngmín jīnnián zhòngzhí le dà piàn yùmǐ.",
+              "english": "Farmers planted large fields of corn this year.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3421
+            }
+          ]
+        },
+        {
+          "id": "w-3545",
+          "hanzi": "主食",
+          "pinyin": "zhǔshí",
+          "meaning_en": "staple food",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3545-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你每天的主食是什么？",
+              "pinyin": "Nǐ měi tiān de zhǔshí shì shénme?",
+              "english": "What's your staple food?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3545-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "在中国南方，米饭是常见的主食。",
+              "pinyin": "Zài Zhōngguó nánfāng, mǐfàn shì cháng jiàn de zhǔshí.",
+              "english": "In southern China, rice is a common staple food.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3545
+            }
+          ]
+        },
+        {
+          "id": "w-3548",
+          "hanzi": "煮",
+          "pinyin": "zhǔ",
+          "meaning_en": "to boil; to cook",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3548-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你会煮面条吗？",
+              "pinyin": "Nǐ huì zhǔ miàn tiáo ma?",
+              "english": "Can you cook noodles?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3548-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "将水煮开后，再放入准备好的蔬菜。",
+              "pinyin": "Jiāng shuǐ zhǔ kāi hòu, zài fàng rù zhǔnbèi hǎo de shūcài.",
+              "english": "Once the water boils, add the prepared vegetables.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3548
+            }
+          ]
+        },
+        {
+          "id": "w-1358",
+          "hanzi": "将要",
+          "pinyin": "jiāngyào",
+          "meaning_en": "be about to",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1358-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "电影将要开始，请大家坐好。",
+              "pinyin": "Diànyǐng jiāngyào kāishǐ, qǐng dàjiā zuò hǎo.",
+              "english": "The film is about to start. Please take your seats.",
+              "teaching_note": "Spoken announcement of 将要; editorial revision, not independently certified."
+            },
+            {
+              "id": "ex-1358-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "比赛将要在下午三点开始。",
+              "pinyin": "Bǐsài jiāngyào zài xiàwǔ sān diǎn kāishǐ.",
+              "english": "The competition is scheduled to start at three in the afternoon.",
+              "teaching_note": "Written use of 将要; editorial revision, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1358
+            }
+          ]
+        },
+        {
+          "id": "w-1756",
+          "hanzi": "推迟",
+          "pinyin": "tuīchí",
+          "meaning_en": "postpone; delay",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1756-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "能推迟吗？",
+              "pinyin": "Néng tuīchí ma?",
+              "english": "Can we postpone it?",
+              "teaching_note": "Short Anki-focused spoken use of 推迟; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1756-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "会议推迟到下周举行。",
+              "pinyin": "Huìyì tuīchí dào xià zhōu jǔxíng.",
+              "english": "The meeting was postponed until next week.",
+              "teaching_note": "Plain descriptive or narrative use of 推迟; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1756
+            }
+          ]
+        },
+        {
+          "id": "w-1859",
+          "hanzi": "要是",
+          "pinyin": "yàoshi",
+          "meaning_en": "if; supposing",
+          "primary_pos_id": "conjunction",
+          "pos_ids": [
+            "conjunction"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1859-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "要是下雨怎么办？",
+              "pinyin": "Yàoshi xià yǔ zěnme bàn?",
+              "english": "What if it rains?",
+              "teaching_note": "Short Anki-focused spoken use of 要是; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1859-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "要是明天有时间，我们就去公园。",
+              "pinyin": "Yàoshi míngtiān yǒushí jiān, wǒmen jiù qù gōngyuán.",
+              "english": "If we have time tomorrow, we'll go to the park.",
+              "teaching_note": "Plain descriptive or narrative use of 要是; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1859
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 美味 (měiwèi)",
+        "explanation": "美味 (měiwèi) means “delicious” (noun).",
+        "example_id": "ex-2759-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 面 (miàn)",
+        "explanation": "面 (miàn) means “flour; wheat flour” (noun).",
+        "example_id": "ex-2767-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2759-1",
+      "ex-2767-1",
+      "ex-2914-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What is the key to scientific eating according to paragraph 1?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Reasonably pairing staple foods and side dishes (合理搭配主食与配菜).",
+          "explanation": "Paragraph 1 states 关键在于合理搭配主食与配菜."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 饮食, 蔬菜, and 热量 or 煮.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "为了保持健康饮食，我晚上常自己煮蔬菜汤，很少吃热量高的烧烤和甜品。",
+          "explanation": "Use nutrition and cooking vocabulary."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"staple food\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "甜品",
+              "pinyin": "tiánpǐn",
+              "meaning_en": "dessert"
+            },
+            {
+              "id": "b",
+              "hanzi": "主食",
+              "pinyin": "zhǔshí",
+              "meaning_en": "staple food"
+            },
+            {
+              "id": "c",
+              "hanzi": "烧烤",
+              "pinyin": "shāokǎo",
+              "meaning_en": "barbecue"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "主食 means staple food."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb means \"to boil / cook in water\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "煮",
+              "pinyin": "zhǔ",
+              "meaning_en": "boil/cook"
+            },
+            {
+              "id": "b",
+              "hanzi": "咬",
+              "pinyin": "yǎo",
+              "meaning_en": "bite"
+            },
+            {
+              "id": "c",
+              "hanzi": "喂",
+              "pinyin": "wèi",
+              "meaning_en": "feed"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "煮 means to boil or cook in water."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which noun means \"calories / heat\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "水分",
+              "pinyin": "shuǐfèn",
+              "meaning_en": "moisture"
+            },
+            {
+              "id": "b",
+              "hanzi": "热量",
+              "pinyin": "rèliàng",
+              "meaning_en": "calories/heat"
+            },
+            {
+              "id": "c",
+              "hanzi": "饮食",
+              "pinyin": "yǐnshí",
+              "meaning_en": "diet"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "热量 means heat or calories."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Balancing Barbecue, Desserts, and Healthy Diet",
+        "context_en": "Two friends talk about breakfast, barbecue vs. boiled vegetables, calories, and staying hydrated.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "你今天早餐吃得挺丰盛啊，有豆浆、油条，还有煮玉米！",
+            "pinyin": "Nǐ jīntiān zǎocān chī de tǐng fēngshèng a, yǒu dòujiāng, yóutiáo, hái yǒu zhǔ yùmǐ!",
+            "english": "You’re eating quite a hearty breakfast today—soy milk, fried dough sticks, and boiled corn!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "哈哈，油条热量高，我只咬了一口尝尝，主要还是吃玉米和蔬菜当健康饮食。",
+            "pinyin": "Hāhā, yóutiáo rèliàng gāo, wǒ zhǐ yǎo le yì kǒu chángchang, zhǔyào háishi chī yùmǐ hé shūcài dāng jiànkāng yǐnshí.",
+            "english": "Haha, fried dough sticks are high in calories, so I just took one bite to taste—mainly I eat corn and vegetables for a healthy diet."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "真自律！那周末咱们聚餐吃烧烤还是吃西餐？听说那家店的烤土豆和饭后甜品都很美味。",
+            "pinyin": "Zhēn zìlǜ! Nà zhōumò zánmen jùcān chī shāokǎo háishi chī xīcān? Tīngshuō nà jiā diàn de kǎo tǔdòu hé fànhòu tiánpǐn dōu hěn měiwèi.",
+            "english": "So disciplined! Then for our weekend group meal, shall we have barbecue or Western food? I heard that place’s roasted potatoes and desserts are delicious."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "都行！不过主食别吃太撑，多吃点儿桃子补充水分，回家还得记得喂我家小猫呢。",
+            "pinyin": "Dōu xíng! Búguò zhǔshí bié chī tài chēng, duō chī diǎnr táozi bǔchōng shuǐfèn, huíjiā hái děi jìde wèi wǒ jiā xiǎomāo ne.",
+            "english": "Either works! Just don’t stuff yourself on staple foods—eat more peaches for moisture, and when I get home I also have to feed my cat."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Talking about nutrition with 热量 / 水分 / 饮食",
+          "explanation_en": "Use 热量高/低 (\"high/low in calories\"), 补充水分 (\"replenish moisture/fluids\"), and 注意均衡饮食 (\"pay attention to balanced diet\").",
+          "pattern_hanzi": "<Food> + 热量 + 较高 / 多吃 + 蔬菜 + 补充 + 水分",
+          "pattern_pinyin": "<Food> + rèliàng + jiào gāo / duō chī + shūcài + bǔchōng + shuǐfèn",
+          "pattern_pseudo_translation": "<Food> + calories + relatively high / eat more + vegetables + replenish + moisture",
+          "examples": [
+            {
+              "hanzi": "甜品虽然美味，但糖分和热量都比较高，不宜过量食用。",
+              "pinyin": "Tiánpǐn suīrán měiwèi, dàn tángfèn hé rèliàng dōu bǐjiào gāo, bùyí guòliàng shíyòng.",
+              "english": "Although desserts are delicious, both sugar and calories are high, so it’s best not to eat too much."
+            },
+            {
+              "hanzi": "夏天出汗多，除了喝水，吃桃和黄瓜也能补充水分。",
+              "pinyin": "Xiàtiān chūhàn duō, chúle hēshuǐ, chī táo hé huángguā yě néng bǔchōng shuǐfèn.",
+              "english": "In summer you sweat a lot; besides drinking water, eating peaches and cucumbers also replenishes fluids."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Cooking and eating actions: 煮 / 咬 / 喂 / 食用",
+          "explanation_en": "煮 = boil/cook in water (煮面, 煮玉米), 咬 = bite, 喂 = feed a child/pet, 食用 = consume/edible (formal).",
+          "pattern_hanzi": "用 + 水 + 煮 + <Food> / 轻轻 + 咬 + 一口",
+          "pattern_pinyin": "yòng + shuǐ + zhǔ + <Food> / qīngqīng + yǎo + yì kǒu",
+          "pattern_pseudo_translation": "with + water + boil + <Food> / gently + take + a bite",
+          "examples": [
+            {
+              "hanzi": "妈妈用面粉做了手工面条，煮好后香味扑鼻。",
+              "pinyin": "Māma yòng miànfěn zuò le shǒugōng miàntiáo, zhǔhǎo hòu xiāngwèi pūbí.",
+              "english": "Mom made handmade noodles from wheat flour; once boiled, the aroma filled the room."
+            },
+            {
+              "hanzi": "这颗桃子刚咬了一口，汁水就流了出来。",
+              "pinyin": "Zhè kē táozi gāng yǎo le yì kǒu, zhīshuǐ jiù liú le chūlái.",
+              "english": "Just taking one bite of this peach, the juice flowed right out."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 面, 主食, 西餐, 烧烤, and 喂.",
+        "model": {
+          "hanzi": "米饭、面条和土豆在很多地方都被当作主食。",
+          "pinyin": "Mǐfàn, miàntiáo hé tǔdòu zài hěn duō dìfang dōu bèi dàngzuò zhǔshí.",
+          "english": "Rice, noodles, and potatoes are treated as staple foods in many places."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say she likes trying both Chinese hotpot and Western food.",
+            "model_answer": {
+              "hanzi": "她既爱吃中式火锅，也喜欢偶尔尝尝西餐。",
+              "pinyin": "Tā jì ài chī Zhōngshì huǒguō, yě xǐhuan ǒu’ěr chángchang xīcān.",
+              "english": "She loves Chinese hotpot and also enjoys trying Western food occasionally."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say in autumn friends like going outdoors for barbecue.",
+            "model_answer": {
+              "hanzi": "秋天的时候，朋友们喜欢去郊外吃烧烤。",
+              "pinyin": "Qiūtiān de shíhou, péngyoumen xǐhuan qù jiāowài chī shāokǎo.",
+              "english": "In autumn, friends like going to the suburbs for barbecue."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say when I travel, my neighbor helps feed my dog.",
+            "model_answer": {
+              "hanzi": "我出差的时候，邻居会帮忙喂我家的小狗。",
+              "pinyin": "Wǒ chūchāi de shíhou, línjū huì bāngmáng wèi wǒ jiā de xiǎogǒu.",
+              "english": "When I’m away on a business trip, my neighbor helps feed my dog."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Simple Rules for Balanced Everyday Eating",
+        "paragraphs": [
+          {
+            "hanzi": "现代人越来越关心健康饮食。其实，科学吃饭并不意味着只能吃水煮蔬菜、完全告别美味。关键在于合理搭配主食与配菜：比如把部分精白面食换成玉米或蒸土豆，既能提供足够热量，又更有饱腹感。",
+            "pinyin": "Xiàndàirén yuèláiyuè guānxīn jiànkāng yǐnshí. Qíshí, kēxué chīfàn bìng bú yìwèizhe zhǐ néng chī shuǐzhǔ shūcài, wánquán gàobié měiwèi. Guānjiàn zàiyú hélǐ dāpèi zhǔshí yǔ pèicài: bǐrú bǎ bùfen jīngbái miànshí huànchéng yùmǐ huò zhēng tǔdòu, jì néng tígōng zúgòu rèliàng, yòu gèng yǒu bǎofùgǎn.",
+            "english": "Modern people care more and more about healthy eating. Actually, eating scientifically doesn’t mean only eating boiled vegetables and saying goodbye to deliciousness. The key is smartly pairing staple foods and sides: for instance, swapping some refined flour for corn or steamed potatoes provides enough energy and keeps you fuller."
+          },
+          {
+            "hanzi": "至于油条、烧烤或饭后甜品，偶尔和朋友一起食用完全没有问题，只要控制好分量就行。平时再多吃新鲜水果补充水分，身体自然轻松有活力。",
+            "pinyin": "Zhìyú yóutiáo, shāokǎo huò fànhòu tiánpǐn, ǒu’ěr hé péngyou yìqǐ shíyòng wánquán méiyǒu wèntí, zhǐyào kòngzhì hǎo fènliàng jiù xíng. Píngshí zài duō chī xīnxiān shuǐguǒ bǔchōng shuǐfèn, shēntǐ zìrán qīngsōng yǒu huólì.",
+            "english": "As for fried dough sticks, barbecue, or after-meal desserts, eating them occasionally with friends is completely fine as long as you control portions. Usually eating more fresh fruit to replenish fluids keeps your body light and energetic."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What swap does paragraph 1 suggest for part of refined flour foods?",
+            "answer_en": "Swapping it for corn or steamed potatoes (玉米或蒸土豆)."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "Is it okay to eat barbecue or desserts occasionally according to paragraph 2?",
+            "answer_en": "Yes, as long as you control the portion size (只要控制好分量就行)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe a healthy daily meal plan using 主食, 蔬菜, 热量, and 水分.",
+          "model_answer": {
+            "hanzi": "我平时的饮食里主食会选玉米或米饭，多吃水煮蔬菜，这样热量不会太高，还能补充水分。",
+            "pinyin": "Wǒ píngshí de yǐnshí lǐ zhǔshí huì xuǎn yùmǐ huò mǐfàn, duō chī shuǐzhǔ shūcài, zhèyàng rèliàng bú huì tài gāo, hái néng bǔchōng shuǐfèn.",
+            "english": "In my daily diet I choose corn or rice as staples and eat more boiled vegetables, so calories stay moderate and I get plenty of fluids."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Talk about your favorite treat using 烧烤, 甜品, 油条, or 西餐.",
+          "model_answer": {
+            "hanzi": "周末偶尔和朋友去吃一顿西餐，最后再点一份水果甜品，虽然热量高点儿，但心情特别好！",
+            "pinyin": "Zhōumò ǒu’ěr hé péngyou qù chī yí dùn xīcān, zuìhòu zài diǎn yí fèn shuǐguǒ tiánpǐn, suīrán rèliàng gāo diǎnr, dàn xīnqíng tèbié hǎo!",
+            "english": "On weekends I occasionally have a Western meal with friends and order a fruit dessert at the end—a bit higher in calories, yet it puts me in a great mood!"
+          }
+        }
+      ],
+      "common_pitfall": "面 in this lesson means \"flour / wheat flour\" (白面, 发面) as well as \"noodles\" (吃面); 面对面 / 方面 are different uses of 面.",
+      "pronunciation_focus": "土豆 (tǔdòu) moves from 3rd to 4th tone; 玉米 (yùmǐ) moves from 4th to 3rd tone.",
+      "review": {
+        "can_do": [
+          "Name everyday foods like 蔬菜, 土豆, 玉米, 桃, 油条, and 甜品.",
+          "Discuss diet and nutrition with 饮食, 主食, 热量, and 水分.",
+          "Use cooking and eating verbs 煮, 咬, 喂, and 食用."
+        ],
+        "entry_ids": [
+          2759,
+          2767,
+          2914,
+          2968,
+          3025,
+          3060,
+          3071,
+          3105,
+          3126,
+          3154,
+          3198,
+          3221,
+          3337,
+          3375,
+          3407,
+          3421,
+          3545,
+          3548
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-dining-beverages-and-nutrition--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-dining-beverages-and-nutrition--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-dining-beverages-and-nutrition--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-dining-beverages-and-nutrition--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Talking about nutrition with 热量 / 水分 / 饮食",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-dining-beverages-and-nutrition--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Cooking and eating actions: 煮 / 咬 / 喂 / 食用",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-dining-beverages-and-nutrition--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-dining-beverages-and-nutrition--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say she likes trying both Chinese hotpot and Western food.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-dining-beverages-and-nutrition--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say in autumn friends like going outdoors for barbecue.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-dining-beverages-and-nutrition--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say when I travel, my neighbor helps feed my dog.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-dining-beverages-and-nutrition--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-dining-beverages-and-nutrition--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What swap does paragraph 1 suggest for part of refined flour foods?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-dining-beverages-and-nutrition--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: Is it okay to eat barbecue or desserts occasionally according to paragraph 2?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-dining-beverages-and-nutrition--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-dining-beverages-and-nutrition--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe a healthy daily meal plan using 主食, 蔬菜, 热量, and 水分.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-dining-beverages-and-nutrition--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Talk about your favorite treat using 烧烤, 甜品, 油条, or 西餐.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-dining-beverages-and-nutrition--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-dining-beverages-and-nutrition--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-dining-beverages-and-nutrition--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-dining-beverages-and-nutrition--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-dining-beverages-and-nutrition--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-dining-beverages-and-nutrition--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"staple food\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-dining-beverages-and-nutrition--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to boil / cook in water\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-dining-beverages-and-nutrition--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"calories / heat\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-dining-beverages-and-nutrition--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-dining-beverages-and-nutrition--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

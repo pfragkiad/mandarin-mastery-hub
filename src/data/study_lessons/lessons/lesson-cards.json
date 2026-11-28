@@ -606,6 +606,426 @@
       "optional": 4,
       "estimated_minutes": 22
     },
+    "topic-hsk5-abstract-concepts-part-1": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-abstract-concepts-part-10": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-abstract-concepts-part-11": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-abstract-concepts-part-12": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-abstract-concepts-part-13": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-abstract-concepts-part-2": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-abstract-concepts-part-3": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-abstract-concepts-part-4": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-abstract-concepts-part-5": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-abstract-concepts-part-6": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-abstract-concepts-part-7": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-abstract-concepts-part-8": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-abstract-concepts-part-9": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-adverbs-particles-and-structure": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 25
+    },
+    "topic-hsk5-arts-music-and-stage": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 25
+    },
+    "topic-hsk5-body-illness-and-treatment": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-change-growth-and-transformation": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 20
+    },
+    "topic-hsk5-classifiers-and-ranges": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-conjunctions-and-clause-links": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 25
+    },
+    "topic-hsk5-daily-actions-part-1": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 25
+    },
+    "topic-hsk5-daily-actions-part-10": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-daily-actions-part-11": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-daily-actions-part-12": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-daily-actions-part-13": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-daily-actions-part-14": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-daily-actions-part-15": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-daily-actions-part-16": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-daily-actions-part-17": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-daily-actions-part-18": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-daily-actions-part-19": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-daily-actions-part-2": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-daily-actions-part-20": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-daily-actions-part-3": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-daily-actions-part-4": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-daily-actions-part-5": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-daily-actions-part-6": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-daily-actions-part-7": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-daily-actions-part-8": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-daily-actions-part-9": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-digital-tech-and-networks": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 20
+    },
+    "topic-hsk5-dining-beverages-and-nutrition": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk5-ecology-resources-and-nature": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk5-education-study-and-academics": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk5-emotions-and-inner-feelings": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 18
+    },
+    "topic-hsk5-employment-management-and-tasks": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-engineering-devices-and-tools": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-everyday-tools-and-items": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-family-ties-and-generations": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 25
+    },
+    "topic-hsk5-finance-budgets-and-value": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-frequency-duration-and-timing": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-government-law-and-rights": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk5-health-nutrition-and-recovery": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-ingredients-dishes-and-flavors": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk5-inquiry-replies-and-interaction": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 25
+    },
+    "topic-hsk5-landscapes-borders-and-sites": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk5-language-writing-and-learning": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk5-people-roles-and-status": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk5-people-traits-and-groups": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 20
+    },
+    "topic-hsk5-physical-movement-and-handling": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-physical-traits-and-textures": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk5-professions-and-workplace": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-qualities-and-evaluations-part-1": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-qualities-and-evaluations-part-2": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-qualities-and-evaluations-part-3": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-qualities-and-evaluations-part-4": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-qualities-and-evaluations-part-5": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-qualities-and-evaluations-part-6": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-qualities-and-evaluations-part-7": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-qualities-and-evaluations-part-8": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-quantities-measures-and-proportions": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-reference-and-pronouns": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 20
+    },
+    "topic-hsk5-regions-cities-and-venues": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk5-rooms-furniture-and-attire": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk5-sales-services-and-retail": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk5-science-and-research": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 18
+    },
+    "topic-hsk5-size-brightness-and-states": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk5-society-culture-and-public-life": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 25
+    },
+    "topic-hsk5-spatial-positions-and-angles": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 18
+    },
+    "topic-hsk5-speech-debate-and-persuasion": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 25
+    },
+    "topic-hsk5-sports-press-and-leisure": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 20
+    },
+    "topic-hsk5-time-periods-and-eras": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk5-trade-brands-and-markets": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk5-travel-routes-and-transit": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 25
+    },
+    "topic-hsk5-wildlife-weather-and-seasons": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 20
+    },
     "topic-introducing-people-by-name": {
       "required": 15,
       "optional": 3,

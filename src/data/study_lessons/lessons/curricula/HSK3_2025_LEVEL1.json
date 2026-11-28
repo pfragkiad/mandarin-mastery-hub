@@ -1,12 +1,12 @@
 {
   "schema_version": "mandarin-curriculum/3.0.0",
   "curriculum_id": "hsk3-2025",
-  "title": "HSK 3.0 (2025) — Level 1, Level 2, Level 3 and Level 4 Learning Path",
+  "title": "HSK 3.0 (2025) — Levels 1–5 Learning Path",
   "kind": "syllabus",
   "language": "zh-CN",
   "edition": "2025-11",
   "status": "draft",
-  "description": "Practise foundational Mandarin through complete thematic lessons covering all 300 Level 1, 200 Level 2, 500 Level 3 and 1,000 Level 4 vocabulary entries, with conversations, grammar, reading, speaking and progress checkpoints.",
+  "description": "Practise foundational Mandarin through complete thematic lessons covering all 300 Level 1, 200 Level 2, 500 Level 3, 1,000 Level 4 and 1,600 Level 5 vocabulary entries, with conversations, grammar, reading, speaking and progress checkpoints.",
   "course_topics": [
     {
       "id": "numbers-quantities",
@@ -4886,6 +4886,3196 @@
                 510,
                 740,
                 991
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "hsk3-level-5",
+      "sequence": 5,
+      "title": "HSK 3.0 Level 5 — Advanced Topics",
+      "description": "84 thematic lessons introducing all 1,600 HSK 3.0 Level 5 entries (official IDs 2001–3600) across all 22 taxonomy topics.",
+      "units": [
+        {
+          "unit_id": "hsk5-unit-people-identity",
+          "sequence": 1,
+          "title": "People & Identity",
+          "placements": [
+            {
+              "placement_id": "hsk5-topic-hsk5-people-roles-and-status",
+              "lesson_id": "topic-hsk5-people-roles-and-status",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "people-identity"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2043,
+                2144,
+                2150,
+                2221,
+                2222,
+                2230,
+                2371,
+                2399,
+                2516,
+                2557,
+                2684,
+                2743,
+                2778,
+                2789
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1030,
+                1174,
+                1546
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-people-traits-and-groups",
+              "lesson_id": "topic-hsk5-people-traits-and-groups",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "people-identity"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2806,
+                2917,
+                2920,
+                2921,
+                2922,
+                2923,
+                2925,
+                2927,
+                2981,
+                3543,
+                3547,
+                3556,
+                3585
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1033,
+                1278,
+                1611
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk5-unit-reference-questions",
+          "sequence": 2,
+          "title": "Pronouns, Questions & Pointing",
+          "placements": [
+            {
+              "placement_id": "hsk5-topic-hsk5-reference-and-pronouns",
+              "lesson_id": "topic-hsk5-reference-and-pronouns",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "reference-questions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2048,
+                2402,
+                2785,
+                2853,
+                2854,
+                2933,
+                2934,
+                2937,
+                3100
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1099,
+                1244,
+                1613
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk5-unit-family-relationships",
+          "sequence": 3,
+          "title": "Family & Relationships",
+          "placements": [
+            {
+              "placement_id": "hsk5-topic-hsk5-family-ties-and-generations",
+              "lesson_id": "topic-hsk5-family-ties-and-generations",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "family-relationships"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2021,
+                2313,
+                2365,
+                2513,
+                2686,
+                2687,
+                2688,
+                2689,
+                2698,
+                2716,
+                2878,
+                2880,
+                2882,
+                2883,
+                2913,
+                3003,
+                3103,
+                3168,
+                3170,
+                3279,
+                3280,
+                3281,
+                3572
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1213,
+                1308,
+                1369
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk5-unit-work-jobs",
+          "sequence": 4,
+          "title": "Work & Jobs",
+          "placements": [
+            {
+              "placement_id": "hsk5-topic-hsk5-professions-and-workplace",
+              "lesson_id": "topic-hsk5-professions-and-workplace",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "work-jobs"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2024,
+                2105,
+                2107,
+                2191,
+                2195,
+                2238,
+                2346,
+                2407,
+                2408,
+                2410,
+                2411,
+                2477,
+                2479,
+                2520,
+                2548,
+                2570,
+                2574,
+                2622,
+                2631,
+                2668,
+                2670
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1252,
+                1409,
+                1510
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-employment-management-and-tasks",
+              "lesson_id": "topic-hsk5-employment-management-and-tasks",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "work-jobs"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2685,
+                2699,
+                2727,
+                2765,
+                2816,
+                2836,
+                2856,
+                2973,
+                2992,
+                3006,
+                3157,
+                3165,
+                3258,
+                3342,
+                3429,
+                3504,
+                3505,
+                3514,
+                3544,
+                3593
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1279,
+                1338,
+                1749
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk5-unit-shopping-money",
+          "sequence": 5,
+          "title": "Shopping & Money",
+          "placements": [
+            {
+              "placement_id": "hsk5-topic-hsk5-trade-brands-and-markets",
+              "lesson_id": "topic-hsk5-trade-brands-and-markets",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "shopping-money"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2015,
+                2059,
+                2106,
+                2162,
+                2172,
+                2206,
+                2239,
+                2257,
+                2281,
+                2369,
+                2370,
+                2467,
+                2468,
+                2519,
+                2582,
+                2589,
+                2655,
+                2658,
+                2731
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1076,
+                1299,
+                1630
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-sales-services-and-retail",
+              "lesson_id": "topic-hsk5-sales-services-and-retail",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "shopping-money"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2749,
+                2775,
+                2811,
+                2821,
+                2833,
+                2834,
+                2958,
+                2960,
+                2961,
+                3267,
+                3268,
+                3305,
+                3345,
+                3381,
+                3396,
+                3424,
+                3479,
+                3553
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1072,
+                1132,
+                1945
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-finance-budgets-and-value",
+              "lesson_id": "topic-hsk5-finance-budgets-and-value",
+              "sequence": 3,
+              "role": "core",
+              "course_topic_ids": [
+                "shopping-money"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2028,
+                2136,
+                2209,
+                2494,
+                2512,
+                2708,
+                3054,
+                3072,
+                3215,
+                3262,
+                3263,
+                3285,
+                3320,
+                3322,
+                3438,
+                3475,
+                3476,
+                3570,
+                3587
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1258,
+                1684,
+                1870
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk5-unit-science-technology",
+          "sequence": 6,
+          "title": "Science & Technology",
+          "placements": [
+            {
+              "placement_id": "hsk5-topic-hsk5-digital-tech-and-networks",
+              "lesson_id": "topic-hsk5-digital-tech-and-networks",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "science-technology"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2152,
+                2262,
+                2283,
+                2315,
+                2540,
+                2579,
+                2939,
+                2963,
+                3064,
+                3068,
+                3178,
+                3228,
+                3230,
+                3387,
+                3445
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1162,
+                1627,
+                1766
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-engineering-devices-and-tools",
+              "lesson_id": "topic-hsk5-engineering-devices-and-tools",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "science-technology"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2096,
+                2159,
+                2278,
+                2279,
+                2280,
+                2285,
+                2390,
+                2409,
+                2416,
+                2521,
+                2522,
+                2539,
+                2555,
+                2578,
+                2847,
+                2972,
+                3021,
+                3038,
+                3232,
+                3329,
+                3385,
+                3552
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1161,
+                1344,
+                1668
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-science-and-research",
+              "lesson_id": "topic-hsk5-science-and-research",
+              "sequence": 3,
+              "role": "core",
+              "course_topic_ids": [
+                "science-technology"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2498,
+                2662,
+                2995,
+                3022,
+                3023,
+                3216,
+                3328
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1238,
+                1276,
+                1950
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk5-unit-society-government-law",
+          "sequence": 7,
+          "title": "Society, Government & Law",
+          "placements": [
+            {
+              "placement_id": "hsk5-topic-hsk5-government-law-and-rights",
+              "lesson_id": "topic-hsk5-government-law-and-rights",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "society-government-law"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2033,
+                2326,
+                2451,
+                2475,
+                2898,
+                2899,
+                3184,
+                3185,
+                3366,
+                3494,
+                3496,
+                3497,
+                3521
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1192,
+                1273,
+                1893
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-society-culture-and-public-life",
+              "lesson_id": "topic-hsk5-society-culture-and-public-life",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "society-government-law"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2086,
+                2187,
+                2231,
+                2261,
+                2360,
+                2413,
+                2414,
+                2443,
+                2445,
+                2460,
+                2632,
+                2813,
+                2910,
+                2919,
+                2924,
+                2977,
+                3028,
+                3031,
+                3238,
+                3510,
+                3513,
+                3520
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1356,
+                1529,
+                1791
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk5-unit-communication-social",
+          "sequence": 8,
+          "title": "Communication & Social Language",
+          "placements": [
+            {
+              "placement_id": "hsk5-topic-hsk5-speech-debate-and-persuasion",
+              "lesson_id": "topic-hsk5-speech-debate-and-persuasion",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "communication-social"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2001,
+                2002,
+                2003,
+                2007,
+                2031,
+                2032,
+                2034,
+                2061,
+                2062,
+                2070,
+                2132,
+                2133,
+                2134,
+                2135,
+                2147,
+                2412,
+                2417,
+                2420,
+                2447,
+                2459,
+                2492,
+                2500
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1036,
+                1089,
+                1731
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-inquiry-replies-and-interaction",
+              "lesson_id": "topic-hsk5-inquiry-replies-and-interaction",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "communication-social"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2807,
+                2843,
+                2859,
+                2860,
+                2861,
+                2862,
+                2893,
+                2904,
+                2996,
+                3075,
+                3076,
+                3104,
+                3114,
+                3115,
+                3117,
+                3248,
+                3317,
+                3321,
+                3378,
+                3379,
+                3384,
+                3447
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1394,
+                1524,
+                1989
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk5-unit-school-language",
+          "sequence": 9,
+          "title": "Education & Language",
+          "placements": [
+            {
+              "placement_id": "hsk5-topic-hsk5-education-study-and-academics",
+              "lesson_id": "topic-hsk5-education-study-and-academics",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "school-language"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2030,
+                2060,
+                2115,
+                2194,
+                2290,
+                2298,
+                2323,
+                2501,
+                2526,
+                2542,
+                2583,
+                2584,
+                2594,
+                2741,
+                2746,
+                2752,
+                2791
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1029,
+                1413,
+                1986
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-language-writing-and-learning",
+              "lesson_id": "topic-hsk5-language-writing-and-learning",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "school-language"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2831,
+                2990,
+                3019,
+                3037,
+                3118,
+                3200,
+                3275,
+                3309,
+                3310,
+                3311,
+                3312,
+                3313,
+                3314,
+                3418,
+                3419,
+                3420,
+                3579
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1023,
+                1422,
+                1694
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk5-unit-time-calendar",
+          "sequence": 10,
+          "title": "Time & Calendar",
+          "placements": [
+            {
+              "placement_id": "hsk5-topic-hsk5-time-periods-and-eras",
+              "lesson_id": "topic-hsk5-time-periods-and-eras",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "time-calendar"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2013,
+                2014,
+                2098,
+                2110,
+                2111,
+                2178,
+                2196,
+                2197,
+                2198,
+                2202,
+                2247,
+                2302,
+                2379,
+                2547,
+                2550,
+                2606,
+                2607,
+                2617,
+                2618,
+                2619,
+                2620,
+                2627
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1020,
+                1451,
+                1898
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-frequency-duration-and-timing",
+              "lesson_id": "topic-hsk5-frequency-duration-and-timing",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "time-calendar"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2722,
+                2797,
+                2798,
+                2800,
+                3011,
+                3012,
+                3013,
+                3014,
+                3015,
+                3027,
+                3089,
+                3090,
+                3194,
+                3231,
+                3343,
+                3428,
+                3450,
+                3451,
+                3452,
+                3524,
+                3535,
+                3595
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1359,
+                1796,
+                1811
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk5-unit-numbers-quantities",
+          "sequence": 11,
+          "title": "Numbers & Quantities",
+          "placements": [
+            {
+              "placement_id": "hsk5-topic-hsk5-quantities-measures-and-proportions",
+              "lesson_id": "topic-hsk5-quantities-measures-and-proportions",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "numbers-quantities"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2045,
+                2046,
+                2094,
+                2095,
+                2109,
+                2211,
+                2300,
+                2310,
+                2311,
+                2373,
+                2388,
+                2444,
+                2464,
+                2486,
+                2515,
+                2591,
+                2605,
+                2663,
+                2678,
+                2697
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1074,
+                1511,
+                1564
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-classifiers-and-ranges",
+              "lesson_id": "topic-hsk5-classifiers-and-ranges",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "numbers-quantities"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2719,
+                2768,
+                2825,
+                2828,
+                2841,
+                2851,
+                2871,
+                2888,
+                2909,
+                3053,
+                3065,
+                3066,
+                3144,
+                3365,
+                3487,
+                3499,
+                3534,
+                3582,
+                3583
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1073,
+                1480,
+                1708
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk5-unit-food-drink",
+          "sequence": 12,
+          "title": "Food, Drinks & Meals",
+          "placements": [
+            {
+              "placement_id": "hsk5-topic-hsk5-ingredients-dishes-and-flavors",
+              "lesson_id": "topic-hsk5-ingredients-dishes-and-flavors",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "food-drink"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2029,
+                2091,
+                2153,
+                2223,
+                2293,
+                2294,
+                2327,
+                2448,
+                2452,
+                2453,
+                2462,
+                2481,
+                2505,
+                2514,
+                2628,
+                2635,
+                2675,
+                2700,
+                2718
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1071,
+                1450,
+                1794
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-dining-beverages-and-nutrition",
+              "lesson_id": "topic-hsk5-dining-beverages-and-nutrition",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "food-drink"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2759,
+                2767,
+                2914,
+                2968,
+                3025,
+                3060,
+                3071,
+                3105,
+                3126,
+                3154,
+                3198,
+                3221,
+                3337,
+                3375,
+                3407,
+                3421,
+                3545,
+                3548
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1358,
+                1756,
+                1859
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk5-unit-home-objects",
+          "sequence": 13,
+          "title": "Home, Clothing & Objects",
+          "placements": [
+            {
+              "placement_id": "hsk5-topic-hsk5-rooms-furniture-and-attire",
+              "lesson_id": "topic-hsk5-rooms-furniture-and-attire",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "home-objects"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2039,
+                2188,
+                2189,
+                2342,
+                2446,
+                2556,
+                2726,
+                2802,
+                3049,
+                3056,
+                3166,
+                3187,
+                3203,
+                3222,
+                3333,
+                3549
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1077,
+                1341,
+                1468
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-everyday-tools-and-items",
+              "lesson_id": "topic-hsk5-everyday-tools-and-items",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "home-objects"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2018,
+                2071,
+                2099,
+                2156,
+                2259,
+                2367,
+                2415,
+                2428,
+                2431,
+                2449,
+                2563,
+                2674,
+                2786,
+                2822,
+                2873,
+                3057,
+                3101,
+                3102,
+                3176,
+                3217,
+                3261
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1361,
+                1848,
+                1966
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk5-unit-places-directions",
+          "sequence": 14,
+          "title": "Places, Position & Direction",
+          "placements": [
+            {
+              "placement_id": "hsk5-topic-hsk5-regions-cities-and-venues",
+              "lesson_id": "topic-hsk5-regions-cities-and-venues",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "places-directions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2036,
+                2041,
+                2116,
+                2121,
+                2149,
+                2181,
+                2182,
+                2269,
+                2270,
+                2271,
+                2272,
+                2338,
+                2347,
+                2440,
+                2441,
+                2643,
+                2671
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1169,
+                1348,
+                1792
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-landscapes-borders-and-sites",
+              "lesson_id": "topic-hsk5-landscapes-borders-and-sites",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "places-directions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2738,
+                2795,
+                2808,
+                2895,
+                2998,
+                2999,
+                3000,
+                3081,
+                3085,
+                3116,
+                3164,
+                3237,
+                3246,
+                3247,
+                3327,
+                3502
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1075,
+                1179,
+                1277
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-spatial-positions-and-angles",
+              "lesson_id": "topic-hsk5-spatial-positions-and-angles",
+              "sequence": 3,
+              "role": "core",
+              "course_topic_ids": [
+                "places-directions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2273,
+                2461,
+                2701,
+                2866,
+                3082,
+                3167,
+                3196
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1082,
+                1173,
+                1488
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk5-unit-travel-transport",
+          "sequence": 15,
+          "title": "Travel & Transport",
+          "placements": [
+            {
+              "placement_id": "hsk5-topic-hsk5-travel-routes-and-transit",
+              "lesson_id": "topic-hsk5-travel-routes-and-transit",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "travel-transport"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2006,
+                2124,
+                2125,
+                2127,
+                2128,
+                2256,
+                2299,
+                2336,
+                2561,
+                2562,
+                2654,
+                2721,
+                2744,
+                2745,
+                3179,
+                3286,
+                3289,
+                3318,
+                3349,
+                3408,
+                3440,
+                3470,
+                3550
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1245,
+                1343,
+                1738
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk5-unit-daily-actions",
+          "sequence": 16,
+          "title": "Daily Actions & Activities",
+          "placements": [
+            {
+              "placement_id": "hsk5-topic-hsk5-physical-movement-and-handling",
+              "lesson_id": "topic-hsk5-physical-movement-and-handling",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "daily-actions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2102,
+                2319,
+                2328,
+                2509,
+                2566,
+                2568,
+                2781,
+                2823,
+                2824,
+                2877,
+                2979,
+                3159,
+                3160,
+                3161,
+                3336,
+                3388,
+                3461,
+                3554,
+                3555,
+                3564
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1357,
+                1554,
+                1759
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-change-growth-and-transformation",
+              "lesson_id": "topic-hsk5-change-growth-and-transformation",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "daily-actions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2204,
+                2378,
+                2406,
+                2614,
+                2681,
+                3096,
+                3097,
+                3158,
+                3292,
+                3454,
+                3457,
+                3558
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1335,
+                1336,
+                1351
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-daily-actions-part-1",
+              "lesson_id": "topic-hsk5-daily-actions-part-1",
+              "sequence": 3,
+              "role": "core",
+              "course_topic_ids": [
+                "daily-actions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2004,
+                2008,
+                2011,
+                2016,
+                2017,
+                2023,
+                2025,
+                2026,
+                2027,
+                2047,
+                2051,
+                2055,
+                2056,
+                2064,
+                2066,
+                2073,
+                2075,
+                2081,
+                2082,
+                2084,
+                2087
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1014,
+                1134,
+                1668
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-daily-actions-part-2",
+              "lesson_id": "topic-hsk5-daily-actions-part-2",
+              "sequence": 4,
+              "role": "core",
+              "course_topic_ids": [
+                "daily-actions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2089,
+                2090,
+                2092,
+                2093,
+                2103,
+                2104,
+                2114,
+                2117,
+                2118,
+                2120,
+                2123,
+                2130,
+                2140,
+                2141,
+                2142,
+                2143,
+                2145,
+                2146,
+                2148,
+                2155,
+                2158
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1087,
+                1397,
+                1666
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-daily-actions-part-3",
+              "lesson_id": "topic-hsk5-daily-actions-part-3",
+              "sequence": 5,
+              "role": "core",
+              "course_topic_ids": [
+                "daily-actions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2161,
+                2165,
+                2167,
+                2170,
+                2173,
+                2174,
+                2179,
+                2180,
+                2183,
+                2184,
+                2185,
+                2186,
+                2190,
+                2192,
+                2193,
+                2199,
+                2203,
+                2205,
+                2207,
+                2208,
+                2210
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1398,
+                1743,
+                1992
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-daily-actions-part-4",
+              "lesson_id": "topic-hsk5-daily-actions-part-4",
+              "sequence": 6,
+              "role": "core",
+              "course_topic_ids": [
+                "daily-actions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2212,
+                2213,
+                2214,
+                2215,
+                2216,
+                2217,
+                2233,
+                2235,
+                2236,
+                2249,
+                2250,
+                2251,
+                2253,
+                2254,
+                2255,
+                2260,
+                2263,
+                2264,
+                2265,
+                2266,
+                2275
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1135,
+                1177,
+                1749
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-daily-actions-part-5",
+              "lesson_id": "topic-hsk5-daily-actions-part-5",
+              "sequence": 7,
+              "role": "core",
+              "course_topic_ids": [
+                "daily-actions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2277,
+                2284,
+                2286,
+                2287,
+                2291,
+                2295,
+                2303,
+                2304,
+                2306,
+                2312,
+                2316,
+                2317,
+                2320,
+                2321,
+                2322,
+                2324,
+                2325,
+                2333,
+                2334,
+                2340,
+                2341
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1014,
+                1590,
+                1757
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-daily-actions-part-6",
+              "lesson_id": "topic-hsk5-daily-actions-part-6",
+              "sequence": 8,
+              "role": "core",
+              "course_topic_ids": [
+                "daily-actions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2344,
+                2345,
+                2348,
+                2349,
+                2350,
+                2351,
+                2352,
+                2353,
+                2354,
+                2357,
+                2363,
+                2364,
+                2366,
+                2372,
+                2376,
+                2377,
+                2380,
+                2382,
+                2384,
+                2392,
+                2393
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1079,
+                1218,
+                1878
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-daily-actions-part-7",
+              "lesson_id": "topic-hsk5-daily-actions-part-7",
+              "sequence": 9,
+              "role": "core",
+              "course_topic_ids": [
+                "daily-actions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2397,
+                2405,
+                2418,
+                2419,
+                2421,
+                2426,
+                2427,
+                2432,
+                2436,
+                2457,
+                2463,
+                2465,
+                2471,
+                2472,
+                2474,
+                2478,
+                2488,
+                2495,
+                2503,
+                2510,
+                2531
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1015,
+                1198,
+                1791
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-daily-actions-part-8",
+              "lesson_id": "topic-hsk5-daily-actions-part-8",
+              "sequence": 10,
+              "role": "core",
+              "course_topic_ids": [
+                "daily-actions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2535,
+                2537,
+                2538,
+                2541,
+                2543,
+                2546,
+                2549,
+                2551,
+                2552,
+                2553,
+                2554,
+                2572,
+                2573,
+                2575,
+                2576,
+                2585,
+                2587,
+                2588,
+                2590,
+                2596,
+                2597
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1072,
+                1198,
+                1742
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-daily-actions-part-9",
+              "lesson_id": "topic-hsk5-daily-actions-part-9",
+              "sequence": 11,
+              "role": "core",
+              "course_topic_ids": [
+                "daily-actions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2598,
+                2599,
+                2600,
+                2601,
+                2603,
+                2613,
+                2615,
+                2629,
+                2634,
+                2637,
+                2639,
+                2642,
+                2644,
+                2649,
+                2650,
+                2651,
+                2656,
+                2657,
+                2659,
+                2660,
+                2661
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1014,
+                1383,
+                1894
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-daily-actions-part-10",
+              "lesson_id": "topic-hsk5-daily-actions-part-10",
+              "sequence": 12,
+              "role": "core",
+              "course_topic_ids": [
+                "daily-actions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2667,
+                2673,
+                2679,
+                2695,
+                2710,
+                2711,
+                2713,
+                2714,
+                2728,
+                2729,
+                2732,
+                2733,
+                2734,
+                2737,
+                2740,
+                2742,
+                2748,
+                2750,
+                2755,
+                2761,
+                2762
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1077,
+                1347,
+                1446
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-daily-actions-part-11",
+              "lesson_id": "topic-hsk5-daily-actions-part-11",
+              "sequence": 13,
+              "role": "core",
+              "course_topic_ids": [
+                "daily-actions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2763,
+                2769,
+                2770,
+                2771,
+                2801,
+                2812,
+                2815,
+                2817,
+                2818,
+                2819,
+                2820,
+                2826,
+                2827,
+                2829,
+                2830,
+                2844,
+                2845,
+                2846,
+                2848,
+                2849,
+                2850
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1509,
+                1549,
+                1989
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-daily-actions-part-12",
+              "lesson_id": "topic-hsk5-daily-actions-part-12",
+              "sequence": 14,
+              "role": "core",
+              "course_topic_ids": [
+                "daily-actions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2863,
+                2864,
+                2868,
+                2870,
+                2874,
+                2875,
+                2892,
+                2897,
+                2905,
+                2906,
+                2908,
+                2911,
+                2928,
+                2929,
+                2932,
+                2936,
+                2941,
+                2947,
+                2949,
+                2950,
+                2951
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1015,
+                1198,
+                1605
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-daily-actions-part-13",
+              "lesson_id": "topic-hsk5-daily-actions-part-13",
+              "sequence": 15,
+              "role": "core",
+              "course_topic_ids": [
+                "daily-actions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2962,
+                2964,
+                2966,
+                2967,
+                2971,
+                2974,
+                2976,
+                2985,
+                2989,
+                2993,
+                2997,
+                3001,
+                3002,
+                3005,
+                3016,
+                3018,
+                3020,
+                3026,
+                3039,
+                3040,
+                3043
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1077,
+                1596,
+                1922
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-daily-actions-part-14",
+              "lesson_id": "topic-hsk5-daily-actions-part-14",
+              "sequence": 16,
+              "role": "core",
+              "course_topic_ids": [
+                "daily-actions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                3044,
+                3045,
+                3052,
+                3059,
+                3069,
+                3074,
+                3078,
+                3084,
+                3088,
+                3093,
+                3094,
+                3095,
+                3113,
+                3119,
+                3121,
+                3122,
+                3123,
+                3127,
+                3128,
+                3129,
+                3130
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1397,
+                1668,
+                1735
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-daily-actions-part-15",
+              "lesson_id": "topic-hsk5-daily-actions-part-15",
+              "sequence": 17,
+              "role": "core",
+              "course_topic_ids": [
+                "daily-actions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                3132,
+                3133,
+                3136,
+                3138,
+                3140,
+                3142,
+                3145,
+                3148,
+                3149,
+                3150,
+                3156,
+                3162,
+                3163,
+                3180,
+                3181,
+                3182,
+                3186,
+                3188,
+                3190,
+                3191
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1077,
+                1344,
+                1835
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-daily-actions-part-16",
+              "lesson_id": "topic-hsk5-daily-actions-part-16",
+              "sequence": 18,
+              "role": "core",
+              "course_topic_ids": [
+                "daily-actions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                3195,
+                3204,
+                3205,
+                3206,
+                3207,
+                3210,
+                3224,
+                3234,
+                3236,
+                3240,
+                3244,
+                3249,
+                3251,
+                3255,
+                3256,
+                3257,
+                3260,
+                3266,
+                3271,
+                3273
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1015,
+                1110,
+                1749
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-daily-actions-part-17",
+              "lesson_id": "topic-hsk5-daily-actions-part-17",
+              "sequence": 19,
+              "role": "core",
+              "course_topic_ids": [
+                "daily-actions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                3284,
+                3287,
+                3291,
+                3293,
+                3300,
+                3301,
+                3302,
+                3304,
+                3306,
+                3307,
+                3316,
+                3325,
+                3355,
+                3357,
+                3358,
+                3367,
+                3369,
+                3374,
+                3376,
+                3377
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1077,
+                1344,
+                1835
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-daily-actions-part-18",
+              "lesson_id": "topic-hsk5-daily-actions-part-18",
+              "sequence": 20,
+              "role": "core",
+              "course_topic_ids": [
+                "daily-actions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                3389,
+                3393,
+                3403,
+                3414,
+                3422,
+                3423,
+                3426,
+                3427,
+                3436,
+                3437,
+                3441,
+                3442,
+                3443,
+                3446,
+                3453,
+                3455,
+                3456,
+                3458,
+                3459,
+                3463
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1072,
+                1877,
+                1906
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-daily-actions-part-19",
+              "lesson_id": "topic-hsk5-daily-actions-part-19",
+              "sequence": 21,
+              "role": "core",
+              "course_topic_ids": [
+                "daily-actions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                3464,
+                3465,
+                3466,
+                3467,
+                3468,
+                3469,
+                3471,
+                3472,
+                3474,
+                3478,
+                3481,
+                3483,
+                3488,
+                3489,
+                3493,
+                3498,
+                3501,
+                3506,
+                3507,
+                3508
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1393,
+                1549,
+                1749
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-daily-actions-part-20",
+              "lesson_id": "topic-hsk5-daily-actions-part-20",
+              "sequence": 22,
+              "role": "core",
+              "course_topic_ids": [
+                "daily-actions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                3511,
+                3512,
+                3515,
+                3516,
+                3559,
+                3560,
+                3561,
+                3565,
+                3566,
+                3567,
+                3576,
+                3580,
+                3588,
+                3590,
+                3591,
+                3592,
+                3597,
+                3598,
+                3599,
+                3600
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1327,
+                1790,
+                1989
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk5-unit-health-wellbeing",
+          "sequence": 17,
+          "title": "Health & Wellbeing",
+          "placements": [
+            {
+              "placement_id": "hsk5-topic-hsk5-body-illness-and-treatment",
+              "lesson_id": "topic-hsk5-body-illness-and-treatment",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "health-wellbeing"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2010,
+                2068,
+                2069,
+                2237,
+                2252,
+                2307,
+                2429,
+                2456,
+                2487,
+                2523,
+                2532,
+                2533,
+                2567,
+                2630,
+                2693,
+                2735,
+                2926,
+                2956,
+                2957,
+                3004,
+                3048
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1122,
+                1131,
+                1732
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-health-nutrition-and-recovery",
+              "lesson_id": "topic-hsk5-health-nutrition-and-recovery",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "health-wellbeing"
+              ],
+              "introduced_syllabus_entry_ids": [
+                3073,
+                3112,
+                3120,
+                3146,
+                3197,
+                3264,
+                3276,
+                3324,
+                3330,
+                3331,
+                3338,
+                3339,
+                3352,
+                3353,
+                3380,
+                3425,
+                3486,
+                3517,
+                3527,
+                3528,
+                3594
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1131,
+                1750,
+                1772
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk5-unit-animals-weather",
+          "sequence": 18,
+          "title": "Animals & Weather",
+          "placements": [
+            {
+              "placement_id": "hsk5-topic-hsk5-wildlife-weather-and-seasons",
+              "lesson_id": "topic-hsk5-wildlife-weather-and-seasons",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "animals-weather"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2035,
+                2164,
+                2166,
+                2228,
+                2484,
+                2491,
+                2586,
+                2680,
+                2969,
+                2991,
+                3155,
+                3220,
+                3323,
+                3417,
+                3536
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1455,
+                1775,
+                1833
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-ecology-resources-and-nature",
+              "lesson_id": "topic-hsk5-ecology-resources-and-nature",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "animals-weather"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2274,
+                2362,
+                2480,
+                2490,
+                2511,
+                2803,
+                2804,
+                2912,
+                2944,
+                2948,
+                3067,
+                3124,
+                3299,
+                3532,
+                3537,
+                3571
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1305,
+                1628,
+                1780
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk5-unit-leisure-media",
+          "sequence": 19,
+          "title": "Leisure, Music & Media",
+          "placements": [
+            {
+              "placement_id": "hsk5-topic-hsk5-arts-music-and-stage",
+              "lesson_id": "topic-hsk5-arts-music-and-stage",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "leisure-media"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2072,
+                2085,
+                2177,
+                2288,
+                2394,
+                2395,
+                2450,
+                2499,
+                2524,
+                2595,
+                2640,
+                2647,
+                2758,
+                2810,
+                2978,
+                3213,
+                3214,
+                3226,
+                3332,
+                3383,
+                3416,
+                3503,
+                3540
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1270,
+                1853,
+                1992
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-sports-press-and-leisure",
+              "lesson_id": "topic-hsk5-sports-press-and-leisure",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "leisure-media"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2282,
+                2435,
+                2545,
+                2645,
+                2757,
+                2814,
+                2942,
+                3007,
+                3008,
+                3055,
+                3134,
+                3135,
+                3382
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1063,
+                1271,
+                1875
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk5-unit-qualities-feelings",
+          "sequence": 20,
+          "title": "Qualities, Feelings & Evaluation",
+          "placements": [
+            {
+              "placement_id": "hsk5-topic-hsk5-physical-traits-and-textures",
+              "lesson_id": "topic-hsk5-physical-traits-and-textures",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "qualities-feelings"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2009,
+                2012,
+                2019,
+                2108,
+                2112,
+                2113,
+                2218,
+                2225,
+                2229,
+                2243,
+                2386,
+                2483,
+                2636,
+                2677,
+                2867,
+                2869
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1149,
+                1297,
+                1644
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-size-brightness-and-states",
+              "lesson_id": "topic-hsk5-size-brightness-and-states",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "qualities-feelings"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2886,
+                2887,
+                2915,
+                2916,
+                2938,
+                2955,
+                2983,
+                2984,
+                2986,
+                3009,
+                3192,
+                3270,
+                3386,
+                3462,
+                3533,
+                3573
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1105,
+                1644,
+                1791
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-emotions-and-inner-feelings",
+              "lesson_id": "topic-hsk5-emotions-and-inner-feelings",
+              "sequence": 3,
+              "role": "core",
+              "course_topic_ids": [
+                "qualities-feelings"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2623,
+                2690,
+                2772,
+                2879,
+                2889
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1228,
+                1230,
+                1820
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-qualities-and-evaluations-part-1",
+              "lesson_id": "topic-hsk5-qualities-and-evaluations-part-1",
+              "sequence": 4,
+              "role": "core",
+              "course_topic_ids": [
+                "qualities-feelings"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2005,
+                2022,
+                2050,
+                2052,
+                2058,
+                2065,
+                2074,
+                2076,
+                2077,
+                2079,
+                2080,
+                2119,
+                2122,
+                2129,
+                2131,
+                2160,
+                2163,
+                2168,
+                2169,
+                2171,
+                2176,
+                2241
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1013,
+                1882,
+                1933
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-qualities-and-evaluations-part-2",
+              "lesson_id": "topic-hsk5-qualities-and-evaluations-part-2",
+              "sequence": 5,
+              "role": "core",
+              "course_topic_ids": [
+                "qualities-feelings"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2244,
+                2276,
+                2289,
+                2296,
+                2314,
+                2318,
+                2329,
+                2330,
+                2355,
+                2356,
+                2368,
+                2374,
+                2375,
+                2385,
+                2387,
+                2389,
+                2391,
+                2396,
+                2403,
+                2422,
+                2424,
+                2430
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1399,
+                1503,
+                1882
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-qualities-and-evaluations-part-3",
+              "lesson_id": "topic-hsk5-qualities-and-evaluations-part-3",
+              "sequence": 6,
+              "role": "core",
+              "course_topic_ids": [
+                "qualities-feelings"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2437,
+                2438,
+                2439,
+                2442,
+                2454,
+                2455,
+                2470,
+                2473,
+                2476,
+                2482,
+                2496,
+                2504,
+                2564,
+                2565,
+                2609,
+                2610,
+                2611,
+                2612,
+                2626,
+                2638,
+                2648,
+                2665
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1321,
+                1459,
+                1976
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-qualities-and-evaluations-part-4",
+              "lesson_id": "topic-hsk5-qualities-and-evaluations-part-4",
+              "sequence": 7,
+              "role": "core",
+              "course_topic_ids": [
+                "qualities-feelings"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2666,
+                2669,
+                2717,
+                2720,
+                2723,
+                2751,
+                2764,
+                2766,
+                2776,
+                2777,
+                2782,
+                2784,
+                2790,
+                2792,
+                2793,
+                2796,
+                2805,
+                2809,
+                2837,
+                2838,
+                2839,
+                2840
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1459,
+                1697,
+                1976
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-qualities-and-evaluations-part-5",
+              "lesson_id": "topic-hsk5-qualities-and-evaluations-part-5",
+              "sequence": 8,
+              "role": "core",
+              "course_topic_ids": [
+                "qualities-feelings"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2852,
+                2872,
+                2876,
+                2881,
+                2885,
+                2894,
+                2901,
+                2903,
+                2907,
+                2918,
+                2940,
+                2946,
+                2953,
+                2954,
+                2970,
+                2988,
+                2994,
+                3024,
+                3041,
+                3042,
+                3058,
+                3061
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1079,
+                1291,
+                1675
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-qualities-and-evaluations-part-6",
+              "lesson_id": "topic-hsk5-qualities-and-evaluations-part-6",
+              "sequence": 9,
+              "role": "core",
+              "course_topic_ids": [
+                "qualities-feelings"
+              ],
+              "introduced_syllabus_entry_ids": [
+                3092,
+                3109,
+                3110,
+                3131,
+                3139,
+                3141,
+                3143,
+                3172,
+                3173,
+                3174,
+                3175,
+                3189,
+                3199,
+                3201,
+                3208,
+                3209,
+                3233,
+                3235,
+                3250,
+                3252,
+                3253
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1024,
+                1560,
+                1785
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-qualities-and-evaluations-part-7",
+              "lesson_id": "topic-hsk5-qualities-and-evaluations-part-7",
+              "sequence": 10,
+              "role": "core",
+              "course_topic_ids": [
+                "qualities-feelings"
+              ],
+              "introduced_syllabus_entry_ids": [
+                3265,
+                3274,
+                3277,
+                3278,
+                3282,
+                3303,
+                3319,
+                3326,
+                3346,
+                3351,
+                3359,
+                3368,
+                3397,
+                3398,
+                3400,
+                3401,
+                3406,
+                3409,
+                3410,
+                3411,
+                3412
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1055,
+                1344,
+                1899
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-qualities-and-evaluations-part-8",
+              "lesson_id": "topic-hsk5-qualities-and-evaluations-part-8",
+              "sequence": 11,
+              "role": "core",
+              "course_topic_ids": [
+                "qualities-feelings"
+              ],
+              "introduced_syllabus_entry_ids": [
+                3413,
+                3430,
+                3431,
+                3434,
+                3439,
+                3448,
+                3449,
+                3460,
+                3477,
+                3482,
+                3484,
+                3485,
+                3490,
+                3500,
+                3522,
+                3531,
+                3541,
+                3542,
+                3557,
+                3578,
+                3596
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1142,
+                1600,
+                1988
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk5-unit-abstract-concepts",
+          "sequence": 21,
+          "title": "Abstract & General Concepts",
+          "placements": [
+            {
+              "placement_id": "hsk5-topic-hsk5-abstract-concepts-part-1",
+              "lesson_id": "topic-hsk5-abstract-concepts-part-1",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "abstract-concepts"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2020,
+                2037,
+                2038,
+                2042,
+                2044,
+                2054,
+                2063,
+                2067,
+                2083,
+                2088,
+                2097,
+                2100,
+                2101,
+                2126,
+                2137,
+                2138,
+                2139,
+                2151,
+                2154,
+                2157,
+                2175
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1091,
+                1301,
+                1650
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-abstract-concepts-part-2",
+              "lesson_id": "topic-hsk5-abstract-concepts-part-2",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "abstract-concepts"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2219,
+                2220,
+                2224,
+                2226,
+                2227,
+                2232,
+                2234,
+                2240,
+                2242,
+                2245,
+                2246,
+                2248,
+                2258,
+                2267,
+                2268,
+                2292,
+                2297,
+                2301,
+                2305,
+                2308,
+                2309
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1110,
+                1412,
+                1790
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-abstract-concepts-part-3",
+              "lesson_id": "topic-hsk5-abstract-concepts-part-3",
+              "sequence": 3,
+              "role": "core",
+              "course_topic_ids": [
+                "abstract-concepts"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2332,
+                2335,
+                2337,
+                2339,
+                2343,
+                2359,
+                2361,
+                2381,
+                2383,
+                2398,
+                2400,
+                2404,
+                2423,
+                2425,
+                2433,
+                2434,
+                2458,
+                2466,
+                2469,
+                2485,
+                2489
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1082,
+                1480,
+                1850
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-abstract-concepts-part-4",
+              "lesson_id": "topic-hsk5-abstract-concepts-part-4",
+              "sequence": 4,
+              "role": "core",
+              "course_topic_ids": [
+                "abstract-concepts"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2493,
+                2502,
+                2506,
+                2507,
+                2508,
+                2517,
+                2518,
+                2527,
+                2528,
+                2529,
+                2530,
+                2534,
+                2536,
+                2544,
+                2558,
+                2560,
+                2569,
+                2571,
+                2577,
+                2580,
+                2581
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1072,
+                1368,
+                1911
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-abstract-concepts-part-5",
+              "lesson_id": "topic-hsk5-abstract-concepts-part-5",
+              "sequence": 5,
+              "role": "core",
+              "course_topic_ids": [
+                "abstract-concepts"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2592,
+                2602,
+                2604,
+                2608,
+                2616,
+                2621,
+                2624,
+                2625,
+                2633,
+                2646,
+                2652,
+                2653,
+                2672,
+                2676,
+                2682,
+                2683,
+                2691,
+                2692,
+                2694,
+                2696,
+                2702
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1033,
+                1290,
+                1720
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-abstract-concepts-part-6",
+              "lesson_id": "topic-hsk5-abstract-concepts-part-6",
+              "sequence": 6,
+              "role": "core",
+              "course_topic_ids": [
+                "abstract-concepts"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2703,
+                2704,
+                2705,
+                2706,
+                2707,
+                2709,
+                2712,
+                2715,
+                2724,
+                2725,
+                2730,
+                2736,
+                2739,
+                2747,
+                2753,
+                2754,
+                2756,
+                2760,
+                2773,
+                2774,
+                2779
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1019,
+                1455,
+                1940
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-abstract-concepts-part-7",
+              "lesson_id": "topic-hsk5-abstract-concepts-part-7",
+              "sequence": 7,
+              "role": "core",
+              "course_topic_ids": [
+                "abstract-concepts"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2780,
+                2783,
+                2787,
+                2794,
+                2799,
+                2835,
+                2842,
+                2855,
+                2857,
+                2858,
+                2865,
+                2884,
+                2890,
+                2891,
+                2896,
+                2900,
+                2902,
+                2930,
+                2931,
+                2935
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1045,
+                1380,
+                1810
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-abstract-concepts-part-8",
+              "lesson_id": "topic-hsk5-abstract-concepts-part-8",
+              "sequence": 8,
+              "role": "core",
+              "course_topic_ids": [
+                "abstract-concepts"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2943,
+                2945,
+                2952,
+                2959,
+                2965,
+                2975,
+                2980,
+                2982,
+                2987,
+                3010,
+                3017,
+                3032,
+                3033,
+                3034,
+                3035,
+                3036,
+                3046,
+                3047,
+                3050,
+                3051
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1120,
+                1502,
+                1875
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-abstract-concepts-part-9",
+              "lesson_id": "topic-hsk5-abstract-concepts-part-9",
+              "sequence": 9,
+              "role": "core",
+              "course_topic_ids": [
+                "abstract-concepts"
+              ],
+              "introduced_syllabus_entry_ids": [
+                3062,
+                3070,
+                3077,
+                3079,
+                3080,
+                3083,
+                3086,
+                3091,
+                3099,
+                3106,
+                3107,
+                3108,
+                3111,
+                3125,
+                3137,
+                3151,
+                3152,
+                3153,
+                3169,
+                3171
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1066,
+                1495,
+                1960
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-abstract-concepts-part-10",
+              "lesson_id": "topic-hsk5-abstract-concepts-part-10",
+              "sequence": 10,
+              "role": "core",
+              "course_topic_ids": [
+                "abstract-concepts"
+              ],
+              "introduced_syllabus_entry_ids": [
+                3177,
+                3193,
+                3202,
+                3212,
+                3218,
+                3219,
+                3223,
+                3225,
+                3227,
+                3229,
+                3239,
+                3241,
+                3242,
+                3243,
+                3245,
+                3254,
+                3259,
+                3269,
+                3272,
+                3283
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1135,
+                1520,
+                1970
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-abstract-concepts-part-11",
+              "lesson_id": "topic-hsk5-abstract-concepts-part-11",
+              "sequence": 11,
+              "role": "core",
+              "course_topic_ids": [
+                "abstract-concepts"
+              ],
+              "introduced_syllabus_entry_ids": [
+                3288,
+                3290,
+                3294,
+                3295,
+                3296,
+                3297,
+                3298,
+                3308,
+                3315,
+                3334,
+                3335,
+                3344,
+                3347,
+                3348,
+                3354,
+                3356,
+                3360,
+                3361,
+                3364,
+                3370
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1088,
+                1545,
+                1980
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-abstract-concepts-part-12",
+              "lesson_id": "topic-hsk5-abstract-concepts-part-12",
+              "sequence": 12,
+              "role": "core",
+              "course_topic_ids": [
+                "abstract-concepts"
+              ],
+              "introduced_syllabus_entry_ids": [
+                3372,
+                3373,
+                3390,
+                3391,
+                3392,
+                3394,
+                3395,
+                3399,
+                3404,
+                3405,
+                3415,
+                3432,
+                3433,
+                3435,
+                3444,
+                3473,
+                3480,
+                3491,
+                3492,
+                3495
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1160,
+                1580,
+                1995
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-abstract-concepts-part-13",
+              "lesson_id": "topic-hsk5-abstract-concepts-part-13",
+              "sequence": 13,
+              "role": "core",
+              "course_topic_ids": [
+                "abstract-concepts"
+              ],
+              "introduced_syllabus_entry_ids": [
+                3509,
+                3518,
+                3519,
+                3523,
+                3525,
+                3526,
+                3529,
+                3530,
+                3538,
+                3539,
+                3546,
+                3551,
+                3562,
+                3563,
+                3568,
+                3569,
+                3575,
+                3577,
+                3581,
+                3584
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1050,
+                1465,
+                1925
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk5-unit-grammar-functions",
+          "sequence": 22,
+          "title": "Grammar & Function Words",
+          "placements": [
+            {
+              "placement_id": "hsk5-topic-hsk5-conjunctions-and-clause-links",
+              "lesson_id": "topic-hsk5-conjunctions-and-clause-links",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "grammar-functions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                2040,
+                2049,
+                2053,
+                2057,
+                2078,
+                2200,
+                2201,
+                2331,
+                2358,
+                2401,
+                2497,
+                2525,
+                2559,
+                2593,
+                2641,
+                2664,
+                2788,
+                2832
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1015,
+                1320,
+                1765
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk5-topic-hsk5-adverbs-particles-and-structure",
+              "lesson_id": "topic-hsk5-adverbs-particles-and-structure",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "grammar-functions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                3029,
+                3030,
+                3063,
+                3087,
+                3098,
+                3147,
+                3183,
+                3211,
+                3340,
+                3341,
+                3350,
+                3362,
+                3363,
+                3371,
+                3402,
+                3574,
+                3586,
+                3589
+              ],
+              "reviewed_syllabus_entry_ids": [
+                1099,
+                1510,
+                1998
               ],
               "prerequisite_lesson_ids": []
             }

@@ -1,0 +1,1162 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-emotions-and-inner-feelings",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Emotions, Empathy & Inner Feelings",
+    "subtitle": "Pleasant surprises, optimism, sensitivity, and deep affection",
+    "description": "Express inner feelings and emotional attitudes with 惊喜, 乐观, 敏感, 亲爱, and 情感.",
+    "slug": "hsk5-emotions-and-inner-feelings"
+  },
+  "classification": {
+    "primary_topic_id": "qualities-feelings",
+    "topic_ids": [
+      "qualities-feelings"
+    ],
+    "tags": [
+      "emotions",
+      "feelings",
+      "attitudes"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "emotions-attitudes",
+    "subtopic_ids": [
+      "emotions-attitudes"
+    ]
+  },
+  "learning_objectives": [
+    "Express positive outlook and emotion: 惊喜, 乐观, 敏感, 亲爱, and 情感."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "世": "Characters:世",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "丰": "Characters:丰",
+    "久": "Characters:久",
+    "么": "Characters:么",
+    "之": "Characters:之",
+    "乐": "Characters:乐",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "些": "Characters:些",
+    "亲": "Characters:亲",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "份": "Characters:份",
+    "众": "Characters:众",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "传": "Characters:传",
+    "但": "Characters:但",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "依": "Characters:依",
+    "保": "Characters:保",
+    "信": "Characters:信",
+    "偶": "Characters:偶",
+    "偷": "Characters:偷",
+    "儿": "Characters:儿",
+    "光": "Characters:光",
+    "共": "Characters:共",
+    "其": "Characters:其",
+    "写": "Characters:写",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "动": "Characters:动",
+    "化": "Characters:化",
+    "单": "Characters:单",
+    "厚": "Characters:厚",
+    "去": "Characters:去",
+    "又": "Characters:又",
+    "及": "Characters:及",
+    "友": "Characters:友",
+    "反": "Characters:反",
+    "受": "Characters:受",
+    "变": "Characters:变",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "各": "Characters:各",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "哪": "Characters:哪",
+    "啊": "Characters:啊",
+    "善": "Characters:善",
+    "喜": "Characters:喜",
+    "回": "Characters:回",
+    "困": "Characters:困",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "城": "Characters:城",
+    "境": "Characters:境",
+    "声": "Characters:声",
+    "备": "Characters:备",
+    "复": "Characters:复",
+    "夏": "Characters:夏",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "头": "Characters:头",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "妈": "Characters:妈",
+    "妹": "Characters:妹",
+    "始": "Characters:始",
+    "字": "Characters:字",
+    "孤": "Characters:孤",
+    "学": "Characters:学",
+    "安": "Characters:安",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "寄": "Characters:寄",
+    "富": "Characters:富",
+    "察": "Characters:察",
+    "对": "Characters:对",
+    "封": "Characters:封",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "尾": "Characters:尾",
+    "工": "Characters:工",
+    "市": "Characters:市",
+    "带": "Characters:带",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "并": "Characters:并",
+    "度": "Characters:度",
+    "开": "Characters:开",
+    "当": "Characters:当",
+    "影": "Characters:影",
+    "彼": "Characters:彼",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "快": "Characters:快",
+    "态": "Characters:态",
+    "怕": "Characters:怕",
+    "总": "Characters:总",
+    "悄": "Characters:悄",
+    "情": "Characters:情",
+    "惊": "Characters:惊",
+    "惜": "Characters:惜",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "慰": "Characters:慰",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "手": "Characters:手",
+    "把": "Characters:把",
+    "持": "Characters:持",
+    "挚": "Characters:挚",
+    "挫": "Characters:挫",
+    "挺": "Characters:挺",
+    "排": "Characters:排",
+    "收": "Characters:收",
+    "故": "Characters:故",
+    "敏": "Characters:敏",
+    "文": "Characters:文",
+    "斥": "Characters:斥",
+    "无": "Characters:无",
+    "既": "Characters:既",
+    "日": "Characters:日",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "易": "Characters:易",
+    "是": "Characters:是",
+    "晒": "Characters:晒",
+    "暖": "Characters:暖",
+    "更": "Characters:更",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "未": "Characters:未",
+    "本": "Characters:本",
+    "杂": "Characters:杂",
+    "来": "Characters:来",
+    "极": "Characters:极",
+    "某": "Characters:某",
+    "次": "Characters:次",
+    "欣": "Characters:欣",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "步": "Characters:步",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "气": "Characters:气",
+    "没": "Characters:没",
+    "活": "Characters:活",
+    "深": "Characters:深",
+    "清": "Characters:清",
+    "温": "Characters:温",
+    "点": "Characters:点",
+    "热": "Characters:热",
+    "然": "Characters:然",
+    "爱": "Characters:爱",
+    "爷": "Characters:爷",
+    "爸": "Characters:爸",
+    "特": "Characters:特",
+    "环": "Characters:环",
+    "珍": "Characters:珍",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "界": "Characters:界",
+    "的": "Characters:的",
+    "皮": "Characters:皮",
+    "直": "Characters:直",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "秀": "Characters:秀",
+    "种": "Characters:种",
+    "童": "Characters:童",
+    "签": "Characters:签",
+    "类": "Characters:类",
+    "糕": "Characters:糕",
+    "累": "Characters:累",
+    "细": "Characters:细",
+    "终": "Characters:终",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "绪": "Characters:绪",
+    "缺": "Characters:缺",
+    "美": "Characters:美",
+    "老": "Characters:老",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "肤": "Characters:肤",
+    "能": "Characters:能",
+    "腻": "Characters:腻",
+    "自": "Characters:自",
+    "节": "Characters:节",
+    "获": "Characters:获",
+    "藏": "Characters:藏",
+    "虽": "Characters:虽",
+    "蛋": "Characters:蛋",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "观": "Characters:观",
+    "觉": "Characters:觉",
+    "解": "Characters:解",
+    "让": "Characters:让",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "较": "Characters:较",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "送": "Characters:送",
+    "通": "Characters:通",
+    "遇": "Characters:遇",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "重": "Characters:重",
+    "锐": "Characters:锐",
+    "门": "Characters:门",
+    "间": "Characters:间",
+    "防": "Characters:防",
+    "阳": "Characters:阳",
+    "难": "Characters:难",
+    "需": "Characters:需",
+    "面": "Characters:面",
+    "音": "Characters:音",
+    "顿": "Characters:顿",
+    "食": "Characters:食",
+    "饭": "Characters:饭"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Five high-impact HSK 5 emotion and attitude words.",
+      "focus": "Note 惊喜 (\"pleasant surprise\" as noun or verb-adj), 乐观 (\"optimistic\"), 敏感 (\"sensitive\" to feelings/weather/topics), and 亲爱 (\"dear\", used in letters/addresses)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2623",
+          "hanzi": "惊喜",
+          "pinyin": "jīngxǐ",
+          "meaning_en": "nice surprise",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-2623-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是给你的惊喜！",
+              "pinyin": "Zhè shì gěi nǐ de jīngxǐ!",
+              "english": "This is a surprise for you!",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2623-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他收到了一个意外的惊喜。",
+              "pinyin": "Tā shōudào le yí ge yìwài de jīngxǐ.",
+              "english": "He received an unexpected surprise.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2623
+            }
+          ]
+        },
+        {
+          "id": "w-2690",
+          "hanzi": "乐观",
+          "pinyin": "lèguān",
+          "meaning_en": "optimistic",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-2690-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你得乐观一点儿。",
+              "pinyin": "Nǐ de lèguān yìdiǎnr.",
+              "english": "You need to be more optimistic.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2690-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她始终以乐观的态度面对困难。",
+              "pinyin": "Tā shǐzhōng yǐ lèguān de tàidù miànduì kùnnan.",
+              "english": "She always faces difficulties with optimism.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2690
+            }
+          ]
+        },
+        {
+          "id": "w-2772",
+          "hanzi": "敏感",
+          "pinyin": "mǐngǎn",
+          "meaning_en": "sensitive",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-2772-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他对声音很敏感。",
+              "pinyin": "Tā duì shēngyīn hěn mǐngǎn.",
+              "english": "He is very sensitive to sounds.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2772-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "部分儿童对某些食品成分比较敏感。",
+              "pinyin": "Bùfen értóng duì mǒu xiē shípǐn chéngfèn bǐjiào mǐngǎn.",
+              "english": "Some children are sensitive to certain food ingredients.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2772
+            }
+          ]
+        },
+        {
+          "id": "w-2879",
+          "hanzi": "亲爱",
+          "pinyin": "qīn’ài",
+          "meaning_en": "dear",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-2879-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "亲爱的，早点回来。",
+              "pinyin": "Qīn'ài de, zǎo diǎn huílái.",
+              "english": "Darling, come home early.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2879-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她在信的开头写下了“亲爱的朋友”。",
+              "pinyin": "Tā zài xìn de kāi tóu xiě xià le “qīn'ài de péngyou”.",
+              "english": "She began her letter with the words “Dear friend.”",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2879
+            }
+          ]
+        },
+        {
+          "id": "w-2889",
+          "hanzi": "情感",
+          "pinyin": "qínggǎn",
+          "meaning_en": "feeling",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-2889-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他不善于表达情感。",
+              "pinyin": "Tā bù shànyú biǎodá qínggǎn.",
+              "english": "He is not good at expressing feelings.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2889-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "音乐常常能够传达人们复杂的情感。",
+              "pinyin": "Yīnyuè chángcháng nénggòu chuán dá rén men fùzá de qínggǎn.",
+              "english": "Music can often convey complex emotions.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2889
+            }
+          ]
+        },
+        {
+          "id": "w-1228",
+          "hanzi": "感动",
+          "pinyin": "gǎndòng",
+          "meaning_en": "be moved; touched",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-1228-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "太感动了！",
+              "pinyin": "Tài gǎndòng le!",
+              "english": "That's so touching!",
+              "teaching_note": "Short Anki-focused spoken use of 感动; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1228-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她的故事让我很感动。",
+              "pinyin": "Tā de gùshi ràng wǒ hěn gǎndòng.",
+              "english": "Her story moved me greatly.",
+              "teaching_note": "Plain descriptive or narrative use of 感动; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1228
+            }
+          ]
+        },
+        {
+          "id": "w-1230",
+          "hanzi": "感情",
+          "pinyin": "gǎnqíng",
+          "meaning_en": "emotion; affection",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-1230-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "感情好吗？",
+              "pinyin": "Gǎnqíng hǎo ma?",
+              "english": "Is your relationship good?",
+              "teaching_note": "Short Anki-focused spoken use of 感情; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1230-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们之间有很深的感情。",
+              "pinyin": "Tāmen zhījiān yǒu hěn shēn de gǎnqíng.",
+              "english": "They have deep affection for each other.",
+              "teaching_note": "Plain descriptive or narrative use of 感情; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1230
+            }
+          ]
+        },
+        {
+          "id": "w-1820",
+          "hanzi": "心情",
+          "pinyin": "xīnqíng",
+          "meaning_en": "mood; state of mind",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-1820-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你今天心情好吗？",
+              "pinyin": "Nǐ jīntiān xīnqíng hǎo ma?",
+              "english": "Are you in a good mood today?",
+              "teaching_note": "Short Anki-focused spoken use of 心情; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1820-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "天气好时她的心情也很好。",
+              "pinyin": "Tiānqì hǎo shí tā de xīnqíng yě hěn hǎo.",
+              "english": "When the weather is nice, her mood is good too.",
+              "teaching_note": "Plain descriptive or narrative use of 心情; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1820
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 惊喜 (jīngxǐ)",
+        "explanation": "惊喜 (jīngxǐ) means “nice surprise” (adjective).",
+        "example_id": "ex-2623-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 乐观 (lèguān)",
+        "explanation": "乐观 (lèguān) means “optimistic” (adjective).",
+        "example_id": "ex-2690-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2623-1",
+      "ex-2690-1",
+      "ex-2772-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "Why do people often view sensitivity as a flaw according to paragraph 1?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They think people who notice details too easily live a tiring life.",
+          "explanation": "Paragraph 1 says 觉得太容易察觉细节的人会活得比较累."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 乐观, 惊喜, and 情感 or 敏感.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "只要对生活保持乐观，哪怕对细节敏感的人，也能经常收获温暖的情感惊喜。",
+          "explanation": "Use emotion words accurately."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which adjective means \"optimistic\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "敏感",
+              "pinyin": "mǐngǎn",
+              "meaning_en": "sensitive"
+            },
+            {
+              "id": "b",
+              "hanzi": "乐观",
+              "pinyin": "lèguān",
+              "meaning_en": "optimistic"
+            },
+            {
+              "id": "c",
+              "hanzi": "惊喜",
+              "pinyin": "jīngxǐ",
+              "meaning_en": "pleasant surprise"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "乐观 means optimistic."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which noun/verb means \"pleasant surprise\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "惊喜",
+              "pinyin": "jīngxǐ",
+              "meaning_en": "pleasant surprise"
+            },
+            {
+              "id": "b",
+              "hanzi": "情感",
+              "pinyin": "qínggǎn",
+              "meaning_en": "emotion"
+            },
+            {
+              "id": "c",
+              "hanzi": "亲爱",
+              "pinyin": "qīn’ài",
+              "meaning_en": "dear"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "惊喜 means pleasant surprise."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which adjective means \"sensitive\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "乐观",
+              "pinyin": "lèguān",
+              "meaning_en": "optimistic"
+            },
+            {
+              "id": "b",
+              "hanzi": "敏感",
+              "pinyin": "mǐngǎn",
+              "meaning_en": "sensitive"
+            },
+            {
+              "id": "c",
+              "hanzi": "亲爱",
+              "pinyin": "qīn’ài",
+              "meaning_en": "dear"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "敏感 means sensitive."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "A Pleasant Surprise From an Old Friend",
+        "context_en": "Two friends talk about receiving a surprise letter, staying optimistic, and expressing true feelings.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "今天收到一封老同学寄来的手写信，开头写着“亲爱的朋友”，真是给了我一个大惊喜！",
+            "pinyin": "Jīntiān shōudào yì fēng lǎo tóngxué jìlái de shǒuxiěxìn, kāitóu xiězhe \"qīn’ài de péngyou\", zhēn shì gěi le wǒ yí ge dà jīngxǐ!",
+            "english": "Today I received a handwritten letter from an old classmate starting with \"Dear friend\"—it really gave me a big pleasant surprise!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "太暖心了！虽然你们各自在不同城市工作，但彼此的真挚情感一直没变。",
+            "pinyin": "Tài nuǎnxīn le! Suīrán nǐmen gèzì zài bùtóng chéngshì gōngzuò, dàn bǐcǐ de zhēnzhì qínggǎn yìzhí méi biàn.",
+            "english": "So heartwarming! Even though you each work in different cities, your sincere affection hasn’t changed."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "是啊，我平时对情绪变化挺敏感的，前几天正觉得有点儿孤单，这封信来得太及时了。",
+            "pinyin": "Shì a, wǒ píngshí duì qíngxù biànhuà tǐng mǐngǎn de, qián jǐ tiān zhèng juéde yǒudiǎnr gūdān, zhè fēng xìn lái de tài jíshí le.",
+            "english": "Yeah, I’m usually quite sensitive to mood shifts; a few days ago I was feeling a bit lonely, so this letter arrived right on time."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "你看，保持乐观的心态，生活中总是藏着意想不到的小美好！",
+            "pinyin": "Nǐ kàn, bǎochí lèguān de xīntài, shēnghuó zhōng zǒngshì cángzhe yìxiǎngbudào de xiǎo měihǎo!",
+            "english": "See—keep an optimistic mindset, and life always hides unexpected little beauties!"
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Expressing surprise and optimism: 惊喜 / 乐观",
+          "explanation_en": "Use 带来惊喜 / 感到惊喜 (\"bring/feel a pleasant surprise\") and 保持乐观 / 对……很乐观 (\"stay optimistic / optimistic about...\").",
+          "pattern_hanzi": "给 + <Person> + 带来 + 惊喜 / 对 + <Future> + 保持 + 乐观",
+          "pattern_pinyin": "gěi + <Person> + dàilái + jīngxǐ / duì + <Future> + bǎochí + lèguān",
+          "pattern_pseudo_translation": "give + <Person> + bring + surprise / toward + <Future> + keep + optimistic",
+          "examples": [
+            {
+              "hanzi": "无论遇到什么困难，爷爷始终保持着乐观的态度。",
+              "pinyin": "Wúlùn yùdào shénme kùnnan, yéye shǐzhōng bǎochízhe lèguān de tàidù.",
+              "english": "No matter what difficulties arise, Grandpa always maintains an optimistic attitude."
+            },
+            {
+              "hanzi": "妹妹悄悄准备的生日蛋糕让妈妈惊喜极了。",
+              "pinyin": "Mèimei qiāoqiāo zhǔnbèi de shēngrì dàngāo ràng māma jīngxǐ jíle.",
+              "english": "The birthday cake my younger sister secretly prepared delighted Mom."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Describing sensitivity and emotional depth: 敏感 / 情感 / 亲爱",
+          "explanation_en": "对……敏感 = sensitive to (weather, smell, words, emotions); 情感 = emotion/feeling; 亲爱的…… = Dear... (salutation).",
+          "pattern_hanzi": "对 + <Stimulus> + 敏感 / 表达 + 真实 + 情感 / 亲爱的 + <Name>",
+          "pattern_pinyin": "duì + <Stimulus> + mǐngǎn / biǎodá + zhēnshí + qínggǎn / qīn’ài de + <Name>",
+          "pattern_pseudo_translation": "to + <Stimulus> + sensitive / express + true + emotion / dear + <Name>",
+          "examples": [
+            {
+              "hanzi": "他的皮肤对阳光比较敏感，夏天出门要记得防晒。",
+              "pinyin": "Tā de pífū duì yángguāng bǐjiào mǐngǎn, xiàtiān chūmén yào jìde fángshài.",
+              "english": "His skin is fairly sensitive to sunlight, so remember sun protection when going out in summer."
+            },
+            {
+              "hanzi": "优秀的文学作品总能细腻地写出人类共通的情感。",
+              "pinyin": "Yōuxiù de wénxué zuòpǐn zǒng néng xìnì de xiěchū rénlèi gòngtōng de qínggǎn.",
+              "english": "Outstanding literary works can always finely capture shared human emotions."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using all five emotion words in varied contexts.",
+        "model": {
+          "hanzi": "敏锐的观察力往往来自对生活细节的敏感。",
+          "pinyin": "Mǐnruì de guānchálì wǎngwǎng láizì duì shēnghuó xìjié de mǐngǎn.",
+          "english": "Keen observation often comes from sensitivity to life’s details."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say she stayed optimistic even after a setback and soon saw progress.",
+            "model_answer": {
+              "hanzi": "受挫后她依然很乐观，没过多久就看到了进步。",
+              "pinyin": "Shòucuò hòu tā yīrán hěn lèguān, méi guò duōjiǔ jiù kàndào le jìnbù.",
+              "english": "After a setback she stayed optimistic, and before long she saw progress."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say the ending of the movie was a huge pleasant surprise for viewers.",
+            "model_answer": {
+              "hanzi": "电影的结尾给观众带来了一个大惊喜。",
+              "pinyin": "Diànyǐng de jiéwěi gěi guānzhòng dàilái le yí ge dà jīngxǐ.",
+              "english": "The ending of the movie brought viewers a big pleasant surprise."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say music can express emotions that words sometimes cannot.",
+            "model_answer": {
+              "hanzi": "音乐常常能表达文字有时难以说清的情感。",
+              "pinyin": "Yīnyuè chángcháng néng biǎodá wénzì yǒushí nányǐ shuōqīng de qínggǎn.",
+              "english": "Music can often express emotions that words sometimes struggle to convey."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Why Optimism and Sensitivity Both Matter",
+        "paragraphs": [
+          {
+            "hanzi": "人们常把“敏感”看作一种缺点，觉得太容易察觉细节的人会活得比较累。其实，情感丰富、对他人情绪敏感，反而能让你更快理解朋友的需要，在别人难过时及时送上一句温暖的安慰。",
+            "pinyin": "Rénmen cháng bǎ \"mǐngǎn\" kànzuò yì zhǒng quēdiǎn, juéde tài róngyì chájué xìjié de rén huì huó de bǐjiào lèi. Qíshí, qínggǎn fēngfù, duì tārén qíngxù mǐngǎn, fǎn’ér néng ràng nǐ gèng kuài lǐjiě péngyou de xūyào, zài biérén nánguò shí jíshí sòngshàng yí jù wēnnuǎn de ānwèi.",
+            "english": "People often view being \"sensitive\" as a flaw, thinking those who notice details too easily get tired. Actually, being emotionally rich and sensitive to others’ moods lets you understand friends’ needs faster and offer warm comfort when someone is sad."
+          },
+          {
+            "hanzi": "更重要的是，敏感并不排斥乐观。当你既能细心感受世界，又对未来保持乐观时，生活中的一次偶然相遇、亲爱家人的一顿热饭，都会变成让人欣喜的日常惊喜。",
+            "pinyin": "Gèng zhòngyào de shì, mǐngǎn bìng bù páichì lèguān. Dāng nǐ jì néng xìxīn gǎnshòu shìjiè, yòu duì wèilái bǎochí lèguān shí, shēnghuó zhōng de yí cì ǒurán xiāngyù, qīn’ài jiārén de yí dùn rèfàn, dōu huì biànchéng ràng rén xīnxǐ de rìcháng jīngxǐ.",
+            "english": "More importantly, sensitivity doesn’t exclude optimism. When you can both feel the world attentively and stay optimistic about the future, a chance encounter or a hot meal from dear family becomes a heartwarming daily surprise."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "How can being sensitive to others’ moods help in friendships?",
+            "answer_en": "It helps you understand friends’ needs faster and offer warm comfort when they are sad."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What two examples of daily surprises are given in paragraph 2?",
+            "answer_en": "A chance encounter and a hot meal from dear family."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Tell about a pleasant surprise you received or gave using 惊喜 and 情感.",
+          "model_answer": {
+            "hanzi": "去年生日朋友偷偷给我寄来一本签名书，这份惊喜让我特别感动，也让我更珍惜这份深厚的情感。",
+            "pinyin": "Qùnián shēngrì péngyou tōutōu gěi wǒ jìlái yì běn qiānmíngshū, zhè fèn jīngxǐ ràng wǒ tèbié gǎndòng, yě ràng wǒ gèng zhēnxī zhè fèn shēnhòu de qínggǎn.",
+            "english": "Last birthday a friend secretly mailed me an autographed book; that surprise moved me deeply and made me cherish our bond even more."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Say how you stay positive using 乐观 and 敏感.",
+          "model_answer": {
+            "hanzi": "虽然我对天气和环境变化比较敏感，但我还是习惯用乐观的心态去面对每一天。",
+            "pinyin": "Suīrán wǒ duì tiānqì hé huánjìng biànhuà bǐjiào mǐngǎn, dàn wǒ háishi xíguàn yòng lèguān de xīntài qù miànduì měi yì tiān.",
+            "english": "Although I’m fairly sensitive to weather and environment shifts, I still face every day with an optimistic mindset."
+          }
+        }
+      ],
+      "common_pitfall": "亲爱 is used almost exclusively with 的 in formal/affectionate address (亲爱的爸爸妈妈, 亲爱的读者), not as a standalone adjective.",
+      "pronunciation_focus": "惊喜 (jīngxǐ) moves from 1st to 3rd tone; 敏感 (mǐngǎn) uses two third tones (spoken 2nd + 3rd).",
+      "review": {
+        "can_do": [
+          "Express pleasant surprise and optimism with 惊喜 and 乐观.",
+          "Talk about sensitivity and emotion with 敏感 and 情感.",
+          "Use 亲爱的…… in letters and greetings."
+        ],
+        "entry_ids": [
+          2623,
+          2690,
+          2772,
+          2879,
+          2889
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-emotions-and-inner-feelings--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-emotions-and-inner-feelings--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-emotions-and-inner-feelings--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-emotions-and-inner-feelings--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Expressing surprise and optimism: 惊喜 / 乐观",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-emotions-and-inner-feelings--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Describing sensitivity and emotional depth: 敏感 / 情感 / 亲爱",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-emotions-and-inner-feelings--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-emotions-and-inner-feelings--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say she stayed optimistic even after a setback and soon saw progress.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-emotions-and-inner-feelings--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say the ending of the movie was a huge pleasant surprise for viewers.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-emotions-and-inner-feelings--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say music can express emotions that words sometimes cannot.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-emotions-and-inner-feelings--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-emotions-and-inner-feelings--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: How can being sensitive to others’ moods help in friendships?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-emotions-and-inner-feelings--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What two examples of daily surprises are given in paragraph 2?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-emotions-and-inner-feelings--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-emotions-and-inner-feelings--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Tell about a pleasant surprise you received or gave using 惊喜 and 情感.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-emotions-and-inner-feelings--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Say how you stay positive using 乐观 and 敏感.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-emotions-and-inner-feelings--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-emotions-and-inner-feelings--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-emotions-and-inner-feelings--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-emotions-and-inner-feelings--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-emotions-and-inner-feelings--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-emotions-and-inner-feelings--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which adjective means \"optimistic\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-emotions-and-inner-feelings--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which noun/verb means \"pleasant surprise\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-emotions-and-inner-feelings--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which adjective means \"sensitive\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-emotions-and-inner-feelings--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-emotions-and-inner-feelings--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 18
+}

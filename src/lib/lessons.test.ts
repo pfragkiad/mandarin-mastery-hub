@@ -60,13 +60,13 @@ describe('lesson index', () => {
   it('rejects two files with the same lesson_id', () => {
     expect(() => buildLessonIndex({ 'a.json': raw(), 'b.json': raw() }, cats)).toThrow(/Duplicate lesson_id char-6B21/);
   });
-  it('lists the two character lessons, the 21 HSK Level 1 + 25 Level 2 + 35 Level 3 + 60 Level 4 topic lessons and the 17 conversational lessons, never the legacy copies', () => {
+  it('lists the two character lessons, the 21 HSK Level 1 + 25 Level 2 + 35 Level 3 + 60 Level 4 + 84 Level 5 topic lessons and the 17 conversational lessons, never the legacy copies', () => {
     const ids = lessonSummaries.map(s => s.id);
-    expect(ids.length).toBe(160);
-    expect(new Set(ids).size).toBe(160);
+    expect(ids.length).toBe(244);
+    expect(new Set(ids).size).toBe(244);
     expect(ids.filter(id => id.startsWith('convm-')).length).toBe(17);
     expect(ids.filter(id => id.startsWith('char-')).sort()).toEqual(['char-4EE5', 'char-6B21']);
-    expect(ids.filter(id => id.startsWith('topic-')).length).toBe(141);
+    expect(ids.filter(id => id.startsWith('topic-')).length).toBe(225);
     // Core v3.6 (three-line patterns): topic lessons 3.4.0; character lessons still declare 3.2.0.
     expect(lessonSummaries.filter(s => s.id.startsWith('topic-')).every(s => s.schemaVersion === 'mandarin-topic-lesson/3.4.0')).toBe(true);
     expect(lessonSummaries.filter(s => s.id.startsWith('char-')).every(s => s.schemaVersion === 'mandarin-character-lesson/3.2.0')).toBe(true);
@@ -158,7 +158,7 @@ describe('recorded quiz answers', () => {
         expect(lessonGlyphHintById(id, false), `${id} resolves`).not.toBeNull();
       }
     }
-  });
+  }, 20_000);
 });
 
 // Every lesson file must carry each key lessons.ts imports by name: in the browser a named
@@ -172,7 +172,7 @@ describe('lesson files', () => {
   });
   const all = files(root);
   it('every lesson file has the eagerly read keys', () => {
-    expect(all.length).toBe(160);
+    expect(all.length).toBe(244);
     for (const f of all) {
       const json = JSON.parse(readFileSync(f, 'utf8')) as Record<string, unknown>;
       for (const key of ['lesson_id', 'schema_version', 'lesson_type', 'lesson', 'classification', 'learning_objectives', 'metadata', 'catalog_character_refs']) expect(key in json, `${f} ${key}`).toBe(true);

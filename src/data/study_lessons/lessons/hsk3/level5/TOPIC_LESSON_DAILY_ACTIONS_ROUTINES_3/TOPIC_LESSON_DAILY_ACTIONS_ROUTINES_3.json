@@ -1,0 +1,2007 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-daily-actions-part-3",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Actions, Decisions & Conduct (Part 3)",
+    "subtitle": "Creating, publishing, spreading, handling, and existing",
+    "description": "Talk about publishing, attending events, handling problems, spreading legends, innovating, creating, and urging.",
+    "slug": "hsk5-daily-actions-part-3"
+  },
+  "classification": {
+    "primary_topic_id": "daily-actions",
+    "topic_ids": [
+      "daily-actions"
+    ],
+    "tags": [
+      "actions",
+      "creation",
+      "publishing"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "everyday-routines",
+    "subtopic_ids": [
+      "everyday-routines"
+    ]
+  },
+  "learning_objectives": [
+    "Discuss publishing, spreading, and creativity: 出版, 出席, 出自, 传, 传播, 传递, 传说, 创新, 创造, and 创作.",
+    "Handle daily tasks and motivation: 充满, 重复, 抽, 处, 处理, 刺激, 从事, 促使, 催, 存放, and 存在."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "个": "Characters:个",
+    "丰": "Characters:丰",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "久": "Characters:久",
+    "么": "Characters:么",
+    "之": "Characters:之",
+    "乐": "Characters:乐",
+    "也": "Characters:也",
+    "书": "Characters:书",
+    "乱": "Characters:乱",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "产": "Characters:产",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "仍": "Characters:仍",
+    "从": "Characters:从",
+    "仓": "Characters:仓",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "价": "Characters:价",
+    "会": "Characters:会",
+    "传": "Characters:传",
+    "但": "Characters:但",
+    "位": "Characters:位",
+    "体": "Characters:体",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "依": "Characters:依",
+    "便": "Characters:便",
+    "促": "Characters:促",
+    "俗": "Characters:俗",
+    "保": "Characters:保",
+    "信": "Characters:信",
+    "俩": "Characters:俩",
+    "值": "Characters:值",
+    "做": "Characters:做",
+    "催": "Characters:催",
+    "充": "Characters:充",
+    "先": "Characters:先",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "册": "Characters:册",
+    "写": "Characters:写",
+    "冷": "Characters:冷",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "划": "Characters:划",
+    "列": "Characters:列",
+    "创": "Characters:创",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "刷": "Characters:刷",
+    "刺": "Characters:刺",
+    "削": "Characters:削",
+    "力": "Characters:力",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "勇": "Characters:勇",
+    "包": "Characters:包",
+    "化": "Characters:化",
+    "区": "Characters:区",
+    "十": "Characters:十",
+    "卡": "Characters:卡",
+    "印": "Characters:印",
+    "厂": "Characters:厂",
+    "历": "Characters:历",
+    "友": "Characters:友",
+    "反": "Characters:反",
+    "发": "Characters:发",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "古": "Characters:古",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "台": "Characters:台",
+    "史": "Characters:史",
+    "司": "Characters:司",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "告": "Characters:告",
+    "员": "Characters:员",
+    "味": "Characters:味",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "哪": "Characters:哪",
+    "啦": "Characters:啦",
+    "善": "Characters:善",
+    "喜": "Characters:喜",
+    "团": "Characters:团",
+    "园": "Characters:园",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "增": "Characters:增",
+    "声": "Characters:声",
+    "处": "Characters:处",
+    "复": "Characters:复",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "奇": "Characters:奇",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妥": "Characters:妥",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "存": "Characters:存",
+    "学": "Characters:学",
+    "完": "Characters:完",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "室": "Characters:室",
+    "家": "Characters:家",
+    "富": "Characters:富",
+    "对": "Characters:对",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "居": "Characters:居",
+    "展": "Characters:展",
+    "山": "Characters:山",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "布": "Characters:布",
+    "师": "Characters:师",
+    "席": "Characters:席",
+    "常": "Characters:常",
+    "幅": "Characters:幅",
+    "年": "Characters:年",
+    "并": "Characters:并",
+    "库": "Characters:库",
+    "应": "Characters:应",
+    "度": "Characters:度",
+    "座": "Characters:座",
+    "异": "Characters:异",
+    "式": "Characters:式",
+    "张": "Characters:张",
+    "弱": "Characters:弱",
+    "强": "Characters:强",
+    "当": "Characters:当",
+    "形": "Characters:形",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "忙": "Characters:忙",
+    "快": "Characters:快",
+    "怎": "Characters:怎",
+    "思": "Characters:思",
+    "急": "Characters:急",
+    "性": "Characters:性",
+    "总": "Characters:总",
+    "息": "Characters:息",
+    "意": "Characters:意",
+    "慧": "Characters:慧",
+    "我": "Characters:我",
+    "户": "Characters:户",
+    "才": "Characters:才",
+    "扩": "Characters:扩",
+    "技": "Characters:技",
+    "把": "Characters:把",
+    "报": "Characters:报",
+    "抽": "Characters:抽",
+    "推": "Characters:推",
+    "提": "Characters:提",
+    "插": "Characters:插",
+    "播": "Characters:播",
+    "改": "Characters:改",
+    "放": "Characters:放",
+    "故": "Characters:故",
+    "教": "Characters:教",
+    "整": "Characters:整",
+    "文": "Characters:文",
+    "断": "Characters:断",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "旅": "Characters:旅",
+    "日": "Characters:日",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "普": "Characters:普",
+    "智": "Characters:智",
+    "暖": "Characters:暖",
+    "曲": "Characters:曲",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "本": "Characters:本",
+    "术": "Characters:术",
+    "机": "Characters:机",
+    "李": "Characters:李",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "林": "Characters:林",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "格": "Characters:格",
+    "模": "Characters:模",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "歌": "Characters:歌",
+    "正": "Characters:正",
+    "段": "Characters:段",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "氛": "Characters:氛",
+    "求": "Characters:求",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "注": "Characters:注",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "消": "Characters:消",
+    "温": "Characters:温",
+    "满": "Characters:满",
+    "激": "Characters:激",
+    "点": "Characters:点",
+    "烈": "Characters:烈",
+    "焕": "Characters:焕",
+    "然": "Characters:然",
+    "爷": "Characters:爷",
+    "版": "Characters:版",
+    "犯": "Characters:犯",
+    "现": "Characters:现",
+    "班": "Characters:班",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "由": "Characters:由",
+    "画": "Characters:画",
+    "百": "Characters:百",
+    "的": "Characters:的",
+    "直": "Characters:直",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "知": "Characters:知",
+    "短": "Characters:短",
+    "研": "Characters:研",
+    "确": "Characters:确",
+    "社": "Characters:社",
+    "种": "Characters:种",
+    "科": "Characters:科",
+    "究": "Characters:究",
+    "等": "Characters:等",
+    "算": "Characters:算",
+    "管": "Characters:管",
+    "箱": "Characters:箱",
+    "紧": "Characters:紧",
+    "纸": "Characters:纸",
+    "练": "Characters:练",
+    "终": "Characters:终",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "络": "Characters:络",
+    "统": "Characters:统",
+    "继": "Characters:继",
+    "续": "Characters:续",
+    "编": "Characters:编",
+    "网": "Characters:网",
+    "老": "Characters:老",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "育": "Characters:育",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "良": "Characters:良",
+    "艺": "Characters:艺",
+    "节": "Characters:节",
+    "花": "Characters:花",
+    "苦": "Characters:苦",
+    "著": "Characters:著",
+    "虽": "Characters:虽",
+    "行": "Characters:行",
+    "要": "Characters:要",
+    "视": "Characters:视",
+    "觉": "Characters:觉",
+    "计": "Characters:计",
+    "讨": "Characters:讨",
+    "议": "Characters:议",
+    "讲": "Characters:讲",
+    "许": "Characters:许",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "证": "Characters:证",
+    "识": "Characters:识",
+    "话": "Characters:话",
+    "该": "Characters:该",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "读": "Characters:读",
+    "赛": "Characters:赛",
+    "起": "Characters:起",
+    "路": "Characters:路",
+    "身": "Characters:身",
+    "轻": "Characters:轻",
+    "较": "Characters:较",
+    "辈": "Characters:辈",
+    "辑": "Characters:辑",
+    "辛": "Characters:辛",
+    "过": "Characters:过",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "述": "Characters:述",
+    "迹": "Characters:迹",
+    "递": "Characters:递",
+    "通": "Characters:通",
+    "速": "Characters:速",
+    "造": "Characters:造",
+    "道": "Characters:道",
+    "那": "Characters:那",
+    "邮": "Characters:邮",
+    "邻": "Characters:邻",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "钟": "Characters:钟",
+    "错": "Characters:错",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "队": "Characters:队",
+    "险": "Characters:险",
+    "随": "Characters:随",
+    "集": "Characters:集",
+    "需": "Characters:需",
+    "静": "Characters:静",
+    "面": "Characters:面",
+    "音": "Characters:音",
+    "页": "Characters:页",
+    "项": "Characters:项",
+    "频": "Characters:频",
+    "题": "Characters:题",
+    "首": "Characters:首",
+    "验": "Characters:验"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "21 HSK 5 verbs for creation, communication, handling tasks, and existence.",
+      "focus": "Contrast 创新 (\"innovate\"), 创造 (\"create value/miracles/conditions\"), and 创作 (\"create artistic/literary works\"), plus 传播 (\"spread widely\") vs. 传递 (\"pass on/deliver\")."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2161",
+          "hanzi": "充满",
+          "pinyin": "chōngmǎn",
+          "meaning_en": "full of",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2161-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你对这次比赛充满信心吗？",
+              "pinyin": "Nǐ duì zhè cì bǐsài chōngmǎn xìnxīn ma?",
+              "english": "Are you feeling confident about this competition?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2161-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "会场里充满了节日的气氛。",
+              "pinyin": "Huì chǎng lǐ chōngmǎn le jiérì de qì fēn.",
+              "english": "The venue was filled with a festive atmosphere.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2161
+            }
+          ]
+        },
+        {
+          "id": "w-2165",
+          "hanzi": "重复",
+          "pinyin": "chóngfù",
+          "meaning_en": "to repeat",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2165-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别重复说了。",
+              "pinyin": "Bié chóngfù shuō le.",
+              "english": "Don't repeat it.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2165-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这项实验重复进行了三次。",
+              "pinyin": "Zhè xiàng shíyàn chóngfù jìnxíng le sān cì.",
+              "english": "This experiment was repeated three times.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2165
+            }
+          ]
+        },
+        {
+          "id": "w-2167",
+          "hanzi": "抽",
+          "pinyin": "chōu",
+          "meaning_en": "to draw out",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2167-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "抽一张卡吧。",
+              "pinyin": "Chōu yī zhāng kǎ ba.",
+              "english": "Draw a card.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2167-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员从箱子里抽出了一张纸。",
+              "pinyin": "Gōngzuò rényuán cóng xiāngzi lǐ chōu chū le yī zhāng zhǐ.",
+              "english": "The staff member drew a sheet of paper from the box.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2167
+            }
+          ]
+        },
+        {
+          "id": "w-2170",
+          "hanzi": "出版",
+          "pinyin": "chūbǎn",
+          "meaning_en": "to publish",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2170-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这本书出版了吗？",
+              "pinyin": "Zhè běn shū chūbǎn le ma?",
+              "english": "Has this book been published?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2170-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "出版社计划明年出版这部小说。",
+              "pinyin": "Chūbǎn shè jìhuà míngnián chūbǎn zhè bù xiǎoshuō.",
+              "english": "The publisher plans to release the novel next year.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2170
+            }
+          ]
+        },
+        {
+          "id": "w-2173",
+          "hanzi": "出席",
+          "pinyin": "chūxí",
+          "meaning_en": "to attend",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2173-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你会出席会议吗？",
+              "pinyin": "Nǐ huì chūxí huìyì ma?",
+              "english": "Will you attend the meeting?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2173-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "多位专家出席了本次讨论会。",
+              "pinyin": "Duō wèi zhuānjiā chūxí le běn cì tǎolùn huì.",
+              "english": "Several experts attended the symposium.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2173
+            }
+          ]
+        },
+        {
+          "id": "w-2174",
+          "hanzi": "出自",
+          "pinyin": "chūzì",
+          "meaning_en": "to come from",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2174-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这句话出自哪本书？",
+              "pinyin": "Zhè jù huà chūzì nǎ běn shū?",
+              "english": "Which book is this quote from?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2174-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个说法出自一位著名学者的研究。",
+              "pinyin": "Zhège shuōfǎ chūzì yí wèi zhùmíng xuézhě de yánjiū.",
+              "english": "This claim comes from a renowned scholar's research.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2174
+            }
+          ]
+        },
+        {
+          "id": "w-2179",
+          "hanzi": "处",
+          "pinyin": "chǔ",
+          "meaning_en": "to get along with; to deal with",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2179-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你们俩处得怎么样？",
+              "pinyin": "Nǐmen liǎ chǔ de zěnmeyàng?",
+              "english": "How are the two of you getting along?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2179-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他性格友好，和同事们处得很好。",
+              "pinyin": "Tā xìnggé yǒuhǎo, hé tóngshìmen chǔ de hěn hǎo.",
+              "english": "He is friendly and gets along well with his colleagues.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2179
+            }
+          ]
+        },
+        {
+          "id": "w-2180",
+          "hanzi": "处理",
+          "pinyin": "chǔlǐ",
+          "meaning_en": "to handle; to deal with",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2180-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这事怎么处理？",
+              "pinyin": "Zhè shì zěnme chǔlǐ?",
+              "english": "How should this be handled?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2180-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "有关部门正在处理居民提出的问题。",
+              "pinyin": "Yǒuguān bùmén zhèngzài chǔlǐ jūmín tíchū de wèntí.",
+              "english": "The relevant department is handling concerns raised by residents.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2180
+            }
+          ]
+        },
+        {
+          "id": "w-2183",
+          "hanzi": "传",
+          "pinyin": "chuán",
+          "meaning_en": "to pass on",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2183-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个故事是爷爷传下来的。",
+              "pinyin": "Zhège gùshi shì yéye chuán xiàlái de.",
+              "english": "Grandpa passed down this story.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2183-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这一技艺由上一代传给了年轻人。",
+              "pinyin": "Zhè yī jì yì yóu shàng yídài chuán gěi le niánqīng rén.",
+              "english": "The craft was passed down from one generation to the next.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2183
+            }
+          ]
+        },
+        {
+          "id": "w-2184",
+          "hanzi": "传播",
+          "pinyin": "chuánbō",
+          "meaning_en": "to disseminate; to propagate; to spread",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2184-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "消息传播得真快。",
+              "pinyin": "Xiāoxi chuánbō de zhēn kuài.",
+              "english": "The news spreads so quickly.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2184-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "网络加快了信息的传播速度。",
+              "pinyin": "Wǎngluò jiākuài le xìnxī de chuánbō sùdù.",
+              "english": "The internet has accelerated the spread of information.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2184
+            }
+          ]
+        },
+        {
+          "id": "w-2185",
+          "hanzi": "传递",
+          "pinyin": "chuándì",
+          "meaning_en": "to transmit; to pass on to someone else",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2185-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "请把消息传递给他。",
+              "pinyin": "Qǐng bǎ xiāoxi chuándì gěi tā.",
+              "english": "Please pass this message on to him.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2185-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校通过邮件向学生传递重要通知。",
+              "pinyin": "Xuéxiào tōngguò yóujiàn xiàng xuéshēng chuándì zhòngyào tōngzhī.",
+              "english": "The school conveyed an important notice to students by email.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2185
+            }
+          ]
+        },
+        {
+          "id": "w-2186",
+          "hanzi": "传说",
+          "pinyin": "chuánshuō",
+          "meaning_en": "legend; folk tale",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2186-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你听过这个传说吗？",
+              "pinyin": "Nǐ tīng guo zhège chuánshuō ma?",
+              "english": "Have you heard this legend?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2186-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "当地流传着关于这座山的古老传说。",
+              "pinyin": "Dāngdì liúchuán zhe guānyú zhè zuò shān de gǔlǎo chuánshuō.",
+              "english": "An old legend about the mountain circulates locally.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2186
+            }
+          ]
+        },
+        {
+          "id": "w-2190",
+          "hanzi": "创新",
+          "pinyin": "chuàngxīn",
+          "meaning_en": "to bring forth new ideas; to blaze new trails",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2190-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们得有点创新。",
+              "pinyin": "Wǒmen de yǒu diǎn chuàngxīn.",
+              "english": "We need some innovation.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2190-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "科技创新推动了社会的发展。",
+              "pinyin": "Kējì chuàngxīn tuīdòng le shèhuì de fāzhǎn.",
+              "english": "Technological innovation has driven social development.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2190
+            }
+          ]
+        },
+        {
+          "id": "w-2192",
+          "hanzi": "创造",
+          "pinyin": "chuàngzào",
+          "meaning_en": "to create",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2192-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们能一起创造奇迹。",
+              "pinyin": "Wǒmen néng yìqǐ chuàngzào qíjì.",
+              "english": "We can create a miracle together.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2192-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "艺术家用作品创造了新的视觉体验。",
+              "pinyin": "Yìshù jiā yòng zuòpǐn chuàngzào le xīn de shì jué tǐyàn.",
+              "english": "The artist created a new visual experience through their work.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2192
+            }
+          ]
+        },
+        {
+          "id": "w-2193",
+          "hanzi": "创作",
+          "pinyin": "chuàngzuò",
+          "meaning_en": "to create",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2193-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "她正在创作一首歌。",
+              "pinyin": "Tā zhèngzài chuàngzuò yī shǒu gē.",
+              "english": "She's writing a song.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2193-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "作家花了三年创作这部小说。",
+              "pinyin": "Zuòjiā huā le sān nián chuàngzuò zhè bù xiǎoshuō.",
+              "english": "The writer spent three years creating this novel.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2193
+            }
+          ]
+        },
+        {
+          "id": "w-2199",
+          "hanzi": "刺激",
+          "pinyin": "cìjī",
+          "meaning_en": "to stimulate; stimulus",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2199-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个味道太刺激了！",
+              "pinyin": "Zhège wèidào tài cìjī le!",
+              "english": "This smell is too strong!",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2199-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "强烈的声音刺激了他的听觉。",
+              "pinyin": "Qiángliè de shēngyīn cìjī le tā de tīng jué.",
+              "english": "The loud sound stimulated his hearing.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2199
+            }
+          ]
+        },
+        {
+          "id": "w-2203",
+          "hanzi": "从事",
+          "pinyin": "cóngshì",
+          "meaning_en": "to work in; to engage in",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2203-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你现在从事什么工作？",
+              "pinyin": "Nǐ xiànzài cóngshì shénme gōngzuò?",
+              "english": "What kind of work do you do now?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2203-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她一直从事教育方面的工作。",
+              "pinyin": "Tā yìzhí cóngshì jiàoyù fāngmiàn de gōngzuò.",
+              "english": "She has long worked in education.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2203
+            }
+          ]
+        },
+        {
+          "id": "w-2205",
+          "hanzi": "促使",
+          "pinyin": "cùshǐ",
+          "meaning_en": "to induce",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2205-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "是什么促使你改变主意的？",
+              "pinyin": "Shì shénme cùshǐ nǐ gǎibiàn zhǔyi de?",
+              "english": "What made you change your mind?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2205-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "不断增加的需求促使公司扩大生产。",
+              "pinyin": "Búduàn zēngjiā de xūqiú cùshǐ gōngsī kuòdà shēngchǎn.",
+              "english": "Growing demand prompted the company to expand production.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2205
+            }
+          ]
+        },
+        {
+          "id": "w-2207",
+          "hanzi": "催",
+          "pinyin": "cuī",
+          "meaning_en": "to urge",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2207-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别催我，我快好了。",
+              "pinyin": "Bié cuī wǒ, wǒ kuài hǎo le.",
+              "english": "Don't rush me; I'm almost done.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2207-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "经理多次催他提交报告。",
+              "pinyin": "Jīnglǐ duō cì cuī tā tíjiāo bàogào.",
+              "english": "The manager repeatedly urged him to submit the report.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2207
+            }
+          ]
+        },
+        {
+          "id": "w-2208",
+          "hanzi": "存放",
+          "pinyin": "cúnfàng",
+          "meaning_en": "to deposit",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2208-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "包可以存放在这里吗？",
+              "pinyin": "Bāo kěyǐ cúnfàng zài zhèlǐ ma?",
+              "english": "Can I leave my bag here?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2208-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "旅客可将行李存放在服务台。",
+              "pinyin": "Lǚkè kě jiāng xíngli cúnfàng zài fúwù tái.",
+              "english": "Travelers may leave their luggage at the service desk.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2208
+            }
+          ]
+        },
+        {
+          "id": "w-2210",
+          "hanzi": "存在",
+          "pinyin": "cúnzài",
+          "meaning_en": "to exist; existence",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2210-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个问题确实存在。",
+              "pinyin": "Zhège wèntí quèshí cúnzài.",
+              "english": "This problem really does exist.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2210-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "不同地区之间仍然存在较大差异。",
+              "pinyin": "Bù tóng dìqū zhījiān réngrán cúnzài jiào dà chà yì.",
+              "english": "Significant differences still exist between regions.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2210
+            }
+          ]
+        },
+        {
+          "id": "w-1398",
+          "hanzi": "经验",
+          "pinyin": "jīngyàn",
+          "meaning_en": "experience; practical knowledge",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1398-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你有经验吗？",
+              "pinyin": "Nǐ yǒu jīngyàn ma?",
+              "english": "Do you have experience?",
+              "teaching_note": "Short Anki-focused spoken use of 经验; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1398-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个工作需要丰富的经验。",
+              "pinyin": "Zhège gōngzuò xūyào fēngfù de jīngyàn.",
+              "english": "This job requires extensive experience.",
+              "teaching_note": "Plain descriptive or narrative use of 经验; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1398
+            }
+          ]
+        },
+        {
+          "id": "w-1743",
+          "hanzi": "通",
+          "pinyin": "tōng",
+          "meaning_en": "pass through; connected",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adjective",
+            "classifier"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1743-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这条路通吗？",
+              "pinyin": "Zhè tiáo lù tōng ma?",
+              "english": "Does this road go through?",
+              "teaching_note": "Short Anki-focused spoken use of 通; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1743-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这条路通到学校门口。",
+              "pinyin": "Zhè tiáo lù tōng dào xuéxiào ménkǒu.",
+              "english": "This road leads to the school entrance.",
+              "teaching_note": "Plain descriptive or narrative use of 通; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1743
+            }
+          ]
+        },
+        {
+          "id": "w-1992",
+          "hanzi": "作品",
+          "pinyin": "zuòpǐn",
+          "meaning_en": "work; artistic creation",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "examples": [
+            {
+              "id": "ex-1992-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是你的作品吗？",
+              "pinyin": "Zhè shì nǐ de zuòpǐn ma?",
+              "english": "Is this your work?",
+              "teaching_note": "Short Anki-focused spoken use of 作品; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1992-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这幅画是那位画家的作品。",
+              "pinyin": "Zhè fú huà shì nà wèi huàjiā de zuòpǐn.",
+              "english": "This painting is a work by that artist.",
+              "teaching_note": "Plain descriptive or narrative use of 作品; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1992
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 充满 (chōngmǎn)",
+        "explanation": "充满 (chōngmǎn) means “full of” (verb).",
+        "example_id": "ex-2161-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 重复 (chóngfù)",
+        "explanation": "重复 (chóngfù) means “to repeat” (verb).",
+        "example_id": "ex-2165-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2161-1",
+      "ex-2165-1",
+      "ex-2167-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What still remains full of power in good stories even as times change?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "The kindness and courage conveyed in them (传递的善良与勇气).",
+          "explanation": "Paragraph 1 says 好故事里传递的善良与勇气依然充满力量."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 创新, 传播, and 处理 or 充满.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "这本新出版的画册设计充满了创新，传播了充满温度的校园故事。",
+          "explanation": "Use creation and communication verbs."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which verb means \"to publish\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "出席",
+              "pinyin": "chūxí",
+              "meaning_en": "attend"
+            },
+            {
+              "id": "b",
+              "hanzi": "出版",
+              "pinyin": "chūbǎn",
+              "meaning_en": "publish"
+            },
+            {
+              "id": "c",
+              "hanzi": "出自",
+              "pinyin": "chūzì",
+              "meaning_en": "originate from"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "出版 means to publish."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb means \"to handle / deal with\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "处理",
+              "pinyin": "chǔlǐ",
+              "meaning_en": "handle"
+            },
+            {
+              "id": "b",
+              "hanzi": "催",
+              "pinyin": "cuī",
+              "meaning_en": "urge"
+            },
+            {
+              "id": "c",
+              "hanzi": "重复",
+              "pinyin": "chóngfù",
+              "meaning_en": "repeat"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "处理 means to handle or deal with."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which verb means \"to exist\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "存放",
+              "pinyin": "cúnfàng",
+              "meaning_en": "store"
+            },
+            {
+              "id": "b",
+              "hanzi": "存在",
+              "pinyin": "cúnzài",
+              "meaning_en": "exist"
+            },
+            {
+              "id": "c",
+              "hanzi": "从事",
+              "pinyin": "cóngshì",
+              "meaning_en": "engage in"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "存在 means to exist."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Publishing a Book of Local Legends",
+        "context_en": "Two editors talk about attending a book launch, creative writing, and handling logistics.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "林老师创作的那本民俗故事集终于要出版了！明天的新书发布会你出席吗？",
+            "pinyin": "Lín lǎoshī chuàngzuò de nà běn mínsú gùshijí zhōngyú yào chūbǎn le! Míngtiān de xīnshū fābùhuì nǐ chūxí ma?",
+            "english": "The folk-story collection Teacher Lin wrote is finally being published! Are you attending tomorrow’s book launch?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "当然出席！书里很多动人的传说都出自老一辈的口述，在民间传播了几百年，字里行间充满了生活智慧。",
+            "pinyin": "Dāngrán chūxí! Shū lǐ hěn duō dòngrén de chuánshuō dōu chūzì lǎoyíbèi de kǒushù, zài mínjiān chuánbō le jǐbǎi nián, zìlǐ-hángjiān chōngmǎn le shēnghuó zhìhuì.",
+            "english": "Of course! Many moving legends in the book come from elders’ oral accounts and have spread among the public for centuries—every line is full of life wisdom."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "编辑部这段时间也一直催着印刷厂加班，今天总算处理完样书，存放在仓库里了。",
+            "pinyin": "Biānjíbù zhè duàn shíjiān yě yìzhí cuīzhe yìnshuāchǎng jiābān, jīntiān zǒngsuàn chǔlǐ wán yàngshū, cúnfàng zài cāngkù lǐ le.",
+            "english": "The editorial office has been urging the printing plant to work overtime lately; today we finally finished handling sample copies and stored them in the warehouse."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "辛苦啦！这种把传统文化和现代插画结合的创新做法，真能促使更多年轻人喜欢上阅读。",
+            "pinyin": "Xīnkǔ la! Zhè zhǒng bǎ chuántǒng wénhuà hé xiàndài chāhuà jiéhé de chuàngxīn zuòfǎ, zhēn néng cùshǐ gèng duō niánqīngrén xǐhuan shàng yuèdú.",
+            "english": "You’ve worked hard! This innovative approach combining traditional culture with modern illustrations can really motivate more young people to love reading."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Distinguishing 创-verbs: 创新 / 创造 / 创作",
+          "explanation_en": "创新 = innovate (methods, ideas, tech), 创造 = create (opportunities, records, wealth), 创作 = write/compose (novels, songs, art).",
+          "pattern_hanzi": "不断 + 创新 / 创造 + 机会 / 创作 + 作品",
+          "pattern_pinyin": "búduàn + chuàngxīn / chuàngzào + jīhuì / chuàngzuò + zuòpǐn",
+          "pattern_pseudo_translation": "constantly + innovate / create + opportunity / compose + work",
+          "examples": [
+            {
+              "hanzi": "她从事音乐创作十几年，写出了许多传递温暖的歌曲。",
+              "pinyin": "Tā cóngshì yīnyuè chuàngzuò shí jǐ nián, xiěchū le xǔduō chuándì wēnnuǎn de gēqǔ.",
+              "english": "She has been engaged in music composition for over ten years, writing many songs that convey warmth."
+            },
+            {
+              "hanzi": "团队不断创新服务模式，为客户创造了更大价值。",
+              "pinyin": "Tuánduì búduàn chuàngxīn fúwù móshì, wèi kèhù chuàngzào le gèng dà jiàzhí.",
+              "english": "The team kept innovating its service model and created greater value for clients."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Handling and prompting: 处理 / 促使 / 存在",
+          "explanation_en": "Use 处理 (\"handle/deal with\" problems/emails), 促使 + person + verb (\"prompt/spur someone to...\"), and 存在 (\"exist\", e.g. 存在问题).",
+          "pattern_hanzi": "处理 + <Issue> / 促使 + <Person> + <Action> / 存在 + <Problem>",
+          "pattern_pinyin": "chǔlǐ + <Issue> / cùshǐ + <Person> + <Action> / cúnzài + <Problem>",
+          "pattern_pseudo_translation": "handle + <Issue> / prompt + <Person> + <Action> / exist + <Problem>",
+          "examples": [
+            {
+              "hanzi": "只要问题确实存在，我们就应该冷静面对并妥善处理。",
+              "pinyin": "Zhǐyào wèntí quèshí cúnzài, wǒmen jiù yīnggāi lěngjìng miànduì bìng tuǒshàn chǔlǐ.",
+              "english": "As long as a problem truly exists, we should face it calmly and handle it properly."
+            },
+            {
+              "hanzi": "这次比赛的刺激促使他每天抽出时间加练。",
+              "pinyin": "Zhè cì bǐsài de cìjī cùshǐ tā měitiān chōuchū shíjiān jiāliàn.",
+              "english": "The motivation of this match spurred him to spare time every day for extra practice."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 重复, 抽, 处, 传, and 存放.",
+        "model": {
+          "hanzi": "重要证件不要随便乱放，最好存放在保险箱里。",
+          "pinyin": "Zhòngyào zhèngjiàn bú yào suíbiàn luànfàng, zuìhǎo cúnfàng zài bǎoxiǎnxiāng lǐ.",
+          "english": "Don’t leave important documents lying around; it’s best to store them in a safe."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say please avoid repeating the same mistake twice.",
+            "model_answer": {
+              "hanzi": "请大家注意，不要重复犯同样的错误。",
+              "pinyin": "Qǐng dàjiā zhùyì, bú yào chóngfù fàn tóngyàng de cuòwù.",
+              "english": "Everyone please note: don’t repeat the same mistake."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say no matter how busy, spare ten minutes a day to read.",
+            "model_answer": {
+              "hanzi": "不管多忙，每天都要抽十分钟读几页书。",
+              "pinyin": "Bùguǎn duō máng, měitiān dōu yào chōu shí fēnzhōng dú jǐ yè shū.",
+              "english": "No matter how busy, spare ten minutes every day to read a few pages."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say she gets along well with neighbors and passes along helpful news.",
+            "model_answer": {
+              "hanzi": "她和邻居相处得很好，经常给大家传递实用消息。",
+              "pinyin": "Tā hé línjū xiāngchǔ de hěn hǎo, jīngcháng gěi dàjiā chuándì shíyòng xiāoxi.",
+              "english": "She gets along well with neighbors and often passes along practical news."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Why Stories Keep Living Across Generations",
+        "paragraphs": [
+          {
+            "hanzi": "每个地方都流传着一些古老的民间传说。这些故事最初多出自普通人的日常口述，后来经过一代代人传讲、整理和出版，才得以长久保存下来。虽然时代在变，但好故事里传递的善良与勇气依然充满力量。",
+            "pinyin": "Měi ge dìfang dōu liúchuánzhe yìxiē gǔlǎo de mínjiān chuánshuō. Zhèxiē gùshi zuìchū duō chūzì pǔtōngrén de rìcháng kǒushù, hòulái jīngguò yídàidài rén chuánjiǎng, zhěnglǐ hé chūbǎn, cái déyǐ chángjiǔ bǎocún xiàlái. Suīrán shídài zài biàn, dàn hǎo gùshi lǐ chuándì de shànliáng yǔ yǒngqì yīrán chōngmǎn lìliàng.",
+            "english": "Every place has ancient folk legends circulating. At first these stories mostly came from ordinary people’s daily oral telling; later, through generations of retelling, compiling, and publishing, they were preserved long-term. Though times change, the kindness and courage conveyed in good stories remain full of power."
+          },
+          {
+            "hanzi": "如今，许多从事文化创作的年轻人并没有重复老路，而是用动画、短视频等新形式传播传统故事。这种创新不仅没有削弱文化本身，反而促使古老智慧在现代社会继续存在并焕发新生。",
+            "pinyin": "Rújīn, xǔduō cóngshì wénhuà chuàngzuò de niánqīngrén bìng méiyǒu chóngfù lǎolù, érshì yòng dònghuà, duǎnshìpín děng xīn xíngshì chuánbō chuántǒng gùshi. Zhè zhǒng chuàngxīn bùjǐn méiyǒu xuēruò wénhuà běnshēn, fǎn’ér cùshǐ gǔlǎo zhìhuì zài xiàndài shèhuì jìxù cúnzài bìng huànfā xīnshēng.",
+            "english": "Today, many young people engaged in cultural creation haven’t repeated old paths, but instead spread traditional stories through animation and short videos. This innovation hasn’t weakened the culture itself—on the contrary, it spurs ancient wisdom to keep existing and find new life in modern society."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "How were ancient folk legends preserved for the long term?",
+            "answer_en": "Through generations of retelling, compiling, and publishing (传讲、整理和出版)."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What new forms do young creators use to spread traditional stories today?",
+            "answer_en": "Animation and short videos (动画、短视频等)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Talk about a creative book, video, or project using 创作, 创新, and 传播 or 传递.",
+          "model_answer": {
+            "hanzi": "我喜欢看年轻人创作的文化短视频，他们用创新的方式传播历史故事，传递了很多有意思的知识。",
+            "pinyin": "Wǒ xǐhuan kàn niánqīngrén chuàngzuò de wénhuà duǎnshìpín, tāmen yòng chuàngxīn de fāngshì chuánbō lìshǐ gùshi, chuándì le hěn duō yǒuyìsi de zhīshi.",
+            "english": "I enjoy watching cultural short videos created by young people; they spread historical stories in innovative ways and convey lots of interesting knowledge."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Describe how you handle busy tasks using 处理, 抽, and 催.",
+          "model_answer": {
+            "hanzi": "每天一到办公室，我会先抽十分钟列出急事，把紧急邮件处理完，这样就不用别人来催了。",
+            "pinyin": "Měitiān yí dào bàngōngshì, wǒ huì xiān chōu shí fēnzhōng lièchū jíshì, bǎ jǐnjí yóujiàn chǔlǐ wán, zhèyàng jiù bú yòng biérén lái cuī le.",
+            "english": "Every day upon reaching the office, I spare ten minutes to list urgent tasks and finish urgent emails so nobody has to urge me."
+          }
+        }
+      ],
+      "common_pitfall": "处 is chǔ (3rd tone) when used as a verb (\"get along / handle / be in a state\": 相处, 处理, 处于), and chù (4th tone) as a noun (\"place / office\": 到处, 好处).",
+      "pronunciation_focus": "出版 (chūbǎn) moves from 1st to 3rd tone; 出席 (chūxí) moves from 1st to 2nd tone.",
+      "review": {
+        "can_do": [
+          "Contrast 创新, 创造, and 创作.",
+          "Distinguish 传播 (broadcast/spread) and 传递 (pass along).",
+          "Use 处理, 促使, 存在, 出版, and 出席."
+        ],
+        "entry_ids": [
+          2161,
+          2165,
+          2167,
+          2170,
+          2173,
+          2174,
+          2179,
+          2180,
+          2183,
+          2184,
+          2185,
+          2186,
+          2190,
+          2192,
+          2193,
+          2199,
+          2203,
+          2205,
+          2207,
+          2208,
+          2210
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-daily-actions-part-3--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-daily-actions-part-3--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-daily-actions-part-3--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-daily-actions-part-3--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Distinguishing 创-verbs: 创新 / 创造 / 创作",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-3--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Handling and prompting: 处理 / 促使 / 存在",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-daily-actions-part-3--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-daily-actions-part-3--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say please avoid repeating the same mistake twice.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-3--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say no matter how busy, spare ten minutes a day to read.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-3--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say she gets along well with neighbors and passes along helpful news.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-daily-actions-part-3--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-daily-actions-part-3--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: How were ancient folk legends preserved for the long term?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-3--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What new forms do young creators use to spread traditional stories today?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-daily-actions-part-3--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-daily-actions-part-3--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Talk about a creative book, video, or project using 创作, 创新, and 传播 or 传递.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-3--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Describe how you handle busy tasks using 处理, 抽, and 催.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-daily-actions-part-3--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-daily-actions-part-3--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-daily-actions-part-3--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-daily-actions-part-3--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-3--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-3--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to publish\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-3--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to handle / deal with\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-3--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to exist\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-daily-actions-part-3--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-daily-actions-part-3--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 24
+}

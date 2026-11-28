@@ -1,0 +1,2106 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-qualities-and-evaluations-part-2",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Qualities, Attitudes & Evaluations (Part 2)",
+    "subtitle": "Unique, prosperous, high-grade, efficient, and ancient",
+    "description": "Evaluate places, goods, and experiences with 独特, 发达, 繁荣, 高档, 高级, 高效, 古老, 动人, 二手, 分享, and 格外.",
+    "slug": "hsk5-qualities-and-evaluations-part-2"
+  },
+  "classification": {
+    "primary_topic_id": "qualities-feelings",
+    "topic_ids": [
+      "qualities-feelings"
+    ],
+    "tags": [
+      "qualities",
+      "evaluation",
+      "culture"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "judgments-evaluation",
+    "subtopic_ids": [
+      "judgments-evaluation"
+    ]
+  },
+  "learning_objectives": [
+    "Evaluate quality, style, and efficiency: 独特, 二手, 发达, 繁荣, 高档, 高级, 高效, 古, 古老, and 怪.",
+    "Describe impressions, snacks, and actions: 淡, 点心, 动人, 反, 分享, 纷纷, 福, 富, 富有, 刚好, 格外, and 根."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "业": "Characters:业",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "丽": "Characters:丽",
+    "么": "Characters:么",
+    "之": "Characters:之",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "二": "Characters:二",
+    "于": "Characters:于",
+    "交": "Characters:交",
+    "享": "Characters:享",
+    "人": "Characters:人",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "仍": "Characters:仍",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "价": "Characters:价",
+    "任": "Characters:任",
+    "众": "Characters:众",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "传": "Characters:传",
+    "但": "Characters:但",
+    "位": "Characters:位",
+    "体": "Characters:体",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "供": "Characters:供",
+    "依": "Characters:依",
+    "促": "Characters:促",
+    "保": "Characters:保",
+    "借": "Characters:借",
+    "停": "Characters:停",
+    "健": "Characters:健",
+    "像": "Characters:像",
+    "儿": "Characters:儿",
+    "全": "Characters:全",
+    "六": "Characters:六",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "再": "Characters:再",
+    "写": "Characters:写",
+    "冷": "Characters:冷",
+    "准": "Characters:准",
+    "凉": "Characters:凉",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "刚": "Characters:刚",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "制": "Characters:制",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "包": "Characters:包",
+    "化": "Characters:化",
+    "区": "Characters:区",
+    "十": "Characters:十",
+    "半": "Characters:半",
+    "单": "Characters:单",
+    "卖": "Characters:卖",
+    "博": "Characters:博",
+    "却": "Characters:却",
+    "厅": "Characters:厅",
+    "历": "Characters:历",
+    "原": "Characters:原",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "又": "Characters:又",
+    "友": "Characters:友",
+    "反": "Characters:反",
+    "发": "Characters:发",
+    "口": "Characters:口",
+    "古": "Characters:古",
+    "可": "Characters:可",
+    "史": "Characters:史",
+    "叶": "Characters:叶",
+    "号": "Characters:号",
+    "吃": "Characters:吃",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "吸": "Characters:吸",
+    "员": "Characters:员",
+    "周": "Characters:周",
+    "味": "Characters:味",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "品": "Characters:品",
+    "响": "Characters:响",
+    "商": "Characters:商",
+    "啊": "Characters:啊",
+    "善": "Characters:善",
+    "喜": "Characters:喜",
+    "因": "Characters:因",
+    "团": "Characters:团",
+    "园": "Characters:园",
+    "固": "Characters:固",
+    "图": "Characters:图",
+    "土": "Characters:土",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "城": "Characters:城",
+    "壤": "Characters:壤",
+    "声": "Characters:声",
+    "处": "Characters:处",
+    "备": "Characters:备",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "夜": "Characters:夜",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "奇": "Characters:奇",
+    "套": "Characters:套",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "富": "Characters:富",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "尝": "Characters:尝",
+    "就": "Characters:就",
+    "居": "Characters:居",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "巧": "Characters:巧",
+    "己": "Characters:己",
+    "市": "Characters:市",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "并": "Characters:并",
+    "幸": "Characters:幸",
+    "应": "Characters:应",
+    "店": "Characters:店",
+    "度": "Characters:度",
+    "座": "Characters:座",
+    "康": "Characters:康",
+    "建": "Characters:建",
+    "开": "Characters:开",
+    "当": "Characters:当",
+    "彩": "Characters:彩",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "快": "Characters:快",
+    "念": "Characters:念",
+    "怪": "Characters:怪",
+    "总": "Characters:总",
+    "息": "Characters:息",
+    "情": "Characters:情",
+    "惠": "Characters:惠",
+    "想": "Characters:想",
+    "愉": "Characters:愉",
+    "意": "Characters:意",
+    "慢": "Characters:慢",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "所": "Characters:所",
+    "手": "Characters:手",
+    "技": "Characters:技",
+    "把": "Characters:把",
+    "拍": "Characters:拍",
+    "拥": "Characters:拥",
+    "括": "Characters:括",
+    "拿": "Characters:拿",
+    "掌": "Characters:掌",
+    "提": "Characters:提",
+    "摊": "Characters:摊",
+    "支": "Characters:支",
+    "收": "Characters:收",
+    "改": "Characters:改",
+    "故": "Characters:故",
+    "效": "Characters:效",
+    "教": "Characters:教",
+    "文": "Characters:文",
+    "方": "Characters:方",
+    "旁": "Characters:旁",
+    "既": "Characters:既",
+    "日": "Characters:日",
+    "时": "Characters:时",
+    "春": "Characters:春",
+    "是": "Characters:是",
+    "普": "Characters:普",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "服": "Characters:服",
+    "末": "Characters:末",
+    "术": "Characters:术",
+    "机": "Characters:机",
+    "材": "Characters:材",
+    "束": "Characters:束",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "杯": "Characters:杯",
+    "松": "Characters:松",
+    "果": "Characters:果",
+    "树": "Characters:树",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "根": "Characters:根",
+    "格": "Characters:格",
+    "桌": "Characters:桌",
+    "档": "Characters:档",
+    "棵": "Characters:棵",
+    "植": "Characters:植",
+    "楼": "Characters:楼",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "步": "Characters:步",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "求": "Characters:求",
+    "汉": "Characters:汉",
+    "汤": "Characters:汤",
+    "没": "Characters:没",
+    "油": "Characters:油",
+    "法": "Characters:法",
+    "泡": "Characters:泡",
+    "注": "Characters:注",
+    "活": "Characters:活",
+    "济": "Characters:济",
+    "浓": "Characters:浓",
+    "消": "Characters:消",
+    "淡": "Characters:淡",
+    "深": "Characters:深",
+    "清": "Characters:清",
+    "渐": "Characters:渐",
+    "温": "Characters:温",
+    "游": "Characters:游",
+    "演": "Characters:演",
+    "点": "Characters:点",
+    "热": "Characters:热",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "爽": "Characters:爽",
+    "片": "Characters:片",
+    "版": "Characters:版",
+    "物": "Characters:物",
+    "特": "Characters:特",
+    "独": "Characters:独",
+    "环": "Characters:环",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "甜": "Characters:甜",
+    "生": "Characters:生",
+    "留": "Characters:留",
+    "的": "Characters:的",
+    "盒": "Characters:盒",
+    "相": "Characters:相",
+    "省": "Characters:省",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "知": "Characters:知",
+    "福": "Characters:福",
+    "秀": "Characters:秀",
+    "秋": "Characters:秋",
+    "科": "Characters:科",
+    "称": "Characters:称",
+    "程": "Characters:程",
+    "穿": "Characters:穿",
+    "立": "Characters:立",
+    "站": "Characters:站",
+    "竟": "Characters:竟",
+    "笔": "Characters:笔",
+    "筑": "Characters:筑",
+    "简": "Characters:简",
+    "精": "Characters:精",
+    "繁": "Characters:繁",
+    "级": "Characters:级",
+    "纷": "Characters:纷",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "络": "Characters:络",
+    "绝": "Characters:绝",
+    "统": "Characters:统",
+    "网": "Characters:网",
+    "美": "Characters:美",
+    "老": "Characters:老",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "聊": "Characters:聊",
+    "脚": "Characters:脚",
+    "腻": "Characters:腻",
+    "自": "Characters:自",
+    "色": "Characters:色",
+    "艺": "Characters:艺",
+    "茶": "Characters:茶",
+    "荣": "Characters:荣",
+    "落": "Characters:落",
+    "藏": "Characters:藏",
+    "虽": "Characters:虽",
+    "街": "Characters:街",
+    "衣": "Characters:衣",
+    "装": "Characters:装",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "观": "Characters:观",
+    "视": "Characters:视",
+    "觉": "Characters:觉",
+    "角": "Characters:角",
+    "计": "Characters:计",
+    "议": "Characters:议",
+    "讲": "Characters:讲",
+    "许": "Characters:许",
+    "设": "Characters:设",
+    "诗": "Characters:诗",
+    "该": "Characters:该",
+    "语": "Characters:语",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "课": "Characters:课",
+    "象": "Characters:象",
+    "质": "Characters:质",
+    "购": "Characters:购",
+    "贴": "Characters:贴",
+    "贵": "Characters:贵",
+    "赛": "Characters:赛",
+    "赞": "Characters:赞",
+    "赢": "Characters:赢",
+    "走": "Characters:走",
+    "赶": "Characters:赶",
+    "起": "Characters:起",
+    "踏": "Characters:踏",
+    "车": "Characters:车",
+    "轻": "Characters:轻",
+    "较": "Characters:较",
+    "辆": "Characters:辆",
+    "边": "Characters:边",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "近": "Characters:近",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "追": "Characters:追",
+    "适": "Characters:适",
+    "通": "Characters:通",
+    "逛": "Characters:逛",
+    "遍": "Characters:遍",
+    "道": "Characters:道",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "酒": "Characters:酒",
+    "醒": "Characters:醒",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "钟": "Characters:钟",
+    "钱": "Characters:钱",
+    "错": "Characters:错",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "闹": "Characters:闹",
+    "闻": "Characters:闻",
+    "队": "Characters:队",
+    "附": "Characters:附",
+    "随": "Characters:随",
+    "集": "Characters:集",
+    "静": "Characters:静",
+    "面": "Characters:面",
+    "音": "Characters:音",
+    "题": "Characters:题",
+    "颜": "Characters:颜",
+    "风": "Characters:风",
+    "飘": "Characters:飘",
+    "餐": "Characters:餐",
+    "饮": "Characters:饮",
+    "饿": "Characters:饿",
+    "馆": "Characters:馆",
+    "香": "Characters:香",
+    "验": "Characters:验",
+    "高": "Characters:高",
+    "魅": "Characters:魅",
+    "鼓": "Characters:鼓"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Second HSK 5 judgment lesson covering 22 descriptive and evaluative words.",
+      "focus": "Contrast 高级 (\"high-level/advanced/senior\" courses, skills, hotels) with 高档 (\"upscale/luxury\" goods, restaurants) and 高效 (\"high-efficiency\")."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2244",
+          "hanzi": "淡",
+          "pinyin": "dàn",
+          "meaning_en": "insipid",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-2244-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这汤味道太淡了。",
+              "pinyin": "Zhè tāng wèidào tài dàn le.",
+              "english": "This soup tastes too bland.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2244-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她喜欢颜色淡一点儿的衣服。",
+              "pinyin": "Tā xǐhuan yánsè dàn yìdiǎnr de yīfu.",
+              "english": "She prefers clothes in lighter colors.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2244
+            }
+          ]
+        },
+        {
+          "id": "w-2276",
+          "hanzi": "点心",
+          "pinyin": "diǎnxin",
+          "meaning_en": "light refreshments",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-2276-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们买点儿点心吧。",
+              "pinyin": "Wǒmen mǎi diǎn ér diǎnxin ba.",
+              "english": "Let's buy some snacks.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2276-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "会议结束后，工作人员准备了茶和点心。",
+              "pinyin": "Huìyì jiéshù hòu, gōngzuò rényuán zhǔnbèi le chá hé diǎnxin.",
+              "english": "After the meeting, staff prepared tea and light refreshments.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2276
+            }
+          ]
+        },
+        {
+          "id": "w-2289",
+          "hanzi": "动人",
+          "pinyin": "dòngrén",
+          "meaning_en": "touching",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-2289-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个故事真动人。",
+              "pinyin": "Zhège gùshi zhēn dòngrén.",
+              "english": "This story is so moving.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2289-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她的演讲十分动人，赢得了全场掌声。",
+              "pinyin": "Tā de yǎnjiǎng shífēn dòngrén, yíngdé le quán chǎng zhǎngshēng.",
+              "english": "Her speech was moving and won applause from the audience.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2289
+            }
+          ]
+        },
+        {
+          "id": "w-2296",
+          "hanzi": "独特",
+          "pinyin": "dútè",
+          "meaning_en": "unique; distinctive",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-2296-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个设计真独特。",
+              "pinyin": "Zhège shèjì zhēn dútè.",
+              "english": "This design is very distinctive.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2296-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这座建筑具有独特的艺术风格。",
+              "pinyin": "Zhè zuò jiànzhù jùyǒu dútè de yìshù fēnggé.",
+              "english": "The building has a distinctive artistic style.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2296
+            }
+          ]
+        },
+        {
+          "id": "w-2314",
+          "hanzi": "二手",
+          "pinyin": "èrshǒu",
+          "meaning_en": "indirectly acquired",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-2314-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这辆二手车多少钱？",
+              "pinyin": "Zhè liàng èrshǒu chē duōshao qián?",
+              "english": "How much is this used car?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2314-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "购买二手商品时应注意质量问题。",
+              "pinyin": "Gòumǎi èrshǒu shāngpǐn shí yīng zhùyì zhìliàng wèntí.",
+              "english": "Pay attention to quality when buying secondhand goods.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2314
+            }
+          ]
+        },
+        {
+          "id": "w-2318",
+          "hanzi": "发达",
+          "pinyin": "fādá",
+          "meaning_en": "well-developed; flourishing",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-2318-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个城市很发达。",
+              "pinyin": "Zhège chéngshì hěn fādá.",
+              "english": "This city is highly developed.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2318-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "当地拥有较为发达的交通网络。",
+              "pinyin": "Dāngdì yōngyǒu jiào wèi fādá de jiāotōng wǎngluò.",
+              "english": "The area has a relatively advanced transport network.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2318
+            }
+          ]
+        },
+        {
+          "id": "w-2329",
+          "hanzi": "繁荣",
+          "pinyin": "fánróng",
+          "meaning_en": "prosperous; booming (economy)",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-2329-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里的商业很繁荣。",
+              "pinyin": "Zhèlǐ de shāngyè hěn fánróng.",
+              "english": "Business is thriving here.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2329-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "交通改善促进了当地经济的繁荣。",
+              "pinyin": "Jiāotōng gǎishàn cùjìn le dāngdì jīngjì de fánróng.",
+              "english": "Improvements in transportation helped the local economy prosper.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2329
+            }
+          ]
+        },
+        {
+          "id": "w-2330",
+          "hanzi": "反",
+          "pinyin": "fǎn",
+          "meaning_en": "opposite; reversed; the wrong way round; to oppose",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "verb",
+            "adverb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-2330-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的衣服穿反了！",
+              "pinyin": "Nǐ de yīfu chuān fǎn le!",
+              "english": "You've put your clothes on the wrong way round!",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2330-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他把地图拿反了，结果走错了方向。",
+              "pinyin": "Tā bǎ dìtú ná fǎn le, jiéguǒ zǒucuò le fāngxiàng.",
+              "english": "He held the map upside down and ended up going the wrong way.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2330
+            }
+          ]
+        },
+        {
+          "id": "w-2355",
+          "hanzi": "分享",
+          "pinyin": "fēnxiǎng",
+          "meaning_en": "to share (let others have some of something good)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-2355-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把照片分享给我吧。",
+              "pinyin": "Bǎ zhàopiàn fēnxiǎng gěi wǒ ba.",
+              "english": "Share the photo with me.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2355-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "参与者在会上分享了自己的学习经验。",
+              "pinyin": "Cānyù zhě zài huì shàng fēnxiǎng le zìjǐ de xuéxí jīngyàn.",
+              "english": "Participants shared their learning experiences at the meeting.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2355
+            }
+          ]
+        },
+        {
+          "id": "w-2356",
+          "hanzi": "纷纷",
+          "pinyin": "fēnfēn",
+          "meaning_en": "one after another",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "adverb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-2356-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "大家纷纷站起来。",
+              "pinyin": "Dàjiā fēnfēn zhàn qǐlái.",
+              "english": "Everyone stood up one after another.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2356-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "听到消息后，居民纷纷走出家门。",
+              "pinyin": "Tīng dào xiāoxi hòu, jūmín fēnfēn zǒu chū jiā mén.",
+              "english": "After hearing the news, residents came out of their homes one after another.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2356
+            }
+          ]
+        },
+        {
+          "id": "w-2368",
+          "hanzi": "福",
+          "pinyin": "fú",
+          "meaning_en": "good fortune; blessing",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-2368-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "过年门上要贴个“福”字。",
+              "pinyin": "Guònián mén shàng yào tiē ge “fú” zì.",
+              "english": "For Lunar New Year, we put the character for good fortune on the door.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2368-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "在传统文化中，福包括平安、健康和幸福。",
+              "pinyin": "Zài chuántǒng wénhuà zhōng, fú bāokuò píng’ān, jiànkāng hé xìngfú.",
+              "english": "In traditional culture, good fortune encompasses peace, health, and happiness.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2368
+            }
+          ]
+        },
+        {
+          "id": "w-2374",
+          "hanzi": "富",
+          "pinyin": "fù",
+          "meaning_en": "rich; wealthy",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-2374-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这家人很富。",
+              "pinyin": "Zhè jiārén hěn fù.",
+              "english": "This family is wealthy.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2374-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这座城市的居民渐渐富起来了。",
+              "pinyin": "Zhè zuò chéngshì de jūmín jiànjiàn fù qǐlái le.",
+              "english": "Residents of this city have gradually become wealthier.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2374
+            }
+          ]
+        },
+        {
+          "id": "w-2375",
+          "hanzi": "富有",
+          "pinyin": "fùyǒu",
+          "meaning_en": "wealthy; to be rich in; to have plenty of",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-2375-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "她真是个富有想象力的人。",
+              "pinyin": "Tā zhēn shì ge fùyǒu xiǎngxiànglì de rén.",
+              "english": "She's a really imaginative person.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2375-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这座城市富有历史文化特色。",
+              "pinyin": "Zhè zuò chéngshì fùyǒu lìshǐ wénhuà tèsè.",
+              "english": "The city has rich historical and cultural characteristics.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2375
+            }
+          ]
+        },
+        {
+          "id": "w-2385",
+          "hanzi": "刚好",
+          "pinyin": "gānghǎo",
+          "meaning_en": "just",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "adverb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-2385-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我刚好有时间。",
+              "pinyin": "Wǒ gānghǎo yǒushí jiān.",
+              "english": "I happen to have time.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2385-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "会议结束时，他刚好赶到会场。",
+              "pinyin": "Huìyì jiéshù shí, tā gānghǎo gǎn dào huì chǎng.",
+              "english": "He arrived at the venue just as the meeting ended.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2385
+            }
+          ]
+        },
+        {
+          "id": "w-2387",
+          "hanzi": "高档",
+          "pinyin": "gāodàng",
+          "meaning_en": "superior quality",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-2387-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这家店卖高档衣服。",
+              "pinyin": "Zhè jiā diàn mài gāodàng yīfu.",
+              "english": "This store sells high-end clothing.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2387-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家酒店提供高档餐饮服务。",
+              "pinyin": "Zhè jiā jiǔdiàn tígōng gāodàng cānyǐn fúwù.",
+              "english": "This hotel provides upscale dining services.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2387
+            }
+          ]
+        },
+        {
+          "id": "w-2389",
+          "hanzi": "高级",
+          "pinyin": "gāojí",
+          "meaning_en": "high level",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-2389-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是高级课程吗？",
+              "pinyin": "Zhè shì gāojí kèchéng ma?",
+              "english": "Is this an advanced course?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2389-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校开设了面向高级学习者的课程。",
+              "pinyin": "Xuéxiào kāi shè le miànxiàng gāojí xuéxí zhě de kèchéng.",
+              "english": "The school offers courses for advanced learners.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2389
+            }
+          ]
+        },
+        {
+          "id": "w-2391",
+          "hanzi": "高效",
+          "pinyin": "gāoxiào",
+          "meaning_en": "efficient",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-2391-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个办法很高效。",
+              "pinyin": "Zhège bànfǎ hěn gāoxiào.",
+              "english": "This approach is very efficient.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2391-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "合理分工有助于建立高效的团队。",
+              "pinyin": "Hélǐ fēn gōng yǒuzhùyú jiànlì gāoxiào de tuánduì.",
+              "english": "A sensible division of labor helps build an efficient team.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2391
+            }
+          ]
+        },
+        {
+          "id": "w-2396",
+          "hanzi": "格外",
+          "pinyin": "géwài",
+          "meaning_en": "especially",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-2396-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今天格外冷。",
+              "pinyin": "Jīntiān géwài lěng.",
+              "english": "It is especially cold today.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2396-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她对这次机会格外重视。",
+              "pinyin": "Tā duì zhè cì jīhuì géwài zhòngshì.",
+              "english": "She attaches particular importance to this opportunity.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2396
+            }
+          ]
+        },
+        {
+          "id": "w-2403",
+          "hanzi": "根",
+          "pinyin": "gēn",
+          "meaning_en": "root; classifier for long thin objects",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "classifier"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-2403-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这棵树的根很深。",
+              "pinyin": "Zhè kē shù de gēn hěn shēn.",
+              "english": "This tree has deep roots.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2403-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "植物的根可以从土壤中吸收水分。",
+              "pinyin": "Zhíwù de gēn kěyǐ cóng tǔ rǎng zhōng xīshōu shuǐfèn.",
+              "english": "Plant roots absorb water from the soil.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2403
+            }
+          ]
+        },
+        {
+          "id": "w-2422",
+          "hanzi": "古",
+          "pinyin": "gǔ",
+          "meaning_en": "ancient; old",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-2422-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喜欢读古诗吗？",
+              "pinyin": "Nǐ xǐhuan dú gǔshī ma?",
+              "english": "Do you like reading classical poetry?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2422-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "该地区仍保留着许多古建筑。",
+              "pinyin": "Gāi dìqū réng bǎoliú zhe xǔduō gǔ jiànzhù.",
+              "english": "The area still preserves many ancient buildings.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2422
+            }
+          ]
+        },
+        {
+          "id": "w-2424",
+          "hanzi": "古老",
+          "pinyin": "gǔlǎo",
+          "meaning_en": "ancient",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-2424-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这座城市很古老。",
+              "pinyin": "Zhè zuò chéngshì hěn gǔlǎo.",
+              "english": "This city is ancient.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2424-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "博物馆展出了许多古老的工具。",
+              "pinyin": "Bówùguǎn zhǎnchū le xǔduō gǔlǎo de gōngjù.",
+              "english": "The museum exhibited many ancient tools.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2424
+            }
+          ]
+        },
+        {
+          "id": "w-2430",
+          "hanzi": "怪",
+          "pinyin": "guài",
+          "meaning_en": "strange; to blame",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "verb",
+            "adverb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-2430-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别怪他，他也不知道。",
+              "pinyin": "Bié guài tā, tā yě bù zhīdào.",
+              "english": "Don't blame him; he didn't know either.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2430-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她总觉得这个声音有点儿怪。",
+              "pinyin": "Tā zǒng juéde zhège shēngyīn yǒudiǎnr guài.",
+              "english": "She always finds this sound a little strange.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2430
+            }
+          ]
+        },
+        {
+          "id": "w-1399",
+          "hanzi": "精彩",
+          "pinyin": "jīngcǎi",
+          "meaning_en": "exciting; brilliant",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-1399-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "比赛真精彩！",
+              "pinyin": "Bǐsài zhēn jīngcǎi!",
+              "english": "What an exciting game!",
+              "teaching_note": "Short Anki-focused spoken use of 精彩; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1399-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这场演出十分精彩。",
+              "pinyin": "Zhè chǎng yǎnchū shífēn jīngcǎi.",
+              "english": "This performance was outstanding.",
+              "teaching_note": "Plain descriptive or narrative use of 精彩; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1399
+            }
+          ]
+        },
+        {
+          "id": "w-1503",
+          "hanzi": "美丽",
+          "pinyin": "měilì",
+          "meaning_en": "beautiful",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-1503-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你真美丽！",
+              "pinyin": "Nǐ zhēn měilì!",
+              "english": "You're beautiful!",
+              "teaching_note": "Short Anki-focused spoken use of 美丽; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1503-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这里的春天十分美丽。",
+              "pinyin": "Zhèlǐ de chūntiān shífēn měilì.",
+              "english": "Spring here is very beautiful.",
+              "teaching_note": "Plain descriptive or narrative use of 美丽; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1503
+            }
+          ]
+        },
+        {
+          "id": "w-1882",
+          "hanzi": "优秀",
+          "pinyin": "yōuxiù",
+          "meaning_en": "excellent; outstanding",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-1882-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你真优秀！",
+              "pinyin": "Nǐ zhēn yōuxiù!",
+              "english": "You're excellent!",
+              "teaching_note": "Short Anki-focused spoken use of 优秀; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1882-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她是一位优秀的学生。",
+              "pinyin": "Tā shì yí wèi yōuxiù de xuéshēng.",
+              "english": "She is an excellent student.",
+              "teaching_note": "Plain descriptive or narrative use of 优秀; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1882
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 淡 (dàn)",
+        "explanation": "淡 (dàn) means “insipid” (adjective).",
+        "example_id": "ex-2244-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 点心 (diǎnxin)",
+        "explanation": "点心 (diǎnxin) means “light refreshments” (noun).",
+        "example_id": "ex-2276-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2244-1",
+      "ex-2276-1",
+      "ex-2289-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do stall owners warmly share with guests according to paragraph 2?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "The making process of their items (制作过程).",
+          "explanation": "Paragraph 2 says 摊主们热情地和客人分享制作过程."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 独特, 分享, and 古老 or 高效.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "这座古老的城市有着独特的文化魅力，游客们纷纷拍照并在网上分享所见所闻。",
+          "explanation": "Use descriptive and social verbs accurately."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which adjective means \"unique / distinctive\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "古老",
+              "pinyin": "gǔlǎo",
+              "meaning_en": "ancient"
+            },
+            {
+              "id": "b",
+              "hanzi": "独特",
+              "pinyin": "dútè",
+              "meaning_en": "unique"
+            },
+            {
+              "id": "c",
+              "hanzi": "繁荣",
+              "pinyin": "fánróng",
+              "meaning_en": "prosperous"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "独特 means unique or distinctive."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which adjective means \"efficient / high-efficiency\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "高档",
+              "pinyin": "gāodàng",
+              "meaning_en": "upscale"
+            },
+            {
+              "id": "b",
+              "hanzi": "高级",
+              "pinyin": "gāojí",
+              "meaning_en": "advanced"
+            },
+            {
+              "id": "c",
+              "hanzi": "高效",
+              "pinyin": "gāoxiào",
+              "meaning_en": "efficient"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "高效 means high-efficiency."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which verb means \"to share (with others)\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "分享",
+              "pinyin": "fēnxiǎng",
+              "meaning_en": "share"
+            },
+            {
+              "id": "b",
+              "hanzi": "纷纷",
+              "pinyin": "fēnfēn",
+              "meaning_en": "one after another"
+            },
+            {
+              "id": "c",
+              "hanzi": "刚好",
+              "pinyin": "gānghǎo",
+              "meaning_en": "just right"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "分享 means to share."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Strolling Through a Prosperous Old Quarter",
+        "context_en": "Two friends visit a historic neighborhood, try light snacks, and chat about modern efficiency vs. ancient charm.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "这条古老的商业街真是又繁荣又安静！虽然旁边就是发达的科技区，但这里依然保留着独特的风格。",
+            "pinyin": "Zhè tiáo gǔlǎo de shāngyèjiē zhēn shì yòu fánróng yòu ānjìng! Suīrán pángbiān jiùshì fādá de kējìqū, dàn zhèlǐ yīrán bǎoliúzhe dútè de fēnggé.",
+            "english": "This ancient commercial street is both prosperous and peaceful! Though a well-developed tech zone is right next door, it still preserves a unique style."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是啊，你看街口那家卖传统点心的老店，味道清淡不油腻，价格也不像高档餐厅那么贵，大家纷纷买来和朋友分享。",
+            "pinyin": "Shì a, nǐ kàn jiēkǒu nà jiā mài chuántǒng diǎnxin de lǎodiàn, wèidào qīngdàn bù yóunì, jiàgé yě bú xiàng gāodàng cāntīng nàme guì, dàjiā fēnfēn mǎilái hé péngyou fēnxiǎng.",
+            "english": "Yes! Look at that old shop at the street corner selling traditional pastries—light, not greasy, and not pricey like upscale restaurants; people keep buying them to share with friends."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "我刚好也饿了，咱们买一盒尝尝！对了，前面那家二手书店听说有很多绝版老书，特别富有文化气息。",
+            "pinyin": "Wǒ gānghǎo yě è le, zánmen mǎi yì hé chángchang! Duìle, qiánmiàn nà jiā èrshǒu shūdiàn tīngshuō yǒu hěn duō juébǎn lǎoshū, tèbié fùyǒu wénhuà qìxī.",
+            "english": "I happen to be hungry too—let’s buy a box to try! By the way, that secondhand bookstore ahead reportedly has many out-of-print old books, rich in cultural atmosphere."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "走！工作时追求高效固然好，周末在这么动人的老街慢下来，心里反而觉得格外踏实、有福气。",
+            "pinyin": "Zǒu! Gōngzuò shí zhuīqiú gāoxiào gùrán hǎo, zhōumò zài zhème dòngrén de lǎojiē màn xiàlái, xīnli fǎn’ér juéde géwài tāshi, yǒu fúqi.",
+            "english": "Let’s go! Pursuing high efficiency at work is good, yet slowing down on weekends in such a touching old street makes you feel especially grounded and blessed."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Distinguishing 高-adjectives: 高级 / 高档 / 高效",
+          "explanation_en": "高级 = advanced/senior/high-grade (高级汉语, 高级工程师), 高档 = upscale/high-end consumer goods/venues (高档服装), 高效 = efficient (高效工作).",
+          "pattern_hanzi": "高级 + 课程 / 高档 + 餐厅 / 高效 + 完成",
+          "pattern_pinyin": "gāojí + kèchéng / gāodàng + cāntīng / gāoxiào + wánchéng",
+          "pattern_pseudo_translation": "advanced + course / upscale + restaurant / efficiently + finish",
+          "examples": [
+            {
+              "hanzi": "这套高效的工作方法帮团队省了一半时间。",
+              "pinyin": "Zhè tào gāoxiào de gōngzuò fāngfǎ bāng tuánduì shěng le yíbàn shíjiān.",
+              "english": "This efficient work method saved the team half its time."
+            },
+            {
+              "hanzi": "那家高档酒店旁边其实有不少实惠又美味的小吃店。",
+              "pinyin": "Nà jiā gāodàng jiǔdiàn pángbiān qíshí yǒu bùshǎo shíhuì yòu měiwèi de xiǎochīdiàn.",
+              "english": "Next to that upscale hotel there are actually plenty of affordable, delicious snack shops."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Expressing abundance, uniqueness, and sharing: 富有 / 独特 / 格外 / 纷纷",
+          "explanation_en": "富有 + 经验/魅力 (\"rich in\"), 独特 (\"unique\"), 格外 + adj (\"especially/all the more\"), 纷纷 + verb (\"one after another\" by a group).",
+          "pattern_hanzi": "富有 + 魅力 / 风格 + 独特 / 格外 + <Adj> / 大家 + 纷纷 + <Verb>",
+          "pattern_pinyin": "fùyǒu + mèilì / fēnggé + dútè / géwài + <Adj> / dàjiā + fēnfēn + <Verb>",
+          "pattern_pseudo_translation": "rich in + charm / style + unique / especially + <Adj> / everyone + one after another + <Verb>",
+          "examples": [
+            {
+              "hanzi": "听完这位老艺术家的故事，观众纷纷鼓掌称赞。",
+              "pinyin": "Tīngwán zhè wèi lǎo yìshùjiā de gùshi, guānzhòng fēnfēn gǔzhǎng chēngzàn.",
+              "english": "After hearing this veteran artist’s story, the audience applauded and praised one after another."
+            },
+            {
+              "hanzi": "秋天夜里的风格外凉爽，最适合泡茶聊天。",
+              "pinyin": "Qiūtiān yèlǐ de fēng géwài liángshuǎng, zuì shìhé pàochá liáotiān.",
+              "english": "Autumn night breezes are especially cool, perfect for brewing tea and chatting."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 淡, 二手, 怪, 根, and 刚好.",
+        "model": {
+          "hanzi": "这杯茶泡得有点儿淡，再加点儿茶叶吧。",
+          "pinyin": "Zhè bēi chá pào de yǒudiǎnr dàn, zài jiā diǎnr cháyè ba.",
+          "english": "This cup of tea is brewed a bit weak—add a few more tea leaves."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say buying secondhand textbooks saves money and is eco-friendly.",
+            "model_answer": {
+              "hanzi": "买二手教材既省钱又环保，在校园里很普遍。",
+              "pinyin": "Mǎi èrshǒu jiàocái jì shěngqián yòu huánbǎo, zài xiàoyuán lǐ hěn pǔbiàn.",
+              "english": "Buying secondhand textbooks saves money and is eco-friendly, and is common on campus."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say strangely, the alarm clock rang at six, yet nobody woke up.",
+            "model_answer": {
+              "hanzi": "怪了，闹钟六点准时响了，竟然没人醒。",
+              "pinyin": "Guài le, nàozhōng liù diǎn zhǔnshí xiǎng le, jìngrán méi rén xǐng.",
+              "english": "Strange—the alarm rang on time at six, yet unexpectedly nobody woke up."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say I happened to have two pens, so I lent one to my deskmate.",
+            "model_answer": {
+              "hanzi": "我包里刚好有两支笔，就借了一根给同桌。",
+              "pinyin": "Wǒ bāo lǐ gānghǎo yǒu liǎng zhī bǐ, jiù jiè le yì gēn gěi tóngzhuō.",
+              "english": "I happened to have two pens in my bag, so I lent one to my deskmate."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Why Old Markets Still Charm Modern Cities",
+        "paragraphs": [
+          {
+            "hanzi": "在经济高度发达的大都市里，高档商场和现代化写字楼随处可见，但人们周末却往往格外喜欢去逛古老的市集或二手市场。原因很简单：那里富有浓浓的生活气息，每件手工作品和老物件都有自己独特的故事。",
+            "pinyin": "Zài jīngjì gāodù fādá de dà dūshì lǐ, gāodàng shāngchǎng hé xiàndàihuà xiězìlóu suíchù kějiàn, dàn rénmen zhōumò què wǎngwǎng géwài xǐhuan qù guàng gǔlǎo de shìjí huò èrshǒu shìchǎng. Yuányīn hěn jiǎndān: nàlǐ fùyǒu nóngnóng de shēnghuó qìxī, měi jiàn shǒugōng zuòpǐn hé lǎo wùjiàn dōu yǒu zìjǐ dútè de gùshi.",
+            "english": "In economically developed metropolises, upscale malls and modern office towers are everywhere, yet on weekends people are often especially fond of browsing ancient markets or secondhand fairs. The reason is simple: they are rich in everyday life, and every handmade piece and old item has its own unique story."
+          },
+          {
+            "hanzi": "摊主们热情地和客人分享制作过程，街边小店飘着清淡甜美的点心香味，游客们纷纷停下脚步拍照留念。繁荣不仅体现在高楼与高效之中，更藏在这样动人而有温度的日常角落里。",
+            "pinyin": "Tānzhǔmen rèqíng de hé kèrén fēnxiǎng zhìzuò guòchéng, jiēbiān xiǎodiàn piāozhe qīngdàn tiánměi de diǎnxin xiāngwèi, yóukèmen fēnfēn tíngxià jiǎobù pāizhào liúniàn. Fánróng bùjǐn tǐxiàn zài gāolóu yǔ gāoxiào zhīzhōng, gèng cáng zài zhèyàng dòngrén ér yǒu wēndù de rìcháng jiǎoluò lǐ.",
+            "english": "Stall owners warmly share how items are made, corner shops waft the light, sweet scent of pastries, and tourists stop one after another to take photos. Prosperity isn’t shown only in tall buildings and high efficiency—it also hides in touching, warm everyday corners like these."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "Why do city people especially enjoy visiting old markets or secondhand fairs on weekends?",
+            "answer_en": "They are rich in everyday life, and every item has its own unique story."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "Where else does prosperity hide besides tall buildings and high efficiency?",
+            "answer_en": "In touching, warm everyday corners (动人而有温度的日常角落里)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe a traditional street, market, or snack you like using 古老, 独特, and 点心 or 二手.",
+          "model_answer": {
+            "hanzi": "我家附近有条古老的小街，周末常有二手书摊，街角那家老字号点心味道清淡又独特。",
+            "pinyin": "Wǒ jiā fùjìn yǒu tiáo gǔlǎo de xiǎojiē, zhōumò cháng yǒu èrshǒu shūtān, jiējiǎo nà jiā lǎozìhào diǎnxin wèidào qīngdàn yòu dútè.",
+            "english": "Near my home is an ancient little street; on weekends there are secondhand bookstalls, and the corner heritage pastry shop has a light, unique taste."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Talk about sharing experiences or efficiency using 分享, 高效, and 格外.",
+          "model_answer": {
+            "hanzi": "和同事分享高效的工作技巧后，大家完成任务轻松多了，心情也格外愉快。",
+            "pinyin": "Hé tóngshì fēnxiǎng gāoxiào de gōngzuò jìqiǎo hòu, dàjiā wánchéng rènwu qīngsōng duō le, xīnqíng yě géwài yúkuài.",
+            "english": "After sharing efficient work tips with colleagues, everyone finished tasks much more easily and felt especially cheerful."
+          }
+        }
+      ],
+      "common_pitfall": "反 means \"opposite / reverse\" (相反, 反过来) or \"rebel/oppose\" (反对); 怪 means \"strange\" (奇怪) or \"blame\" (别怪我).",
+      "pronunciation_focus": "点心 (diǎnxin) ends in a neutral syllable; 繁荣 (fánróng) uses two rising second tones.",
+      "review": {
+        "can_do": [
+          "Contrast 高级, 高档, and 高效.",
+          "Use 独特, 发达, 繁荣, 古老, and 富有.",
+          "Use 分享, 纷纷, 格外, 刚好, 淡, and 二手."
+        ],
+        "entry_ids": [
+          2244,
+          2276,
+          2289,
+          2296,
+          2314,
+          2318,
+          2329,
+          2330,
+          2355,
+          2356,
+          2368,
+          2374,
+          2375,
+          2385,
+          2387,
+          2389,
+          2391,
+          2396,
+          2403,
+          2422,
+          2424,
+          2430
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-qualities-and-evaluations-part-2--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-qualities-and-evaluations-part-2--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-qualities-and-evaluations-part-2--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-qualities-and-evaluations-part-2--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Distinguishing 高-adjectives: 高级 / 高档 / 高效",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-qualities-and-evaluations-part-2--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Expressing abundance, uniqueness, and sharing: 富有 / 独特 / 格外 / 纷纷",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-qualities-and-evaluations-part-2--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-qualities-and-evaluations-part-2--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say buying secondhand textbooks saves money and is eco-friendly.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-qualities-and-evaluations-part-2--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say strangely, the alarm clock rang at six, yet nobody woke up.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-qualities-and-evaluations-part-2--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say I happened to have two pens, so I lent one to my deskmate.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-qualities-and-evaluations-part-2--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-qualities-and-evaluations-part-2--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: Why do city people especially enjoy visiting old markets or secondhand fairs on weekends?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-qualities-and-evaluations-part-2--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: Where else does prosperity hide besides tall buildings and high efficiency?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-qualities-and-evaluations-part-2--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-qualities-and-evaluations-part-2--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe a traditional street, market, or snack you like using 古老, 独特, and 点心 or 二手.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-qualities-and-evaluations-part-2--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Talk about sharing experiences or efficiency using 分享, 高效, and 格外.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-qualities-and-evaluations-part-2--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-qualities-and-evaluations-part-2--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-qualities-and-evaluations-part-2--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-qualities-and-evaluations-part-2--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-qualities-and-evaluations-part-2--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-qualities-and-evaluations-part-2--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which adjective means \"unique / distinctive\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-qualities-and-evaluations-part-2--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which adjective means \"efficient / high-efficien",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-qualities-and-evaluations-part-2--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to share (with others)\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-qualities-and-evaluations-part-2--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-qualities-and-evaluations-part-2--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 24
+}

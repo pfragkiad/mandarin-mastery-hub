@@ -1,0 +1,1937 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-abstract-concepts-part-12",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Abstract Concepts, Systems & Ideas (Part 12)",
+    "subtitle": "Factors, courage, advantages, principles, and wishes",
+    "description": "Discuss key elements and principles using 因素, 勇气, 用法, 用户, 用途, 优势, 原则, 愿望, 在内, 哲学, 整体, 整整, and 证书.",
+    "slug": "hsk5-abstract-concepts-part-12"
+  },
+  "classification": {
+    "primary_topic_id": "abstract-concepts",
+    "topic_ids": [
+      "abstract-concepts"
+    ],
+    "tags": [
+      "abstract",
+      "principles",
+      "strategy"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Analyze factors, principles, and advantage: 因素, 勇气, 用法, 用户, 用品, 用途, 优势, 原则, 愿望, 在内, 哲学, 整体, 整整, and 证书.",
+    "Use everyday nouns in context: 音量, 邮局, 邮票, 幼儿园, 圆, and 掌声."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "业": "Characters:业",
+    "东": "Characters:东",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "争": "Characters:争",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "些": "Characters:些",
+    "产": "Characters:产",
+    "亮": "Characters:亮",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "介": "Characters:介",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "价": "Characters:价",
+    "份": "Characters:份",
+    "企": "Characters:企",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "位": "Characters:位",
+    "低": "Characters:低",
+    "体": "Characters:体",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "例": "Characters:例",
+    "保": "Characters:保",
+    "信": "Characters:信",
+    "候": "Characters:候",
+    "值": "Characters:值",
+    "做": "Characters:做",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "共": "Characters:共",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "典": "Characters:典",
+    "内": "Characters:内",
+    "决": "Characters:决",
+    "准": "Characters:准",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "则": "Characters:则",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "制": "Characters:制",
+    "刻": "Characters:刻",
+    "前": "Characters:前",
+    "剧": "Characters:剧",
+    "力": "Characters:力",
+    "办": "Characters:办",
+    "功": "Characters:功",
+    "助": "Characters:助",
+    "努": "Characters:努",
+    "势": "Characters:势",
+    "勇": "Characters:勇",
+    "包": "Characters:包",
+    "化": "Characters:化",
+    "半": "Characters:半",
+    "单": "Characters:单",
+    "却": "Characters:却",
+    "原": "Characters:原",
+    "去": "Characters:去",
+    "又": "Characters:又",
+    "友": "Characters:友",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "变": "Characters:变",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "台": "Characters:台",
+    "司": "Characters:司",
+    "各": "Characters:各",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "否": "Characters:否",
+    "吧": "Characters:吧",
+    "含": "Characters:含",
+    "听": "Characters:听",
+    "告": "Characters:告",
+    "员": "Characters:员",
+    "呢": "Characters:呢",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "响": "Characters:响",
+    "哲": "Characters:哲",
+    "售": "Characters:售",
+    "商": "Characters:商",
+    "因": "Characters:因",
+    "园": "Characters:园",
+    "困": "Characters:困",
+    "图": "Characters:图",
+    "圆": "Characters:圆",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "均": "Characters:均",
+    "坚": "Characters:坚",
+    "基": "Characters:基",
+    "声": "Characters:声",
+    "备": "Characters:备",
+    "复": "Characters:复",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "套": "Characters:套",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "始": "Characters:始",
+    "子": "Characters:子",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "守": "Characters:守",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "寄": "Characters:寄",
+    "密": "Characters:密",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "局": "Characters:局",
+    "居": "Characters:居",
+    "工": "Characters:工",
+    "己": "Characters:己",
+    "已": "Characters:已",
+    "师": "Characters:师",
+    "希": "Characters:希",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "幼": "Characters:幼",
+    "广": "Characters:广",
+    "应": "Characters:应",
+    "店": "Characters:店",
+    "度": "Characters:度",
+    "延": "Characters:延",
+    "开": "Characters:开",
+    "张": "Characters:张",
+    "当": "Characters:当",
+    "形": "Characters:形",
+    "影": "Characters:影",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "念": "Characters:念",
+    "忽": "Characters:忽",
+    "思": "Characters:思",
+    "惯": "Characters:惯",
+    "意": "Characters:意",
+    "愿": "Characters:愿",
+    "懈": "Characters:懈",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "户": "Characters:户",
+    "所": "Characters:所",
+    "手": "Characters:手",
+    "才": "Characters:才",
+    "技": "Characters:技",
+    "把": "Characters:把",
+    "报": "Characters:报",
+    "括": "Characters:括",
+    "拿": "Characters:拿",
+    "持": "Characters:持",
+    "挥": "Characters:挥",
+    "掌": "Characters:掌",
+    "控": "Characters:控",
+    "推": "Characters:推",
+    "播": "Characters:播",
+    "操": "Characters:操",
+    "收": "Characters:收",
+    "放": "Characters:放",
+    "效": "Characters:效",
+    "教": "Characters:教",
+    "敢": "Characters:敢",
+    "敲": "Characters:敲",
+    "整": "Characters:整",
+    "料": "Characters:料",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "无": "Characters:无",
+    "既": "Characters:既",
+    "日": "Characters:日",
+    "旧": "Characters:旧",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "暖": "Characters:暖",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "望": "Characters:望",
+    "期": "Characters:期",
+    "末": "Characters:末",
+    "本": "Characters:本",
+    "术": "Characters:术",
+    "机": "Characters:机",
+    "杂": "Characters:杂",
+    "材": "Characters:材",
+    "束": "Characters:束",
+    "来": "Characters:来",
+    "松": "Characters:松",
+    "极": "Characters:极",
+    "构": "Characters:构",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "标": "Characters:标",
+    "样": "Characters:样",
+    "格": "Characters:格",
+    "案": "Characters:案",
+    "款": "Characters:款",
+    "正": "Characters:正",
+    "每": "Characters:每",
+    "毕": "Characters:毕",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "求": "Characters:求",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "泛": "Characters:泛",
+    "活": "Characters:活",
+    "清": "Characters:清",
+    "温": "Characters:温",
+    "漂": "Characters:漂",
+    "演": "Characters:演",
+    "点": "Characters:点",
+    "烈": "Characters:烈",
+    "热": "Characters:热",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "特": "Characters:特",
+    "状": "Characters:状",
+    "率": "Characters:率",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "申": "Characters:申",
+    "电": "Characters:电",
+    "画": "Characters:画",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "益": "Characters:益",
+    "盘": "Characters:盘",
+    "目": "Characters:目",
+    "直": "Characters:直",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "眼": "Characters:眼",
+    "着": "Characters:着",
+    "码": "Characters:码",
+    "研": "Characters:研",
+    "确": "Characters:确",
+    "票": "Characters:票",
+    "种": "Characters:种",
+    "科": "Characters:科",
+    "究": "Characters:究",
+    "竞": "Characters:竞",
+    "第": "Characters:第",
+    "等": "Characters:等",
+    "简": "Characters:简",
+    "系": "Characters:系",
+    "素": "Characters:素",
+    "纪": "Characters:纪",
+    "纸": "Characters:纸",
+    "细": "Characters:细",
+    "终": "Characters:终",
+    "绍": "Characters:绍",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "统": "Characters:统",
+    "续": "Characters:续",
+    "群": "Characters:群",
+    "翻": "Characters:翻",
+    "老": "Characters:老",
+    "考": "Characters:考",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "脱": "Characters:脱",
+    "自": "Characters:自",
+    "苦": "Characters:苦",
+    "荣": "Characters:荣",
+    "莫": "Characters:莫",
+    "蕴": "Characters:蕴",
+    "行": "Characters:行",
+    "表": "Characters:表",
+    "裹": "Characters:裹",
+    "西": "Characters:西",
+    "要": "Characters:要",
+    "视": "Characters:视",
+    "觉": "Characters:觉",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "言": "Characters:言",
+    "誉": "Characters:誉",
+    "计": "Characters:计",
+    "认": "Characters:认",
+    "让": "Characters:让",
+    "讲": "Characters:讲",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "证": "Characters:证",
+    "评": "Characters:评",
+    "词": "Characters:词",
+    "试": "Characters:试",
+    "诚": "Characters:诚",
+    "该": "Characters:该",
+    "详": "Characters:详",
+    "语": "Characters:语",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "读": "Characters:读",
+    "调": "Characters:调",
+    "质": "Characters:质",
+    "费": "Characters:费",
+    "资": "Characters:资",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "轻": "Characters:轻",
+    "辛": "Characters:辛",
+    "过": "Characters:过",
+    "近": "Characters:近",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "送": "Characters:送",
+    "适": "Characters:适",
+    "途": "Characters:途",
+    "通": "Characters:通",
+    "造": "Characters:造",
+    "道": "Characters:道",
+    "遵": "Characters:遵",
+    "那": "Characters:那",
+    "邮": "Characters:邮",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "采": "Characters:采",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "销": "Characters:销",
+    "错": "Characters:错",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "附": "Characters:附",
+    "难": "Characters:难",
+    "集": "Characters:集",
+    "需": "Characters:需",
+    "面": "Characters:面",
+    "音": "Characters:音",
+    "项": "Characters:项",
+    "须": "Characters:须",
+    "顾": "Characters:顾",
+    "颖": "Characters:颖",
+    "题": "Characters:题",
+    "验": "Characters:验",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Twelfth HSK 5 abstract concepts lesson covering 20 words on strategy, principles, and everyday life.",
+      "focus": "Distinguish 用法 (\"how to use / usage\"), 用途 (\"use / application / purpose\"), and 用户 (\"user\"); contrast 原则 (\"principle\") with 哲学 (\"philosophy\")."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-3372",
+          "hanzi": "因素",
+          "pinyin": "yīnsù",
+          "meaning_en": "element",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3372-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是什么因素造成的？",
+              "pinyin": "Zhè shì shénme yīnsù zàochéng de?",
+              "english": "What factors caused this?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3372-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究分析了影响就业的主要因素。",
+              "pinyin": "Yánjiū fēnxī le yǐngxiǎng jiùyè de zhǔyào yīnsù.",
+              "english": "The study analyzed the main factors affecting employment.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3372
+            }
+          ]
+        },
+        {
+          "id": "w-3373",
+          "hanzi": "音量",
+          "pinyin": "yīnliàng",
+          "meaning_en": "loudness",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3373-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把音量调低点儿。",
+              "pinyin": "Bǎ yīnliàng diào dī diǎn ér.",
+              "english": "Turn the volume down a bit.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3373-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公共场所应适当控制播放设备的音量。",
+              "pinyin": "Gōnggòng chǎngsuǒ yīng shìdàng kòngzhì bōfàng shèbèi de yīnliàng.",
+              "english": "The volume of playback devices should be kept moderate in public places.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3373
+            }
+          ]
+        },
+        {
+          "id": "w-3390",
+          "hanzi": "勇气",
+          "pinyin": "yǒngqì",
+          "meaning_en": "courage",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3390-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你要有勇气试一试。",
+              "pinyin": "Nǐ yào yǒu yǒngqì shì yī shì.",
+              "english": "Have the courage to try!",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3390-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "面对困难，他表现出了极大的勇气。",
+              "pinyin": "Miànduì kùnnan, tā biǎoxiàn chū le jí dà de yǒngqì.",
+              "english": "He showed great courage in the face of difficulties.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3390
+            }
+          ]
+        },
+        {
+          "id": "w-3391",
+          "hanzi": "用法",
+          "pinyin": "yòngfǎ",
+          "meaning_en": "usage",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3391-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个词有什么用法？",
+              "pinyin": "Zhège cí yǒu shénme yòngfǎ?",
+              "english": "How is this word used?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3391-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "教材对这一语法结构的用法进行了说明。",
+              "pinyin": "Jiàocái duì zhè yī yǔfǎ jiégòu de yòngfǎ jìnxíng le shuōmíng.",
+              "english": "The textbook explains how this grammatical structure is used.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3391
+            }
+          ]
+        },
+        {
+          "id": "w-3392",
+          "hanzi": "用户",
+          "pinyin": "yònghù",
+          "meaning_en": "user",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3392-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个平台有多少用户？",
+              "pinyin": "Zhège píngtái yǒu duōshao yònghù?",
+              "english": "How many users does this platform have?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3392-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "系统要求用户定期更新密码。",
+              "pinyin": "Xìtǒng yāoqiú yònghù dìngqī gēngxīn mìmǎ.",
+              "english": "The system requires users to update their passwords regularly.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3392
+            }
+          ]
+        },
+        {
+          "id": "w-3394",
+          "hanzi": "用品",
+          "pinyin": "yòngpǐn",
+          "meaning_en": "articles for use",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3394-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这些是学生用品吗？",
+              "pinyin": "Zhèxiē shì xuéshēng yòngpǐn ma?",
+              "english": "Are these school supplies?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3394-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "该商店主要销售各种日常生活用品。",
+              "pinyin": "Gāi shāngdiàn zhǔyào xiāoshòu gèzhǒng rìcháng shēnghuó yòngpǐn.",
+              "english": "The shop mainly sells everyday household supplies.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3394
+            }
+          ]
+        },
+        {
+          "id": "w-3395",
+          "hanzi": "用途",
+          "pinyin": "yòngtú",
+          "meaning_en": "use; application",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3395-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个东西有什么用途？",
+              "pinyin": "Zhège dōngxi yǒu shénme yòngtú?",
+              "english": "What is this item used for?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3395-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究人员介绍了该材料的多种用途。",
+              "pinyin": "Yánjiū rényuán jièshào le gāi cáiliào de duō zhǒng yòngtú.",
+              "english": "Researchers described the material's various uses.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3395
+            }
+          ]
+        },
+        {
+          "id": "w-3399",
+          "hanzi": "优势",
+          "pinyin": "yōushì",
+          "meaning_en": "superiority",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3399-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们的优势是什么？",
+              "pinyin": "Wǒmen de yōushì shì shénme?",
+              "english": "What are our advantages?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3399-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这项技术的主要优势在于效率高。",
+              "pinyin": "Zhè xiàng jìshù de zhǔyào yōushì zàiyú xiàolǜ gāo.",
+              "english": "The technology's principal advantage is its efficiency.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3399
+            }
+          ]
+        },
+        {
+          "id": "w-3404",
+          "hanzi": "邮局",
+          "pinyin": "yóujú",
+          "meaning_en": "post office",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3404-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "附近有邮局吗？",
+              "pinyin": "Fùjìn yǒu yóujú ma?",
+              "english": "Is there a post office nearby?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3404-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "居民可以在邮局寄送包裹和信件。",
+              "pinyin": "Jūmín kěyǐ zài yóujú jì sòng bāoguǒ hé xìn jiàn.",
+              "english": "Residents can send parcels and letters at the post office.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3404
+            }
+          ]
+        },
+        {
+          "id": "w-3405",
+          "hanzi": "邮票",
+          "pinyin": "yóupiào",
+          "meaning_en": "(postage) stamp",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3405-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这张邮票真漂亮。",
+              "pinyin": "Zhè zhāng yóupiào zhēn piàoliang.",
+              "english": "This postage stamp is beautiful.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3405-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他收集了不同年代发行的邮票。",
+              "pinyin": "Tā shōují le bù tóng niándài fā xíng de yóupiào.",
+              "english": "He collected stamps issued in different decades.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3405
+            }
+          ]
+        },
+        {
+          "id": "w-3415",
+          "hanzi": "幼儿园",
+          "pinyin": "yòu’éryuán",
+          "meaning_en": "kindergarten",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3415-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "孩子上幼儿园了吗？",
+              "pinyin": "Háizi shàng yòu'éryuán le ma?",
+              "english": "Has the child started kindergarten?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3415-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这所幼儿园有一个大操场。",
+              "pinyin": "Zhè suǒ yòu'éryuán yǒu yí ge dà cāochǎng.",
+              "english": "This kindergarten has a large playground.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3415
+            }
+          ]
+        },
+        {
+          "id": "w-3432",
+          "hanzi": "原则",
+          "pinyin": "yuánzé",
+          "meaning_en": "principle",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3432-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你同意这个原则吗？",
+              "pinyin": "Nǐ tóngyì zhège yuánzé ma?",
+              "english": "Do you agree with this principle?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3432-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公司制定了明确的工作原则。",
+              "pinyin": "Gōngsī zhìdìng le míngquè de gōngzuò yuánzé.",
+              "english": "The company established clear operating principles.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3432
+            }
+          ]
+        },
+        {
+          "id": "w-3433",
+          "hanzi": "圆",
+          "pinyin": "yuán",
+          "meaning_en": "circle",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adjective"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3433-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个盘子是圆的吗？",
+              "pinyin": "Zhège pánzi shì yuán de ma?",
+              "english": "Is this plate round?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3433-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "设计师在图案中采用了圆和方两种形状。",
+              "pinyin": "Shèjì shī zài tú àn zhōng cǎiyòng le yuán hé fāng liǎng zhǒng xíngzhuàng.",
+              "english": "The designer used both circular and square shapes in the pattern.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3433
+            }
+          ]
+        },
+        {
+          "id": "w-3435",
+          "hanzi": "愿望",
+          "pinyin": "yuànwàng",
+          "meaning_en": "desire",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3435-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你最大的愿望是什么？",
+              "pinyin": "Nǐ zuì dà de yuànwàng shì shénme?",
+              "english": "What's your greatest wish?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3435-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她希望通过努力实现自己的愿望。",
+              "pinyin": "Tā xīwàng tōngguò nǔlì shíxiàn zìjǐ de yuànwàng.",
+              "english": "She hopes to fulfill her wish through hard work.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3435
+            }
+          ]
+        },
+        {
+          "id": "w-3444",
+          "hanzi": "在内",
+          "pinyin": "zàinèi",
+          "meaning_en": "(included) in it",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3444-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你也包括在内吗？",
+              "pinyin": "Nǐ yě bāokuò zàinèi ma?",
+              "english": "Are you included too?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3444-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "所有费用均已包含在内。",
+              "pinyin": "Suǒyǒu fèiyong jūn yǐ bāohán zàinèi.",
+              "english": "All fees are included.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3444
+            }
+          ]
+        },
+        {
+          "id": "w-3473",
+          "hanzi": "掌声",
+          "pinyin": "zhǎngshēng",
+          "meaning_en": "applause",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3473-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "大家给了她热烈的掌声。",
+              "pinyin": "Dàjiā gěi le tā rèliè de zhǎngshēng.",
+              "english": "Everyone applauded her enthusiastically.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3473-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "演讲结束后，会场响起了长时间的掌声。",
+              "pinyin": "Yǎnjiǎng jiéshù hòu, huì chǎng xiǎng qǐ le cháng shíjiān de zhǎngshēng.",
+              "english": "Sustained applause filled the venue after the speech.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3473
+            }
+          ]
+        },
+        {
+          "id": "w-3480",
+          "hanzi": "哲学",
+          "pinyin": "zhéxué",
+          "meaning_en": "philosophy",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3480-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你读过哲学书吗？",
+              "pinyin": "Nǐ dú guo zhéxué shū ma?",
+              "english": "Have you read philosophy books?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3480-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他在大学研究哲学。",
+              "pinyin": "Tā zài dàxué yánjiū zhéxué.",
+              "english": "He studies philosophy at university.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3480
+            }
+          ]
+        },
+        {
+          "id": "w-3491",
+          "hanzi": "整体",
+          "pinyin": "zhěngtǐ",
+          "meaning_en": "whole entity",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3491-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "要从整体来看。",
+              "pinyin": "Yào cóng zhěngtǐ lái kàn.",
+              "english": "We need to look at the whole picture.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3491-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "报告从整体角度评价了项目效果。",
+              "pinyin": "Bàogào cóng zhěngtǐ jiǎodù píngjià le xiàngmù xiàoguǒ.",
+              "english": "The report evaluated the project's impact as a whole.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3491
+            }
+          ]
+        },
+        {
+          "id": "w-3492",
+          "hanzi": "整整",
+          "pinyin": "zhěngzhěng",
+          "meaning_en": "a full …; a whole … (emphasizes a quantity)",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3492-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们等了整整两小时！",
+              "pinyin": "Wǒmen děng le zhěngzhěng liǎng xiǎoshí!",
+              "english": "We waited a full two hours!",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3492-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他整整用了三年完成这项研究。",
+              "pinyin": "Tā zhěngzhěng yòng le sān nián wánchéng zhè xiàng yánjiū.",
+              "english": "He spent a full three years completing the research.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3492
+            }
+          ]
+        },
+        {
+          "id": "w-3495",
+          "hanzi": "证书",
+          "pinyin": "zhèngshū",
+          "meaning_en": "credentials",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3495-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的毕业证书拿到了吗？",
+              "pinyin": "Nǐ de bìyè zhèngshū ná dào le ma?",
+              "english": "Have you received your graduation certificate?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3495-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "申请材料中必须附上相关资格证书。",
+              "pinyin": "Shēnqǐng cáiliào zhōng bìxū fù shàng xiāngguān zīgé zhèngshū.",
+              "english": "Relevant qualification certificates must be attached to the application.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3495
+            }
+          ]
+        },
+        {
+          "id": "w-1160",
+          "hanzi": "电视剧",
+          "pinyin": "diànshìjù",
+          "meaning_en": "TV drama",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "examples": [
+            {
+              "id": "ex-1160-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你看电视剧吗？",
+              "pinyin": "Nǐ kàn diànshìjù ma?",
+              "english": "Do you watch TV dramas?",
+              "teaching_note": "Short Anki-focused spoken use of 电视剧; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1160-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这部电视剧很长。",
+              "pinyin": "Zhè bù diànshìjù hěn cháng.",
+              "english": "This television series is long.",
+              "teaching_note": "Plain descriptive or narrative use of 电视剧; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1160
+            }
+          ]
+        },
+        {
+          "id": "w-1580",
+          "hanzi": "敲",
+          "pinyin": "qiāo",
+          "meaning_en": "knock; tap",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-1580-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "先敲门吧。",
+              "pinyin": "Xiān qiāo mén ba.",
+              "english": "Knock first.",
+              "teaching_note": "Short Anki-focused spoken use of 敲; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1580-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他轻轻敲了三下门。",
+              "pinyin": "Tā qīng qīng qiāo le sān xià mén.",
+              "english": "He knocked softly on the door three times.",
+              "teaching_note": "Plain descriptive or narrative use of 敲; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1580
+            }
+          ]
+        },
+        {
+          "id": "w-1995",
+          "hanzi": "作用",
+          "pinyin": "zuòyòng",
+          "meaning_en": "function; effect; role",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1995-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "有什么作用？",
+              "pinyin": "Yǒu shénme zuòyòng?",
+              "english": "What's its function?",
+              "teaching_note": "Short Anki-focused spoken use of 作用; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1995-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个办法起了很大的作用。",
+              "pinyin": "Zhège bànfǎ qǐ le hěn dà de zuòyòng.",
+              "english": "This approach had a major effect.",
+              "teaching_note": "Plain descriptive or narrative use of 作用; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1995
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 因素 (yīnsù)",
+        "explanation": "因素 (yīnsù) means “element” (noun).",
+        "example_id": "ex-3372-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 音量 (yīnliàng)",
+        "explanation": "音量 (yīnliàng) means “loudness” (noun).",
+        "example_id": "ex-3373-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-3372-1",
+      "ex-3373-1",
+      "ex-3390-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "Why do people who value only partial advantages struggle to go far?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Because they overlook overall coordination (整体配合).",
+          "explanation": "Paragraph 1 states 只看重眼前的局部优势，却忽略了整体配合，结果很难走远."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 原则, 因素, and 优势 or 整体.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "坚持质量第一的原则是企业成功的关键因素，这样才能保持整体竞争优势。",
+          "explanation": "Use 原则, 因素, and 优势 accurately."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"purpose / use / application\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "用法",
+              "pinyin": "yòngfǎ",
+              "meaning_en": "usage"
+            },
+            {
+              "id": "b",
+              "hanzi": "用途",
+              "pinyin": "yòngtú",
+              "meaning_en": "purpose/use"
+            },
+            {
+              "id": "c",
+              "hanzi": "用户",
+              "pinyin": "yònghù",
+              "meaning_en": "user"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "用途 means purpose or application."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which noun means \"principle\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "原则",
+              "pinyin": "yuánzé",
+              "meaning_en": "principle"
+            },
+            {
+              "id": "b",
+              "hanzi": "愿望",
+              "pinyin": "yuànwàng",
+              "meaning_en": "wish"
+            },
+            {
+              "id": "c",
+              "hanzi": "哲学",
+              "pinyin": "zhéxué",
+              "meaning_en": "philosophy"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "原则 means principle."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which noun means \"advantage / superiority\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "因素",
+              "pinyin": "yīnsù",
+              "meaning_en": "factor"
+            },
+            {
+              "id": "b",
+              "hanzi": "勇气",
+              "pinyin": "yǒngqì",
+              "meaning_en": "courage"
+            },
+            {
+              "id": "c",
+              "hanzi": "优势",
+              "pinyin": "yōushì",
+              "meaning_en": "advantage"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "优势 means advantage."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Principles and Advantages of a Great Product",
+        "context_en": "Two product managers talk after a product award ceremony about user-centered principles and team courage.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "听到全场响起热烈掌声，拿到这份荣誉证书的那一刻，我才觉得整整一年的辛苦都值了！",
+            "pinyin": "Tīngdào quánchǎng xiǎngqǐ rèliè zhǎngshēng, nádào zhè fèn róngyù zhèngshū de nà yí kè, wǒ cái juéde zhěngzhěng yì nián de xīnkǔ dōu zhí le!",
+            "english": "Hearing the warm applause across the hall and receiving this honor certificate, I felt a whole year of hard work was truly worth it!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "其实能脱颖而出，最关键的因素是我们坚持“以用户为中心”的设计原则，把整体体验做到位。",
+            "pinyin": "Qíshí néng tuōyǐng-érchū, zuì guānjiàn de yīnsù shì wǒmen jiānchí “yǐ yònghù wéi zhōngxīn” de shèjì yuánzé, bǎ zhěngtǐ tǐyàn zuò dàowèi.",
+            "english": "Actually the key factor in standing out is sticking to our \"user-centered\" design principle and getting the overall experience right."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "没错，这款工具用法简单、用途广泛，既有技术优势，又照顾到了包括老年人在内的所有群体。",
+            "pinyin": "Méicuò, zhè kuǎn gōngjù yòngfǎ jiǎndān, yòngtú guǎngfàn, jì yǒu jìshù yōushì, yòu zhàogù dào le bāokuò lǎoniánrén zàinèi de suǒyǒu qúntǐ.",
+            "english": "Right, this tool has simple usage and wide applications—it has technical advantages while caring for all groups, including seniors."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "当年大家敢于推翻旧方案重新开始，真需要不少勇气。希望让科技更温暖的愿望能一直延续下去！",
+            "pinyin": "Dāngnián dàjiā gǎnyú tuīfān jiù fāng’àn chóngxīn kāishǐ, zhēn xūyào bù shǎo yǒngqì. Xīwàng ràng kējì gèng wēnnuǎn de yuànwàng néng yìzhí yánxù xiàqù!",
+            "english": "Back then, daring to scrap the old plan and start over took real courage. May our wish to make technology warmer continue on!"
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Distinguishing 用法, 用途, 用户, and 用品",
+          "explanation_en": "用法 = usage / how to use; 用途 = purpose / application; 用户 = user/customer; 用品 = daily articles/supplies (办公用品).",
+          "pattern_hanzi": "具体 + 用法 / 主要 + 用途 / 目标 + 用户 / 办公 + 用品",
+          "pattern_pinyin": "jùtǐ + yòngfǎ / zhǔyào + yòngtú / mùbiāo + yònghù / bàngōng + yòngpǐn",
+          "pattern_pseudo_translation": "specific + usage / main + purpose / target + user / office + supplies",
+          "examples": [
+            {
+              "hanzi": "说明书详细介绍了这件日常用品的多种用途和正确用法。",
+              "pinyin": "Shuōmíngshū xiángxì jièshào le zhè jiàn rìcháng yòngpǐn de duōzhǒng yòngtú hé zhèngquè yòngfǎ.",
+              "english": "The manual details the multiple uses and proper usage of this daily item."
+            },
+            {
+              "hanzi": "只有了解不同用户的真实习惯，才能发挥产品的最大优势。",
+              "pinyin": "Zhǐyào liǎojiě bùtóng yònghù de zhēnshí xíguàn, cái néng fāhuī chǎnpǐn de zuì dà yōushì.",
+              "english": "Only by understanding real habits of different users can a product bring its greatest advantage into play."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Inclusive scope and duration: 包括……在内 / 整整 / 原则",
+          "explanation_en": "包括 X 在内 = including X; 整整 + Duration/Number = a full/whole ...; 原则 = principle (坚持原则, 原则上).",
+          "pattern_hanzi": "包括 + <Noun> + 在内 / 整整 + <Duration> / 坚持 + 原则",
+          "pattern_pinyin": "bāokuò + <Noun> + zàinèi / zhěngzhěng + <Duration> / jiānchí + yuánzé",
+          "pattern_pseudo_translation": "including + <Noun> + inside / whole + <Duration> / uphold + principle",
+          "examples": [
+            {
+              "hanzi": "为了那项语言证书，她整整准备了半年，包括周末在内从不松懈。",
+              "pinyin": "Wèile nà xiàng yǔyán zhèngshū, tā zhěngzhěng zhǔnbèi le bàn nián, bāokuò zhōumò zàinèi cóng bù sōngxiè.",
+              "english": "For that language certificate, she prepared for a full half year, never slacking off including weekends."
+            },
+            {
+              "hanzi": "无论什么时候，做人做事都应该坚持诚信这一基本原则。",
+              "pinyin": "Wúlùn shénme shíhou, zuòrén zuòshì dōu yīnggāi jiānchí chéngxìn zhè yì jīběn yuánzé.",
+              "english": "At all times, one should uphold the basic principle of integrity in life and work."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 音量, 邮局, 邮票, 幼儿园, and 圆.",
+        "model": {
+          "hanzi": "请把手机音量调小一点，大家正在看书呢。",
+          "pinyin": "Qǐng bǎ shǒujī yīnliàng tiáoxiǎo yìdiǎn, dàjiā zhèngzài kànshū ne.",
+          "english": "Please turn down your phone volume a little; everyone is reading."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say he went to the post office to buy commemorative stamps.",
+            "model_answer": {
+              "hanzi": "他专门去邮局买了一套纪念邮票。",
+              "pinyin": "Tā zhuānmén qù yóujú mǎi le yí tào jìniàn yóupiào.",
+              "english": "He made a special trip to the post office to buy a set of commemorative stamps."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say kindergarten kids drew round moons on paper.",
+            "model_answer": {
+              "hanzi": "幼儿园的小朋友在纸上画了圆圆的月亮。",
+              "pinyin": "Yòu’éryuán de xiǎopéngyou zài zhǐ shàng huà le yuányuán de yuèliang.",
+              "english": "Kindergarten children drew round moons on paper."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say overall philosophy guides how we weigh multiple factors.",
+            "model_answer": {
+              "hanzi": "整体哲学思考能帮我们理清复杂问题的关键因素。",
+              "pinyin": "Zhěngtǐ zhéxué sīkǎo néng bāng wǒmen lǐqīng fùzá wèntí de guānjiàn yīnsù.",
+              "english": "Holistic philosophical thinking helps us sort out key factors in complex problems."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Courage, Principles, and the Bigger Picture",
+        "paragraphs": [
+          {
+            "hanzi": "决定一件事能否成功，往往取决于多方面因素，其中最重要的莫过于做人的原则与面对变化的勇气。很多人只看重眼前的局部优势，却忽略了整体配合，结果很难走远。",
+            "pinyin": "Juédìng yí jiàn shì néngfǒu chénggōng, wǎngwǎng qǔjuéyú duō fāngmiàn yīnsù, qízhōng zuì zhòngyào de mòguòyú zuòrén de yuánzé yǔ miànduì biànhuà de yǒngqì. Hěn duō rén zhǐ kànzhòng yǎnqián de júbù yōushì, què hūlüè le zhěngtǐ pèihé, jiéguǒ hěn nán zǒu yuǎn.",
+            "english": "Whether something succeeds depends on many factors, none more important than personal principles and courage in the face of change. Many people value only immediate partial advantages while overlooking overall coordination, making it hard to go far."
+          },
+          {
+            "hanzi": "生活中其实蕴含着简单的哲学：把包括自己在内的每个人的需求都放在心上，整整坚持做好一件事。当你的努力真正帮助到他人，实现共同愿望的那天，掌声与认可自然会到来。",
+            "pinyin": "Shēnghuó zhōng qíshí yùnhánzhe jiǎndān de zhéxué: bǎ bāokuò zìjǐ zàinèi de měi ge rén de xūqiú dōu fàng zài xīnshàng, zhěngzhěng jiānchí zuòhǎo yí jiàn shì. Dāng nǐ de nǔlì zhēnzhèng bāngzhù dào tārén, shíxiàn gòngtóng yuànwàng de nà tiān, zhǎngshēng yǔ rènkě zìrán huì dàolái.",
+            "english": "Life holds a simple philosophy: keep everyone’s needs—including your own—at heart, and persist steadily in doing one thing well. When your efforts truly help others and fulfill shared wishes, applause and recognition will naturally arrive."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What are the two most important factors for success according to paragraph 1?",
+            "answer_en": "Personal principles (原则) and courage in the face of change (勇气)."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "When will applause and recognition naturally arrive?",
+            "answer_en": "When your efforts truly help others and fulfill shared wishes."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe a product or tool you recommend using 用户, 用法, 用途, and 优势.",
+          "model_answer": {
+            "hanzi": "这款词典对语言学习用户特别友好，用法简单，用途又多，最大的优势是例句地道。",
+            "pinyin": "Zhè kuǎn cídiǎn duì yǔyán xuéxí yònghù tèbié yǒuhǎo, yòngfǎ jiǎndān, yòngtú yòu duō, zuì dà de yōushì shì lìjù dìdao.",
+            "english": "This dictionary is very friendly to language-learning users: simple usage, many purposes, and its biggest advantage is authentic examples."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Talk about an important factor in teamwork using 因素, 原则, and 整体.",
+          "model_answer": {
+            "hanzi": "我认为合作成功的决定因素是遵守共同原则，始终从整体利益出发。",
+            "pinyin": "Wǒ rènwéi hézuò chénggōng de juédìng yīnsù shì zūnshǒu gòngtóng yuánzé, shǐzhōng cóng zhěngtǐ lìyì chūfā.",
+            "english": "I think the decisive factor in successful cooperation is following shared principles and always starting from overall interests."
+          }
+        }
+      ],
+      "common_pitfall": "用法 is \"how to use it\" (用法说明); 用途 is \"what it is used for\" (用途广泛).",
+      "pronunciation_focus": "整整 (zhěngzhěng) shifts the first syllable to 2nd tone in rapid speech (zhéngzhěng); 证书 (zhèngshū) is 4th + 1st tone.",
+      "review": {
+        "can_do": [
+          "Distinguish 用法, 用途, 用户, and 用品.",
+          "Use 因素, 勇气, 优势, 原则, 愿望, and 整体.",
+          "Use 包括……在内, 整整, 哲学, and 证书."
+        ],
+        "entry_ids": [
+          3372,
+          3373,
+          3390,
+          3391,
+          3392,
+          3394,
+          3395,
+          3399,
+          3404,
+          3405,
+          3415,
+          3432,
+          3433,
+          3435,
+          3444,
+          3473,
+          3480,
+          3491,
+          3492,
+          3495
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-abstract-concepts-part-12--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-abstract-concepts-part-12--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-abstract-concepts-part-12--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-abstract-concepts-part-12--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Distinguishing 用法, 用途, 用户, and 用品",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-abstract-concepts-part-12--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Inclusive scope and duration: 包括……在内 / 整整 / 原则",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-abstract-concepts-part-12--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-abstract-concepts-part-12--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say he went to the post office to buy commemorative stamps.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-abstract-concepts-part-12--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say kindergarten kids drew round moons on paper.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-abstract-concepts-part-12--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say overall philosophy guides how we weigh multiple factors.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-abstract-concepts-part-12--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-abstract-concepts-part-12--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What are the two most important factors for success according to paragraph 1?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-abstract-concepts-part-12--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: When will applause and recognition naturally arrive?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-abstract-concepts-part-12--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-abstract-concepts-part-12--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe a product or tool you recommend using 用户, 用法, 用途, and 优势.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-abstract-concepts-part-12--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Talk about an important factor in teamwork using 因素, 原则, and 整体.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-abstract-concepts-part-12--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-abstract-concepts-part-12--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-abstract-concepts-part-12--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-abstract-concepts-part-12--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-abstract-concepts-part-12--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-abstract-concepts-part-12--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"purpose / use / application\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-abstract-concepts-part-12--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"principle\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-abstract-concepts-part-12--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"advantage / superiority\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-abstract-concepts-part-12--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-abstract-concepts-part-12--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 24
+}

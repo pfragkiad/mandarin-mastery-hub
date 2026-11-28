@@ -1,0 +1,1899 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-trade-brands-and-markets",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Trade, Brands, Markets & Goods",
+    "subtitle": "E-commerce, convenience stores, parcels, promotions, and trades",
+    "description": "Talk about e-commerce, parcels, topping up credit, promotions, expiring dates, trades/industries, and transactions.",
+    "slug": "hsk5-trade-brands-and-markets"
+  },
+  "classification": {
+    "primary_topic_id": "shopping-money",
+    "topic_ids": [
+      "shopping-money"
+    ],
+    "tags": [
+      "commerce",
+      "shopping",
+      "e-commerce"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "shopping-commerce",
+    "subtopic_ids": [
+      "shopping-commerce"
+    ]
+  },
+  "learning_objectives": [
+    "Discuss modern shopping and e-commerce: 包裹, 便利店, 产品, 充值, 出售, 促销, 单, 电商, and 货物.",
+    "Talk about transactions, industries, and obligations: 到期, 付出, 负担, 行, 行业, 交易, and 开业.",
+    "Use formal and social verbs: 讲究, 看望, and 令."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "业": "Characters:业",
+    "两": "Characters:两",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "久": "Characters:久",
+    "么": "Characters:么",
+    "乎": "Characters:乎",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "争": "Characters:争",
+    "事": "Characters:事",
+    "二": "Characters:二",
+    "于": "Characters:于",
+    "互": "Characters:互",
+    "交": "Characters:交",
+    "产": "Characters:产",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "仓": "Characters:仓",
+    "仔": "Characters:仔",
+    "他": "Characters:他",
+    "付": "Characters:付",
+    "代": "Characters:代",
+    "令": "Characters:令",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "价": "Characters:价",
+    "份": "Characters:份",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "位": "Characters:位",
+    "低": "Characters:低",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "依": "Characters:依",
+    "便": "Characters:便",
+    "促": "Characters:促",
+    "俗": "Characters:俗",
+    "信": "Characters:信",
+    "候": "Characters:候",
+    "值": "Characters:值",
+    "做": "Characters:做",
+    "停": "Characters:停",
+    "儿": "Characters:儿",
+    "元": "Characters:元",
+    "充": "Characters:充",
+    "入": "Characters:入",
+    "公": "Characters:公",
+    "六": "Characters:六",
+    "共": "Characters:共",
+    "兴": "Characters:兴",
+    "兼": "Characters:兼",
+    "写": "Characters:写",
+    "减": "Characters:减",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "划": "Characters:划",
+    "列": "Characters:列",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "努": "Characters:努",
+    "包": "Characters:包",
+    "区": "Characters:区",
+    "医": "Characters:医",
+    "十": "Characters:十",
+    "单": "Characters:单",
+    "卖": "Characters:卖",
+    "卡": "Characters:卡",
+    "卫": "Characters:卫",
+    "厅": "Characters:厅",
+    "厚": "Characters:厚",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "及": "Characters:及",
+    "双": "Characters:双",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "台": "Characters:台",
+    "叶": "Characters:叶",
+    "号": "Characters:号",
+    "司": "Characters:司",
+    "吃": "Characters:吃",
+    "各": "Characters:各",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "否": "Characters:否",
+    "吧": "Characters:吧",
+    "吸": "Characters:吸",
+    "员": "Characters:员",
+    "呢": "Characters:呢",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "哪": "Characters:哪",
+    "售": "Characters:售",
+    "商": "Characters:商",
+    "啊": "Characters:啊",
+    "喜": "Characters:喜",
+    "四": "Characters:四",
+    "在": "Characters:在",
+    "场": "Characters:场",
+    "城": "Characters:城",
+    "填": "Characters:填",
+    "处": "Characters:处",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "套": "Characters:套",
+    "奶": "Characters:奶",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "姓": "Characters:姓",
+    "婆": "Characters:婆",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "完": "Characters:完",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "寄": "Characters:寄",
+    "对": "Characters:对",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "居": "Characters:居",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "己": "Characters:己",
+    "市": "Characters:市",
+    "师": "Characters:师",
+    "带": "Characters:带",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "序": "Characters:序",
+    "库": "Characters:库",
+    "底": "Characters:底",
+    "店": "Characters:店",
+    "庭": "Characters:庭",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "引": "Characters:引",
+    "张": "Characters:张",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忙": "Characters:忙",
+    "快": "Characters:快",
+    "息": "Characters:息",
+    "惠": "Characters:惠",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "户": "Characters:户",
+    "房": "Characters:房",
+    "手": "Characters:手",
+    "才": "Characters:才",
+    "扣": "Characters:扣",
+    "批": "Characters:批",
+    "技": "Characters:技",
+    "把": "Characters:把",
+    "折": "Characters:折",
+    "担": "Characters:担",
+    "按": "Characters:按",
+    "换": "Characters:换",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "搞": "Characters:搞",
+    "收": "Characters:收",
+    "放": "Characters:放",
+    "料": "Characters:料",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "日": "Characters:日",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "易": "Characters:易",
+    "是": "Characters:是",
+    "最": "Characters:最",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "望": "Characters:望",
+    "期": "Characters:期",
+    "末": "Characters:末",
+    "术": "Characters:术",
+    "机": "Characters:机",
+    "材": "Characters:材",
+    "来": "Characters:来",
+    "果": "Characters:果",
+    "查": "Characters:查",
+    "格": "Characters:格",
+    "检": "Characters:检",
+    "楼": "Characters:楼",
+    "欢": "Characters:欢",
+    "正": "Characters:正",
+    "每": "Characters:每",
+    "民": "Characters:民",
+    "活": "Characters:活",
+    "消": "Characters:消",
+    "清": "Characters:清",
+    "满": "Characters:满",
+    "激": "Characters:激",
+    "点": "Characters:点",
+    "烈": "Characters:烈",
+    "然": "Characters:然",
+    "版": "Characters:版",
+    "物": "Characters:物",
+    "特": "Characters:特",
+    "状": "Characters:状",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "病": "Characters:病",
+    "百": "Characters:百",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "省": "Characters:省",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "研": "Characters:研",
+    "碎": "Characters:碎",
+    "社": "Characters:社",
+    "离": "Characters:离",
+    "种": "Characters:种",
+    "稳": "Characters:稳",
+    "究": "Characters:究",
+    "站": "Characters:站",
+    "竞": "Characters:竞",
+    "笔": "Characters:笔",
+    "等": "Characters:等",
+    "签": "Characters:签",
+    "纸": "Characters:纸",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "络": "Characters:络",
+    "绝": "Characters:绝",
+    "续": "Characters:续",
+    "网": "Characters:网",
+    "老": "Characters:老",
+    "者": "Characters:者",
+    "联": "Characters:联",
+    "能": "Characters:能",
+    "脚": "Characters:脚",
+    "自": "Characters:自",
+    "节": "Characters:节",
+    "茶": "Characters:茶",
+    "营": "Characters:营",
+    "融": "Characters:融",
+    "血": "Characters:血",
+    "行": "Characters:行",
+    "衣": "Characters:衣",
+    "表": "Characters:表",
+    "裹": "Characters:裹",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "观": "Characters:观",
+    "觉": "Characters:觉",
+    "解": "Characters:解",
+    "计": "Characters:计",
+    "让": "Characters:让",
+    "记": "Characters:记",
+    "讲": "Characters:讲",
+    "许": "Characters:许",
+    "证": "Characters:证",
+    "话": "Characters:话",
+    "该": "Characters:该",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "读": "Characters:读",
+    "调": "Characters:调",
+    "负": "Characters:负",
+    "账": "Characters:账",
+    "货": "Characters:货",
+    "质": "Characters:质",
+    "费": "Characters:费",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "跟": "Characters:跟",
+    "踏": "Characters:踏",
+    "车": "Characters:车",
+    "轻": "Characters:轻",
+    "迅": "Characters:迅",
+    "过": "Characters:过",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "送": "Characters:送",
+    "透": "Characters:透",
+    "通": "Characters:通",
+    "速": "Characters:速",
+    "造": "Characters:造",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "酒": "Characters:酒",
+    "里": "Characters:里",
+    "量": "Characters:量",
+    "销": "Characters:销",
+    "长": "Characters:长",
+    "间": "Characters:间",
+    "附": "Characters:附",
+    "陈": "Characters:陈",
+    "院": "Characters:院",
+    "随": "Characters:随",
+    "零": "Characters:零",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "项": "Characters:项",
+    "顺": "Characters:顺",
+    "须": "Characters:须",
+    "顾": "Characters:顾",
+    "食": "Characters:食",
+    "餐": "Characters:餐",
+    "饮": "Characters:饮",
+    "高": "Characters:高",
+    "鲜": "Characters:鲜"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "First HSK 5 commerce lesson covering 19 retail, parcel, and industry terms.",
+      "focus": "Note 行 (háng, trade/line/row, e.g. 行业, 各行各业) vs. xíng (walk/OK), and 单 (order/slip/single)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2015",
+          "hanzi": "包裹",
+          "pinyin": "bāoguǒ",
+          "meaning_en": "parcel; to wrap",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "examples": [
+            {
+              "id": "ex-2015-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个包裹是给我的吗？",
+              "pinyin": "Zhège bāoguǒ shì gěi wǒ de ma?",
+              "english": "Is this parcel for me?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2015-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员仔细包裹了易碎物品。",
+              "pinyin": "Gōngzuò rényuán zǐxì bāoguǒ le yì suì wùpǐn.",
+              "english": "The staff carefully wrapped the fragile items.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2015
+            }
+          ]
+        },
+        {
+          "id": "w-2059",
+          "hanzi": "便利店",
+          "pinyin": "biànlìdiàn",
+          "meaning_en": "convenience store",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "examples": [
+            {
+              "id": "ex-2059-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "附近有便利店吗？",
+              "pinyin": "Fùjìn yǒu biànlìdiàn ma?",
+              "english": "Is there a convenience store nearby?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2059-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家便利店二十四小时营业。",
+              "pinyin": "Zhè jiā biànlìdiàn èr shí sì xiǎoshí yíngyè.",
+              "english": "This convenience store is open 24 hours.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2059
+            }
+          ]
+        },
+        {
+          "id": "w-2106",
+          "hanzi": "产品",
+          "pinyin": "chǎnpǐn",
+          "meaning_en": "goods",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "examples": [
+            {
+              "id": "ex-2106-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喜欢这个产品吗？",
+              "pinyin": "Nǐ xǐhuan zhège chǎnpǐn ma?",
+              "english": "Do you like this product?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2106-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公司正在开发新产品。",
+              "pinyin": "Gōngsī zhèngzài kāifā xīn chǎnpǐn.",
+              "english": "The company is developing new products.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2106
+            }
+          ]
+        },
+        {
+          "id": "w-2162",
+          "hanzi": "充值",
+          "pinyin": "chōngzhí",
+          "meaning_en": "to add credit; to top up",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "examples": [
+            {
+              "id": "ex-2162-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我想给手机充值。",
+              "pinyin": "Wǒ xiǎng gěi shǒujī chōngzhí.",
+              "english": "I want to top up my phone credit.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2162-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "用户可以通过网络完成账户充值。",
+              "pinyin": "Yònghù kěyǐ tōngguò wǎngluò wánchéng zhànghù chōngzhí.",
+              "english": "Users can top up their accounts online.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2162
+            }
+          ]
+        },
+        {
+          "id": "w-2172",
+          "hanzi": "出售",
+          "pinyin": "chūshòu",
+          "meaning_en": "to sell",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "examples": [
+            {
+              "id": "ex-2172-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个房子要出售吗？",
+              "pinyin": "Zhège fángzi yào chūshòu ma?",
+              "english": "Is this house for sale?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2172-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "该公司将在网上出售新产品。",
+              "pinyin": "Gāi gōngsī jiāng zài wǎngshang chūshòu xīn chǎnpǐn.",
+              "english": "The company will sell its new products online.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2172
+            }
+          ]
+        },
+        {
+          "id": "w-2206",
+          "hanzi": "促销",
+          "pinyin": "cùxiāo",
+          "meaning_en": "to promote sales",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "examples": [
+            {
+              "id": "ex-2206-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这家店今天促销。",
+              "pinyin": "Zhè jiā diàn jīntiān cùxiāo.",
+              "english": "This store is running a promotion today.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2206-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "商家通过网络开展促销活动。",
+              "pinyin": "Shāngjiā tōngguò wǎngluò kāizhǎn cùxiāo huódòng.",
+              "english": "The seller launched an online promotional campaign.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2206
+            }
+          ]
+        },
+        {
+          "id": "w-2239",
+          "hanzi": "单",
+          "pinyin": "dān",
+          "meaning_en": "single; thin or light (of clothing); slip or form; classifier for orders or transactions",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "adverb",
+            "noun",
+            "classifier"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "examples": [
+            {
+              "id": "ex-2239-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这件衣服太单了，换件厚点儿的吧。",
+              "pinyin": "Zhè jiàn yīfu tài dān le, huàn jiàn hòu diǎnr de ba.",
+              "english": "This is too thin. Put on something thicker.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2239-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他在表格上填写了自己的姓名和单号。",
+              "pinyin": "Tā zài biǎogé shàng tiánxiě le zìjǐ de xìngmíng hé dān hào.",
+              "english": "He entered his name and order number on the form.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2239
+            }
+          ]
+        },
+        {
+          "id": "w-2257",
+          "hanzi": "到期",
+          "pinyin": "dàoqī",
+          "meaning_en": "to fall due (loan etc)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "examples": [
+            {
+              "id": "ex-2257-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我的签证快到期了。",
+              "pinyin": "Wǒ de qiānzhèng kuài dàoqī le.",
+              "english": "My visa is about to expire.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2257-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这份合同将在月底到期。",
+              "pinyin": "Zhè fèn hétóng jiāng zài yuè dǐ dàoqī.",
+              "english": "This contract will expire at the end of the month.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2257
+            }
+          ]
+        },
+        {
+          "id": "w-2281",
+          "hanzi": "电商",
+          "pinyin": "diànshāng",
+          "meaning_en": "e-commerce",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "examples": [
+            {
+              "id": "ex-2281-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你了解电商吗？",
+              "pinyin": "Nǐ liǎojiě diànshāng ma?",
+              "english": "Do you know about e-commerce?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2281-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "很多小公司通过电商销售产品。",
+              "pinyin": "Hěn duō xiǎo gōngsī tōngguò diànshāng xiāoshòu chǎnpǐn.",
+              "english": "Many small companies sell products through e-commerce.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2281
+            }
+          ]
+        },
+        {
+          "id": "w-2369",
+          "hanzi": "付出",
+          "pinyin": "fùchū",
+          "meaning_en": "to pay; to expend; to invest (energy or time)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "examples": [
+            {
+              "id": "ex-2369-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你为这个项目付出了多少？",
+              "pinyin": "Nǐ wèi zhège xiàngmù fùchū le duōshao?",
+              "english": "How much have you put into this project?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2369-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她为完成研究付出了大量时间。",
+              "pinyin": "Tā wèi wánchéng yánjiū fùchū le dàliàng shíjiān.",
+              "english": "She devoted a great deal of time to completing the research.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2369
+            }
+          ]
+        },
+        {
+          "id": "w-2370",
+          "hanzi": "负担",
+          "pinyin": "fùdān",
+          "meaning_en": "to bear (an expense, a responsibility etc)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "examples": [
+            {
+              "id": "ex-2370-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别给自己太大负担。",
+              "pinyin": "Bié gěi zìjǐ tài dà fùdān.",
+              "english": "Don't put too much pressure on yourself.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2370-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "交通费用给低收入家庭造成了负担。",
+              "pinyin": "Jiāotōng fèiyong gěi dī shōurù jiātíng zàochéng le fùdān.",
+              "english": "Transportation costs have burdened low-income families.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2370
+            }
+          ]
+        },
+        {
+          "id": "w-2467",
+          "hanzi": "行",
+          "pinyin": "háng",
+          "meaning_en": "trade; profession; line (row)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "classifier"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "examples": [
+            {
+              "id": "ex-2467-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你在哪一行工作？",
+              "pinyin": "Nǐ zài nǎ yī háng gōngzuò?",
+              "english": "What line of work are you in?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2467-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请在表格的最后一行填写姓名。",
+              "pinyin": "Qǐng zài biǎogé de zuìhòu yī háng tiánxiě xìngmíng.",
+              "english": "Please enter your name on the last line of the form.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2467
+            }
+          ]
+        },
+        {
+          "id": "w-2468",
+          "hanzi": "行业",
+          "pinyin": "hángyè",
+          "meaning_en": "trade; profession; industry; business",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "examples": [
+            {
+              "id": "ex-2468-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个行业发展快吗？",
+              "pinyin": "Zhège hángyè fāzhǎn kuài ma?",
+              "english": "Is this industry growing quickly?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2468-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "信息技术行业近年来发展迅速。",
+              "pinyin": "Xìnxī jìshù hángyè jìnnián lái fāzhǎn xùnsù.",
+              "english": "The information technology industry has grown rapidly in recent years.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2468
+            }
+          ]
+        },
+        {
+          "id": "w-2519",
+          "hanzi": "货物",
+          "pinyin": "huòwù",
+          "meaning_en": "goods",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "examples": [
+            {
+              "id": "ex-2519-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这批货物到了吗？",
+              "pinyin": "Zhè pī huòwù dào le ma?",
+              "english": "Has this shipment arrived?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2519-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员按顺序检查了仓库里的货物。",
+              "pinyin": "Gōngzuò rényuán àn shùnxù jiǎnchá le cāng kù lǐ de huòwù.",
+              "english": "Staff inspected the goods in the warehouse in order.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2519
+            }
+          ]
+        },
+        {
+          "id": "w-2582",
+          "hanzi": "讲究",
+          "pinyin": "jiǎngjiu",
+          "meaning_en": "to pay particular attention to",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adjective"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "examples": [
+            {
+              "id": "ex-2582-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他对吃的很讲究。",
+              "pinyin": "Tā duì chī de hěn jiǎngjiu.",
+              "english": "He is particular about food.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2582-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家餐厅对食材的质量非常讲究。",
+              "pinyin": "Zhè jiā cāntīng duì shí cái de zhìliàng fēicháng jiǎngjiu.",
+              "english": "This restaurant is particular about the quality of its ingredients.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2582
+            }
+          ]
+        },
+        {
+          "id": "w-2589",
+          "hanzi": "交易",
+          "pinyin": "jiāoyì",
+          "meaning_en": "to deal; to trade; to transact",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "examples": [
+            {
+              "id": "ex-2589-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这笔交易完成了吗？",
+              "pinyin": "Zhè bǐ jiāoyì wánchéng le ma?",
+              "english": "Has this transaction been completed?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2589-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "双方通过网络平台完成了商品交易。",
+              "pinyin": "Shuāngfāng tōngguò wǎngluò píngtái wánchéng le shāngpǐn jiāoyì.",
+              "english": "The two sides completed the goods transaction through an online platform.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2589
+            }
+          ]
+        },
+        {
+          "id": "w-2655",
+          "hanzi": "开业",
+          "pinyin": "kāiyè",
+          "meaning_en": "to open a business",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "examples": [
+            {
+              "id": "ex-2655-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的店什么时候开业？",
+              "pinyin": "Nǐ de diàn shénme shíhou kāiyè?",
+              "english": "When is your shop opening?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2655-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家新酒店将于下个月正式开业。",
+              "pinyin": "Zhè jiā xīn jiǔdiàn jiāng yú xià gè yuè zhèngshì kāiyè.",
+              "english": "The new hotel will officially open next month.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2655
+            }
+          ]
+        },
+        {
+          "id": "w-2658",
+          "hanzi": "看望",
+          "pinyin": "kànwàng",
+          "meaning_en": "to pay a visit to; to see (someone)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "examples": [
+            {
+              "id": "ex-2658-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "明天去看望奶奶吧。",
+              "pinyin": "Míngtiān qù kànwàng nǎinai ba.",
+              "english": "Let's visit Grandma tomorrow.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2658-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生们周末去医院看望生病的老师。",
+              "pinyin": "Xuéshēng men zhōumò qù yīyuàn kànwàng shēngbìng de lǎoshī.",
+              "english": "The students visited their sick teacher in the hospital over the weekend.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2658
+            }
+          ]
+        },
+        {
+          "id": "w-2731",
+          "hanzi": "令",
+          "pinyin": "lìng",
+          "meaning_en": "to cause or make; to order; order or command",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "examples": [
+            {
+              "id": "ex-2731-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这消息令人高兴。",
+              "pinyin": "Zhè xiāoxi lìng rén gāoxìng.",
+              "english": "This news makes people happy.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2731-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这一调查结果令研究人员十分意外。",
+              "pinyin": "Zhè yī diàochá jiéguǒ lìng yánjiū rényuán shífēn yìwài.",
+              "english": "The results of the survey took the researchers by surprise.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2731
+            }
+          ]
+        },
+        {
+          "id": "w-1076",
+          "hanzi": "车位",
+          "pinyin": "chēwèi",
+          "meaning_en": "parking space",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1076-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "还有车位吗？",
+              "pinyin": "Hái yǒu chēwèi ma?",
+              "english": "Is there another parking space?",
+              "teaching_note": "Short Anki-focused spoken use of 车位; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1076-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个停车场有很多车位。",
+              "pinyin": "Zhège tíngchēchǎng yǒu hěn duō chēwèi.",
+              "english": "This car park has many parking spaces.",
+              "teaching_note": "Plain descriptive or narrative use of 车位; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1076
+            }
+          ]
+        },
+        {
+          "id": "w-1299",
+          "hanzi": "互联网",
+          "pinyin": "hùliánwǎng",
+          "meaning_en": "internet",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology",
+            "communication-social"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "examples": [
+            {
+              "id": "ex-1299-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "互联网能用吗？",
+              "pinyin": "Hùliánwǎng néng yòng ma?",
+              "english": "Is the internet working?",
+              "teaching_note": "Short Anki-focused spoken use of 互联网; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1299-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "大家可以通过互联网学习。",
+              "pinyin": "Dàjiā kěyǐ tōngguò hùliánwǎng xuéxí.",
+              "english": "Everyone can learn online.",
+              "teaching_note": "Plain descriptive or narrative use of 互联网; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1299
+            }
+          ]
+        },
+        {
+          "id": "w-1630",
+          "hanzi": "商量",
+          "pinyin": "shāngliang",
+          "meaning_en": "discuss; consult",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1630-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们商量一下吧。",
+              "pinyin": "Wǒmen shāngliang yíxià ba.",
+              "english": "Let's discuss it.",
+              "teaching_note": "Short Anki-focused spoken use of 商量; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1630-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们正在商量明天的计划。",
+              "pinyin": "Tāmen zhèngzài shāngliang míngtiān de jìhuà.",
+              "english": "They are discussing tomorrow's plan.",
+              "teaching_note": "Plain descriptive or narrative use of 商量; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1630
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 包裹 (bāoguǒ)",
+        "explanation": "包裹 (bāoguǒ) means “parcel; to wrap” (verb).",
+        "example_id": "ex-2015-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 便利店 (biànlìdiàn)",
+        "explanation": "便利店 (biànlìdiàn) means “convenience store” (noun).",
+        "example_id": "ex-2059-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2015-1",
+      "ex-2059-1",
+      "ex-2106-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What has enabled neighborhood shops to keep their footing amid retail competition?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Their steady dedication to display, promotions, and checking expiration dates.",
+          "explanation": "Paragraph 2 credits 正是这种踏实的付出."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 电商, 包裹, and 促销 or 到期.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "电商促销期间我买了不少日用品，两天后包裹就送到了，日期都很新鲜，离到期还远着呢。",
+          "explanation": "Use e-commerce and retail vocabulary."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"parcel / package\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "包裹",
+              "pinyin": "bāoguǒ",
+              "meaning_en": "parcel"
+            },
+            {
+              "id": "b",
+              "hanzi": "行业",
+              "pinyin": "hángyè",
+              "meaning_en": "industry"
+            },
+            {
+              "id": "c",
+              "hanzi": "交易",
+              "pinyin": "jiāoyì",
+              "meaning_en": "transaction"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "包裹 means parcel or package."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb means \"to add credit / top up\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "出售",
+              "pinyin": "chūshòu",
+              "meaning_en": "sell"
+            },
+            {
+              "id": "b",
+              "hanzi": "充值",
+              "pinyin": "chōngzhí",
+              "meaning_en": "top up"
+            },
+            {
+              "id": "c",
+              "hanzi": "开业",
+              "pinyin": "kāiyè",
+              "meaning_en": "open business"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "充值 means to add credit or top up."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which verb means \"to fall due / expire\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "到期",
+              "pinyin": "dàoqī",
+              "meaning_en": "expire/fall due"
+            },
+            {
+              "id": "b",
+              "hanzi": "负担",
+              "pinyin": "fùdān",
+              "meaning_en": "bear burden"
+            },
+            {
+              "id": "c",
+              "hanzi": "看望",
+              "pinyin": "kànwàng",
+              "meaning_en": "visit someone"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "到期 means to expire or fall due."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "New Convenience Store and Online Orders",
+        "context_en": "Two neighbors talk about a newly opened convenience store, picking up a parcel, and online promotions.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "楼下那家新便利店今天开业了，好多日用产品都在搞促销，去看看吗？",
+            "pinyin": "Lóuxià nà jiā xīn biànlìdiàn jīntiān kāiyè le, hǎo duō rìyòng chǎnpǐn dōu zài gǎo cùxiāo, qù kànkan ma?",
+            "english": "That new convenience store downstairs opened today, and lots of daily products are on promotion—want to go check it out?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "走啊！我顺便去取个电商平台寄来的包裹，里面是给外婆买的茶叶，周末去看望她时带上。",
+            "pinyin": "Zǒu a! Wǒ shùnbiàn qù qǔ ge diànshāng píngtói jìlái de bāoguǒ, lǐmiàn shì gěi wàipó mǎi de cháyè, zhōumò qù kànwàng tā shí dàishàng.",
+            "english": "Let’s go! Along the way I’ll pick up a parcel from the e-commerce platform—inside is tea for Grandma to bring when I visit her this weekend."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "这家店很讲究服务细节，不仅能帮忙收发货物，还能给公交卡充值，真是令附近居民省了不少事。",
+            "pinyin": "Zhè jiā diàn hěn jiǎngjiu fúwù xìjié, bùjǐn néng bāngmáng shōufā huòwù, hái néng gěi gōngjiāokǎ chōngzhí, zhēn shì lìng fùjìn jūmín shěng le bùshǎo shì.",
+            "english": "This shop pays great attention to service details—not only can they handle parcels, they can top up bus cards too, really saving nearby residents a lot of trouble."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是啊，现在零售行业竞争大，只有让消费者觉得方便实惠、交易透明，生意才能长久。",
+            "pinyin": "Shì a, xiànzài língshòu hángyè jìngzhēng dà, zhǐyào ràng xiāofèizhě juéde fāngbiàn shíhuì, jiāoyì tòumíng, shēngyi cái néng chángjiǔ.",
+            "english": "Yes, competition in the retail industry is fierce now; only by making things convenient and affordable with transparent transactions can a business last."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Expressing effort and burden with 付出 / 负担",
+          "explanation_en": "Use 付出 + 努力/代价/心血 (\"pay/invest effort\") and 负担 + 费用/生活 (\"bear an expense/burden\").",
+          "pattern_hanzi": "付出 + <Effort / Time> / 负担 + <Expense / Responsibility>",
+          "pattern_pinyin": "fùchū + <Effort / Time> / fùdān + <Expense / Responsibility>",
+          "pattern_pseudo_translation": "invest + <Effort / Time> / bear + <Expense / Responsibility>",
+          "examples": [
+            {
+              "hanzi": "为了把电商小店做起来，他每天都付出大量心血。",
+              "pinyin": "Wèile bǎ diànshāng xiǎodiàn zuò qǐlái, tā měitiān dōu fùchū dàliàng xīnxuè.",
+              "english": "To build up the e-commerce shop, he invests huge effort every day."
+            },
+            {
+              "hanzi": "这份优惠套餐能帮学生减轻不少生活负担。",
+              "pinyin": "Zhè fèn yōuhuì tàocān néng bāng xuéshēng jiǎnqīng bùshǎo shēnghuó fùdān.",
+              "english": "This discount package helps students lighten quite a bit of living expense burden."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Using 讲究 and 令 in formal descriptions",
+          "explanation_en": "讲究 means \"pay particular attention to / be particular about\"; 令 + person + adj/verb (\"make/cause someone to feel...\", formal).",
+          "pattern_hanzi": "讲究 + <Quality / Detail> / 令 + <Person> + <Feeling>",
+          "pattern_pinyin": "jiǎngjiu + <Quality / Detail> / lìng + <Person> + <Feeling>",
+          "pattern_pseudo_translation": "be particular about + <Quality / Detail> / cause + <Person> + <Feeling>",
+          "examples": [
+            {
+              "hanzi": "这家老字号非常讲究茶叶的品质，绝不出售到期商品。",
+              "pinyin": "Zhè jiā lǎozìhào fēicháng jiǎngjiu cháyè de pǐnzhì, jué bù chūshòu dàoqī shāngpǐn.",
+              "english": "This time-honored shop is very particular about tea quality and never sells expired goods."
+            },
+            {
+              "hanzi": "这笔交易顺利完成，令双方都非常满意。",
+              "pinyin": "Zhè bǐ jiāoyì shùnlì wánchéng, lìng shuāngfāng dōu fēicháng mǎnyì.",
+              "english": "This transaction went smoothly, making both sides very satisfied."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 出售, 单, 到期, 行, and 看望.",
+        "model": {
+          "hanzi": "这张会员卡下个月就到期了，记得提前续费。",
+          "pinyin": "Zhè zhāng huìyuánkǎ xià ge yuè jiù dàoqī le, jìde tíqián xùfèi.",
+          "english": "This membership card expires next month—remember to renew it early."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say the bookstore sells both paper books and digital editions.",
+            "model_answer": {
+              "hanzi": "这家书店同时出售纸质书和电子版读物。",
+              "pinyin": "Zhè jiā shūdiàn tóngshí chūshòu zhǐzhìshū hé diànzǐbǎn dúwù.",
+              "english": "This bookstore sells both paper books and electronic editions."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say today’s shop received over two hundred orders.",
+            "model_answer": {
+              "hanzi": "今天店里一共接了两百多单外卖。",
+              "pinyin": "Jīntiān diànlǐ yígòng jiē le liǎngbǎi duō dān wàimài.",
+              "english": "Today the shop received over two hundred delivery orders."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say there are experts in every trade.",
+            "model_answer": {
+              "hanzi": "俗话说“三百六十行，行行出状元”，每个行业都有高手。",
+              "pinyin": "Súhuà shuō \"sānbǎi liùshí háng, hángháng chū zhuàngyuan\", měi ge hángyè dōu yǒu gāoshǒu.",
+              "english": "As the saying goes, every trade has its top masters."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "How Neighborhood Convenience Stores Evolve",
+        "paragraphs": [
+          {
+            "hanzi": "如今在许多城市，二十四小时营业的便利店几乎随处可见。它们不仅出售饮料、零食等日常产品，还兼顾电商包裹代收、手机充值等便民服务，真正融入了社区生活。",
+            "pinyin": "Rújīn zài xǔduō chéngshì, èrshísì xiǎoshí yíngyè de biànlìdiàn jīhū suíchù kějiàn. Tāmen bùjǐn chūshòu yǐnliào, língshí děng rìcháng chǎnpǐn, hái jiāngù diànshāng bāoguǒ dàishōu, shǒujī chōngzhí děng biànmín fúwù, zhēnzhèng róngrù le shèqū shēnghuó.",
+            "english": "Nowadays in many cities, 24-hour convenience stores are seen almost everywhere. They not only sell drinks, snacks, and daily products, they also provide parcel pickup and phone top-up services, truly blending into community life."
+          },
+          {
+            "hanzi": "为了吸引顾客，商家十分讲究货物陈列和促销方式，同时严格检查食品是否到期。正是这种踏实的付出，令社区小店在激烈的零售行业竞争中依然站稳了脚跟。",
+            "pinyin": "Wèile xīyǐn gùkè, shāngjiā shífēn jiǎngjiu huòwù chénliè hé cùxiāo fāngshì, tóngshí yángé jiǎnchá shípǐn shìfǒu dàoqī. Zhèng shì zhè zhǒng tāshí de fùchū, lìng shèqū xiǎodiàn zài jīliè de língshòu hángyè jìngzhēng zhōng yīrán zhànwěn le jiǎogēn.",
+            "english": "To attract customers, merchants pay close attention to merchandise display and promotion methods while strictly checking whether food is expired. Precisely this steady dedication has enabled neighborhood shops to keep their footing amid fierce retail competition."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What two extra services do convenience stores provide besides selling products?",
+            "answer_en": "E-commerce parcel pickup (电商包裹代收) and phone credit top-up (手机充值)."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What do merchants strictly check to ensure quality?",
+            "answer_en": "Whether food products have expired (食品是否到期)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Talk about a convenience store or online shop you use using 便利店, 包裹, 充值, or 促销.",
+          "model_answer": {
+            "hanzi": "我家楼下的便利店经常有折扣促销，平时网上买的包裹也能放那儿代收，特别方便。",
+            "pinyin": "Wǒ jiā lóuxià de biànlìdiàn jīngcháng yǒu zhékòu cùxiāo, píngshí wǎngshàng mǎi de bāoguǒ yě néng fàng nàr dàishōu, tèbié fāngbiàn.",
+            "english": "The convenience store downstairs often runs discount promotions, and my online parcels can be held there for pickup—super convenient."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Describe what makes a business trustworthy using 行业, 货物, 到期, and 讲究.",
+          "model_answer": {
+            "hanzi": "在食品行业里，店家必须讲究卫生，及时清理快到期的货物，才能让顾客放心交易。",
+            "pinyin": "Zài shípǐn hángyè lǐ, diànjiā bìxū jiǎngjiu wèishēng, jíshí qīnglǐ kuài dàoqī de huòwù, cái néng ràng gùkè fàngxīn jiāoyì.",
+            "english": "In the food industry, shops must be particular about hygiene and clear out soon-to-expire goods promptly so customers can buy with peace of mind."
+          }
+        }
+      ],
+      "common_pitfall": "看望 (\"visit/call on a person\", especially elders or someone sick: 看望外婆) differs from 看 (\"look at / watch / read\") and 参观 (\"visit a museum/facility\").",
+      "pronunciation_focus": "讲究 (jiǎngjiu) ends in a neutral syllable; 行 is háng (2nd tone) when meaning \"trade/row\".",
+      "review": {
+        "can_do": [
+          "Talk about e-commerce, parcels, top-ups, and promotions.",
+          "Use 付出, 负担, 到期, and 交易.",
+          "Use 讲究 and 令 in formal descriptions."
+        ],
+        "entry_ids": [
+          2015,
+          2059,
+          2106,
+          2162,
+          2172,
+          2206,
+          2239,
+          2257,
+          2281,
+          2369,
+          2370,
+          2467,
+          2468,
+          2519,
+          2582,
+          2589,
+          2655,
+          2658,
+          2731
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-trade-brands-and-markets--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-trade-brands-and-markets--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-trade-brands-and-markets--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-trade-brands-and-markets--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Expressing effort and burden with 付出 / 负担",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-trade-brands-and-markets--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Using 讲究 and 令 in formal descriptions",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-trade-brands-and-markets--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-trade-brands-and-markets--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say the bookstore sells both paper books and digital editions.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-trade-brands-and-markets--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say today’s shop received over two hundred orders.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-trade-brands-and-markets--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say there are experts in every trade.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-trade-brands-and-markets--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-trade-brands-and-markets--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What two extra services do convenience stores provide besides selling products?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-trade-brands-and-markets--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What do merchants strictly check to ensure quality?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-trade-brands-and-markets--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-trade-brands-and-markets--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Talk about a convenience store or online shop you use using 便利店, 包裹, 充值, or 促销.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-trade-brands-and-markets--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Describe what makes a business trustworthy using 行业, 货物, 到期, and 讲究.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-trade-brands-and-markets--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-trade-brands-and-markets--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-trade-brands-and-markets--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-trade-brands-and-markets--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-trade-brands-and-markets--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-trade-brands-and-markets--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"parcel / package\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-trade-brands-and-markets--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to add credit / top up\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-trade-brands-and-markets--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to fall due / expire\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-trade-brands-and-markets--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-trade-brands-and-markets--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

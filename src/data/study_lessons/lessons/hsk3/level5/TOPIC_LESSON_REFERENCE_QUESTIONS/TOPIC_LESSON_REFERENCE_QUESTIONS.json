@@ -1,0 +1,1392 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-reference-and-pronouns",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Formal Pronouns & Referring Expressions",
+    "subtitle": "Formal pronouns, \"each other\", \"how\", and \"as follows\"",
+    "description": "Use formal reference expressions including 彼此, 各自, 某, 其, 其余, 如此, 如何, 如下, and 他人.",
+    "slug": "hsk5-reference-and-pronouns"
+  },
+  "classification": {
+    "primary_topic_id": "reference-questions",
+    "topic_ids": [
+      "reference-questions"
+    ],
+    "tags": [
+      "pronouns",
+      "formal",
+      "reference"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Refer to mutual or individual parties: 彼此, 各自, and 他人.",
+    "Use formal demonstrative/indefinite pronouns: 某, 其, and 其余.",
+    "Use formal manner and listing expressions: 如此, 如何, and 如下."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "业": "Characters:业",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "二": "Characters:二",
+    "于": "Characters:于",
+    "交": "Characters:交",
+    "产": "Characters:产",
+    "人": "Characters:人",
+    "今": "Characters:今",
+    "介": "Characters:介",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "任": "Characters:任",
+    "会": "Characters:会",
+    "位": "Characters:位",
+    "低": "Characters:低",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "余": "Characters:余",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "做": "Characters:做",
+    "儿": "Characters:儿",
+    "允": "Characters:允",
+    "充": "Characters:充",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "入": "Characters:入",
+    "公": "Characters:公",
+    "共": "Characters:共",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "内": "Characters:内",
+    "再": "Characters:再",
+    "写": "Characters:写",
+    "况": "Characters:况",
+    "准": "Characters:准",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "划": "Characters:划",
+    "则": "Characters:则",
+    "初": "Characters:初",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "努": "Characters:努",
+    "区": "Characters:区",
+    "十": "Characters:十",
+    "单": "Characters:单",
+    "原": "Characters:原",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "及": "Characters:及",
+    "双": "Characters:双",
+    "发": "Characters:发",
+    "受": "Characters:受",
+    "可": "Characters:可",
+    "司": "Characters:司",
+    "各": "Characters:各",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "吸": "Characters:吸",
+    "告": "Characters:告",
+    "员": "Characters:员",
+    "呢": "Characters:呢",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "哪": "Characters:哪",
+    "回": "Characters:回",
+    "因": "Characters:因",
+    "困": "Characters:困",
+    "图": "Characters:图",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "坐": "Characters:坐",
+    "型": "Characters:型",
+    "城": "Characters:城",
+    "填": "Characters:填",
+    "境": "Characters:境",
+    "处": "Characters:处",
+    "备": "Characters:备",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "奖": "Characters:奖",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "始": "Characters:始",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "对": "Characters:对",
+    "将": "Characters:将",
+    "尊": "Characters:尊",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "展": "Characters:展",
+    "岗": "Characters:岗",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "己": "Characters:己",
+    "市": "Characters:市",
+    "带": "Characters:带",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "并": "Characters:并",
+    "应": "Characters:应",
+    "店": "Characters:店",
+    "座": "Characters:座",
+    "建": "Characters:建",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "当": "Characters:当",
+    "彼": "Characters:彼",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "忙": "Characters:忙",
+    "念": "Characters:念",
+    "怎": "Characters:怎",
+    "情": "Characters:情",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "慢": "Characters:慢",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "户": "Characters:户",
+    "手": "Characters:手",
+    "才": "Characters:才",
+    "打": "Characters:打",
+    "执": "Characters:执",
+    "扰": "Characters:扰",
+    "把": "Characters:把",
+    "抓": "Characters:抓",
+    "护": "Characters:护",
+    "报": "Characters:报",
+    "择": "Characters:择",
+    "换": "Characters:换",
+    "排": "Characters:排",
+    "接": "Characters:接",
+    "推": "Characters:推",
+    "提": "Characters:提",
+    "擅": "Characters:擅",
+    "放": "Characters:放",
+    "效": "Characters:效",
+    "料": "Characters:料",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "日": "Characters:日",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "曾": "Characters:曾",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "本": "Characters:本",
+    "机": "Characters:机",
+    "束": "Characters:束",
+    "来": "Characters:来",
+    "林": "Characters:林",
+    "某": "Characters:某",
+    "查": "Characters:查",
+    "标": "Characters:标",
+    "样": "Characters:样",
+    "核": "Characters:核",
+    "案": "Characters:案",
+    "检": "Characters:检",
+    "楚": "Characters:楚",
+    "次": "Characters:次",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "步": "Characters:步",
+    "每": "Characters:每",
+    "求": "Characters:求",
+    "沟": "Characters:沟",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "注": "Characters:注",
+    "活": "Characters:活",
+    "添": "Characters:添",
+    "清": "Characters:清",
+    "点": "Characters:点",
+    "烟": "Characters:烟",
+    "烦": "Characters:烦",
+    "照": "Characters:照",
+    "物": "Characters:物",
+    "犯": "Characters:犯",
+    "率": "Characters:率",
+    "环": "Characters:环",
+    "班": "Characters:班",
+    "理": "Characters:理",
+    "甚": "Characters:甚",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "留": "Characters:留",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "知": "Characters:知",
+    "确": "Characters:确",
+    "离": "Characters:离",
+    "私": "Characters:私",
+    "种": "Characters:种",
+    "稿": "Characters:稿",
+    "空": "Characters:空",
+    "笔": "Characters:笔",
+    "第": "Characters:第",
+    "系": "Characters:系",
+    "纪": "Characters:纪",
+    "组": "Characters:组",
+    "细": "Characters:细",
+    "绍": "Characters:绍",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "绝": "Characters:绝",
+    "维": "Characters:维",
+    "老": "Characters:老",
+    "考": "Characters:考",
+    "者": "Characters:者",
+    "聊": "Characters:聊",
+    "联": "Characters:联",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "舒": "Characters:舒",
+    "节": "Characters:节",
+    "获": "Characters:获",
+    "虑": "Characters:虑",
+    "行": "Characters:行",
+    "补": "Characters:补",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "规": "Characters:规",
+    "解": "Characters:解",
+    "言": "Characters:言",
+    "计": "Characters:计",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "让": "Characters:让",
+    "议": "Characters:议",
+    "记": "Characters:记",
+    "许": "Characters:许",
+    "论": "Characters:论",
+    "识": "Characters:识",
+    "该": "Characters:该",
+    "详": "Characters:详",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "读": "Characters:读",
+    "课": "Characters:课",
+    "调": "Characters:调",
+    "谅": "Characters:谅",
+    "负": "Characters:负",
+    "责": "Characters:责",
+    "资": "Characters:资",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "边": "Characters:边",
+    "迅": "Characters:迅",
+    "过": "Characters:过",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "适": "Characters:适",
+    "选": "Characters:选",
+    "通": "Characters:通",
+    "速": "Characters:速",
+    "遇": "Characters:遇",
+    "道": "Characters:道",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "醒": "Characters:醒",
+    "释": "Characters:释",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "错": "Characters:错",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "陈": "Characters:陈",
+    "除": "Characters:除",
+    "隐": "Characters:隐",
+    "难": "Characters:难",
+    "需": "Characters:需",
+    "静": "Characters:静",
+    "面": "Characters:面",
+    "音": "Characters:音",
+    "项": "Characters:项",
+    "顺": "Characters:顺",
+    "顾": "Characters:顾",
+    "题": "Characters:题",
+    "馆": "Characters:馆",
+    "验": "Characters:验",
+    "骤": "Characters:骤",
+    "高": "Characters:高",
+    "麻": "Characters:麻"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Nine formal HSK 5 reference pronouns and expressions common in written notices and polished speech.",
+      "focus": "Contrast 彼此 (\"each other\") with 各自 (\"each individually\"), and 如此 (\"like this / so\") with 如何 (\"how\") and 如下 (\"as follows\")."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2048",
+          "hanzi": "彼此",
+          "pinyin": "bǐcǐ",
+          "meaning_en": "each other; one another",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "primary_topic_id": "reference-questions",
+          "topic_ids": [
+            "reference-questions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2048-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们彼此认识吗？",
+              "pinyin": "Wǒmen bǐcǐ rènshi ma?",
+              "english": "Do we know each other?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2048-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "双方彼此尊重，合作十分顺利。",
+              "pinyin": "Shuāngfāng bǐcǐ zūnzhòng, hézuò shífēn shùnlì.",
+              "english": "The two sides respect one another, and cooperation has proceeded smoothly.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2048
+            }
+          ]
+        },
+        {
+          "id": "w-2402",
+          "hanzi": "各自",
+          "pinyin": "gèzì",
+          "meaning_en": "each; respectively",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "primary_topic_id": "reference-questions",
+          "topic_ids": [
+            "reference-questions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2402-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "大家各自回家吧。",
+              "pinyin": "Dàjiā gèzì huí jiā ba.",
+              "english": "Everyone should head home separately.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2402-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "两家公司各自提出了方案。",
+              "pinyin": "Liǎng jiā gōngsī gèzì tíchū le fāng'àn.",
+              "english": "The two companies each submitted a proposal.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2402
+            }
+          ]
+        },
+        {
+          "id": "w-2785",
+          "hanzi": "某",
+          "pinyin": "mǒu",
+          "meaning_en": "some",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "primary_topic_id": "reference-questions",
+          "topic_ids": [
+            "reference-questions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2785-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我记得在某家店买过这个。",
+              "pinyin": "Wǒ jìde zài mǒu jiā diàn mǎiguo zhège.",
+              "english": "I remember buying this at some shop.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2785-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "某公司近期推出了新型节能产品。",
+              "pinyin": "Mǒu gōngsī jìnqī tuīchū le xīnxíng jiénéng chǎnpǐn.",
+              "english": "A company recently launched new energy-saving products.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2785
+            }
+          ]
+        },
+        {
+          "id": "w-2853",
+          "hanzi": "其",
+          "pinyin": "qí",
+          "meaning_en": "his, her, its, or their (formal); that or those",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "primary_topic_id": "reference-questions",
+          "topic_ids": [
+            "reference-questions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2853-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我介绍一下计划及其主要目标。",
+              "pinyin": "Wǒ jièshào yíxià jìhuà jí qí zhǔyào mùbiāo.",
+              "english": "Let me introduce the plan and its main goals.",
+              "teaching_note": "Shortened to the owner-requested punctuation-inclusive ceiling; original editorial draft, requiring language review."
+            },
+            {
+              "id": "ex-2853-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "该地区及其周边城市发展迅速。",
+              "pinyin": "Gāi dìqū jí qí zhōu biān chéngshì fāzhǎn xùnsù.",
+              "english": "The region and its surrounding cities are developing rapidly.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2853
+            }
+          ]
+        },
+        {
+          "id": "w-2854",
+          "hanzi": "其余",
+          "pinyin": "qíyú",
+          "meaning_en": "the rest",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "primary_topic_id": "reference-questions",
+          "topic_ids": [
+            "reference-questions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2854-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "其余的人在哪儿？",
+              "pinyin": "Qíyú de rén zài nǎr?",
+              "english": "Where are the others?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2854-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "其余问题将在下次会议讨论。",
+              "pinyin": "Qíyú wèntí jiāng zài xià cì huìyì tǎolùn.",
+              "english": "The remaining issues will be discussed at the next meeting.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2854
+            }
+          ]
+        },
+        {
+          "id": "w-2933",
+          "hanzi": "如此",
+          "pinyin": "rúcǐ",
+          "meaning_en": "like this; so; such",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "primary_topic_id": "reference-questions",
+          "topic_ids": [
+            "reference-questions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2933-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "事情怎么会如此？",
+              "pinyin": "Shìqing zěnme huì rúcǐ?",
+              "english": "How could things be like this?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2933-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "如此重要的问题需要认真讨论。",
+              "pinyin": "Rúcǐ zhòngyào de wèntí xūyào rènzhēn tǎolùn.",
+              "english": "Such an important issue needs careful discussion.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2933
+            }
+          ]
+        },
+        {
+          "id": "w-2934",
+          "hanzi": "如何",
+          "pinyin": "rúhé",
+          "meaning_en": "how",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "primary_topic_id": "reference-questions",
+          "topic_ids": [
+            "reference-questions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2934-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们如何开始？",
+              "pinyin": "Wǒmen rúhé kāishǐ?",
+              "english": "How shall we begin?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2934-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "报告解释了如何提高工作效率。",
+              "pinyin": "Bàogào jiěshì le rúhé tígāo gōngzuò xiàolǜ.",
+              "english": "The report explains how to improve work efficiency.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2934
+            }
+          ]
+        },
+        {
+          "id": "w-2937",
+          "hanzi": "如下",
+          "pinyin": "rúxià",
+          "meaning_en": "as follows",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "reference-questions",
+          "topic_ids": [
+            "reference-questions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2937-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今天的会议安排如下，请大家听好。",
+              "pinyin": "Jīntiān de huìyì ānpái rúxià, qǐng dàjiā tīnghǎo.",
+              "english": "Here’s the schedule for today’s meeting. Please listen carefully.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2937-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "本次活动的参加要求如下。",
+              "pinyin": "Běn cì huódòng de cānjiā yāoqiú rúxià.",
+              "english": "The participation requirements for this event are as follows.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2937
+            }
+          ]
+        },
+        {
+          "id": "w-3100",
+          "hanzi": "他人",
+          "pinyin": "tārén",
+          "meaning_en": "another person; someone else; other people",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "primary_topic_id": "reference-questions",
+          "topic_ids": [
+            "reference-questions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3100-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你要尊重他人。",
+              "pinyin": "Nǐ yào zūnzhòng tārén.",
+              "english": "You should respect other people.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3100-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "每个人都应该考虑他人的感受。",
+              "pinyin": "Měi gèrén dōu yīnggāi kǎolǜ tārén de gǎnshòu.",
+              "english": "Everyone should consider the feelings of others.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3100
+            }
+          ]
+        },
+        {
+          "id": "w-1099",
+          "hanzi": "此",
+          "pinyin": "cǐ",
+          "meaning_en": "this; these",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1099-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "此处可以坐吗？",
+              "pinyin": "Cǐ chù kěyǐ zuò ma?",
+              "english": "May I sit here?",
+              "teaching_note": "Short Anki-focused spoken use of 此; editorial revision, not independently native-certified."
+            },
+            {
+              "id": "ex-1099-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请在此处填写名字。",
+              "pinyin": "Qǐng zài cǐ chù tiánxiě míngzi.",
+              "english": "Please write your name here.",
+              "teaching_note": "Written use of 此; editorial revision, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1099
+            }
+          ]
+        },
+        {
+          "id": "w-1244",
+          "hanzi": "各",
+          "pinyin": "gè",
+          "meaning_en": "each; every",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun",
+            "adverb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1244-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "各有不同。",
+              "pinyin": "Gè yǒu bù tóng.",
+              "english": "Each is different.",
+              "teaching_note": "Short Anki-focused spoken use of 各; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1244-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "各班学生都要带书。",
+              "pinyin": "Gè bān xuéshēng dōu yào dài shū.",
+              "english": "Students in every class must bring books.",
+              "teaching_note": "Plain written/descriptive use of 各; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1244
+            }
+          ]
+        },
+        {
+          "id": "w-1613",
+          "hanzi": "任何",
+          "pinyin": "rènhé",
+          "meaning_en": "any; whichever",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1613-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "任何人都可以来。",
+              "pinyin": "Rènhé rén dōu kěyǐ lái.",
+              "english": "Anyone can come.",
+              "teaching_note": "Short Anki-focused spoken use of 任何; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1613-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这里不允许任何人吸烟。",
+              "pinyin": "Zhèlǐ bù yǔnxǔ rènhé rén xī yān.",
+              "english": "No one is allowed to smoke here.",
+              "teaching_note": "Plain descriptive or narrative use of 任何; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1613
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 彼此 (bǐcǐ)",
+        "explanation": "彼此 (bǐcǐ) means “each other; one another” (pronoun).",
+        "example_id": "ex-2048-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 各自 (gèzì)",
+        "explanation": "各自 (gèzì) means “each; respectively” (pronoun).",
+        "example_id": "ex-2402-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2048-1",
+      "ex-2402-1",
+      "ex-2785-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "Why does paragraph 2 say respecting others also takes care of ourselves?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Because it protects our shared study experience.",
+          "explanation": "Paragraph 2 says 尊重他人其实也是在照顾我们自己及其共同的学习体验."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 彼此, 各自, and 如下 or 如何.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "关于如何合作，规则如下：大家先各自完成初稿，再彼此交换意见。",
+          "explanation": "Use formal reference words accurately."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which pronoun means \"each other / one another\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "各自",
+              "pinyin": "gèzì",
+              "meaning_en": "each separately"
+            },
+            {
+              "id": "b",
+              "hanzi": "彼此",
+              "pinyin": "bǐcǐ",
+              "meaning_en": "each other"
+            },
+            {
+              "id": "c",
+              "hanzi": "其余",
+              "pinyin": "qíyú",
+              "meaning_en": "the rest"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "彼此 means each other."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which expression means \"as follows\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "如此",
+              "pinyin": "rúcǐ",
+              "meaning_en": "like this"
+            },
+            {
+              "id": "b",
+              "hanzi": "如何",
+              "pinyin": "rúhé",
+              "meaning_en": "how"
+            },
+            {
+              "id": "c",
+              "hanzi": "如下",
+              "pinyin": "rúxià",
+              "meaning_en": "as follows"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "如下 means as follows."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which pronoun means \"the rest / remaining\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "其余",
+              "pinyin": "qíyú",
+              "meaning_en": "the rest"
+            },
+            {
+              "id": "b",
+              "hanzi": "某",
+              "pinyin": "mǒu",
+              "meaning_en": "some/certain"
+            },
+            {
+              "id": "c",
+              "hanzi": "他人",
+              "pinyin": "tārén",
+              "meaning_en": "other people"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "其余 means the rest or remaining."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Coordinating a Team Notice",
+        "context_en": "Two team leads draft a formal notice using concise written expressions.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "下周去某地出差的名单定好了吗？具体安排如下，你帮忙核对一下。",
+            "pinyin": "Xiàzhōu qù mǒu dì chūchāi de míngdān dìnghǎo le ma? Jùtǐ ānpái rúxià, nǐ bāngmáng héduì yíxià.",
+            "english": "Is the roster for next week’s business trip to that certain place finalized? The specific arrangements are as follows—please help double-check."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "我看过了！小陈和小林各自负责一部分资料，其余成员留在公司接手日常工作，彼此配合得很清楚。",
+            "pinyin": "Wǒ kànguo le! Xiǎo Chén hé Xiǎo Lín gèzì fùzé yí bùfen zīliào, qíyú chéngyuán liú zài gōngsī jiēshǒu rìcháng gōngzuò, bǐcǐ pèihé de hěn qīngchu.",
+            "english": "I checked it! Xiao Chen and Xiao Lin are each responsible for part of the materials, while the remaining members stay at the company to handle daily work—everyone coordinates clearly with one another."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "如此甚好！不过出差期间该如何与当地客户沟通，还要提醒大家别给他人添麻烦。",
+            "pinyin": "Rúcǐ shèn hǎo! Búguò chūchāi qījiān gāi rúhé yǔ dāngdì kèhù gōutōng, hái yào tíxǐng dàjiā bié gěi tārén tiān máfan.",
+            "english": "So much the better! Still, as for how to communicate with local clients during the trip, we should remind everyone not to cause trouble for others."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "放心，我在通知里写明了注意事项及其联系方式，大家照着执行就行。",
+            "pinyin": "Fàngxīn, wǒ zài tōngzhī lǐ xiěmíng le zhùyì shìxiàng jí qí liánxì fāngshì, dàjiā zhàozhe zhíxíng jiù xíng.",
+            "english": "Don’t worry, I clearly wrote the precautions and their contact details in the notice; everyone just needs to follow it."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Mutual vs. individual action: 彼此 vs. 各自",
+          "explanation_en": "Use 彼此 (\"each other / one another\") for mutual relationships, and 各自 (\"each separately\") when people act independently.",
+          "pattern_hanzi": "<Group> + 彼此 + <Mutual Verb> / 各自 + <Own Action>",
+          "pattern_pinyin": "<Group> + bǐcǐ + <Mutual Verb> / gèzì + <Own Action>",
+          "pattern_pseudo_translation": "<Group> + each other + <Mutual Verb> / each + <Own Action>",
+          "examples": [
+            {
+              "hanzi": "多年没见的老同学一见面就聊起了彼此的近况。",
+              "pinyin": "Duōnián méi jiàn de lǎo tóngxué yí jiànmiàn jiù liáoqǐ le bǐcǐ de jìnkuàng.",
+              "english": "Old classmates who hadn’t seen each other for years immediately talked about each other’s recent lives."
+            },
+            {
+              "hanzi": "会议结束后，大家回到各自的工作岗位。",
+              "pinyin": "Huìyì jiéshù hòu, dàjiā huídào gèzì de gōngzuò gǎngwèi.",
+              "english": "After the meeting ended, everyone returned to their respective work posts."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Formal listing and degree: 如下 / 如何 / 如此",
+          "explanation_en": "Use 如下 (\"as follows\") before a list, 如何 (\"how\") in formal questions/clauses, and 如此 (\"so / like this\") before adjectives or clauses.",
+          "pattern_hanzi": "具体步骤如下：…… / 如何 + <Verb> / 如此 + <Adj>",
+          "pattern_pinyin": "jùtǐ bùzhòu rúxià: ... / rúhé + <Verb> / rúcǐ + <Adj>",
+          "pattern_pseudo_translation": "specific steps as follows: ... / how to + <Verb> / so + <Adj>",
+          "examples": [
+            {
+              "hanzi": "他平时如此细心，怎么会犯这样的错误呢？",
+              "pinyin": "Tā píngshí rúcǐ xìxīn, zěnme huì fàn zhèyàng de cuòwù ne?",
+              "english": "He is usually so careful—how could he make such a mistake?"
+            },
+            {
+              "hanzi": "报告详细说明了如何提高效率，具体建议如下。",
+              "pinyin": "Bàogào xiángxì shuōmíng le rúhé tígāo xiàolǜ, jùtǐ jiànyì rúxià.",
+              "english": "The report explains in detail how to improve efficiency; specific suggestions are as follows."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 某, 其, 其余, and 他人.",
+        "model": {
+          "hanzi": "除了前三名以外，其余选手也获得了纪念奖。",
+          "pinyin": "Chúle qián sān míng yǐwài, qíyú xuǎnshǒu yě huòdé le jìniànjiǎng.",
+          "english": "Besides the top three, the remaining contestants also received souvenir prizes."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say we should respect other people’s privacy and choices.",
+            "model_answer": {
+              "hanzi": "我们应该尊重他人的隐私和选择。",
+              "pinyin": "Wǒmen yīnggāi zūnzhòng tārén de yǐnsī hé xuǎnzé.",
+              "english": "We should respect other people’s privacy and choices."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say a certain scholar proposed this method and explained its principle.",
+            "model_answer": {
+              "hanzi": "某位学者提出了这种方法，并解释了其中的道理。",
+              "pinyin": "Mǒu wèi xuézhě tíchū le zhè zhǒng fāngfǎ, bìng jiěshì le qízhōng de dàolǐ.",
+              "english": "A certain scholar proposed this method and explained the principle within it."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say each team member finished their own part and helped each other check.",
+            "model_answer": {
+              "hanzi": "大家各自完成任务后，再彼此帮忙检查。",
+              "pinyin": "Dàjiā gèzì wánchéng rènwu hòu, zài bǐcǐ bāngmáng jiǎnchá.",
+              "english": "After everyone finished their own task, they helped each other check."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Guidelines for Shared Study Spaces",
+        "paragraphs": [
+          {
+            "hanzi": "图书馆是大家共同使用的地方，如何维护安静舒适的环境，需要每位读者共同努力。具体规定如下：第一，入座后请调低手机音量，以免打扰他人；第二，离开时请带走各自物品，把空座留给其余有需要的同学。",
+            "pinyin": "Túshūguǎn shì dàjiā gòngtóng shǐyòng de dìfang, rúhé wéihù ānjìng shūshì de huánjìng, xūyào měi wèi dúzhě gòngtóng nǔlì. Jùtǐ guīdìng rúxià: dì-yī, rùzuò hòu qǐng tiáodī shǒujī yīnliàng, yǐmiǎn dǎrǎo tārén; dì-èr, líkāi shí qǐng dàizǒu gèzì wùpǐn, bǎ kōngzuò liúgěi qíyú yǒu xūyào de tóngxué.",
+            "english": "The library is a space shared by everyone; how to maintain a quiet, comfortable environment requires every reader’s joint effort. Specific rules are as follows: first, after taking a seat please lower phone volume so as not to disturb others; second, when leaving take your respective belongings and leave empty seats for other students in need."
+          },
+          {
+            "hanzi": "曾有某位同学在留言本上写道：“正因为大家彼此体谅，这里才如此让人安心。”确实，尊重他人其实也是在照顾我们自己及其共同的学习体验。",
+            "pinyin": "Céng yǒu mǒu wèi tóngxué zài liúyánběn shàng xiědào: \"Zhèng yīnwèi dàjiā bǐcǐ tǐliàng, zhèlǐ cái rúcǐ ràng rén ānxīn.\" Quèshí, zūnzhòng tārén qíshí yě shì zài zhàogù wǒmen zìjǐ jí qí gòngtóng de xuéxí tǐyàn.",
+            "english": "A certain student once wrote in the guestbook: \"Precisely because everyone is considerate of one another, this place feels so reassuring.\" Indeed, respecting others is actually also taking care of ourselves and our shared study experience."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What are the two library rules listed after 具体规定如下?",
+            "answer_en": "Lower phone volume so as not to disturb others, and take your belongings when leaving to leave seats for remaining students."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "Why did a student say the library feels so reassuring?",
+            "answer_en": "Because everyone is considerate of one another (彼此体谅)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Explain how you and your friends or teammates work together using 彼此, 各自, and 他人.",
+          "model_answer": {
+            "hanzi": "做小组作业时，我们各自准备擅长的内容，遇到困难时再彼此讨论，绝不把麻烦推给他人。",
+            "pinyin": "Zuò xiǎozǔ zuòyè shí, wǒmen gèzì zhǔnbèi shàncháng de nèiróng, yùdào kùnnan shí zài bǐcǐ tǎolùn, jué bù bǎ máfan tuīgěi tārén.",
+            "english": "When doing group assignments, we each prepare what we’re good at, discuss with one another when stuck, and never push trouble onto others."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Introduce two or three tips formally using 如何, 如下, and 其余.",
+          "model_answer": {
+            "hanzi": "关于如何记好笔记，我的建议如下：先抓重点，其余细节课后再慢慢补充。",
+            "pinyin": "Guānyú rúhé jìhǎo bǐjì, wǒ de jiànyì rúxià: xiān zhuā zhòngdiǎn, qíyú xìjié kèhòu zài mànmàn bǔchōng.",
+            "english": "Regarding how to take good notes, my suggestions are as follows: first capture key points, and fill in the remaining details after class."
+          }
+        }
+      ],
+      "common_pitfall": "其 (\"his/her/its/their/that\") is a formal literary pronoun used in written compounds like 其中, 其次, 其余, 及其, or 其原因, not standalone in casual speech.",
+      "pronunciation_focus": "彼此 (bǐcǐ) uses two third tones (spoken 2nd + 3rd); 其余 (qíyú) uses two rising second tones.",
+      "review": {
+        "can_do": [
+          "Contrast 彼此 (each other) and 各自 (each separately).",
+          "Use 某, 其, 其余, and 他人 in formal prose.",
+          "Structure points with 如何, 如此, and 如下."
+        ],
+        "entry_ids": [
+          2048,
+          2402,
+          2785,
+          2853,
+          2854,
+          2933,
+          2934,
+          2937,
+          3100
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-reference-and-pronouns--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-reference-and-pronouns--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-reference-and-pronouns--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-reference-and-pronouns--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Mutual vs. individual action: 彼此 vs. 各自",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-reference-and-pronouns--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Formal listing and degree: 如下 / 如何 / 如此",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-reference-and-pronouns--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-reference-and-pronouns--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say we should respect other people’s privacy and choices.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-reference-and-pronouns--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say a certain scholar proposed this method and explained its principle.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-reference-and-pronouns--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say each team member finished their own part and helped each other check.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-reference-and-pronouns--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-reference-and-pronouns--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What are the two library rules listed after 具体规定如下?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-reference-and-pronouns--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: Why did a student say the library feels so reassuring?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-reference-and-pronouns--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-reference-and-pronouns--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Explain how you and your friends or teammates work together using 彼此, 各自, and 他人.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-reference-and-pronouns--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Introduce two or three tips formally using 如何, 如下, and 其余.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-reference-and-pronouns--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-reference-and-pronouns--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-reference-and-pronouns--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-reference-and-pronouns--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-reference-and-pronouns--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-reference-and-pronouns--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which pronoun means \"each other / one another\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-reference-and-pronouns--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which expression means \"as follows\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-reference-and-pronouns--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which pronoun means \"the rest / remaining\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-reference-and-pronouns--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-reference-and-pronouns--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

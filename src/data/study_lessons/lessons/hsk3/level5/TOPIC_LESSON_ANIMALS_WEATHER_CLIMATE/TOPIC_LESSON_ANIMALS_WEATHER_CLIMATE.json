@@ -1,0 +1,1670 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-wildlife-weather-and-seasons",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Wildlife, Weather & Natural Phenomena",
+    "subtitle": "Rainstorms, fog, warming, pets, and wild animals",
+    "description": "Talk about torrential rain, fog, warming temperatures, pets, and animals like elephants, monkeys, rabbits, ducks, pigs, snakes, and insects.",
+    "slug": "hsk5-wildlife-weather-and-seasons"
+  },
+  "classification": {
+    "primary_topic_id": "animals-weather",
+    "topic_ids": [
+      "animals-weather"
+    ],
+    "tags": [
+      "weather",
+      "animals",
+      "nature"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "weather-climate",
+    "subtopic_ids": [
+      "weather-climate",
+      "animals-wildlife"
+    ]
+  },
+  "learning_objectives": [
+    "Discuss weather and rainfall: 暴雨, 降水, 升温, 雾, and 雨水.",
+    "Name pets, farm/wild animals, and insects: 宠物, 大象, 猴子, 蝴蝶, 昆虫, 虫子, 蛇, 兔子, 鸭子, and 猪."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "丛": "Characters:丛",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "主": "Characters:主",
+    "之": "Characters:之",
+    "也": "Characters:也",
+    "了": "Characters:了",
+    "于": "Characters:于",
+    "五": "Characters:五",
+    "人": "Characters:人",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "会": "Characters:会",
+    "但": "Characters:但",
+    "低": "Characters:低",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "保": "Characters:保",
+    "候": "Characters:候",
+    "停": "Characters:停",
+    "偶": "Characters:偶",
+    "傍": "Characters:傍",
+    "儿": "Characters:儿",
+    "充": "Characters:充",
+    "先": "Characters:先",
+    "兔": "Characters:兔",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "六": "Characters:六",
+    "其": "Characters:其",
+    "养": "Characters:养",
+    "农": "Characters:农",
+    "冬": "Characters:冬",
+    "净": "Characters:净",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "初": "Characters:初",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "区": "Characters:区",
+    "升": "Characters:升",
+    "午": "Characters:午",
+    "南": "Characters:南",
+    "卷": "Characters:卷",
+    "去": "Characters:去",
+    "取": "Characters:取",
+    "受": "Characters:受",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "叶": "Characters:叶",
+    "吃": "Characters:吃",
+    "各": "Characters:各",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "听": "Characters:听",
+    "呀": "Characters:呀",
+    "员": "Characters:员",
+    "呢": "Characters:呢",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "喂": "Characters:喂",
+    "喜": "Characters:喜",
+    "园": "Characters:园",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "塘": "Characters:塘",
+    "增": "Characters:增",
+    "夏": "Characters:夏",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "头": "Characters:头",
+    "好": "Characters:好",
+    "始": "Characters:始",
+    "嫩": "Characters:嫩",
+    "子": "Characters:子",
+    "季": "Characters:季",
+    "孩": "Characters:孩",
+    "它": "Characters:它",
+    "安": "Characters:安",
+    "定": "Characters:定",
+    "宠": "Characters:宠",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "察": "Characters:察",
+    "对": "Characters:对",
+    "寻": "Characters:寻",
+    "导": "Characters:导",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "尔": "Characters:尔",
+    "居": "Characters:居",
+    "展": "Characters:展",
+    "岸": "Characters:岸",
+    "工": "Characters:工",
+    "己": "Characters:己",
+    "市": "Characters:市",
+    "带": "Characters:带",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "幅": "Characters:幅",
+    "干": "Characters:干",
+    "年": "Characters:年",
+    "度": "Characters:度",
+    "开": "Characters:开",
+    "强": "Characters:强",
+    "当": "Characters:当",
+    "彩": "Characters:彩",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "快": "Characters:快",
+    "态": "Characters:态",
+    "怕": "Characters:怕",
+    "总": "Characters:总",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "慢": "Characters:慢",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "找": "Characters:找",
+    "把": "Characters:把",
+    "抓": "Characters:抓",
+    "护": "Characters:护",
+    "报": "Characters:报",
+    "拿": "Characters:拿",
+    "持": "Characters:持",
+    "接": "Characters:接",
+    "推": "Characters:推",
+    "提": "Characters:提",
+    "放": "Characters:放",
+    "散": "Characters:散",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "无": "Characters:无",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "昆": "Characters:昆",
+    "明": "Characters:明",
+    "春": "Characters:春",
+    "是": "Characters:是",
+    "显": "Characters:显",
+    "晚": "Characters:晚",
+    "晨": "Characters:晨",
+    "暴": "Characters:暴",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "末": "Characters:末",
+    "本": "Characters:本",
+    "来": "Characters:来",
+    "构": "Characters:构",
+    "林": "Characters:林",
+    "树": "Characters:树",
+    "森": "Characters:森",
+    "棵": "Characters:棵",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "正": "Characters:正",
+    "步": "Characters:步",
+    "每": "Characters:每",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "求": "Characters:求",
+    "池": "Characters:池",
+    "没": "Characters:没",
+    "沿": "Characters:沿",
+    "法": "Characters:法",
+    "注": "Characters:注",
+    "洗": "Characters:洗",
+    "活": "Characters:活",
+    "浓": "Characters:浓",
+    "润": "Characters:润",
+    "清": "Characters:清",
+    "渐": "Characters:渐",
+    "温": "Characters:温",
+    "游": "Characters:游",
+    "湖": "Characters:湖",
+    "滋": "Characters:滋",
+    "热": "Characters:热",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "熊": "Characters:熊",
+    "爬": "Characters:爬",
+    "爱": "Characters:爱",
+    "片": "Characters:片",
+    "物": "Characters:物",
+    "牵": "Characters:牵",
+    "狗": "Characters:狗",
+    "独": "Characters:独",
+    "猪": "Characters:猪",
+    "猫": "Characters:猫",
+    "猴": "Characters:猴",
+    "现": "Characters:现",
+    "班": "Characters:班",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "田": "Characters:田",
+    "由": "Characters:由",
+    "画": "Characters:画",
+    "痛": "Characters:痛",
+    "白": "Characters:白",
+    "的": "Characters:的",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "睡": "Characters:睡",
+    "确": "Characters:确",
+    "社": "Characters:社",
+    "种": "Characters:种",
+    "空": "Characters:空",
+    "竟": "Characters:竟",
+    "等": "Characters:等",
+    "绝": "Characters:绝",
+    "继": "Characters:继",
+    "续": "Characters:续",
+    "群": "Characters:群",
+    "翅": "Characters:翅",
+    "老": "Characters:老",
+    "者": "Characters:者",
+    "能": "Characters:能",
+    "膀": "Characters:膀",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "舞": "Characters:舞",
+    "航": "Characters:航",
+    "色": "Characters:色",
+    "花": "Characters:花",
+    "范": "Characters:范",
+    "草": "Characters:草",
+    "虎": "Characters:虎",
+    "虫": "Characters:虫",
+    "虽": "Characters:虽",
+    "蛇": "Characters:蛇",
+    "蝴": "Characters:蝴",
+    "蝶": "Characters:蝶",
+    "行": "Characters:行",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "观": "Characters:观",
+    "规": "Characters:规",
+    "觉": "Characters:觉",
+    "计": "Characters:计",
+    "认": "Characters:认",
+    "让": "Characters:让",
+    "许": "Characters:许",
+    "说": "Characters:说",
+    "象": "Characters:象",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "足": "Characters:足",
+    "路": "Characters:路",
+    "跳": "Characters:跳",
+    "踩": "Characters:踩",
+    "轻": "Characters:轻",
+    "较": "Characters:较",
+    "边": "Characters:边",
+    "过": "Characters:过",
+    "迎": "Characters:迎",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "迟": "Characters:迟",
+    "逐": "Characters:逐",
+    "通": "Characters:通",
+    "速": "Characters:速",
+    "道": "Characters:道",
+    "那": "Characters:那",
+    "郊": "Characters:郊",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "醒": "Characters:醒",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "错": "Characters:错",
+    "镜": "Characters:镜",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "间": "Characters:间",
+    "闹": "Characters:闹",
+    "防": "Characters:防",
+    "降": "Characters:降",
+    "雨": "Characters:雨",
+    "雾": "Characters:雾",
+    "面": "Characters:面",
+    "顾": "Characters:顾",
+    "预": "Characters:预",
+    "颜": "Characters:颜",
+    "飞": "Characters:飞",
+    "食": "Characters:食",
+    "香": "Characters:香",
+    "鸡": "Characters:鸡",
+    "鸭": "Characters:鸭",
+    "鼠": "Characters:鼠",
+    "鼻": "Characters:鼻"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "15 HSK 5 vocabulary items for weather phenomena, pets, and animals.",
+      "focus": "Contrast 昆虫 (formal/scientific \"insects\", e.g. 蝴蝶) with 虫子 (colloquial \"bug/worm\"), and 降水 (meteorological \"precipitation\") with 雨水 (\"rainwater\")."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2035",
+          "hanzi": "暴雨",
+          "pinyin": "bàoyǔ",
+          "meaning_en": "torrential rain",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "weather-climate",
+          "subtopic_ids": [
+            "weather-climate"
+          ],
+          "examples": [
+            {
+              "id": "ex-2035-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "外面下暴雨了！",
+              "pinyin": "Wàimiàn xià bàoyǔ le!",
+              "english": "There is a torrential downpour outside!",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2035-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "持续暴雨导致部分道路无法通行。",
+              "pinyin": "Chíxù bàoyǔ dǎozhì bùfen dàolù wúfǎ tōngxíng.",
+              "english": "Prolonged heavy rain made some roads impassable.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2035
+            }
+          ]
+        },
+        {
+          "id": "w-2164",
+          "hanzi": "虫子",
+          "pinyin": "chóngzi",
+          "meaning_en": "insect",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "animals-wildlife",
+          "subtopic_ids": [
+            "animals-wildlife"
+          ],
+          "examples": [
+            {
+              "id": "ex-2164-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "地上有只虫子！",
+              "pinyin": "De shàng yǒu zhī chóngzi!",
+              "english": "There's a bug on the floor!",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2164-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "雨后，花园里出现了许多小虫子。",
+              "pinyin": "Yǔ hòu, huāyuán lǐ chūxiàn le xǔduō xiǎo chóngzi.",
+              "english": "After the rain, many small insects appeared in the garden.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2164
+            }
+          ]
+        },
+        {
+          "id": "w-2166",
+          "hanzi": "宠物",
+          "pinyin": "chǒngwù",
+          "meaning_en": "house pet",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "animals-wildlife",
+          "subtopic_ids": [
+            "animals-wildlife"
+          ],
+          "examples": [
+            {
+              "id": "ex-2166-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你养宠物吗？",
+              "pinyin": "Nǐ yǎng chǒngwù ma?",
+              "english": "Do you have a pet?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2166-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "社区要求宠物主人照顾好自己的动物。",
+              "pinyin": "Shèqū yāoqiú chǒngwù zhǔrén zhàogù hǎo zìjǐ de dòngwù.",
+              "english": "The community asks pet owners to look after their animals.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2166
+            }
+          ]
+        },
+        {
+          "id": "w-2228",
+          "hanzi": "大象",
+          "pinyin": "dàxiàng",
+          "meaning_en": "elephant",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "animals-wildlife",
+          "subtopic_ids": [
+            "animals-wildlife"
+          ],
+          "examples": [
+            {
+              "id": "ex-2228-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "动物园里有大象吗？",
+              "pinyin": "Dòngwùyuán lǐ yǒu dàxiàng ma?",
+              "english": "Are there elephants in the zoo?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2228-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "大象用长鼻子取食物和水。",
+              "pinyin": "Dàxiàng yòng cháng bízi qǔ shíwù hé shuǐ.",
+              "english": "Elephants use their trunks to get food and water.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2228
+            }
+          ]
+        },
+        {
+          "id": "w-2484",
+          "hanzi": "猴子",
+          "pinyin": "hóuzi",
+          "meaning_en": "monkey",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "animals-wildlife",
+          "subtopic_ids": [
+            "animals-wildlife"
+          ],
+          "examples": [
+            {
+              "id": "ex-2484-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "猴子在树上跳。",
+              "pinyin": "Hóuzi zài shù shàng tiào.",
+              "english": "The monkey is jumping in the tree.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2484-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公园工作人员提醒游客不要喂猴子。",
+              "pinyin": "Gōngyuán gōngzuò rényuán tíxǐng yóukè búyào wèi hóuzi.",
+              "english": "Park staff reminded visitors not to feed the monkeys.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2484
+            }
+          ]
+        },
+        {
+          "id": "w-2491",
+          "hanzi": "蝴蝶",
+          "pinyin": "húdié",
+          "meaning_en": "butterfly",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "animals-wildlife",
+          "subtopic_ids": [
+            "animals-wildlife"
+          ],
+          "examples": [
+            {
+              "id": "ex-2491-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "看，那儿有只蝴蝶！",
+              "pinyin": "Kàn, nàr yǒu zhī húdié!",
+              "english": "Look, there's a butterfly over there!",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2491-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "一只蝴蝶停在花上，慢慢展开翅膀。",
+              "pinyin": "Yī zhī húdié tíng zài huā shàng, màn màn zhǎnkāi chìbǎng.",
+              "english": "A butterfly landed on a flower and slowly opened its wings.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2491
+            }
+          ]
+        },
+        {
+          "id": "w-2586",
+          "hanzi": "降水",
+          "pinyin": "jiàngshuǐ",
+          "meaning_en": "precipitation; rainfall",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "weather-climate",
+          "subtopic_ids": [
+            "weather-climate"
+          ],
+          "examples": [
+            {
+              "id": "ex-2586-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今天会有降水吗？",
+              "pinyin": "Jīntiān huì yǒu jiàngshuǐ ma?",
+              "english": "Will there be precipitation today?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2586-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个地区冬季降水较多。",
+              "pinyin": "Zhège dìqū dōng jì jiàngshuǐ jiào duō.",
+              "english": "This region gets more precipitation in winter.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2586
+            }
+          ]
+        },
+        {
+          "id": "w-2680",
+          "hanzi": "昆虫",
+          "pinyin": "kūnchóng",
+          "meaning_en": "insect",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "animals-wildlife",
+          "subtopic_ids": [
+            "animals-wildlife"
+          ],
+          "examples": [
+            {
+              "id": "ex-2680-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喜欢昆虫吗？",
+              "pinyin": "Nǐ xǐhuan kūnchóng ma?",
+              "english": "Do you like insects?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2680-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这片森林里生活着多种昆虫。",
+              "pinyin": "Zhè piàn sēnlín lǐ shēnghuó zhe duō zhǒng kūnchóng.",
+              "english": "Many insect species live in this forest.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2680
+            }
+          ]
+        },
+        {
+          "id": "w-2969",
+          "hanzi": "蛇",
+          "pinyin": "shé",
+          "meaning_en": "snake",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "animals-wildlife",
+          "subtopic_ids": [
+            "animals-wildlife"
+          ],
+          "examples": [
+            {
+              "id": "ex-2969-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "小心，草里有蛇！",
+              "pinyin": "Xiǎoxīn, cǎo lǐ yǒu shé!",
+              "english": "Careful, there's a snake in the grass!",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2969-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这片树林生活着多种蛇和其他动物。",
+              "pinyin": "Zhè piàn shùlín shēnghuó zhe duō zhǒng shé hé qítā dòngwù.",
+              "english": "Various snakes and other animals inhabit this forest.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2969
+            }
+          ]
+        },
+        {
+          "id": "w-2991",
+          "hanzi": "升温",
+          "pinyin": "shēngwēn",
+          "meaning_en": "to warm up; to rise in temperature; to heat up (figurative)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "weather-climate",
+          "subtopic_ids": [
+            "weather-climate"
+          ],
+          "examples": [
+            {
+              "id": "ex-2991-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "最近市场开始升温了吗？",
+              "pinyin": "Zuìjìn shìchǎng kāishǐ shēngwēn le ma?",
+              "english": "Has the market started heating up lately?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2991-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "预计本周将继续升温。",
+              "pinyin": "Yùjì běn zhōu jiāng jìxù shēngwēn.",
+              "english": "Temperatures are expected to continue rising this week.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2991
+            }
+          ]
+        },
+        {
+          "id": "w-3155",
+          "hanzi": "兔子",
+          "pinyin": "tùzi",
+          "meaning_en": "hare",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "animals-wildlife",
+          "subtopic_ids": [
+            "animals-wildlife"
+          ],
+          "examples": [
+            {
+              "id": "ex-3155-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你养过兔子吗？",
+              "pinyin": "Nǐ yǎng guo tùzi ma?",
+              "english": "Have you ever kept a rabbit?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3155-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "草地上有两只小兔子在吃草。",
+              "pinyin": "Cǎodì shàng yǒu liǎng zhī xiǎo tùzi zài chī cǎo.",
+              "english": "Two little rabbits were eating grass on the lawn.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3155
+            }
+          ]
+        },
+        {
+          "id": "w-3220",
+          "hanzi": "雾",
+          "pinyin": "wù",
+          "meaning_en": "fog",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "weather-climate",
+          "subtopic_ids": [
+            "weather-climate"
+          ],
+          "examples": [
+            {
+              "id": "ex-3220-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "外面起雾了。",
+              "pinyin": "Wàimiàn qǐ wù le.",
+              "english": "It's foggy outside.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3220-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "由于大雾，部分航班推迟起飞。",
+              "pinyin": "Yóuyú dà wù, bùfen hángbān tuīchí qǐfēi.",
+              "english": "Several flights were delayed because of thick fog.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3220
+            }
+          ]
+        },
+        {
+          "id": "w-3323",
+          "hanzi": "鸭子",
+          "pinyin": "yāzi",
+          "meaning_en": "duck",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "animals-wildlife",
+          "subtopic_ids": [
+            "animals-wildlife"
+          ],
+          "examples": [
+            {
+              "id": "ex-3323-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "池塘里有鸭子。",
+              "pinyin": "Chí táng lǐ yǒu yāzi.",
+              "english": "There are ducks in the pond.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3323-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "几只鸭子正在湖边寻找食物。",
+              "pinyin": "Jǐ zhī yāzi zhèngzài hú biān xúnzhǎo shíwù.",
+              "english": "Several ducks were searching for food by the lake.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3323
+            }
+          ]
+        },
+        {
+          "id": "w-3417",
+          "hanzi": "雨水",
+          "pinyin": "yǔshuǐ",
+          "meaning_en": "rainwater",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "weather-climate",
+          "subtopic_ids": [
+            "weather-climate"
+          ],
+          "examples": [
+            {
+              "id": "ex-3417-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这几天雨水很多。",
+              "pinyin": "Zhè jǐ tiān yǔshuǐ hěn duō.",
+              "english": "There's been a lot of rain lately.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3417-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "春季充足的雨水有利于农作物生长。",
+              "pinyin": "Chūn jì chōngzú de yǔshuǐ yǒulì yú nóng zuò wù shēngzhǎng.",
+              "english": "Adequate spring rainfall benefits crop growth.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3417
+            }
+          ]
+        },
+        {
+          "id": "w-3536",
+          "hanzi": "猪",
+          "pinyin": "zhū",
+          "meaning_en": "hog",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "animals-wildlife",
+          "subtopic_ids": [
+            "animals-wildlife"
+          ],
+          "examples": [
+            {
+              "id": "ex-3536-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你见过小猪吗？",
+              "pinyin": "Nǐ jiàn guo xiǎo zhū ma?",
+              "english": "Have you seen a piglet?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3536-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "农场里养着几头猪和许多鸡。",
+              "pinyin": "Nóng chǎng lǐ yǎng zhe jǐ tóu zhū hé xǔduō jī.",
+              "english": "The farm raises several pigs and many chickens.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3536
+            }
+          ]
+        },
+        {
+          "id": "w-1455",
+          "hanzi": "老虎",
+          "pinyin": "lǎohǔ",
+          "meaning_en": "tiger",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "animals-wildlife",
+          "subtopic_ids": [
+            "animals-wildlife"
+          ],
+          "examples": [
+            {
+              "id": "ex-1455-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "动物园有老虎吗？",
+              "pinyin": "Dòngwùyuán yǒu lǎohǔ ma?",
+              "english": "Are there tigers at the zoo?",
+              "teaching_note": "Short Anki-focused spoken use of 老虎; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1455-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这只老虎正在睡觉。",
+              "pinyin": "Zhè zhī lǎohǔ zhèngzài shuìjiào.",
+              "english": "This tiger is sleeping.",
+              "teaching_note": "Plain descriptive or narrative use of 老虎; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1455
+            }
+          ]
+        },
+        {
+          "id": "w-1775",
+          "hanzi": "温度",
+          "pinyin": "wēndù",
+          "meaning_en": "temperature",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "weather-climate",
+          "subtopic_ids": [
+            "weather-climate"
+          ],
+          "examples": [
+            {
+              "id": "ex-1775-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "温度多少？",
+              "pinyin": "Wēndù duōshao?",
+              "english": "What's the temperature?",
+              "teaching_note": "Short Anki-focused spoken use of 温度; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1775-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "今天早上的温度很低。",
+              "pinyin": "Jīntiān zǎoshang de wēndù hěn dī.",
+              "english": "The temperature was very low this morning.",
+              "teaching_note": "Plain descriptive or narrative use of 温度; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1775
+            }
+          ]
+        },
+        {
+          "id": "w-1833",
+          "hanzi": "熊",
+          "pinyin": "xióng",
+          "meaning_en": "bear",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "animals-wildlife",
+          "subtopic_ids": [
+            "animals-wildlife"
+          ],
+          "examples": [
+            {
+              "id": "ex-1833-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那是熊吗？",
+              "pinyin": "Nà shì xióng ma?",
+              "english": "Is that a bear?",
+              "teaching_note": "Short Anki-focused spoken use of 熊; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1833-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "动物园里有一只大熊。",
+              "pinyin": "Dòngwùyuán lǐ yǒu yì zhī dà xióng.",
+              "english": "There is a large bear in the zoo.",
+              "teaching_note": "Plain descriptive or narrative use of 熊; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1833
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 暴雨 (bàoyǔ)",
+        "explanation": "暴雨 (bàoyǔ) means “torrential rain” (noun).",
+        "example_id": "ex-2035-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 虫子 (chóngzi)",
+        "explanation": "虫子 (chóngzi) means “insect” (noun).",
+        "example_id": "ex-2164-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2035-1",
+      "ex-2164-1",
+      "ex-2166-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What two benefits do abundant precipitation and rainwater bring in paragraph 1?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They nourish farmlands and bring park lawns back to life.",
+          "explanation": "Paragraph 1 says 不仅滋润了农田，也让公园草地里重新热闹起来."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 暴雨, 升温 or 雾, and 宠物 or 蝴蝶.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "暴雨停了以后气温慢慢升温，我带着宠物狗出门散步，看到花丛里飞着几只蝴蝶。",
+          "explanation": "Use weather and animal nouns accurately."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"torrential rain\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "雾",
+              "pinyin": "wù",
+              "meaning_en": "fog"
+            },
+            {
+              "id": "b",
+              "hanzi": "暴雨",
+              "pinyin": "bàoyǔ",
+              "meaning_en": "torrential rain"
+            },
+            {
+              "id": "c",
+              "hanzi": "升温",
+              "pinyin": "shēngwēn",
+              "meaning_en": "warm up"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "暴雨 means torrential rain."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which noun means \"butterfly\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "蝴蝶",
+              "pinyin": "húdié",
+              "meaning_en": "butterfly"
+            },
+            {
+              "id": "b",
+              "hanzi": "昆虫",
+              "pinyin": "kūnchóng",
+              "meaning_en": "insect"
+            },
+            {
+              "id": "c",
+              "hanzi": "兔子",
+              "pinyin": "tùzi",
+              "meaning_en": "rabbit"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "蝴蝶 means butterfly."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which noun means \"house pet\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "大象",
+              "pinyin": "dàxiàng",
+              "meaning_en": "elephant"
+            },
+            {
+              "id": "b",
+              "hanzi": "宠物",
+              "pinyin": "chǒngwù",
+              "meaning_en": "pet"
+            },
+            {
+              "id": "c",
+              "hanzi": "鸭子",
+              "pinyin": "yāzi",
+              "meaning_en": "duck"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "宠物 means house pet."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Weather Shifts and Visiting the Wildlife Park",
+        "context_en": "Two friends talk about morning fog, upcoming warming weather, pets, and animals at a park.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "今天早上雾真大呀！不过天气预报说中午开始升温，周末也不会有暴雨和强降水了。",
+            "pinyin": "Jīntiān zǎoshang wù zhēn dà ya! Búguò tiānqì yùbào shuō zhōngwǔ kāishǐ shēngwēn, zhōumò yě bú huì yǒu bàoyǔ hé qiáng jiàngshuǐ le.",
+            "english": "The fog is so thick this morning! Though the forecast says it’ll warm up starting at noon, and there won’t be torrential rain or heavy precipitation this weekend."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "太好了！那咱们周六带我家宠物小兔子去郊外生态园看看？听说那里有大象、猴子，湖里还有好多鸭子！",
+            "pinyin": "Tài hǎo le! Nà zánmen zhōuliù dài wǒ jiā chǒngwù xiǎo tùzi qù jiāowài shēngtàiyuán kànkan? Tīngshuō nàlǐ yǒu dàxiàng, hóuzi, hú lǐ hái yǒu hǎo duō yāzi!",
+            "english": "Awesome! Then on Saturday shall we take my pet bunny to see the suburban eco-park? I heard they have elephants, monkeys, and lots of ducks in the lake!"
+          },
+          {
+            "speaker": "A",
+            "hanzi": "听起来不错，不过带宠物进园区得提前确认规定。春夏雨水多，草丛里蝴蝶和各种昆虫也多，小心别踩到蛇或者小虫子。",
+            "pinyin": "Tīng qǐlái búcuò, búguò dài chǒngwù jìn yuánqū děi tíqián quèrèn guīdìng. Chūn-xià yǔshuǐ duō, cǎocóng lǐ húdié hé gèzhǒng kūnchóng yě duō, xiǎoxīn bié cǎidào shé huòzhě xiǎo chóngzi.",
+            "english": "Sounds good, though check the rules before bringing pets into the park. In spring and summer there’s lots of rainwater, so butterflies and all kinds of insects are in the grass—watch out not to step on snakes or little bugs."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "放心，农场区还有可爱的小香猪呢，咱们沿着大路走绝对安全！",
+            "pinyin": "Fàngxīn, nóngchǎngqū hái yǒu kě’ài de xiǎo xiāngzhū ne, zánmen yánzhe dàlù zǒu juéduì ānquán!",
+            "english": "Don’t worry, the farm zone even has cute mini pigs—staying along the main path is totally safe!"
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Describing weather with 雾 / 升温 / 暴雨 / 降水",
+          "explanation_en": "Use 起雾 / 大雾 (\"foggy\"), 明显升温 (\"noticeably warm up\"), 下暴雨 (\"pour torrential rain\"), and 降水量 (\"precipitation amount\").",
+          "pattern_hanzi": "早上 + 起雾 / 明天气温 + 升温 / 注意防范 + 暴雨",
+          "pattern_pinyin": "zǎoshang + qǐwù / míngtiān qìwēn + shēngwēn / zhùyì fángfàn + bàoyǔ",
+          "pattern_pseudo_translation": "morning + foggy / tomorrow + warms up / watch out for + torrential rain",
+          "examples": [
+            {
+              "hanzi": "一场暴雨过后，雨水把树叶洗得干干净净。",
+              "pinyin": "Yì chǎng bàoyǔ guòhòu, yǔshuǐ bǎ shùyè xǐ de gāngān-jìngjìng.",
+              "english": "After a torrential rainstorm, the rainwater washed the leaves spotless."
+            },
+            {
+              "hanzi": "春季降水增加、逐渐升温，公园里的蝴蝶也飞出来了。",
+              "pinyin": "Chūnjì jiàngshuǐ zēngjiā, zhújiàn shēngwēn, gōngyuán lǐ de húdié yě fēi chūlái le.",
+              "english": "As spring rainfall increases and temperatures rise, butterflies fly out in the park."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Grouping animals and insects: 宠物 / 昆虫 / 大象 / 猴子 / 鸭子",
+          "explanation_en": "Use 养宠物 (\"keep a pet\"), 昆虫 (\"insects\" in general), and 群/只 classifiers (一群鸭子, 一头大象, 一只猴子/兔子/蛇).",
+          "pattern_hanzi": "养 + 宠物 / 一头 + 大象 / 一群 + 鸭子 / 观察 + 昆虫",
+          "pattern_pinyin": "yǎng + chǒngwù / yì tóu + dàxiàng / yì qún + yāzi / guānchá + kūnchóng",
+          "pattern_pseudo_translation": "keep + pet / one + elephant / flock + ducks / observe + insects",
+          "examples": [
+            {
+              "hanzi": "湖面上游着一群白鸭子，岸边还有几只小兔子在吃草。",
+              "pinyin": "Húmiàn shàng yóuzhe yì qún bái yāzi, ànbiān hái yǒu jǐ zhī xiǎo tùzi zài chīcǎo.",
+              "english": "A flock of white ducks swam on the lake, while a few little rabbits ate grass on the bank."
+            },
+            {
+              "hanzi": "孩子们拿着放大镜在树林里观察蝴蝶和各种昆虫。",
+              "pinyin": "Háizimen názhe fàngdàjìng zài shùlín lǐ guānchá húdié hé gèzhǒng kūnchóng.",
+              "english": "The children held magnifying glasses in the woods observing butterflies and various insects."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 虫子, 蛇, 猪, and 宠物.",
+        "model": {
+          "hanzi": "这棵老树上长了不少小虫子。",
+          "pinyin": "Zhè kē lǎoshù shàng zhǎng le bùshǎo xiǎo chóngzi.",
+          "english": "Quite a few little bugs appeared on this old tree."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say many young people who live alone keep a cat or dog as a pet.",
+            "model_answer": {
+              "hanzi": "很多独居的年轻人喜欢养一只小猫或小狗当宠物。",
+              "pinyin": "Hěn duō dújū de niánqīngrén xǐhuan yǎng yì zhī xiǎomāo huò xiǎogǒu dāng chǒngwù.",
+              "english": "Many young people living alone like keeping a cat or dog as a pet."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say elephants and monkeys are popular animals at the zoo.",
+            "model_answer": {
+              "hanzi": "大象和猴子都是动物园里很受孩子欢迎的动物。",
+              "pinyin": "Dàxiàng hé hóuzi dōu shì dòngwùyuán lǐ hěn shòu háizi huānyíng de dòngwù.",
+              "english": "Elephants and monkeys are both very popular animals with kids at the zoo."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say some people are afraid of snakes, yet snakes help farms control mice.",
+            "model_answer": {
+              "hanzi": "虽然有人怕蛇，但蛇在农田里能帮农民抓老鼠。",
+              "pinyin": "Suīrán yǒu rén pà shé, dàn shé zài nóngtián lǐ néng bāng nóngmín zhuā lǎoshǔ.",
+              "english": "Though some people fear snakes, snakes help farmers catch mice in fields."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Nature’s Rhythm Through Rain and Sun",
+        "paragraphs": [
+          {
+            "hanzi": "春末夏初，南方地区常常先是清晨起雾，接着午后快速升温，偶尔还会来一场痛快的暴雨。充足的降水和雨水不仅滋润了农田，也让公园草地里重新热闹起来。",
+            "pinyin": "Chūnmò-xiàchū, nánfāng dìqū chángcháng xiān shì qīngchén qǐwù, jiēzhe wǔhòu kuàisù shēngwēn, ǒu’ěr hái huì lái yì chǎng tòngkuài de bàoyǔ. Chōngzú de jiàngshuǐ hé yǔshuǐ bùjǐn zīrùn le nóngtián, yě ràng gōngyuán cǎodì lǐ chóngxīn rènao qǐlái.",
+            "english": "In late spring and early summer, southern regions often see morning fog first, followed by rapid afternoon warming and an occasional refreshing torrential rain. Abundant precipitation and rainwater nourish farmlands and bring park lawns back to life."
+          },
+          {
+            "hanzi": "雨停之后，彩色蝴蝶在花间飞舞，各种小昆虫爬上嫩叶，池塘边的鸭子也成群游出来找小虫子吃。人们牵着宠物在路边散步，大象、猴子等动物在保护区里自由活动，构成了一幅生动的自然画卷。",
+            "pinyin": "Yǔ tíng zhīhòu, cǎisè húdié zài huājiān fēiwǔ, gèzhǒng xiǎo kūnchóng páshàng nènyè, chítángbiān de yāzi yě chéngqún yóu chūlái zhǎo xiǎo chóngzi chī. Rénmen qiānzhe chǒngwù zài lùbiān sànbù, dàxiàng, hóuzi děng dòngwù zài bǎohùqū lǐ zìyóu huódòng, gòuchéng le yì fú shēngdòng de zìrán huàjuàn.",
+            "english": "After the rain stops, colorful butterflies dance among flowers, little insects climb onto tender leaves, and ducks by the pond swim out in flocks looking for bugs. People walk pets along the path while elephants and monkeys move freely in reserves, forming a vivid picture of nature."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What weather sequence often happens in southern regions in late spring and early summer?",
+            "answer_en": "Morning fog first, rapid afternoon warming, and occasional torrential rain."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What do ducks by the pond swim out in flocks to do after the rain?",
+            "answer_en": "Look for little bugs to eat (找小虫子吃)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe a sudden weather change using 雾, 暴雨, 升温, or 雨水.",
+          "model_answer": {
+            "hanzi": "早上出门时还有浓雾，没想到中午升温后，傍晚竟下了一场暴雨，好在雨水很快把空气洗清了。",
+            "pinyin": "Zǎoshang chūmén shí hái yǒu nóngwù, méi xiǎngdào zhōngwǔ shēngwēn hòu, bàngwǎn jìng xià le yì chǎng bàoyǔ, hǎozài yǔshuǐ hěn kuài bǎ kōngqì xǐqīng le.",
+            "english": "When leaving in the morning there was thick fog; unexpectedly after warming at noon, a torrential rain fell at dusk—luckily the rainwater quickly cleared the air."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Talk about pets or animals you like using 宠物, 兔子, 大象, or 蝴蝶.",
+          "model_answer": {
+            "hanzi": "我小时候养过一只白兔子当宠物，每次带它去草地，总能看到五颜六色的蝴蝶飞来飞去。",
+            "pinyin": "Wǒ xiǎoshíhou yǎngguo yì zhī bái tùzi dāng chǒngwù, měicì dài tā qù cǎodì, zǒng néng kàndào wǔyán-liùsè de húdié fēilái-fēiqù.",
+            "english": "When I was young I kept a white rabbit as a pet; whenever I took it to the grass, we’d see colorful butterflies flying around."
+          }
+        }
+      ],
+      "common_pitfall": "大象 uses 头 as its classifier (一头大象), whereas 猴子, 兔子, 鸭子, 蝴蝶, and 猪 use 只 (一只猴子/兔子/鸭子; 猪 also uses 头 for large pigs).",
+      "pronunciation_focus": "猴子 (hóuzi), 兔子 (tùzi), 鸭子 (yāzi), and 虫子 (chóngzi) all end in neutral syllables; 蝴蝶 (húdié) uses two rising second tones.",
+      "review": {
+        "can_do": [
+          "Describe weather with 暴雨, 降水, 升温, 雾, and 雨水.",
+          "Name pets and animals: 宠物, 大象, 猴子, 兔子, 鸭子, 猪, 蛇.",
+          "Distinguish 昆虫 and 虫子, and name 蝴蝶."
+        ],
+        "entry_ids": [
+          2035,
+          2164,
+          2166,
+          2228,
+          2484,
+          2491,
+          2586,
+          2680,
+          2969,
+          2991,
+          3155,
+          3220,
+          3323,
+          3417,
+          3536
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-wildlife-weather-and-seasons--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-wildlife-weather-and-seasons--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-wildlife-weather-and-seasons--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-wildlife-weather-and-seasons--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Describing weather with 雾 / 升温 / 暴雨 / 降水",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-wildlife-weather-and-seasons--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Grouping animals and insects: 宠物 / 昆虫 / 大象 / 猴子 / 鸭子",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-wildlife-weather-and-seasons--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-wildlife-weather-and-seasons--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say many young people who live alone keep a cat or dog as a pet.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-wildlife-weather-and-seasons--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say elephants and monkeys are popular animals at the zoo.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-wildlife-weather-and-seasons--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say some people are afraid of snakes, yet snakes help farms control mice.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-wildlife-weather-and-seasons--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-wildlife-weather-and-seasons--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What weather sequence often happens in southern regions in late spring and early summer?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-wildlife-weather-and-seasons--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What do ducks by the pond swim out in flocks to do after the rain?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-wildlife-weather-and-seasons--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-wildlife-weather-and-seasons--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe a sudden weather change using 雾, 暴雨, 升温, or 雨水.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-wildlife-weather-and-seasons--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Talk about pets or animals you like using 宠物, 兔子, 大象, or 蝴蝶.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-wildlife-weather-and-seasons--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-wildlife-weather-and-seasons--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-wildlife-weather-and-seasons--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-wildlife-weather-and-seasons--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-wildlife-weather-and-seasons--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-wildlife-weather-and-seasons--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"torrential rain\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-wildlife-weather-and-seasons--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"butterfly\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-wildlife-weather-and-seasons--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"house pet\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-wildlife-weather-and-seasons--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-wildlife-weather-and-seasons--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

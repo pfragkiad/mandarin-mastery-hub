@@ -1,0 +1,1994 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-daily-actions-part-8",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Actions, Decisions & Conduct (Part 8)",
+    "subtitle": "Assembling, concentrating, recording, building, and rewarding",
+    "description": "Talk about gathering, focusing, recording, commemorating, building, heating, rewarding, exchanging, socializing, and receiving guests.",
+    "slug": "hsk5-daily-actions-part-8"
+  },
+  "classification": {
+    "primary_topic_id": "daily-actions",
+    "topic_ids": [
+      "daily-actions"
+    ],
+    "tags": [
+      "actions",
+      "construction",
+      "social"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "everyday-routines",
+    "subtopic_ids": [
+      "everyday-routines"
+    ]
+  },
+  "learning_objectives": [
+    "Discuss gathering, recording, and focus: 集合, 集中, 挤, 记录, 记载, 纪念, and 系.",
+    "Discuss processing, building, and social ties: 加工, 加热, 加深, 加速, 建, 建立, 建造, 建筑, 奖励, 交换, 交往, 浇, 接触, and 接待."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "业": "Characters:业",
+    "东": "Characters:东",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "举": "Characters:举",
+    "么": "Characters:么",
+    "之": "Characters:之",
+    "乐": "Characters:乐",
+    "乘": "Characters:乘",
+    "九": "Characters:九",
+    "也": "Characters:也",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "产": "Characters:产",
+    "亲": "Characters:亲",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "仔": "Characters:仔",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "任": "Characters:任",
+    "会": "Characters:会",
+    "传": "Characters:传",
+    "位": "Characters:位",
+    "体": "Characters:体",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "信": "Characters:信",
+    "修": "Characters:修",
+    "候": "Characters:候",
+    "值": "Characters:值",
+    "做": "Characters:做",
+    "停": "Characters:停",
+    "像": "Characters:像",
+    "充": "Characters:充",
+    "先": "Characters:先",
+    "入": "Characters:入",
+    "全": "Characters:全",
+    "八": "Characters:八",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "典": "Characters:典",
+    "再": "Characters:再",
+    "农": "Characters:农",
+    "决": "Characters:决",
+    "况": "Characters:况",
+    "凉": "Characters:凉",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "划": "Characters:划",
+    "刚": "Characters:刚",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "制": "Characters:制",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "励": "Characters:励",
+    "化": "Characters:化",
+    "区": "Characters:区",
+    "午": "Characters:午",
+    "厂": "Characters:厂",
+    "历": "Characters:历",
+    "厚": "Characters:厚",
+    "参": "Characters:参",
+    "友": "Characters:友",
+    "双": "Characters:双",
+    "发": "Characters:发",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "古": "Characters:古",
+    "可": "Characters:可",
+    "台": "Characters:台",
+    "史": "Characters:史",
+    "司": "Characters:司",
+    "各": "Characters:各",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "员": "Characters:员",
+    "呢": "Characters:呢",
+    "味": "Characters:味",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "啊": "Characters:啊",
+    "喜": "Characters:喜",
+    "喝": "Characters:喝",
+    "因": "Characters:因",
+    "团": "Characters:团",
+    "图": "Characters:图",
+    "圈": "Characters:圈",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "城": "Characters:城",
+    "墙": "Characters:墙",
+    "增": "Characters:增",
+    "备": "Characters:备",
+    "复": "Characters:复",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "奖": "Characters:奖",
+    "奶": "Characters:奶",
+    "好": "Characters:好",
+    "子": "Characters:子",
+    "学": "Characters:学",
+    "安": "Characters:安",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "导": "Characters:导",
+    "将": "Characters:将",
+    "居": "Characters:居",
+    "屋": "Characters:屋",
+    "展": "Characters:展",
+    "峰": "Characters:峰",
+    "工": "Characters:工",
+    "市": "Characters:市",
+    "带": "Characters:带",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "年": "Characters:年",
+    "应": "Characters:应",
+    "府": "Characters:府",
+    "度": "Characters:度",
+    "座": "Characters:座",
+    "廊": "Characters:廊",
+    "建": "Characters:建",
+    "引": "Characters:引",
+    "当": "Characters:当",
+    "录": "Characters:录",
+    "彼": "Characters:彼",
+    "往": "Characters:往",
+    "待": "Characters:待",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "忆": "Characters:忆",
+    "志": "Characters:志",
+    "忘": "Characters:忘",
+    "念": "Characters:念",
+    "怎": "Characters:怎",
+    "情": "Characters:情",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "愿": "Characters:愿",
+    "慧": "Characters:慧",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "房": "Characters:房",
+    "所": "Characters:所",
+    "才": "Characters:才",
+    "批": "Characters:批",
+    "技": "Characters:技",
+    "把": "Characters:把",
+    "拆": "Characters:拆",
+    "挤": "Characters:挤",
+    "换": "Characters:换",
+    "排": "Characters:排",
+    "接": "Characters:接",
+    "操": "Characters:操",
+    "收": "Characters:收",
+    "放": "Characters:放",
+    "政": "Characters:政",
+    "故": "Characters:故",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "旁": "Characters:旁",
+    "旧": "Characters:旧",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "景": "Characters:景",
+    "智": "Characters:智",
+    "最": "Characters:最",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "期": "Characters:期",
+    "本": "Characters:本",
+    "术": "Characters:术",
+    "机": "Characters:机",
+    "来": "Characters:来",
+    "松": "Characters:松",
+    "校": "Characters:校",
+    "格": "Characters:格",
+    "桥": "Characters:桥",
+    "梁": "Characters:梁",
+    "植": "Characters:植",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "止": "Characters:止",
+    "此": "Characters:此",
+    "步": "Characters:步",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "民": "Characters:民",
+    "水": "Characters:水",
+    "汤": "Characters:汤",
+    "法": "Characters:法",
+    "波": "Characters:波",
+    "注": "Characters:注",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "浇": "Characters:浇",
+    "深": "Characters:深",
+    "游": "Characters:游",
+    "源": "Characters:源",
+    "炉": "Characters:炉",
+    "点": "Characters:点",
+    "热": "Characters:热",
+    "然": "Characters:然",
+    "父": "Characters:父",
+    "爷": "Characters:爷",
+    "爸": "Characters:爸",
+    "牛": "Characters:牛",
+    "物": "Characters:物",
+    "狭": "Characters:狭",
+    "献": "Characters:献",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "百": "Characters:百",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "着": "Characters:着",
+    "研": "Characters:研",
+    "碗": "Characters:碗",
+    "示": "Characters:示",
+    "礼": "Characters:礼",
+    "社": "Characters:社",
+    "种": "Characters:种",
+    "科": "Characters:科",
+    "程": "Characters:程",
+    "稳": "Characters:稳",
+    "究": "Characters:究",
+    "突": "Characters:突",
+    "窄": "Characters:窄",
+    "立": "Characters:立",
+    "站": "Characters:站",
+    "笔": "Characters:笔",
+    "筑": "Characters:筑",
+    "精": "Characters:精",
+    "系": "Characters:系",
+    "紧": "Characters:紧",
+    "纪": "Characters:纪",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "给": "Characters:给",
+    "统": "Characters:统",
+    "老": "Characters:老",
+    "考": "Characters:考",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "联": "Characters:联",
+    "育": "Characters:育",
+    "背": "Characters:背",
+    "胜": "Characters:胜",
+    "能": "Characters:能",
+    "色": "Characters:色",
+    "艺": "Characters:艺",
+    "花": "Characters:花",
+    "著": "Characters:著",
+    "融": "Characters:融",
+    "行": "Characters:行",
+    "表": "Characters:表",
+    "西": "Characters:西",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "观": "Characters:观",
+    "解": "Characters:解",
+    "触": "Characters:触",
+    "言": "Characters:言",
+    "计": "Characters:计",
+    "让": "Characters:让",
+    "议": "Characters:议",
+    "记": "Characters:记",
+    "许": "Characters:许",
+    "设": "Characters:设",
+    "访": "Characters:访",
+    "话": "Characters:话",
+    "详": "Characters:详",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "读": "Characters:读",
+    "课": "Characters:课",
+    "谁": "Characters:谁",
+    "谊": "Characters:谊",
+    "资": "Characters:资",
+    "赛": "Characters:赛",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "车": "Characters:车",
+    "轻": "Characters:轻",
+    "载": "Characters:载",
+    "边": "Characters:边",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "逐": "Characters:逐",
+    "通": "Characters:通",
+    "速": "Characters:速",
+    "造": "Characters:造",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "钟": "Characters:钟",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "队": "Characters:队",
+    "阳": "Characters:阳",
+    "院": "Characters:院",
+    "隔": "Characters:隔",
+    "集": "Characters:集",
+    "雨": "Characters:雨",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "鞋": "Characters:鞋",
+    "音": "Characters:音",
+    "项": "Characters:项",
+    "领": "Characters:领",
+    "风": "Characters:风",
+    "食": "Characters:食",
+    "馆": "Characters:馆",
+    "验": "Characters:验",
+    "高": "Characters:高",
+    "鲜": "Characters:鲜"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "21 HSK 5 verbs for construction, food prep, recording, and social interaction.",
+      "focus": "Contrast 建立 (\"establish\" relationships, systems, companies) with 建造 / 建筑 (\"construct\" physical buildings/bridges), and 接触 (\"come into contact with\") with 接待 (\"receive guests\")."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2535",
+          "hanzi": "集合",
+          "pinyin": "jíhé",
+          "meaning_en": "to gather; to assemble",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2535-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "请大家到门口集合。",
+              "pinyin": "Qǐng dàjiā dào ménkǒu jíhé.",
+              "english": "Everyone, gather at the entrance.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2535-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "所有参加者将在上午九点集合。",
+              "pinyin": "Suǒyǒu cānjiā zhě jiāng zài shàngwǔ jiǔ diǎn jíhé.",
+              "english": "All participants will assemble at nine in the morning.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2535
+            }
+          ]
+        },
+        {
+          "id": "w-2537",
+          "hanzi": "集中",
+          "pinyin": "jízhōng",
+          "meaning_en": "to concentrate",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adjective"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2537-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "上课时要集中注意力。",
+              "pinyin": "Shàngkè shí yào jízhōng zhùyì lì.",
+              "english": "You need to concentrate during class.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2537-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公司决定将资源集中用于新项目。",
+              "pinyin": "Gōngsī juédìng jiāng zīyuán jízhōng yòngyú xīn xiàngmù.",
+              "english": "The company decided to concentrate resources on the new project.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2537
+            }
+          ]
+        },
+        {
+          "id": "w-2538",
+          "hanzi": "挤",
+          "pinyin": "jǐ",
+          "meaning_en": "to crowd in",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adjective"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2538-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里太挤了。",
+              "pinyin": "Zhèlǐ tài jǐ le.",
+              "english": "It's too crowded here.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2538-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "早高峰时乘客常常挤在车门旁边。",
+              "pinyin": "Zǎo gāo fēng shí chéngkè chángcháng jǐ zài chē mén pángbiān.",
+              "english": "During rush hour, passengers often crowd around train doors.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2538
+            }
+          ]
+        },
+        {
+          "id": "w-2541",
+          "hanzi": "记录",
+          "pinyin": "jìlù",
+          "meaning_en": "to record",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2541-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "帮我记录一下。",
+              "pinyin": "Bāng wǒ jìlù yíxià.",
+              "english": "Please make a note of this.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2541-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究人员详细记录了实验过程。",
+              "pinyin": "Yánjiū rényuán xiángxì jìlù le shíyàn guòchéng.",
+              "english": "The researchers documented the experiment in detail.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2541
+            }
+          ]
+        },
+        {
+          "id": "w-2543",
+          "hanzi": "记载",
+          "pinyin": "jìzǎi",
+          "meaning_en": "to write down",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2543-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这件事有书面记载吗？",
+              "pinyin": "Zhè jiàn shì yǒu shū miàn jìzǎi ma?",
+              "english": "Is there a written record of this?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2543-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "古代文献记载了当时的生活情况。",
+              "pinyin": "Gǔdài wén xiàn jìzǎi le dāngshí de shēnghuó qíngkuàng.",
+              "english": "Ancient documents recorded the living conditions of the time.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2543
+            }
+          ]
+        },
+        {
+          "id": "w-2546",
+          "hanzi": "纪念",
+          "pinyin": "jìniàn",
+          "meaning_en": "to commemorate; to honor the memory of",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2546-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们怎么纪念这一天？",
+              "pinyin": "Wǒmen zěnme jìniàn zhè yī tiān?",
+              "english": "How shall we commemorate this day?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2546-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们举行活动纪念这次胜利。",
+              "pinyin": "Tāmen jǔxíng huódòng jìniàn zhè cì shènglì.",
+              "english": "They held an event to commemorate the victory.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2546
+            }
+          ]
+        },
+        {
+          "id": "w-2549",
+          "hanzi": "系",
+          "pinyin": "jì",
+          "meaning_en": "to tie",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2549-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把安全带系好。",
+              "pinyin": "Bǎ ānquándài jì hǎo.",
+              "english": "Fasten your seat belt.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2549-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他仔细系好鞋带，然后走出家门。",
+              "pinyin": "Tā zǐxì jì hǎo xié dài, ránhòu zǒu chū jiā mén.",
+              "english": "He carefully tied his shoelaces before leaving home.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2549
+            }
+          ]
+        },
+        {
+          "id": "w-2551",
+          "hanzi": "加工",
+          "pinyin": "jiāgōng",
+          "meaning_en": "to process",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2551-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这种食品要加工吗？",
+              "pinyin": "Zhè zhǒng shípǐn yào jiāgōng ma?",
+              "english": "Does this food need processing?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2551-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工厂利用现代设备加工农产品。",
+              "pinyin": "Gōngchǎng lìyòng xiàndài shèbèi jiāgōng nóng chǎnpǐn.",
+              "english": "The factory uses modern equipment to process agricultural products.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2551
+            }
+          ]
+        },
+        {
+          "id": "w-2552",
+          "hanzi": "加热",
+          "pinyin": "jiārè",
+          "meaning_en": "to heat",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2552-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把汤加热一下。",
+              "pinyin": "Bǎ tāng jiārè yíxià.",
+              "english": "Heat up the soup.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2552-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "食品在食用前应充分加热。",
+              "pinyin": "Shípǐn zài shíyòng qián yīng chōngfèn jiārè.",
+              "english": "Food should be heated thoroughly before eating.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2552
+            }
+          ]
+        },
+        {
+          "id": "w-2553",
+          "hanzi": "加深",
+          "pinyin": "jiāshēn",
+          "meaning_en": "to deepen",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2553-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们要加深了解。",
+              "pinyin": "Wǒmen yào jiāshēn liǎojiě.",
+              "english": "We need to deepen our understanding.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2553-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这次交流加深了两地之间的友谊。",
+              "pinyin": "Zhè cì jiāoliú jiāshēn le liǎng de zhījiān de yǒuyì.",
+              "english": "The exchange deepened the friendship between the two places.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2553
+            }
+          ]
+        },
+        {
+          "id": "w-2554",
+          "hanzi": "加速",
+          "pinyin": "jiāsù",
+          "meaning_en": "to speed up",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2554-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "车突然加速了。",
+              "pinyin": "Chē tūrán jiāsù le.",
+              "english": "The car suddenly accelerated.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2554-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新技术有助于加速生产过程。",
+              "pinyin": "Xīn jìshù yǒuzhùyú jiāsù shēngchǎn guòchéng.",
+              "english": "New technology helps accelerate production processes.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2554
+            }
+          ]
+        },
+        {
+          "id": "w-2572",
+          "hanzi": "建",
+          "pinyin": "jiàn",
+          "meaning_en": "to establish",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2572-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里要建新学校吗？",
+              "pinyin": "Zhèlǐ yào jiàn xīn xuéxiào ma?",
+              "english": "Are they going to build a new school here?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2572-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "政府计划在城区建一座新图书馆。",
+              "pinyin": "Zhèngfǔ jìhuà zài chéngqū jiàn yī zuò xīn túshūguǎn.",
+              "english": "The government plans to build a new library in the urban area.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2572
+            }
+          ]
+        },
+        {
+          "id": "w-2573",
+          "hanzi": "建立",
+          "pinyin": "jiànlì",
+          "meaning_en": "to establish",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2573-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们怎么才能建立信任？",
+              "pinyin": "Wǒmen zěnme cái néng jiànlì xìnrèn?",
+              "english": "How can we build trust?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2573-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "双方逐步建立了稳定的合作关系。",
+              "pinyin": "Shuāngfāng zhúbù jiànlì le wěndìng de hézuò guānxì.",
+              "english": "The two sides gradually established a stable cooperative relationship.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2573
+            }
+          ]
+        },
+        {
+          "id": "w-2575",
+          "hanzi": "建造",
+          "pinyin": "jiànzào",
+          "meaning_en": "to construct",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2575-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这座桥什么时候建造的？",
+              "pinyin": "Zhè zuò qiáo shénme shíhou jiànzào de?",
+              "english": "When was this bridge built?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2575-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工程团队计划明年建造新的车站。",
+              "pinyin": "Gōngchéng tuánduì jìhuà míngnián jiànzào xīn de chēzhàn.",
+              "english": "The engineering team plans to build a new station next year.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2575
+            }
+          ]
+        },
+        {
+          "id": "w-2576",
+          "hanzi": "建筑",
+          "pinyin": "jiànzhù",
+          "meaning_en": "to construct",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2576-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喜欢这种建筑吗？",
+              "pinyin": "Nǐ xǐhuan zhè zhǒng jiànzhù ma?",
+              "english": "Do you like this kind of architecture?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2576-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这座建筑展示了当地传统的设计风格。",
+              "pinyin": "Zhè zuò jiànzhù zhǎnshì le dāngdì chuántǒng de shèjì fēnggé.",
+              "english": "The building showcases the area's traditional design style.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2576
+            }
+          ]
+        },
+        {
+          "id": "w-2585",
+          "hanzi": "奖励",
+          "pinyin": "jiǎnglì",
+          "meaning_en": "to reward",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2585-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "考得好，爸爸会奖励你什么？",
+              "pinyin": "Kǎo de hǎo, bàba huì jiǎnglì nǐ shénme?",
+              "english": "What will Dad reward you with if you do well on the exam?",
+              "teaching_note": "Shortened to the owner-requested punctuation-inclusive ceiling; original editorial draft, requiring language review."
+            },
+            {
+              "id": "ex-2585-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公司向表现出色的员工发放了奖励。",
+              "pinyin": "Gōngsī xiàng biǎoxiàn chūsè de yuángōng fā fàng le jiǎnglì.",
+              "english": "The company gave awards to high-performing employees.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2585
+            }
+          ]
+        },
+        {
+          "id": "w-2587",
+          "hanzi": "交换",
+          "pinyin": "jiāohuàn",
+          "meaning_en": "to exchange",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2587-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们交换一下座位吧。",
+              "pinyin": "Wǒmen jiāohuàn yíxià zuòwèi ba.",
+              "english": "Let's swap seats.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2587-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "双方在会议上充分交换了意见。",
+              "pinyin": "Shuāngfāng zài huìyì shàng chōngfèn jiāohuàn le yìjiàn.",
+              "english": "The two sides had a thorough exchange of views at the meeting.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2587
+            }
+          ]
+        },
+        {
+          "id": "w-2588",
+          "hanzi": "交往",
+          "pinyin": "jiāowǎng",
+          "meaning_en": "to associate (with)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2588-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你们还经常交往吗？",
+              "pinyin": "Nǐmen hái jīngcháng jiāowǎng ma?",
+              "english": "Do you still keep in touch?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2588-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "不同文化背景的人可以通过交往增进理解。",
+              "pinyin": "Bù tóng wénhuà bèijǐng de rén kěyǐ tōngguò jiāowǎng zēngjìn lǐjiě.",
+              "english": "People from different cultural backgrounds can improve understanding through interaction.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2588
+            }
+          ]
+        },
+        {
+          "id": "w-2590",
+          "hanzi": "浇",
+          "pinyin": "jiāo",
+          "meaning_en": "to pour liquid",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2590-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你浇花了吗？",
+              "pinyin": "Nǐ jiāo huā le ma?",
+              "english": "Have you watered the flowers?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2590-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "爷爷每天早上都给植物浇水。",
+              "pinyin": "Yéye měi tiān zǎoshang dōu gěi zhíwù jiāo shuǐ.",
+              "english": "Grandpa waters the plants every morning.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2590
+            }
+          ]
+        },
+        {
+          "id": "w-2596",
+          "hanzi": "接触",
+          "pinyin": "jiēchù",
+          "meaning_en": "to touch",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2596-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "不要接触这个东西。",
+              "pinyin": "Búyào jiēchù zhège dōngxi.",
+              "english": "Don't touch this.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2596-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生有机会接触最新的科学技术。",
+              "pinyin": "Xuéshēng yǒu jīhuì jiēchù zuì xīn de kēxué jìshù.",
+              "english": "Students have opportunities to encounter the latest scientific technology.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2596
+            }
+          ]
+        },
+        {
+          "id": "w-2597",
+          "hanzi": "接待",
+          "pinyin": "jiēdài",
+          "meaning_en": "to receive (a visitor)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2597-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "谁来接待客人？",
+              "pinyin": "Shéi / shuí lái jiēdài kèrén?",
+              "english": "Who's going to receive the guests?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2597-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员在门口接待了来访代表。",
+              "pinyin": "Gōngzuò rényuán zài ménkǒu jiēdài le lái fǎng dàibiǎo.",
+              "english": "Staff welcomed the visiting delegation at the entrance.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2597
+            }
+          ]
+        },
+        {
+          "id": "w-1072",
+          "hanzi": "厂",
+          "pinyin": "chǎng",
+          "meaning_en": "factory; plant",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1072-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是工厂吗？",
+              "pinyin": "Zhè shì gōng chǎng ma?",
+              "english": "Is this a factory?",
+              "teaching_note": "Short Anki-focused spoken use of 厂; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1072-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我的父亲在一家工厂工作。",
+              "pinyin": "Wǒ de fùqīn zài yì jiā gōng chǎng gōngzuò.",
+              "english": "My father works in a factory.",
+              "teaching_note": "Plain descriptive or narrative use of 厂; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1072
+            }
+          ]
+        },
+        {
+          "id": "w-1198",
+          "hanzi": "放松",
+          "pinyin": "fàngsōng",
+          "meaning_en": "relax",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1198-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "放松一下吧！",
+              "pinyin": "Fàngsōng yíxià ba!",
+              "english": "Relax a little!",
+              "teaching_note": "Short Anki-focused spoken use of 放松; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1198-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "运动后他听音乐来放松。",
+              "pinyin": "Yùndòng hòu tā tīng yīnyuè lái fàngsōng.",
+              "english": "He listens to music to relax after exercise.",
+              "teaching_note": "Plain descriptive or narrative use of 放松; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1198
+            }
+          ]
+        },
+        {
+          "id": "w-1742",
+          "hanzi": "停止",
+          "pinyin": "tíngzhǐ",
+          "meaning_en": "stop; cease",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-1742-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "请停止说话。",
+              "pinyin": "Qǐng tíngzhǐ shuōhuà.",
+              "english": "Please stop talking.",
+              "teaching_note": "Short Anki-focused spoken use of 停止; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1742-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "比赛因为下雨停止了。",
+              "pinyin": "Bǐsài yīnwèi xià yǔ tíngzhǐ le.",
+              "english": "The match stopped because of rain.",
+              "teaching_note": "Plain descriptive or narrative use of 停止; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1742
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 集合 (jíhé)",
+        "explanation": "集合 (jíhé) means “to gather; to assemble” (verb).",
+        "example_id": "ex-2535-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 集中 (jízhōng)",
+        "explanation": "集中 (jízhōng) means “to concentrate” (verb).",
+        "example_id": "ex-2537-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2535-1",
+      "ex-2537-1",
+      "ex-2538-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What are historic buildings compared to in paragraph 1?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "A three-dimensional history book (一本立体的历史书).",
+          "explanation": "Paragraph 1 says 都像一本立体的历史书."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 建立, 交换, and 加深 or 接待.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "我们热情接待了来访团队，双方交换意见后加深了信任，建立了合作关系。",
+          "explanation": "Use social and cooperation verbs accurately."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which verb means \"to establish (a relationship/system)\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "建造",
+              "pinyin": "jiànzào",
+              "meaning_en": "construct"
+            },
+            {
+              "id": "b",
+              "hanzi": "建立",
+              "pinyin": "jiànlì",
+              "meaning_en": "establish"
+            },
+            {
+              "id": "c",
+              "hanzi": "记载",
+              "pinyin": "jìzǎi",
+              "meaning_en": "record in writing"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "建立 means to establish."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb means \"to receive (a visitor/guest)\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "接触",
+              "pinyin": "jiēchù",
+              "meaning_en": "contact"
+            },
+            {
+              "id": "b",
+              "hanzi": "接待",
+              "pinyin": "jiēdài",
+              "meaning_en": "receive visitors"
+            },
+            {
+              "id": "c",
+              "hanzi": "集合",
+              "pinyin": "jíhé",
+              "meaning_en": "gather"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "接待 means to receive a visitor."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which verb means \"to heat up\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "加热",
+              "pinyin": "jiārè",
+              "meaning_en": "heat up"
+            },
+            {
+              "id": "b",
+              "hanzi": "加工",
+              "pinyin": "jiāgōng",
+              "meaning_en": "process"
+            },
+            {
+              "id": "c",
+              "hanzi": "加深",
+              "pinyin": "jiāshēn",
+              "meaning_en": "deepen"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "加热 means to heat up."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Welcoming Visitors to a Historic Building",
+        "context_en": "Two staff members prepare to receive visitors at a newly restored building and exchange memories.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "各位志愿者请先在大门前集合！今天我们要接待一批外地来的建筑学者。",
+            "pinyin": "Gèwèi zhìyuànzhě qǐng xiān zài dàmén qián jíhé! Jīntiān wǒmen yào jiēdài yì pī wàidì lái de jiànzhù xuézhě.",
+            "english": "All volunteers please gather in front of the main gate first! Today we’re receiving a group of visiting architecture scholars."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "收到！这座老建筑建造于一百年前，墙上还记载着当年的历史，非常值得纪念和记录。",
+            "pinyin": "Shōudào! Zhè zuò lǎo jiànzhù jiànzào yú yìbǎi nián qián, qiángshàng hái jìzǎizhe dāngnián de lìshǐ, fēicháng zhídé jìniàn hé jìlù.",
+            "english": "Copy that! This old building was constructed a hundred years ago; the walls even record that era’s history, well worth commemorating and documenting."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "是啊，今天参观的人可能很多，大家注意别在狭窄走廊里挤着，集中精力做好引导。",
+            "pinyin": "Shì a, jīntiān cānguān de rén kěnéng hěn duō, dàjiā zhùyì bié zài xiázhǎi zǒuláng lǐ jǐzhe, jízhōng jīnglì zuòhǎo yǐndǎo.",
+            "english": "Yes! There may be many visitors today—make sure nobody crowds in the narrow corridor, and focus your energy on guiding well."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "放心！刚才我还给院子里的花浇了水，把鞋带系紧了。听说活动后双方还要交换礼物，加深交往、建立长期合作呢！",
+            "pinyin": "Fàngxīn! Gāngcái wǒ hái gěi yuànzi lǐ de huā jiāo le shuǐ, bǎ xiédài jìjǐn le. Tīngshuō huódòng hòu shuāngfāng hái yào jiāohuàn lǐwù, jiāshēn jiāowǎng, jiànlì chángqī hézuò ne!",
+            "english": "Don’t worry! Just now I even watered the flowers in the courtyard and tied my shoelaces tight. I heard after the event both sides will exchange gifts, deepen ties, and establish long-term cooperation!"
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Establishing abstract vs. physical structures: 建立 vs. 建造",
+          "explanation_en": "Use 建立 (\"establish/set up\" trust, friendships, systems, schools) and 建造 (\"build/construct\" physical houses, bridges, ships).",
+          "pattern_hanzi": "建立 + 关系 / 制度 ； 建造 + 桥梁 / 房屋",
+          "pattern_pinyin": "jiànlì + guānxi / zhìdù ; jiànzào + qiáoliáng / fángwū",
+          "pattern_pseudo_translation": "establish + relationship / system ; construct + bridge / building",
+          "examples": [
+            {
+              "hanzi": "通过长期交往，两所学校建立了深厚的合作关系。",
+              "pinyin": "Tōngguò chángqī jiāowǎng, liǎng suǒ xuéxiào jiànlì le shēnhòu de hézuò guānxi.",
+              "english": "Through long-term interaction, the two schools established a deep cooperative relationship."
+            },
+            {
+              "hanzi": "工人们用两年时间建造了一座现代化的体育馆。",
+              "pinyin": "Gōngrénmen yòng liǎng nián shíjiān jiànzào le yí zuò xiàndàihuà de tǐyùguǎn.",
+              "english": "Workers spent two years constructing a modern gymnasium."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Using 加-compounds for process: 加工 / 加热 / 加深 / 加速",
+          "explanation_en": "加工 = process raw materials/food, 加热 = heat up food/liquid, 加深 = deepen understanding/impression, 加速 = speed up.",
+          "pattern_hanzi": "食品 + 加工 / 加热 + 牛奶 / 加深 + 理解 / 加速 + 发展",
+          "pattern_pinyin": "shípǐn + jiāgōng / jiārè + niúnǎi / jiāshēn + lǐjiě / jiāsù + fāzhǎn",
+          "pattern_pseudo_translation": "food + processing / heat + milk / deepen + understanding / speed up + development",
+          "examples": [
+            {
+              "hanzi": "这碗汤凉了，放进微波炉加热一分钟再喝吧。",
+              "pinyin": "Zhè wǎn tāng liáng le, fàngjìn wēibōlú jiārè yì fēnzhōng zài hē ba.",
+              "english": "This bowl of soup has cooled—heat it in the microwave for one minute before drinking."
+            },
+            {
+              "hanzi": "多接触当地居民，能加深你对这门方言的了解。",
+              "pinyin": "Duō jiēchù dāngdì jūmín, néng jiāshēn nǐ duì zhè mén fāngyán de liǎojiě.",
+              "english": "Interacting more with local residents can deepen your understanding of this dialect."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 集合, 集中, 奖励, 浇, and 接触.",
+        "model": {
+          "hanzi": "公司决定奖励在项目中表现突出的员工。",
+          "pinyin": "Gōngsī juédìng jiǎnglì zài xiàngmù zhōng biǎoxiàn tūchū de yuángōng.",
+          "english": "The company decided to reward employees who performed outstandingly on the project."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say please gather on the sports ground at eight and focus on listening.",
+            "model_answer": {
+              "hanzi": "请大家八点在操场集合，集中注意力听安排。",
+              "pinyin": "Qǐng dàjiā bā diǎn zài cāochǎng jíhé, jízhōng zhùyìlì tīng ānpái.",
+              "english": "Everyone please gather on the sports field at eight and focus your attention on the instructions."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say don’t forget to water the flowers on the balcony every three days.",
+            "model_answer": {
+              "hanzi": "别忘了每隔三天给阳台上的鲜花浇一次水。",
+              "pinyin": "Bié wàng le měi gé sān tiān gěi yángtái shàng de xiānhuā jiāo yí cì shuǐ.",
+              "english": "Don’t forget to water the fresh flowers on the balcony every three days."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say reading classics lets us come into contact with ancient wisdom.",
+            "model_answer": {
+              "hanzi": "阅读经典著作能让我们接触到古代人的智慧。",
+              "pinyin": "Yuèdú jīngdiǎn zhùzuò néng ràng wǒmen jiēchù dào gǔdàirén de zhìhuì.",
+              "english": "Reading classic works lets us come into contact with ancient wisdom."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "How Historic Buildings Stay Alive",
+        "paragraphs": [
+          {
+            "hanzi": "每一座城市的古老建筑，都像一本立体的历史书，记载着不同年代居民的生活故事。近年来，许多城市不再一味拆旧建新，而是用现代工艺修复这些老房子，加深人们对城市历史的记忆。",
+            "pinyin": "Měi yí zuò chéngshì de gǔlǎo jiànzhù, dōu xiàng yì běn lìtǐ de lìshǐshū, jìzǎizhe bùtóng niándài jūmín de shēnghuó gùshi. Jìnnián lái, xǔduō chéngshì bú zài yíwèi chāijiù-jiànxīn, érshì yòng xiàndài gōngyì xiūfù zhèxiē lǎo fángzi, jiāshēn rénmen duì chéngshì lìshǐ de jìyì.",
+            "english": "Every city’s historic buildings are like a three-dimensional history book, recording residents’ life stories across decades. In recent years, many cities no longer blindly tear down the old to build the new, but use modern craftsmanship to restore old houses, deepening people’s memory of urban history."
+          },
+          {
+            "hanzi": "修复后的老院子变成了社区书屋或纪念馆，每天热情接待各地游客。年轻人在这里集中交流、交换想法，不仅建立起新的社交圈，也让传统建筑加速融入了当代生活。",
+            "pinyin": "Xiūfù hòu de lǎo yuànzi biànchéng le shèqū shūwū huò jìniànguǎn, měitiān rèqíng jiēdài gèdì yóukè. Niánqīngrén zài zhèlǐ jízhōng jiāoliú, jiāohuàn xiǎngfǎ, bùjǐn jiànlì qǐ xīn de shèjiāoquān, yě ràng chuántǒng jiànzhù jiāsù róngrù le dāngdài shēnghuó.",
+            "english": "Restored old courtyards become community reading rooms or memorial halls, warmly receiving visitors from everywhere. Young people gather here to exchange ideas, building new social circles while accelerating how traditional architecture blends into modern life."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What do many cities do with old houses now instead of blindly tearing them down?",
+            "answer_en": "They use modern craftsmanship to restore them (用现代工艺修复)."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What do restored old courtyards turn into?",
+            "answer_en": "Community reading rooms or memorial halls (社区书屋或纪念馆)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe a memorable building or museum visit using 建筑 or 建造, 记载, and 接待.",
+          "model_answer": {
+            "hanzi": "上个月我参观了一座百年前建造的老建筑，志愿者热情接待了我们，墙上还记载着当年的故事。",
+            "pinyin": "Shàng ge yuè wǒ cānguān le yí zuò bǎi nián qián jiànzào de lǎo jiànzhù, zhìyuànzhě rèqíng jiēdài le wǒmen, qiángshàng hái jìzǎizhe dāngnián de gùshi.",
+            "english": "Last month I visited an old building built a century ago; volunteers warmly received us, and the walls recorded stories from those days."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Talk about how you make friends or learn new things using 交往, 交换, and 接触.",
+          "model_answer": {
+            "hanzi": "通过参加读书会，我接触到了不同行业的朋友，大家经常交换读书笔记，加深了彼此的交往。",
+            "pinyin": "Tōngguò cānjiā dúshūhuì, wǒ jiēchù dào le bùtóng hángyè de péngyou, dàjiā jīngcháng jiāohuàn dúshū bǐjì, jiāshēn le bǐcǐ de jiāowǎng.",
+            "english": "By joining a book club I met friends from different industries; we often swap reading notes and deepen our friendships."
+          }
+        }
+      ],
+      "common_pitfall": "系 is jì (4th tone) for \"to tie / fasten\" (系鞋带, 系领带), and xì (4th tone) for \"system / department / relationship\" (系统, 联系).",
+      "pronunciation_focus": "记载 (jìzǎi) moves from 4th to 3rd tone; 纪念 (jìniàn) uses two fourth tones.",
+      "review": {
+        "can_do": [
+          "Contrast 建立 (establish) and 建造 (construct).",
+          "Use 加-compounds: 加工, 加热, 加深, 加速.",
+          "Talk about gathering, recording, and hosting with 集合, 记录, 纪念, 接待, and 接触."
+        ],
+        "entry_ids": [
+          2535,
+          2537,
+          2538,
+          2541,
+          2543,
+          2546,
+          2549,
+          2551,
+          2552,
+          2553,
+          2554,
+          2572,
+          2573,
+          2575,
+          2576,
+          2585,
+          2587,
+          2588,
+          2590,
+          2596,
+          2597
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-daily-actions-part-8--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-daily-actions-part-8--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-daily-actions-part-8--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-daily-actions-part-8--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Establishing abstract vs. physical structures: 建立 vs. 建造",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-8--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Using 加-compounds for process: 加工 / 加热 / 加深 / 加速",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-daily-actions-part-8--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-daily-actions-part-8--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say please gather on the sports ground at eight and focus on listening.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-8--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say don’t forget to water the flowers on the balcony every three days.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-8--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say reading classics lets us come into contact with ancient wisdom.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-daily-actions-part-8--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-daily-actions-part-8--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What do many cities do with old houses now instead of blindly tearing them down?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-8--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What do restored old courtyards turn into?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-daily-actions-part-8--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-daily-actions-part-8--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe a memorable building or museum visit using 建筑 or 建造, 记载, and 接待.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-8--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Talk about how you make friends or learn new things using 交往, 交换, and 接触.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-daily-actions-part-8--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-daily-actions-part-8--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-daily-actions-part-8--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-daily-actions-part-8--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-8--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-8--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to establish (a relationship/s",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-8--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to receive (a visitor/guest)\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-8--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to heat up\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-daily-actions-part-8--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-daily-actions-part-8--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 24
+}

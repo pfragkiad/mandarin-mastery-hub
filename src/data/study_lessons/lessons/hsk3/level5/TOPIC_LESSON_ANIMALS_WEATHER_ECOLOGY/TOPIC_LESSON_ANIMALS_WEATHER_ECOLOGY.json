@@ -1,0 +1,1758 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-ecology-resources-and-nature",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Ecology, Natural Resources & Land",
+    "subtitle": "Rivers, deserts, bamboo, agriculture, and natural resources",
+    "description": "Talk about rivers, lakes, deserts, mountains, planting trees and bamboo, agriculture, recycling, earthquakes, and protecting resources.",
+    "slug": "hsk5-ecology-resources-and-nature"
+  },
+  "classification": {
+    "primary_topic_id": "animals-weather",
+    "topic_ids": [
+      "animals-weather"
+    ],
+    "tags": [
+      "ecology",
+      "nature",
+      "agriculture"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "nature-ecology",
+    "subtopic_ids": [
+      "nature-ecology"
+    ]
+  },
+  "learning_objectives": [
+    "Name landforms and natural features: 河流, 湖, 沙漠, 山区, 树木, 天空, and 竹子.",
+    "Discuss agriculture, resources, and ecology: 地震, 疯狂, 回收, 农民, 农业, 绕, 性质, 种植, and 资源."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "业": "Characters:业",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "丰": "Characters:丰",
+    "为": "Characters:为",
+    "举": "Characters:举",
+    "么": "Characters:么",
+    "也": "Characters:也",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "云": "Characters:云",
+    "些": "Characters:些",
+    "产": "Characters:产",
+    "亮": "Characters:亮",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "代": "Characters:代",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "伐": "Characters:伐",
+    "众": "Characters:众",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "保": "Characters:保",
+    "做": "Characters:做",
+    "健": "Characters:健",
+    "傍": "Characters:傍",
+    "像": "Characters:像",
+    "光": "Characters:光",
+    "入": "Characters:入",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "兴": "Characters:兴",
+    "具": "Characters:具",
+    "再": "Characters:再",
+    "农": "Characters:农",
+    "决": "Characters:决",
+    "冷": "Characters:冷",
+    "减": "Characters:减",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "刚": "Characters:刚",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "刮": "Characters:刮",
+    "到": "Characters:到",
+    "制": "Characters:制",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "勤": "Characters:勤",
+    "化": "Characters:化",
+    "北": "Characters:北",
+    "匠": "Characters:匠",
+    "区": "Characters:区",
+    "医": "Characters:医",
+    "十": "Characters:十",
+    "厂": "Characters:厂",
+    "原": "Characters:原",
+    "去": "Characters:去",
+    "发": "Characters:发",
+    "变": "Characters:变",
+    "可": "Characters:可",
+    "台": "Characters:台",
+    "叶": "Characters:叶",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "吸": "Characters:吸",
+    "呢": "Characters:呢",
+    "周": "Characters:周",
+    "呼": "Characters:呼",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "品": "Characters:品",
+    "啊": "Characters:啊",
+    "善": "Characters:善",
+    "四": "Characters:四",
+    "回": "Characters:回",
+    "圈": "Characters:圈",
+    "土": "Characters:土",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "圾": "Characters:圾",
+    "垃": "Characters:垃",
+    "城": "Characters:城",
+    "塑": "Characters:塑",
+    "境": "Characters:境",
+    "壤": "Characters:壤",
+    "处": "Characters:处",
+    "复": "Characters:复",
+    "多": "Characters:多",
+    "夜": "Characters:夜",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "好": "Characters:好",
+    "始": "Characters:始",
+    "姓": "Characters:姓",
+    "子": "Characters:子",
+    "学": "Characters:学",
+    "守": "Characters:守",
+    "安": "Characters:安",
+    "定": "Characters:定",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "富": "Characters:富",
+    "对": "Characters:对",
+    "导": "Characters:导",
+    "将": "Characters:将",
+    "少": "Characters:少",
+    "尘": "Characters:尘",
+    "就": "Characters:就",
+    "居": "Characters:居",
+    "展": "Characters:展",
+    "山": "Characters:山",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "市": "Characters:市",
+    "常": "Characters:常",
+    "干": "Characters:干",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "幸": "Characters:幸",
+    "广": "Characters:广",
+    "废": "Characters:废",
+    "座": "Characters:座",
+    "康": "Characters:康",
+    "开": "Characters:开",
+    "异": "Characters:异",
+    "引": "Characters:引",
+    "张": "Characters:张",
+    "当": "Characters:当",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "思": "Characters:思",
+    "性": "Characters:性",
+    "恢": "Characters:恢",
+    "惬": "Characters:惬",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "房": "Characters:房",
+    "才": "Characters:才",
+    "技": "Characters:技",
+    "把": "Characters:把",
+    "护": "Characters:护",
+    "持": "Characters:持",
+    "指": "Characters:指",
+    "排": "Characters:排",
+    "提": "Characters:提",
+    "收": "Characters:收",
+    "改": "Characters:改",
+    "散": "Characters:散",
+    "整": "Characters:整",
+    "料": "Characters:料",
+    "方": "Characters:方",
+    "旧": "Characters:旧",
+    "旱": "Characters:旱",
+    "时": "Characters:时",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "木": "Characters:木",
+    "本": "Characters:本",
+    "术": "Characters:术",
+    "机": "Characters:机",
+    "材": "Characters:材",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "林": "Characters:林",
+    "果": "Characters:果",
+    "某": "Characters:某",
+    "染": "Characters:染",
+    "树": "Characters:树",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "森": "Characters:森",
+    "植": "Characters:植",
+    "模": "Characters:模",
+    "欢": "Characters:欢",
+    "正": "Characters:正",
+    "步": "Characters:步",
+    "殊": "Characters:殊",
+    "每": "Characters:每",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "污": "Characters:污",
+    "汽": "Characters:汽",
+    "沙": "Characters:沙",
+    "没": "Characters:没",
+    "河": "Characters:河",
+    "油": "Characters:油",
+    "沿": "Characters:沿",
+    "泊": "Characters:泊",
+    "法": "Characters:法",
+    "洗": "Characters:洗",
+    "洲": "Characters:洲",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "浪": "Characters:浪",
+    "海": "Characters:海",
+    "涸": "Characters:涸",
+    "清": "Characters:清",
+    "温": "Characters:温",
+    "游": "Characters:游",
+    "湖": "Characters:湖",
+    "源": "Characters:源",
+    "满": "Characters:满",
+    "漂": "Characters:漂",
+    "漠": "Characters:漠",
+    "澈": "Characters:澈",
+    "然": "Characters:然",
+    "爷": "Characters:爷",
+    "片": "Characters:片",
+    "物": "Characters:物",
+    "特": "Characters:特",
+    "狂": "Characters:狂",
+    "环": "Characters:环",
+    "现": "Characters:现",
+    "球": "Characters:球",
+    "理": "Characters:理",
+    "瓶": "Characters:瓶",
+    "甚": "Characters:甚",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "田": "Characters:田",
+    "疗": "Characters:疗",
+    "疯": "Characters:疯",
+    "白": "Characters:白",
+    "百": "Characters:百",
+    "的": "Characters:的",
+    "盆": "Characters:盆",
+    "直": "Characters:直",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "砍": "Characters:砍",
+    "确": "Characters:确",
+    "碍": "Characters:碍",
+    "福": "Characters:福",
+    "离": "Characters:离",
+    "秋": "Characters:秋",
+    "种": "Characters:种",
+    "科": "Characters:科",
+    "稳": "Characters:稳",
+    "空": "Characters:空",
+    "穿": "Characters:穿",
+    "站": "Characters:站",
+    "竹": "Characters:竹",
+    "箱": "Characters:箱",
+    "类": "Characters:类",
+    "粉": "Characters:粉",
+    "粮": "Characters:粮",
+    "红": "Characters:红",
+    "约": "Characters:约",
+    "纸": "Characters:纸",
+    "终": "Characters:终",
+    "经": "Characters:经",
+    "绕": "Characters:绕",
+    "绿": "Characters:绿",
+    "缘": "Characters:缘",
+    "置": "Characters:置",
+    "老": "Characters:老",
+    "耐": "Characters:耐",
+    "胜": "Characters:胜",
+    "能": "Characters:能",
+    "膜": "Characters:膜",
+    "自": "Characters:自",
+    "至": "Characters:至",
+    "色": "Characters:色",
+    "节": "Characters:节",
+    "茶": "Characters:茶",
+    "荫": "Characters:荫",
+    "获": "Characters:获",
+    "菜": "Characters:菜",
+    "蓝": "Characters:蓝",
+    "蔬": "Characters:蔬",
+    "行": "Characters:行",
+    "西": "Characters:西",
+    "要": "Characters:要",
+    "观": "Characters:观",
+    "规": "Characters:规",
+    "解": "Characters:解",
+    "让": "Characters:让",
+    "说": "Characters:说",
+    "质": "Characters:质",
+    "费": "Characters:费",
+    "资": "Characters:资",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "趣": "Characters:趣",
+    "路": "Characters:路",
+    "躲": "Characters:躲",
+    "车": "Characters:车",
+    "辛": "Characters:辛",
+    "边": "Characters:边",
+    "迅": "Characters:迅",
+    "过": "Characters:过",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "送": "Characters:送",
+    "适": "Characters:适",
+    "通": "Characters:通",
+    "速": "Characters:速",
+    "遇": "Characters:遇",
+    "道": "Characters:道",
+    "遮": "Characters:遮",
+    "都": "Characters:都",
+    "采": "Characters:采",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "错": "Characters:错",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "队": "Characters:队",
+    "防": "Characters:防",
+    "阳": "Characters:阳",
+    "障": "Characters:障",
+    "集": "Characters:集",
+    "需": "Characters:需",
+    "震": "Characters:震",
+    "青": "Characters:青",
+    "静": "Characters:静",
+    "靠": "Characters:靠",
+    "题": "Characters:题",
+    "风": "Characters:风",
+    "食": "Characters:食",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "16 HSK 5 vocabulary items for ecology, landforms, farming, and natural resources.",
+      "focus": "Note 种植 (\"plant/cultivate crops/trees\", formal) vs. 种 (\"plant\", casual), and 回收 (\"recycle/reclaim\" waste/resources)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2274",
+          "hanzi": "地震",
+          "pinyin": "dìzhèn",
+          "meaning_en": "earthquake",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-2274-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "刚才发生地震了吗？",
+              "pinyin": "Gāngcái fāshēng dìzhèn le ma?",
+              "english": "Was that an earthquake just now?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2274-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "地震发生后，大家都离开了房子。",
+              "pinyin": "Dìzhèn fāshēng hòu, dàjiā dōu líkāi le fángzi.",
+              "english": "After the earthquake, everyone left the buildings.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2274
+            }
+          ]
+        },
+        {
+          "id": "w-2362",
+          "hanzi": "疯狂",
+          "pinyin": "fēngkuáng",
+          "meaning_en": "crazy; frenzied; wild",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-2362-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个想法太疯狂了！",
+              "pinyin": "Zhège xiǎngfǎ tài fēngkuáng le!",
+              "english": "This idea is crazy!",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2362-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "看到球队获胜，现场观众疯狂地欢呼起来。",
+              "pinyin": "Kàndào qiúduì huòshèng, xiànchǎng guānzhòng fēngkuáng de huānhū qǐlai.",
+              "english": "When the team won, the crowd erupted in cheers.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2362
+            }
+          ]
+        },
+        {
+          "id": "w-2480",
+          "hanzi": "河流",
+          "pinyin": "héliú",
+          "meaning_en": "river; watercourse",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-2480-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这条河流有多长？",
+              "pinyin": "Zhè tiáo héliú yǒu duō cháng?",
+              "english": "How long is this river?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2480-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "多条河流穿过这个地区，最终流入大海。",
+              "pinyin": "Duō tiáo héliú chuān guo zhège dìqū, zuìzhōng liú rù dà hǎi.",
+              "english": "Several rivers cross this region and eventually flow into the sea.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2480
+            }
+          ]
+        },
+        {
+          "id": "w-2490",
+          "hanzi": "湖",
+          "pinyin": "hú",
+          "meaning_en": "lake",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-2490-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "湖里的水很清。",
+              "pinyin": "Hú lǐ de shuǐ hěn qīng.",
+              "english": "The lake water is clear.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2490-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这座湖每年吸引大量游客前来观光。",
+              "pinyin": "Zhè zuò hú měi nián xīyǐn dàliàng yóukè qiánlái guān guāng.",
+              "english": "The lake attracts many tourists each year.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2490
+            }
+          ]
+        },
+        {
+          "id": "w-2511",
+          "hanzi": "回收",
+          "pinyin": "huíshōu",
+          "meaning_en": "to recycle",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-2511-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这些纸可以回收吗？",
+              "pinyin": "Zhèxiē zhǐ kěyǐ huíshōu ma?",
+              "english": "Can this paper be recycled?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2511-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "居民将可回收物品分类送往回收站。",
+              "pinyin": "Jūmín jiāng kě huíshōu wùpǐn fēnlèi sòng wǎng huíshōu zhàn.",
+              "english": "Residents sort recyclable items and take them to recycling stations.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2511
+            }
+          ]
+        },
+        {
+          "id": "w-2803",
+          "hanzi": "农民",
+          "pinyin": "nóngmín",
+          "meaning_en": "peasant",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-2803-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我爷爷以前是农民。",
+              "pinyin": "Wǒ yéye yǐqián shì nóngmín.",
+              "english": "My grandfather used to be a farmer.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2803-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "当地农民正在收获今年的粮食。",
+              "pinyin": "Dāngdì nóngmín zhèngzài shōuhuò jīnnián de liángshi.",
+              "english": "Local farmers are harvesting this year's grain.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2803
+            }
+          ]
+        },
+        {
+          "id": "w-2804",
+          "hanzi": "农业",
+          "pinyin": "nóngyè",
+          "meaning_en": "agriculture",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-2804-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你对农业感兴趣吗？",
+              "pinyin": "Nǐ duì nóngyè gǎn xìngqù ma?",
+              "english": "Are you interested in agriculture?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2804-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "现代农业技术提高了农作物产量。",
+              "pinyin": "Xiàndài nóngyè jìshù tígāo le nóng zuò wù chǎnliàng.",
+              "english": "Modern agricultural technology has increased crop yields.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2804
+            }
+          ]
+        },
+        {
+          "id": "w-2912",
+          "hanzi": "绕",
+          "pinyin": "rào",
+          "meaning_en": "to wind",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-2912-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们绕过去吧。",
+              "pinyin": "Wǒmen rào guòqù ba.",
+              "english": "Let us go around it.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2912-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "汽车绕过了前方的障碍物。",
+              "pinyin": "Qìchē rào guo le qiánfāng de zhàng ài wù.",
+              "english": "The car drove around the obstacle ahead.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2912
+            }
+          ]
+        },
+        {
+          "id": "w-2944",
+          "hanzi": "沙漠",
+          "pinyin": "shāmò",
+          "meaning_en": "desert",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-2944-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你去过沙漠吗？",
+              "pinyin": "Nǐ qù guo shāmò ma?",
+              "english": "Have you been to a desert?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2944-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "沙漠地区白天和夜晚的气温差异很大。",
+              "pinyin": "Shāmò dìqū báitiān hé yèwǎn de qìwēn chà yì hěn dà.",
+              "english": "Desert regions have large day-night temperature differences.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2944
+            }
+          ]
+        },
+        {
+          "id": "w-2948",
+          "hanzi": "山区",
+          "pinyin": "shānqū",
+          "meaning_en": "mountain area",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-2948-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "山区的路好走吗？",
+              "pinyin": "Shānqū de lù hǎo zǒu ma?",
+              "english": "Are the mountain roads easy to travel?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2948-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "山区居民正在改善道路和医疗条件。",
+              "pinyin": "Shānqū jūmín zhèngzài gǎishàn dàolù hé yīliáo tiáojiàn.",
+              "english": "Residents in mountainous areas are improving roads and healthcare access.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2948
+            }
+          ]
+        },
+        {
+          "id": "w-3067",
+          "hanzi": "树木",
+          "pinyin": "shùmù",
+          "meaning_en": "tree",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-3067-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里的树木很多。",
+              "pinyin": "Zhèlǐ de shùmù hěn duō.",
+              "english": "There are lots of trees here.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3067-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "保护树木有助于改善城市环境。",
+              "pinyin": "Bǎohù shùmù yǒuzhùyú gǎishàn chéngshì huánjìng.",
+              "english": "Protecting trees helps improve the urban environment.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3067
+            }
+          ]
+        },
+        {
+          "id": "w-3124",
+          "hanzi": "天空",
+          "pinyin": "tiānkōng",
+          "meaning_en": "sky",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-3124-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今天天空很蓝。",
+              "pinyin": "Jīntiān tiānkōng hěn lán.",
+              "english": "The sky is very blue today.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3124-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "傍晚时分，天空中出现了大片红云。",
+              "pinyin": "Bàngwǎn shí fēn, tiānkōng zhōng chūxiàn le dà piàn hóng yún.",
+              "english": "In the evening, large red clouds appeared in the sky.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3124
+            }
+          ]
+        },
+        {
+          "id": "w-3299",
+          "hanzi": "性质",
+          "pinyin": "xìngzhì",
+          "meaning_en": "nature",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-3299-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个问题性质严重吗？",
+              "pinyin": "Zhège wèntí xìngzhì yánzhòng ma?",
+              "english": "Is this problem serious in nature?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3299-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "不同性质的事件需要采用不同处理方法。",
+              "pinyin": "Bù tóng xìngzhì de shìjiàn xūyào cǎiyòng bù tóng chǔlǐ fāngfǎ.",
+              "english": "Incidents of different kinds require different approaches.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3299
+            }
+          ]
+        },
+        {
+          "id": "w-3532",
+          "hanzi": "种植",
+          "pinyin": "zhòngzhí",
+          "meaning_en": "to plant; to grow (a crop); to cultivate",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-3532-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你们种植什么水果？",
+              "pinyin": "Nǐmen zhòngzhí shénme shuǐguǒ?",
+              "english": "What fruits do you grow?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3532-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "当地农民种植了大量蔬菜和粮食。",
+              "pinyin": "Dāngdì nóngmín zhòngzhí le dàliàng shūcài hé liángshi.",
+              "english": "Local farmers grow large quantities of vegetables and grain.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3532
+            }
+          ]
+        },
+        {
+          "id": "w-3537",
+          "hanzi": "竹子",
+          "pinyin": "zhúzi",
+          "meaning_en": "bamboo",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-3537-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里有很多竹子。",
+              "pinyin": "Zhèlǐ yǒu hěn duō zhúzi.",
+              "english": "There's a lot of bamboo here.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3537-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工匠用竹子制作了漂亮的家具。",
+              "pinyin": "Gōng jiàng yòng zhúzi zhìzuò le piàoliang de jiājù.",
+              "english": "The craftsperson made beautiful furniture from bamboo.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3537
+            }
+          ]
+        },
+        {
+          "id": "w-3571",
+          "hanzi": "资源",
+          "pinyin": "zīyuán",
+          "meaning_en": "resources",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-3571-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里水资源丰富吗？",
+              "pinyin": "Zhèlǐ shuǐ zīyuán fēngfù ma?",
+              "english": "Are water resources plentiful here?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3571-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "合理利用自然资源有助于保护环境。",
+              "pinyin": "Hélǐ lìyòng zìrán zīyuán yǒuzhùyú bǎohù huánjìng.",
+              "english": "Using natural resources responsibly helps protect the environment.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3571
+            }
+          ]
+        },
+        {
+          "id": "w-1305",
+          "hanzi": "环保",
+          "pinyin": "huánbǎo",
+          "meaning_en": "environmental protection",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adjective"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather",
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-1305-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "环保很重要！",
+              "pinyin": "Huánbǎo hěn zhòngyào!",
+              "english": "Environmental protection matters!",
+              "teaching_note": "Short Anki-focused spoken use of 环保; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1305-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校举行了环保活动。",
+              "pinyin": "Xuéxiào jǔxíng le huánbǎo huódòng.",
+              "english": "The school held an environmental event.",
+              "teaching_note": "Plain descriptive or narrative use of 环保; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1305
+            }
+          ]
+        },
+        {
+          "id": "w-1628",
+          "hanzi": "森林",
+          "pinyin": "sēnlín",
+          "meaning_en": "forest",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-1628-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "森林里有什么？",
+              "pinyin": "Sēnlín lǐ yǒu shénme?",
+              "english": "What's in the forest?",
+              "teaching_note": "Short Anki-focused spoken use of 森林; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1628-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这片森林里有很多动物。",
+              "pinyin": "Zhè piàn sēnlín lǐ yǒu hěn duō dòngwù.",
+              "english": "There are many animals in this forest.",
+              "teaching_note": "Plain descriptive or narrative use of 森林; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1628
+            }
+          ]
+        },
+        {
+          "id": "w-1780",
+          "hanzi": "污染",
+          "pinyin": "wūrǎn",
+          "meaning_en": "pollute; contamination",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-1780-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别污染这条河。",
+              "pinyin": "Bié wūrǎn zhè tiáo hé.",
+              "english": "Don't pollute this river.",
+              "teaching_note": "Short Anki-focused spoken use of 污染; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1780-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工厂排出的水污染了河流。",
+              "pinyin": "Gōngchǎng pái chū de shuǐ wūrǎn le hé liú.",
+              "english": "The water discharged by the factory polluted the river.",
+              "teaching_note": "Plain descriptive or narrative use of 污染; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1780
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 地震 (dìzhèn)",
+        "explanation": "地震 (dìzhèn) means “earthquake” (verb).",
+        "example_id": "ex-2274-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 疯狂 (fēngkuáng)",
+        "explanation": "疯狂 (fēngkuáng) means “crazy; frenzied; wild” (adjective).",
+        "example_id": "ex-2362-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2274-1",
+      "ex-2362-1",
+      "ex-2480-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "Besides safeguarding water and soil resources, what else did locals recycle?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Used agricultural film (废旧农膜).",
+          "explanation": "Paragraph 2 says 还把废旧农膜集中回收再利用."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 回收, 资源, and 树木 or 河流.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "回收废纸可以减少砍伐树木，保护森林与河流周边的自然资源。",
+          "explanation": "Use ecology and resource terms."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which verb means \"to recycle / reclaim\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "种植",
+              "pinyin": "zhòngzhí",
+              "meaning_en": "plant"
+            },
+            {
+              "id": "b",
+              "hanzi": "回收",
+              "pinyin": "huíshōu",
+              "meaning_en": "recycle"
+            },
+            {
+              "id": "c",
+              "hanzi": "绕",
+              "pinyin": "rào",
+              "meaning_en": "wind around"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "回收 means to recycle or reclaim."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which noun means \"desert\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "山区",
+              "pinyin": "shānqū",
+              "meaning_en": "mountain area"
+            },
+            {
+              "id": "b",
+              "hanzi": "沙漠",
+              "pinyin": "shāmò",
+              "meaning_en": "desert"
+            },
+            {
+              "id": "c",
+              "hanzi": "河流",
+              "pinyin": "héliú",
+              "meaning_en": "river"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "沙漠 means desert."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which noun means \"bamboo\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "树木",
+              "pinyin": "shùmù",
+              "meaning_en": "trees"
+            },
+            {
+              "id": "b",
+              "hanzi": "竹子",
+              "pinyin": "zhúzi",
+              "meaning_en": "bamboo"
+            },
+            {
+              "id": "c",
+              "hanzi": "天空",
+              "pinyin": "tiānkōng",
+              "meaning_en": "sky"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "竹子 means bamboo."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Greening Mountains and Recycling Resources",
+        "context_en": "Two friends talk about planting bamboo and trees in mountain areas, desert greening, and recycling.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "你看这座山区变化多大！几年前这里树木还很少，现在满山都是绿油油的竹子。",
+            "pinyin": "Nǐ kàn zhè zuò shānqū biànhuà duō dà! Jǐ nián qián zhèlǐ shùmù hái hěn shǎo, xiànzài mǎnshān dōu shì lǜyóuyōu de zhúzi.",
+            "english": "Look how much this mountain area has changed! A few years ago there were few trees here, and now the hills are covered in lush green bamboo."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是啊，当地农民在专家指导下科学种植果树，农业收入提高了，河流和湖里的水也更清澈了！",
+            "pinyin": "Shì a, dāngdì nóngmín zài zhuānjiā zhǐdǎo xià kēxué zhòngzhí guǒshù, nóngyè shōurù tígāo le, héliú hé hú lǐ de shuǐ yě gèng qīngchè le!",
+            "english": "Yes! Local farmers scientifically planted fruit trees under expert guidance—farm income rose, and water in the rivers and lakes is clearer too!"
+          },
+          {
+            "speaker": "A",
+            "hanzi": "听说西北沙漠边缘也在大力种树防风沙，保护自然资源真的太重要了。",
+            "pinyin": "Tīngshuō xīběi shāmò biānyuán yě zài dàlì zhòngshù fáng fēngshā, bǎohù zìrán zīyuán zhēn de tài zhòngyào le.",
+            "english": "I heard on the edge of the northwestern desert they’re also planting trees vigorously to block sandstorms—protecting natural resources is truly important."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "没错！咱们平时做好垃圾回收，少浪费纸张，也是在为地球的蓝天白云出力呢，走，绕着湖边再走一圈！",
+            "pinyin": "Méicuò! Zánmen píngshí zuòhǎo lājī huíshōu, shǎo làngfèi zhǐzhāng, yě shì zài wèi dìqiú de lántiān-báiyún chūlì ne, zǒu, ràozhe húbiān zài zǒu yì quān!",
+            "english": "Right! Doing trash recycling and wasting less paper daily also helps keep the Earth’s blue sky—come on, let’s walk another loop around the lake!"
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Talking about farming, planting, and recycling: 种植 / 农业 / 回收 / 资源",
+          "explanation_en": "Use 种植 (\"plant/cultivate\" crops/trees), 发展现代农业 (\"develop modern agriculture\"), 回收 (\"recycle\"), and 节约自然资源 (\"save natural resources\").",
+          "pattern_hanzi": "种植 + 树木 / 竹子 ； 回收 + <Material> + 保护 + 资源",
+          "pattern_pinyin": "zhòngzhí + shùmù / zhúzi ; huíshōu + <Material> + bǎohù + zīyuán",
+          "pattern_pseudo_translation": "cultivate + trees / bamboo ; recycle + <Material> + protect + resources",
+          "examples": [
+            {
+              "hanzi": "回收废旧纸张能减少砍伐树木，保护森林资源。",
+              "pinyin": "Huíshōu fèijiù zhǐzhāng néng jiǎnshǎo kǎnfá shùmù, bǎohù sēnlín zīyuán.",
+              "english": "Recycling waste paper reduces cutting down trees and protects forest resources."
+            },
+            {
+              "hanzi": "这片山区土地性质特殊，适合种植茶叶和竹子。",
+              "pinyin": "Zhè piàn shānqū tǔdì xìngzhì tèshū, shìhé zhòngzhí cháyè hé zhúzi.",
+              "english": "Soil in this mountain area has special properties, suitable for growing tea and bamboo."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Describing routes and nature: 绕(着) / 河流 / 湖 / 沙漠 / 天空",
+          "explanation_en": "Use 绕 / 绕着 (\"go around / wind around\") with 湖, 山, or 广场, and name natural features like 河流, 沙漠, 天空.",
+          "pattern_hanzi": "绕着 + <Lake / Park> + 散步 / <River> + 绕过 + <Mountain>",
+          "pattern_pinyin": "ràozhe + <Lake / Park> + sànbù / <River> + ràoguò + <Mountain>",
+          "pattern_pseudo_translation": "around + <Lake / Park> + stroll / <River> + winds past + <Mountain>",
+          "examples": [
+            {
+              "hanzi": "傍晚沿着湖绕一圈，看着粉色的天空特别惬意。",
+              "pinyin": "Bàngwǎn yánzhe hú rào yì quān, kànzhe fěnsè de tiānkōng tèbié qièyì.",
+              "english": "Walking a loop around the lake at dusk while watching the pink sky is super pleasant."
+            },
+            {
+              "hanzi": "公路绕过沙漠，一直通往远方的绿洲。",
+              "pinyin": "Gōnglù ràoguò shāmò, yìzhí tōngwǎng yuǎnfāng de lǜzhōu.",
+              "english": "The highway winds past the desert and leads straight to a distant oasis."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 地震, 疯狂, 农民, and 性质.",
+        "model": {
+          "hanzi": "遇到地震时要保持冷静，迅速躲到安全位置。",
+          "pinyin": "Yùdào dìzhèn shí yào bǎochí lěngjìng, xùnsù duǒdào ānquán wèizhì.",
+          "english": "When an earthquake hits, stay calm and quickly shelter in a safe spot."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say farmers work hard in the fields to grow healthy crops.",
+            "model_answer": {
+              "hanzi": "农民们在田地里辛勤种植健康的农作物。",
+              "pinyin": "Nóngmínmen zài tiándì lǐ xīnqín zhòngzhí jiànkāng de nóngzuòwù.",
+              "english": "Farmers work diligently in the fields cultivating healthy crops."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say wild winds blew fiercely across the desert all night.",
+            "model_answer": {
+              "hanzi": "昨晚沙漠里刮了一整夜疯狂的大风。",
+              "pinyin": "Zuówǎn shāmò lǐ guā le yì zhěng yè fēngkuáng de dàfēng.",
+              "english": "Last night wild gale winds blew across the desert all night."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say understanding a material’s properties helps us recycle it properly.",
+            "model_answer": {
+              "hanzi": "了解材料的性质，有助于我们正确分类回收。",
+              "pinyin": "Liǎojiě cáiliào de xìngzhì, yǒuzhùyú wǒmen zhèngquè fēnlèi huíshōu.",
+              "english": "Understanding a material’s properties helps us sort and recycle it properly."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Turning Sandy Land Back Into Green Hills",
+        "paragraphs": [
+          {
+            "hanzi": "过去，北方某片靠近沙漠的山区经常刮起大风，沙尘甚至遮住了天空，农民的农业收成也很不稳定。后来，当地人决定改变思路，开始大规模种植适合当地土壤性质的耐旱树木和竹林。",
+            "pinyin": "Guòqù, běifāng mǒu piàn kàojìn shāmò de shānqū jīngcháng guāqǐ dàfēng, shāchén shènzhì zhēzhù le tiānkōng, nóngmín de nóngyè shōucheng yě hěn bù wěndìng. Hòulái, dāngdìrén juédìng gǎibiàn sīlù, kāishǐ dà guīmó zhòngzhí shìhé dāngdì tǔrǎng xìngzhì de nàihàn shùmù hé zhúlín.",
+            "english": "In the past, a northern mountain area near a desert often had fierce winds, dust even blocked the sky, and farmers’ harvests were unstable. Later, locals decided to change their approach and began planting drought-resistant trees and bamboo suited to local soil properties on a large scale."
+          },
+          {
+            "hanzi": "十几年过去了，绿树成荫，原本干涸的河流和湖泊也恢复了生机。大家不仅守住了水土资源，还把废旧农膜集中回收再利用，让绿水青山真正成了老百姓的幸福靠山。",
+            "pinyin": "Shí jǐ nián guòqù le, lǜshù chéngyīn, yuánběn gānhé de héliú hé húpō yě huīfù le shēngjī. Dàjiā bùjǐn shǒuzhù le shuǐtǔ zīyuán, hái bǎ fèijiù nóngmó jízhōng huíshōu zài lìyòng, ràng lǜshuǐ-qīngshān zhēnzhèng chéng le lǎobǎixìng de xìngfú kàoshān.",
+            "english": "Over a decade later, green trees give shade, and once-dry rivers and lakes have revived. Locals not only safeguarded water and soil resources, they also collected and recycled used farm film, turning green hills and clear waters into a true pillar of wellbeing."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What did locals plant on a large scale to stop sandstorms?",
+            "answer_en": "Drought-resistant trees and bamboo suited to local soil properties."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What happened to the once-dry rivers and lakes over a decade later?",
+            "answer_en": "They recovered their vitality (恢复了生机)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe a natural place you visited using 河流 or 湖, 树木 or 竹子, and 天空.",
+          "model_answer": {
+            "hanzi": "去年秋天我去了一座山区，绕着清澈的湖散步，四周都是高大的树木和竹子，天空蓝得像洗过一样。",
+            "pinyin": "Qùnián qiūtiān wǒ qù le yí zuò shānqū, ràozhe qīngchè de hú sànbù, sìzhōu dōu shì gāodà de shùmù hé zhúzi, tiānkōng lán de xiàng xǐguo yíyàng.",
+            "english": "Last autumn I visited a mountain area, strolled around a clear lake surrounded by tall trees and bamboo, under a sky washed crystal blue."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Talk about protecting resources in daily life using 回收, 资源, and 种植.",
+          "model_answer": {
+            "hanzi": "平时我们做好塑料瓶和纸箱回收，就能节约自然资源，有条件还可以在阳台种植几盆绿植。",
+            "pinyin": "Píngshí wǒmen zuòhǎo sùliàopíng hé zhǐxiāng huíshōu, jiù néng jiéyuē zìrán zīyuán, yǒu tiáojiàn hái kěyǐ zài yángtái zhòngzhí jǐ pén lǜzhí.",
+            "english": "Doing plastic bottle and cardboard recycling daily saves natural resources, and if possible we can plant a few greens on the balcony."
+          }
+        }
+      ],
+      "common_pitfall": "农业 (\"agriculture\" as a sector) vs. 农民 (\"farmer\" as a person); 种植 (\"plant/cultivate\") is formal and pairs with trees, crops, and flowers.",
+      "pronunciation_focus": "沙漠 (shāmò) moves from 1st to 4th tone; 竹子 (zhúzi) ends in a neutral tone.",
+      "review": {
+        "can_do": [
+          "Name landforms and flora: 河流, 湖, 沙漠, 山区, 树木, 竹子, 天空.",
+          "Discuss farming and conservation with 农民, 农业, 种植, 回收, and 资源.",
+          "Use 地震, 绕, and 性质 accurately."
+        ],
+        "entry_ids": [
+          2274,
+          2362,
+          2480,
+          2490,
+          2511,
+          2803,
+          2804,
+          2912,
+          2944,
+          2948,
+          3067,
+          3124,
+          3299,
+          3532,
+          3537,
+          3571
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-ecology-resources-and-nature--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-ecology-resources-and-nature--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-ecology-resources-and-nature--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-ecology-resources-and-nature--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Talking about farming, planting, and recycling: 种植 / 农业 / 回收 / 资源",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-ecology-resources-and-nature--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Describing routes and nature: 绕(着) / 河流 / 湖 / 沙漠 / 天空",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-ecology-resources-and-nature--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-ecology-resources-and-nature--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say farmers work hard in the fields to grow healthy crops.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-ecology-resources-and-nature--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say wild winds blew fiercely across the desert all night.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-ecology-resources-and-nature--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say understanding a material’s properties helps us recycle it properly.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-ecology-resources-and-nature--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-ecology-resources-and-nature--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What did locals plant on a large scale to stop sandstorms?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-ecology-resources-and-nature--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What happened to the once-dry rivers and lakes over a decade later?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-ecology-resources-and-nature--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-ecology-resources-and-nature--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe a natural place you visited using 河流 or 湖, 树木 or 竹子, and 天空.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-ecology-resources-and-nature--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Talk about protecting resources in daily life using 回收, 资源, and 种植.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-ecology-resources-and-nature--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-ecology-resources-and-nature--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-ecology-resources-and-nature--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-ecology-resources-and-nature--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-ecology-resources-and-nature--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-ecology-resources-and-nature--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to recycle / reclaim\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-ecology-resources-and-nature--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"desert\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-ecology-resources-and-nature--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"bamboo\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-ecology-resources-and-nature--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-ecology-resources-and-nature--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

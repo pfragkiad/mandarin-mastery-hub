@@ -1,0 +1,1942 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-physical-movement-and-handling",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Physical Movement & Handling Objects",
+    "subtitle": "Picking up, cutting, touching, waving, hugging, and recommending",
+    "description": "Use vivid physical action verbs like insert, flip, wave, pick up, cut, touch, bump, slice, stretch, shake, hug, pluck, grab, and recommend.",
+    "slug": "hsk5-physical-movement-and-handling"
+  },
+  "classification": {
+    "primary_topic_id": "daily-actions",
+    "topic_ids": [
+      "daily-actions"
+    ],
+    "tags": [
+      "actions",
+      "physical",
+      "verbs"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "physical-actions",
+    "subtopic_ids": [
+      "physical-actions"
+    ]
+  },
+  "learning_objectives": [
+    "Use hand and body verbs: 插, 翻, 挥, 捡, 剪, 摸, 碰, 碰见, 切, 伸, 摇, 拥抱, 摘, 抓, 抓紧, and 撞.",
+    "Use figurative/action-extension verbs: 发挥, 推广, 推荐, and 推进."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "专": "Characters:专",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "临": "Characters:临",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "互": "Characters:互",
+    "交": "Characters:交",
+    "享": "Characters:享",
+    "亲": "Characters:亲",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "他": "Characters:他",
+    "们": "Characters:们",
+    "任": "Characters:任",
+    "伸": "Characters:伸",
+    "住": "Characters:住",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "保": "Characters:保",
+    "值": "Characters:值",
+    "做": "Characters:做",
+    "偶": "Characters:偶",
+    "儿": "Characters:儿",
+    "充": "Characters:充",
+    "先": "Characters:先",
+    "光": "Characters:光",
+    "入": "Characters:入",
+    "公": "Characters:公",
+    "共": "Characters:共",
+    "关": "Characters:关",
+    "兴": "Characters:兴",
+    "具": "Characters:具",
+    "内": "Characters:内",
+    "再": "Characters:再",
+    "写": "Characters:写",
+    "农": "Characters:农",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "刀": "Characters:刀",
+    "分": "Characters:分",
+    "切": "Characters:切",
+    "划": "Characters:划",
+    "刚": "Characters:刚",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "剪": "Characters:剪",
+    "力": "Characters:力",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "匙": "Characters:匙",
+    "区": "Characters:区",
+    "医": "Characters:医",
+    "十": "Characters:十",
+    "半": "Characters:半",
+    "单": "Characters:单",
+    "卡": "Characters:卡",
+    "厅": "Characters:厅",
+    "厨": "Characters:厨",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "友": "Characters:友",
+    "双": "Characters:双",
+    "发": "Characters:发",
+    "口": "Characters:口",
+    "台": "Characters:台",
+    "叶": "Characters:叶",
+    "司": "Characters:司",
+    "各": "Characters:各",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "吹": "Characters:吹",
+    "呀": "Characters:呀",
+    "告": "Characters:告",
+    "员": "Characters:员",
+    "呢": "Characters:呢",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "哪": "Characters:哪",
+    "啊": "Characters:啊",
+    "善": "Characters:善",
+    "团": "Characters:团",
+    "园": "Characters:园",
+    "土": "Characters:土",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "圾": "Characters:圾",
+    "垃": "Characters:垃",
+    "培": "Characters:培",
+    "处": "Characters:处",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "头": "Characters:头",
+    "奋": "Characters:奋",
+    "套": "Characters:套",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "妈": "Characters:妈",
+    "姐": "Characters:姐",
+    "姨": "Characters:姨",
+    "子": "Characters:子",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "完": "Characters:完",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "室": "Characters:室",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "密": "Characters:密",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "居": "Characters:居",
+    "工": "Characters:工",
+    "巧": "Characters:巧",
+    "差": "Characters:差",
+    "己": "Characters:己",
+    "市": "Characters:市",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "年": "Characters:年",
+    "幸": "Characters:幸",
+    "广": "Characters:广",
+    "店": "Characters:店",
+    "座": "Characters:座",
+    "开": "Characters:开",
+    "弯": "Characters:弯",
+    "形": "Characters:形",
+    "彩": "Characters:彩",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "志": "Characters:志",
+    "快": "Characters:快",
+    "念": "Characters:念",
+    "态": "Characters:态",
+    "情": "Characters:情",
+    "想": "Characters:想",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "房": "Characters:房",
+    "手": "Characters:手",
+    "才": "Characters:才",
+    "扑": "Characters:扑",
+    "找": "Characters:找",
+    "技": "Characters:技",
+    "把": "Characters:把",
+    "抓": "Characters:抓",
+    "抱": "Characters:抱",
+    "拥": "Characters:拥",
+    "挥": "Characters:挥",
+    "捡": "Characters:捡",
+    "掉": "Characters:掉",
+    "接": "Characters:接",
+    "推": "Characters:推",
+    "插": "Characters:插",
+    "摇": "Characters:摇",
+    "摘": "Characters:摘",
+    "摸": "Characters:摸",
+    "撞": "Characters:撞",
+    "收": "Characters:收",
+    "改": "Characters:改",
+    "放": "Characters:放",
+    "效": "Characters:效",
+    "教": "Characters:教",
+    "文": "Characters:文",
+    "料": "Characters:料",
+    "断": "Characters:断",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "施": "Characters:施",
+    "时": "Characters:时",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "朗": "Characters:朗",
+    "朝": "Characters:朝",
+    "未": "Characters:未",
+    "末": "Characters:末",
+    "本": "Characters:本",
+    "术": "Characters:术",
+    "朵": "Characters:朵",
+    "杂": "Characters:杂",
+    "材": "Characters:材",
+    "束": "Characters:束",
+    "来": "Characters:来",
+    "杯": "Characters:杯",
+    "林": "Characters:林",
+    "果": "Characters:果",
+    "枝": "Characters:枝",
+    "树": "Characters:树",
+    "校": "Characters:校",
+    "桃": "Characters:桃",
+    "桌": "Characters:桌",
+    "梨": "Characters:梨",
+    "款": "Characters:款",
+    "正": "Characters:正",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "民": "Characters:民",
+    "水": "Characters:水",
+    "求": "Characters:求",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "清": "Characters:清",
+    "源": "Characters:源",
+    "滑": "Characters:滑",
+    "激": "Characters:激",
+    "点": "Characters:点",
+    "烫": "Characters:烫",
+    "热": "Characters:热",
+    "然": "Characters:然",
+    "熟": "Characters:熟",
+    "片": "Characters:片",
+    "物": "Characters:物",
+    "特": "Characters:特",
+    "状": "Characters:状",
+    "狗": "Characters:狗",
+    "猜": "Characters:猜",
+    "玩": "Characters:玩",
+    "环": "Characters:环",
+    "玻": "Characters:玻",
+    "理": "Characters:理",
+    "璃": "Characters:璃",
+    "瓜": "Characters:瓜",
+    "瓶": "Characters:瓶",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "的": "Characters:的",
+    "皮": "Characters:皮",
+    "目": "Characters:目",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "着": "Characters:着",
+    "碎": "Characters:碎",
+    "碰": "Characters:碰",
+    "礼": "Characters:礼",
+    "社": "Characters:社",
+    "种": "Characters:种",
+    "突": "Characters:突",
+    "窗": "Characters:窗",
+    "站": "Characters:站",
+    "章": "Characters:章",
+    "篇": "Characters:篇",
+    "篮": "Characters:篮",
+    "紧": "Characters:紧",
+    "纸": "Characters:纸",
+    "线": "Characters:线",
+    "练": "Characters:练",
+    "组": "Characters:组",
+    "织": "Characters:织",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "继": "Characters:继",
+    "续": "Characters:续",
+    "绿": "Characters:绿",
+    "翻": "Characters:翻",
+    "老": "Characters:老",
+    "考": "Characters:考",
+    "聊": "Characters:聊",
+    "育": "Characters:育",
+    "能": "Characters:能",
+    "腰": "Characters:腰",
+    "腿": "Characters:腿",
+    "自": "Characters:自",
+    "色": "Characters:色",
+    "花": "Characters:花",
+    "苹": "Characters:苹",
+    "荐": "Characters:荐",
+    "菜": "Characters:菜",
+    "落": "Characters:落",
+    "蔬": "Characters:蔬",
+    "行": "Characters:行",
+    "街": "Characters:街",
+    "袋": "Characters:袋",
+    "袜": "Characters:袜",
+    "装": "Characters:装",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "角": "Characters:角",
+    "计": "Characters:计",
+    "设": "Characters:设",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "谁": "Characters:谁",
+    "豆": "Characters:豆",
+    "负": "Characters:负",
+    "责": "Characters:责",
+    "赛": "Characters:赛",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "路": "Characters:路",
+    "身": "Characters:身",
+    "车": "Characters:车",
+    "转": "Characters:转",
+    "轻": "Characters:轻",
+    "辆": "Characters:辆",
+    "边": "Characters:边",
+    "过": "Characters:过",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "透": "Characters:透",
+    "通": "Characters:通",
+    "那": "Characters:那",
+    "邻": "Characters:邻",
+    "郊": "Characters:郊",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "采": "Characters:采",
+    "里": "Characters:里",
+    "钟": "Characters:钟",
+    "钥": "Characters:钥",
+    "锅": "Characters:锅",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "间": "Characters:间",
+    "闻": "Characters:闻",
+    "队": "Characters:队",
+    "阿": "Characters:阿",
+    "需": "Characters:需",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "音": "Characters:音",
+    "页": "Characters:页",
+    "项": "Characters:项",
+    "顺": "Characters:顺",
+    "风": "Characters:风",
+    "香": "Characters:香",
+    "鲜": "Characters:鲜",
+    "黄": "Characters:黄",
+    "鼻": "Characters:鼻"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "20 HSK 5 physical-action and extension verbs.",
+      "focus": "Contrast 剪 (cut with scissors: 剪纸) with 切 (slice/cut with a knife: 切菜), and 碰 (\"bump/touch\") with 碰见 (\"bump into someone by chance\")."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2102",
+          "hanzi": "插",
+          "pinyin": "chā",
+          "meaning_en": "to insert",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-2102-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把卡插进去。",
+              "pinyin": "Bǎ kǎ chā jìnqù.",
+              "english": "Insert the card.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2102-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他将电源线插入了插座。",
+              "pinyin": "Tā jiāng diàn yuán xiàn chā rù le chā zuò.",
+              "english": "He inserted the power cord into the socket.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2102
+            }
+          ]
+        },
+        {
+          "id": "w-2319",
+          "hanzi": "发挥",
+          "pinyin": "fāhuī",
+          "meaning_en": "to display",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-2319-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "比赛时要发挥实力。",
+              "pinyin": "Bǐsài shí yào fāhuī shílì.",
+              "english": "You need to show your ability during the competition.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2319-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她在工作中充分发挥了自己的专长。",
+              "pinyin": "Tā zài gōngzuò zhōng chōngfèn fāhuī le zìjǐ de zhuān cháng.",
+              "english": "She made full use of her expertise at work.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2319
+            }
+          ]
+        },
+        {
+          "id": "w-2328",
+          "hanzi": "翻",
+          "pinyin": "fān",
+          "meaning_en": "to turn over",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-2328-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把书翻到下一页。",
+              "pinyin": "Bǎ shū fān dào xià yī yè.",
+              "english": "Turn the book to the next page.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2328-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他翻了几页书，找到需要的内容。",
+              "pinyin": "Tā fān le jǐ yè shū, zhǎo dào xūyào de nèiróng.",
+              "english": "He turned several pages and found the information he needed.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2328
+            }
+          ]
+        },
+        {
+          "id": "w-2509",
+          "hanzi": "挥",
+          "pinyin": "huī",
+          "meaning_en": "to wave",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-2509-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "朝我挥挥手！",
+              "pinyin": "Cháo wǒ huī huī shǒu!",
+              "english": "Wave at me!",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2509-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他站在站台上挥手向朋友告别。",
+              "pinyin": "Tā zhàn zài zhàntái shàng huī shǒu xiàng péngyou gàobié.",
+              "english": "He stood on the platform and waved goodbye to his friend.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2509
+            }
+          ]
+        },
+        {
+          "id": "w-2566",
+          "hanzi": "捡",
+          "pinyin": "jiǎn",
+          "meaning_en": "to pick up",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-2566-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你捡到钥匙了吗？",
+              "pinyin": "Nǐ jiǎn dào yàoshi le ma?",
+              "english": "Did you pick up the keys?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2566-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "孩子弯腰捡起了地上的纸。",
+              "pinyin": "Háizi wān yāo jiǎn qǐ le de shàng de zhǐ.",
+              "english": "The child bent down and picked up the paper on the floor.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2566
+            }
+          ]
+        },
+        {
+          "id": "w-2568",
+          "hanzi": "剪",
+          "pinyin": "jiǎn",
+          "meaning_en": "to cut with scissors",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-2568-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把纸剪成两半。",
+              "pinyin": "Bǎ zhǐ jiǎn chéng liǎng bàn.",
+              "english": "Cut the paper in half.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2568-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师用剪刀把材料剪成了不同形状。",
+              "pinyin": "Lǎoshī yòng jiǎn dāo bǎ cáiliào jiǎn chéng le bù tóng xíngzhuàng.",
+              "english": "The teacher cut the material into different shapes with scissors.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2568
+            }
+          ]
+        },
+        {
+          "id": "w-2781",
+          "hanzi": "摸",
+          "pinyin": "mō",
+          "meaning_en": "to feel with the hand",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-2781-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别摸，太烫了。",
+              "pinyin": "Bié mō, tài tàng le.",
+              "english": "Don't touch it; it's too hot.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2781-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "孩子轻轻摸了摸小狗的头。",
+              "pinyin": "Háizi qīng qīng mō le mō xiǎo gǒu de tóu.",
+              "english": "The child gently stroked the puppy's head.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2781
+            }
+          ]
+        },
+        {
+          "id": "w-2823",
+          "hanzi": "碰",
+          "pinyin": "pèng",
+          "meaning_en": "to bump into; to encounter",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-2823-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "小心，别碰到杯子。",
+              "pinyin": "Xiǎoxīn, bié pèng dào bēizi.",
+              "english": "Careful, don't bump the cup.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2823-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他转身时不小心碰到了桌角。",
+              "pinyin": "Tā zhuǎn shēn shí bù xiǎoxīn pèng dào le zhuō jiǎo.",
+              "english": "When turning around, he accidentally bumped into the corner of the table.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2823
+            }
+          ]
+        },
+        {
+          "id": "w-2824",
+          "hanzi": "碰见",
+          "pinyin": "pèngjiàn",
+          "meaning_en": "to run into",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-2824-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我昨天碰见老师了。",
+              "pinyin": "Wǒ zuótiān pèngjiàn lǎoshī le.",
+              "english": "I ran into my teacher yesterday.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2824-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她在街上偶然碰见了多年未见的朋友。",
+              "pinyin": "Tā zài jiē shàng ǒurán pèngjiàn le duō nián wèi jiàn de péngyou.",
+              "english": "She unexpectedly met a friend she hadn't seen for years.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2824
+            }
+          ]
+        },
+        {
+          "id": "w-2877",
+          "hanzi": "切",
+          "pinyin": "qiē",
+          "meaning_en": "to cut; to slice; to carve",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-2877-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把黄瓜切成片。",
+              "pinyin": "Bǎ huángguā qiē chéng piàn.",
+              "english": "Cut the cucumber into slices.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2877-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "厨师把蔬菜切好后放进锅里。",
+              "pinyin": "Chúshī bǎ shūcài qiē hǎo hòu fàng jìn guō lǐ.",
+              "english": "The cook cut the vegetables before putting them in the pan.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2877
+            }
+          ]
+        },
+        {
+          "id": "w-2979",
+          "hanzi": "伸",
+          "pinyin": "shēn",
+          "meaning_en": "to stretch",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-2979-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "站起来伸伸腿。",
+              "pinyin": "Zhàn qǐlái shēn shēn tuǐ.",
+              "english": "Stand up and stretch your legs.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2979-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "孩子伸出双手接过了礼物。",
+              "pinyin": "Háizi shēnchū shuāngshǒu jiēguò le lǐwù.",
+              "english": "The child reached out with both hands to take the gift.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2979
+            }
+          ]
+        },
+        {
+          "id": "w-3159",
+          "hanzi": "推广",
+          "pinyin": "tuīguǎng",
+          "meaning_en": "to extend",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-3159-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个活动值得推广。",
+              "pinyin": "Zhège huódòng zhídé tuīguǎng.",
+              "english": "This activity is worth promoting.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3159-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校计划向更多地区推广新的教学方法。",
+              "pinyin": "Xuéxiào jìhuà xiàng gèng duō dìqū tuīguǎng xīn de jiàoxué fāngfǎ.",
+              "english": "The school plans to promote its new teaching methods in more areas.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3159
+            }
+          ]
+        },
+        {
+          "id": "w-3160",
+          "hanzi": "推荐",
+          "pinyin": "tuījiàn",
+          "meaning_en": "to recommend",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-3160-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你能推荐一本书吗？",
+              "pinyin": "Nǐ néng tuījiàn yī běn shū ma?",
+              "english": "Can you recommend a book?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3160-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师向学生推荐了几篇参考文章。",
+              "pinyin": "Lǎoshī xiàng xuéshēng tuījiàn le jǐ piān cānkǎo wénzhāng.",
+              "english": "The teacher recommended several reference articles to students.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3160
+            }
+          ]
+        },
+        {
+          "id": "w-3161",
+          "hanzi": "推进",
+          "pinyin": "tuījìn",
+          "meaning_en": "to impel",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-3161-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "项目要继续推进。",
+              "pinyin": "Xiàngmù yào jìxù tuījìn.",
+              "english": "The project must continue moving forward.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3161-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "有关部门正在推进交通设施的改善工作。",
+              "pinyin": "Yǒuguān bùmén zhèngzài tuījìn jiāotōng shèshī de gǎishàn gōngzuò.",
+              "english": "The relevant authorities are advancing improvements to transportation infrastructure.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3161
+            }
+          ]
+        },
+        {
+          "id": "w-3336",
+          "hanzi": "摇",
+          "pinyin": "yáo",
+          "meaning_en": "to shake; to sway",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-3336-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别摇桌子！",
+              "pinyin": "Bié yáo zhuōzi!",
+              "english": "Stop shaking the table!",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3336-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "风吹过时，树枝不断摇动。",
+              "pinyin": "Fēng chuī guo shí, shù zhī búduàn yáo dòng.",
+              "english": "The branches kept swaying as the wind blew.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3336
+            }
+          ]
+        },
+        {
+          "id": "w-3388",
+          "hanzi": "拥抱",
+          "pinyin": "yōngbào",
+          "meaning_en": "to embrace",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-3388-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我能拥抱你一下吗？",
+              "pinyin": "Wǒ néng yōngbào nǐ yíxià ma?",
+              "english": "Can I give you a hug?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3388-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "比赛结束后，队员们激动地互相拥抱。",
+              "pinyin": "Bǐsài jiéshù hòu, duìyuán men jīdòng de hùxiāng yōngbào.",
+              "english": "After the match, the team members embraced each other excitedly.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3388
+            }
+          ]
+        },
+        {
+          "id": "w-3461",
+          "hanzi": "摘",
+          "pinyin": "zhāi",
+          "meaning_en": "to take",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-3461-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "帮我摘个苹果。",
+              "pinyin": "Bāng wǒ zhāi gè píngguǒ.",
+              "english": "Pick an apple for me.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3461-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "农民正在树上摘成熟的水果。",
+              "pinyin": "Nóngmín zhèngzài shù shàng zhāi chéngshú de shuǐguǒ.",
+              "english": "The farmers are picking ripe fruit from the trees.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3461
+            }
+          ]
+        },
+        {
+          "id": "w-3554",
+          "hanzi": "抓",
+          "pinyin": "zhuā",
+          "meaning_en": "to grab",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-3554-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "快抓住我的手。",
+              "pinyin": "Kuài zhuā zhù wǒ de shǒu.",
+              "english": "Grab my hand quickly.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3554-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "孩子伸手抓住了快要掉下去的玩具。",
+              "pinyin": "Háizi shēn shǒu zhuā zhù le kuàiyào diào xiàqù de wánjù.",
+              "english": "The child reached out and grabbed the toy as it was about to fall.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3554
+            }
+          ]
+        },
+        {
+          "id": "w-3555",
+          "hanzi": "抓紧",
+          "pinyin": "zhuājǐn",
+          "meaning_en": "to keep a firm grip on",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-3555-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "抓紧时间，我们快走。",
+              "pinyin": "Zhuājǐn shíjiān, wǒmen kuài zǒu.",
+              "english": "Hurry up; let's go.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3555-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "项目负责人要求大家抓紧完成工作。",
+              "pinyin": "Xiàngmù fùzérén yāoqiú dàjiā zhuājǐn wánchéng gōngzuò.",
+              "english": "The project manager urged everyone to finish the work promptly.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3555
+            }
+          ]
+        },
+        {
+          "id": "w-3564",
+          "hanzi": "撞",
+          "pinyin": "zhuàng",
+          "meaning_en": "to knock against",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-3564-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你撞到桌子了吗？",
+              "pinyin": "Nǐ zhuàng dào zhuōzi le ma?",
+              "english": "Did you bump into the table?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3564-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "那辆车突然撞上了路边的树。",
+              "pinyin": "Nà liàng chē tūrán zhuàng shàng le lùbiān de shù.",
+              "english": "The car suddenly crashed into a tree by the road.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3564
+            }
+          ]
+        },
+        {
+          "id": "w-1357",
+          "hanzi": "将来",
+          "pinyin": "jiānglái",
+          "meaning_en": "future",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1357-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "将来想做什么？",
+              "pinyin": "Jiānglái xiǎng zuò shénme?",
+              "english": "What do you want to do in the future?",
+              "teaching_note": "Short Anki-focused spoken use of 将来; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1357-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我将来想成为一名医生。",
+              "pinyin": "Wǒ jiānglái xiǎng chéngwéi yì míng yīshēng.",
+              "english": "I hope to become a doctor one day.",
+              "teaching_note": "Plain descriptive or narrative use of 将来; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1357
+            }
+          ]
+        },
+        {
+          "id": "w-1554",
+          "hanzi": "篇",
+          "pinyin": "piān",
+          "meaning_en": "piece of writing; measure word",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1554-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "读一篇文章吧！",
+              "pinyin": "Dú yì piān wénzhāng ba!",
+              "english": "Let's read an article!",
+              "teaching_note": "Short Anki-focused spoken use of 篇; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1554-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生写了一篇作文。",
+              "pinyin": "Xuéshēng xiě le yì piān zuòwén.",
+              "english": "The student wrote an essay.",
+              "teaching_note": "Plain descriptive or narrative use of 篇; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1554
+            }
+          ]
+        },
+        {
+          "id": "w-1759",
+          "hanzi": "袜子",
+          "pinyin": "wàzi",
+          "meaning_en": "socks",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "clothing-accessories",
+          "subtopic_ids": [
+            "clothing-accessories"
+          ],
+          "examples": [
+            {
+              "id": "ex-1759-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我的袜子在哪儿？",
+              "pinyin": "Wǒ de wàzi zài nǎr?",
+              "english": "Where are my socks?",
+              "teaching_note": "Short Anki-focused spoken use of 袜子; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1759-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这双袜子是昨天买的。",
+              "pinyin": "Zhè shuāng wàzi shì zuótiān mǎi de.",
+              "english": "I bought this pair of socks yesterday.",
+              "teaching_note": "Plain descriptive or narrative use of 袜子; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1759
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 插 (chā)",
+        "explanation": "插 (chā) means “to insert” (verb).",
+        "example_id": "ex-2102-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 发挥 (fāhuī)",
+        "explanation": "发挥 (fāhuī) means “to display” (verb).",
+        "example_id": "ex-2319-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2102-1",
+      "ex-2319-1",
+      "ex-2328-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What did the orchard owner do before everyone left?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Recommended several newly bred varieties (推荐了几款新培育的品种).",
+          "explanation": "Paragraph 2 says 园主向大家推荐了几款新培育的品种."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 推荐, 碰见, and 抓紧 or 拥抱.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "今天在街上碰见老朋友，她向我推荐了一家新书店，说要抓紧周末去看看。",
+          "explanation": "Use physical and extension verbs naturally."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which verb means \"to recommend\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "推广",
+              "pinyin": "tuīguǎng",
+              "meaning_en": "promote"
+            },
+            {
+              "id": "b",
+              "hanzi": "推荐",
+              "pinyin": "tuījiàn",
+              "meaning_en": "recommend"
+            },
+            {
+              "id": "c",
+              "hanzi": "推进",
+              "pinyin": "tuījìn",
+              "meaning_en": "advance"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "推荐 means to recommend."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb means \"to cut with scissors\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "切",
+              "pinyin": "qiē",
+              "meaning_en": "slice with knife"
+            },
+            {
+              "id": "b",
+              "hanzi": "剪",
+              "pinyin": "jiǎn",
+              "meaning_en": "cut with scissors"
+            },
+            {
+              "id": "c",
+              "hanzi": "捡",
+              "pinyin": "jiǎn",
+              "meaning_en": "pick up"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "剪 means to cut with scissors."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which verb means \"to hug / embrace\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "拥抱",
+              "pinyin": "yōngbào",
+              "meaning_en": "embrace"
+            },
+            {
+              "id": "b",
+              "hanzi": "挥手",
+              "pinyin": "huīshǒu",
+              "meaning_en": "wave"
+            },
+            {
+              "id": "c",
+              "hanzi": "碰见",
+              "pinyin": "pèngjiàn",
+              "meaning_en": "bump into"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "拥抱 means to hug or embrace."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Cooking, Crafts, and Running Into an Old Friend",
+        "context_en": "Two friends cook together, craft paper flowers, and talk about bumping into an old classmate.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "你猜我刚才在菜市场碰见谁了？老同学小周！我们一见面就热情地拥抱了一下。",
+            "pinyin": "Nǐ cāi wǒ gāngcái zài càishìchǎng pèngjiàn shéi le? Lǎo tóngxué Xiǎo Zhōu! Wǒmen yí jiànmiàn jiù rèqíng de yōngbào le yíxià.",
+            "english": "Guess who I just bumped into at the market? Old classmate Xiao Zhou! As soon as we saw each other we gave a warm hug."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "太巧了！他最近是不是在推广新的环保项目？你帮他好好发挥特长、推进一下呀。",
+            "pinyin": "Tài qiǎo le! Tā zuìjìn shì bu shì zài tuīguǎng xīn de huánbǎo xiàngmù? Nǐ bāng tā hǎohāo fāhuī tècháng, tuījìn yíxià ya.",
+            "english": "What a coincidence! Hasn’t he been promoting a new eco project lately? Help him put his strengths to work and push it forward!"
+          },
+          {
+            "speaker": "A",
+            "hanzi": "是啊，他还推荐我读一本书呢。来，先把这几朵刚摘的鲜花插进花瓶，我再去切点儿水果。",
+            "pinyin": "Shì a, tā hái tuījiàn wǒ dú yì běn shū ne. Lái, xiān bǎ zhè jǐ duǒ gāng zhāi de xiānhuā chā jìn huāpíng, wǒ zài qù qiē diǎnr shuǐguǒ.",
+            "english": "Yeah, he also recommended a book for me to read. Come, first put these freshly picked flowers into the vase, and I’ll go slice some fruit."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "小心别切着手！刚才桌角差点儿撞到玻璃杯，幸好我伸手抓紧了，桌上还有剪下来的彩纸，我捡起来收好。",
+            "pinyin": "Xiǎoxīn bié qiēzháo shǒu! Gāngcái zhuōjiǎo chàdiǎnr zhuàngdào bōlibēi, xìnghǎo wǒ shēnshǒu zhuājǐn le, zhuōshang hái yǒu jiǎn xiàlái de cǎizhǐ, wǒ jiǎn qǐlái shōuhǎo.",
+            "english": "Be careful not to cut your hand! Just now the table corner almost bumped the glass cup—luckily I reached out and grabbed it tight; there are also paper cutouts on the table, I’ll pick them up and put them away."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Using precision hand verbs: 插 / 剪 / 切 / 摘 / 捡",
+          "explanation_en": "插 = insert/plug in, 剪 = cut with scissors, 切 = slice with knife, 摘 = pluck/pick (fruit/flowers/glasses), 捡 = pick up off the ground.",
+          "pattern_hanzi": "插 + 电源 / 剪 + 纸 / 切 + 菜 / 摘 + 苹果 / 捡 + 垃圾",
+          "pattern_pinyin": "chā + diànyuán / jiǎn + zhǐ / qiē + cài / zhāi + píngguǒ / jiǎn + lājī",
+          "pattern_pseudo_translation": "plug in + power / scissor-cut + paper / slice + veg / pick + apple / pick up + trash",
+          "examples": [
+            {
+              "hanzi": "妈妈在厨房切土豆，姐姐在客厅剪窗花。",
+              "pinyin": "Māma zài chúfáng qiē tǔdòu, jiějie zài kètīng jiǎn chuānghuā.",
+              "english": "Mom is slicing potatoes in the kitchen, and big sister is cutting window paper-cuts in the living room."
+            },
+            {
+              "hanzi": "大家在果园里亲手摘桃子，还顺手把地上的落叶捡进袋子。",
+              "pinyin": "Dàjiā zài guǒyuán lǐ qīnshǒu zhāi táozi, hái shùnshǒu bǎ dìshang de luòyè jiǎnjìn dàizi.",
+              "english": "Everyone picked peaches by hand in the orchard and also picked fallen leaves off the ground into bags."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Contrasting 推-compounds: 推广 / 推荐 / 推进",
+          "explanation_en": "推广 = promote/popularize widely (推广技术/环保), 推荐 = recommend to someone (推荐好书/人才), 推进 = push forward/advance (推进项目).",
+          "pattern_hanzi": "推广 + <Idea / Tech> / 推荐 + <Book / Person> / 推进 + <Project>",
+          "pattern_pinyin": "tuīguǎng + <Idea / Tech> / tuījiàn + <Book / Person> / tuījìn + <Project>",
+          "pattern_pseudo_translation": "promote + <Idea / Tech> / recommend + <Book / Person> / advance + <Project>",
+          "examples": [
+            {
+              "hanzi": "老师给我们推荐了一套非常实用的发音练习。",
+              "pinyin": "Lǎoshī gěi wǒmen tuījiàn le yí tào fēicháng shíyòng de fāyīn liànxí.",
+              "english": "The teacher recommended a very practical set of pronunciation exercises to us."
+            },
+            {
+              "hanzi": "为了推广绿色出行，公司大力推进共享单车合作。",
+              "pinyin": "Wèile tuīguǎng lǜsè chūxíng, gōngsī dàlì tuījìn gòngxiǎng dānchē hézuò.",
+              "english": "To promote green commuting, the company vigorously pushed forward shared-bike cooperation."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 翻, 挥, 摸, 摇, 抓紧, and 发挥.",
+        "model": {
+          "hanzi": "时间不多了，大家要抓紧时间完成任务。",
+          "pinyin": "Shíjiān bù duō le, dàjiā yào zhuājǐn shíjiān wánchéng rènwu.",
+          "english": "There isn’t much time left—everyone needs to make the most of time to finish the task."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say she flipped through two pages of the magazine and shook her head.",
+            "model_answer": {
+              "hanzi": "她翻了两页杂志，轻轻摇了摇头。",
+              "pinyin": "Tā fān le liǎng yè zázhì, qīngqīng yáo le yáo tóu.",
+              "english": "She flipped through two pages of the magazine and gently shook her head."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say at the station platform, friends waved goodbye.",
+            "model_answer": {
+              "hanzi": "在车站站台上，朋友们互相挥手告别。",
+              "pinyin": "Zài chēzhàn zhàntái shàng, péngyoumen hùxiāng huīshǒu gàobié.",
+              "english": "On the station platform, friends waved goodbye to each other."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say everyone played to their strengths in the team.",
+            "model_answer": {
+              "hanzi": "在团队里，每个人都充分发挥了自己的长处。",
+              "pinyin": "Zài tuánduì lǐ, měi ge rén dōu chōngfèn fāhuī le zìjǐ de chángchù.",
+              "english": "In the team, everyone gave full play to their own strengths."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Hands-On Weekend at the Community Orchard",
+        "paragraphs": [
+          {
+            "hanzi": "上周末，社区组织大家去郊外果园参加采摘活动。一进果园，大人小孩都兴奋地伸手摘下熟透的桃子和梨，摸一摸光滑的果皮，闻起来清香扑鼻。",
+            "pinyin": "Shàng zhōumò, shèqū zǔzhī dàjiā qù jiāowài guǒyuán cānjiā cǎizhāi huódòng. Yì jìn guǒyuán, dàrén xiǎohái dōu xīngfèn de shēnshǒu zhāixià shútòu de táozi hé lí, mō yi mō guānghuá de guǒpí, wén qǐlái qīngxiāng pūbí.",
+            "english": "Last weekend, the community organized a picking trip to a suburban orchard. Entering the orchard, adults and kids excitedly reached out to pick ripe peaches and pears, feeling their smooth skins and smelling their fresh fragrance."
+          },
+          {
+            "hanzi": "林阿姨还碰见了多年没见的老邻居，两人开心地拥抱在一起。临走时，园主向大家推荐了几款新培育的品种，大家抓紧把果子装进篮子，一边挥手告别，一边把果园的生态理念推广给更多朋友。",
+            "pinyin": "Lín āyí hái pèngjiàn le duōnián méi jiàn de lǎo línjū, liǎng rén kāixīn de yōngbào zài yìqǐ. Línzǒu shí, yuánzhǔ xiàng dàjiā tuījiàn le jǐ kuǎn xīn péiyù de pǐnzhǒng, dàjiā zhuājǐn bǎ guǒzi zhuāngjìn lánzi, yìbiān huīshǒu gàobié, yìbiān bǎ guǒyuán de shēngtài lǐniàn tuīguǎng gěi gèng duō péngyou.",
+            "english": "Auntie Lin even bumped into an old neighbor she hadn’t seen for years, and the two hugged happily. Before leaving, the orchard owner recommended several newly bred varieties; everyone hurried to pack fruit into baskets, waving goodbye while spreading the orchard’s eco philosophy to more friends."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What did adults and children do as soon as they entered the orchard?",
+            "answer_en": "They excitedly reached out to pick ripe peaches and pears."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "Who did Auntie Lin bump into at the orchard?",
+            "answer_en": "An old neighbor she hadn’t seen for years (多年没见的老邻居)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Tell a short story about bumping into someone you know using 碰见, 拥抱, and 挥.",
+          "model_answer": {
+            "hanzi": "昨天在书店门口碰见了大学室友，我们激动地拥抱了一下，聊完后各自挥手告别。",
+            "pinyin": "Zuótiān zài shūdiàn ménkǒu pèngjiàn le dàxué shìyǒu, wǒmen jīdòng de yōngbào le yíxià, liáowán hòu gèzì huīshǒu gàobié.",
+            "english": "Yesterday outside the bookstore I bumped into my college roommate; we gave an excited hug, chatted, and waved goodbye."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Recommend a book, place, or method using 推荐, 发挥, and 抓紧.",
+          "model_answer": {
+            "hanzi": "我向大家推荐每天朗读十分钟的方法，抓紧碎片时间练习，能发挥很好的效果。",
+            "pinyin": "Wǒ xiàng dàjiā tuījiàn měitiān lǎngdú shí fēnzhōng de fāngfǎ, zhuājǐn suìpiàn shíjiān liànxí, néng fāhuī hěn hǎo de xiàoguǒ.",
+            "english": "I recommend reading aloud ten minutes a day—making the most of spare fragments of time works wonders."
+          }
+        }
+      ],
+      "common_pitfall": "切 is pronounced qiē (1st tone) when slicing/cutting (切菜, 切水果), and qiè (4th tone) in words like 一切 (yíqiè, \"everything\") or 密切 (mìqiè, \"close\").",
+      "pronunciation_focus": "拥抱 (yōngbào) moves from 1st to 4th tone; 推荐 (tuījiàn) moves from 1st to 4th tone.",
+      "review": {
+        "can_do": [
+          "Use precision hand verbs: 插, 剪, 切, 摘, 捡, 摸, 伸, 抓, 撞.",
+          "Contrast 推广, 推荐, and 推进.",
+          "Use 碰见, 拥抱, 挥, 翻, and 发挥."
+        ],
+        "entry_ids": [
+          2102,
+          2319,
+          2328,
+          2509,
+          2566,
+          2568,
+          2781,
+          2823,
+          2824,
+          2877,
+          2979,
+          3159,
+          3160,
+          3161,
+          3336,
+          3388,
+          3461,
+          3554,
+          3555,
+          3564
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-physical-movement-and-handling--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-physical-movement-and-handling--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-physical-movement-and-handling--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-physical-movement-and-handling--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Using precision hand verbs: 插 / 剪 / 切 / 摘 / 捡",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-physical-movement-and-handling--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Contrasting 推-compounds: 推广 / 推荐 / 推进",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-physical-movement-and-handling--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-physical-movement-and-handling--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say she flipped through two pages of the magazine and shook her head.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-physical-movement-and-handling--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say at the station platform, friends waved goodbye.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-physical-movement-and-handling--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say everyone played to their strengths in the team.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-physical-movement-and-handling--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-physical-movement-and-handling--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What did adults and children do as soon as they entered the orchard?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-physical-movement-and-handling--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: Who did Auntie Lin bump into at the orchard?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-physical-movement-and-handling--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-physical-movement-and-handling--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Tell a short story about bumping into someone you know using 碰见, 拥抱, and 挥.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-physical-movement-and-handling--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Recommend a book, place, or method using 推荐, 发挥, and 抓紧.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-physical-movement-and-handling--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-physical-movement-and-handling--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-physical-movement-and-handling--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-physical-movement-and-handling--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-physical-movement-and-handling--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-physical-movement-and-handling--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to recommend\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-physical-movement-and-handling--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to cut with scissors\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-physical-movement-and-handling--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to hug / embrace\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-physical-movement-and-handling--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-physical-movement-and-handling--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 24
+}

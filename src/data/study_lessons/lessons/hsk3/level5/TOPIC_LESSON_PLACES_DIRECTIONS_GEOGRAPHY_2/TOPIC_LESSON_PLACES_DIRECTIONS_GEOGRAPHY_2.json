@@ -1,0 +1,1747 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-landscapes-borders-and-sites",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Landscapes, Borders & Historic Sites",
+    "subtitle": "Provinces, capitals, Europe, countryside, and routes",
+    "description": "Talk about provinces, provincial capitals, counties, countryside, land vs. sea, Europe, searching areas, and following routes.",
+    "slug": "hsk5-landscapes-borders-and-sites"
+  },
+  "classification": {
+    "primary_topic_id": "places-directions",
+    "topic_ids": [
+      "places-directions"
+    ],
+    "tags": [
+      "geography",
+      "provinces",
+      "countryside"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "geography-places",
+    "subtopic_ids": [
+      "geography-places"
+    ]
+  },
+  "learning_objectives": [
+    "Name administrative and geographic places: 陆地, 内部, 欧洲, 区域, 省, 省份, 省会, 县, 乡, and 乡村.",
+    "Express movement, search, and formal actions: 四处, 搜索, 提升, 退还, 沿, and 直."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "业": "Characters:业",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "丽": "Characters:丽",
+    "么": "Characters:么",
+    "之": "Characters:之",
+    "乘": "Characters:乘",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "乡": "Characters:乡",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "于": "Characters:于",
+    "些": "Characters:些",
+    "产": "Characters:产",
+    "亲": "Characters:亲",
+    "人": "Characters:人",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "份": "Characters:份",
+    "会": "Characters:会",
+    "但": "Characters:但",
+    "体": "Characters:体",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "修": "Characters:修",
+    "候": "Characters:候",
+    "假": "Characters:假",
+    "停": "Characters:停",
+    "先": "Characters:先",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "共": "Characters:共",
+    "关": "Characters:关",
+    "内": "Characters:内",
+    "再": "Characters:再",
+    "农": "Characters:农",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "划": "Characters:划",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "办": "Characters:办",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "化": "Characters:化",
+    "区": "Characters:区",
+    "升": "Characters:升",
+    "午": "Characters:午",
+    "半": "Characters:半",
+    "南": "Characters:南",
+    "去": "Characters:去",
+    "县": "Characters:县",
+    "又": "Characters:又",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "受": "Characters:受",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "古": "Characters:古",
+    "可": "Characters:可",
+    "叶": "Characters:叶",
+    "司": "Characters:司",
+    "吃": "Characters:吃",
+    "各": "Characters:各",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "员": "Characters:员",
+    "呢": "Characters:呢",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "哪": "Characters:哪",
+    "商": "Characters:商",
+    "啊": "Characters:啊",
+    "喜": "Characters:喜",
+    "四": "Characters:四",
+    "回": "Characters:回",
+    "国": "Characters:国",
+    "图": "Characters:图",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "坦": "Characters:坦",
+    "城": "Characters:城",
+    "域": "Characters:域",
+    "培": "Characters:培",
+    "境": "Characters:境",
+    "处": "Characters:处",
+    "夏": "Characters:夏",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "学": "Characters:学",
+    "宁": "Characters:宁",
+    "安": "Characters:安",
+    "定": "Characters:定",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "宽": "Characters:宽",
+    "宿": "Characters:宿",
+    "寻": "Characters:寻",
+    "将": "Characters:将",
+    "少": "Characters:少",
+    "尝": "Characters:尝",
+    "就": "Characters:就",
+    "展": "Characters:展",
+    "属": "Characters:属",
+    "岛": "Characters:岛",
+    "岸": "Characters:岸",
+    "工": "Characters:工",
+    "已": "Characters:已",
+    "巴": "Characters:巴",
+    "市": "Characters:市",
+    "带": "Characters:带",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "应": "Characters:应",
+    "店": "Characters:店",
+    "度": "Characters:度",
+    "座": "Characters:座",
+    "建": "Characters:建",
+    "开": "Characters:开",
+    "录": "Characters:录",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "快": "Characters:快",
+    "怎": "Characters:怎",
+    "总": "Characters:总",
+    "息": "Characters:息",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "才": "Characters:才",
+    "打": "Characters:打",
+    "找": "Characters:找",
+    "技": "Characters:技",
+    "把": "Characters:把",
+    "拍": "Characters:拍",
+    "择": "Characters:择",
+    "按": "Characters:按",
+    "换": "Characters:换",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "搜": "Characters:搜",
+    "效": "Characters:效",
+    "整": "Characters:整",
+    "文": "Characters:文",
+    "料": "Characters:料",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "施": "Characters:施",
+    "旅": "Characters:旅",
+    "既": "Characters:既",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "显": "Characters:显",
+    "晚": "Characters:晚",
+    "景": "Characters:景",
+    "更": "Characters:更",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "望": "Characters:望",
+    "期": "Characters:期",
+    "末": "Characters:末",
+    "机": "Characters:机",
+    "村": "Characters:村",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "极": "Characters:极",
+    "构": "Characters:构",
+    "果": "Characters:果",
+    "树": "Characters:树",
+    "样": "Characters:样",
+    "核": "Characters:核",
+    "桥": "Characters:桥",
+    "植": "Characters:植",
+    "欢": "Characters:欢",
+    "欧": "Characters:欧",
+    "止": "Characters:止",
+    "正": "Characters:正",
+    "每": "Characters:每",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "江": "Characters:江",
+    "河": "Characters:河",
+    "沿": "Characters:沿",
+    "泉": "Characters:泉",
+    "泊": "Characters:泊",
+    "法": "Characters:法",
+    "注": "Characters:注",
+    "洁": "Characters:洁",
+    "洲": "Characters:洲",
+    "活": "Characters:活",
+    "海": "Characters:海",
+    "消": "Characters:消",
+    "清": "Characters:清",
+    "温": "Characters:温",
+    "游": "Characters:游",
+    "湖": "Characters:湖",
+    "源": "Characters:源",
+    "火": "Characters:火",
+    "点": "Characters:点",
+    "烦": "Characters:烦",
+    "焕": "Characters:焕",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "片": "Characters:片",
+    "物": "Characters:物",
+    "特": "Characters:特",
+    "率": "Characters:率",
+    "环": "Characters:环",
+    "现": "Characters:现",
+    "班": "Characters:班",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "的": "Characters:的",
+    "直": "Characters:直",
+    "相": "Characters:相",
+    "省": "Characters:省",
+    "看": "Characters:看",
+    "着": "Characters:着",
+    "社": "Characters:社",
+    "票": "Characters:票",
+    "禁": "Characters:禁",
+    "离": "Characters:离",
+    "种": "Characters:种",
+    "积": "Characters:积",
+    "程": "Characters:程",
+    "窗": "Characters:窗",
+    "算": "Characters:算",
+    "索": "Characters:索",
+    "线": "Characters:线",
+    "组": "Characters:组",
+    "织": "Characters:织",
+    "络": "Characters:络",
+    "绿": "Characters:绿",
+    "网": "Characters:网",
+    "罗": "Characters:罗",
+    "美": "Characters:美",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "色": "Characters:色",
+    "茶": "Characters:茶",
+    "菜": "Characters:菜",
+    "虽": "Characters:虽",
+    "行": "Characters:行",
+    "要": "Characters:要",
+    "规": "Characters:规",
+    "计": "Characters:计",
+    "让": "Characters:让",
+    "训": "Characters:训",
+    "记": "Characters:记",
+    "许": "Characters:许",
+    "设": "Characters:设",
+    "词": "Characters:词",
+    "该": "Characters:该",
+    "调": "Characters:调",
+    "货": "Characters:货",
+    "质": "Characters:质",
+    "费": "Characters:费",
+    "资": "Characters:资",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "越": "Characters:越",
+    "跑": "Characters:跑",
+    "路": "Characters:路",
+    "车": "Characters:车",
+    "转": "Characters:转",
+    "轻": "Characters:轻",
+    "较": "Characters:较",
+    "边": "Characters:边",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "退": "Characters:退",
+    "选": "Characters:选",
+    "通": "Characters:通",
+    "逛": "Characters:逛",
+    "速": "Characters:速",
+    "逢": "Characters:逢",
+    "道": "Characters:道",
+    "那": "Characters:那",
+    "邻": "Characters:邻",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "钱": "Characters:钱",
+    "铁": "Characters:铁",
+    "键": "Characters:键",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "陆": "Characters:陆",
+    "集": "Characters:集",
+    "静": "Characters:静",
+    "面": "Characters:面",
+    "顾": "Characters:顾",
+    "顿": "Characters:顿",
+    "额": "Characters:额",
+    "风": "Characters:风",
+    "飞": "Characters:飞",
+    "食": "Characters:食",
+    "饭": "Characters:饭",
+    "饮": "Characters:饮",
+    "首": "Characters:首",
+    "驶": "Characters:驶",
+    "驾": "Characters:驾",
+    "验": "Characters:验",
+    "高": "Characters:高",
+    "麻": "Characters:麻"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Second HSK 5 geography lesson covering 16 regional, directional, and action terms.",
+      "focus": "Note 省 (shěng, province; also verb \"save/economize\" like 省钱/省时), 省会 (provincial capital), and 沿 (\"along\", e.g. 沿着河边)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2738",
+          "hanzi": "陆地",
+          "pinyin": "lùdì",
+          "meaning_en": "dry land (as opposed to the sea)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-2738-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里是陆地还是岛？",
+              "pinyin": "Zhèlǐ shì lùdì háishi dǎo?",
+              "english": "Is this mainland or an island?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2738-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "有些动物既能在水中生活，也能在陆地活动。",
+              "pinyin": "Yǒuxiē dòngwù jì néng zài shuǐ zhōng shēnghuó, yě néng zài lùdì huódòng.",
+              "english": "Some animals can live in water and also move about on land.",
+              "teaching_note": "Shortened to the owner-requested punctuation-inclusive ceiling; original editorial draft, requiring language review."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2738
+            }
+          ]
+        },
+        {
+          "id": "w-2795",
+          "hanzi": "内部",
+          "pinyin": "nèibù",
+          "meaning_en": "interior",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-2795-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是公司内部消息。",
+              "pinyin": "Zhè shì gōngsī nèibù xiāoxi.",
+              "english": "This is internal company information.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2795-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "机构内部正在进行新的组织调整。",
+              "pinyin": "Jīgòu nèibù zhèngzài jìnxíng xīn de zǔzhī tiáozhěng.",
+              "english": "The organization is undergoing internal restructuring.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2795
+            }
+          ]
+        },
+        {
+          "id": "w-2808",
+          "hanzi": "欧洲",
+          "pinyin": "Ōuzhōu",
+          "meaning_en": "Europe (abbr. for 欧罗巴洲)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-2808-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你去过欧洲吗？",
+              "pinyin": "Nǐ qù guo Ōuzhōu ma?",
+              "english": "Have you been to Europe?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2808-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "欧洲多个国家正在发展清洁能源。",
+              "pinyin": "Ōuzhōu duō gè guójiā zhèngzài fāzhǎn qīng jié néng yuán.",
+              "english": "Several European countries are developing clean energy.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2808
+            }
+          ]
+        },
+        {
+          "id": "w-2895",
+          "hanzi": "区域",
+          "pinyin": "qūyù",
+          "meaning_en": "area",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-2895-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个区域禁止停车。",
+              "pinyin": "Zhège qūyù jìnzhǐ tíngchē.",
+              "english": "Parking is prohibited in this area.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2895-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员划定了专门的活动区域。",
+              "pinyin": "Gōngzuò rényuán huá dìng le zhuānmén de huódòng qūyù.",
+              "english": "Staff designated a separate activity area.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2895
+            }
+          ]
+        },
+        {
+          "id": "w-2998",
+          "hanzi": "省",
+          "pinyin": "shěng",
+          "meaning_en": "to save; to omit",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-2998-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "怎样才能省点钱？",
+              "pinyin": "Zěnyàng cái néng shěng diǎn qián?",
+              "english": "How can I save some money?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2998-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我们应该省下更多时间。",
+              "pinyin": "Wǒmen yīnggāi shěng xià gèng duō shíjiān.",
+              "english": "We should save more time.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2998
+            }
+          ]
+        },
+        {
+          "id": "w-2999",
+          "hanzi": "省份",
+          "pinyin": "shěngfèn",
+          "meaning_en": "province",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-2999-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你来自哪个省份？",
+              "pinyin": "Nǐ láizì nǎge shěngfèn?",
+              "english": "Which province are you from?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2999-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "不同省份在气候和饮食上各有特点。",
+              "pinyin": "Bù tóng shěngfèn zài qìhòu hé yǐnshí shàng gè yǒu tèdiǎn.",
+              "english": "Different provinces have their own climate and dietary characteristics.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2999
+            }
+          ]
+        },
+        {
+          "id": "w-3000",
+          "hanzi": "省会",
+          "pinyin": "shěnghuì",
+          "meaning_en": "provincial capital",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-3000-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个省的省会在哪里？",
+              "pinyin": "Zhège shěng de shěnghuì zài nǎlǐ?",
+              "english": "Where is the capital of this province?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3000-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "省会城市通常集中了较多公共服务设施。",
+              "pinyin": "Shěnghuì chéngshì tōngcháng jízhōng le jiào duō gōnggòng fúwù shèshī.",
+              "english": "Provincial capitals typically concentrate many public services.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3000
+            }
+          ]
+        },
+        {
+          "id": "w-3081",
+          "hanzi": "四处",
+          "pinyin": "sìchù",
+          "meaning_en": "all over the place",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-3081-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我四处找你呢！",
+              "pinyin": "Wǒ sìchù zhǎo nǐ ne!",
+              "english": "I've been looking everywhere for you!",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3081-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "游客四处拍照，记录城市的风景。",
+              "pinyin": "Yóukè sìchù pāizhào, jìlù chéngshì de fēngjǐng.",
+              "english": "Tourists took pictures all around to record the city's scenery.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3081
+            }
+          ]
+        },
+        {
+          "id": "w-3085",
+          "hanzi": "搜索",
+          "pinyin": "sōusuǒ",
+          "meaning_en": "to search (a place)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-3085-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我在网上搜索过了。",
+              "pinyin": "Wǒ zài wǎngshang sōusuǒ guo le.",
+              "english": "I've searched online already.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3085-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生利用关键词搜索相关资料。",
+              "pinyin": "Xuéshēng lìyòng guānjiàn cí sōusuǒ xiāngguān zīliào.",
+              "english": "Students searched for relevant material using keywords.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3085
+            }
+          ]
+        },
+        {
+          "id": "w-3116",
+          "hanzi": "提升",
+          "pinyin": "tíshēng",
+          "meaning_en": "to promote (to a higher-ranking position)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-3116-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个办法能提升效率吗？",
+              "pinyin": "Zhège bànfǎ néng tíshēng xiàolǜ ma?",
+              "english": "Can this approach improve efficiency?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3116-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公司计划通过培训提升员工技能。",
+              "pinyin": "Gōngsī jìhuà tōngguò péixùn tíshēng yuángōng jìnéng.",
+              "english": "The company plans to improve employees' skills through training.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3116
+            }
+          ]
+        },
+        {
+          "id": "w-3164",
+          "hanzi": "退还",
+          "pinyin": "tuìhuán",
+          "meaning_en": "to return; to give back",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-3164-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "钱可以退还吗？",
+              "pinyin": "Qián kěyǐ tuìhuán ma?",
+              "english": "Can the money be refunded?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3164-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "商家已按照规定向顾客退还全部费用。",
+              "pinyin": "Shāngjiā yǐ ànzhào guīdìng xiàng gùkè tuìhuán quánbù fèiyong.",
+              "english": "The merchant has refunded the customer in full according to the rules.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3164
+            }
+          ]
+        },
+        {
+          "id": "w-3237",
+          "hanzi": "县",
+          "pinyin": "xiàn",
+          "meaning_en": "county",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-3237-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个县有多少人口？",
+              "pinyin": "Zhège xiàn yǒu duōshao rénkǒu?",
+              "english": "What's the population of this county?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3237-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "该县近年来积极发展旅游产业。",
+              "pinyin": "Gāi xiàn jìnnián lái jījí fāzhǎn lǚyóu chǎnyè.",
+              "english": "The county has actively developed tourism in recent years.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3237
+            }
+          ]
+        },
+        {
+          "id": "w-3246",
+          "hanzi": "乡",
+          "pinyin": "xiāng",
+          "meaning_en": "countryside; rural township",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-3246-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你们乡有几个村？",
+              "pinyin": "Nǐmen xiāng yǒu jǐ ge cūn?",
+              "english": "How many villages are in your township?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3246-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "该乡以种植茶叶为主。",
+              "pinyin": "Gāi xiāng yǐ zhòngzhí cháyè wéi zhǔ.",
+              "english": "Tea growing is the township’s main activity.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3246
+            }
+          ]
+        },
+        {
+          "id": "w-3247",
+          "hanzi": "乡村",
+          "pinyin": "xiāngcūn",
+          "meaning_en": "rustic",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-3247-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我喜欢乡村生活。",
+              "pinyin": "Wǒ xǐhuan xiāngcūn shēnghuó.",
+              "english": "I like rural life.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3247-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "越来越多的游客选择体验乡村旅游。",
+              "pinyin": "Yuè lái yuè duō de yóukè xuǎnzé tǐyàn xiāngcūn lǚyóu.",
+              "english": "More tourists are choosing to experience rural tourism.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3247
+            }
+          ]
+        },
+        {
+          "id": "w-3327",
+          "hanzi": "沿",
+          "pinyin": "yán",
+          "meaning_en": "along",
+          "primary_pos_id": "preposition",
+          "pos_ids": [
+            "preposition",
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-3327-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "沿这条路走。",
+              "pinyin": "Yán zhè tiáo lù zǒu.",
+              "english": "Walk along this road.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3327-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "沿河两岸种了很多树。",
+              "pinyin": "Yán hé liǎng àn zhǒng le hěn duō shù.",
+              "english": "Many trees were planted along both banks of the river.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3327
+            }
+          ]
+        },
+        {
+          "id": "w-3502",
+          "hanzi": "直",
+          "pinyin": "zhí",
+          "meaning_en": "straight; straight ahead; direct",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "verb",
+            "adverb"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-3502-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "到了路口别转，往前直走就行。",
+              "pinyin": "Dào le lùkǒu bié zhuǎn, wǎng qián zhí zǒu jiù xíng.",
+              "english": "When you reach the intersection, keep going straight ahead.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3502-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这条新建的公路又宽又直，通向城市中心。",
+              "pinyin": "Zhè tiáo xīnjiàn de gōnglù yòu kuān yòu zhí, tōngxiàng chéngshì zhōngxīn.",
+              "english": "The new road is wide and straight and leads to the city center.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3502
+            }
+          ]
+        },
+        {
+          "id": "w-1075",
+          "hanzi": "车速",
+          "pinyin": "chēsù",
+          "meaning_en": "vehicle speed",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1075-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "车速太快了！",
+              "pinyin": "Chēsù tài kuài le!",
+              "english": "The vehicle is going too fast!",
+              "teaching_note": "Short Anki-focused spoken use of 车速; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1075-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这条路车多，要注意车速。",
+              "pinyin": "Zhè tiáo lù chē duō, yào zhùyì chēsù.",
+              "english": "There are many cars on this road, so pay attention to your speed.",
+              "teaching_note": "Plain written/descriptive use of 车速; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1075
+            }
+          ]
+        },
+        {
+          "id": "w-1179",
+          "hanzi": "顿",
+          "pinyin": "dùn",
+          "meaning_en": "measure word for meals",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier",
+            "verb"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1179-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "吃一顿饭吧。",
+              "pinyin": "Chī yí dùn fàn ba.",
+              "english": "Let's have a meal.",
+              "teaching_note": "Short Anki-focused spoken use of 顿; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1179-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "今天我们一起吃了一顿午饭。",
+              "pinyin": "Jīntiān wǒmen yìqǐ chī le yí dùn wǔfàn.",
+              "english": "We ate lunch together today.",
+              "teaching_note": "Plain descriptive or narrative use of 顿; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1179
+            }
+          ]
+        },
+        {
+          "id": "w-1277",
+          "hanzi": "逛",
+          "pinyin": "guàng",
+          "meaning_en": "stroll; browse shops",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-1277-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "一起逛逛吧！",
+              "pinyin": "Yìqǐ guàng guàng ba!",
+              "english": "Let's look around together!",
+              "teaching_note": "Short Anki-focused spoken use of 逛; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1277-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她下班后喜欢逛商店。",
+              "pinyin": "Tā xiàbān hòu xǐhuan guàng shāngdiàn.",
+              "english": "She likes browsing shops after work.",
+              "teaching_note": "Plain descriptive or narrative use of 逛; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1277
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 陆地 (lùdì)",
+        "explanation": "陆地 (lùdì) means “dry land (as opposed to the sea)” (noun).",
+        "example_id": "ex-2738-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 内部 (nèibù)",
+        "explanation": "内部 (nèibù) means “interior” (noun).",
+        "example_id": "ex-2795-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2738-1",
+      "ex-2795-1",
+      "ex-2808-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do weekend city visitors enjoy in the countryside besides nature’s calm?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Authentic farm-style dishes (地道农家菜).",
+          "explanation": "Paragraph 2 says 既能感受大自然的宁静，又能品尝地道农家菜."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 省会, 沿, and 乡村 or 提升.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "从省会出发沿绿道一直往南走，能看到许多环境明显提升的美丽乡村。",
+          "explanation": "Use geographic and directional words accurately."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"provincial capital\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "省份",
+              "pinyin": "shěngfèn",
+              "meaning_en": "province"
+            },
+            {
+              "id": "b",
+              "hanzi": "省会",
+              "pinyin": "shěnghuì",
+              "meaning_en": "provincial capital"
+            },
+            {
+              "id": "c",
+              "hanzi": "县",
+              "pinyin": "xiàn",
+              "meaning_en": "county"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "省会 means provincial capital."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb means \"to search\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "搜索",
+              "pinyin": "sōusuǒ",
+              "meaning_en": "search"
+            },
+            {
+              "id": "b",
+              "hanzi": "提升",
+              "pinyin": "tíshēng",
+              "meaning_en": "promote/elevate"
+            },
+            {
+              "id": "c",
+              "hanzi": "退还",
+              "pinyin": "tuìhuán",
+              "meaning_en": "refund/return"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "搜索 means to search."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which preposition means \"along\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "直",
+              "pinyin": "zhí",
+              "meaning_en": "straight"
+            },
+            {
+              "id": "b",
+              "hanzi": "沿",
+              "pinyin": "yán",
+              "meaning_en": "along"
+            },
+            {
+              "id": "c",
+              "hanzi": "四处",
+              "pinyin": "sìchù",
+              "meaning_en": "everywhere"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "沿 means along."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Planning a Road Trip Through Provinces and Villages",
+        "context_en": "Two friends plan a scenic route from a provincial capital to quiet countryside counties.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "今年假期我不想去欧洲那么远了，打算在相邻的几个省份自驾转转。",
+            "pinyin": "Jīnnián jiàqī wǒ bù xiǎng qù Ōuzhōu nàme yuǎn le, dǎsuàn zài xiānglín de jǐ ge shěngfèn zìjià zhuànzhuan.",
+            "english": "This holiday I don’t want to go as far as Europe—I plan to drive around a few neighboring provinces."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好主意！你可以先飞到省会，再沿高速直往南开，去下面几个风景好的县和乡村看看。",
+            "pinyin": "Hǎo zhǔyi! Nǐ kěyǐ xiān fēi dào shěnghuì, zài yán gāosù zhí wǎng nán kāi, qù xiàmiàn jǐ ge fēngjǐng hǎo de xiàn hé xiāngcūn kànkan.",
+            "english": "Good idea! You can fly to the provincial capital first, then drive straight south along the highway to visit several scenic counties and villages."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "我昨晚在地图上四处搜索了半天，发现这一带虽然属于内陆陆地，但湖泊和温泉特别多！",
+            "pinyin": "Wǒ zuówǎn zài dìtú shàng sìchù sōusuǒ le bàntiān, fāxiàn zhè yídài suīrán shǔyú nèilù lùdì, dàn húpō hé wēnquán tèbié duō!",
+            "english": "Last night I searched all over the map and found that although this area is inland, it has tons of lakes and hot springs!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是啊，这几年乡村旅游品质提升很快，省里还把核心区域内部的路修得特别平坦。",
+            "pinyin": "Shì a, zhè jǐ nián xiāngcūn lǚyóu pǐnzhì tíshēng hěn kuài, shěng lǐ hái bǎ héxīn qūyù nèibù de lù xiū de tèbié píngtǎn.",
+            "english": "Yes! Rural tourism quality has improved fast in recent years, and the province paved the roads inside the core area super smoothly."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Following routes with 沿(着) + Path + 直 + Verb",
+          "explanation_en": "Use 沿 or 沿着 (\"along\") with streets, rivers, or borders, and 直 (\"straight\") before directional verbs.",
+          "pattern_hanzi": "沿(着) + <Road / River> + 直 + 往前走",
+          "pattern_pinyin": "yán(zhe) + <Road / River> + zhí + wǎngqián zǒu",
+          "pattern_pseudo_translation": "along + <Road / River> + straight + walk forward",
+          "examples": [
+            {
+              "hanzi": "沿着这条河一直往前走，就能看到那座古桥。",
+              "pinyin": "Yánzhe zhè tiáo hé yìzhí wǎngqián zǒu, jiù néng kàndào nà zuò gǔqiáo.",
+              "english": "Walk straight ahead along this river and you’ll see that old bridge."
+            },
+            {
+              "hanzi": "火车沿着海岸线行驶，窗外一边是陆地，一边是大海。",
+              "pinyin": "Huǒchē yánzhe hǎi’ànxiàn xíngshǐ, chuāngwài yìbiān shì lùdì, yìbiān shì dàhǎi.",
+              "english": "The train runs along the coastline; outside the window one side is land and the other is the sea."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Searching and upgrading: 四处 / 搜索 / 提升",
+          "explanation_en": "Use 四处 (\"everywhere / all around\"), 搜索 (\"search online or search an area\"), and 提升 (\"raise/upgrade quality, ability, or status\").",
+          "pattern_hanzi": "四处 + 搜索 + <Info> / 提升 + <Quality / Level>",
+          "pattern_pinyin": "sìchù + sōusuǒ + <Info> / tíshēng + <Quality / Level>",
+          "pattern_pseudo_translation": "everywhere + search + <Info> / elevate + <Quality / Level>",
+          "examples": [
+            {
+              "hanzi": "他在网上搜索了很多关于欧洲各省文化的资料。",
+              "pinyin": "Tā zài wǎngshàng sōusuǒ le hěn duō guānyú Ōuzhōu gè shěng wénhuà de zīliào.",
+              "english": "He searched online for lots of materials about the cultures of European provinces."
+            },
+            {
+              "hanzi": "新高铁开通后，省会与周边县城之间的通行效率大大提升。",
+              "pinyin": "Xīn gāotiě kāitōng hòu, shěnghuì yǔ zhōubiān xiànchéng zhījiān de tōngxíng xiàolǜ dàdà tíshēng.",
+              "english": "After the new high-speed rail opened, transit efficiency between the provincial capital and surrounding counties rose greatly."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 内部, 区域, 乡, 省, and 退还.",
+        "model": {
+          "hanzi": "这个区域内部禁止大货车通行。",
+          "pinyin": "Zhège qūyù nèibù jìnzhǐ dà huòchē tōngxíng.",
+          "english": "Large trucks are prohibited from passing inside this zone."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say buying a direct train ticket saves both time and transfer trouble.",
+            "model_answer": {
+              "hanzi": "买直达火车票既省时间又省去换乘的麻烦。",
+              "pinyin": "Mǎi zhídá huǒchēpiào jì shěng shíjiān yòu shěngqù huànchéng de máfan.",
+              "english": "Buying a direct train ticket saves both time and transfer trouble."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say every summer she returns to her quiet hometown village to visit relatives.",
+            "model_answer": {
+              "hanzi": "每年夏天她都会回乡下看望亲人。",
+              "pinyin": "Měinián xiàtiān tā dōu huì huí xiāngxia kànwàng qīnrén.",
+              "english": "Every summer she returns to the countryside to visit relatives."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say if the trip is cancelled, the travel agency will refund the full fee.",
+            "model_answer": {
+              "hanzi": "如果行程取消，旅行社将全额退还费用。",
+              "pinyin": "Rúguǒ xíngchéng qǔxiāo, lǚxíngshè jiāng quán’é tuìhuán fèiyòng.",
+              "english": "If the itinerary is cancelled, the travel agency will refund the fee in full."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Reviving Quiet Countryside Counties",
+        "paragraphs": [
+          {
+            "hanzi": "过去，许多年轻人总想离开乡村，去省会或更大的城市寻找机会。然而近几年，不少省份的县乡发生了明显变化：沿河修建了平坦的绿道，乡村内部的环境也得到了全面提升。",
+            "pinyin": "Guòqù, xǔduō niánqīngrén zǒng xiǎng líkāi xiāngcūn, qù shěnghuì huò gèng dà de chéngshì xúnzhǎo jīhuì. Rán’ér jìn jǐ nián, bùshǎo shěngfèn de xiànxiāng fāshēng le míngxiǎn biànhuà: yánhé xiūjiàn le píngtǎn de lǜdào, xiāngcūn nèibù de huánjìng yě dédào le quánmiàn tíshēng.",
+            "english": "In the past, many young people always wanted to leave the countryside for provincial capitals or bigger cities to seek opportunities. Yet in recent years, counties and villages in many provinces have changed noticeably: smooth greenways were built along rivers, and the environment inside villages has improved all-around."
+          },
+          {
+            "hanzi": "现在每逢周末，不少城里人不再四处跑远门，而是直接开车下乡度假。有的游客还通过网络搜索特色民宿，既能感受大自然的宁静，又能品尝地道农家菜，让这片区域重新焕发了生机。",
+            "pinyin": "Xiànzài měiféng zhōumò, bùshǎo chénglǐrén bú zài sìchù pǎo yuǎnmén, érshì zhíjiē kāichē xiàxiāng dùjià. Yǒude yóukè hái tōngguò wǎngluò sōusuǒ tèsè mínsù, jì néng gǎnshòu dàzìrán de níngjìng, yòu néng pǐncháng dìdao nóngjiācài, ràng zhè piàn qūyù chóngxīn huànfā le shēngjī.",
+            "english": "Now every weekend, many city dwellers no longer rush far afield everywhere, but drive straight to the countryside for a getaway. Some tourists also search online for distinctive guesthouses, enjoying nature’s calm and authentic farm cooking, bringing new vitality to the region."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What two changes happened in counties and villages in recent years?",
+            "answer_en": "Smooth greenways were built along rivers, and the internal village environment improved all-around."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What do city dwellers search for online when visiting the countryside?",
+            "answer_en": "Distinctive guesthouses (特色民宿)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Talk about a province, capital, or rural place you visited using 省份 or 省会, 乡村, and 沿.",
+          "model_answer": {
+            "hanzi": "去年我去南方一个省份旅游，先到了省会，然后沿着江边一路去了好几个安静的乡村。",
+            "pinyin": "Qùnián wǒ qù nánfāng yí ge shěngfèn lǚyóu, xiān dào le shěnghuì, ránhòu yánzhe jiāngbiān yílù qù le hǎo jǐ ge ānjìng de xiāngcūn.",
+            "english": "Last year I traveled to a southern province—first arriving at the provincial capital, then heading along the river to several quiet villages."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Describe how you look up travel information using 搜索, 四处, and 提升.",
+          "model_answer": {
+            "hanzi": "出门前我习惯先在网上搜索路线，不用到了地方再四处问路，旅行体验提升了不少。",
+            "pinyin": "Chūmén qián wǒ xíguàn xiān zài wǎngshàng sōusuǒ lùxiàn, bú yòng dào le dìfang zài sìchù wènlù, lǚxíng tǐyàn tíshēng le bùshǎo.",
+            "english": "Before heading out I’m used to searching routes online first so I don’t have to ask around everywhere upon arrival, which boosts the travel experience a lot."
+          }
+        }
+      ],
+      "common_pitfall": "省 is shěng (\"province\" or \"save/omit\"), whereas 省会 means \"provincial capital\"; don’t confuse 省会 with 首都 (\"national capital\").",
+      "pronunciation_focus": "搜索 (sōusuǒ) moves from 1st to 3rd tone; 乡村 (xiāngcūn) uses two flat first tones.",
+      "review": {
+        "can_do": [
+          "Name administrative divisions: 省, 省份, 省会, 县, 乡, and 乡村.",
+          "Give route directions with 沿 and 直.",
+          "Use 四处, 搜索, 提升, and 退还."
+        ],
+        "entry_ids": [
+          2738,
+          2795,
+          2808,
+          2895,
+          2998,
+          2999,
+          3000,
+          3081,
+          3085,
+          3116,
+          3164,
+          3237,
+          3246,
+          3247,
+          3327,
+          3502
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-landscapes-borders-and-sites--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-landscapes-borders-and-sites--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-landscapes-borders-and-sites--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-landscapes-borders-and-sites--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Following routes with 沿(着) + Path + 直 + Verb",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-landscapes-borders-and-sites--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Searching and upgrading: 四处 / 搜索 / 提升",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-landscapes-borders-and-sites--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-landscapes-borders-and-sites--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say buying a direct train ticket saves both time and transfer trouble.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-landscapes-borders-and-sites--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say every summer she returns to her quiet hometown village to visit relatives.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-landscapes-borders-and-sites--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say if the trip is cancelled, the travel agency will refund the full fee.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-landscapes-borders-and-sites--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-landscapes-borders-and-sites--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What two changes happened in counties and villages in recent years?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-landscapes-borders-and-sites--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What do city dwellers search for online when visiting the countryside?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-landscapes-borders-and-sites--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-landscapes-borders-and-sites--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Talk about a province, capital, or rural place you visited using 省份 or 省会, 乡村, and 沿.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-landscapes-borders-and-sites--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Describe how you look up travel information using 搜索, 四处, and 提升.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-landscapes-borders-and-sites--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-landscapes-borders-and-sites--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-landscapes-borders-and-sites--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-landscapes-borders-and-sites--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-landscapes-borders-and-sites--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-landscapes-borders-and-sites--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"provincial capital\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-landscapes-borders-and-sites--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to search\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-landscapes-borders-and-sites--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which preposition means \"along\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-landscapes-borders-and-sites--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-landscapes-borders-and-sites--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

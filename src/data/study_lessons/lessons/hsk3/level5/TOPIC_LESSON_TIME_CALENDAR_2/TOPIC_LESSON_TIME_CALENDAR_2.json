@@ -1,0 +1,2006 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-frequency-duration-and-timing",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Duration, Frequency & Timing",
+    "subtitle": "Eras, anniversaries, jet lag, spare time, and timing",
+    "description": "Talk about decades and eras, New Year’s Day and reunion dinners, jet lag, spare time, anniversaries, and timing words.",
+    "slug": "hsk5-frequency-duration-and-timing"
+  },
+  "classification": {
+    "primary_topic_id": "time-calendar",
+    "topic_ids": [
+      "time-calendar"
+    ],
+    "tags": [
+      "time",
+      "eras",
+      "schedules"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Discuss calendar and historical time: 年初, 年代, 年夜饭, 时代, 时期, 元旦, 早期, 中期, 周年, and 最初.",
+    "Express frequency and timing: 临时, 时差, 时常, 时刻, 始终, 随后, 随时, 未来, 先后, 业余, 早晚, and 早已."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "七": "Characters:七",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "专": "Characters:专",
+    "世": "Characters:世",
+    "业": "Characters:业",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "临": "Characters:临",
+    "为": "Characters:为",
+    "举": "Characters:举",
+    "么": "Characters:么",
+    "之": "Characters:之",
+    "九": "Characters:九",
+    "习": "Characters:习",
+    "乡": "Characters:乡",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "二": "Characters:二",
+    "于": "Characters:于",
+    "互": "Characters:互",
+    "些": "Characters:些",
+    "产": "Characters:产",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "仍": "Characters:仍",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "任": "Characters:任",
+    "份": "Characters:份",
+    "会": "Characters:会",
+    "估": "Characters:估",
+    "位": "Characters:位",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "余": "Characters:余",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "保": "Characters:保",
+    "信": "Characters:信",
+    "倒": "Characters:倒",
+    "候": "Characters:候",
+    "做": "Characters:做",
+    "儿": "Characters:儿",
+    "元": "Characters:元",
+    "先": "Characters:先",
+    "入": "Characters:入",
+    "八": "Characters:八",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "典": "Characters:典",
+    "内": "Characters:内",
+    "写": "Characters:写",
+    "农": "Characters:农",
+    "决": "Characters:决",
+    "冷": "Characters:冷",
+    "出": "Characters:出",
+    "划": "Characters:划",
+    "刚": "Characters:刚",
+    "创": "Characters:创",
+    "初": "Characters:初",
+    "到": "Characters:到",
+    "刷": "Characters:刷",
+    "刻": "Characters:刻",
+    "前": "Characters:前",
+    "剧": "Characters:剧",
+    "力": "Characters:力",
+    "办": "Characters:办",
+    "功": "Characters:功",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "化": "Characters:化",
+    "区": "Characters:区",
+    "十": "Characters:十",
+    "升": "Characters:升",
+    "午": "Characters:午",
+    "却": "Characters:却",
+    "历": "Characters:历",
+    "去": "Characters:去",
+    "及": "Characters:及",
+    "友": "Characters:友",
+    "发": "Characters:发",
+    "变": "Characters:变",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "台": "Characters:台",
+    "司": "Characters:司",
+    "吃": "Characters:吃",
+    "各": "Characters:各",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "告": "Characters:告",
+    "员": "Characters:员",
+    "呢": "Characters:呢",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "咸": "Characters:咸",
+    "品": "Characters:品",
+    "哪": "Characters:哪",
+    "商": "Characters:商",
+    "啊": "Characters:啊",
+    "喜": "Characters:喜",
+    "回": "Characters:回",
+    "团": "Characters:团",
+    "困": "Characters:困",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坚": "Characters:坚",
+    "城": "Characters:城",
+    "夕": "Characters:夕",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "夜": "Characters:夜",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "奇": "Characters:奇",
+    "奖": "Characters:奖",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "始": "Characters:始",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "安": "Characters:安",
+    "定": "Characters:定",
+    "室": "Characters:室",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "尚": "Characters:尚",
+    "就": "Characters:就",
+    "屋": "Characters:屋",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "已": "Characters:已",
+    "市": "Characters:市",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "广": "Characters:广",
+    "庆": "Characters:庆",
+    "应": "Characters:应",
+    "店": "Characters:店",
+    "度": "Characters:度",
+    "座": "Characters:座",
+    "庭": "Characters:庭",
+    "建": "Characters:建",
+    "开": "Characters:开",
+    "异": "Characters:异",
+    "弃": "Characters:弃",
+    "式": "Characters:式",
+    "当": "Characters:当",
+    "录": "Characters:录",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "忘": "Characters:忘",
+    "忙": "Characters:忙",
+    "快": "Characters:快",
+    "念": "Characters:念",
+    "态": "Characters:态",
+    "息": "Characters:息",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "手": "Characters:手",
+    "打": "Characters:打",
+    "扩": "Characters:扩",
+    "技": "Characters:技",
+    "报": "Characters:报",
+    "抵": "Characters:抵",
+    "拆": "Characters:拆",
+    "择": "Characters:择",
+    "拿": "Characters:拿",
+    "持": "Characters:持",
+    "挤": "Characters:挤",
+    "换": "Characters:换",
+    "据": "Characters:据",
+    "掉": "Characters:掉",
+    "排": "Characters:排",
+    "接": "Characters:接",
+    "推": "Characters:推",
+    "提": "Characters:提",
+    "支": "Characters:支",
+    "改": "Characters:改",
+    "放": "Characters:放",
+    "散": "Characters:散",
+    "数": "Characters:数",
+    "整": "Characters:整",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "无": "Characters:无",
+    "日": "Characters:日",
+    "旦": "Characters:旦",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "普": "Characters:普",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "服": "Characters:服",
+    "期": "Characters:期",
+    "未": "Characters:未",
+    "术": "Characters:术",
+    "机": "Characters:机",
+    "束": "Characters:束",
+    "来": "Characters:来",
+    "极": "Characters:极",
+    "果": "Characters:果",
+    "查": "Characters:查",
+    "校": "Characters:校",
+    "桥": "Characters:桥",
+    "欢": "Characters:欢",
+    "歌": "Characters:歌",
+    "正": "Characters:正",
+    "步": "Characters:步",
+    "母": "Characters:母",
+    "气": "Characters:气",
+    "汤": "Characters:汤",
+    "没": "Characters:没",
+    "泛": "Characters:泛",
+    "活": "Characters:活",
+    "海": "Characters:海",
+    "消": "Characters:消",
+    "涉": "Characters:涉",
+    "深": "Characters:深",
+    "温": "Characters:温",
+    "演": "Characters:演",
+    "点": "Characters:点",
+    "炼": "Characters:炼",
+    "热": "Characters:热",
+    "爱": "Characters:爱",
+    "父": "Characters:父",
+    "牙": "Characters:牙",
+    "现": "Characters:现",
+    "珍": "Characters:珍",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "由": "Characters:由",
+    "电": "Characters:电",
+    "画": "Characters:画",
+    "疑": "Characters:疑",
+    "的": "Characters:的",
+    "盐": "Characters:盐",
+    "目": "Characters:目",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "知": "Characters:知",
+    "短": "Characters:短",
+    "研": "Characters:研",
+    "确": "Characters:确",
+    "祝": "Characters:祝",
+    "离": "Characters:离",
+    "积": "Characters:积",
+    "程": "Characters:程",
+    "究": "Characters:究",
+    "立": "Characters:立",
+    "站": "Characters:站",
+    "筑": "Characters:筑",
+    "算": "Characters:算",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "纪": "Characters:纪",
+    "练": "Characters:练",
+    "终": "Characters:终",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "续": "Characters:续",
+    "编": "Characters:编",
+    "网": "Characters:网",
+    "老": "Characters:老",
+    "考": "Characters:考",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "职": "Characters:职",
+    "联": "Characters:联",
+    "聚": "Characters:聚",
+    "能": "Characters:能",
+    "脑": "Characters:脑",
+    "腾": "Characters:腾",
+    "自": "Characters:自",
+    "舞": "Characters:舞",
+    "般": "Characters:般",
+    "菜": "Characters:菜",
+    "营": "Characters:营",
+    "虑": "Characters:虑",
+    "行": "Characters:行",
+    "衣": "Characters:衣",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "触": "Characters:触",
+    "计": "Characters:计",
+    "讨": "Characters:讨",
+    "议": "Characters:议",
+    "记": "Characters:记",
+    "讲": "Characters:讲",
+    "许": "Characters:许",
+    "论": "Characters:论",
+    "评": "Characters:评",
+    "话": "Characters:话",
+    "该": "Characters:该",
+    "语": "Characters:语",
+    "说": "Characters:说",
+    "调": "Characters:调",
+    "贵": "Characters:贵",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "跨": "Characters:跨",
+    "身": "Characters:身",
+    "软": "Characters:软",
+    "较": "Characters:较",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "迎": "Characters:迎",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "适": "Characters:适",
+    "选": "Characters:选",
+    "速": "Characters:速",
+    "道": "Characters:道",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "错": "Characters:错",
+    "键": "Characters:键",
+    "锻": "Characters:锻",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "队": "Characters:队",
+    "院": "Characters:院",
+    "除": "Characters:除",
+    "陪": "Characters:陪",
+    "随": "Characters:随",
+    "难": "Characters:难",
+    "需": "Characters:需",
+    "静": "Characters:静",
+    "面": "Characters:面",
+    "项": "Characters:项",
+    "题": "Characters:题",
+    "饭": "Characters:饭"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Second HSK 5 time lesson covering 22 expressions for eras, frequency, and timing.",
+      "focus": "Contrast 时代 (\"era / epoch\", e.g. 信息时代) with 年代 (\"decade\", e.g. 八十年代) and 时期 (\"historical/developmental period\")."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2722",
+          "hanzi": "临时",
+          "pinyin": "línshí",
+          "meaning_en": "as the time draws near",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb",
+            "adjective"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2722-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是临时决定。",
+              "pinyin": "Zhè shì línshí juédìng.",
+              "english": "This was a last-minute decision.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2722-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "由于天气变化，会议临时改到室内举行。",
+              "pinyin": "Yóuyú tiānqì biànhuà, huìyì línshí gǎi dào shì nèi jǔxíng.",
+              "english": "Because of the weather, the meeting was moved indoors at short notice.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2722
+            }
+          ]
+        },
+        {
+          "id": "w-2797",
+          "hanzi": "年初",
+          "pinyin": "niánchū",
+          "meaning_en": "beginning of the year",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2797-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我年初换了工作。",
+              "pinyin": "Wǒ niánchū huàn le gōngzuò.",
+              "english": "I changed jobs at the start of the year.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2797-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公司计划在明年年初推出新产品。",
+              "pinyin": "Gōngsī jìhuà zài míngnián niánchū tuīchū xīn chǎnpǐn.",
+              "english": "The company plans to launch a new product early next year.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2797
+            }
+          ]
+        },
+        {
+          "id": "w-2798",
+          "hanzi": "年代",
+          "pinyin": "niándài",
+          "meaning_en": "a decade of a century (e.g. the Sixties)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2798-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那是哪个年代的歌？",
+              "pinyin": "Nà shì nǎge niándài de gē?",
+              "english": "What decade is that song from?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2798-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这座建筑建于上世纪八十年代。",
+              "pinyin": "Zhè zuò jiànzhù jiàn yú shàng shìjì bā shí niándài.",
+              "english": "The building was constructed in the 1980s.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2798
+            }
+          ]
+        },
+        {
+          "id": "w-2800",
+          "hanzi": "年夜饭",
+          "pinyin": "niányèfàn",
+          "meaning_en": "New Year's Eve family dinner",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2800-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今年年夜饭你想吃什么菜？",
+              "pinyin": "Jīnnián niányèfàn nǐ xiǎng chī shénme cài?",
+              "english": "What dishes would you like for this year’s Lunar New Year’s Eve dinner?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2800-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "许多家庭在除夕夜聚在一起吃年夜饭。",
+              "pinyin": "Xǔduō jiātíng zài chúxī yè jù zài yìqǐ chī niányèfàn.",
+              "english": "Many families gather for a reunion dinner on New Year's Eve.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2800
+            }
+          ]
+        },
+        {
+          "id": "w-3011",
+          "hanzi": "时差",
+          "pinyin": "shíchā",
+          "meaning_en": "time difference",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3011-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们之间有七个小时时差。",
+              "pinyin": "Wǒmen zhījiān yǒu qī gè xiǎoshí shíchā.",
+              "english": "There is a seven-hour time difference between us.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3011-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "跨国会议需要考虑各地的时差。",
+              "pinyin": "Kuà guó huìyì xūyào kǎolǜ gèdì de shíchā.",
+              "english": "International meetings must account for time-zone differences.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3011
+            }
+          ]
+        },
+        {
+          "id": "w-3012",
+          "hanzi": "时常",
+          "pinyin": "shícháng",
+          "meaning_en": "often",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3012-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你时常来这里吗？",
+              "pinyin": "Nǐ shícháng lái zhèlǐ ma?",
+              "english": "Do you come here often?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3012-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他时常想起小时候的生活。",
+              "pinyin": "Tā shícháng xiǎng qǐ xiǎoshíhou de shēnghuó.",
+              "english": "He often remembers his childhood.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3012
+            }
+          ]
+        },
+        {
+          "id": "w-3013",
+          "hanzi": "时代",
+          "pinyin": "shídài",
+          "meaning_en": "era; age",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3013-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "时代变了。",
+              "pinyin": "Shídài biàn le.",
+              "english": "Times have changed.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3013-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "互联网的发展改变了这个时代的生活方式。",
+              "pinyin": "Hùliánwǎng de fāzhǎn gǎibiàn le zhège shídài de shēnghuó fāngshì.",
+              "english": "The growth of the internet has changed the way people live in this era.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3013
+            }
+          ]
+        },
+        {
+          "id": "w-3014",
+          "hanzi": "时刻",
+          "pinyin": "shíkè",
+          "meaning_en": "time",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adverb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3014-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那是我最难忘的时刻。",
+              "pinyin": "Nà shì wǒ zuì nánwàng de shíkè.",
+              "english": "That was my most unforgettable moment.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3014-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "在关键时刻，团队保持了冷静。",
+              "pinyin": "Zài guānjiàn shíkè, tuánduì bǎochí le lěngjìng.",
+              "english": "The team stayed calm at a critical moment.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3014
+            }
+          ]
+        },
+        {
+          "id": "w-3015",
+          "hanzi": "时期",
+          "pinyin": "shíqī",
+          "meaning_en": "period",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3015-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那是我工作最忙的时期。",
+              "pinyin": "Nà shì wǒ gōngzuò zuì máng de shíqī.",
+              "english": "That was the busiest period of my career.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3015-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "该地区在这一时期经历了快速发展。",
+              "pinyin": "Gāi dìqū zài zhè yī shíqī jīnglì le kuàisù fāzhǎn.",
+              "english": "The region experienced rapid development during this period.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3015
+            }
+          ]
+        },
+        {
+          "id": "w-3027",
+          "hanzi": "始终",
+          "pinyin": "shǐzhōng",
+          "meaning_en": "from beginning to end",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adverb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3027-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他始终没有放弃。",
+              "pinyin": "Tā shǐzhōng méiyǒu fàngqì.",
+              "english": "He never gave up.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3027-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "面对困难，团队始终保持积极态度。",
+              "pinyin": "Miànduì kùnnan, tuánduì shǐzhōng bǎochí jījí tàidù.",
+              "english": "The team maintained a positive attitude in the face of difficulties.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3027
+            }
+          ]
+        },
+        {
+          "id": "w-3089",
+          "hanzi": "随后",
+          "pinyin": "suíhòu",
+          "meaning_en": "then; afterwards; shortly after",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3089-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你先去吧，我随后就到。",
+              "pinyin": "Nǐ xiān qù ba, wǒ suíhòu jiù dào.",
+              "english": "Go on ahead. I’ll be there shortly.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3089-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "会议结束，代表们随后离开了会场。",
+              "pinyin": "Huìyì jiéshù, dàibiǎomen suíhòu líkāi le huìchǎng.",
+              "english": "The meeting ended, and the delegates then left the venue.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3089
+            }
+          ]
+        },
+        {
+          "id": "w-3090",
+          "hanzi": "随时",
+          "pinyin": "suíshí",
+          "meaning_en": "at any time",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3090-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "有问题随时问我。",
+              "pinyin": "Yǒu wèntí suíshí wèn wǒ.",
+              "english": "Ask me anytime if you have questions.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3090-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "你可以随时查看这些数据。",
+              "pinyin": "Nǐ kěyǐ suíshí chákàn zhèxiē shùjù.",
+              "english": "You can check these data at any time.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3090
+            }
+          ]
+        },
+        {
+          "id": "w-3194",
+          "hanzi": "未来",
+          "pinyin": "wèilái",
+          "meaning_en": "future",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3194-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "未来你想做什么？",
+              "pinyin": "Wèilái nǐ xiǎng zuò shénme?",
+              "english": "What do you want to do in the future?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3194-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "未来的发展方向仍需进一步研究。",
+              "pinyin": "Wèilái de fāzhǎn fāngxiàng réng xū jìnyíbù yánjiū.",
+              "english": "Future directions for development require further study.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3194
+            }
+          ]
+        },
+        {
+          "id": "w-3231",
+          "hanzi": "先后",
+          "pinyin": "xiānhòu",
+          "meaning_en": "early or late",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adverb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3231-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他们先后到了。",
+              "pinyin": "Tāmen xiānhòu dào le.",
+              "english": "They arrived one after another.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3231-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "两名专家先后发表了研究报告。",
+              "pinyin": "Liǎng míng zhuānjiā xiānhòu fābiǎo le yánjiū bàogào.",
+              "english": "The two experts presented their research reports in succession.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3231
+            }
+          ]
+        },
+        {
+          "id": "w-3343",
+          "hanzi": "业余",
+          "pinyin": "yèyú",
+          "meaning_en": "in one's spare time",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3343-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你业余时间喜欢做什么？",
+              "pinyin": "Nǐ yèyú shíjiān xǐhuan zuò shénme?",
+              "english": "What do you like doing in your free time?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3343-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "业余学习可以帮助员工提升专业技能。",
+              "pinyin": "Yèyú xuéxí kěyǐ bāngzhù yuángōng tíshēng zhuānyè jìnéng.",
+              "english": "Part-time study can help employees improve their skills.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3343
+            }
+          ]
+        },
+        {
+          "id": "w-3428",
+          "hanzi": "元旦",
+          "pinyin": "Yuándàn",
+          "meaning_en": "New Year's Day",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3428-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "元旦你有什么安排？",
+              "pinyin": "Yuándàn nǐ yǒu shénme ānpái?",
+              "english": "What are your plans for New Year's Day?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3428-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "元旦期间，许多商店调整营业时间。",
+              "pinyin": "Yuándàn qījiān, xǔduō shāngdiàn tiáozhěng yíngyè shíjiān.",
+              "english": "Many stores change opening hours for New Year's Day.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3428
+            }
+          ]
+        },
+        {
+          "id": "w-3450",
+          "hanzi": "早期",
+          "pinyin": "zǎoqī",
+          "meaning_en": "early period; early phase; early stage",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3450-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "项目还在早期。",
+              "pinyin": "Xiàngmù hái zài zǎoqī.",
+              "english": "The project is still in its early stages.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3450-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究早期的结果尚不能支持明确结论。",
+              "pinyin": "Yánjiū zǎoqī de jiéguǒ shàng bù néng zhīchí míngquè jiélùn.",
+              "english": "Findings from the early research stage cannot yet support firm conclusions.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3450
+            }
+          ]
+        },
+        {
+          "id": "w-3451",
+          "hanzi": "早晚",
+          "pinyin": "zǎowǎn",
+          "meaning_en": "morning and evening",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adverb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3451-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这件事早晚会知道的。",
+              "pinyin": "Zhè jiàn shì zǎowǎn huì zhīdào de.",
+              "english": "People will find out sooner or later.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3451-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "早晚温差较大，出门应适当加衣服。",
+              "pinyin": "Zǎowǎn wēn chà jiào dà, chūmén yīng shìdàng jiā yīfu.",
+              "english": "Temperatures differ greatly between morning and evening, so dress accordingly.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3451
+            }
+          ]
+        },
+        {
+          "id": "w-3452",
+          "hanzi": "早已",
+          "pinyin": "zǎoyǐ",
+          "meaning_en": "for a long time; long since",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3452-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他早已走了。",
+              "pinyin": "Tā zǎoyǐ zǒu le.",
+              "english": "He left long ago.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3452-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这项技术早已广泛应用。",
+              "pinyin": "Zhè xiàng jìshù zǎoyǐ guǎngfàn yìngyòng.",
+              "english": "This technology has long been widely used.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3452
+            }
+          ]
+        },
+        {
+          "id": "w-3524",
+          "hanzi": "中期",
+          "pinyin": "zhōngqī",
+          "meaning_en": "middle (of a period of time)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3524-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "项目已经进入中期。",
+              "pinyin": "Xiàngmù yǐjīng jìnrù zhōngqī.",
+              "english": "The project has reached its middle stage.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3524-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究中期的评估结果将决定后续计划。",
+              "pinyin": "Yánjiū zhōngqī de píng gū jiéguǒ jiāng juédìng hòu xù jìhuà.",
+              "english": "The midterm evaluation will determine subsequent plans.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3524
+            }
+          ]
+        },
+        {
+          "id": "w-3535",
+          "hanzi": "周年",
+          "pinyin": "zhōunián",
+          "meaning_en": "anniversary",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3535-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今天是学校周年纪念日吗？",
+              "pinyin": "Jīntiān shì xuéxiào zhōunián jìniànrì ma?",
+              "english": "Is today the school's anniversary?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3535-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公司举办活动庆祝成立十周年。",
+              "pinyin": "Gōngsī jǔbàn huódòng qìngzhù chénglì shí zhōunián.",
+              "english": "The company held an event to mark its tenth anniversary.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3535
+            }
+          ]
+        },
+        {
+          "id": "w-3595",
+          "hanzi": "最初",
+          "pinyin": "zuìchū",
+          "meaning_en": "at first; initially",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3595-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你最初为什么想学中文？",
+              "pinyin": "Nǐ zuìchū wèi shénme xiǎng xué Zhōngwén?",
+              "english": "Why did you initially want to learn Chinese?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3595-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这项研究最初仅涉及三个城市，后来扩大了。",
+              "pinyin": "Zhè xiàng yánjiū zuìchū jǐn shèjí sān ge chéngshì, hòulái kuòdà le.",
+              "english": "The study initially covered only three cities and later expanded.",
+              "teaching_note": "Shortened to the owner-requested punctuation-inclusive ceiling; original editorial draft, requiring language review."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3595
+            }
+          ]
+        },
+        {
+          "id": "w-1359",
+          "hanzi": "奖",
+          "pinyin": "jiǎng",
+          "meaning_en": "award; prize",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1359-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你拿奖了吗？",
+              "pinyin": "Nǐ ná jiǎng le ma?",
+              "english": "Did you win a prize?",
+              "teaching_note": "Short Anki-focused spoken use of 奖; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1359-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校给了她一个奖。",
+              "pinyin": "Xuéxiào gěi le tā yí ge jiǎng.",
+              "english": "The school gave her a prize.",
+              "teaching_note": "Plain descriptive or narrative use of 奖; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1359
+            }
+          ]
+        },
+        {
+          "id": "w-1796",
+          "hanzi": "咸",
+          "pinyin": "xián",
+          "meaning_en": "salty",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1796-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这汤太咸了。",
+              "pinyin": "Zhè tāng tài xián le.",
+              "english": "This soup is too salty.",
+              "teaching_note": "Short Anki-focused spoken use of 咸; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1796-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "盐放多了，菜有点咸。",
+              "pinyin": "Yán fàng duō le, cài yǒu diǎn xián.",
+              "english": "Too much salt was added, so the dish is slightly salty.",
+              "teaching_note": "Plain descriptive or narrative use of 咸; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1796
+            }
+          ]
+        },
+        {
+          "id": "w-1811",
+          "hanzi": "消息",
+          "pinyin": "xiāoxi",
+          "meaning_en": "news; message; information",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1811-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "有新消息吗？",
+              "pinyin": "Yǒu xīn xiāoxi ma?",
+              "english": "Any news?",
+              "teaching_note": "Short Anki-focused spoken use of 消息; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1811-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他从朋友那里得到了好消息。",
+              "pinyin": "Tā cóng péngyou nàlǐ dédào le hǎo xiāoxi.",
+              "english": "He got good news from a friend.",
+              "teaching_note": "Plain descriptive or narrative use of 消息; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1811
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 临时 (línshí)",
+        "explanation": "临时 (línshí) means “as the time draws near” (adverb).",
+        "example_id": "ex-2722-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 年初 (niánchū)",
+        "explanation": "年初 (niánchū) means “beginning of the year” (noun).",
+        "example_id": "ex-2797-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2722-1",
+      "ex-2797-1",
+      "ex-2798-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What are people long used to doing on New Year’s Day or at anniversaries today?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Recording precious moments on their phones anytime.",
+          "explanation": "Paragraph 2 says 人们早已习惯随时用手机记录珍贵时刻."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 最初, 始终, and 未来 or 业余.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "他最初只在业余时间练习演讲，却始终没有放弃，未来终于站上了更大的舞台。",
+          "explanation": "Use temporal progression words accurately."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which adverb means \"from beginning to end / all along\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "临时",
+              "pinyin": "línshí",
+              "meaning_en": "temporarily"
+            },
+            {
+              "id": "b",
+              "hanzi": "始终",
+              "pinyin": "shǐzhōng",
+              "meaning_en": "all along"
+            },
+            {
+              "id": "c",
+              "hanzi": "随后",
+              "pinyin": "suíhòu",
+              "meaning_en": "shortly after"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "始终 means all along or from start to finish."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which noun means \"time difference / jet lag\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "时差",
+              "pinyin": "shíchā",
+              "meaning_en": "time difference"
+            },
+            {
+              "id": "b",
+              "hanzi": "时刻",
+              "pinyin": "shíkè",
+              "meaning_en": "moment"
+            },
+            {
+              "id": "c",
+              "hanzi": "时代",
+              "pinyin": "shídài",
+              "meaning_en": "era"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "时差 means time difference or jet lag."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which noun means \"spare time / amateur\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "周年",
+              "pinyin": "zhōunián",
+              "meaning_en": "anniversary"
+            },
+            {
+              "id": "b",
+              "hanzi": "业余",
+              "pinyin": "yèyú",
+              "meaning_en": "spare time"
+            },
+            {
+              "id": "c",
+              "hanzi": "年代",
+              "pinyin": "niándài",
+              "meaning_en": "decade"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "业余 means spare time or amateur."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "New Year Plans and Jet Lag",
+        "context_en": "Two friends talk about celebrating New Year’s Day, adjusting to jet lag, and spare-time hobbies.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "年初元旦刚过，公司就迎来了成立十周年庆典，时间过得真快！",
+            "pinyin": "Niánchū Yuándàn gāng guò, gōngsī jiù yínglái le chénglì shí zhōunián qìngdiǎn, shíjiān guò de zhēn kuài!",
+            "english": "Right after New Year’s Day at the start of the year, the company welcomed its tenth anniversary celebration—how fast time flies!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是啊，想起最初创业早期大家挤在小屋里的时期，现在早已不可同日而语了。",
+            "pinyin": "Shì a, xiǎngqǐ zuìchū chuàngyè zǎoqī dàjiā jǐ zài xiǎowū lǐ de shíqī, xiànzài zǎoyǐ bù kě tóngrì-ér-yǔ le.",
+            "english": "Yes! Thinking back to the earliest startup period when everyone squeezed into a tiny room, things are long past comparison now."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "你昨天刚从海外出差回来，时差倒过来了吗？要是累的话，下午会议可以临时改期。",
+            "pinyin": "Nǐ zuótiān gāng cóng hǎiwài chūchāi huílái, shíchā dǎo guòlái le ma? Yàoshi lèi de huà, xiàwǔ huìyì kěyǐ línshí gǎiqī.",
+            "english": "You just got back from an overseas trip yesterday—have you adjusted to the time difference? If you’re tired, this afternoon’s meeting can be rescheduled at the last minute."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "没事，我随时都能开会！平时业余时间我时常锻炼身体，体力始终不错，随后咱们还得商量过年年夜饭去哪儿吃呢。",
+            "pinyin": "Méishì, wǒ suíshí dōu néng kāihuì! Píngshí yèyú shíjiān wǒ shícháng duànliàn shēntǐ, tǐlì shǐzhōng búcuò, suíhòu zánmen hái děi shāngliang guònián niányèfàn qù nǎr chī ne.",
+            "english": "No worries, I can meet anytime! In my spare time I often work out so my stamina stays good; afterward we also need to discuss where to eat our New Year’s Eve dinner."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Expressing consistency and readiness: 始终 / 随时 / 时常",
+          "explanation_en": "始终 = \"from beginning to end / all along\", 随时 = \"at any time / whenever needed\", and 时常 = \"often / frequently\".",
+          "pattern_hanzi": "<Subject> + 始终 + <State> / 随时 + 欢迎 / 时常 + <Verb>",
+          "pattern_pinyin": "<Subject> + shǐzhōng + <State> / suíshí + huānyíng / shícháng + <Verb>",
+          "pattern_pseudo_translation": "<Subject> + all along + <State> / anytime + welcome / often + <Verb>",
+          "examples": [
+            {
+              "hanzi": "无论时代如何变化，他始终保持着早晚散步的习惯。",
+              "pinyin": "Wúlùn shídài rúhé biànhuà, tā shǐzhōng bǎochízhe zǎowǎn sànbù de xíguàn.",
+              "english": "No matter how the era changes, he has kept the habit of walking morning and evening all along."
+            },
+            {
+              "hanzi": "在异乡工作时，她时常想起家里热腾腾的年夜饭。",
+              "pinyin": "Zài yìxiāng gōngzuò shí, tā shícháng xiǎngqǐ jiālǐ rèténgténg de niányèfàn.",
+              "english": "While working away from home, she often thinks of the steaming New Year’s Eve dinner at home."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Ordering phases and actions: 早期 / 中期 / 先后 / 随后",
+          "explanation_en": "Use 早期/中期 for early/middle stages, 先后 for \"one after another / successively\", and 随后 for \"shortly afterward\".",
+          "pattern_hanzi": "在 + <Event> + 早期 / 中期 ； <A> + 和 + <B> + 先后 + <Verb>",
+          "pattern_pinyin": "zài + <Event> + zǎoqī / zhōngqī ; <A> + hé + <B> + xiānhòu + <Verb>",
+          "pattern_pseudo_translation": "in + <Event> + early / middle stage ; <A> + and + <B> + successively + <Verb>",
+          "examples": [
+            {
+              "hanzi": "这座老剧院建于上世纪八十年代中期。",
+              "pinyin": "Zhè zuò lǎo jùyuàn jiàn yú shàng shìjì bāshí niándài zhōngqī.",
+              "english": "This old theater was built in the mid-1980s."
+            },
+            {
+              "hanzi": "两位专家先后抵达会场，随后讨论正式开始。",
+              "pinyin": "Liǎng wèi zhuānjiā xiānhòu dǐdá huìchǎng, suíhòu tǎolùn zhèngshì kāishǐ.",
+              "english": "The two experts arrived at the venue one after another, and shortly afterward the discussion formally began."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 时刻, 未来, 早已, 业余, and 最初.",
+        "model": {
+          "hanzi": "最初他只是业余写点儿小说，没想到未来会成为职业作家。",
+          "pinyin": "Zuìchū tā zhǐshì yèyú xiě diǎnr xiǎoshuō, méi xiǎngdào wèilái huì chéngwéi zhíyè zuòjiā.",
+          "english": "At first he only wrote stories in his spare time, never expecting to become a professional writer in the future."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say at the critical moment, she stayed calm and made the right choice.",
+            "model_answer": {
+              "hanzi": "在最关键的时刻，她保持冷静作出了正确选择。",
+              "pinyin": "Zài zuì guānjiàn de shíkè, tā bǎochí lěngjìng zuòchū le zhèngquè xuǎnzé.",
+              "english": "At the most critical moment, she stayed calm and made the right choice."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say that old bridge was already torn down many years ago.",
+            "model_answer": {
+              "hanzi": "那座老桥早在很多年前就已经拆掉了。",
+              "pinyin": "Nà zuò lǎo qiáo zǎo zài hěn duō nián qián jiù yǐjīng chāidiào le.",
+              "english": "That old bridge was already demolished many years ago."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say if you have any questions while using the app, contact us anytime.",
+            "model_answer": {
+              "hanzi": "使用软件时有任何疑问，都可以随时联系我们。",
+              "pinyin": "Shǐyòng ruǎnjiàn shí yǒu rènhé yíwèn, dōu kěyǐ suíshí liánxì wǒmen.",
+              "english": "If you have any questions while using the software, you can contact us anytime."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "How Spare-Time Interests Shape the Future",
+        "paragraphs": [
+          {
+            "hanzi": "上世纪九十年代，电脑在中国家庭里还不算普及，最初接触编程的人，大多是在业余时间自学。那个时期的爱好者可能没有想到，短短二三十年后，数字技术会深刻改变整个时代。",
+            "pinyin": "Shàng shìjì jiǔshí niándài, diànnǎo zài Zhōngguó jiātíng lǐ hái bú suàn pǔjí, zuìchū jiēchù biānchéng de rén, dàduō shì zài yèyú shíjiān zìxué. Nàge shíqī de àihàozhě kěnéng méiyǒu xiǎngdào, duǎnduǎn èrsānshí nián hòu, shùzì jìshù huì shēnkè gǎibiàn zhěnggè shídài.",
+            "english": "In the 1990s, computers weren’t yet widespread in Chinese homes, and people who initially touched programming mostly self-studied in their spare time. Enthusiasts of that period might not have imagined that twenty or thirty years later, digital tech would deeply transform the whole era."
+          },
+          {
+            "hanzi": "如今，无论是年初元旦还是重要周年纪念，人们早已习惯随时用手机记录珍贵时刻。面向未来，只要你始终保持好奇心，坚持学习，说不定今天的业余爱好，早晚会成为明日事业的新起点。",
+            "pinyin": "Rújīn, wúlùn shì niánchū Yuándàn háishi zhòngyào zhōunián jìniàn, rénmen zǎoyǐ xíguàn suíshí yòng shǒujī jìlù zhēnguì shíkè. Miànxiàng wèilái, zhǐyào nǐ shǐzhōng bǎochí hàoqíxīn, jiānchí xuéxí, shuōbudìng jīntiān de yèyú àihào, zǎowǎn huì chéngwéi míngrì shìyè de xīn qǐdiǎn.",
+            "english": "Today, whether on New Year’s Day or at major anniversaries, people have long been used to recording precious moments on their phones anytime. Looking toward the future, as long as you stay curious and keep learning, today’s spare-time hobby may sooner or later become tomorrow’s new career starting point."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "When did most early programmers learn programming in the 1990s?",
+            "answer_en": "In their spare time through self-study (在业余时间自学)."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What can today’s spare-time hobby become if you stay curious and keep learning?",
+            "answer_en": "Tomorrow’s new career starting point (明日事业的新起点)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Talk about how a hobby or habit stayed with you using 最初, 业余, and 始终.",
+          "model_answer": {
+            "hanzi": "我最初学画画只是为了打发业余时间，没想到一画就是十年，这份热爱始终没变。",
+            "pinyin": "Wǒ zuìchū xué huàhuà zhǐshì wèile dǎfa yèyú shíjiān, méi xiǎngdào yí huà jiùshì shí nián, zhè fèn rè’ài shǐzhōng méi biàn.",
+            "english": "Initially I learned drawing just to pass spare time; I never expected to keep at it for ten years, and that passion has stayed unchanged."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Describe how you celebrate the start of the year using 元旦, 年初, or 年夜饭.",
+          "model_answer": {
+            "hanzi": "元旦一般会和朋友聚会迎接新年，而农历除夕的年夜饭我一定回家陪父母一起吃。",
+            "pinyin": "Yuándàn yìbān huì hé péngyou jùhuì yíngjiē xīnnián, ér nónglì Chúxī de niányèfàn wǒ yídìng huíjiā péi fùmǔ yìqǐ chī.",
+            "english": "On New Year’s Day I usually gather with friends to welcome the new year, while for Lunar New Year’s Eve dinner I always go home to eat with my parents."
+          }
+        }
+      ],
+      "common_pitfall": "早晚 means \"morning and evening\" (早晚刷牙) OR \"sooner or later\" (早晚会成功), depending on context.",
+      "pronunciation_focus": "始终 (shǐzhōng) moves from 3rd to 1st tone; 时差 (shíchā) moves from 2nd to 1st tone.",
+      "review": {
+        "can_do": [
+          "Contrast 时代, 年代, and 时期.",
+          "Use 始终, 随时, 时常, 随后, and 先后.",
+          "Talk about 元旦, 年夜饭, 周年, 时差, and 业余."
+        ],
+        "entry_ids": [
+          2722,
+          2797,
+          2798,
+          2800,
+          3011,
+          3012,
+          3013,
+          3014,
+          3015,
+          3027,
+          3089,
+          3090,
+          3194,
+          3231,
+          3343,
+          3428,
+          3450,
+          3451,
+          3452,
+          3524,
+          3535,
+          3595
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-frequency-duration-and-timing--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-frequency-duration-and-timing--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-frequency-duration-and-timing--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-frequency-duration-and-timing--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Expressing consistency and readiness: 始终 / 随时 / 时常",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-frequency-duration-and-timing--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Ordering phases and actions: 早期 / 中期 / 先后 / 随后",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-frequency-duration-and-timing--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-frequency-duration-and-timing--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say at the critical moment, she stayed calm and made the right choice.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-frequency-duration-and-timing--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say that old bridge was already torn down many years ago.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-frequency-duration-and-timing--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say if you have any questions while using the app, contact us anytime.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-frequency-duration-and-timing--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-frequency-duration-and-timing--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: When did most early programmers learn programming in the 1990s?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-frequency-duration-and-timing--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What can today’s spare-time hobby become if you stay curious and keep learning?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-frequency-duration-and-timing--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-frequency-duration-and-timing--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Talk about how a hobby or habit stayed with you using 最初, 业余, and 始终.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-frequency-duration-and-timing--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Describe how you celebrate the start of the year using 元旦, 年初, or 年夜饭.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-frequency-duration-and-timing--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-frequency-duration-and-timing--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-frequency-duration-and-timing--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-frequency-duration-and-timing--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-frequency-duration-and-timing--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-frequency-duration-and-timing--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which adverb means \"from beginning to end / all ",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-frequency-duration-and-timing--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"time difference / jet lag\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-frequency-duration-and-timing--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"spare time / amateur\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-frequency-duration-and-timing--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-frequency-duration-and-timing--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 24
+}

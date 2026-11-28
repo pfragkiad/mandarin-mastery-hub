@@ -1,0 +1,1669 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-digital-tech-and-networks",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Digital Technology, Data & Networks",
+    "subtitle": "Computers, software, hardware, data, and online tools",
+    "description": "Talk about computers, keyboards, mice, software, hardware, uploading/downloading, QR codes, logging in, and online data.",
+    "slug": "hsk5-digital-tech-and-networks"
+  },
+  "classification": {
+    "primary_topic_id": "science-technology",
+    "topic_ids": [
+      "science-technology"
+    ],
+    "tags": [
+      "technology",
+      "computing",
+      "digital"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "digital-technology",
+    "subtopic_ids": [
+      "digital-technology"
+    ]
+  },
+  "learning_objectives": [
+    "Name computing parts and systems: 计算机, 键盘, 软件, 鼠标, 系统, and 硬件.",
+    "Talk about files, networks, and data: 程序, 电子版, 二维码, 数据, and 网络.",
+    "Perform common digital actions: 登录, 上传, 下载, and 在线."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "业": "Characters:业",
+    "丢": "Characters:丢",
+    "个": "Characters:个",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "二": "Characters:二",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "介": "Characters:介",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "份": "Characters:份",
+    "休": "Characters:休",
+    "会": "Characters:会",
+    "传": "Characters:传",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "供": "Characters:供",
+    "依": "Characters:依",
+    "便": "Characters:便",
+    "信": "Characters:信",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "册": "Characters:册",
+    "再": "Characters:再",
+    "写": "Characters:写",
+    "准": "Characters:准",
+    "减": "Characters:减",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "刚": "Characters:刚",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "包": "Characters:包",
+    "化": "Characters:化",
+    "十": "Characters:十",
+    "升": "Characters:升",
+    "单": "Characters:单",
+    "南": "Characters:南",
+    "博": "Characters:博",
+    "印": "Characters:印",
+    "即": "Characters:即",
+    "厚": "Characters:厚",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "又": "Characters:又",
+    "及": "Characters:及",
+    "反": "Characters:反",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "变": "Characters:变",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "台": "Characters:台",
+    "号": "Characters:号",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "否": "Characters:否",
+    "告": "Characters:告",
+    "和": "Characters:和",
+    "啊": "Characters:啊",
+    "团": "Characters:团",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "坏": "Characters:坏",
+    "填": "Characters:填",
+    "处": "Characters:处",
+    "备": "Characters:备",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "子": "Characters:子",
+    "学": "Characters:学",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "官": "Characters:官",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "屏": "Characters:屏",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "已": "Characters:已",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "幕": "Characters:幕",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "序": "Characters:序",
+    "应": "Characters:应",
+    "开": "Characters:开",
+    "弄": "Characters:弄",
+    "式": "Characters:式",
+    "张": "Characters:张",
+    "强": "Characters:强",
+    "录": "Characters:录",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "快": "Characters:快",
+    "态": "Characters:态",
+    "怎": "Characters:怎",
+    "息": "Characters:息",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "户": "Characters:户",
+    "手": "Characters:手",
+    "才": "Characters:才",
+    "打": "Characters:打",
+    "扫": "Characters:扫",
+    "技": "Characters:技",
+    "把": "Characters:把",
+    "报": "Characters:报",
+    "择": "Characters:择",
+    "持": "Characters:持",
+    "指": "Characters:指",
+    "据": "Characters:据",
+    "掉": "Characters:掉",
+    "推": "Characters:推",
+    "提": "Characters:提",
+    "操": "Characters:操",
+    "支": "Characters:支",
+    "改": "Characters:改",
+    "效": "Characters:效",
+    "教": "Characters:教",
+    "数": "Characters:数",
+    "整": "Characters:整",
+    "文": "Characters:文",
+    "料": "Characters:料",
+    "断": "Characters:断",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "无": "Characters:无",
+    "既": "Characters:既",
+    "日": "Characters:日",
+    "时": "Characters:时",
+    "是": "Characters:是",
+    "普": "Characters:普",
+    "更": "Characters:更",
+    "有": "Characters:有",
+    "本": "Characters:本",
+    "术": "Characters:术",
+    "机": "Characters:机",
+    "材": "Characters:材",
+    "来": "Characters:来",
+    "板": "Characters:板",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "查": "Characters:查",
+    "标": "Characters:标",
+    "格": "Characters:格",
+    "检": "Characters:检",
+    "模": "Characters:模",
+    "款": "Characters:款",
+    "正": "Characters:正",
+    "每": "Characters:每",
+    "没": "Characters:没",
+    "注": "Characters:注",
+    "流": "Characters:流",
+    "测": "Characters:测",
+    "浪": "Characters:浪",
+    "源": "Characters:源",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "片": "Characters:片",
+    "版": "Characters:版",
+    "物": "Characters:物",
+    "状": "Characters:状",
+    "率": "Characters:率",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "甚": "Characters:甚",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "畅": "Characters:畅",
+    "登": "Characters:登",
+    "的": "Characters:的",
+    "盘": "Characters:盘",
+    "相": "Characters:相",
+    "省": "Characters:省",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "码": "Characters:码",
+    "研": "Characters:研",
+    "硬": "Characters:硬",
+    "确": "Characters:确",
+    "票": "Characters:票",
+    "种": "Characters:种",
+    "程": "Characters:程",
+    "究": "Characters:究",
+    "突": "Characters:突",
+    "站": "Characters:站",
+    "签": "Characters:签",
+    "算": "Characters:算",
+    "管": "Characters:管",
+    "籍": "Characters:籍",
+    "系": "Characters:系",
+    "级": "Characters:级",
+    "纸": "Characters:纸",
+    "线": "Characters:线",
+    "细": "Characters:细",
+    "绍": "Characters:绍",
+    "经": "Characters:经",
+    "络": "Characters:络",
+    "统": "Characters:统",
+    "维": "Characters:维",
+    "网": "Characters:网",
+    "置": "Characters:置",
+    "翻": "Characters:翻",
+    "老": "Characters:老",
+    "者": "Characters:者",
+    "背": "Characters:背",
+    "能": "Characters:能",
+    "脑": "Characters:脑",
+    "自": "Characters:自",
+    "至": "Characters:至",
+    "节": "Characters:节",
+    "获": "Characters:获",
+    "行": "Characters:行",
+    "表": "Characters:表",
+    "装": "Characters:装",
+    "要": "Characters:要",
+    "观": "Characters:观",
+    "视": "Characters:视",
+    "览": "Characters:览",
+    "言": "Characters:言",
+    "计": "Characters:计",
+    "订": "Characters:订",
+    "议": "Characters:议",
+    "讲": "Characters:讲",
+    "许": "Characters:许",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "译": "Characters:译",
+    "试": "Characters:试",
+    "详": "Characters:详",
+    "语": "Characters:语",
+    "请": "Characters:请",
+    "读": "Characters:读",
+    "课": "Characters:课",
+    "账": "Characters:账",
+    "质": "Characters:质",
+    "费": "Characters:费",
+    "资": "Characters:资",
+    "软": "Characters:软",
+    "轻": "Characters:轻",
+    "载": "Characters:载",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "连": "Characters:连",
+    "选": "Characters:选",
+    "通": "Characters:通",
+    "速": "Characters:速",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "钱": "Characters:钱",
+    "错": "Characters:错",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "队": "Characters:队",
+    "随": "Characters:随",
+    "需": "Characters:需",
+    "面": "Characters:面",
+    "页": "Characters:页",
+    "频": "Characters:频",
+    "题": "Characters:题",
+    "馆": "Characters:馆",
+    "验": "Characters:验",
+    "高": "Characters:高",
+    "鼠": "Characters:鼠"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "15 essential HSK 5 digital technology, computing, and internet terms.",
+      "focus": "Note 登录 (dēnglù, log in to an account/app) vs. 注册 (register a new account, covered in the next lesson), and 上传 (upload) vs. 下载 (download)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2152",
+          "hanzi": "程序",
+          "pinyin": "chéngxù",
+          "meaning_en": "procedures",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "examples": [
+            {
+              "id": "ex-2152-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个程序怎么用？",
+              "pinyin": "Zhège chéngxù zěnme yòng?",
+              "english": "How do you use this program?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2152-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "计算机程序需要经过测试。",
+              "pinyin": "Jìsuànjī chéngxù xūyào jīngguò cèshì.",
+              "english": "Computer programs need to be tested.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2152
+            }
+          ]
+        },
+        {
+          "id": "w-2262",
+          "hanzi": "登录",
+          "pinyin": "dēnglù",
+          "meaning_en": "to register",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "examples": [
+            {
+              "id": "ex-2262-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我登录不了账户。",
+              "pinyin": "Wǒ dēnglù bù le zhànghù.",
+              "english": "I can't log in to my account.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2262-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "用户登录后可以查看订单状态。",
+              "pinyin": "Yònghù dēnglù hòu kěyǐ chákàn dìng dān zhuàngtài.",
+              "english": "After logging in, users can check their order status.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2262
+            }
+          ]
+        },
+        {
+          "id": "w-2283",
+          "hanzi": "电子版",
+          "pinyin": "diànzǐbǎn",
+          "meaning_en": "electronic edition",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "examples": [
+            {
+              "id": "ex-2283-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你有电子版吗？",
+              "pinyin": "Nǐ yǒu diànzǐbǎn ma?",
+              "english": "Do you have a digital copy?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2283-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这份报告同时提供纸质版和电子版。",
+              "pinyin": "Zhè fèn bàogào tóngshí tígōng zhǐ zhì bǎn hé diànzǐbǎn.",
+              "english": "The report is available in both print and digital formats.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2283
+            }
+          ]
+        },
+        {
+          "id": "w-2315",
+          "hanzi": "二维码",
+          "pinyin": "èrwéimǎ",
+          "meaning_en": "two-dimensional barcode",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "examples": [
+            {
+              "id": "ex-2315-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你扫一下二维码。",
+              "pinyin": "Nǐ sǎo yíxià èrwéimǎ.",
+              "english": "Please scan the QR code.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2315-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "参观者可以通过二维码获取展览信息。",
+              "pinyin": "Cānguān zhě kěyǐ tōngguò èrwéimǎ huòqǔ zhǎnlǎn xìnxī.",
+              "english": "Visitors can use QR codes to access exhibition information.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2315
+            }
+          ]
+        },
+        {
+          "id": "w-2540",
+          "hanzi": "计算机",
+          "pinyin": "jìsuànjī",
+          "meaning_en": "computer",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "examples": [
+            {
+              "id": "ex-2540-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我想买一台计算机。",
+              "pinyin": "Wǒ xiǎng mǎi yī tái jìsuànjī.",
+              "english": "I want to buy a computer.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2540-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "现代计算机能够快速处理大量数据。",
+              "pinyin": "Xiàndài jìsuànjī nénggòu kuàisù chǔlǐ dàliàng shùjù.",
+              "english": "Modern computers can process large amounts of data quickly.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2540
+            }
+          ]
+        },
+        {
+          "id": "w-2579",
+          "hanzi": "键盘",
+          "pinyin": "jiànpán",
+          "meaning_en": "keyboard",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "examples": [
+            {
+              "id": "ex-2579-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我的键盘坏了。",
+              "pinyin": "Wǒ de jiànpán huài le.",
+              "english": "My keyboard is broken.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2579-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "长时间使用键盘时应注意手部休息。",
+              "pinyin": "Cháng shíjiān shǐyòng jiànpán shí yīng zhùyì shǒu bù xiūxi.",
+              "english": "Take breaks for your hands when using a keyboard for long periods.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2579
+            }
+          ]
+        },
+        {
+          "id": "w-2939",
+          "hanzi": "软件",
+          "pinyin": "ruǎnjiàn",
+          "meaning_en": "(computer) software",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "examples": [
+            {
+              "id": "ex-2939-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你常用什么软件？",
+              "pinyin": "Nǐ cháng yòng shénme ruǎnjiàn?",
+              "english": "What software do you often use?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2939-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这款软件支持多种语言。",
+              "pinyin": "Zhè kuǎn ruǎnjiàn zhīchí duō zhǒng yǔyán.",
+              "english": "This software supports several languages.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2939
+            }
+          ]
+        },
+        {
+          "id": "w-2963",
+          "hanzi": "上传",
+          "pinyin": "shàngchuán",
+          "meaning_en": "to upload",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "examples": [
+            {
+              "id": "ex-2963-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我已经上传照片了。",
+              "pinyin": "Wǒ yǐjīng shàngchuán zhàopiàn le.",
+              "english": "I've uploaded the photo.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2963-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "用户可通过平台上传相关文件。",
+              "pinyin": "Yònghù kě tōngguò píngtái shàngchuán xiāngguān wénjiàn.",
+              "english": "Users can upload documents through the platform.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2963
+            }
+          ]
+        },
+        {
+          "id": "w-3064",
+          "hanzi": "鼠标",
+          "pinyin": "shǔbiāo",
+          "meaning_en": "mouse (computing)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "examples": [
+            {
+              "id": "ex-3064-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我的鼠标没反应。",
+              "pinyin": "Wǒ de shǔbiāo méi fǎnyìng.",
+              "english": "My mouse isn't responding.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3064-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他用鼠标选择了屏幕上的文件。",
+              "pinyin": "Tā yòng shǔbiāo xuǎnzé le píngmù shàng de wénjiàn.",
+              "english": "He used the mouse to select a file on the screen.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3064
+            }
+          ]
+        },
+        {
+          "id": "w-3068",
+          "hanzi": "数据",
+          "pinyin": "shùjù",
+          "meaning_en": "data",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "examples": [
+            {
+              "id": "ex-3068-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这些数据准确吗？",
+              "pinyin": "Zhèxiē shùjù zhǔnquè ma?",
+              "english": "Are these data accurate?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3068-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究团队分析了过去十年的统计数据。",
+              "pinyin": "Yánjiū tuánduì fēnxī le guòqù shí nián de tǒngjì shùjù.",
+              "english": "The research team analyzed statistical data from the past decade.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3068
+            }
+          ]
+        },
+        {
+          "id": "w-3178",
+          "hanzi": "网络",
+          "pinyin": "wǎngluò",
+          "meaning_en": "Internet",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "examples": [
+            {
+              "id": "ex-3178-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "网络又断了。",
+              "pinyin": "Wǎngluò yòu duàn le.",
+              "english": "The network disconnected again.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3178-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "网络技术改变了人们交流的方式。",
+              "pinyin": "Wǎngluò jìshù gǎibiàn le rén men jiāoliú de fāngshì.",
+              "english": "Network technology has changed how people communicate.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3178
+            }
+          ]
+        },
+        {
+          "id": "w-3228",
+          "hanzi": "系统",
+          "pinyin": "xìtǒng",
+          "meaning_en": "system",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adjective"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "examples": [
+            {
+              "id": "ex-3228-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "系统今天出了问题。",
+              "pinyin": "Xìtǒng jīntiān chū le wèntí.",
+              "english": "The system has a problem today.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3228-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新的管理系统提高了工作效率。",
+              "pinyin": "Xīn de guǎnlǐ xìtǒng tígāo le gōngzuò xiàolǜ.",
+              "english": "The new management system improved work efficiency.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3228
+            }
+          ]
+        },
+        {
+          "id": "w-3230",
+          "hanzi": "下载",
+          "pinyin": "xiàzài",
+          "meaning_en": "to download",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "examples": [
+            {
+              "id": "ex-3230-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你下载这个软件了吗？",
+              "pinyin": "Nǐ xiàzài zhège ruǎnjiàn le ma?",
+              "english": "Have you downloaded this software?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3230-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "用户可以从官方网站下载资料。",
+              "pinyin": "Yònghù kěyǐ cóng guān fāng wǎngzhàn xiàzài zīliào.",
+              "english": "Users can download materials from the official website.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3230
+            }
+          ]
+        },
+        {
+          "id": "w-3387",
+          "hanzi": "硬件",
+          "pinyin": "yìngjiàn",
+          "meaning_en": "hardware",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "examples": [
+            {
+              "id": "ex-3387-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "电脑硬件需要升级吗？",
+              "pinyin": "Diànnǎo yìngjiàn xūyào shēngjí ma?",
+              "english": "Does the computer hardware need upgrading?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3387-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工程师检查了系统的硬件设备。",
+              "pinyin": "Gōngchéngshī jiǎnchá le xìtǒng de yìngjiàn shèbèi.",
+              "english": "The engineers inspected the system's hardware.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3387
+            }
+          ]
+        },
+        {
+          "id": "w-3445",
+          "hanzi": "在线",
+          "pinyin": "zàixiàn",
+          "meaning_en": "online",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "examples": [
+            {
+              "id": "ex-3445-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你现在在线吗？",
+              "pinyin": "Nǐ xiànzài zàixiàn ma?",
+              "english": "Are you online right now?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3445-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "在线学习平台为学生提供了更多资源。",
+              "pinyin": "Zàixiàn xuéxí píngtái wèi xuéshēng tígōng le gèng duō zīyuán.",
+              "english": "Online learning platforms offer students more resources.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3445
+            }
+          ]
+        },
+        {
+          "id": "w-1162",
+          "hanzi": "掉",
+          "pinyin": "diào",
+          "meaning_en": "fall; drop",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-1162-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "手机掉了！",
+              "pinyin": "Shǒujī diào le!",
+              "english": "My phone fell!",
+              "teaching_note": "Short Anki-focused spoken use of 掉; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1162-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他的钱包掉在地上了。",
+              "pinyin": "Tā de qián bāo diào zài de shàng le.",
+              "english": "His wallet fell on the ground.",
+              "teaching_note": "Plain descriptive or narrative use of 掉; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1162
+            }
+          ]
+        },
+        {
+          "id": "w-1627",
+          "hanzi": "扫码",
+          "pinyin": "sǎomǎ",
+          "meaning_en": "scan a QR code",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1627-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里要扫码吗？",
+              "pinyin": "Zhèlǐ yào sǎomǎ ma?",
+              "english": "Do I need to scan a code here?",
+              "teaching_note": "Short Anki-focused spoken use of 扫码; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1627-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "买票前请先扫码。",
+              "pinyin": "Mǎi piào qián qǐng xiān sǎomǎ.",
+              "english": "Please scan the code before buying a ticket.",
+              "teaching_note": "Plain descriptive or narrative use of 扫码; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1627
+            }
+          ]
+        },
+        {
+          "id": "w-1766",
+          "hanzi": "网页",
+          "pinyin": "wǎngyè",
+          "meaning_en": "webpage",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology",
+            "communication-social"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "examples": [
+            {
+              "id": "ex-1766-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个网页打不开。",
+              "pinyin": "Zhège wǎngyè dǎ bù kāi.",
+              "english": "This page won't open.",
+              "teaching_note": "Short Anki-focused spoken use of 网页; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1766-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "网页上有详细的介绍。",
+              "pinyin": "Wǎngyè shàng yǒu xiángxì de jièshào.",
+              "english": "There is a detailed introduction on the webpage.",
+              "teaching_note": "Plain descriptive or narrative use of 网页; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1766
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 程序 (chéngxù)",
+        "explanation": "程序 (chéngxù) means “procedures” (noun).",
+        "example_id": "ex-2152-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 登录 (dēnglù)",
+        "explanation": "登录 (dēnglù) means “to register” (verb).",
+        "example_id": "ex-2262-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2152-1",
+      "ex-2262-1",
+      "ex-2283-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What two benefits come from scanning a QR code for attendance?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "It saves time and greatly reduces paper waste.",
+          "explanation": "Paragraph 2 ends with 既节省时间，又大大减少了纸张浪费."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 登录, 上传 or 下载, and 数据 or 电子版.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "我登录系统后下载了电子版指南，把整理好的数据重新上传了上去。",
+          "explanation": "Use digital workflow verbs accurately."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which verb means \"to upload\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "下载",
+              "pinyin": "xiàzài",
+              "meaning_en": "download"
+            },
+            {
+              "id": "b",
+              "hanzi": "上传",
+              "pinyin": "shàngchuán",
+              "meaning_en": "upload"
+            },
+            {
+              "id": "c",
+              "hanzi": "登录",
+              "pinyin": "dēnglù",
+              "meaning_en": "log in"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "上传 means to upload."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which noun means \"QR code\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "二维码",
+              "pinyin": "èrwéimǎ",
+              "meaning_en": "QR code"
+            },
+            {
+              "id": "b",
+              "hanzi": "电子版",
+              "pinyin": "diànzǐbǎn",
+              "meaning_en": "digital edition"
+            },
+            {
+              "id": "c",
+              "hanzi": "程序",
+              "pinyin": "chéngxù",
+              "meaning_en": "program"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "二维码 means QR code."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which noun means \"hardware\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "软件",
+              "pinyin": "ruǎnjiàn",
+              "meaning_en": "software"
+            },
+            {
+              "id": "b",
+              "hanzi": "硬件",
+              "pinyin": "yìngjiàn",
+              "meaning_en": "hardware"
+            },
+            {
+              "id": "c",
+              "hanzi": "网络",
+              "pinyin": "wǎngluò",
+              "meaning_en": "network"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "硬件 means hardware."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Setting Up a New Computer and Cloud Files",
+        "context_en": "Two classmates set up a new computer, install software, and download a digital textbook.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "你新买的计算机硬件配置真不错，键盘和无线鼠标手感也很好！",
+            "pinyin": "Nǐ xīn mǎi de jìsuànjī yìngjiàn pèizhì zhēn búcuò, jiànpán hé wúxiàn shǔbiāo shǒugǎn yě hěn hǎo!",
+            "english": "Your newly bought computer’s hardware specs are great, and the keyboard and wireless mouse feel nice too!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是啊，就是系统刚装好，我得先连上网络，再把学习软件和办公程序下载下来。",
+            "pinyin": "Shì a, jiùshì xìtǒng gāng zhuānghǎo, wǒ děi xiān liánshàng wǎngluò, zài bǎ xuéxí ruǎnjiàn hé bàngōng chéngxù xiàzài xiàlái.",
+            "english": "Yes, the system was just installed, so I need to connect to the network first and download my study software and office programs."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "对了，老师刚才把教材的电子版上传到课程平台了，扫这个二维码就能在线登录查看。",
+            "pinyin": "Duìle, lǎoshī gāngcái bǎ jiàocái de diànzǐbǎn shàngchuán dào kèchéng píngtái le, sǎo zhège èrwéimǎ jiù néng zàixiàn dēnglù chákàn.",
+            "english": "By the way, the teacher just uploaded the digital edition of the textbook to the course platform—scan this QR code to log in online and view it."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "太方便了！我还得把以前的实验数据备份一下，免得重装系统时弄丢了。",
+            "pinyin": "Tài fāngbiàn le! Wǒ hái děi bǎ yǐqián de shíyàn shùjù bèifèn yíxià, miǎnde chóngzhuāng xìtǒng shí nòngdiū le.",
+            "english": "So convenient! I should also back up my earlier experiment data so I don’t lose it while reinstalling the system."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Digital file actions: 登录 / 上传 / 下载",
+          "explanation_en": "Use 登录 + 网站/账号 (\"log in to\"), 上传 + 文件 + 到 + 平台 (\"upload to\"), and 从……下载 + 文件 (\"download from\").",
+          "pattern_hanzi": "登录 + <Platform> / 把 + <File> + 上传到 + <Cloud> / 下载 + 电子版",
+          "pattern_pinyin": "dēnglù + <Platform> / bǎ + <File> + shàngchuán dào + <Cloud> / xiàzài + diànzǐbǎn",
+          "pattern_pseudo_translation": "log in + <Platform> / upload + <File> + to + <Cloud> / download + digital edition",
+          "examples": [
+            {
+              "hanzi": "请先登录个人账号，再上传论文的电子版。",
+              "pinyin": "Qǐng xiān dēnglù gèrén zhànghào, zài shàngchuán lùnwén de diànzǐbǎn.",
+              "english": "Please log in to your personal account first, then upload the digital edition of your paper."
+            },
+            {
+              "hanzi": "只要扫一下二维码，就能在线下载会议资料。",
+              "pinyin": "Zhǐyào sǎo yíxià èrwéimǎ, jiù néng zàixiàn xiàzài huìyì zīliào.",
+              "english": "Just scan the QR code to download the meeting materials online."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Talking about computing parts: 硬件 / 软件 / 系统 / 数据",
+          "explanation_en": "Pair 硬件 (\"hardware\") with 设备/配置, 软件 (\"software\") with 程序/安装, and 数据 (\"data\") with 分析/处理.",
+          "pattern_hanzi": "<Computer> + 的 + 硬件 / 软件 / 系统 + 运行 + 很流畅",
+          "pattern_pinyin": "<Computer> + de + yìngjiàn / ruǎnjiàn / xìtǒng + yùnxíng + hěn liúchàng",
+          "pattern_pseudo_translation": "<Computer> + hardware / software / system + runs + smoothly",
+          "examples": [
+            {
+              "hanzi": "这台计算机硬件很强，处理大量数据时系统依然流畅。",
+              "pinyin": "Zhè tái jìsuànjī yìngjiàn hěn qiáng, chǔlǐ dàliàng shùjù shí xìtǒng yīrán liúchàng.",
+              "english": "This computer has strong hardware; the system stays smooth even when processing huge amounts of data."
+            },
+            {
+              "hanzi": "如果鼠标突然没反应，可以先用键盘操作程序。",
+              "pinyin": "Rúguǒ shǔbiāo tūrán méi fǎnyìng, kěyǐ xiān yòng jiànpán cāozuò chéngxù.",
+              "english": "If the mouse suddenly stops responding, you can use the keyboard to operate the program first."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 在线, 网络, 二维码, and 电子版.",
+        "model": {
+          "hanzi": "现在很多博物馆都推出了在线展览。",
+          "pinyin": "Xiànzài hěn duō bówùguǎn dōu tuīchū le zàixiàn zhǎnlǎn.",
+          "english": "Now many museums have launched online exhibitions."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say please check whether the network connection is normal before joining the video call.",
+            "model_answer": {
+              "hanzi": "参加视频会议前，请先检查网络是否正常。",
+              "pinyin": "Cānjiā shìpín huìyì qián, qǐng xiān jiǎnchá wǎngluò shìfǒu zhèngcháng.",
+              "english": "Before joining the video meeting, please check whether the network is normal."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say reading the digital edition on a tablet saves paper.",
+            "model_answer": {
+              "hanzi": "在平板上读电子版书籍既轻便又省纸。",
+              "pinyin": "Zài píngbǎn shàng dú diànzǐbǎn shūjí jì qīngbiàn yòu shěngzhǐ.",
+              "english": "Reading digital-edition books on a tablet is both light and saves paper."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say this small program helps us organize daily data automatically.",
+            "model_answer": {
+              "hanzi": "这个小程序能帮我们自动整理日常数据。",
+              "pinyin": "Zhège xiǎochéngxù néng bāng wǒmen zìdòng zhěnglǐ rìcháng shùjù.",
+              "english": "This mini-program helps us organize daily data automatically."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Paperless Study in the Digital Age",
+        "paragraphs": [
+          {
+            "hanzi": "随着网络和计算机技术的普及，大学生的学习方式也发生了很大变化。以前上课要背着厚厚的课本，现在许多课程都提供教材电子版，学生登录系统就能在线下载。",
+            "pinyin": "Suízhe wǎngluò hé jìsuànjī jìshù de pǔjí, dàxuéshēng de xuéxí fāngshì yě fāshēng le hěn dà biànhuà. Yǐqián shàngkè yào bēizhe hòuhòu de kèběn, xiànzài xǔduō kèchéng dōu tígōng jiàocái diànzǐbǎn, xuéshēng dēnglù xìtǒng jiù néng zàixiàn xiàzài.",
+            "english": "With the spread of networks and computer technology, college students’ study methods have changed greatly. Before, going to class meant carrying thick textbooks; now many courses provide digital editions that students can download online after logging into the system."
+          },
+          {
+            "hanzi": "交作业时也不再需要全部打印出来，只要用键盘写好报告、整理好实验数据，再把文件上传到指定程序即可。甚至连签到都只需扫一下讲台上的二维码，既节省时间，又大大减少了纸张浪费。",
+            "pinyin": "Jiāo zuòyè shí yě bú zài xūyào quánbù dǎyìn chūlái, zhǐyào yòng jiànpán xiěhǎo bàogào, zhěnglǐ hǎo shíyàn shùjù, zài bǎ wénjiàn shàngchuán dào zhǐdìng chéngxù jí kě. Shènzhì lián qiāndào dōu zhǐ xū sǎo yíxià jiǎngtái shàng de èrwéimǎ, jì jiéshěng shíjiān, yòu dàdà jiǎnshǎo le zhǐzhāng làngfèi.",
+            "english": "When submitting homework you no longer need to print everything out—just type the report with a keyboard, organize experiment data, and upload the file to the designated program. Even attendance only needs scanning a QR code on the lectern, saving time and greatly reducing paper waste."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "How do students get course materials now according to paragraph 1?",
+            "answer_en": "They log into the system and download the digital edition online."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "How do students sign in for attendance?",
+            "answer_en": "By scanning a QR code on the lectern (扫一下讲台上的二维码)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe how you use your computer for study or work using 计算机, 软件, 键盘, and 鼠标.",
+          "model_answer": {
+            "hanzi": "我每天都用计算机写作业和查资料，配合好用的键盘鼠标以及翻译软件，效率提高了不少。",
+            "pinyin": "Wǒ měitiān dōu yòng jìsuànjī xiě zuòyè hé cházīliào, pèihé hǎoyòng de jiànpán shǔbiāo yǐjí fānyì ruǎnjiàn, xiàolǜ tígāo le bùshǎo.",
+            "english": "Every day I use a computer to write assignments and look up materials; paired with a comfortable keyboard, mouse, and translation software, my efficiency rose a lot."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Explain how to submit a file online using 登录, 上传, 下载, and 二维码.",
+          "model_answer": {
+            "hanzi": "先用手机扫二维码登录网站，在页面上下载表格模板，填好后再上传电子版就完成了。",
+            "pinyin": "Xiān yòng shǒujī sǎo èrwéimǎ dēnglù wǎngzhàn, zài yèmiàn shàng xiàzài biǎogé múbǎn, tiánhǎo hòu zài shàngchuán diànzǐbǎn jiù wánchéng le.",
+            "english": "First scan the QR code with your phone to log into the site, download the form template, fill it out, and upload the digital copy to finish."
+          }
+        }
+      ],
+      "common_pitfall": "登录 (dēnglù) means \"to log in\" to an account/system, whereas 注册 (zhùcè) means \"to register/create\" a new account.",
+      "pronunciation_focus": "鼠标 (shǔbiāo) moves from 3rd to 1st tone; 二维码 (èrwéimǎ) moves 4th → 2nd → 3rd.",
+      "review": {
+        "can_do": [
+          "Name computer parts and concepts like 硬件, 软件, 键盘, 鼠标, and 系统.",
+          "Talk about digital files with 电子版, 数据, 上传, 下载, and 二维码.",
+          "Use 登录 and 在线 for online workflows."
+        ],
+        "entry_ids": [
+          2152,
+          2262,
+          2283,
+          2315,
+          2540,
+          2579,
+          2939,
+          2963,
+          3064,
+          3068,
+          3178,
+          3228,
+          3230,
+          3387,
+          3445
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-digital-tech-and-networks--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-digital-tech-and-networks--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-digital-tech-and-networks--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-digital-tech-and-networks--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Digital file actions: 登录 / 上传 / 下载",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-digital-tech-and-networks--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Talking about computing parts: 硬件 / 软件 / 系统 / 数据",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-digital-tech-and-networks--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-digital-tech-and-networks--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say please check whether the network connection is normal before joining the video call.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-digital-tech-and-networks--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say reading the digital edition on a tablet saves paper.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-digital-tech-and-networks--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say this small program helps us organize daily data automatically.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-digital-tech-and-networks--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-digital-tech-and-networks--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: How do students get course materials now according to paragraph 1?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-digital-tech-and-networks--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: How do students sign in for attendance?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-digital-tech-and-networks--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-digital-tech-and-networks--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe how you use your computer for study or work using 计算机, 软件, 键盘, and 鼠标.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-digital-tech-and-networks--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Explain how to submit a file online using 登录, 上传, 下载, and 二维码.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-digital-tech-and-networks--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-digital-tech-and-networks--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-digital-tech-and-networks--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-digital-tech-and-networks--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-digital-tech-and-networks--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-digital-tech-and-networks--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to upload\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-digital-tech-and-networks--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"QR code\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-digital-tech-and-networks--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"hardware\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-digital-tech-and-networks--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-digital-tech-and-networks--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

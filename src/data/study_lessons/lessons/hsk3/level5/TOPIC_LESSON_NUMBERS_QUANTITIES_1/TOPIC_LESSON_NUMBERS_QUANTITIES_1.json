@@ -1,0 +1,1907 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-quantities-measures-and-proportions",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Quantities, Proportions & Counting",
+    "subtitle": "Dimensions, proportions, scales, scores, and classifiers",
+    "description": "Describe physical dimensions (length, width, height, thickness), proportions, scores, scales, and common classifiers.",
+    "slug": "hsk5-quantities-measures-and-proportions"
+  },
+  "classification": {
+    "primary_topic_id": "numbers-quantities",
+    "topic_ids": [
+      "numbers-quantities"
+    ],
+    "tags": [
+      "numbers",
+      "measurements",
+      "classifiers"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Measure dimensions and proportions: 比例, 测, 长度, 含量, 厚度, 高度, 角度, 宽度, and 厘米.",
+    "Use specialized classifiers and nouns: 册, 吨, 朵, 副, 伙, 届, 比分, 措施, 度, and 规模."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "且": "Characters:且",
+    "业": "Characters:业",
+    "两": "Characters:两",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "义": "Characters:义",
+    "之": "Characters:之",
+    "九": "Characters:九",
+    "也": "Characters:也",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "二": "Characters:二",
+    "云": "Characters:云",
+    "五": "Characters:五",
+    "些": "Characters:些",
+    "产": "Characters:产",
+    "人": "Characters:人",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "伙": "Characters:伙",
+    "会": "Characters:会",
+    "但": "Characters:但",
+    "位": "Characters:位",
+    "低": "Characters:低",
+    "体": "Characters:体",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "例": "Characters:例",
+    "便": "Characters:便",
+    "保": "Characters:保",
+    "信": "Characters:信",
+    "做": "Characters:做",
+    "偷": "Characters:偷",
+    "先": "Characters:先",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "六": "Characters:六",
+    "具": "Characters:具",
+    "养": "Characters:养",
+    "内": "Characters:内",
+    "册": "Characters:册",
+    "写": "Characters:写",
+    "冬": "Characters:冬",
+    "净": "Characters:净",
+    "减": "Characters:减",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "划": "Characters:划",
+    "刚": "Characters:刚",
+    "到": "Characters:到",
+    "制": "Characters:制",
+    "前": "Characters:前",
+    "副": "Characters:副",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "包": "Characters:包",
+    "化": "Characters:化",
+    "十": "Characters:十",
+    "千": "Characters:千",
+    "半": "Characters:半",
+    "单": "Characters:单",
+    "占": "Characters:占",
+    "印": "Characters:印",
+    "厘": "Characters:厘",
+    "厚": "Characters:厚",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "又": "Characters:又",
+    "双": "Characters:双",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "变": "Characters:变",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "右": "Characters:右",
+    "司": "Characters:司",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "吨": "Characters:吨",
+    "含": "Characters:含",
+    "员": "Characters:员",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "品": "Characters:品",
+    "商": "Characters:商",
+    "回": "Characters:回",
+    "园": "Characters:园",
+    "图": "Characters:图",
+    "在": "Characters:在",
+    "场": "Characters:场",
+    "块": "Characters:块",
+    "墙": "Characters:墙",
+    "增": "Characters:增",
+    "壁": "Characters:壁",
+    "备": "Characters:备",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "套": "Characters:套",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "始": "Characters:始",
+    "子": "Characters:子",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "安": "Characters:安",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "室": "Characters:室",
+    "宽": "Characters:宽",
+    "寄": "Characters:寄",
+    "察": "Characters:察",
+    "寸": "Characters:寸",
+    "对": "Characters:对",
+    "寻": "Characters:寻",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "尺": "Characters:尺",
+    "届": "Characters:届",
+    "工": "Characters:工",
+    "左": "Characters:左",
+    "已": "Characters:已",
+    "市": "Characters:市",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "年": "Characters:年",
+    "度": "Characters:度",
+    "廊": "Characters:廊",
+    "开": "Characters:开",
+    "张": "Characters:张",
+    "录": "Characters:录",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "心": "Characters:心",
+    "志": "Characters:志",
+    "怎": "Characters:怎",
+    "息": "Characters:息",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "愿": "Characters:愿",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "戴": "Characters:戴",
+    "房": "Characters:房",
+    "所": "Characters:所",
+    "手": "Characters:手",
+    "才": "Characters:才",
+    "打": "Characters:打",
+    "扩": "Characters:扩",
+    "找": "Characters:找",
+    "把": "Characters:把",
+    "拆": "Characters:拆",
+    "持": "Characters:持",
+    "按": "Characters:按",
+    "捡": "Characters:捡",
+    "换": "Characters:换",
+    "排": "Characters:排",
+    "控": "Characters:控",
+    "措": "Characters:措",
+    "提": "Characters:提",
+    "插": "Characters:插",
+    "摄": "Characters:摄",
+    "改": "Characters:改",
+    "放": "Characters:放",
+    "故": "Characters:故",
+    "效": "Characters:效",
+    "料": "Characters:料",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "施": "Characters:施",
+    "旁": "Characters:旁",
+    "既": "Characters:既",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "星": "Characters:星",
+    "是": "Characters:是",
+    "显": "Characters:显",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "末": "Characters:末",
+    "本": "Characters:本",
+    "朵": "Characters:朵",
+    "机": "Characters:机",
+    "杆": "Characters:杆",
+    "束": "Characters:束",
+    "来": "Characters:来",
+    "板": "Characters:板",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "标": "Characters:标",
+    "栏": "Characters:栏",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "格": "Characters:格",
+    "桌": "Characters:桌",
+    "桥": "Characters:桥",
+    "梁": "Characters:梁",
+    "模": "Characters:模",
+    "次": "Characters:次",
+    "止": "Characters:止",
+    "正": "Characters:正",
+    "步": "Characters:步",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "氏": "Characters:氏",
+    "气": "Characters:气",
+    "汁": "Characters:汁",
+    "池": "Characters:池",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "测": "Characters:测",
+    "浪": "Characters:浪",
+    "消": "Characters:消",
+    "清": "Characters:清",
+    "渐": "Characters:渐",
+    "温": "Characters:温",
+    "源": "Characters:源",
+    "牌": "Characters:牌",
+    "牙": "Characters:牙",
+    "物": "Characters:物",
+    "环": "Characters:环",
+    "现": "Characters:现",
+    "玻": "Characters:玻",
+    "珠": "Characters:珠",
+    "球": "Characters:球",
+    "璃": "Characters:璃",
+    "瓶": "Characters:瓶",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "百": "Characters:百",
+    "的": "Characters:的",
+    "盒": "Characters:盒",
+    "目": "Characters:目",
+    "省": "Characters:省",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "眼": "Characters:眼",
+    "着": "Characters:着",
+    "石": "Characters:石",
+    "示": "Characters:示",
+    "礼": "Characters:礼",
+    "秒": "Characters:秒",
+    "程": "Characters:程",
+    "空": "Characters:空",
+    "笑": "Characters:笑",
+    "笔": "Characters:笔",
+    "答": "Characters:答",
+    "签": "Characters:签",
+    "简": "Characters:简",
+    "算": "Characters:算",
+    "箱": "Characters:箱",
+    "米": "Characters:米",
+    "粮": "Characters:粮",
+    "糖": "Characters:糖",
+    "约": "Characters:约",
+    "纯": "Characters:纯",
+    "纸": "Characters:纸",
+    "细": "Characters:细",
+    "终": "Characters:终",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "绿": "Characters:绿",
+    "群": "Characters:群",
+    "老": "Characters:老",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "胜": "Characters:胜",
+    "能": "Characters:能",
+    "脸": "Characters:脸",
+    "船": "Characters:船",
+    "艘": "Characters:艘",
+    "色": "Characters:色",
+    "节": "Characters:节",
+    "花": "Characters:花",
+    "营": "Characters:营",
+    "行": "Characters:行",
+    "装": "Characters:装",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "规": "Characters:规",
+    "角": "Characters:角",
+    "警": "Characters:警",
+    "计": "Characters:计",
+    "记": "Characters:记",
+    "许": "Characters:许",
+    "课": "Characters:课",
+    "货": "Characters:货",
+    "费": "Characters:费",
+    "资": "Characters:资",
+    "赛": "Characters:赛",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "超": "Characters:超",
+    "路": "Characters:路",
+    "车": "Characters:车",
+    "轻": "Characters:轻",
+    "辆": "Characters:辆",
+    "输": "Characters:输",
+    "边": "Characters:边",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "送": "Characters:送",
+    "逐": "Characters:逐",
+    "道": "Characters:道",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "采": "Characters:采",
+    "里": "Characters:里",
+    "量": "Characters:量",
+    "钱": "Characters:钱",
+    "镜": "Characters:镜",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "防": "Characters:防",
+    "际": "Characters:际",
+    "降": "Characters:降",
+    "险": "Characters:险",
+    "障": "Characters:障",
+    "零": "Characters:零",
+    "需": "Characters:需",
+    "面": "Characters:面",
+    "鞋": "Characters:鞋",
+    "项": "Characters:项",
+    "顺": "Characters:顺",
+    "颗": "Characters:颗",
+    "题": "Characters:题",
+    "飞": "Characters:飞",
+    "食": "Characters:食",
+    "饮": "Characters:饮",
+    "馆": "Characters:馆",
+    "高": "Characters:高",
+    "鲜": "Characters:鲜",
+    "龄": "Characters:龄"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "First HSK 5 numbers and quantities lesson covering 20 measurement and classifier terms.",
+      "focus": "Note the dimension suffix -度 (长度, 宽度, 高度, 厚度, 角度) and specialized classifiers: 册 (book volumes), 吨 (tons), 朵 (flowers/clouds), 副 (pairs/sets), 颗 (small round objects)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2045",
+          "hanzi": "比分",
+          "pinyin": "bǐfēn",
+          "meaning_en": "score",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2045-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "现在比分是多少？",
+              "pinyin": "Xiànzài bǐfēn shì duōshao?",
+              "english": "What is the score now?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2045-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "上半场结束时比分还是零比零。",
+              "pinyin": "Shàng bàn chǎng jiéshù shí bǐfēn háishi líng bǐ líng.",
+              "english": "The score was still nil–nil at halftime.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2045
+            }
+          ]
+        },
+        {
+          "id": "w-2046",
+          "hanzi": "比例",
+          "pinyin": "bǐlì",
+          "meaning_en": "proportion",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2046-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个比例怎么算？",
+              "pinyin": "Zhège bǐlì zěnme suàn?",
+              "english": "How do you calculate this proportion?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2046-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "图中显示了不同年龄群体所占的比例。",
+              "pinyin": "Tú zhōng xiǎnshì le bù tóng niánlíng qúntǐ suǒ zhàn de bǐlì.",
+              "english": "The chart shows the proportions of different age groups.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2046
+            }
+          ]
+        },
+        {
+          "id": "w-2094",
+          "hanzi": "册",
+          "pinyin": "cè",
+          "meaning_en": "volume; book (classifier)",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2094-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我想买一册书。",
+              "pinyin": "Wǒ xiǎng mǎi yī cè shū.",
+              "english": "I want to buy one volume.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2094-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "图书馆新增加了三册图书。",
+              "pinyin": "Túshūguǎn xīn zēngjiā le sān cè túshū.",
+              "english": "The library added three volumes to its collection.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2094
+            }
+          ]
+        },
+        {
+          "id": "w-2095",
+          "hanzi": "测",
+          "pinyin": "cè",
+          "meaning_en": "to measure; to test",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2095-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "帮我测一下体温。",
+              "pinyin": "Bāng wǒ cè yíxià tǐwēn.",
+              "english": "Please check my temperature.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2095-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员测了房间里的空气温度。",
+              "pinyin": "Gōngzuò rényuán cè le fángjiān lǐ de kōngqì wēndù.",
+              "english": "The staff measured the air temperature in the room.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2095
+            }
+          ]
+        },
+        {
+          "id": "w-2109",
+          "hanzi": "长度",
+          "pinyin": "chángdù",
+          "meaning_en": "length",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2109-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这张桌子的长度是多少？",
+              "pinyin": "Zhè zhāng zhuōzi de chángdù shì duōshao?",
+              "english": "How long is this table?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2109-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工程师记录了桥梁的长度。",
+              "pinyin": "Gōngchéngshī jìlù le qiáo liáng de chángdù.",
+              "english": "The engineer recorded the length of the bridge.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2109
+            }
+          ]
+        },
+        {
+          "id": "w-2211",
+          "hanzi": "措施",
+          "pinyin": "cuòshī",
+          "meaning_en": "measure",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2211-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们需要采取措施。",
+              "pinyin": "Wǒmen xūyào cǎiqǔ cuòshī.",
+              "english": "We need to take action.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2211-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校制定了防止事故的具体措施。",
+              "pinyin": "Xuéxiào zhìdìng le fángzhǐ shìgù de jùtǐ cuòshī.",
+              "english": "The school established specific measures to prevent accidents.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2211
+            }
+          ]
+        },
+        {
+          "id": "w-2300",
+          "hanzi": "度",
+          "pinyin": "dù",
+          "meaning_en": "to pass",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier",
+            "noun",
+            "verb",
+            "suffix"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2300-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今天有三十度。",
+              "pinyin": "Jīntiān yǒu sān shí dù.",
+              "english": "It is thirty degrees today.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2300-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "室内温度保持在二十度左右。",
+              "pinyin": "Shì nèi wēn dù bǎochí zài èr shí dù zuǒyòu.",
+              "english": "The indoor temperature remains around twenty degrees.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2300
+            }
+          ]
+        },
+        {
+          "id": "w-2310",
+          "hanzi": "吨",
+          "pinyin": "dūn",
+          "meaning_en": "ton (loanword)",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2310-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这辆车能装五吨货物。",
+              "pinyin": "Zhè liàng chē néng zhuāng wǔ dūn huòwù.",
+              "english": "This vehicle can carry five tons of goods.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2310-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们运来了十吨大米。",
+              "pinyin": "Tāmen yùn lái le shí dūn dàmǐ.",
+              "english": "They transported ten tons of rice.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2310
+            }
+          ]
+        },
+        {
+          "id": "w-2311",
+          "hanzi": "朵",
+          "pinyin": "duǒ",
+          "meaning_en": "flower",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2311-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "送你一朵花。",
+              "pinyin": "Sòng nǐ yī duǒ huā.",
+              "english": "Here is a flower for you.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2311-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "花园里开了许多朵花。",
+              "pinyin": "Huāyuán lǐ kāi le xǔduō duǒ huā.",
+              "english": "Many flowers are blooming in the garden.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2311
+            }
+          ]
+        },
+        {
+          "id": "w-2373",
+          "hanzi": "副",
+          "pinyin": "fù",
+          "meaning_en": "classifier for pairs or sets, such as glasses and gloves",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2373-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我买了一副眼镜。",
+              "pinyin": "Wǒ mǎi le yī fù yǎnjìng.",
+              "english": "I bought a pair of glasses.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2373-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "冬天出门前，她戴上了一副手套。",
+              "pinyin": "Dōngtiān chūmén qián, tā dàishàng le yī fù shǒutào.",
+              "english": "Before going out in winter, she put on a pair of gloves.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2373
+            }
+          ]
+        },
+        {
+          "id": "w-2388",
+          "hanzi": "高度",
+          "pinyin": "gāodù",
+          "meaning_en": "height",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adjective"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2388-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里的高度是多少？",
+              "pinyin": "Zhèlǐ de gāodù shì duōshao?",
+              "english": "What is the height here?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2388-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "飞机正在逐渐降低飞行高度。",
+              "pinyin": "Fēijī zhèngzài zhújiàn jiàngdī fēixíng gāodù.",
+              "english": "The aircraft is gradually reducing its flight altitude.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2388
+            }
+          ]
+        },
+        {
+          "id": "w-2444",
+          "hanzi": "规模",
+          "pinyin": "guīmó",
+          "meaning_en": "scale",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2444-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个项目规模很大。",
+              "pinyin": "Zhège xiàngmù guīmó hěn dà.",
+              "english": "This project is large in scale.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2444-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公司计划逐步扩大生产规模。",
+              "pinyin": "Gōngsī jìhuà zhúbù kuòdà shēngchǎn guīmó.",
+              "english": "The company plans to gradually expand production capacity.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2444
+            }
+          ]
+        },
+        {
+          "id": "w-2464",
+          "hanzi": "含量",
+          "pinyin": "hánliàng",
+          "meaning_en": "content",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2464-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这瓶饮料的糖含量高吗？",
+              "pinyin": "Zhè píng yǐnliào de táng hánliàng gāo ma?",
+              "english": "Is this drink high in sugar?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2464-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "产品标签写明了主要成分的含量。",
+              "pinyin": "Chǎnpǐn biāo qiān xiě míng le zhǔyào chéngfèn de hánliàng.",
+              "english": "The product label specifies the amounts of its main ingredients.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2464
+            }
+          ]
+        },
+        {
+          "id": "w-2486",
+          "hanzi": "厚度",
+          "pinyin": "hòudù",
+          "meaning_en": "thickness",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2486-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这块玻璃厚度够吗？",
+              "pinyin": "Zhè kuài bōli hòudù gòu ma?",
+              "english": "Is this glass thick enough?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2486-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工程师测量了墙壁的厚度。",
+              "pinyin": "Gōngchéngshī cè liáng le qiáng bì de hòudù.",
+              "english": "The engineer measured the thickness of the wall.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2486
+            }
+          ]
+        },
+        {
+          "id": "w-2515",
+          "hanzi": "伙",
+          "pinyin": "huǒ",
+          "meaning_en": "a meal; group of people",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2515-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那伙人已经走了。",
+              "pinyin": "Nà huǒ rén yǐjīng zǒu le.",
+              "english": "That group of people has left.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2515-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "警察正在寻找一伙小偷。",
+              "pinyin": "Jǐngchá zhèngzài xúnzhǎo yī huǒ xiǎo tōu.",
+              "english": "The police are looking for a group of thieves.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2515
+            }
+          ]
+        },
+        {
+          "id": "w-2591",
+          "hanzi": "角度",
+          "pinyin": "jiǎodù",
+          "meaning_en": "angle",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2591-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "从这个角度看不清。",
+              "pinyin": "Cóng zhège jiǎodù kàn bù qīng.",
+              "english": "I can't see clearly from this angle.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2591-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我们需要从不同角度分析这个问题。",
+              "pinyin": "Wǒmen xūyào cóng bù tóng jiǎodù fēnxī zhège wèntí.",
+              "english": "We need to analyze this issue from different perspectives.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2591
+            }
+          ]
+        },
+        {
+          "id": "w-2605",
+          "hanzi": "届",
+          "pinyin": "jiè",
+          "meaning_en": "to arrive at (place or time)",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2605-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你参加过上一届比赛吗？",
+              "pinyin": "Nǐ cānjiā guo shàng yī jiè bǐsài ma?",
+              "english": "Did you participate in the previous competition?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2605-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "本届运动会有很多新项目。",
+              "pinyin": "Běn jiè yùndònghuì yǒu hěn duō xīn xiàngmù.",
+              "english": "This year’s sports meeting includes many new events.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2605
+            }
+          ]
+        },
+        {
+          "id": "w-2663",
+          "hanzi": "颗",
+          "pinyin": "kē",
+          "meaning_en": "classifier for small spheres, pearls, corn grains, teeth, hearts,",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2663-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "给我一颗糖吧。",
+              "pinyin": "Gěi wǒ yī kē táng ba.",
+              "english": "Give me a piece of candy.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2663-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "孩子捡起了一颗小石子。",
+              "pinyin": "Háizi jiǎn qǐ le yī kē xiǎo shí zi.",
+              "english": "The child picked up a small pebble.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2663
+            }
+          ]
+        },
+        {
+          "id": "w-2678",
+          "hanzi": "宽度",
+          "pinyin": "kuāndù",
+          "meaning_en": "width",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2678-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这张桌子的宽度是多少？",
+              "pinyin": "Zhè zhāng zhuōzi de kuāndù shì duōshao?",
+              "english": "How wide is this table?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2678-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员测量了道路的宽度。",
+              "pinyin": "Gōngzuò rényuán cè liáng le dàolù de kuāndù.",
+              "english": "The staff measured the road's width.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2678
+            }
+          ]
+        },
+        {
+          "id": "w-2697",
+          "hanzi": "厘米",
+          "pinyin": "límǐ",
+          "meaning_en": "centimeter",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2697-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个有十厘米长吗？",
+              "pinyin": "Zhège yǒu shí límǐ cháng ma?",
+              "english": "Is this ten centimeters long?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2697-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这张纸的宽度是二十厘米。",
+              "pinyin": "Zhè zhāng zhǐ de kuāndù shì èr shí límǐ.",
+              "english": "This sheet of paper is twenty centimeters wide.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2697
+            }
+          ]
+        },
+        {
+          "id": "w-1074",
+          "hanzi": "超过",
+          "pinyin": "chāoguò",
+          "meaning_en": "exceed; surpass",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1074-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "超过十个人了！",
+              "pinyin": "Chāoguò shí ge rén le!",
+              "english": "There are more than ten people!",
+              "teaching_note": "Short Anki-focused spoken use of 超过; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1074-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "今天的气温超过三十摄氏度。",
+              "pinyin": "Jīntiān de qìwēn chāoguò sān shí shèshìdù.",
+              "english": "Today's temperature exceeds thirty degrees.",
+              "teaching_note": "Plain descriptive or narrative use of 超过; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1074
+            }
+          ]
+        },
+        {
+          "id": "w-1511",
+          "hanzi": "秒",
+          "pinyin": "miǎo",
+          "meaning_en": "second (time unit)",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1511-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "只要三秒！",
+              "pinyin": "Zhǐyào sān miǎo!",
+              "english": "Just three seconds!",
+              "teaching_note": "Short Anki-focused spoken use of 秒; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1511-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他十秒内回答了问题。",
+              "pinyin": "Tā shí miǎo nèi huídá le wèntí.",
+              "english": "He answered the question within ten seconds.",
+              "teaching_note": "Plain descriptive or narrative use of 秒; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1511
+            }
+          ]
+        },
+        {
+          "id": "w-1564",
+          "hanzi": "期",
+          "pinyin": "qī",
+          "meaning_en": "period; term (classifier)",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1564-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "下期见！",
+              "pinyin": "Xià qī jiàn!",
+              "english": "See you next issue!",
+              "teaching_note": "Short Anki-focused spoken use of 期; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1564-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这门课分为三期。",
+              "pinyin": "Zhè mén kè fēnwéi sān qī.",
+              "english": "This course has three sessions.",
+              "teaching_note": "Plain descriptive or narrative use of 期; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1564
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 比分 (bǐfēn)",
+        "explanation": "比分 (bǐfēn) means “score” (noun).",
+        "example_id": "ex-2045-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 比例 (bǐlì)",
+        "explanation": "比例 (bǐlì) means “proportion” (noun).",
+        "example_id": "ex-2046-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2045-1",
+      "ex-2046-1",
+      "ex-2094-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "Why do many industries simplify packaging according to paragraph 2?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "To reduce waste (为了减少浪费).",
+          "explanation": "Paragraph 2 begins with 为了减少浪费."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 比例, 角度, and 厘米 or 措施.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "从安全角度出发，学校采取了新措施，把走廊栏杆的高度提高到了九十厘米。",
+          "explanation": "Use dimension and angle vocabulary accurately."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which classifier is used for flowers or clouds?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "册",
+              "pinyin": "cè",
+              "meaning_en": "volume"
+            },
+            {
+              "id": "b",
+              "hanzi": "朵",
+              "pinyin": "duǒ",
+              "meaning_en": "blossom/cloud"
+            },
+            {
+              "id": "c",
+              "hanzi": "副",
+              "pinyin": "fù",
+              "meaning_en": "pair/set"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "朵 is used for flowers and clouds."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which noun means \"proportion / ratio\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "比例",
+              "pinyin": "bǐlì",
+              "meaning_en": "proportion"
+            },
+            {
+              "id": "b",
+              "hanzi": "比分",
+              "pinyin": "bǐfēn",
+              "meaning_en": "score"
+            },
+            {
+              "id": "c",
+              "hanzi": "含量",
+              "pinyin": "hánliàng",
+              "meaning_en": "content"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "比例 means proportion or ratio."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which noun means \"centimeter\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "吨",
+              "pinyin": "dūn",
+              "meaning_en": "ton"
+            },
+            {
+              "id": "b",
+              "hanzi": "厘米",
+              "pinyin": "límǐ",
+              "meaning_en": "centimeter"
+            },
+            {
+              "id": "c",
+              "hanzi": "厚度",
+              "pinyin": "hòudù",
+              "meaning_en": "thickness"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "厘米 means centimeter."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Measuring a Package and Checking Match Scores",
+        "context_en": "Two friends measure a box’s length, width, and thickness, and check a sports match score.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "寄这十册厚书之前，咱们先测一下箱子的长度、宽度和高度是多少厘米。",
+            "pinyin": "Jì zhè shí cè hòu shū zhīqián, zánmen xiān cè yíxià xiāngzi de chángdù, kuāndù hé gāodù shì duōshao límǐ.",
+            "english": "Before mailing these ten volumes of thick books, let’s measure the box’s length, width, and height in centimeters."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "我量好了，每面纸板的厚度都很结实！对了，你顺便帮我把这副手套和两颗备用电池也装进去吧。",
+            "pinyin": "Wǒ liánghǎo le, měi miàn zhǐbǎn de hòudù dōu hěn jiēshi! Duìle, nǐ shùnbiàn bāng wǒ bǎ zhè fù shǒutào hé liǎng kē bèiyòng diànchí yě zhuāng jìnqù ba.",
+            "english": "I measured it—the cardboard thickness on every side is sturdy! By the way, please pack this pair of gloves and two spare batteries in too."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "没问题！顺便问一句，刚才这届排球赛的最终比分是多少？",
+            "pinyin": "Méiwèntí! Shùnbiàn wèn yí jù, gāngcái zhè jiè páiqiúsài de zuìzhōng bǐfēn shì duōshao?",
+            "english": "No problem! By the way, what was the final score of this edition of the volleyball tournament?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "三比二险胜！而且今年比赛规模比去年大，主办方也采取了很到位的安全措施。",
+            "pinyin": "Sān bǐ èr xiǎnshèng! Érqiě jīnnián bǐsài guīmó bǐ qùnián dà, zhǔbànfāng yě cǎiqǔ le hěn dàowèi de ānquán cuòshī.",
+            "english": "A narrow 3–2 win! Plus this year’s tournament scale is bigger than last year’s, and the organizers adopted thorough safety measures."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Stating dimensions and ratios with 长度 / 宽度 / 高度 / 厚度 / 比例",
+          "explanation_en": "Pair dimension nouns with 达到 / 约为 / 超过 + number + 厘米 (or 米), and use 按比例 (\"in proportion\").",
+          "pattern_hanzi": "<Object> + 的 + 长度 / 宽度 / 厚度 + 为 + <Number> + 厘米",
+          "pattern_pinyin": "<Object> + de + chángdù / kuāndù / hòudù + wéi + <Number> + límǐ",
+          "pattern_pseudo_translation": "<Object> + length / width / thickness + is + <Number> + cm",
+          "examples": [
+            {
+              "hanzi": "这张书桌的长度是一百二十厘米，宽度为六十厘米。",
+              "pinyin": "Zhè zhāng shūzhuō de chángdù shì yìbǎi èrshí límǐ, kuāndù wéi liùshí límǐ.",
+              "english": "This desk has a length of 120 centimeters and a width of 60 centimeters."
+            },
+            {
+              "hanzi": "果汁饮料包装上写着纯果汁的含量比例。",
+              "pinyin": "Guǒzhī yǐnliào bāozhuāng shàng xiězhe chún guǒzhī de hánliàng bǐlì.",
+              "english": "The fruit juice packaging lists the proportion of pure juice content."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Using precision classifiers: 册 / 朵 / 副 / 颗 / 届 / 吨",
+          "explanation_en": "一册书 (a volume), 一朵花/云 (a flower/cloud), 一副眼镜/手套 (a pair/set), 一颗星/珠/牙/心 (a small sphere/star/heart), 一届比赛 (an edition/graduating class), 一吨货 (a ton).",
+          "pattern_hanzi": "一 + 册 + 书 / 朵 + 花 / 副 + 手套 / 颗 + 星星",
+          "pattern_pinyin": "yí + cè + shū / duǒ + huā / fù + shǒutào / kē + xīngxing",
+          "pattern_pseudo_translation": "a + volume + book / blossom + flower / pair + gloves / grain + star",
+          "examples": [
+            {
+              "hanzi": "桌上的花瓶里插着几朵鲜花，旁边放着一副老花镜。",
+              "pinyin": "Zhuōshang de huāpíng lǐ chāzhe jǐ duǒ xiānhuā, pángbiān fàngzhe yí fù lǎohuājìng.",
+              "english": "A few fresh flowers sit in the vase on the table, with a pair of reading glasses beside it."
+            },
+            {
+              "hanzi": "这艘货船一次可以运输上千吨粮食。",
+              "pinyin": "Zhè sōu huòchuán yí cì kěyǐ yùnshū shàngqiān dūn liángshi.",
+              "english": "This cargo ship can transport over a thousand tons of grain at once."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 角度, 规模, 措施, 伙, and 度.",
+        "model": {
+          "hanzi": "换个角度看问题，往往能找到新办法。",
+          "pinyin": "Huàn ge jiǎodù kàn wèntí, wǎngwǎng néng zhǎodào xīn bànfǎ.",
+          "english": "Looking at a problem from another angle often helps you find new solutions."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say a group of young people spent a meaningful weekend volunteering.",
+            "model_answer": {
+              "hanzi": "一伙年轻人一起度过了一个有意义的志愿周末。",
+              "pinyin": "Yì huǒ niánqīngrén yìqǐ dùguò le yí ge yǒu yìyì de zhìyuàn zhōumò.",
+              "english": "A group of young people spent a meaningful volunteer weekend together."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say the company expanded its production scale and lowered costs.",
+            "model_answer": {
+              "hanzi": "公司扩大了生产规模，同时降低了单位成本。",
+              "pinyin": "Gōngsī kuòdà le shēngchǎn guīmó, tóngshí jiàngdī le dānwèi chéngběn.",
+              "english": "The company expanded its production scale while lowering unit costs."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say the school took effective measures to ensure campus safety.",
+            "model_answer": {
+              "hanzi": "学校采取了多项有效措施来保障校园安全。",
+              "pinyin": "Xuéxiào cǎiqǔ le duō xiàng yǒuxiào cuòshī lái bǎozhàng xiàoyuán ānquán.",
+              "english": "The school took multiple effective measures to ensure campus safety."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Why Packaging Size and Content Matter",
+        "paragraphs": [
+          {
+            "hanzi": "去超市买食品时，细心的消费者常常会看包装上的两项信息：一是净含量与营养成分比例，二是盒子的实际尺寸。有些礼盒从外面看规模很大，但真正拆开后，里面的商品只占很小一部分空间。",
+            "pinyin": "Qù chāoshì mǎi shípǐn shí, xìxīn de xiāofèizhě chángcháng huì kàn bāozhuāng shàng de liǎng xiàng xìnxī: yī shì jìng hánliàng yǔ yíngyǎng chéngfèn bǐlì, èr shì hézi de shíjì chǐcùn. Yǒuxiē lǐhé cóng wàimiàn kàn guīmó hěn dà, dàn zhēnzhèng chāikāi hòu, lǐmiàn de shāngpǐn zhǐ zhàn hěn xiǎo yí bùfen kōngjiān.",
+            "english": "When buying food at a supermarket, attentive consumers often check two items on packaging: first, net content and nutrient ratio; second, the box’s actual dimensions. Some gift boxes look huge from the outside, yet once opened, the goods inside occupy only a tiny space."
+          },
+          {
+            "hanzi": "为了减少浪费，近年来许多行业开始采取简化包装的措施，严格控制盒子的长度、宽度和厚度，每吨纸张能多做上千个实用小盒。从环保角度来看，这样的改变既省钱又绿色。",
+            "pinyin": "Wèile jiǎnshǎo làngfèi, jìnnián lái xǔduō hángyè kāishǐ cǎiqǔ jiǎnhuà bāozhuāng de cuòshī, yángé kòngzhì hézi de chángdù, kuāndù hé hòudù, měi dūn zhǐzhāng néng duō zuò shàngqiān ge shíyòng xiǎohé. Cóng huánbǎo jiǎodù lái kàn, zhèyàng de gǎibiàn jì shěngqián yòu lǜsè.",
+            "english": "To reduce waste, in recent years many industries have adopted measures to simplify packaging, strictly controlling box length, width, and thickness so each ton of paper makes over a thousand more practical boxes. From an environmental angle, this change saves money and is green."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What two pieces of information do attentive consumers often check on food packaging?",
+            "answer_en": "Net content & nutrient ratio, and the actual dimensions of the box."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What happens when industries strictly control box length, width, and thickness?",
+            "answer_en": "Each ton of paper can make over a thousand more practical small boxes."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe the size and contents of a bag, book, or room using 长度, 宽度, 厘米, or 副 / 颗.",
+          "model_answer": {
+            "hanzi": "我桌上的笔记本长度大约二十厘米，宽度十五厘米，旁边还放着一副眼镜和两颗糖果。",
+            "pinyin": "Wǒ zhuōshang de bǐjìběn chángdù dàyuē èrshí límǐ, kuāndù shíwǔ límǐ, pángbiān hái fàngzhe yí fù yǎnjìng hé liǎng kē tángguǒ.",
+            "english": "The notebook on my desk is about 20 cm long and 15 cm wide; beside it are a pair of glasses and two pieces of candy."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Talk about an environmental or school measure using 措施, 比例, and 角度.",
+          "model_answer": {
+            "hanzi": "从节约资源的角度看，学校采取双面打印措施后，纸张浪费的比例明显下降了。",
+            "pinyin": "Cóng jiéyuē zīyuán de jiǎodù kàn, xuéxiào cǎiqǔ shuāngmiàn dǎyìn cuòshī hòu, zhǐzhāng làngfèi de bǐlì míngxiǎn xiàjiàng le.",
+            "english": "From a resource-saving angle, after the school adopted double-sided printing measures, the ratio of paper waste dropped noticeably."
+          }
+        }
+      ],
+      "common_pitfall": "副 is used for pairs/sets (一副眼镜, 一副手套, 一副牌) as well as facial expressions (一副笑脸), while 双 is used for pairs of shoes/chopsticks/socks (一双鞋).",
+      "pronunciation_focus": "厘米 (límǐ) moves from 2nd to 3rd tone; 措施 (cuòshī) moves from 4th to 1st tone.",
+      "review": {
+        "can_do": [
+          "Measure objects with 长度, 宽度, 高度, 厚度, and 厘米.",
+          "Use classifiers 册, 吨, 朵, 副, 颗, and 届.",
+          "Discuss ratios, scales, and angles with 比例, 规模, 含量, and 角度."
+        ],
+        "entry_ids": [
+          2045,
+          2046,
+          2094,
+          2095,
+          2109,
+          2211,
+          2300,
+          2310,
+          2311,
+          2373,
+          2388,
+          2444,
+          2464,
+          2486,
+          2515,
+          2591,
+          2605,
+          2663,
+          2678,
+          2697
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-quantities-measures-and-proportions--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-quantities-measures-and-proportions--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-quantities-measures-and-proportions--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-quantities-measures-and-proportions--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Stating dimensions and ratios with 长度 / 宽度 / 高度 / 厚度 / 比例",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-quantities-measures-and-proportions--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Using precision classifiers: 册 / 朵 / 副 / 颗 / 届 / 吨",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-quantities-measures-and-proportions--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-quantities-measures-and-proportions--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say a group of young people spent a meaningful weekend volunteering.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-quantities-measures-and-proportions--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say the company expanded its production scale and lowered costs.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-quantities-measures-and-proportions--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say the school took effective measures to ensure campus safety.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-quantities-measures-and-proportions--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-quantities-measures-and-proportions--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What two pieces of information do attentive consumers often check on food packaging?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-quantities-measures-and-proportions--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What happens when industries strictly control box length, width, and thickness?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-quantities-measures-and-proportions--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-quantities-measures-and-proportions--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe the size and contents of a bag, book, or room using 长度, 宽度, 厘米, or 副 / 颗.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-quantities-measures-and-proportions--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Talk about an environmental or school measure using 措施, 比例, and 角度.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-quantities-measures-and-proportions--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-quantities-measures-and-proportions--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-quantities-measures-and-proportions--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-quantities-measures-and-proportions--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-quantities-measures-and-proportions--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-quantities-measures-and-proportions--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which classifier is used for flowers or clouds?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-quantities-measures-and-proportions--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"proportion / ratio\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-quantities-measures-and-proportions--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"centimeter\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-quantities-measures-and-proportions--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-quantities-measures-and-proportions--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 24
+}

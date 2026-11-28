@@ -1,0 +1,1611 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-people-roles-and-status",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Roles, Identities & Public Figures",
+    "subtitle": "Roles, community members, guests, and everyday people",
+    "description": "Refer to oneself formally, address neighbors, and name roles like members, attendants, partners, guests, celebrities, and ordinary citizens.",
+    "slug": "hsk5-people-roles-and-status"
+  },
+  "classification": {
+    "primary_topic_id": "people-identity",
+    "topic_ids": [
+      "people-identity"
+    ],
+    "tags": [
+      "people",
+      "roles",
+      "society"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Use formal and community terms for people: 本人, 个人, 妇女, 老百姓, 路人, 男子, and 大妈 / 大爷.",
+    "Name social and service roles: 成员, 乘务员, 伙伴, 嘉宾, and 明星.",
+    "Express strong support or effort with 大力."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "业": "Characters:业",
+    "个": "Characters:个",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "之": "Characters:之",
+    "乐": "Characters:乐",
+    "乘": "Characters:乘",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "互": "Characters:互",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "享": "Characters:享",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "介": "Characters:介",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "付": "Characters:付",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "任": "Characters:任",
+    "伙": "Characters:伙",
+    "会": "Characters:会",
+    "伤": "Characters:伤",
+    "伴": "Characters:伴",
+    "但": "Characters:但",
+    "位": "Characters:位",
+    "体": "Characters:体",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "便": "Characters:便",
+    "保": "Characters:保",
+    "信": "Characters:信",
+    "倒": "Characters:倒",
+    "停": "Characters:停",
+    "像": "Characters:像",
+    "儿": "Characters:儿",
+    "充": "Characters:充",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "共": "Characters:共",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "再": "Characters:再",
+    "写": "Characters:写",
+    "况": "Characters:况",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "划": "Characters:划",
+    "列": "Characters:列",
+    "刘": "Characters:刘",
+    "刚": "Characters:刚",
+    "创": "Characters:创",
+    "到": "Characters:到",
+    "刻": "Characters:刻",
+    "力": "Characters:力",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "劳": "Characters:劳",
+    "区": "Characters:区",
+    "十": "Characters:十",
+    "千": "Characters:千",
+    "午": "Characters:午",
+    "厢": "Characters:厢",
+    "参": "Characters:参",
+    "友": "Characters:友",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "受": "Characters:受",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "台": "Characters:台",
+    "合": "Characters:合",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "否": "Characters:否",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "吸": "Characters:吸",
+    "员": "Characters:员",
+    "呢": "Characters:呢",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "哪": "Characters:哪",
+    "啊": "Characters:啊",
+    "善": "Characters:善",
+    "喜": "Characters:喜",
+    "嘉": "Characters:嘉",
+    "团": "Characters:团",
+    "园": "Characters:园",
+    "围": "Characters:围",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "增": "Characters:增",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "夸": "Characters:夸",
+    "女": "Characters:女",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "妇": "Characters:妇",
+    "妈": "Characters:妈",
+    "妥": "Characters:妥",
+    "姓": "Characters:姓",
+    "娱": "Characters:娱",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "安": "Characters:安",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "宾": "Characters:宾",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "居": "Characters:居",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "己": "Characters:己",
+    "市": "Characters:市",
+    "带": "Characters:带",
+    "帮": "Characters:帮",
+    "年": "Characters:年",
+    "并": "Characters:并",
+    "幸": "Characters:幸",
+    "广": "Characters:广",
+    "应": "Characters:应",
+    "府": "Characters:府",
+    "度": "Characters:度",
+    "座": "Characters:座",
+    "建": "Characters:建",
+    "引": "Characters:引",
+    "当": "Characters:当",
+    "影": "Characters:影",
+    "待": "Characters:待",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忙": "Characters:忙",
+    "息": "Characters:息",
+    "您": "Characters:您",
+    "情": "Characters:情",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "慢": "Characters:慢",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "手": "Characters:手",
+    "才": "Characters:才",
+    "打": "Characters:打",
+    "扶": "Characters:扶",
+    "找": "Characters:找",
+    "护": "Characters:护",
+    "持": "Characters:持",
+    "接": "Characters:接",
+    "推": "Characters:推",
+    "措": "Characters:措",
+    "提": "Characters:提",
+    "摔": "Characters:摔",
+    "支": "Characters:支",
+    "收": "Characters:收",
+    "放": "Characters:放",
+    "政": "Characters:政",
+    "故": "Characters:故",
+    "教": "Characters:教",
+    "散": "Characters:散",
+    "数": "Characters:数",
+    "整": "Characters:整",
+    "方": "Characters:方",
+    "施": "Characters:施",
+    "旅": "Characters:旅",
+    "无": "Characters:无",
+    "旨": "Characters:旨",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "星": "Characters:星",
+    "映": "Characters:映",
+    "春": "Characters:春",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "晨": "Characters:晨",
+    "普": "Characters:普",
+    "暖": "Characters:暖",
+    "曾": "Characters:曾",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "末": "Characters:末",
+    "本": "Characters:本",
+    "机": "Characters:机",
+    "李": "Characters:李",
+    "来": "Characters:来",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "棒": "Characters:棒",
+    "楚": "Characters:楚",
+    "楼": "Characters:楼",
+    "模": "Characters:模",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "正": "Characters:正",
+    "步": "Characters:步",
+    "每": "Characters:每",
+    "毕": "Characters:毕",
+    "民": "Characters:民",
+    "水": "Characters:水",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "清": "Characters:清",
+    "温": "Characters:温",
+    "满": "Characters:满",
+    "点": "Characters:点",
+    "热": "Characters:热",
+    "然": "Characters:然",
+    "爷": "Characters:爷",
+    "牌": "Characters:牌",
+    "特": "Characters:特",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "由": "Characters:由",
+    "申": "Characters:申",
+    "电": "Characters:电",
+    "男": "Characters:男",
+    "病": "Characters:病",
+    "百": "Characters:百",
+    "的": "Characters:的",
+    "益": "Characters:益",
+    "目": "Characters:目",
+    "直": "Characters:直",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "眼": "Characters:眼",
+    "着": "Characters:着",
+    "社": "Characters:社",
+    "突": "Characters:突",
+    "立": "Characters:立",
+    "签": "Characters:签",
+    "箱": "Characters:箱",
+    "类": "Characters:类",
+    "系": "Characters:系",
+    "繁": "Characters:繁",
+    "练": "Characters:练",
+    "绍": "Characters:绍",
+    "经": "Characters:经",
+    "耀": "Characters:耀",
+    "老": "Characters:老",
+    "而": "Characters:而",
+    "耐": "Characters:耐",
+    "职": "Characters:职",
+    "育": "Characters:育",
+    "能": "Characters:能",
+    "腾": "Characters:腾",
+    "自": "Characters:自",
+    "舒": "Characters:舒",
+    "舞": "Characters:舞",
+    "获": "Characters:获",
+    "虽": "Characters:虽",
+    "行": "Characters:行",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "觉": "Characters:觉",
+    "角": "Characters:角",
+    "计": "Characters:计",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "让": "Characters:让",
+    "讲": "Characters:讲",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "证": "Characters:证",
+    "话": "Characters:话",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "谁": "Characters:谁",
+    "谢": "Characters:谢",
+    "负": "Characters:负",
+    "责": "Characters:责",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "路": "Characters:路",
+    "跳": "Characters:跳",
+    "身": "Characters:身",
+    "车": "Characters:车",
+    "轻": "Characters:轻",
+    "边": "Characters:边",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "连": "Characters:连",
+    "递": "Characters:递",
+    "途": "Characters:途",
+    "通": "Characters:通",
+    "邀": "Characters:邀",
+    "那": "Characters:那",
+    "邻": "Characters:邻",
+    "都": "Characters:都",
+    "醒": "Characters:醒",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "队": "Characters:队",
+    "难": "Characters:难",
+    "需": "Characters:需",
+    "项": "Characters:项",
+    "须": "Characters:须",
+    "领": "Characters:领",
+    "飞": "Characters:飞",
+    "首": "Characters:首",
+    "默": "Characters:默"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "HSK 5 vocabulary for everyday social roles, public figures, and community members.",
+      "focus": "Note 本人 (\"I myself / in person\", formal) vs. 个人 (\"individual/personal\"), and 大妈 / 大爷 as polite neighborhood forms of address."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2043",
+          "hanzi": "本人",
+          "pinyin": "běnrén",
+          "meaning_en": "I; me; myself",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2043-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是本人签的字。",
+              "pinyin": "Zhè shì běnrén qiān de zì.",
+              "english": "I signed this myself.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2043-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "申请必须由本人提交。",
+              "pinyin": "Shēnqǐng bìxū yóu běnrén tíjiāo.",
+              "english": "The application must be submitted by the applicant personally.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2043
+            }
+          ]
+        },
+        {
+          "id": "w-2144",
+          "hanzi": "成员",
+          "pinyin": "chéngyuán",
+          "meaning_en": "member",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2144-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你是这个团队的成员吗？",
+              "pinyin": "Nǐ shì zhège tuánduì de chéngyuán ma?",
+              "english": "Are you a member of this team?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2144-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "每位成员都应清楚自己的职责。",
+              "pinyin": "Měi wèi chéngyuán dōu yīng qīngchu zìjǐ de zhí zé.",
+              "english": "Every member should understand their responsibilities.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2144
+            }
+          ]
+        },
+        {
+          "id": "w-2150",
+          "hanzi": "乘务员",
+          "pinyin": "chéngwùyuán",
+          "meaning_en": "attendant on an airplane, train, boat etc.",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2150-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "找乘务员问一下吧。",
+              "pinyin": "Zhǎo chéngwùyuán wèn yíxià ba.",
+              "english": "Let's ask a train attendant.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2150-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "乘务员提醒旅客系好安全带。",
+              "pinyin": "Chéngwùyuán tíxǐng lǚkè jì hǎo ānquándài.",
+              "english": "The crew member reminded passengers to fasten their seat belts.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2150
+            }
+          ]
+        },
+        {
+          "id": "w-2221",
+          "hanzi": "大力",
+          "pinyin": "dàlì",
+          "meaning_en": "vigorously; with great effort",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adverb"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2221-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "大家要大力支持这个项目。",
+              "pinyin": "Dàjiā yào dàlì zhīchí zhège xiàngmù.",
+              "english": "Everyone should strongly support this project.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2221-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "政府将大力推进公共交通建设。",
+              "pinyin": "Zhèngfǔ jiāng dàlì tuījìn gōnggòng jiāotōng jiànshè.",
+              "english": "The government will vigorously advance public transportation construction.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2221
+            }
+          ]
+        },
+        {
+          "id": "w-2222",
+          "hanzi": "大妈",
+          "pinyin": "dàmā",
+          "meaning_en": "father's elder brother's wife",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2222-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "大妈，您慢点儿走。",
+              "pinyin": "Dàmā, nín màn diǎn ér zǒu.",
+              "english": "Ma'am, take your time walking.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2222-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公园里几位大妈正在一起跳舞。",
+              "pinyin": "Gōngyuán lǐ jǐ wèi dàmā zhèngzài yìqǐ tiàowǔ.",
+              "english": "Several older women were dancing together in the park.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2222
+            }
+          ]
+        },
+        {
+          "id": "w-2230",
+          "hanzi": "大爷",
+          "pinyin": "dàye",
+          "meaning_en": "(coll.) father's older brother",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2230-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "大爷，您需要帮忙吗？",
+              "pinyin": "Dàye, nín xūyào bāngmáng ma?",
+              "english": "Sir, do you need help?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2230-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "一位大爷每天早晨都在公园散步。",
+              "pinyin": "Yí wèi dàye měi tiān zǎochen dōu zài gōngyuán sànbù.",
+              "english": "An older man takes a walk in the park every morning.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2230
+            }
+          ]
+        },
+        {
+          "id": "w-2371",
+          "hanzi": "妇女",
+          "pinyin": "fùnǚ",
+          "meaning_en": "woman",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2371-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "很多妇女参加了活动。",
+              "pinyin": "Hěn duō fùnǚ cānjiā le huódòng.",
+              "english": "Many women participated in the event.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2371-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这项计划旨在增加妇女就业机会。",
+              "pinyin": "Zhè xiàng jìhuà zhǐ zài zēngjiā fùnǚ jiùyè jīhuì.",
+              "english": "The initiative aims to increase women's employment opportunities.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2371
+            }
+          ]
+        },
+        {
+          "id": "w-2399",
+          "hanzi": "个人",
+          "pinyin": "gèrén",
+          "meaning_en": "individual",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2399-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是我的个人意见。",
+              "pinyin": "Zhè shì wǒ de gèrén yìjiàn.",
+              "english": "This is my personal opinion.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2399-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "个人信息应得到妥善保护。",
+              "pinyin": "Gèrén xìnxī yīng dédào tuǒ shàn bǎohù.",
+              "english": "Personal information should be properly protected.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2399
+            }
+          ]
+        },
+        {
+          "id": "w-2516",
+          "hanzi": "伙伴",
+          "pinyin": "huǒbàn",
+          "meaning_en": "partner",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2516-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "她是我的好伙伴。",
+              "pinyin": "Tā shì wǒ de hǎo huǒbàn.",
+              "english": "She's a good partner of mine.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2516-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "合作伙伴之间需要建立相互信任的关系。",
+              "pinyin": "Hézuò huǒbàn zhījiān xūyào jiànlì xiānghù xìnrèn de guānxì.",
+              "english": "Business partners need to build mutual trust.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2516
+            }
+          ]
+        },
+        {
+          "id": "w-2557",
+          "hanzi": "嘉宾",
+          "pinyin": "jiābīn",
+          "meaning_en": "esteemed guest",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2557-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今天来了哪位嘉宾？",
+              "pinyin": "Jīntiān lái le nǎ wèi jiābīn?",
+              "english": "Which guest is here today?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2557-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "活动邀请了多位嘉宾发表讲话。",
+              "pinyin": "Huódòng yāoqǐng le duō wèi jiābīn fābiǎo jiǎnghuà.",
+              "english": "The event invited several distinguished guests to speak.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2557
+            }
+          ]
+        },
+        {
+          "id": "w-2684",
+          "hanzi": "老百姓",
+          "pinyin": "lǎobǎixìng",
+          "meaning_en": "ordinary people",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2684-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里的老百姓都很友好。",
+              "pinyin": "Zhèlǐ de lǎobǎixìng dōu hěn yǒuhǎo.",
+              "english": "The ordinary people here are friendly.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2684-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这项措施直接关系到老百姓的生活。",
+              "pinyin": "Zhè xiàng cuòshī zhíjiē guānxì dào lǎobǎixìng de shēnghuó.",
+              "english": "This measure directly affects ordinary people's lives.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2684
+            }
+          ]
+        },
+        {
+          "id": "w-2743",
+          "hanzi": "路人",
+          "pinyin": "lùrén",
+          "meaning_en": "passer-by",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2743-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你问问路人吧。",
+              "pinyin": "Nǐ wèn wèn lùrén ba.",
+              "english": "Try asking a passerby.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2743-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "热心的路人帮他找到了路。",
+              "pinyin": "Rèxīn de lùrén bāng tā zhǎo dào le lù.",
+              "english": "A kind passerby helped him find his way.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2743
+            }
+          ]
+        },
+        {
+          "id": "w-2778",
+          "hanzi": "明星",
+          "pinyin": "míngxīng",
+          "meaning_en": "star; celebrity",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2778-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喜欢哪个明星？",
+              "pinyin": "Nǐ xǐhuan nǎge míngxīng?",
+              "english": "Which celebrity do you like?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2778-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这位明星参加了电影的首映活动。",
+              "pinyin": "Zhè wèi míngxīng cānjiā le diànyǐng de shǒu yìng huódòng.",
+              "english": "The celebrity attended the film premiere.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2778
+            }
+          ]
+        },
+        {
+          "id": "w-2789",
+          "hanzi": "男子",
+          "pinyin": "nánzǐ",
+          "meaning_en": "a man; a male",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2789-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那名男子是谁？",
+              "pinyin": "Nà míng nánzǐ shì shéi / shuí?",
+              "english": "Who is that man?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2789-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "一名男子在路边帮助了受伤的老人。",
+              "pinyin": "Yī míng nánzǐ zài lùbiān bāngzhù le shòushāng de lǎorén.",
+              "english": "A man helped an injured elderly person by the roadside.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2789
+            }
+          ]
+        },
+        {
+          "id": "w-1030",
+          "hanzi": "毕业生",
+          "pinyin": "bìyèshēng",
+          "meaning_en": "graduate (person)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1030-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "毕业生找工作难吗？",
+              "pinyin": "Bìyèshēng zhǎo gōngzuò nán ma?",
+              "english": "Is it hard for graduates to find work?",
+              "teaching_note": "Short Anki-focused spoken use of 毕业生; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1030-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这些毕业生正在找工作。",
+              "pinyin": "Zhèxiē bìyèshēng zhèngzài zhǎo gōngzuò.",
+              "english": "These graduates are looking for work.",
+              "teaching_note": "Plain descriptive or narrative use of 毕业生; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1030
+            }
+          ]
+        },
+        {
+          "id": "w-1174",
+          "hanzi": "队员",
+          "pinyin": "duìyuán",
+          "meaning_en": "team member",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1174-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "队员们来了吗？",
+              "pinyin": "Duìyuán men lái le ma?",
+              "english": "Have the team members arrived?",
+              "teaching_note": "Short Anki-focused spoken use of 队员; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1174-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "每个队员都认真练习。",
+              "pinyin": "Měi ge duìyuán dōu rènzhēn liànxí.",
+              "english": "Every team member practices diligently.",
+              "teaching_note": "Plain descriptive or narrative use of 队员; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1174
+            }
+          ]
+        },
+        {
+          "id": "w-1546",
+          "hanzi": "牌",
+          "pinyin": "pái",
+          "meaning_en": "brand; sign; card",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1546-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你用的手机是什么牌的？",
+              "pinyin": "Nǐ yòng de shǒujī shì shénme pái de?",
+              "english": "What brand is your phone?",
+              "teaching_note": "Conversational use of 牌; editorial revision, not independently certified."
+            },
+            {
+              "id": "ex-1546-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "周末，老人们喜欢在公园里打牌。",
+              "pinyin": "Zhōumò, lǎorénmen xǐhuan zài gōngyuán lǐ dǎ pái.",
+              "english": "On weekends, the older people like to play cards in the park.",
+              "teaching_note": "Written use of 牌; editorial revision, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1546
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 本人 (běnrén)",
+        "explanation": "本人 (běnrén) means “I; me; myself” (pronoun).",
+        "example_id": "ex-2043-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 成员 (chéngyuán)",
+        "explanation": "成员 (chéngyuán) means “member” (noun).",
+        "example_id": "ex-2144-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2043-1",
+      "ex-2144-1",
+      "ex-2150-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "Who makes ordinary journeys warm according to paragraph 2?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Countless quietly dedicated partners and ordinary citizens.",
+          "explanation": "Paragraph 2 credits 无数默默付出的伙伴和普通市民."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 本人, 嘉宾, and 大力.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "主办方大力邀请了多位行业嘉宾，我本人也有幸参加了这次交流会。",
+          "explanation": "Use formal identity and support terms."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"flight/train attendant\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "乘务员",
+              "pinyin": "chéngwùyuán",
+              "meaning_en": "attendant"
+            },
+            {
+              "id": "b",
+              "hanzi": "嘉宾",
+              "pinyin": "jiābīn",
+              "meaning_en": "guest"
+            },
+            {
+              "id": "c",
+              "hanzi": "路人",
+              "pinyin": "lùrén",
+              "meaning_en": "passer-by"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "乘务员 means train, plane, or boat attendant."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which noun means \"ordinary people / citizens\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "明星",
+              "pinyin": "míngxīng",
+              "meaning_en": "celebrity"
+            },
+            {
+              "id": "b",
+              "hanzi": "老百姓",
+              "pinyin": "lǎobǎixìng",
+              "meaning_en": "ordinary people"
+            },
+            {
+              "id": "c",
+              "hanzi": "伙伴",
+              "pinyin": "huǒbàn",
+              "meaning_en": "partner"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "老百姓 means ordinary citizens."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which adverb means \"vigorously / with great effort\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "个人",
+              "pinyin": "gèrén",
+              "meaning_en": "individual"
+            },
+            {
+              "id": "b",
+              "hanzi": "本人",
+              "pinyin": "běnrén",
+              "meaning_en": "myself"
+            },
+            {
+              "id": "c",
+              "hanzi": "大力",
+              "pinyin": "dàlì",
+              "meaning_en": "vigorously"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "大力 means vigorously or with great effort."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Welcoming Guests to the Community Event",
+        "context_en": "Two volunteers coordinate a neighborhood cultural event and greet guests and neighbors.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "今天的活动吸引了好多老百姓，连路边的路人也停下来看呢！",
+            "pinyin": "Jīntiān de huódòng xīyǐn le hǎo duō lǎobǎixìng, lián lùbiān de lùrén yě tíng xiàlái kàn ne!",
+            "english": "Today’s event attracted so many ordinary residents—even passers-by on the street stopped to watch!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是啊，刚才那位大爷和几位大妈还在夸我们团队成员服务得真周到。",
+            "pinyin": "Shì a, gāngcái nà wèi dàye hé jǐ wèi dàmā hái zài kuā wǒmen tuánduì chéngyuán fúwù de zhēn zhōudào.",
+            "english": "Yes! Just now that older uncle and a few neighborhood aunties were praising our team members for thoughtful service."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "听说下午还有一位特邀嘉宾到场，不是娱乐明星，而是一位曾经当过十年列车乘务员的劳模。",
+            "pinyin": "Tīngshuō xiàwǔ hái yǒu yí wèi tèyāo jiābīn dàochǎng, bú shì yúlè míngxīng, érshì yí wèi céngjīng dāngguo shí nián lièchē chéngwùyuán de láomó.",
+            "english": "I heard a special guest is coming this afternoon—not an entertainment celebrity, but a model worker who served as a train attendant for ten years."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "太棒了！社区也大力支持这类公益分享，我本人和几个工作伙伴早就想听她的故事了。",
+            "pinyin": "Tài bàng le! Shèqū yě dàlì zhīchí zhè lèi gōngyì fēnxiǎng, wǒ běnrén hé jǐ ge gōngzuò huǒbàn zǎojiù xiǎng tīng tā de gùshi le.",
+            "english": "Awesome! The community also vigorously supports public-benefit talks like this; I myself and several work partners have long wanted to hear her story."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Emphasizing oneself or personal views with 本人 / 个人",
+          "explanation_en": "Use 本人 (\"I myself / in person\") in formal statements or registrations, and 个人 (\"personal / individual\") before nouns like 意见, 能力, or 情况.",
+          "pattern_hanzi": "<Name> + 本人 + <Action> / 从 + 个人 + 角度来看",
+          "pattern_pinyin": "<Name> + běnrén + <Action> / cóng + gèrén + jiǎodù lái kàn",
+          "pattern_pseudo_translation": "<Name> + in person + <Action> / from + personal + angle",
+          "examples": [
+            {
+              "hanzi": "领取重要证件时，必须由申请人本人签字。",
+              "pinyin": "Lǐngqǔ zhòngyào zhèngjiàn shí, bìxū yóu shēnqǐngrén běnrén qiānzì.",
+              "english": "When picking up important documents, the applicant must sign in person."
+            },
+            {
+              "hanzi": "这只是我个人的看法，大家还可以再讨论。",
+              "pinyin": "Zhè zhǐshì wǒ gèrén de kànfǎ, dàjiā hái kěyǐ zài tǎolùn.",
+              "english": "This is just my personal view; everyone can discuss further."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Expressing strong support with 大力 + Verb",
+          "explanation_en": "Place 大力 (\"vigorously / with great effort\") before formal verbs like 支持, 推广, 发展, or 帮助.",
+          "pattern_hanzi": "<Subject> + 大力 + 支持 / 推广 + <Initiative>",
+          "pattern_pinyin": "<Subject> + dàlì + zhīchí / tuīguǎng + <Initiative>",
+          "pattern_pseudo_translation": "<Subject> + vigorously + support / promote + <Initiative>",
+          "examples": [
+            {
+              "hanzi": "当地政府大力支持妇女创业和就业。",
+              "pinyin": "Dāngdì zhèngfǔ dàlì zhīchí fùnǚ chuàngyè hé jiùyè.",
+              "english": "The local government vigorously supports women starting businesses and finding employment."
+            },
+            {
+              "hanzi": "这位热心的男子和他的伙伴一起扶起了摔倒的老人。",
+              "pinyin": "Zhè wèi rèxīn de nánzǐ hé tā de huǒbàn yìqǐ fúqǐ le shuāidǎo de lǎorén.",
+              "english": "This warm-hearted man and his partner helped up the fallen senior together."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 乘务员, 嘉宾, 明星, 男子, and 妇女.",
+        "model": {
+          "hanzi": "飞机上的乘务员耐心地帮乘客放好行李。",
+          "pinyin": "Fēijī shàng de chéngwùyuán nàixīn de bāng chéngkè fànghǎo xíngli.",
+          "english": "The flight attendant patiently helped passengers stow their luggage."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say the host introduced every guest on stage one by one.",
+            "model_answer": {
+              "hanzi": "主持人一一介绍了台上的每位嘉宾。",
+              "pinyin": "Zhǔchírén yīyī jièshào le táishàng de měi wèi jiābīn.",
+              "english": "The host introduced each guest on stage one by one."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say ordinary people care most about convenient medical care and education.",
+            "model_answer": {
+              "hanzi": "老百姓最关心的就是看病和教育是否方便。",
+              "pinyin": "Lǎobǎixìng zuì guānxīn de jiùshì kànbìng hé jiàoyù shìfǒu fāngbiàn.",
+              "english": "What ordinary people care about most is whether healthcare and education are convenient."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say that young man isn’t a celebrity, just an ordinary passer-by who helped.",
+            "model_answer": {
+              "hanzi": "那位男子并不是明星，只是一位热心的路人。",
+              "pinyin": "Nà wèi nánzǐ bìng bú shì míngxīng, zhǐshì yí wèi rèxīn de lùrén.",
+              "english": "That man isn’t a celebrity—just a warm-hearted passer-by."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Everyday Heroes on the Train",
+        "paragraphs": [
+          {
+            "hanzi": "在繁忙的春运列车上，乘务员小刘每天都要服务上千名老百姓。有一次，车厢里一位大爷突然身体不舒服，周围的几名成员和热心路人立刻腾出座位，一位年轻妇女还主动递上温水。",
+            "pinyin": "Zài fánmáng de Chūnyùn lièchē shàng, chéngwùyuán Xiǎo Liú měitiān dōu yào fúwù shàngqiān míng lǎobǎixìng. Yǒu yí cì, chēxiāng lǐ yí wèi dàye tūrán shēntǐ bù shūfu, zhōuwéi de jǐ míng chéngyuán hé rèxīn lùrén lìkè téngchū zuòwèi, yí wèi niánqīng fùnǚ hái zhǔdòng dìshàng wēnshuǐ.",
+            "english": "On a busy Spring Festival train, attendant Xiao Liu serves over a thousand ordinary passengers every day. Once, an elderly uncle in the carriage suddenly felt unwell; nearby crew members and kind passers-by immediately cleared seats, and a young woman proactively handed over warm water."
+          },
+          {
+            "hanzi": "事后，大爷本人特意写信感谢大家。其实，在普通人的生活里，并没有那么多耀眼的明星，但正是无数默默付出的伙伴和普通市民，让一次次旅途充满温暖。",
+            "pinyin": "Shìhòu, dàye běnrén tèyì xiěxìn gǎnxiè dàjiā. Qíshí, zài pǔtōngrén de shēnghuó lǐ, bìng méiyǒu nàme duō yàoyǎn de míngxīng, dàn zhèng shì wúshù mòmò fùchū de huǒbàn hé pǔtōng shìmín, ràng yí cì cì lǚtú chōngmǎn wēnnuǎn.",
+            "english": "Afterward, the uncle himself wrote a special letter thanking everyone. In ordinary people’s lives, there aren’t so many dazzling celebrities, yet it’s countless quietly dedicated partners and ordinary citizens who fill every journey with warmth."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What did nearby crew and passengers do when the elderly uncle felt unwell?",
+            "answer_en": "They immediately cleared seats, and a young woman handed him warm water."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What did the uncle do afterward?",
+            "answer_en": "He wrote a letter himself to thank everyone."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe a helpful person or community member using 路人, 大妈 or 大爷, and 伙伴.",
+          "model_answer": {
+            "hanzi": "昨天我提着重箱子上楼时，邻居大妈和一位路人主动帮忙，大家就像好伙伴一样热情。",
+            "pinyin": "Zuótiān wǒ tízhe zhòng xiāngzi shànglóu shí, línjū dàmā hé yí wèi lùrén zhǔdòng bāngmáng, dàjiā jiù xiàng hǎo huǒbàn yíyàng rèqíng.",
+            "english": "Yesterday when I carried a heavy suitcase upstairs, a neighbor auntie and a passer-by offered help—everyone was as warm as good partners."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Talk about an event you attended using 成员, 嘉宾, and 本人.",
+          "model_answer": {
+            "hanzi": "作为社团成员，我负责接待外校来的嘉宾，虽然忙了一整天，但我本人觉得收获很大。",
+            "pinyin": "Zuòwéi shètuán chéngyuán, wǒ fùzé jiēdài wàixiào lái de jiābīn, suīrán máng le yì zhěng tiān, dàn wǒ běnrén juéde shōuhuò hěn dà.",
+            "english": "As a club member, I was in charge of receiving guests from other schools; though busy all day, I personally felt I gained a lot."
+          }
+        }
+      ],
+      "common_pitfall": "老百姓 (lǎobǎixìng) refers collectively to ordinary citizens / the general public, and is not used to address a single stranger.",
+      "pronunciation_focus": "大爷 is dàye (neutral ye) for an older man, and 老百姓 is lǎobǎixìng (3rd + 3rd + 4th, spoken 2nd + 3rd + 4th).",
+      "review": {
+        "can_do": [
+          "Use 本人 and 个人 in formal and personal contexts.",
+          "Name community and service roles like 乘务员, 成员, 嘉宾, and 伙伴.",
+          "Use 大力 with action verbs for strong support."
+        ],
+        "entry_ids": [
+          2043,
+          2144,
+          2150,
+          2221,
+          2222,
+          2230,
+          2371,
+          2399,
+          2516,
+          2557,
+          2684,
+          2743,
+          2778,
+          2789
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-people-roles-and-status--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-people-roles-and-status--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-people-roles-and-status--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-people-roles-and-status--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Emphasizing oneself or personal views with 本人 / 个人",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-people-roles-and-status--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Expressing strong support with 大力 + Verb",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-people-roles-and-status--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-people-roles-and-status--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say the host introduced every guest on stage one by one.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-people-roles-and-status--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say ordinary people care most about convenient medical care and education.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-people-roles-and-status--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say that young man isn’t a celebrity, just an ordinary passer-by who helped.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-people-roles-and-status--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-people-roles-and-status--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What did nearby crew and passengers do when the elderly uncle felt unwell?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-people-roles-and-status--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What did the uncle do afterward?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-people-roles-and-status--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-people-roles-and-status--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe a helpful person or community member using 路人, 大妈 or 大爷, and 伙伴.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-people-roles-and-status--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Talk about an event you attended using 成员, 嘉宾, and 本人.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-people-roles-and-status--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-people-roles-and-status--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-people-roles-and-status--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-people-roles-and-status--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-people-roles-and-status--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-people-roles-and-status--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"flight/train attendant\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-people-roles-and-status--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"ordinary people / citizens\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-people-roles-and-status--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which adverb means \"vigorously / with great effo",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-people-roles-and-status--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-people-roles-and-status--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

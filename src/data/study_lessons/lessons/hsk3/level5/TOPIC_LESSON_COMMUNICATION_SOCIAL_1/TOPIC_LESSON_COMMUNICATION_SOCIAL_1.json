@@ -1,0 +1,2025 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-speech-debate-and-persuasion",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Speech, Debate, Praise & Persuasion",
+    "subtitle": "Reporting, praising, complaining, comforting, and calling",
+    "description": "Express reactions with interjections, comfort and praise others, report news, admit mistakes, and communicate effectively.",
+    "slug": "hsk5-speech-debate-and-persuasion"
+  },
+  "classification": {
+    "primary_topic_id": "communication-social",
+    "topic_ids": [
+      "communication-social"
+    ],
+    "tags": [
+      "communication",
+      "speech",
+      "reactions"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Use common interjections: 哎, 哎呀, 唉, and 哈.",
+    "Discuss news, praise, and interaction: 报道, 报告, 标志, 表达, 称, 称为, 称赞, 公布, 恭喜, 沟通, and 互动.",
+    "Express complaints, comfort, and calls: 安慰, 抱怨, 承认, 拨打, 贵姓, and 话费."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "之": "Characters:之",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "互": "Characters:互",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "亮": "Characters:亮",
+    "亲": "Characters:亲",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "价": "Characters:价",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "低": "Characters:低",
+    "体": "Characters:体",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "保": "Characters:保",
+    "候": "Characters:候",
+    "值": "Characters:值",
+    "做": "Characters:做",
+    "停": "Characters:停",
+    "偶": "Characters:偶",
+    "像": "Characters:像",
+    "儿": "Characters:儿",
+    "充": "Characters:充",
+    "先": "Characters:先",
+    "入": "Characters:入",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "再": "Characters:再",
+    "写": "Characters:写",
+    "决": "Characters:决",
+    "况": "Characters:况",
+    "冷": "Characters:冷",
+    "减": "Characters:减",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "划": "Characters:划",
+    "则": "Characters:则",
+    "刚": "Characters:刚",
+    "创": "Characters:创",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "努": "Characters:努",
+    "勇": "Characters:勇",
+    "化": "Characters:化",
+    "匙": "Characters:匙",
+    "区": "Characters:区",
+    "午": "Characters:午",
+    "单": "Characters:单",
+    "即": "Characters:即",
+    "历": "Characters:历",
+    "原": "Characters:原",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "又": "Characters:又",
+    "及": "Characters:及",
+    "友": "Characters:友",
+    "反": "Characters:反",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "古": "Characters:古",
+    "句": "Characters:句",
+    "可": "Characters:可",
+    "史": "Characters:史",
+    "右": "Characters:右",
+    "号": "Characters:号",
+    "叹": "Characters:叹",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "呀": "Characters:呀",
+    "告": "Characters:告",
+    "员": "Characters:员",
+    "呢": "Characters:呢",
+    "咱": "Characters:咱",
+    "品": "Characters:品",
+    "哈": "Characters:哈",
+    "哎": "Characters:哎",
+    "哪": "Characters:哪",
+    "唉": "Characters:唉",
+    "啦": "Characters:啦",
+    "善": "Characters:善",
+    "喜": "Characters:喜",
+    "嘛": "Characters:嘛",
+    "回": "Characters:回",
+    "因": "Characters:因",
+    "团": "Characters:团",
+    "园": "Characters:园",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "坦": "Characters:坦",
+    "城": "Characters:城",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "失": "Characters:失",
+    "头": "Characters:头",
+    "奖": "Characters:奖",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "姓": "Characters:姓",
+    "委": "Characters:委",
+    "媒": "Characters:媒",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "尔": "Characters:尔",
+    "就": "Characters:就",
+    "尽": "Characters:尽",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "己": "Characters:己",
+    "市": "Characters:市",
+    "布": "Characters:布",
+    "师": "Characters:师",
+    "希": "Characters:希",
+    "常": "Characters:常",
+    "并": "Characters:并",
+    "幸": "Characters:幸",
+    "应": "Characters:应",
+    "度": "Characters:度",
+    "座": "Characters:座",
+    "建": "Characters:建",
+    "式": "Characters:式",
+    "张": "Characters:张",
+    "当": "Characters:当",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "志": "Characters:志",
+    "忘": "Characters:忘",
+    "忙": "Characters:忙",
+    "快": "Characters:快",
+    "怎": "Characters:怎",
+    "怕": "Characters:怕",
+    "急": "Characters:急",
+    "性": "Characters:性",
+    "怨": "Characters:怨",
+    "总": "Characters:总",
+    "恭": "Characters:恭",
+    "息": "Characters:息",
+    "您": "Characters:您",
+    "情": "Characters:情",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "慢": "Characters:慢",
+    "慰": "Characters:慰",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "户": "Characters:户",
+    "手": "Characters:手",
+    "才": "Characters:才",
+    "打": "Characters:打",
+    "找": "Characters:找",
+    "承": "Characters:承",
+    "把": "Characters:把",
+    "报": "Characters:报",
+    "抱": "Characters:抱",
+    "拨": "Characters:拨",
+    "持": "Characters:持",
+    "指": "Characters:指",
+    "换": "Characters:换",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "收": "Characters:收",
+    "改": "Characters:改",
+    "效": "Characters:效",
+    "教": "Characters:教",
+    "敢": "Characters:敢",
+    "整": "Characters:整",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "景": "Characters:景",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "服": "Characters:服",
+    "望": "Characters:望",
+    "机": "Characters:机",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "果": "Characters:果",
+    "查": "Characters:查",
+    "标": "Characters:标",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "格": "Characters:格",
+    "楚": "Characters:楚",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "歉": "Characters:歉",
+    "止": "Characters:止",
+    "正": "Characters:正",
+    "母": "Characters:母",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "气": "Characters:气",
+    "氛": "Characters:氛",
+    "求": "Characters:求",
+    "沟": "Characters:沟",
+    "没": "Characters:没",
+    "河": "Characters:河",
+    "法": "Characters:法",
+    "消": "Characters:消",
+    "清": "Characters:清",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "特": "Characters:特",
+    "犯": "Characters:犯",
+    "状": "Characters:状",
+    "率": "Characters:率",
+    "环": "Characters:环",
+    "现": "Characters:现",
+    "班": "Characters:班",
+    "理": "Characters:理",
+    "甘": "Characters:甘",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "直": "Characters:直",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "知": "Characters:知",
+    "码": "Characters:码",
+    "研": "Characters:研",
+    "确": "Characters:确",
+    "示": "Characters:示",
+    "礼": "Characters:礼",
+    "社": "Characters:社",
+    "禁": "Characters:禁",
+    "种": "Characters:种",
+    "称": "Characters:称",
+    "究": "Characters:究",
+    "立": "Characters:立",
+    "笑": "Characters:笑",
+    "筑": "Characters:筑",
+    "算": "Characters:算",
+    "紧": "Characters:紧",
+    "累": "Characters:累",
+    "纷": "Characters:纷",
+    "组": "Characters:组",
+    "细": "Characters:细",
+    "终": "Characters:终",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "绩": "Characters:绩",
+    "绪": "Characters:绪",
+    "绿": "Characters:绿",
+    "网": "Characters:网",
+    "美": "Characters:美",
+    "老": "Characters:老",
+    "考": "Characters:考",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "耐": "Characters:耐",
+    "聊": "Characters:聊",
+    "背": "Characters:背",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "良": "Characters:良",
+    "色": "Characters:色",
+    "花": "Characters:花",
+    "苦": "Characters:苦",
+    "范": "Characters:范",
+    "获": "Characters:获",
+    "落": "Characters:落",
+    "街": "Characters:街",
+    "表": "Characters:表",
+    "被": "Characters:被",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "解": "Characters:解",
+    "计": "Characters:计",
+    "认": "Characters:认",
+    "让": "Characters:让",
+    "设": "Characters:设",
+    "评": "Characters:评",
+    "试": "Characters:试",
+    "诚": "Characters:诚",
+    "话": "Characters:话",
+    "询": "Characters:询",
+    "该": "Characters:该",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "调": "Characters:调",
+    "谢": "Characters:谢",
+    "貌": "Characters:貌",
+    "责": "Characters:责",
+    "账": "Characters:账",
+    "贵": "Characters:贵",
+    "费": "Characters:费",
+    "赛": "Characters:赛",
+    "赞": "Characters:赞",
+    "赢": "Characters:赢",
+    "走": "Characters:走",
+    "赶": "Characters:赶",
+    "跟": "Characters:跟",
+    "躁": "Characters:躁",
+    "车": "Characters:车",
+    "轻": "Characters:轻",
+    "边": "Characters:边",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "通": "Characters:通",
+    "遇": "Characters:遇",
+    "道": "Characters:道",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "醒": "Characters:醒",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "金": "Characters:金",
+    "钥": "Characters:钥",
+    "铁": "Characters:铁",
+    "错": "Characters:错",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "闻": "Characters:闻",
+    "队": "Characters:队",
+    "随": "Characters:随",
+    "难": "Characters:难",
+    "雨": "Characters:雨",
+    "静": "Characters:静",
+    "面": "Characters:面",
+    "项": "Characters:项",
+    "题": "Characters:题",
+    "风": "Characters:风",
+    "验": "Characters:验",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "First HSK 5 communication lesson covering 22 speech, media, and interpersonal verbs and interjections.",
+      "focus": "Note 称 (state/call) vs. 称为 (be called/known as), and 报道 (news report/coverage) vs. 报告 (formal/oral report)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2001",
+          "hanzi": "哎",
+          "pinyin": "āi",
+          "meaning_en": "hey; oh",
+          "primary_pos_id": "interjection",
+          "pos_ids": [
+            "interjection"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2001-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "哎，你听我说！",
+              "pinyin": "Āi, nǐ tīng wǒ shuō!",
+              "english": "Hey, listen to me!",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2001-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "哎，他怎么还没到呢？",
+              "pinyin": "Āi, tā zěnme hái méi dào ne?",
+              "english": "Oh, why hasn't he arrived yet?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2001
+            }
+          ]
+        },
+        {
+          "id": "w-2002",
+          "hanzi": "哎呀",
+          "pinyin": "āiyā",
+          "meaning_en": "oh!; goodness!",
+          "primary_pos_id": "interjection",
+          "pos_ids": [
+            "interjection"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2002-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "哎呀，我把钥匙忘了！",
+              "pinyin": "Āiyā, wǒ bǎ yàoshi wàng le!",
+              "english": "Oh no, I forgot my keys!",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2002-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "哎呀，这个价格比昨天还高！",
+              "pinyin": "Āiyā, zhège jiàgé bǐ zuótiān hái gāo!",
+              "english": "Goodness, this price is even higher than yesterday!",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2002
+            }
+          ]
+        },
+        {
+          "id": "w-2003",
+          "hanzi": "唉",
+          "pinyin": "ài",
+          "meaning_en": "alas; sigh",
+          "primary_pos_id": "interjection",
+          "pos_ids": [
+            "interjection"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2003-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "唉，今天又下雨了。",
+              "pinyin": "Ài, jīntiān yòu xià yǔ le.",
+              "english": "Sigh, it's raining again today.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2003-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "唉，事情的发展并不像我们希望的那样。",
+              "pinyin": "Ài, shìqing de fāzhǎn bìng bù xiàng wǒmen xīwàng de nàyàng.",
+              "english": "Alas, things have not developed as we had hoped.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2003
+            }
+          ]
+        },
+        {
+          "id": "w-2007",
+          "hanzi": "安慰",
+          "pinyin": "ānwèi",
+          "meaning_en": "to comfort",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adjective"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2007-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别难过，我来安慰你。",
+              "pinyin": "Bié nánguò, wǒ lái ānwèi nǐ.",
+              "english": "Do not be sad; I will comfort you.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2007-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "朋友的话给了她很大的安慰。",
+              "pinyin": "Péngyou dehuà gěi le tā hěn dà de ānwèi.",
+              "english": "Her friend’s words gave her great comfort.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2007
+            }
+          ]
+        },
+        {
+          "id": "w-2031",
+          "hanzi": "报道",
+          "pinyin": "bàodào",
+          "meaning_en": "to report; news coverage",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2031-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "新闻报道了这件事。",
+              "pinyin": "Xīnwén bàodào le zhè jiàn shì.",
+              "english": "The news reported the incident.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2031-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "媒体报道了当地交通的新变化。",
+              "pinyin": "Méitǐ bàodào le dāngdì jiāotōng de xīn biànhuà.",
+              "english": "The media reported recent changes to local transportation.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2031
+            }
+          ]
+        },
+        {
+          "id": "w-2032",
+          "hanzi": "报告",
+          "pinyin": "bàogào",
+          "meaning_en": "report; to report",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2032-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "报告写好了吗？",
+              "pinyin": "Bàogào xiě hǎo le ma?",
+              "english": "Is the report ready?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2032-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究小组向学校提交了调查报告。",
+              "pinyin": "Yánjiū xiǎozǔ xiàng xuéxiào tíjiāo le diàochá bàogào.",
+              "english": "The research team submitted its survey report to the school.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2032
+            }
+          ]
+        },
+        {
+          "id": "w-2034",
+          "hanzi": "抱怨",
+          "pinyin": "bàoyuàn",
+          "meaning_en": "to complain",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2034-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你别总抱怨了。",
+              "pinyin": "Nǐ bié zǒng bàoyuàn le.",
+              "english": "Stop complaining all the time.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2034-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他经常抱怨工作太忙。",
+              "pinyin": "Tā jīngcháng bàoyuàn gōngzuò tài máng.",
+              "english": "He often complains that work keeps him too busy.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2034
+            }
+          ]
+        },
+        {
+          "id": "w-2061",
+          "hanzi": "标志",
+          "pinyin": "biāozhì",
+          "meaning_en": "sign; symbol; to mark",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2061-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你看见那个标志了吗？",
+              "pinyin": "Nǐ kànjiàn nàge biāozhì le ma?",
+              "english": "Did you see that sign?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2061-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个标志表示禁止停车。",
+              "pinyin": "Zhège biāozhì biǎoshì jìnzhǐ tíngchē.",
+              "english": "This sign means parking is prohibited.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2061
+            }
+          ]
+        },
+        {
+          "id": "w-2062",
+          "hanzi": "表达",
+          "pinyin": "biǎodá",
+          "meaning_en": "to express; to convey",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2062-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我不知道怎么表达。",
+              "pinyin": "Wǒ bù zhīdào zěnme biǎodá.",
+              "english": "I don't know how to express it.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2062-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他通过文字表达了自己的想法。",
+              "pinyin": "Tā tōngguò wénzì biǎodá le zìjǐ de xiǎngfǎ.",
+              "english": "He expressed his thoughts in writing.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2062
+            }
+          ]
+        },
+        {
+          "id": "w-2070",
+          "hanzi": "拨打",
+          "pinyin": "bōdǎ",
+          "meaning_en": "to call",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2070-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你拨打这个号码试试。",
+              "pinyin": "Nǐ bōdǎ zhège hàomǎ shì shì.",
+              "english": "Try dialing this number.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2070-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "遇到紧急情况时，应立即拨打求助电话。",
+              "pinyin": "Yùdào jǐnjí qíngkuàng shí, yīng lìjí bōdǎ qiú zhù diànhuà.",
+              "english": "In an emergency, call the assistance number immediately.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2070
+            }
+          ]
+        },
+        {
+          "id": "w-2132",
+          "hanzi": "称",
+          "pinyin": "chēng",
+          "meaning_en": "to call; to refer to as",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2132-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "大家都称他为老张。",
+              "pinyin": "Dàjiā dōu chēng tā wéi Lǎo Zhāng.",
+              "english": "Everyone calls him Lao Zhang.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2132-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "当地人称这条河为母亲河。",
+              "pinyin": "Dāngdì rén chēng zhè tiáo hé wèi mǔqīn hé.",
+              "english": "Local people refer to this river as their mother river.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2132
+            }
+          ]
+        },
+        {
+          "id": "w-2133",
+          "hanzi": "称",
+          "pinyin": "chēng",
+          "meaning_en": "to state; to say; to claim (as reported)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2133-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他称没收到通知，你问问他。",
+              "pinyin": "Tā chēng méi shōudào tōngzhī, nǐ wènwen tā.",
+              "english": "He claims he did not get the notice. Ask him.",
+              "teaching_note": "Shortened to the owner-requested punctuation-inclusive ceiling; original editorial draft, requiring language review."
+            },
+            {
+              "id": "ex-2133-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "专家称，这项计划将改善交通状况。",
+              "pinyin": "Zhuānjiā chēng, zhè xiàng jìhuà jiāng gǎishàn jiāotōng zhuàngkuàng.",
+              "english": "Experts state that the plan will improve traffic conditions.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2133
+            }
+          ]
+        },
+        {
+          "id": "w-2134",
+          "hanzi": "称为",
+          "pinyin": "chēngwéi",
+          "meaning_en": "to be called; to be known as; to call it \"...\"",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2134-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里为什么称为老街？",
+              "pinyin": "Zhèlǐ wèi shénme chēngwéi lǎo jiē?",
+              "english": "Why is this place called Old Street?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2134-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这一地区因古老的建筑而被称为历史街区。",
+              "pinyin": "Zhè yī dìqū yīn gǔlǎo de jiànzhù ér bèi chēngwéi lìshǐ jiē qū.",
+              "english": "The area is known as a historic district because of its old buildings.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2134
+            }
+          ]
+        },
+        {
+          "id": "w-2135",
+          "hanzi": "称赞",
+          "pinyin": "chēngzàn",
+          "meaning_en": "to praise",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2135-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "老师今天在班上称赞你了！",
+              "pinyin": "Lǎoshī jīntiān zài bān shàng chēngzàn nǐ le!",
+              "english": "The teacher praised you in class today!",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2135-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "校长在会上称赞学生们的努力。",
+              "pinyin": "Xiàozhǎng zài huì shàng chēngzàn xuéshēng men de nǔlì.",
+              "english": "The principal praised the students' efforts at the meeting.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2135
+            }
+          ]
+        },
+        {
+          "id": "w-2147",
+          "hanzi": "承认",
+          "pinyin": "chéngrèn",
+          "meaning_en": "to admit",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2147-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你承认是你做的吗？",
+              "pinyin": "Nǐ chéngrèn shì nǐ zuò de ma?",
+              "english": "Do you admit that you did it?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2147-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他最终承认自己犯了错误。",
+              "pinyin": "Tā zuìzhōng chéngrèn zìjǐ fàn le cuòwù.",
+              "english": "He eventually admitted that he had made a mistake.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2147
+            }
+          ]
+        },
+        {
+          "id": "w-2412",
+          "hanzi": "公布",
+          "pinyin": "gōngbù",
+          "meaning_en": "to announce",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2412-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "成绩什么时候公布？",
+              "pinyin": "Chéngjì shénme shíhou gōngbù?",
+              "english": "When will the results be announced?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2412-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "有关部门公布了最新的调查结果。",
+              "pinyin": "Yǒuguān bùmén gōngbù le zuì xīn de diàochá jiéguǒ.",
+              "english": "The relevant department released the latest survey results.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2412
+            }
+          ]
+        },
+        {
+          "id": "w-2417",
+          "hanzi": "恭喜",
+          "pinyin": "gōngxǐ",
+          "meaning_en": "to congratulate; congratulations",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2417-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "恭喜你通过考试！",
+              "pinyin": "Gōngxǐ nǐ tōngguò kǎoshì!",
+              "english": "Congratulations on passing the exam!",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2417-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "获奖消息公布后，大家纷纷恭喜她。",
+              "pinyin": "Huòjiǎng xiāoxi gōngbù hòu, dàjiā fēnfēn gōngxǐ tā.",
+              "english": "After the award was announced, everyone congratulated her.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2417
+            }
+          ]
+        },
+        {
+          "id": "w-2420",
+          "hanzi": "沟通",
+          "pinyin": "gōutōng",
+          "meaning_en": "to join; to connect; to link up",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2420-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你要跟经理沟通一下。",
+              "pinyin": "Nǐ yào gēn jīnglǐ gōutōng yíxià.",
+              "english": "You should talk with the manager.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2420-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "有效沟通有助于减少团队成员之间的误解。",
+              "pinyin": "Yǒuxiào gōutōng yǒuzhùyú jiǎnshǎo tuánduì chéngyuán zhījiān de wù jiě.",
+              "english": "Effective communication helps reduce misunderstandings among team members.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2420
+            }
+          ]
+        },
+        {
+          "id": "w-2447",
+          "hanzi": "贵姓",
+          "pinyin": "guìxìng",
+          "meaning_en": "your surname (polite)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2447-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "请问您贵姓？",
+              "pinyin": "Qǐngwèn nín guìxìng?",
+              "english": "May I ask your surname?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2447-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "初次见面时，可以礼貌地问对方贵姓。",
+              "pinyin": "Chū cì jiànmiàn shí, kěyǐ lǐmào de wèn duìfāng guìxìng.",
+              "english": "On first meeting someone, you can politely ask their surname.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2447
+            }
+          ]
+        },
+        {
+          "id": "w-2459",
+          "hanzi": "哈",
+          "pinyin": "hā",
+          "meaning_en": "ha! (exclamation)",
+          "primary_pos_id": "interjection",
+          "pos_ids": [
+            "interjection"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2459-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "哈，原来是你！",
+              "pinyin": "Hā, yuánlái shì nǐ!",
+              "english": "Ha, so it was you!",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2459-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "“哈，终于解出来了！”老师笑道。",
+              "pinyin": "\"Hā, zhōngyú jiě chūlái le!\" Lǎoshī xiào dào.",
+              "english": "\"Ha, it is finally solved!\" the teacher said with a smile.",
+              "teaching_note": "Shortened to the owner-requested punctuation-inclusive ceiling; original editorial draft, requiring language review."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2459
+            }
+          ]
+        },
+        {
+          "id": "w-2492",
+          "hanzi": "互动",
+          "pinyin": "hùdòng",
+          "meaning_en": "to interact",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2492-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们可以多互动。",
+              "pinyin": "Wǒmen kěyǐ duō hùdòng.",
+              "english": "We can interact more.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2492-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "互动教学有助于提高学生的参与度。",
+              "pinyin": "Hùdòng jiàoxué yǒuzhùyú tígāo xuéshēng de cānyù dù.",
+              "english": "Interactive teaching helps increase student participation.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2492
+            }
+          ]
+        },
+        {
+          "id": "w-2500",
+          "hanzi": "话费",
+          "pinyin": "huàfèi",
+          "meaning_en": "call charge",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2500-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我的话费快用完了。",
+              "pinyin": "Wǒ de huàfèi kuài yòng wán le.",
+              "english": "My phone credit is almost used up.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2500-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "用户可以在网上查询每月的话费账单。",
+              "pinyin": "Yònghù kěyǐ zài wǎngshang chá xún měi yuè de huàfèi zhàng dān.",
+              "english": "Users can check their monthly phone bills online.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2500
+            }
+          ]
+        },
+        {
+          "id": "w-1036",
+          "hanzi": "表现",
+          "pinyin": "biǎoxiàn",
+          "meaning_en": "show; performance",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1036-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你今天表现真好！",
+              "pinyin": "Nǐ jīntiān biǎoxiàn zhēn hǎo!",
+              "english": "You did really well today!",
+              "teaching_note": "Short Anki-focused spoken use of 表现; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1036-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她在比赛中表现不错。",
+              "pinyin": "Tā zài bǐsài zhōng biǎoxiàn búcuò.",
+              "english": "She performed well in the competition.",
+              "teaching_note": "Plain descriptive or narrative use of 表现; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1036
+            }
+          ]
+        },
+        {
+          "id": "w-1089",
+          "hanzi": "出口",
+          "pinyin": "chūkǒu",
+          "meaning_en": "exit; export",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1089-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "出口在那边。",
+              "pinyin": "Chūkǒu zài nàbiān.",
+              "english": "The exit is over there.",
+              "teaching_note": "Short Anki-focused spoken use of 出口; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1089-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请从右边的出口出去。",
+              "pinyin": "Qǐng cóng yòubian de chūkǒu chūqù.",
+              "english": "Please leave through the exit on the right.",
+              "teaching_note": "Plain descriptive or narrative use of 出口; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1089
+            }
+          ]
+        },
+        {
+          "id": "w-1731",
+          "hanzi": "提醒",
+          "pinyin": "tíxǐng",
+          "meaning_en": "remind",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1731-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "提醒我一下吧。",
+              "pinyin": "Tíxǐng wǒ yíxià ba.",
+              "english": "Please remind me.",
+              "teaching_note": "Short Anki-focused spoken use of 提醒; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1731-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师提醒学生明天有考试。",
+              "pinyin": "Lǎoshī tíxǐng xuéshēng míngtiān yǒu kǎoshì.",
+              "english": "The teacher reminded students of tomorrow's exam.",
+              "teaching_note": "Plain descriptive or narrative use of 提醒; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1731
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 哎 (āi)",
+        "explanation": "哎 (āi) means “hey; oh” (interjection).",
+        "example_id": "ex-2001-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 哎呀 (āiyā)",
+        "explanation": "哎呀 (āiyā) means “oh!; goodness!” (interjection).",
+        "example_id": "ex-2002-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2001-1",
+      "ex-2002-1",
+      "ex-2003-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do team members do when minor mistakes occur in a well-communicating team?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They admit them frankly and adjust promptly.",
+          "explanation": "Paragraph 2 says 大家也会坦率承认、及时调整."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 沟通, 表达, and 安慰 or 承认.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "他坦率承认了错误并表达了歉意，经过耐心沟通，大家也安慰他别太自责。",
+          "explanation": "Use communication verbs accurately."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which verb means \"to complain\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "安慰",
+              "pinyin": "ānwèi",
+              "meaning_en": "comfort"
+            },
+            {
+              "id": "b",
+              "hanzi": "抱怨",
+              "pinyin": "bàoyuàn",
+              "meaning_en": "complain"
+            },
+            {
+              "id": "c",
+              "hanzi": "称赞",
+              "pinyin": "chēngzàn",
+              "meaning_en": "praise"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "抱怨 means to complain."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb means \"to admit\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "承认",
+              "pinyin": "chéngrèn",
+              "meaning_en": "admit"
+            },
+            {
+              "id": "b",
+              "hanzi": "公布",
+              "pinyin": "gōngbù",
+              "meaning_en": "announce"
+            },
+            {
+              "id": "c",
+              "hanzi": "拨打",
+              "pinyin": "bōdǎ",
+              "meaning_en": "dial/call"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "承认 means to admit."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which polite phrase asks someone’s surname?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "恭喜",
+              "pinyin": "gōngxǐ",
+              "meaning_en": "congratulate"
+            },
+            {
+              "id": "b",
+              "hanzi": "贵姓",
+              "pinyin": "guìxìng",
+              "meaning_en": "your surname"
+            },
+            {
+              "id": "c",
+              "hanzi": "互动",
+              "pinyin": "hùdòng",
+              "meaning_en": "interact"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "贵姓 politely asks someone’s surname."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Good News After a Busy Week",
+        "context_en": "Two friends talk on the phone about a news report, praising a teammate, and comforting each other.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "哎，你看到刚才新闻公布的报道了吗？咱们社区的环保项目被称赞为全市示范呢！",
+            "pinyin": "Āi, nǐ kàndào gāngcái xīnwén gōngbù de bàodào le ma? Zánmen shèqū de huánbǎo xiàngmù bèi chēngzàn wéi quánshì shìfàn ne!",
+            "english": "Hey, did you see the news report just released? Our community’s eco project was praised as a citywide model!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "哈，真的吗？太恭喜你们了！前几天你还在抱怨话费太高、沟通太累，现在总算苦尽甘来啦！",
+            "pinyin": "Hā, zhēn de ma? Tài gōngxǐ nǐmen le! Qián jǐ tiān nǐ hái zài bàoyuàn huàfèi tài gāo, gōutōng tài lèi, xiànzài zǒngsuàn kǔjìn-gānlái la!",
+            "english": "Ha, really? Big congratulations to you all! Just a few days ago you were complaining about high phone charges and exhausting communication, and now the hard work has paid off!"
+          },
+          {
+            "speaker": "A",
+            "hanzi": "哎呀，我承认当时确实有点儿急躁，幸好你一直安慰我。",
+            "pinyin": "Āiyā, wǒ chéngrèn dāngshí quèshí yǒudiǎnr jízào, xìnghǎo nǐ yìzhí ānwèi wǒ.",
+            "english": "Oh my, I admit I really was a bit impatient back then—luckily you kept comforting me."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "朋友之间就该多互动嘛！对了，报告里还称你们的标志设计特别有创意，回头我拨打你电话细聊，别叹气说“唉”啦！",
+            "pinyin": "Péngyou zhījiān jiù gāi duō hùdòng ma! Duìle, bàogào lǐ hái chēng nǐmen de biāozhì shèjì tèbié yǒu chuàngyì, huítóu wǒ bōdǎ nǐ diànhuà xìliáo, bié tànqì shuō \"ài\" la!",
+            "english": "Friends should interact more! By the way, the report also stated your logo design was super creative; I’ll call you later to chat in detail—no more sighing \"alas\"!"
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Naming and praising with 称为 / 称赞 / 承认",
+          "explanation_en": "Use 被 + 称为 + title (\"be called/known as\"), 称赞 + person + (为) (\"praise someone\"), and 承认 + mistake/fact (\"admit\").",
+          "pattern_hanzi": "<Place / Person> + 被 + 称为 + <Title> / 承认 + <Fact>",
+          "pattern_pinyin": "<Place / Person> + bèi + chēngwéi + <Title> / chéngrèn + <Fact>",
+          "pattern_pseudo_translation": "<Place / Person> + is + called + <Title> / admit + <Fact>",
+          "examples": [
+            {
+              "hanzi": "这座城市风景优美，常被人们称为“花园之城”。",
+              "pinyin": "Zhè zuò chéngshì fēngjǐng yōuměi, cháng bèi rénmen chēngwéi \"Huāyuán zhī Chéng\".",
+              "english": "This city has lovely scenery and is often called the \"City of Gardens.\""
+            },
+            {
+              "hanzi": "他勇敢地承认了自己的失误，反而赢得了大家的称赞。",
+              "pinyin": "Tā yǒnggǎn de chéngrèn le zìjǐ de shīwù, fǎn’ér yíngdé le dàjiā de chēngzàn.",
+              "english": "He bravely admitted his mistake and instead won everyone’s praise."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Expressing feelings and communication: 安慰 / 抱怨 / 表达 / 沟通",
+          "explanation_en": "Use 安慰 (\"comfort\"), 抱怨 (\"complain\"), 表达 + 感谢/想法 (\"express\"), and 与……沟通 (\"communicate with\").",
+          "pattern_hanzi": "不要总是 + 抱怨 / 学会 + 表达 + 想法 + 并多 + 沟通",
+          "pattern_pinyin": "bú yào zǒngshì + bàoyuàn / xuéhuì + biǎodá + xiǎngfǎ + bìng duō + gōutōng",
+          "pattern_pseudo_translation": "don’t always + complain / learn to + express + thoughts + and communicate more",
+          "examples": [
+            {
+              "hanzi": "遇到误会时，与其抱怨，不如坦诚地表达想法、好好沟通。",
+              "pinyin": "Yùdào wùhuì shí, yǔqí bàoyuàn, bùrú tǎnchéng de biǎodá xiǎngfǎ, hǎohāo gōutōng.",
+              "english": "When facing a misunderstanding, rather than complaining, it’s better to express your thoughts frankly and communicate well."
+            },
+            {
+              "hanzi": "看到朋友失落，她走过去轻轻安慰了几句。",
+              "pinyin": "Kàndào péngyou shīluò, tā zǒu guòqù qīngqīng ānwèi le jǐ jù.",
+              "english": "Seeing her friend downcast, she walked over and offered a few gentle words of comfort."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 拨打, 贵姓, 话费, 公布, and 标志.",
+        "model": {
+          "hanzi": "请问您贵姓？有什么问题可以随时拨打客服电话。",
+          "pinyin": "Qǐngwèn nín guìxìng? Yǒu shénme wèntí kěyǐ suíshí bōdǎ kèfú diànhuà.",
+          "english": "May I ask your surname? If you have any questions, feel free to call customer service anytime."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say the competition results will be announced online tomorrow morning.",
+            "model_answer": {
+              "hanzi": "比赛结果将于明天上午在网上正式公布。",
+              "pinyin": "Bǐsài jiéguǒ jiāng yú míngtiān shàngwǔ zài wǎngshàng zhèngshì gōngbù.",
+              "english": "The competition results will be officially announced online tomorrow morning."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say my phone credit is almost used up, so I need to top up.",
+            "model_answer": {
+              "hanzi": "手机话费快用完了，我得赶紧充点儿值。",
+              "pinyin": "Shǒujī huàfèi kuài yòngwán le, wǒ děi gǎnjǐn chōng diǎnr zhí.",
+              "english": "My phone credit is almost out, so I need to top up right away."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say this bright green sign marks the entrance to the subway.",
+            "model_answer": {
+              "hanzi": "这个亮绿色的标志指明了地铁入口的方向。",
+              "pinyin": "Zhège liàng lǜsè de biāozhì zhǐmíng le dìtiě rùkǒu de fāngxiàng.",
+              "english": "This bright green sign marks the direction of the subway entrance."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Good Communication Beats Complaining",
+        "paragraphs": [
+          {
+            "hanzi": "在团队合作中，遇到进度慢或者意见不合时，有些人习惯先叹一口气说“唉”，接着不停抱怨。其实，抱怨并不能解决问题，反而会让团队气氛变得紧张。",
+            "pinyin": "Zài tuánduì hézuò zhōng, yùdào jìndù màn huòzhě yìjiàn bùhé shí, yǒuxiē rén xíguàn xiān tàn yì kǒu qì shuō \"ài\", jiēzhe bùtíng bàoyuàn. Qíshí, bàoyuàn bìng bù néng jiějué wèntí, fǎn’ér huì ràng tuánduì qìfēn biànde jǐnzhāng.",
+            "english": "In teamwork, when progress slows or opinions clash, some people habitually sigh \"alas\" first and then complain nonstop. Actually, complaining cannot solve problems and instead makes the team atmosphere tense."
+          },
+          {
+            "hanzi": "有经验的沟通者则会换一种方式：他们先安慰情绪低落的同事，再清楚地表达自己的想法，并主动听取对方报告中的重点。哪怕偶尔出现小失误，大家也会坦率承认、及时调整。保持这样的良性互动，团队自然能赢得更多称赞。",
+            "pinyin": "Yǒu jīngyàn de gōutōngzhě zé huì huàn yì zhǒng fāngshì: tāmen xiān ānwèi qíngxù dīluò de tóngshì, zài qīngchu de biǎodá zìjǐ de xiǎngfǎ, bìng zhǔdòng tīngqǔ duìfāng bàogào zhōng de zhòngdiǎn. Nǎpà ǒu’ěr chūxiàn xiǎo shīwù, dàjiā yě huì tǎnshuài chéngrèn, jíshí tiáozhěng. Bǎochí zhèyàng de liángxìng hùdòng, tuánduì zìrán néng yíngdé gèng duō chēngzàn.",
+            "english": "Experienced communicators take a different approach: they first comfort discouraged colleagues, then clearly express their own ideas and actively listen to key points in the other side’s report. Even if minor mistakes occur occasionally, everyone admits them frankly and adjusts promptly. Keeping this positive interaction, the team naturally wins more praise."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What effect does nonstop complaining have on a team?",
+            "answer_en": "It cannot solve problems and instead makes the team atmosphere tense."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What do experienced communicators do first when a colleague feels discouraged?",
+            "answer_en": "They comfort the discouraged colleague (先安慰情绪低落的同事)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Give a short reaction to good or surprising news using 哎呀, 恭喜, and 称赞.",
+          "model_answer": {
+            "hanzi": "哎呀，听说你的设计作品得了金奖，真是太恭喜你了！评委们一定都很称赞你的创意吧！",
+            "pinyin": "Āiyā, tīngshuō nǐ de shèjì zuòpǐn dé le jīnjiǎng, zhēn shì tài gōngxǐ nǐ le! Píngwěimen yídìng dōu hěn chēngzàn nǐ de chuàngyì ba!",
+            "english": "Oh my, I heard your design won a gold award—huge congratulations! The judges must have praised your creativity!"
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Explain how you handle disagreements using 沟通, 表达, and 抱怨.",
+          "model_answer": {
+            "hanzi": "有不同意见时，我不喜欢背后抱怨，而是直接找对方沟通，冷静表达自己的看法。",
+            "pinyin": "Yǒu bùtóng yìjiàn shí, wǒ bù xǐhuan bèihòu bàoyuàn, érshì zhíjiē zhǎo duìfāng gōutōng, lěngjìng biǎodá zìjǐ de kànfǎ.",
+            "english": "When there’s a disagreement, I don’t like complaining behind backs; instead I talk directly with the other person and calmly express my view."
+          }
+        }
+      ],
+      "common_pitfall": "贵姓 (\"your honorable surname\") is only used to politely ask someone else’s surname (请问您贵姓？); never use it for your own surname (say 我姓……).",
+      "pronunciation_focus": "哎 (āi, 1st tone for calling attention) vs. 唉 (ài, 4th tone for sighing); 抱怨 (bàoyuàn) uses two fourth tones.",
+      "review": {
+        "can_do": [
+          "Use interjections 哎, 哎呀, 唉, and 哈 naturally.",
+          "Discuss news, reports, and praise with 报道, 报告, 称赞, and 公布.",
+          "Communicate effectively with 安慰, 表达, 沟通, and 互动."
+        ],
+        "entry_ids": [
+          2001,
+          2002,
+          2003,
+          2007,
+          2031,
+          2032,
+          2034,
+          2061,
+          2062,
+          2070,
+          2132,
+          2133,
+          2134,
+          2135,
+          2147,
+          2412,
+          2417,
+          2420,
+          2447,
+          2459,
+          2492,
+          2500
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-speech-debate-and-persuasion--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-speech-debate-and-persuasion--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-speech-debate-and-persuasion--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-speech-debate-and-persuasion--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Naming and praising with 称为 / 称赞 / 承认",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-speech-debate-and-persuasion--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Expressing feelings and communication: 安慰 / 抱怨 / 表达 / 沟通",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-speech-debate-and-persuasion--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-speech-debate-and-persuasion--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say the competition results will be announced online tomorrow morning.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-speech-debate-and-persuasion--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say my phone credit is almost used up, so I need to top up.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-speech-debate-and-persuasion--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say this bright green sign marks the entrance to the subway.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-speech-debate-and-persuasion--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-speech-debate-and-persuasion--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What effect does nonstop complaining have on a team?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-speech-debate-and-persuasion--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What do experienced communicators do first when a colleague feels discouraged?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-speech-debate-and-persuasion--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-speech-debate-and-persuasion--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Give a short reaction to good or surprising news using 哎呀, 恭喜, and 称赞.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-speech-debate-and-persuasion--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Explain how you handle disagreements using 沟通, 表达, and 抱怨.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-speech-debate-and-persuasion--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-speech-debate-and-persuasion--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-speech-debate-and-persuasion--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-speech-debate-and-persuasion--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-speech-debate-and-persuasion--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-speech-debate-and-persuasion--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to complain\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-speech-debate-and-persuasion--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to admit\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-speech-debate-and-persuasion--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which polite phrase asks someone’s surname?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-speech-debate-and-persuasion--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-speech-debate-and-persuasion--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 25
+}

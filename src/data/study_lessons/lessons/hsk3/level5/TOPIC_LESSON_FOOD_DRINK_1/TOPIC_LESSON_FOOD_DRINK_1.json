@@ -1,0 +1,1852 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-ingredients-dishes-and-flavors",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Ingredients, Dishes & Cooking Flavors",
+    "subtitle": "Hotpot, tofu, fruit, seafood, and shelf life",
+    "description": "Talk about restaurants and bars, hotpot, soy milk and tofu, fruit, seafood, box lunches, and checking shelf life.",
+    "slug": "hsk5-ingredients-dishes-and-flavors"
+  },
+  "classification": {
+    "primary_topic_id": "food-drink",
+    "topic_ids": [
+      "food-drink"
+    ],
+    "tags": [
+      "food",
+      "fruit",
+      "dining"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Name ingredients and dishes: 大米, 豆腐, 豆浆, 番茄, 海鲜, 盒饭, 黄瓜, 火锅, and 粮食.",
+    "Name fruits and venues: 橙子, 果实, 橘子, 梨, 餐饮, and 酒吧.",
+    "Discuss taste, boiling, and freshness: 保质期, 滚, 果然, and 口味."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "业": "Characters:业",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "丰": "Characters:丰",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "乎": "Characters:乎",
+    "乐": "Characters:乐",
+    "乘": "Characters:乘",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "于": "Characters:于",
+    "五": "Characters:五",
+    "些": "Characters:些",
+    "产": "Characters:产",
+    "人": "Characters:人",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "价": "Characters:价",
+    "会": "Characters:会",
+    "传": "Characters:传",
+    "住": "Characters:住",
+    "你": "Characters:你",
+    "供": "Characters:供",
+    "便": "Characters:便",
+    "保": "Characters:保",
+    "修": "Characters:修",
+    "做": "Characters:做",
+    "健": "Characters:健",
+    "傍": "Characters:傍",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "内": "Characters:内",
+    "再": "Characters:再",
+    "农": "Characters:农",
+    "冬": "Characters:冬",
+    "准": "Characters:准",
+    "凉": "Characters:凉",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "列": "Characters:列",
+    "刚": "Characters:刚",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "劳": "Characters:劳",
+    "勤": "Characters:勤",
+    "包": "Characters:包",
+    "化": "Characters:化",
+    "北": "Characters:北",
+    "区": "Characters:区",
+    "十": "Characters:十",
+    "午": "Characters:午",
+    "半": "Characters:半",
+    "华": "Characters:华",
+    "单": "Characters:单",
+    "卖": "Characters:卖",
+    "南": "Characters:南",
+    "却": "Characters:却",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "又": "Characters:又",
+    "及": "Characters:及",
+    "友": "Characters:友",
+    "发": "Characters:发",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "另": "Characters:另",
+    "可": "Characters:可",
+    "吃": "Characters:吃",
+    "各": "Characters:各",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "含": "Characters:含",
+    "听": "Characters:听",
+    "呢": "Characters:呢",
+    "周": "Characters:周",
+    "味": "Characters:味",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "品": "Characters:品",
+    "啊": "Characters:啊",
+    "喜": "Characters:喜",
+    "喝": "Characters:喝",
+    "回": "Characters:回",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坐": "Characters:坐",
+    "坡": "Characters:坡",
+    "城": "Characters:城",
+    "士": "Characters:士",
+    "备": "Characters:备",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "夸": "Characters:夸",
+    "奶": "Characters:奶",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "始": "Characters:始",
+    "婆": "Characters:婆",
+    "子": "Characters:子",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "富": "Characters:富",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "尝": "Characters:尝",
+    "就": "Characters:就",
+    "展": "Characters:展",
+    "差": "Characters:差",
+    "市": "Characters:市",
+    "带": "Characters:带",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "应": "Characters:应",
+    "底": "Characters:底",
+    "店": "Characters:店",
+    "康": "Characters:康",
+    "开": "Characters:开",
+    "异": "Characters:异",
+    "式": "Characters:式",
+    "当": "Characters:当",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "忙": "Characters:忙",
+    "快": "Characters:快",
+    "怎": "Characters:怎",
+    "怪": "Characters:怪",
+    "惜": "Characters:惜",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "才": "Characters:才",
+    "报": "Characters:报",
+    "按": "Characters:按",
+    "挑": "Characters:挑",
+    "换": "Characters:换",
+    "接": "Characters:接",
+    "推": "Characters:推",
+    "摆": "Characters:摆",
+    "收": "Characters:收",
+    "放": "Characters:放",
+    "数": "Characters:数",
+    "斤": "Characters:斤",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "旁": "Characters:旁",
+    "既": "Characters:既",
+    "日": "Characters:日",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "晨": "Characters:晨",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "服": "Characters:服",
+    "期": "Characters:期",
+    "材": "Characters:材",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "板": "Characters:板",
+    "果": "Characters:果",
+    "查": "Characters:查",
+    "树": "Characters:树",
+    "样": "Characters:样",
+    "根": "Characters:根",
+    "格": "Characters:格",
+    "桌": "Characters:桌",
+    "梨": "Characters:梨",
+    "橘": "Characters:橘",
+    "橙": "Characters:橙",
+    "欢": "Characters:欢",
+    "正": "Characters:正",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汤": "Characters:汤",
+    "没": "Characters:没",
+    "沿": "Characters:沿",
+    "注": "Characters:注",
+    "活": "Characters:活",
+    "浆": "Characters:浆",
+    "测": "Characters:测",
+    "浪": "Characters:浪",
+    "海": "Characters:海",
+    "涮": "Characters:涮",
+    "淡": "Characters:淡",
+    "清": "Characters:清",
+    "滚": "Characters:滚",
+    "火": "Characters:火",
+    "点": "Characters:点",
+    "热": "Characters:热",
+    "然": "Characters:然",
+    "熟": "Characters:熟",
+    "爱": "Characters:爱",
+    "爵": "Characters:爵",
+    "牛": "Characters:牛",
+    "特": "Characters:特",
+    "现": "Characters:现",
+    "珍": "Characters:珍",
+    "球": "Characters:球",
+    "瓜": "Characters:瓜",
+    "瓶": "Characters:瓶",
+    "甜": "Characters:甜",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "番": "Characters:番",
+    "白": "Characters:白",
+    "的": "Characters:的",
+    "盒": "Characters:盒",
+    "盘": "Characters:盘",
+    "直": "Characters:直",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "碑": "Characters:碑",
+    "碗": "Characters:碗",
+    "磨": "Characters:磨",
+    "秋": "Characters:秋",
+    "种": "Characters:种",
+    "符": "Characters:符",
+    "等": "Characters:等",
+    "简": "Characters:简",
+    "管": "Characters:管",
+    "米": "Characters:米",
+    "类": "Characters:类",
+    "粮": "Characters:粮",
+    "繁": "Characters:繁",
+    "约": "Characters:约",
+    "组": "Characters:组",
+    "织": "Characters:织",
+    "结": "Characters:结",
+    "美": "Characters:美",
+    "老": "Characters:老",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "聊": "Characters:聊",
+    "聚": "Characters:聚",
+    "能": "Characters:能",
+    "腐": "Characters:腐",
+    "腩": "Characters:腩",
+    "腾": "Characters:腾",
+    "致": "Characters:致",
+    "舒": "Characters:舒",
+    "节": "Characters:节",
+    "茄": "Characters:茄",
+    "荐": "Characters:荐",
+    "获": "Characters:获",
+    "菜": "Characters:菜",
+    "虚": "Characters:虚",
+    "蛋": "Characters:蛋",
+    "行": "Characters:行",
+    "街": "Characters:街",
+    "袋": "Characters:袋",
+    "装": "Characters:装",
+    "要": "Characters:要",
+    "觉": "Characters:觉",
+    "角": "Characters:角",
+    "让": "Characters:让",
+    "议": "Characters:议",
+    "许": "Characters:许",
+    "证": "Characters:证",
+    "说": "Characters:说",
+    "调": "Characters:调",
+    "豆": "Characters:豆",
+    "豪": "Characters:豪",
+    "质": "Characters:质",
+    "购": "Characters:购",
+    "费": "Characters:费",
+    "赶": "Characters:赶",
+    "起": "Characters:起",
+    "超": "Characters:超",
+    "踏": "Characters:踏",
+    "车": "Characters:车",
+    "辛": "Characters:辛",
+    "边": "Characters:边",
+    "过": "Characters:过",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "连": "Characters:连",
+    "适": "Characters:适",
+    "道": "Characters:道",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "酒": "Characters:酒",
+    "里": "Characters:里",
+    "钱": "Characters:钱",
+    "铁": "Characters:铁",
+    "锅": "Characters:锅",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "闹": "Characters:闹",
+    "附": "Characters:附",
+    "际": "Characters:际",
+    "难": "Characters:难",
+    "雨": "Characters:雨",
+    "静": "Characters:静",
+    "面": "Characters:面",
+    "音": "Characters:音",
+    "顺": "Characters:顺",
+    "预": "Characters:预",
+    "题": "Characters:题",
+    "食": "Characters:食",
+    "餐": "Characters:餐",
+    "饭": "Characters:饭",
+    "饮": "Characters:饮",
+    "饺": "Characters:饺",
+    "馆": "Characters:馆",
+    "高": "Characters:高",
+    "鱼": "Characters:鱼",
+    "鲜": "Characters:鲜",
+    "鸡": "Characters:鸡",
+    "麻": "Characters:麻",
+    "黄": "Characters:黄"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "First HSK 5 food lesson covering 19 ingredients, fruits, dishes, and dining terms.",
+      "focus": "Contrast 橙子 (navel/sweet orange) with 橘子 (mandarin/tangerine), and note 果然 (\"sure enough / as expected\")."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2029",
+          "hanzi": "保质期",
+          "pinyin": "bǎozhìqī",
+          "meaning_en": "shelf life",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2029-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这瓶牛奶过保质期了吗？",
+              "pinyin": "Zhè píng niúnǎi guo bǎozhìqī le ma?",
+              "english": "Is this milk past its expiration date?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2029-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "买食品时要看保质期。",
+              "pinyin": "Mǎi shípǐn shí yào kàn bǎozhìqī.",
+              "english": "Check the expiration date when buying food.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2029
+            }
+          ]
+        },
+        {
+          "id": "w-2091",
+          "hanzi": "餐饮",
+          "pinyin": "cānyǐn",
+          "meaning_en": "food and beverage",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2091-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这家店做餐饮的。",
+              "pinyin": "Zhè jiā diàn zuò cānyǐn de.",
+              "english": "This business operates in food service.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2091-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "节日期间，当地餐饮行业十分繁忙。",
+              "pinyin": "Jiérì qījiān, dāngdì cānyǐn hángyè shífēn fán máng.",
+              "english": "The local food-service industry was very busy during the holiday.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2091
+            }
+          ]
+        },
+        {
+          "id": "w-2153",
+          "hanzi": "橙子",
+          "pinyin": "chéngzi",
+          "meaning_en": "orange (fruit)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2153-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "橙子多少钱一斤？",
+              "pinyin": "Chéngzi duōshao qián yī jīn?",
+              "english": "How much are the oranges per jin?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2153-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "桌上摆着一盘新鲜的橙子。",
+              "pinyin": "Zhuō shàng bǎi zhe yī pán xīnxiān de chéngzi.",
+              "english": "A plate of fresh oranges sat on the table.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2153
+            }
+          ]
+        },
+        {
+          "id": "w-2223",
+          "hanzi": "大米",
+          "pinyin": "dàmǐ",
+          "meaning_en": "(husked) rice",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2223-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "家里的大米快没了。",
+              "pinyin": "Jiā lǐ de dàmǐ kuài méi le.",
+              "english": "We're almost out of rice at home.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2223-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "今年的大米价格比去年略高。",
+              "pinyin": "Jīnnián de dàmǐ jiàgé bǐ qùnián lüè gāo.",
+              "english": "Rice prices are slightly higher than last year.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2223
+            }
+          ]
+        },
+        {
+          "id": "w-2293",
+          "hanzi": "豆腐",
+          "pinyin": "dòufu",
+          "meaning_en": "tofu; bean curd",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2293-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我想吃麻婆豆腐。",
+              "pinyin": "Wǒ xiǎng chī má pó dòufu.",
+              "english": "I want to eat mapo tofu.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2293-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "豆腐含有丰富的蛋白质。",
+              "pinyin": "Dòufu hányǒu fēngfù de dàn bái zhì.",
+              "english": "Tofu is rich in protein.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2293
+            }
+          ]
+        },
+        {
+          "id": "w-2294",
+          "hanzi": "豆浆",
+          "pinyin": "dòujiāng",
+          "meaning_en": "soy milk",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2294-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "早餐喝豆浆怎么样？",
+              "pinyin": "Zǎocān hē dòujiāng zěnmeyàng?",
+              "english": "How about soy milk for breakfast?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2294-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家早餐店每天早上供应新鲜豆浆。",
+              "pinyin": "Zhè jiā zǎocān diàn měi tiān zǎoshang gōng yīng xīnxiān dòujiāng.",
+              "english": "This breakfast shop serves fresh soy milk each morning.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2294
+            }
+          ]
+        },
+        {
+          "id": "w-2327",
+          "hanzi": "番茄",
+          "pinyin": "fānqié",
+          "meaning_en": "tomato",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2327-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我想买些番茄。",
+              "pinyin": "Wǒ xiǎng mǎi xiē fānqié.",
+              "english": "I want to buy some tomatoes.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2327-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "番茄可以生吃，也可以用来做汤。",
+              "pinyin": "Fānqié kěyǐ shēng chī, yě kěyǐ yònglái zuò tāng.",
+              "english": "Tomatoes can be eaten raw or used in soup.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2327
+            }
+          ]
+        },
+        {
+          "id": "w-2448",
+          "hanzi": "滚",
+          "pinyin": "gǔn",
+          "meaning_en": "to boil",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2448-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别在地上滚！",
+              "pinyin": "Bié zài de shàng gǔn!",
+              "english": "Don't roll around on the floor!",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2448-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "小球从坡上滚了下来。",
+              "pinyin": "Xiǎo qiú cóng pō shàng gǔn le xiàlái.",
+              "english": "The ball rolled down the slope.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2448
+            }
+          ]
+        },
+        {
+          "id": "w-2452",
+          "hanzi": "果然",
+          "pinyin": "guǒrán",
+          "meaning_en": "sure enough; as expected; indeed",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2452-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "果然下雨了！",
+              "pinyin": "Guǒrán xià yǔ le!",
+              "english": "Sure enough, it rained!",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2452-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "调查结果果然与最初的预测一致。",
+              "pinyin": "Diàochá jiéguǒ guǒrán yǔ zuìchū de yùcè yízhì.",
+              "english": "The survey results were indeed consistent with the initial prediction.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2452
+            }
+          ]
+        },
+        {
+          "id": "w-2453",
+          "hanzi": "果实",
+          "pinyin": "guǒshí",
+          "meaning_en": "fruit (produced by a plant)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2453-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "树上的果实熟了。",
+              "pinyin": "Shù shàng de guǒshí shú/shóu le.",
+              "english": "The fruit on the trees is ripe.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2453-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "秋天，农民开始收获成熟的果实。",
+              "pinyin": "Qiūtiān, nóngmín kāishǐ shōuhuò chéngshú de guǒshí.",
+              "english": "In autumn, farmers begin harvesting ripe fruit.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2453
+            }
+          ]
+        },
+        {
+          "id": "w-2462",
+          "hanzi": "海鲜",
+          "pinyin": "hǎixiān",
+          "meaning_en": "seafood",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2462-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这家店的海鲜新鲜吗？",
+              "pinyin": "Zhè jiā diàn de hǎixiān xīnxiān ma?",
+              "english": "Is the seafood fresh at this restaurant?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2462-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "沿海城市的市场供应丰富的海鲜。",
+              "pinyin": "Yán hǎi chéngshì de shìchǎng gōng yīng fēngfù de hǎixiān.",
+              "english": "Markets in coastal cities offer a wide variety of seafood.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2462
+            }
+          ]
+        },
+        {
+          "id": "w-2481",
+          "hanzi": "盒饭",
+          "pinyin": "héfàn",
+          "meaning_en": "meal in a partitioned box",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2481-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今天午饭吃盒饭吧。",
+              "pinyin": "Jīntiān wǔfàn chī héfàn ba.",
+              "english": "Let's have boxed lunches today.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2481-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "会议组织者为参加者准备了盒饭。",
+              "pinyin": "Huìyì zǔzhī zhě wèi cānjiā zhě zhǔnbèi le héfàn.",
+              "english": "The conference organizers prepared boxed meals for attendees.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2481
+            }
+          ]
+        },
+        {
+          "id": "w-2505",
+          "hanzi": "黄瓜",
+          "pinyin": "huángguā",
+          "meaning_en": "cucumber",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2505-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我想买两根黄瓜。",
+              "pinyin": "Wǒ xiǎng mǎi liǎng gēn huángguā.",
+              "english": "I want to buy two cucumbers.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2505-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "黄瓜可以直接食用，也可以做凉菜。",
+              "pinyin": "Huángguā kěyǐ zhíjiē shíyòng, yě kěyǐ zuò liáng cài.",
+              "english": "Cucumbers can be eaten raw or served in cold dishes.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2505
+            }
+          ]
+        },
+        {
+          "id": "w-2514",
+          "hanzi": "火锅",
+          "pinyin": "huǒguō",
+          "meaning_en": "hotpot",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2514-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今天晚上吃火锅吧。",
+              "pinyin": "Jīntiān wǎnshang chī huǒguō ba.",
+              "english": "Let's have hotpot tonight.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2514-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "火锅是许多人喜欢的一种聚餐方式。",
+              "pinyin": "Huǒguō shì xǔduō rén xǐhuan de yī zhǒng jùcān fāngshì.",
+              "english": "Hotpot is a popular way for people to eat together.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2514
+            }
+          ]
+        },
+        {
+          "id": "w-2628",
+          "hanzi": "酒吧",
+          "pinyin": "jiǔbā",
+          "meaning_en": "bar",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2628-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "附近有酒吧吗？",
+              "pinyin": "Fùjìn yǒu jiǔbā ma?",
+              "english": "Is there a bar nearby?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2628-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这条街上有好几家酒吧。",
+              "pinyin": "Zhè tiáo jiē shàng yǒu hǎo jǐ jiā jiǔbā.",
+              "english": "There are several bars on this street.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2628
+            }
+          ]
+        },
+        {
+          "id": "w-2635",
+          "hanzi": "橘子",
+          "pinyin": "júzi",
+          "meaning_en": "tangerine",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2635-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "橘子甜不甜？",
+              "pinyin": "Júzi tián bù tián?",
+              "english": "Are the tangerines sweet?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2635-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "冬天市场上有各种新鲜的橘子。",
+              "pinyin": "Dōngtiān shìchǎng shàng yǒu gèzhǒng xīnxiān de júzi.",
+              "english": "Markets sell a variety of fresh tangerines in winter.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2635
+            }
+          ]
+        },
+        {
+          "id": "w-2675",
+          "hanzi": "口味",
+          "pinyin": "kǒuwèi",
+          "meaning_en": "a person's preferences",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2675-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这菜合你的口味吗？",
+              "pinyin": "Zhè cài hé nǐ de kǒuwèi ma?",
+              "english": "Does this dish suit your taste?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2675-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "不同地区的人口味差异很大。",
+              "pinyin": "Bù tóng dìqū de rén kǒuwèi chà yì hěn dà.",
+              "english": "People's tastes vary greatly between regions.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2675
+            }
+          ]
+        },
+        {
+          "id": "w-2700",
+          "hanzi": "梨",
+          "pinyin": "lí",
+          "meaning_en": "pear",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2700-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这些梨甜吗？",
+              "pinyin": "Zhèxiē lí tián ma?",
+              "english": "Are these pears sweet?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2700-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "农民正在收获成熟的梨。",
+              "pinyin": "Nóngmín zhèngzài shōuhuò chéngshú de lí.",
+              "english": "Farmers are harvesting ripe pears.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2700
+            }
+          ]
+        },
+        {
+          "id": "w-2718",
+          "hanzi": "粮食",
+          "pinyin": "liángshi",
+          "meaning_en": "foodstuff",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2718-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "粮食够吃吗？",
+              "pinyin": "Liángshi gòu chī ma?",
+              "english": "Is there enough grain to eat?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2718-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "农业发展有助于保证粮食供应。",
+              "pinyin": "Nóngyè fāzhǎn yǒuzhùyú bǎozhèng liángshi gōng yīng.",
+              "english": "Agricultural development helps secure the food supply.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2718
+            }
+          ]
+        },
+        {
+          "id": "w-1071",
+          "hanzi": "产生",
+          "pinyin": "chǎnshēng",
+          "meaning_en": "produce; give rise to",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-1071-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "怎么会产生这个问题？",
+              "pinyin": "Zěnme huì chǎnshēng zhège wèntí?",
+              "english": "How did this problem arise?",
+              "teaching_note": "Short Anki-focused spoken use of 产生; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1071-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个变化产生了新的问题。",
+              "pinyin": "Zhège biànhuà chǎnshēng le xīn de wèntí.",
+              "english": "This change created a new problem.",
+              "teaching_note": "Plain written/descriptive use of 产生; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1071
+            }
+          ]
+        },
+        {
+          "id": "w-1450",
+          "hanzi": "来不及",
+          "pinyin": "láibují",
+          "meaning_en": "too late; can't make it",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1450-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "来不及了！",
+              "pinyin": "Láibují le!",
+              "english": "It's too late!",
+              "teaching_note": "Short Anki-focused spoken use of 来不及; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1450-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他出门晚了，来不及赶车。",
+              "pinyin": "Tā chūmén wǎn le, láibují gǎn chē.",
+              "english": "He left late and couldn't catch the bus.",
+              "teaching_note": "Plain descriptive or narrative use of 来不及; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1450
+            }
+          ]
+        },
+        {
+          "id": "w-1794",
+          "hanzi": "鲜",
+          "pinyin": "xiān",
+          "meaning_en": "fresh; bright",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-1794-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这鱼很鲜！",
+              "pinyin": "Zhè yú hěn xiān!",
+              "english": "This fish is really fresh!",
+              "teaching_note": "Short Anki-focused spoken use of 鲜; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1794-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家饭馆的鸡汤味道很鲜。",
+              "pinyin": "Zhè jiā fànguǎn de jītāng wèidao hěn xiān.",
+              "english": "The chicken soup at this restaurant has a rich, savory flavor.",
+              "teaching_note": "Written use of 鲜; editorial revision, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1794
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 保质期 (bǎozhìqī)",
+        "explanation": "保质期 (bǎozhìqī) means “shelf life” (noun).",
+        "example_id": "ex-2029-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 餐饮 (cānyǐn)",
+        "explanation": "餐饮 (cānyǐn) means “food and beverage” (noun).",
+        "example_id": "ex-2091-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2029-1",
+      "ex-2091-1",
+      "ex-2153-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What breakfast combination is described as simple yet comforting in paragraph 1?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Freshly ground soy milk, freshly made tofu, and a steaming bowl of rice.",
+          "explanation": "Paragraph 1 lists 现磨的豆浆、刚出锅的豆腐，配上一碗热气腾腾的大米饭."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 火锅, 口味, and 果然 or 保质期.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "朋友推荐的这家火锅店果然名不虚传，番茄汤底特别符合我的口味。",
+          "explanation": "Use food and expectation vocabulary naturally."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"shelf life / expiration period\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "保质期",
+              "pinyin": "bǎozhìqī",
+              "meaning_en": "shelf life"
+            },
+            {
+              "id": "b",
+              "hanzi": "口味",
+              "pinyin": "kǒuwèi",
+              "meaning_en": "taste preference"
+            },
+            {
+              "id": "c",
+              "hanzi": "粮食",
+              "pinyin": "liángshi",
+              "meaning_en": "grain/food"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "保质期 means shelf life."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which adverb means \"sure enough / as expected\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "滚",
+              "pinyin": "gǔn",
+              "meaning_en": "boil"
+            },
+            {
+              "id": "b",
+              "hanzi": "果然",
+              "pinyin": "guǒrán",
+              "meaning_en": "sure enough"
+            },
+            {
+              "id": "c",
+              "hanzi": "餐饮",
+              "pinyin": "cānyǐn",
+              "meaning_en": "catering"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "果然 means sure enough."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which noun means \"seafood\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "豆浆",
+              "pinyin": "dòujiāng",
+              "meaning_en": "soy milk"
+            },
+            {
+              "id": "b",
+              "hanzi": "海鲜",
+              "pinyin": "hǎixiān",
+              "meaning_en": "seafood"
+            },
+            {
+              "id": "c",
+              "hanzi": "盒饭",
+              "pinyin": "héfàn",
+              "meaning_en": "box lunch"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "海鲜 means seafood."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Dinner at a Famous Hotpot Spot",
+        "context_en": "Two friends enjoy hotpot together, compare regional tastes, and talk about fresh fruit and ingredients.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "这家火锅店果然名不虚传！锅里的汤一滚，海鲜、豆腐和黄瓜放进去涮一涮就特别鲜。",
+            "pinyin": "Zhè jiā huǒguōdiàn guǒrán míngbùxūchuán! Guō lǐ de tāng yì gǔn, hǎixiān, dòufu hé huángguā fàng jìnqù shuàn yi shuàn jiù tèbié xiān.",
+            "english": "This hotpot restaurant truly lives up to its name! As soon as the broth boils, dipping seafood, tofu, and cucumber in makes them super fresh."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是啊，他们连番茄锅底都这么符合我的口味！对了，听说老板以前还开过早餐店，卖现磨豆浆和盒饭呢。",
+            "pinyin": "Shì a, tāmen lián fānqié guōdǐ dōu zhème fúhé wǒ de kǒuwèi! Duìle, tīngshuō lǎobǎn yǐqián hái kāiguo zǎocāndiàn, mài xiànmó dòujiāng hé héfàn ne.",
+            "english": "Yes, even their tomato broth suits my taste! By the way, I heard the owner used to run a breakfast shop selling fresh soy milk and box lunches."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "难怪餐饮口碑这么好！饭后咱们买点儿橙子、橘子和梨带回去吃吧？",
+            "pinyin": "Nánguài cānyǐn kǒubēi zhème hǎo! Fànhòu zánmen mǎi diǎnr chéngzi, júzi hé lí dài huíqù chī ba?",
+            "english": "No wonder their food reputation is so good! After dinner shall we buy some oranges, tangerines, and pears to take back?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好啊，我顺便买一袋新大米。不过买包装食品时得看看保质期，吃完水果要是还早，咱们去旁边安静的音乐酒吧坐坐？",
+            "pinyin": "Hǎo a, wǒ shùnbiàn mǎi yí dài xīn dàmǐ. Búguò mǎi bāozhuāng shípǐn shí děi kànkan bǎozhìqī, chīwán shuǐguǒ yàoshi hái zǎo, zánmen qù pángbiān ānjìng de yīnyuè jiǔbā zuòzuo?",
+            "english": "Sure, and I’ll buy a bag of fresh rice too. Though when buying packaged food we should check the shelf life; after fruit, if it’s still early, shall we sit at the quiet music bar next door?"
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Confirming expectations with 果然 + Verb/Adjective",
+          "explanation_en": "Use 果然 (\"sure enough / as expected\") to show a result matched what you heard or predicted.",
+          "pattern_hanzi": "听说 + <Claim>，尝了以后 + 果然 + <Match>",
+          "pattern_pinyin": "tīngshuō + <Claim>, cháng le yǐhòu + guǒrán + <Match>",
+          "pattern_pseudo_translation": "heard + <Claim>, after trying + sure enough + <Match>",
+          "examples": [
+            {
+              "hanzi": "大家都夸这家的番茄牛腩面好吃，一尝果然名不虚传。",
+              "pinyin": "Dàjiā dōu kuā zhè jiā de fānqié niúnǎnmiàn hǎochī, yì cháng guǒrán míngbùxūchuán.",
+              "english": "Everyone praised this shop’s tomato beef noodles, and upon tasting them they sure enough lived up to the praise."
+            },
+            {
+              "hanzi": "天气预报说傍晚有雨，五点半果然下起来了。",
+              "pinyin": "Tiānqì yùbào shuō bàngwǎn yǒu yǔ, wǔ diǎn bàn guǒrán xià qǐlái le.",
+              "english": "The forecast said rain at dusk, and at 5:30 sure enough it started raining."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Talking about freshness and taste: 保质期 / 口味",
+          "explanation_en": "Use 在保质期内 (\"within shelf life\") / 过保质期 (\"past shelf life\"), and 符合……口味 (\"suit one’s taste\").",
+          "pattern_hanzi": "查看 + 保质期 / 适合 + <Person> + 的 + 口味",
+          "pattern_pinyin": "chákàn + bǎozhìqī / shìhé + <Person> + de + kǒuwèi",
+          "pattern_pseudo_translation": "check + shelf life / suit + <Person> + taste",
+          "examples": [
+            {
+              "hanzi": "买豆浆或鲜奶时，一定要看清生产日期和保质期。",
+              "pinyin": "Mǎi dòujiāng huò xiānnǎi shí, yídìng yào kànqīng shēngchǎn rìqī hé bǎozhìqī.",
+              "english": "When buying soy milk or fresh milk, be sure to check the production date and shelf life."
+            },
+            {
+              "hanzi": "南北方餐饮口味不同，北方爱吃面食，南方更爱吃大米。",
+              "pinyin": "Nán-běifāng cānyǐn kǒuwèi bùtóng, běifāng ài chī miànshí, nánfāng gèng ài chī dàmǐ.",
+              "english": "Northern and southern food tastes differ: the north loves wheat foods while the south prefers rice."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 滚, 果实, 粮食, 盒饭, and 酒吧.",
+        "model": {
+          "hanzi": "等锅里的水滚开了再下饺子。",
+          "pinyin": "Děng guō lǐ de shuǐ gǔnkāi le zài xià jiǎozi.",
+          "english": "Wait until the water in the pot comes to a rolling boil before putting in the dumplings."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say farmers’ hard work brings abundant grain and fruit.",
+            "model_answer": {
+              "hanzi": "农民的辛勤劳动换来了丰收的粮食和果实。",
+              "pinyin": "Nóngmín de xīnqín láodòng huànlái le fēngshōu de liángshi hé guǒshí.",
+              "english": "Farmers’ hard labor brought abundant grain and fruit harvests."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say on the high-speed train, passengers can buy warm box lunches.",
+            "model_answer": {
+              "hanzi": "在高铁列车上，乘客可以买到热乎乎的盒饭。",
+              "pinyin": "Zài gāotiě lièchē shàng, chéngkè kěyǐ mǎidào rèhūhū de héfàn.",
+              "english": "On high-speed trains, passengers can buy warm box lunches."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say friends gathered at a small jazz bar on Friday night.",
+            "model_answer": {
+              "hanzi": "周五晚上朋友们去了一家小爵士酒吧聊天。",
+              "pinyin": "Zhōuwǔ wǎnshang péngyoumen qù le yì jiā xiǎo juéshì jiǔbā liáotiān.",
+              "english": "On Friday night friends went to a small jazz bar to chat."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "The Secret of Good Everyday Food",
+        "paragraphs": [
+          {
+            "hanzi": "不管是热闹的火锅店，还是街角小小的餐饮店，真正能留住客人的，往往不是装修有多豪华，而是食材新鲜和合乎口味。比如清晨现磨的豆浆、刚出锅的豆腐，配上一碗热气腾腾的大米饭，简单却让人觉得踏实。",
+            "pinyin": "Bùguǎn shì rènao de huǒguōdiàn, háishi jiējiǎo xiǎoxiǎo de cānyǐndiàn, zhēnzhèng néng liúzhù kèrén de, wǎngwǎng bú shì zhuāngxiū yǒu duō háohuá, érshì shícái xīnxiān hé héhū kǒuwèi. Bǐrú qīngchén xiànmó de dòujiāng, gāng chūguō de dòufu, pèishàng yì wǎn rèqì-téngténg de dàmǐfàn, jiǎndān què ràng rén juéde tāshi.",
+            "english": "Whether a lively hotpot spot or a tiny corner eatery, what truly keeps guests coming back is often not how luxurious the decor is, but fresh ingredients and fitting taste. For example, freshly ground soy milk in the morning and freshly made tofu with steaming rice—simple yet comforting."
+          },
+          {
+            "hanzi": "另外，珍惜粮食也是餐桌上的好习惯。买海鲜、黄瓜、番茄或者橙子、梨这类水果时，按家里实际人数购买，注意看清食品保质期，做到既吃得美味又不浪费，这才是健康生活的真实果实。",
+            "pinyin": "Lìngwài, zhēnxī liángshi yě shì cānzhuō shàng de hǎo xíguàn. Mǎi hǎixiān, huángguā, fānqié huòzhě chéngzi, lí zhè lèi shuǐguǒ shí, àn jiālǐ shíjì rénshù gòumǎi, zhùyì kànqīng shípǐn bǎozhìqī, zuòdào jì chī de měiwèi yòu bú làngfèi, zhè cái shì jiànkāng shēnghuó de zhēnshí guǒshí.",
+            "english": "Also, cherishing grain is a good habit at the table. When buying seafood, cucumbers, tomatoes, or fruit like oranges and pears, buy according to household headcount and check food shelf life, eating deliciously without waste—that is the true fruit of healthy living."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What truly keeps guests coming back to a restaurant according to paragraph 1?",
+            "answer_en": "Fresh ingredients and fitting taste (食材新鲜和合乎口味)."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "How should you buy seafood, vegetables, and fruit to avoid waste?",
+            "answer_en": "Buy according to actual household headcount and check food shelf life."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe a favorite meal or hotpot experience using 火锅, 口味, 海鲜, or 豆腐.",
+          "model_answer": {
+            "hanzi": "冬天和朋友吃火锅最舒服了，我喜欢清淡口味的汤底，多放些豆腐、黄瓜和新鲜海鲜。",
+            "pinyin": "Dōngtiān hé péngyou chī huǒguō zuì shūfu le, wǒ xǐhuan qīngdàn kǒuwèi de tāngdǐ, duō fàng xiē dòufu, huángguā hé xīnxiān hǎixiān.",
+            "english": "Eating hotpot with friends in winter is the coziest; I like a mild broth with plenty of tofu, cucumber, and fresh seafood."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Talk about smart grocery shopping using 保质期, 粮食, and 橙子 or 梨.",
+          "model_answer": {
+            "hanzi": "我每周去超市都会挑几个橙子和梨，买盒装豆浆时也会先看保质期，平时吃饭也注意节约粮食。",
+            "pinyin": "Wǒ měizhōu qù chāoshì dōu huì tiāo jǐ ge chéngzi hé lí, mǎi hézhuāng dòujiāng shí yě huì xiān kàn bǎozhìqī, píngshí chīfàn yě zhùyì jiéyuē liángshi.",
+            "english": "Every week at the supermarket I pick a few oranges and pears, check the shelf life on boxed soy milk, and try not to waste food."
+          }
+        }
+      ],
+      "common_pitfall": "果实 means literal fruit of a plant (树上结出果实) AND figurative \"fruits/results\" of labor (劳动果实), whereas 水果 is only edible fruit sold/eaten.",
+      "pronunciation_focus": "豆腐 (dòufu), 橙子 (chéngzi), and 橘子 (júzi) end in neutral syllables; 果然 (guǒrán) moves from 3rd to 2nd tone.",
+      "review": {
+        "can_do": [
+          "Name everyday foods and fruits like 大米, 豆腐, 豆浆, 番茄, 海鲜, 橙子, and 橘子.",
+          "Use 果然 to confirm expectations.",
+          "Discuss shelf life and taste with 保质期 and 口味."
+        ],
+        "entry_ids": [
+          2029,
+          2091,
+          2153,
+          2223,
+          2293,
+          2294,
+          2327,
+          2448,
+          2452,
+          2453,
+          2462,
+          2481,
+          2505,
+          2514,
+          2628,
+          2635,
+          2675,
+          2700,
+          2718
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-ingredients-dishes-and-flavors--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-ingredients-dishes-and-flavors--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-ingredients-dishes-and-flavors--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-ingredients-dishes-and-flavors--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Confirming expectations with 果然 + Verb/Adjective",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-ingredients-dishes-and-flavors--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Talking about freshness and taste: 保质期 / 口味",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-ingredients-dishes-and-flavors--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-ingredients-dishes-and-flavors--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say farmers’ hard work brings abundant grain and fruit.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-ingredients-dishes-and-flavors--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say on the high-speed train, passengers can buy warm box lunches.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-ingredients-dishes-and-flavors--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say friends gathered at a small jazz bar on Friday night.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-ingredients-dishes-and-flavors--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-ingredients-dishes-and-flavors--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What truly keeps guests coming back to a restaurant according to paragraph 1?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-ingredients-dishes-and-flavors--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: How should you buy seafood, vegetables, and fruit to avoid waste?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-ingredients-dishes-and-flavors--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-ingredients-dishes-and-flavors--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe a favorite meal or hotpot experience using 火锅, 口味, 海鲜, or 豆腐.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-ingredients-dishes-and-flavors--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Talk about smart grocery shopping using 保质期, 粮食, and 橙子 or 梨.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-ingredients-dishes-and-flavors--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-ingredients-dishes-and-flavors--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-ingredients-dishes-and-flavors--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-ingredients-dishes-and-flavors--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-ingredients-dishes-and-flavors--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-ingredients-dishes-and-flavors--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"shelf life / expiration period",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-ingredients-dishes-and-flavors--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which adverb means \"sure enough / as expected\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-ingredients-dishes-and-flavors--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"seafood\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-ingredients-dishes-and-flavors--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-ingredients-dishes-and-flavors--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

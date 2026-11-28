@@ -1,0 +1,1539 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-people-traits-and-groups",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Character Types, Youth & Crowds",
+    "subtitle": "Talent, population, crowds, experts, and public leaders",
+    "description": "Talk about humanity, population, crowds, talent, social identity, experts, chairpersons, and presidents.",
+    "slug": "hsk5-people-traits-and-groups"
+  },
+  "classification": {
+    "primary_topic_id": "people-identity",
+    "topic_ids": [
+      "people-identity"
+    ],
+    "tags": [
+      "society",
+      "people",
+      "leadership"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Discuss large groups and humanity: 人口, 人类, 人力, 人民, and 人群.",
+    "Name talent, roles, and public figures: 女子, 人才, 人物, and 身份.",
+    "Name hosts and leaders: 主人, 主席, 专家, and 总统."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "业": "Characters:业",
+    "个": "Characters:个",
+    "临": "Characters:临",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "义": "Characters:义",
+    "也": "Characters:也",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "介": "Characters:介",
+    "他": "Characters:他",
+    "付": "Characters:付",
+    "令": "Characters:令",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "份": "Characters:份",
+    "企": "Characters:企",
+    "众": "Characters:众",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "估": "Characters:估",
+    "位": "Characters:位",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "便": "Characters:便",
+    "保": "Characters:保",
+    "候": "Characters:候",
+    "儿": "Characters:儿",
+    "入": "Characters:入",
+    "全": "Characters:全",
+    "共": "Characters:共",
+    "关": "Characters:关",
+    "养": "Characters:养",
+    "写": "Characters:写",
+    "决": "Characters:决",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "刚": "Characters:刚",
+    "创": "Characters:创",
+    "利": "Characters:利",
+    "到": "Characters:到",
+    "制": "Characters:制",
+    "刻": "Characters:刻",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "努": "Characters:努",
+    "劳": "Characters:劳",
+    "化": "Characters:化",
+    "医": "Characters:医",
+    "半": "Characters:半",
+    "厅": "Characters:厅",
+    "历": "Characters:历",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "受": "Characters:受",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "只": "Characters:只",
+    "台": "Characters:台",
+    "史": "Characters:史",
+    "各": "Characters:各",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "吗": "Characters:吗",
+    "听": "Characters:听",
+    "员": "Characters:员",
+    "和": "Characters:和",
+    "哪": "Characters:哪",
+    "啊": "Characters:啊",
+    "器": "Characters:器",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坛": "Characters:坛",
+    "城": "Characters:城",
+    "域": "Characters:域",
+    "培": "Characters:培",
+    "塑": "Characters:塑",
+    "境": "Characters:境",
+    "增": "Characters:增",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "女": "Characters:女",
+    "她": "Characters:她",
+    "如": "Characters:如",
+    "始": "Characters:始",
+    "委": "Characters:委",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "审": "Characters:审",
+    "客": "Characters:客",
+    "宣": "Characters:宣",
+    "家": "Characters:家",
+    "密": "Characters:密",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "展": "Characters:展",
+    "岗": "Characters:岗",
+    "工": "Characters:工",
+    "己": "Characters:己",
+    "市": "Characters:市",
+    "布": "Characters:布",
+    "希": "Characters:希",
+    "席": "Characters:席",
+    "帮": "Characters:帮",
+    "年": "Characters:年",
+    "庆": "Characters:庆",
+    "应": "Characters:应",
+    "府": "Characters:府",
+    "座": "Characters:座",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "张": "Characters:张",
+    "强": "Characters:强",
+    "当": "Characters:当",
+    "录": "Characters:录",
+    "待": "Characters:待",
+    "很": "Characters:很",
+    "必": "Characters:必",
+    "志": "Characters:志",
+    "忘": "Characters:忘",
+    "性": "Characters:性",
+    "总": "Characters:总",
+    "情": "Characters:情",
+    "意": "Characters:意",
+    "愿": "Characters:愿",
+    "慧": "Characters:慧",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "才": "Characters:才",
+    "找": "Characters:找",
+    "技": "Characters:技",
+    "投": "Characters:投",
+    "护": "Characters:护",
+    "持": "Characters:持",
+    "指": "Characters:指",
+    "挤": "Characters:挤",
+    "接": "Characters:接",
+    "控": "Characters:控",
+    "推": "Characters:推",
+    "提": "Characters:提",
+    "援": "Characters:援",
+    "政": "Characters:政",
+    "故": "Characters:故",
+    "效": "Characters:效",
+    "救": "Characters:救",
+    "数": "Characters:数",
+    "断": "Characters:断",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "无": "Characters:无",
+    "既": "Characters:既",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "普": "Characters:普",
+    "智": "Characters:智",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "望": "Characters:望",
+    "未": "Characters:未",
+    "术": "Characters:术",
+    "机": "Characters:机",
+    "来": "Characters:来",
+    "构": "Characters:构",
+    "校": "Characters:校",
+    "次": "Characters:次",
+    "正": "Characters:正",
+    "步": "Characters:步",
+    "比": "Characters:比",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "活": "Characters:活",
+    "深": "Characters:深",
+    "游": "Characters:游",
+    "满": "Characters:满",
+    "热": "Characters:热",
+    "片": "Characters:片",
+    "物": "Characters:物",
+    "特": "Characters:特",
+    "率": "Characters:率",
+    "环": "Characters:环",
+    "现": "Characters:现",
+    "球": "Characters:球",
+    "生": "Characters:生",
+    "疗": "Characters:疗",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "确": "Characters:确",
+    "示": "Characters:示",
+    "社": "Characters:社",
+    "福": "Characters:福",
+    "离": "Characters:离",
+    "秀": "Characters:秀",
+    "科": "Characters:科",
+    "程": "Characters:程",
+    "穿": "Characters:穿",
+    "站": "Characters:站",
+    "类": "Characters:类",
+    "系": "Characters:系",
+    "纪": "Characters:纪",
+    "组": "Characters:组",
+    "织": "Characters:织",
+    "终": "Characters:终",
+    "绍": "Characters:绍",
+    "结": "Characters:结",
+    "统": "Characters:统",
+    "续": "Characters:续",
+    "缺": "Characters:缺",
+    "群": "Characters:群",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "行": "Characters:行",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "规": "Characters:规",
+    "视": "Characters:视",
+    "解": "Characters:解",
+    "言": "Characters:言",
+    "认": "Characters:认",
+    "议": "Characters:议",
+    "讲": "Characters:讲",
+    "许": "Characters:许",
+    "论": "Characters:论",
+    "访": "Characters:访",
+    "证": "Characters:证",
+    "评": "Characters:评",
+    "话": "Characters:话",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "课": "Characters:课",
+    "谁": "Characters:谁",
+    "调": "Characters:调",
+    "负": "Characters:负",
+    "责": "Characters:责",
+    "赛": "Characters:赛",
+    "起": "Characters:起",
+    "越": "Characters:越",
+    "路": "Characters:路",
+    "身": "Characters:身",
+    "轻": "Characters:轻",
+    "过": "Characters:过",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "迟": "Characters:迟",
+    "通": "Characters:通",
+    "造": "Characters:造",
+    "道": "Characters:道",
+    "邀": "Characters:邀",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "镇": "Characters:镇",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "闹": "Characters:闹",
+    "随": "Characters:随",
+    "难": "Characters:难",
+    "集": "Characters:集",
+    "需": "Characters:需",
+    "青": "Characters:青",
+    "靠": "Characters:靠",
+    "面": "Characters:面",
+    "项": "Characters:项",
+    "须": "Characters:须",
+    "领": "Characters:领",
+    "题": "Characters:题",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "13 HSK 5 nouns for populations, social identity, talent, and leadership.",
+      "focus": "Distinguish 人才 (skilled talent), 人物 (notable figure/character in a story), and 身份 (identity/status)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2806",
+          "hanzi": "女子",
+          "pinyin": "nǚzǐ",
+          "meaning_en": "woman",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2806-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那名女子是谁？",
+              "pinyin": "Nà míng nǚzǐ shì shéi / shuí?",
+              "english": "Who is that woman?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2806-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "一名年轻女子正在帮助游客找路。",
+              "pinyin": "Yī míng niánqīng nǚzǐ zhèngzài bāngzhù yóukè zhǎo lù.",
+              "english": "A young woman was helping tourists find their way.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2806
+            }
+          ]
+        },
+        {
+          "id": "w-2917",
+          "hanzi": "人才",
+          "pinyin": "réncái",
+          "meaning_en": "talent",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2917-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们需要更多人才。",
+              "pinyin": "Wǒmen xūyào gèng duō réncái.",
+              "english": "We need more talented people.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2917-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "企业发展离不开专业技术人才。",
+              "pinyin": "Qǐyè fāzhǎn lí bù kāi zhuānyè jìshù réncái.",
+              "english": "Business growth depends on skilled professionals.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2917
+            }
+          ]
+        },
+        {
+          "id": "w-2920",
+          "hanzi": "人口",
+          "pinyin": "rénkǒu",
+          "meaning_en": "population",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2920-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个城市人口多吗？",
+              "pinyin": "Zhège chéngshì rénkǒu duō ma?",
+              "english": "Does this city have a large population?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2920-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "近年来，城市人口持续增加。",
+              "pinyin": "Jìnnián lái, chéngshì rénkǒu chíxù zēngjiā.",
+              "english": "The city's population has continued to grow in recent years.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2920
+            }
+          ]
+        },
+        {
+          "id": "w-2921",
+          "hanzi": "人类",
+          "pinyin": "rénlèi",
+          "meaning_en": "human; mankind",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2921-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这关系到全人类。",
+              "pinyin": "Zhè guānxì dào quán rénlèi.",
+              "english": "This concerns all humanity.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2921-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "气候变化是全人类共同面临的问题。",
+              "pinyin": "Qìhòu biànhuà shì quán rénlèi gòngtóng miànlín de wèntí.",
+              "english": "Climate change is a problem faced by all humanity.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2921
+            }
+          ]
+        },
+        {
+          "id": "w-2922",
+          "hanzi": "人力",
+          "pinyin": "rénlì",
+          "meaning_en": "manpower",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2922-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里缺少人力。",
+              "pinyin": "Zhèlǐ quēshǎo rénlì.",
+              "english": "There's a shortage of manpower here.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2922-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "项目需要投入大量人力和时间。",
+              "pinyin": "Xiàngmù xūyào tóurù dàliàng rénlì hé shíjiān.",
+              "english": "The project requires considerable manpower and time.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2922
+            }
+          ]
+        },
+        {
+          "id": "w-2923",
+          "hanzi": "人民",
+          "pinyin": "rénmín",
+          "meaning_en": "the people",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2923-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "人民需要安全的生活。",
+              "pinyin": "Rénmín xūyào ānquán de shēnghuó.",
+              "english": "People need safe living conditions.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2923-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "政府应认真听取人民的意见。",
+              "pinyin": "Zhèngfǔ yīng rènzhēn tīng qǔ rénmín de yìjiàn.",
+              "english": "The government should carefully listen to the people's views.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2923
+            }
+          ]
+        },
+        {
+          "id": "w-2925",
+          "hanzi": "人群",
+          "pinyin": "rénqún",
+          "meaning_en": "crowd",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2925-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "前面的人群很密集。",
+              "pinyin": "Qiánmiàn de rénqún hěn mì jí.",
+              "english": "The crowd ahead is dense.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2925-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "救援人员帮助人群安全离开现场。",
+              "pinyin": "Jiù yuán rényuán bāngzhù rénqún ānquán líkāi xiànchǎng.",
+              "english": "Rescue workers helped the crowd leave the scene safely.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2925
+            }
+          ]
+        },
+        {
+          "id": "w-2927",
+          "hanzi": "人物",
+          "pinyin": "rénwù",
+          "meaning_en": "person; personage; figure (esp. someone of importance)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2927-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "故事里有许多人物。",
+              "pinyin": "Gùshi lǐ yǒu xǔduō rénwù.",
+              "english": "The story has many characters.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2927-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这部纪录片介绍了几位重要历史人物。",
+              "pinyin": "Zhè bù jìlùpiàn jièshào le jǐ wèi zhòngyào lìshǐ rénwù.",
+              "english": "The documentary introduces several important historical figures.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2927
+            }
+          ]
+        },
+        {
+          "id": "w-2981",
+          "hanzi": "身份",
+          "pinyin": "shēnfèn",
+          "meaning_en": "identity",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2981-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "请确认一下身份。",
+              "pinyin": "Qǐng quèrèn yíxià shēnfèn.",
+              "english": "Please confirm your identity.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2981-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "进入会场时，参加者必须出示身份证明。",
+              "pinyin": "Jìnrù huì chǎng shí, cānjiā zhě bìxū chū shì shēnfèn zhèngmíng.",
+              "english": "Participants must show proof of identity when entering the venue.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2981
+            }
+          ]
+        },
+        {
+          "id": "w-3543",
+          "hanzi": "主人",
+          "pinyin": "zhǔrén",
+          "meaning_en": "master",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3543-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这家的主人在吗？",
+              "pinyin": "Zhè jiā de zhǔrén zài ma?",
+              "english": "Is the owner of this home here?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3543-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "主人热情接待了远道而来的客人。",
+              "pinyin": "Zhǔrén rèqíng jiēdài le yuǎn dào ér lái de kèrén.",
+              "english": "The host warmly welcomed the guests from afar.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3543
+            }
+          ]
+        },
+        {
+          "id": "w-3547",
+          "hanzi": "主席",
+          "pinyin": "zhǔxí",
+          "meaning_en": "chairperson",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3547-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "会议主席是谁？",
+              "pinyin": "Huìyì zhǔxí shì shéi / shuí?",
+              "english": "Who's chairing the meeting?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3547-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "主席宣布会议正式开始。",
+              "pinyin": "Zhǔxí xuānbù huìyì zhèngshì kāishǐ.",
+              "english": "The chairperson announced the formal opening of the meeting.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3547
+            }
+          ]
+        },
+        {
+          "id": "w-3556",
+          "hanzi": "专家",
+          "pinyin": "zhuānjiā",
+          "meaning_en": "expert; specialist",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3556-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这方面你是专家吗？",
+              "pinyin": "Zhè fāngmiàn nǐ shì zhuānjiā ma?",
+              "english": "Are you an expert in this area?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3556-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "多位专家参加了新技术的评估工作。",
+              "pinyin": "Duō wèi zhuānjiā cānjiā le xīn jìshù de píng gū gōngzuò.",
+              "english": "Several experts took part in evaluating the new technology.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3556
+            }
+          ]
+        },
+        {
+          "id": "w-3585",
+          "hanzi": "总统",
+          "pinyin": "zǒngtǒng",
+          "meaning_en": "president (of a country)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3585-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这位总统是谁？",
+              "pinyin": "Zhè wèi zǒngtǒng shì shéi / shuí?",
+              "english": "Who is this president?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3585-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "总统在会议上发表了讲话。",
+              "pinyin": "Zǒngtǒng zài huìyì shàng fābiǎo le jiǎnghuà.",
+              "english": "The president delivered a speech at the meeting.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3585
+            }
+          ]
+        },
+        {
+          "id": "w-1033",
+          "hanzi": "表",
+          "pinyin": "biǎo",
+          "meaning_en": "watch; table; form",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "home-household",
+          "subtopic_ids": [
+            "home-household"
+          ],
+          "examples": [
+            {
+              "id": "ex-1033-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "表在哪儿？",
+              "pinyin": "Biǎo zài nǎr?",
+              "english": "Where is the watch?",
+              "teaching_note": "Short Anki-focused spoken use of 表; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1033-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请在这张表上写名字。",
+              "pinyin": "Qǐng zài zhè zhāng biǎo shàng xiě míngzi.",
+              "english": "Please write your name on this form.",
+              "teaching_note": "Plain written/descriptive use of 表; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1033
+            }
+          ]
+        },
+        {
+          "id": "w-1278",
+          "hanzi": "规定",
+          "pinyin": "guīdìng",
+          "meaning_en": "rule; regulation",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "examples": [
+            {
+              "id": "ex-1278-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "有什么规定？",
+              "pinyin": "Yǒu shénme guīdìng?",
+              "english": "What are the rules?",
+              "teaching_note": "Short Anki-focused spoken use of 规定; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1278-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校规定上课不能迟到。",
+              "pinyin": "Xuéxiào guīdìng shàngkè bù néng chídào.",
+              "english": "The school requires students not to be late for class.",
+              "teaching_note": "Plain descriptive or narrative use of 规定; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1278
+            }
+          ]
+        },
+        {
+          "id": "w-1611",
+          "hanzi": "人数",
+          "pinyin": "rénshù",
+          "meaning_en": "number of people",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1611-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "人数有多少？",
+              "pinyin": "Rénshù yǒu duōshao?",
+              "english": "How many people are there?",
+              "teaching_note": "Short Anki-focused spoken use of 人数; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1611-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "今天参加比赛的人数很多。",
+              "pinyin": "Jīntiān cānjiā bǐsài de rénshù hěn duō.",
+              "english": "Many people entered today's competition.",
+              "teaching_note": "Plain descriptive or narrative use of 人数; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1611
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 女子 (nǚzǐ)",
+        "explanation": "女子 (nǚzǐ) means “woman” (noun).",
+        "example_id": "ex-2806-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 人才 (réncái)",
+        "explanation": "人才 (réncái) means “talent” (noun).",
+        "example_id": "ex-2917-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2806-1",
+      "ex-2917-1",
+      "ex-2920-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What two challenges or priorities do many countries face according to paragraph 1?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Demographic/population changes and cultivating innovative talent.",
+          "explanation": "Paragraph 1 mentions 既面临人口结构的变化，也越来越重视创新人才的培养."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 身份, 专家, and 人才 or 人类.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "他以人工智能专家的身份参加论坛，强调培养青年人才对全人类未来的意义。",
+          "explanation": "Use formal social nouns accurately."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"population\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "人才",
+              "pinyin": "réncái",
+              "meaning_en": "talent"
+            },
+            {
+              "id": "b",
+              "hanzi": "人口",
+              "pinyin": "rénkǒu",
+              "meaning_en": "population"
+            },
+            {
+              "id": "c",
+              "hanzi": "人群",
+              "pinyin": "rénqún",
+              "meaning_en": "crowd"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "人口 means population."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which noun means \"identity / status\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "身份",
+              "pinyin": "shēnfèn",
+              "meaning_en": "identity"
+            },
+            {
+              "id": "b",
+              "hanzi": "人物",
+              "pinyin": "rénwù",
+              "meaning_en": "figure"
+            },
+            {
+              "id": "c",
+              "hanzi": "主人",
+              "pinyin": "zhǔrén",
+              "meaning_en": "host/master"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "身份 means identity or status."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which noun means \"expert / specialist\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "主席",
+              "pinyin": "zhǔxí",
+              "meaning_en": "chairperson"
+            },
+            {
+              "id": "b",
+              "hanzi": "总统",
+              "pinyin": "zǒngtǒng",
+              "meaning_en": "president"
+            },
+            {
+              "id": "c",
+              "hanzi": "专家",
+              "pinyin": "zhuānjiā",
+              "meaning_en": "expert"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "专家 means expert or specialist."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "At an International Forum",
+        "context_en": "Two attendees talk about the crowd, invited experts, and key figures at a conference.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "今天的会场真是挤满了人群！听说不仅有各国专家，还有一位前总统作为特邀人物出席。",
+            "pinyin": "Jīntiān de huìchǎng zhēn shì jǐmǎn le rénqún! Tīngshuō bùjǐn yǒu gèguó zhuānjiā, hái yǒu yí wèi qián zǒngtǒng zuòwéi tèyāo rénwù chūxí.",
+            "english": "Today’s venue is packed with crowds! I heard not only are experts from various countries here, a former president is also attending as a special figure."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是啊，大会主席刚才还提到了全球人口变化和培养青年人才的重要性。",
+            "pinyin": "Shì a, dàhuì zhǔxí gāngcái hái tídào le quánqiú rénkǒu biànhuà hé péiyǎng qīngnián réncái de zhòngyàoxìng.",
+            "english": "Yes! The conference chair also just mentioned global population shifts and the importance of cultivating young talent."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "对了，刚才上台发言的那位年轻女子是谁？她的见解太深刻了！",
+            "pinyin": "Duìle, gāngcái shàngtái fāyán de nà wèi niánqīng nǚzǐ shì shéi? Tā de jiànjiě tài shēnkè le!",
+            "english": "By the way, who was that young woman who just spoke on stage? Her insights were so profound!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "她以环保组织负责人的身份受邀发言，她说保护环境需要全人类共同投入人力和智慧，最终造福人民。",
+            "pinyin": "Tā yǐ huánbǎo zǔzhī fùzérén de shēnfèn shòuyāo fāyán, tā shuō bǎohù huánjìng xūyào quán rénlèi gòngtóng tóurù rénlì hé zhìhuì, zuìzhōng zàofú rénmín.",
+            "english": "She was invited to speak in her capacity as head of an environmental organization; she said protecting the environment requires all humanity to invest manpower and wisdom to benefit the people."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Stating capacity or role with 以 + Role + 的身份",
+          "explanation_en": "Use 以……的身份 (\"in the capacity of / as...\") before a verb like 参加, 发言, or 访问.",
+          "pattern_hanzi": "以 + <Role> + 的身份 + <Action>",
+          "pattern_pinyin": "yǐ + <Role> + de shēnfèn + <Action>",
+          "pattern_pseudo_translation": "in the capacity of + <Role> + <Action>",
+          "examples": [
+            {
+              "hanzi": "他以专家的身份参与了这次项目评审。",
+              "pinyin": "Tā yǐ zhuānjiā de shēnfèn cānyù le zhè cì xiàngmù píngshěn.",
+              "english": "He participated in this project review in the capacity of an expert."
+            },
+            {
+              "hanzi": "她以主人身份热情接待了远道而来的客人。",
+              "pinyin": "Tā yǐ zhǔrén shēnfèn rèqíng jiēdài le yuǎndào ér lái de kèrén.",
+              "english": "Acting as host, she warmly welcomed the guests from afar."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Distinguishing 人-compounds: 人才 / 人口 / 人类 / 人民 / 人群 / 人物",
+          "explanation_en": "人才 = talented people, 人口 = population, 人类 = humankind, 人民 = the people (citizens), 人群 = a crowd, 人物 = notable figure or character.",
+          "pattern_hanzi": "培养 + 人才 / 控制 + 人口 / 穿过 + 人群",
+          "pattern_pinyin": "péiyǎng + réncái / kòngzhì + rénkǒu / chuānguò + rénqún",
+          "pattern_pseudo_translation": "cultivate + talent / manage + population / pass through + crowd",
+          "examples": [
+            {
+              "hanzi": "这座城市人口众多，各行各业都需要优秀人才。",
+              "pinyin": "Zhè zuò chéngshì rénkǒu zhòngduō, gèháng-gèyè dōu xūyào yōuxiù réncái.",
+              "english": "This city has a large population, and every industry needs outstanding talent."
+            },
+            {
+              "hanzi": "这部历史小说塑造了许多令人难忘的人物。",
+              "pinyin": "Zhè bù lìshǐ xiǎoshuō sùzào le xǔduō lìng rén nánwàng de rénwù.",
+              "english": "This historical novel created many unforgettable characters."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 人力, 女子, 主席, and 总统.",
+        "model": {
+          "hanzi": "这项工程需要投入大量的人力和物力。",
+          "pinyin": "Zhè xiàng gōngchéng xūyào tóurù dàliàng de rénlì hé wùlì.",
+          "english": "This project requires investing a large amount of manpower and material resources."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say the young woman stood calmly in front of the crowd.",
+            "model_answer": {
+              "hanzi": "那位女子镇定地站在人群前面。",
+              "pinyin": "Nà wèi nǚzǐ zhèndìng de zhàn zài rénqún qiánmiàn.",
+              "english": "That young woman stood calmly in front of the crowd."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say the committee chairperson opened the meeting on time.",
+            "model_answer": {
+              "hanzi": "委员会主席准时宣布会议开始。",
+              "pinyin": "Wěiyuánhuì zhǔxí zhǔnshí xuānbù huìyì kāishǐ.",
+              "english": "The committee chairperson declared the meeting open on time."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say the president met with science experts at the palace.",
+            "model_answer": {
+              "hanzi": "总统在会见厅接见了多位科学专家。",
+              "pinyin": "Zǒngtǒng zài huìjiàntīng jiējiàn le duō wèi kēxué zhuānjiā.",
+              "english": "The president met with several science experts in the reception hall."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Technology, Manpower, and Talent",
+        "paragraphs": [
+          {
+            "hanzi": "随着社会不断发展，许多国家既面临人口结构的变化，也越来越重视创新人才的培养。过去很多靠大量人力才能完成的工作，如今有了机器帮助，效率大大提高。",
+            "pinyin": "Suízhe shèhuì búduàn fāzhǎn, xǔduō guójiā jì miànlín rénkǒu jiégòu de biànhuà, yě yuèláiyuè zhòngshì chuàngxīn réncái de péiyǎng. Guòqù hěn duō kào dàliàng rénlì cái néng wánchéng de gōngzuò, rújīn yǒu le jīqì bāngzhù, xiàolǜ dàdà tígāo.",
+            "english": "As society keeps developing, many countries both face demographic shifts and increasingly value cultivating innovative talent. Many tasks that used to require massive manpower now have machine assistance, greatly raising efficiency."
+          },
+          {
+            "hanzi": "在各领域专家的努力下，科学技术正在为全人类和普通人民创造更便利的生活。无论什么身份的劳动者，只要在自己的岗位上认真付出，都是推动社会进步的重要人物。",
+            "pinyin": "Zài gè lǐngyù zhuānjiā de nǔlì xià, kēxué jìshù zhèngzài wèi quán rénlèi hé pǔtōng rénmín chuàngzào gèng biànlì de shēnghuó. Wúlùn shénme shēnfèn de láodòngzhě, zhǐyào zài zìjǐ de gǎngwèi shàng rènzhēn fùchū, dōu shì tuīdòng shèhuì jìnbù de zhòngyào rénwù.",
+            "english": "With the efforts of experts across fields, science and technology are creating a more convenient life for all humanity and ordinary people. Regardless of a worker’s status, as long as they dedicate themselves earnestly at their post, they are important figures driving social progress."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "Why has efficiency greatly increased for tasks that used to require massive manpower?",
+            "answer_en": "Because of help from machines (有了机器帮助)."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "Who does paragraph 2 call important figures driving social progress?",
+            "answer_en": "Workers of any status who dedicate themselves earnestly at their posts."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Talk about what kind of talent is needed today using 人才, 专家, and 人类.",
+          "model_answer": {
+            "hanzi": "现在医疗和环保领域都很需要专业人才，希望未来有更多专家一起解决全人类共同面临的问题。",
+            "pinyin": "Xiànzài yīliáo hé huánbǎo lǐngyù dōu hěn xūyào zhuānyè réncái, xīwàng wèilái yǒu gèng duō zhuānjiā yìqǐ jiějué quán rénlèi gòngtóng miànduì de wèntí.",
+            "english": "Today both healthcare and environmental fields need specialized talent; hopefully more experts will work together to solve challenges facing all humanity."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Describe a role you played at an event using 身份, 主人, and 人群.",
+          "model_answer": {
+            "hanzi": "去年校庆时我以志愿者的身份当了半天“小主人”，在热闹的人群里帮新同学指路。",
+            "pinyin": "Qùnián xiàoqìng shí wǒ yǐ zhìyuànzhě de shēnfèn dāng le bàntiān \"xiǎo zhǔrén\", zài rènao de rénqún lǐ bāng xīn tóngxué zhǐlù.",
+            "english": "During last year’s school anniversary I served as a volunteer \"little host\" for half a day, guiding new students through the lively crowd."
+          }
+        }
+      ],
+      "common_pitfall": "人物 refers to a notable public figure or a character in a story/movie (小说人物), not an ordinary person in general (use 人 or 人们).",
+      "pronunciation_focus": "身份 (shēnfèn) moves from 1st to 4th tone; 总统 (zǒngtǒng) uses two third tones (spoken 2nd + 3rd).",
+      "review": {
+        "can_do": [
+          "Distinguish 人才, 人口, 人类, 人民, 人群, and 人物.",
+          "Use 以……的身份 to state capacity or role.",
+          "Name leaders and specialists with 主席, 总统, 专家, and 主人."
+        ],
+        "entry_ids": [
+          2806,
+          2917,
+          2920,
+          2921,
+          2922,
+          2923,
+          2925,
+          2927,
+          2981,
+          3543,
+          3547,
+          3556,
+          3585
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-people-traits-and-groups--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-people-traits-and-groups--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-people-traits-and-groups--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-people-traits-and-groups--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Stating capacity or role with 以 + Role + 的身份",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-people-traits-and-groups--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Distinguishing 人-compounds: 人才 / 人口 / 人类 / 人民 / 人群 / 人物",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-people-traits-and-groups--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-people-traits-and-groups--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say the young woman stood calmly in front of the crowd.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-people-traits-and-groups--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say the committee chairperson opened the meeting on time.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-people-traits-and-groups--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say the president met with science experts at the palace.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-people-traits-and-groups--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-people-traits-and-groups--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: Why has efficiency greatly increased for tasks that used to require massive manpower?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-people-traits-and-groups--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: Who does paragraph 2 call important figures driving social progress?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-people-traits-and-groups--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-people-traits-and-groups--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Talk about what kind of talent is needed today using 人才, 专家, and 人类.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-people-traits-and-groups--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Describe a role you played at an event using 身份, 主人, and 人群.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-people-traits-and-groups--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-people-traits-and-groups--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-people-traits-and-groups--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-people-traits-and-groups--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-people-traits-and-groups--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-people-traits-and-groups--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"population\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-people-traits-and-groups--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"identity / status\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-people-traits-and-groups--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"expert / specialist\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-people-traits-and-groups--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-people-traits-and-groups--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}
