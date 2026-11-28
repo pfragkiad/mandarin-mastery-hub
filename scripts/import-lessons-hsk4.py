@@ -23,7 +23,7 @@ sys.path.insert(0, str(CORE))
 import validate_core
 
 LEVEL4_ZIP = 'Mandarin_HSK_Level4_Lessons_v3.6.1_taxonomy-v2.0.0_vocab-v1.1.2.zip'
-LEVEL4_SHA = '5992b60e19cbbebc96f8818549f776dd1b26102a081bb7c34dc19a911460fb40'
+LEVEL4_SHA = '098fcfd8aeffaebecec7411bafad8d76246ed590bd815b9d3e808a4d911e2236'
 
 
 def audit():
