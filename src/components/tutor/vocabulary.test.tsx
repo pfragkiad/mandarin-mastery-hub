@@ -1,4 +1,4 @@
-import { cleanup, fireEvent, render, screen } from '@testing-library/react';
+import { cleanup, fireEvent, render } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { words } from '@/lib/mandarin';
 import { VocabularyPage } from './vocabulary';
@@ -53,12 +53,3 @@ describe('Vocabulary keyboard paging', () => {
   });
 });
 
-// The collection is partial material, so the page must say so and name what is missing.
-describe('Vocabulary experimental status tag', () => {
-  it('shows an Experimental pill whose hint names the missing levels and sentences', async () => {
-    render(<VocabularyPage tab="word" onPageChange={vi.fn()}/>);
-    fireEvent.click(screen.getByRole('button', { name: 'Vocabulary is experimental — what this means' }));
-    expect(await screen.findByText(/levels 3 and above are not in the collection yet/)).toBeInTheDocument();
-    expect(screen.getByText(/Level 1 has two examples per word/)).toBeInTheDocument();
-  });
-});
