@@ -348,8 +348,24 @@ export function syllabusEntryFor<T extends SyllabusEntry>(item: Pick<TopicVocabI
 }
 
 /* ---------- Project data ---------- */
+export function parseDisabledHskLevels(raw: unknown): Set<number> {
+  if (typeof raw !== 'string' || !raw.trim()) return new Set();
+  return new Set(raw.split(',').map(s => Number(s.trim())).filter(n => Number.isInteger(n) && n > 0));
+}
+export function hskLevelFromLessonPath(path: string): number | null {
+  const m = path.match(/\/hsk3\/level(\d+)\//i);
+  return m ? Number(m[1]) : null;
+}
+export const DISABLED_HSK_LEVELS = parseDisabledHskLevels(import.meta.env?.['VITE_DISABLED_HSK_LEVELS']);
+
 type PrecompiledSummaryEntry = RawLesson & { catalog_character_refs?: unknown };
-const precompiled = (lessonSummariesData as { lessons: Record<string, PrecompiledSummaryEntry> }).lessons;
+const allPrecompiled = (lessonSummariesData as { lessons: Record<string, PrecompiledSummaryEntry> }).lessons;
+const precompiled: Record<string, PrecompiledSummaryEntry> = Object.fromEntries(
+  Object.entries(allPrecompiled).filter(([path]) => {
+    const level = hskLevelFromLessonPath(path);
+    return level == null || !DISABLED_HSK_LEVELS.has(level);
+  }),
+);
 
 const LESSON_PATH_PREFIX = '/src/data/study_lessons/lessons/';
 async function loadLessonRaw(path: string): Promise<Record<string, unknown>> {

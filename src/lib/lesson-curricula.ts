@@ -16,7 +16,7 @@
  * manifests; the Lessons pages and the Vocabulary word cards (lessonsForWord: which course
  * lessons teach this exact HSK word) import this module.
  */
-import { SYLLABUS_VERSION, isSyllabusRecord, syllabusIndexForReference, lessonSummaries, lessonSummary, type LessonSummary, type SyllabusRecordFields } from './lessons';
+import { DISABLED_HSK_LEVELS, SYLLABUS_VERSION, isSyllabusRecord, syllabusIndexForReference, lessonSummaries, lessonSummary, type LessonSummary, type SyllabusRecordFields } from './lessons';
 
 /** Syllabus edition each course teaches, by course (curriculum) ID. The HSK 3.0 levels are
  *  one course (hsk3-2025) whose sections are the levels (Level 1, Level 2, …) and teach the
@@ -54,10 +54,25 @@ export type RawCurriculum = { schema_version?: string; curriculum_id?: string; t
 const bySequence = <T extends { sequence: number }>(a: T, b: T) => a.sequence - b.sequence;
 const seq = (value: unknown) => (typeof value === 'number' && Number.isFinite(value) ? value : Number.MAX_SAFE_INTEGER);
 
+export function sectionHskLevel(s: { section_id?: string; title?: string; level_number?: number | null }): number | null {
+  if (typeof s.level_number === 'number') return s.level_number;
+  const byId = s.section_id?.match(/^hsk3-l(?:evel-)?(\d+)$/i)?.[1];
+  if (byId) return Number(byId);
+  const byTitle = s.title?.match(/^HSK\s+(?:\d+\.\d+\s+)?Level\s+(\d+)\b/i)?.[1];
+  return byTitle ? Number(byTitle) : null;
+}
+
 /** One manifest → a Course, resolving lesson IDs through `find`; unknown IDs go to `unresolved`. */
-export function buildCourse(raw: RawCurriculum, find: (id: string) => LessonSummary | undefined, unresolved: string[] = []): Course | null {
+export function buildCourse(raw: RawCurriculum, find: (id: string) => LessonSummary | undefined, unresolved: string[] = [], disabledHskLevels: ReadonlySet<number> = DISABLED_HSK_LEVELS): Course | null {
   if (!raw.curriculum_id || !(raw.schema_version ?? '').startsWith('mandarin-curriculum/')) return null;
-  const sections = (raw.sections ?? []).map((s): CourseSection => ({
+  const isHskCourse = COURSE_SYLLABUS[raw.curriculum_id] != null;
+  const sections = (raw.sections ?? [])
+    .filter(s => {
+      if (!isHskCourse || disabledHskLevels.size === 0) return true;
+      const lvl = sectionHskLevel(s);
+      return lvl == null || !disabledHskLevels.has(lvl);
+    })
+    .map((s): CourseSection => ({
     id: s.section_id ?? '', title: s.title ?? '', sequence: seq(s.sequence), level: typeof s.level_number === 'number' ? s.level_number : null, description: s.description ?? '',
     units: (s.units ?? []).map((u): CourseUnit => ({
       id: u.unit_id ?? '', title: u.title ?? '', sequence: seq(u.sequence),

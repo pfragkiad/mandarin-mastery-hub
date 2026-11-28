@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { buildCourse, courses, independentLessons, lessonCoursePills, lessonPositions, projectIndependentLessons, sectionPlacements, unresolvedPlacements, wordLessonPlacements } from './lesson-curricula';
-import { loadLesson, lessonSummaries, syllabusEntryFor, type LessonSummary } from './lessons';
+import { loadLesson, lessonSummaries, parseDisabledHskLevels, syllabusEntryFor, type LessonSummary } from './lessons';
 import { words } from './mandarin';
 
 // Course rules: order and prerequisites come only from the curriculum manifest, lessons are
@@ -67,6 +67,22 @@ describe('course building', () => {
   it('a lesson no course places is independent', () => {
     const course = buildCourse(raw, id => known.get(id))!;
     expect(independentLessons([course], [...known.values()]).map(s => s.id)).toEqual(['c']);
+  });
+  it('filters disabled HSK levels without reporting them as unresolved', () => {
+    const disabled = parseDisabledHskLevels('4, 5');
+    expect([...disabled].sort()).toEqual([4, 5]);
+    const hskRaw = {
+      schema_version: 'mandarin-curriculum/3.0.0', curriculum_id: 'hsk3-2025',
+      sections: [
+        { section_id: 'hsk3-l1', sequence: 1, title: 'HSK 3.0 Level 1 — Foundation', units: [{ unit_id: 'u1', sequence: 1, placements: [{ placement_id: 'p1', lesson_id: 'a', sequence: 1 }] }] },
+        { section_id: 'hsk3-level-4', sequence: 4, title: 'HSK 3.0 Level 4 — Upper Intermediate', units: [{ unit_id: 'u4', sequence: 1, placements: [{ placement_id: 'p4', lesson_id: 'missing4', sequence: 1 }] }] },
+        { section_id: 'hsk3-level-5', sequence: 5, title: 'HSK 3.0 Level 5 — Advanced Topics', units: [{ unit_id: 'u5', sequence: 1, placements: [{ placement_id: 'p5', lesson_id: 'missing5', sequence: 1 }] }] },
+      ],
+    };
+    const unresolved: string[] = [];
+    const course = buildCourse(hskRaw, id => known.get(id), unresolved, disabled)!;
+    expect(course.sections.map(s => s.id)).toEqual(['hsk3-l1']);
+    expect(unresolved).toEqual([]);
   });
 });
 
