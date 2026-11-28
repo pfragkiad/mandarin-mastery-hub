@@ -37,7 +37,10 @@ export const collections: string[] = [];
 
 let vocabularyLoaded = false;
 let pendingVocabulary: Promise<Word[]> | null = null;
+let sentencePhrasesLoaded = false;
+let pendingSentencePhrases: Promise<Word[]> | null = null;
 export const isVocabularyLoaded = () => vocabularyLoaded;
+export const isSentencePhrasesLoaded = () => sentencePhrasesLoaded;
 
 export type VocabularySummary = { wordCount: number; phraseCount: number; seedWords: Word[] };
 let cachedSummary: VocabularySummary | null = null;
@@ -110,12 +113,13 @@ export function loadVocabularySummary(): Promise<VocabularySummary> {
   return pendingSummary;
 }
 
-/** Lazily load and cache the split vocabulary parts once in memory. */
+/** Lazily load and cache the base vocabulary entries (words + standalone phrases),
+ *  deferring the 16k derived sentence phrases until Phrases / Flashcards (Phrases) opens. */
 export function loadVocabulary(): Promise<Word[]> {
   if (vocabularyLoaded) return Promise.resolve(words);
   if (!pendingVocabulary) {
     pendingVocabulary = loadVocabularyData().then(({ categories, entries }) => {
-      const loaded = [...entries, ...sentencePhraseEntries(entries)].map((e) => entryToWord(e, categories));
+      const loaded = entries.map((e) => entryToWord(e, categories));
       words.splice(0, words.length, ...loaded);
       const loadedCollections = categories
         .map((c) => categoryName(c.name))
@@ -133,8 +137,33 @@ export function loadVocabulary(): Promise<Word[]> {
   return pendingVocabulary;
 }
 
+/** Lazily derive and append sentencePhraseEntries (~16k phrases) on top of base vocabulary. */
+export function loadSentencePhrases(): Promise<Word[]> {
+  if (sentencePhrasesLoaded) return Promise.resolve(words);
+  if (!pendingSentencePhrases) {
+    pendingSentencePhrases = loadVocabulary().then(() => {
+      if (!sentencePhrasesLoaded) {
+        const phrases = sentencePhraseEntries(vocabularyData.entries).map((e) => entryToWord(e, vocabularyData.categories));
+        words.push(...phrases);
+        const loadedCollections = vocabularyData.categories
+          .map((c) => categoryName(c.name))
+          .filter((name) => words.some((w) => wordCollections(w).includes(name)))
+          .filter((name, index, names) => names.indexOf(name) === index)
+          .sort((a, b) => a.localeCompare(b));
+        collections.splice(0, collections.length, ...loadedCollections);
+        sentencePhrasesLoaded = true;
+      }
+      return words;
+    }).catch((err) => {
+      pendingSentencePhrases = null;
+      throw err;
+    });
+  }
+  return pendingSentencePhrases;
+}
+
 if (import.meta.env?.['VITEST']) {
-  await loadVocabulary();
+  await loadSentencePhrases();
 }
 /** Collections that actually contain records of the given list (e.g. only Words or only Phrases), keeping the global order. */
 export const collectionOptions = (items: Word[]): string[] =>

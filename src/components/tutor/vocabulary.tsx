@@ -44,7 +44,10 @@ const ADD_WORD_ENABLED = false;
 
 export function VocabularyPage({ initialQuery = '', initialWordId = '', tab, page, sort = 'rank', seed = 1, collection = 'All collections', subtopic = ALL_SUBTOPICS, level = 'All levels', status = 'All words', py = undefined, pos = 'All types', style = 'All styles', band = ALL_IDIOM_BANDS, bandUpTo = undefined, onWordOpen, onPageChange, onFiltersChange }: { initialQuery?: string; initialWordId?: string; sort?: Sort | undefined; seed?: number | undefined; tab?: 'word' | 'idiom' | 'phrase'; page?: number; collection?: string; subtopic?: string; level?: string; status?: string; py?: 'pinyin' | 'exact' | undefined; pos?: string; style?: string; band?: string; bandUpTo?: '1' | undefined; onWordOpen?: (id: string | null, page?: number) => void; onPageChange?: (page: number) => void; onFiltersChange?: (filters: Filters, replace?: boolean) => void } = {}) {
   useEnsureVocabulary();
-  const { items, saved, addWord, preferences } = useWorkspace();
+  const { items, saved, addWord, preferences, ensureSentencePhrases } = useWorkspace();
+  useEffect(() => {
+    if (tab === 'phrase' || initialWordId.startsWith('sentence-')) ensureSentencePhrases();
+  }, [tab, initialWordId, ensureSentencePhrases]);
   const detailLoading = useDetailLoading();
   const query = initialQuery;
   const [idiomsState, setIdiomsState] = useState<{ dataset: IdiomDataset; words: typeof items } | null>(null);

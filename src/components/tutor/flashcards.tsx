@@ -52,12 +52,15 @@ const idiomBandRangeLabel = (band: IdiomRankClass) => `${band.from.toLocaleStrin
 
 export function FlashcardsPage({ category: controlledCategory, collection: controlledCollection, subtopic: controlledSubtopic, level: controlledLevel, pos: controlledPos, usage: controlledUsage, strokes: controlledStrokes, saved: controlledSaved, usageUpTo: controlledUsageUpTo, strokesUpTo: controlledStrokesUpTo, style: controlledStyle, course: controlledCourse, lesson: controlledLesson, onFiltersChange }: Partial<FlashcardFilters> & { onFiltersChange?: (filters: FlashcardFilters) => void } = {}) {
   useEnsureVocabulary();
-  const { items, preferences, saved, toggleSaved, catalogVersion } = useWorkspace();
+  const { items, preferences, saved, toggleSaved, catalogVersion, ensureSentencePhrases } = useWorkspace();
   const [idiomWords, setIdiomWords] = useState<Word[]>([]);
   const [idiomRankClasses, setIdiomRankClasses] = useState<IdiomRankClass[]>([]);
   const [localFilters, setLocalFilters] = useState<FlashcardFilters>({ category: DEFAULT_FLASHCARD_KIND, collection: '', level: 'All levels', pos: 'All types', usage: '', strokes: '' });
   const applied: FlashcardFilters = { category: controlledCategory ?? localFilters.category, collection: controlledCollection ?? localFilters.collection ?? '', subtopic: controlledSubtopic ?? localFilters.subtopic ?? '', level: controlledLevel ?? localFilters.level, pos: controlledPos ?? localFilters.pos, usage: controlledUsage ?? localFilters.usage, strokes: controlledStrokes ?? localFilters.strokes, saved: controlledSaved ?? localFilters.saved, usageUpTo: controlledUsageUpTo ?? localFilters.usageUpTo, strokesUpTo: controlledStrokesUpTo ?? localFilters.strokesUpTo, style: controlledStyle ?? localFilters.style, course: controlledCourse ?? localFilters.course, lesson: controlledLesson ?? localFilters.lesson };
   const { category, level, pos, usage, strokes, usageUpTo, strokesUpTo } = applied;
+  useEffect(() => {
+    if (category === 'Phrases') ensureSentencePhrases();
+  }, [category, ensureSentencePhrases]);
   useEffect(() => {
     if (category !== 'Idioms' || idiomWords.length) return;
     let cancelled = false;
