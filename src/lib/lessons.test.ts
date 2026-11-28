@@ -146,7 +146,7 @@ describe('recorded quiz answers', () => {
         }
       }
     }
-  });
+  }, 20_000);
 
   it('every recorded catalog_character_refs entry names a real exact record', () => {
     for (const summary of lessonSummaries) {

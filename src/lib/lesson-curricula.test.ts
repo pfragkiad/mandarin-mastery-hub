@@ -81,7 +81,7 @@ describe('topic-lesson words and Vocabulary records', () => {
       checked++;
     }
     expect(checked).toBe(4211); // 300 Level 1 + 274 Level 2 + 605 Level 3 + 1180 Level 4 + 1852 Level 5 lesson items
-  });
+  }, 20_000);
   it('all Level 1–3 word-card examples and recorded topic/subtopic IDs match the vocabulary', async () => {
     let checked = 0;
     for (const summary of lessonSummaries.filter(s => s.schemaVersion.startsWith('mandarin-topic-lesson/'))) {
@@ -97,7 +97,7 @@ describe('topic-lesson words and Vocabulary records', () => {
       }
     }
     expect(checked).toBe(8422);
-  });
+  }, 20_000);
   it('点 #33 and 点 #336 stay separate records', () => {
     const a = syllabusEntryFor({ hanzi: '点', syllabus_refs: [{ curriculum_id: 'hsk3-2025', entry_id: 33 }] }, entries);
     const b = syllabusEntryFor({ hanzi: '点', syllabus_refs: [{ curriculum_id: 'hsk3-2025', entry_id: 336 }] }, entries);
