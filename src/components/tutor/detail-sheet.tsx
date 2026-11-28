@@ -19,22 +19,22 @@ export function detailSheetWidth(width: number, viewport: number): number {
 /** Shared display-only resize state. Dragging writes a CSS variable directly so
  * record content stays mounted; only release saves the preferred width. Browser
  * storage is restored after hydration, and CSS caps it on smaller screens. */
-export function useDetailSheetResize() {
+export function useDetailSheetResize(storageKey = 'tutor-detail-width') {
   const sheet = useRef<HTMLDivElement>(null);
   const drag = useRef<{ x: number; width: number } | null>(null);
   const [width, setWidth] = useState<number | null>(null);
   useEffect(() => {
     try {
-      const stored = Number(localStorage.getItem('tutor-detail-width'));
+      const stored = Number(localStorage.getItem(storageKey));
       if (Number.isFinite(stored) && stored >= 360) setWidth(stored);
     } catch { /* display storage is optional */ }
-  }, []);
+  }, [storageKey]);
   const save = (next: number | null) => {
     setWidth(next);
     if (next === null) sheet.current?.style.removeProperty('--detail-sheet-width');
     try {
-      if (next === null) localStorage.removeItem('tutor-detail-width');
-      else localStorage.setItem('tutor-detail-width', String(next));
+      if (next === null) localStorage.removeItem(storageKey);
+      else localStorage.setItem(storageKey, String(next));
     } catch { /* keep the current window usable without storage */ }
   };
   const apply = (next: number) => {
@@ -70,8 +70,8 @@ export function useDetailSheetResize() {
 }
 
 /** Identical width control for every reference window; receives the shared resize state. */
-export function DetailSheetResizeHandle({ resize }: { resize: ReturnType<typeof useDetailSheetResize> }) {
-  return <Button variant="ghost" size="icon" className="writer-resize-handle detail-sheet-resize" role="slider" aria-label="Resize detail window" aria-orientation="horizontal" aria-valuemin={360} aria-valuenow={resize.width ?? undefined} title="Drag to resize · double-click to reset" onPointerDown={resize.start} onPointerMove={resize.move} onPointerUp={resize.end} onPointerCancel={resize.end} onDoubleClick={resize.reset} onKeyDown={resize.key}><GripVertical aria-hidden="true"/></Button>;
+export function DetailSheetResizeHandle({ resize, label = 'Resize detail window' }: { resize: ReturnType<typeof useDetailSheetResize>; label?: string }) {
+  return <Button variant="ghost" size="icon" className="writer-resize-handle detail-sheet-resize" role="slider" aria-label={label} aria-orientation="horizontal" aria-valuemin={360} aria-valuenow={resize.width ?? undefined} title="Drag to resize · double-click to reset" onPointerDown={resize.start} onPointerMove={resize.move} onPointerUp={resize.end} onPointerCancel={resize.end} onDoubleClick={resize.reset} onKeyDown={resize.key}><GripVertical aria-hidden="true"/></Button>;
 }
 
 /** True below the width where the library's side detail column stacks under the cards. */

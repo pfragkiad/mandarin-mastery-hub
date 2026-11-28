@@ -7,6 +7,7 @@ import { searchAll, type GlobalPinyinMode } from '@/lib/site-search';
 import { SearchHitContent } from './search-hit-content';
 import { IncrementalList } from './incremental-list';
 import { PinyinSearchInput } from './filter-form';
+import { DetailSheetResizeHandle, useDetailSheetResize } from './detail-sheet';
 import { useWorkspace } from './workspace';
 
 /**
@@ -26,6 +27,7 @@ import { useWorkspace } from './workspace';
 export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChange: (open: boolean) => void }) {
   const navigate = useNavigate();
   const { preferences, items, catalogVersion, vocabularySearchWords, ensureVocabularySearch } = useWorkspace();
+  const resize = useDetailSheetResize('tutor-search-width');
   const [expanded, setExpanded] = useState(false);
   useEffect(() => {
     if (open) ensureVocabularySearch();
@@ -54,7 +56,7 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
     if (hit.kind === 'Word') navigate({ to: '/vocabulary', search: { q: hit.word.hanzi, word: hit.word.id } });
     else navigate({ to: '/characters', search: { tab: hit.kind === 'Radical' ? 'Radicals' : hit.kind === 'Component' ? 'Components' : 'Characters', character: hit.hanzi } });
   };
-  return <Dialog open={open} onOpenChange={onOpenChange}><DialogContent className={`global-search${expanded ? ' global-search-expanded' : ''}`}><DialogTitle className="font-display text-xl">Search everything</DialogTitle><DialogDescription>Words, characters, radicals, components, and phrases.</DialogDescription><form className="global-search-bar" onSubmit={e => { e.preventDefault(); apply(); }}><PinyinSearchInput autoFocus value={query} onChange={editQuery} py={py === 'any' ? undefined : py} onPyChange={next => setPy(next ?? 'any')} ariaLabel="Search everything" placeholder="Search Chinese, pinyin, or meaning…" onKeyDown={e => {
+  return <Dialog open={open} onOpenChange={onOpenChange}><DialogContent ref={resize.sheet} style={resize.width === null ? undefined : { ['--detail-sheet-width' as string]: `${resize.width}px` }} className={`global-search${expanded ? ' global-search-expanded' : ''}`}><DialogTitle className="font-display text-xl">Search everything</DialogTitle><DialogDescription>Words, characters, radicals, components, and phrases.</DialogDescription><form className="global-search-bar" onSubmit={e => { e.preventDefault(); apply(); }}><PinyinSearchInput autoFocus value={query} onChange={editQuery} py={py === 'any' ? undefined : py} onPyChange={next => setPy(next ?? 'any')} ariaLabel="Search everything" placeholder="Search Chinese, pinyin, or meaning…" onKeyDown={e => {
       // Enter is handled here, not by form submission: browsers skip implicit
       // submission while the Apply button is disabled, which would stop Enter
       // from opening the first result of an already-applied search.
@@ -64,5 +66,6 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
     }}/>{/* Apply appears only while there is something valid and new to search. */}{changed && <Button type="submit" variant="outline" className="global-search-apply"><Check/>Apply</Button>}{/* Can't type it? Draw it: opens the Hanzi finder. */}<Button type="button" variant="outline" className="global-search-draw" title="Draw a character to find it" aria-label="Draw a character to find it" onClick={() => { close(); navigate({ to: '/finder' }); }}><PenLine/><span className="sr-only sm:not-sr-only">Draw</span></Button></form>
     {applied.query.trim() === '' ? <p className="global-search-hint">Type, then press Apply or Enter to search. Press Enter again to open the first result.</p> : hits.length ? <div className="global-search-results" role="listbox" aria-label="Search results"><IncrementalList items={hits} resetKey={applied} renderItem={hit => <Button variant="ghost" type="button" key={hit.kind === 'Word' ? `w-${hit.word.id}` : `${hit.kind}-${hit.hanzi}`} className="hero-search-hit" role="option" aria-selected={false} onClick={() => openHit(hit)}><SearchHitContent hit={hit}/></Button>}/></div> : <p className="hero-search-empty">No matches yet — try a character, pinyin, or English meaning.</p>}
     {applied.query.trim() !== '' && hits.length > 0 && <div className="global-search-foot"><span>{!expanded && allHits.length > 50 ? `50 of ${allHits.length.toLocaleString()} matches` : `${allHits.length.toLocaleString()} ${allHits.length === 1 ? 'match' : 'matches'}`}</span><Button variant="ghost" type="button" aria-expanded={expanded} onClick={() => setExpanded(value => !value)}>{expanded ? <Minimize2/> : <Maximize2/>}{expanded ? 'Compact window' : 'Show all results'}</Button></div>}
+    <DetailSheetResizeHandle resize={resize} label="Resize search window"/>
   </DialogContent></Dialog>;
 }
