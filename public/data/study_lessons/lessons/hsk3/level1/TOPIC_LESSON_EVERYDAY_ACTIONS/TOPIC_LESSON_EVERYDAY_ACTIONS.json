@@ -1,0 +1,1256 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-everyday-actions",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Things We Do Every Day",
+    "subtitle": "Common Actions and Practical Verbs",
+    "description": "Recognize and use common verbs for everyday actions and routines.",
+    "slug": "everyday-actions"
+  },
+  "classification": {
+    "primary_topic_id": "daily-actions",
+    "topic_ids": [
+      "daily-actions"
+    ],
+    "tags": [
+      "routine",
+      "actions"
+    ],
+    "course_topic_refs": [],
+    "subtopic_ids": [
+      "everyday-routines",
+      "physical-actions"
+    ],
+    "primary_subtopic_id": null
+  },
+  "learning_objectives": [
+    "Describe common everyday actions.",
+    "Recognize actions of seeing, sitting, living and finding.",
+    "Distinguish related action verbs in context."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "Beginner Mandarin learners",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "中": "Characters:中",
+    "么": "Characters:么",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "住": "Characters:住",
+    "你": "Characters:你",
+    "候": "Characters:候",
+    "做": "Characters:做",
+    "儿": "Characters:儿",
+    "八": "Characters:八",
+    "冷": "Characters:冷",
+    "到": "Characters:到",
+    "包": "Characters:包",
+    "去": "Characters:去",
+    "友": "Characters:友",
+    "只": "Characters:只",
+    "叫": "Characters:叫",
+    "可": "Characters:可",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "商": "Characters:商",
+    "在": "Characters:在",
+    "坐": "Characters:坐",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "天": "Characters:天",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "妈": "Characters:妈",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "室": "Characters:室",
+    "小": "Characters:小",
+    "师": "Characters:师",
+    "店": "Characters:店",
+    "开": "Characters:开",
+    "很": "Characters:很",
+    "我": "Characters:我",
+    "所": "Characters:所",
+    "手": "Characters:手",
+    "打": "Characters:打",
+    "找": "Characters:找",
+    "教": "Characters:教",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "星": "Characters:星",
+    "朋": "Characters:朋",
+    "服": "Characters:服",
+    "期": "Characters:期",
+    "本": "Characters:本",
+    "机": "Characters:机",
+    "校": "Characters:校",
+    "桌": "Characters:桌",
+    "正": "Characters:正",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "点": "Characters:点",
+    "猫": "Characters:猫",
+    "玩": "Characters:玩",
+    "现": "Characters:现",
+    "生": "Characters:生",
+    "电": "Characters:电",
+    "的": "Characters:的",
+    "看": "Characters:看",
+    "知": "Characters:知",
+    "穿": "Characters:穿",
+    "第": "Characters:第",
+    "红": "Characters:红",
+    "给": "Characters:给",
+    "老": "Characters:老",
+    "衣": "Characters:衣",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "认": "Characters:认",
+    "识": "Characters:识",
+    "话": "Characters:话",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "课": "Characters:课",
+    "边": "Characters:边",
+    "这": "Characters:这",
+    "道": "Characters:道",
+    "那": "Characters:那",
+    "里": "Characters:里",
+    "门": "Characters:门",
+    "题": "Characters:题",
+    "东": "Characters:东",
+    "接": "Characters:接",
+    "收": "Characters:收",
+    "者": "Characters:者",
+    "西": "Characters:西"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Recognize and use common verbs for everyday actions and routines.",
+      "focus": "Describe common everyday actions."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-023",
+          "hanzi": "穿",
+          "pinyin": "chuān",
+          "meaning_en": "wear",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-023-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "今天我穿新衣服。",
+              "pinyin": "jīntiān wǒ chuān xīn yīfu.",
+              "english": "I am wearing new clothes today.",
+              "teaching_note": "穿 refers to wearing clothes; Chinese does not need a progressive form for the current outfit."
+            },
+            {
+              "id": "ex-023-2",
+              "style": "written",
+              "register": "polite_instruction",
+              "hanzi": "天气冷的时候，请多穿衣服。",
+              "pinyin": "tiānqì lěng de shíhou, qǐng duō chuān yīfu.",
+              "english": "When it is cold, please wear more clothes.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 23
+            }
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "primary_topic_id": "daily-actions"
+        },
+        {
+          "id": "w-061",
+          "hanzi": "给",
+          "pinyin": "gěi",
+          "meaning_en": "give; for",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "preposition"
+          ],
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-061-1",
+              "style": "conversational",
+              "register": "polite",
+              "hanzi": "可以给我一点儿水吗？",
+              "pinyin": "kěyǐ gěi wǒ yìdiǎnr shuǐ ma?",
+              "english": "Could you give me a little water?",
+              "teaching_note": ""
+            },
+            {
+              "id": "ex-061-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "老师给我们一本书。",
+              "pinyin": "lǎoshī gěi wǒmen yì běn shū.",
+              "english": "The teacher gives us a book.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 61
+            }
+          ],
+          "pos_note": "Verb meaning give, and a coverb/preposition meaning for/to.",
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "daily-actions"
+        },
+        {
+          "id": "w-088",
+          "hanzi": "见",
+          "pinyin": "jiàn",
+          "meaning_en": "see; meet",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-088-1",
+              "style": "conversational",
+              "register": "informal",
+              "hanzi": "明天见！",
+              "pinyin": "míngtiān jiàn!",
+              "english": "See you tomorrow!",
+              "teaching_note": "明天见 is a short, common parting expression meaning “see you tomorrow.”"
+            },
+            {
+              "id": "ex-088-2",
+              "style": "written",
+              "register": "written_dialogue",
+              "hanzi": "“星期一见！”她说。",
+              "pinyin": "“xīngqīyī jiàn!” tā shuō.",
+              "english": "\"See you on Monday!\" she said.",
+              "teaching_note": "Written dialogue: 见 is used naturally in a spoken exchange, rather than forced into formal prose."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 88
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "daily-actions"
+        },
+        {
+          "id": "w-091",
+          "hanzi": "叫",
+          "pinyin": "jiào",
+          "meaning_en": "be called; call",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "preposition"
+          ],
+          "topic_ids": [
+            "daily-actions",
+            "communication-social"
+          ],
+          "examples": [
+            {
+              "id": "ex-091-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "你叫什么名字？",
+              "pinyin": "nǐ jiào shénme míngzi?",
+              "english": "What is your name?",
+              "teaching_note": ""
+            },
+            {
+              "id": "ex-091-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "孩子们叫她妈妈。",
+              "pinyin": "háizimen jiào tā māma.",
+              "english": "The children call her Mom.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 91
+            }
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "primary_topic_id": "daily-actions"
+        },
+        {
+          "id": "w-097",
+          "hanzi": "开",
+          "pinyin": "kāi",
+          "meaning_en": "open",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "topic_ids": [
+            "daily-actions",
+            "home-objects",
+            "travel-transport"
+          ],
+          "examples": [
+            {
+              "id": "ex-097-1",
+              "style": "conversational",
+              "register": "polite",
+              "hanzi": "请开门。",
+              "pinyin": "qǐng kāi mén.",
+              "english": "Please open the door.",
+              "teaching_note": "请 softens the imperative; 开门 means open the door."
+            },
+            {
+              "id": "ex-097-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "商店早上八点开门。",
+              "pinyin": "shāngdiàn zǎoshang bā diǎn kāimén.",
+              "english": "The shop opens at eight in the morning.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 97
+            }
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "primary_topic_id": "daily-actions"
+        },
+        {
+          "id": "w-099",
+          "hanzi": "看",
+          "pinyin": "kàn",
+          "meaning_en": "look; watch",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "topic_ids": [
+            "daily-actions",
+            "leisure-media"
+          ],
+          "examples": [
+            {
+              "id": "ex-099-1",
+              "style": "conversational",
+              "register": "informal",
+              "hanzi": "你看，这本书很好。",
+              "pinyin": "nǐ kàn, zhè běn shū hěn hǎo.",
+              "english": "Look, this book is very good.",
+              "teaching_note": ""
+            },
+            {
+              "id": "ex-099-2",
+              "style": "written",
+              "register": "polite_instruction",
+              "hanzi": "请看这本中文书。",
+              "pinyin": "qǐng kàn zhè běn Zhōngwén shū.",
+              "english": "Please look at this Chinese book.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 99
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "daily-actions"
+        },
+        {
+          "id": "w-101",
+          "hanzi": "看见",
+          "pinyin": "kànjiàn",
+          "meaning_en": "catch sight of",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-101-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我看见一只猫。",
+              "pinyin": "wǒ kànjiàn yì zhī māo.",
+              "english": "I see a cat.",
+              "teaching_note": "看见 emphasizes successful visual perception; here the speaker spots a cat."
+            },
+            {
+              "id": "ex-101-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "从这里可以看见学校。",
+              "pinyin": "cóng zhèlǐ kěyǐ kànjiàn xuéxiào.",
+              "english": "You can see the school from here.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 101
+            }
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "primary_topic_id": "daily-actions"
+        },
+        {
+          "id": "w-214",
+          "hanzi": "玩",
+          "pinyin": "wán",
+          "meaning_en": "play",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "topic_ids": [
+            "daily-actions",
+            "leisure-media"
+          ],
+          "examples": [
+            {
+              "id": "ex-214-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "孩子们在玩。",
+              "pinyin": "háizimen zài wán.",
+              "english": "The children are playing.",
+              "teaching_note": "在 before 玩 marks ongoing play; 孩子们 refers to the children as a group."
+            },
+            {
+              "id": "ex-214-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "学生们下课后在外边玩。",
+              "pinyin": "xuéshēngmen xiàkè hòu zài wàibian wán.",
+              "english": "The students play outside after class.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 214
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "daily-actions"
+        },
+        {
+          "id": "w-278",
+          "hanzi": "找",
+          "pinyin": "zhǎo",
+          "meaning_en": "look for",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-278-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我在找我的手机。",
+              "pinyin": "wǒ zài zhǎo wǒ de shǒujī.",
+              "english": "I am looking for my phone.",
+              "teaching_note": "在 + 找 signals a search that is currently in progress."
+            },
+            {
+              "id": "ex-278-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "我去学校找老师。",
+              "pinyin": "wǒ qù xuéxiào zhǎo lǎoshī.",
+              "english": "I'm going to the school to find the teacher.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 278
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "daily-actions"
+        },
+        {
+          "id": "w-288",
+          "hanzi": "知道",
+          "pinyin": "zhīdào",
+          "meaning_en": "know",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "topic_ids": [
+            "daily-actions",
+            "school-language"
+          ],
+          "examples": [
+            {
+              "id": "ex-288-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我知道你的名字。",
+              "pinyin": "wǒ zhīdào nǐ de míngzi.",
+              "english": "I know your name.",
+              "teaching_note": "知道 means know a fact or piece of information, unlike 认识 for familiarity."
+            },
+            {
+              "id": "ex-288-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "老师知道我的名字。",
+              "pinyin": "lǎoshī zhīdào wǒ de míngzi.",
+              "english": "The teacher knows my name.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 288
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "daily-actions"
+        },
+        {
+          "id": "w-294",
+          "hanzi": "住",
+          "pinyin": "zhù",
+          "meaning_en": "live; reside",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "topic_ids": [
+            "daily-actions",
+            "places-directions"
+          ],
+          "examples": [
+            {
+              "id": "ex-294-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我住在这边。",
+              "pinyin": "wǒ zhù zài zhèbiān.",
+              "english": "I live over here.",
+              "teaching_note": ""
+            },
+            {
+              "id": "ex-294-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "现在很多学生住在学校里。",
+              "pinyin": "xiànzài hěn duō xuéshēng zhù zài xuéxiào lǐ.",
+              "english": "Many students now live at school.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 294
+            }
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "primary_topic_id": "daily-actions"
+        },
+        {
+          "id": "w-298",
+          "hanzi": "坐",
+          "pinyin": "zuò",
+          "meaning_en": "sit",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-298-1",
+              "style": "conversational",
+              "register": "polite",
+              "hanzi": "请坐在这里。",
+              "pinyin": "qǐng zuò zài zhèlǐ.",
+              "english": "Please sit here.",
+              "teaching_note": "请 makes the request polite; 坐在这里 includes an explicit location marker."
+            },
+            {
+              "id": "ex-298-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "学生们坐在教室里。",
+              "pinyin": "xuéshēngmen zuò zài jiàoshì lǐ.",
+              "english": "The students are sitting in the classroom.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 298
+            }
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "primary_topic_id": "daily-actions"
+        },
+        {
+          "id": "w-299",
+          "hanzi": "做",
+          "pinyin": "zuò",
+          "meaning_en": "do; make",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-299-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我今天要做什么？",
+              "pinyin": "wǒ jīntiān yào zuò shénme?",
+              "english": "What do I have to do today?",
+              "teaching_note": "做 means do or make; 什么 identifies the task not yet specified."
+            },
+            {
+              "id": "ex-299-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "现在做第一题。",
+              "pinyin": "xiànzài zuò dì yī tí.",
+              "english": "Now do question one.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 299
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "daily-actions"
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "g-99",
+        "title": "Watching and looking",
+        "explanation": "The perception verb combines with different objects for common actions.",
+        "example_id": "ex-099-1"
+      },
+      {
+        "id": "g-299",
+        "title": "Doing actions",
+        "explanation": "A broad everyday verb can describe performing an activity or task.",
+        "example_id": "ex-299-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-023-1",
+      "ex-023-2",
+      "ex-061-1",
+      "ex-061-2"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "q-16-1",
+          "kind": "selection",
+          "prompt": "Which expression means “wear”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "知道",
+              "pinyin": "zhīdào"
+            },
+            {
+              "id": "b",
+              "hanzi": "穿",
+              "pinyin": "chuān"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "The correct vocabulary entry means “wear”."
+        },
+        {
+          "id": "q-16-2",
+          "kind": "selection",
+          "prompt": "Which expression means “catch sight of”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "看见",
+              "pinyin": "kànjiàn"
+            },
+            {
+              "id": "b",
+              "hanzi": "住",
+              "pinyin": "zhù"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "The correct vocabulary entry means “catch sight of”."
+        },
+        {
+          "id": "q-16-3",
+          "kind": "selection",
+          "prompt": "Which expression means “do”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "坐",
+              "pinyin": "zuò"
+            },
+            {
+              "id": "b",
+              "hanzi": "做",
+              "pinyin": "zuò"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "The correct vocabulary entry means “do; make”."
+        },
+        {
+          "id": "q-16-4",
+          "kind": "comprehension",
+          "prompt": "In the example “今天我穿新衣服。” (jīntiān wǒ chuān xīn yīfu.), what is happening?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "I am wearing new clothes today.",
+          "explanation": "Use the complete sentence meaning as your guide."
+        },
+        {
+          "id": "q-16-5",
+          "kind": "production",
+          "prompt": "Write this in Mandarin: “When it is cold, please wear more clothes.”",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "天气冷的时候，请多穿衣服。 (tiānqì lěng de shíhou, qǐng duō chuān yīfu.)",
+          "explanation": "Compare your answer with the example and its tone-marked pinyin."
+        },
+        {
+          "id": "applied-reading-1",
+          "kind": "comprehension",
+          "prompt": "Reading comprehension: Why does Xiao Hong call a classmate?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "She cannot find her book.",
+          "explanation": "Check against the connected reading passage, not the vocabulary cards."
+        },
+        {
+          "id": "applied-reading-2",
+          "kind": "comprehension",
+          "prompt": "Reading comprehension: Where is the book?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "In the classroom.",
+          "explanation": "Check against the connected reading passage, not the vocabulary cards."
+        },
+        {
+          "id": "applied-speaking-1",
+          "kind": "production",
+          "prompt": "Say this aloud: Ask if a friend has seen your book.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "你看见我的书了吗？ (Nǐ kànjiàn wǒ de shū le ma?) — Have you seen my book?",
+          "explanation": "Illustrative answer. Other natural responses may be correct."
+        },
+        {
+          "id": "applied-speaking-2",
+          "kind": "production",
+          "prompt": "Say this aloud: Ask someone to hand you a book.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "请给我那本书。 (Qǐng gěi wǒ nà běn shū.) — Please give me that book.",
+          "explanation": "Illustrative answer. Other natural responses may be correct."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "vocabulary_display": "reference_only",
+      "dialogue": {
+        "title": "Things We Do Every Day",
+        "context_en": "Two people are getting ready to go out. Follow the order of activities and the difference between 看 (kàn) and 看见 (kànjiàn).",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "你在做什么？",
+            "pinyin": "Nǐ zài zuò shénme?",
+            "english": "What are you doing?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "我正在找我的手机。",
+            "pinyin": "Wǒ zhèngzài zhǎo wǒ de shǒujī.",
+            "english": "I am looking for my phone right now."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "你看见了吗？",
+            "pinyin": "Nǐ kànjiàn le ma?",
+            "english": "Have you seen it?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "看见了，在桌子上。",
+            "pinyin": "Kànjiàn le, zài zhuōzi shàng.",
+            "english": "Yes, I have; it is on the table."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Looking versus seeing",
+          "explanation_en": "看 (kàn) is the act of looking; 看见 (kànjiàn) expresses the result of perceiving visually. Searching with 找 (zhǎo) does not guarantee you find the object. The arrows show an action followed by the word for a successful result.",
+          "examples": [
+            {
+              "hanzi": "我在看外边。",
+              "pinyin": "Wǒ zài kàn wàibian.",
+              "english": "I am looking outside."
+            },
+            {
+              "hanzi": "我看见那只猫了。",
+              "pinyin": "Wǒ kànjiàn nà zhī māo le.",
+              "english": "I spotted that cat."
+            }
+          ],
+          "pattern_hanzi": "看 → 看见 / 找 → 找到",
+          "pattern_pinyin": "kàn → kànjiàn / zhǎo → zhǎodào",
+          "pattern_pseudo_translation": "看 → 看见 / 找 → 找到"
+        },
+        {
+          "id": "pattern-2",
+          "title": "Give and receive",
+          "explanation_en": "给 (gěi) can introduce a recipient before a noun phrase or, in simple requests, act as a verb meaning “give”.",
+          "examples": [
+            {
+              "hanzi": "请给我那本书。",
+              "pinyin": "Qǐng gěi wǒ nà běn shū.",
+              "english": "Please give me that book."
+            },
+            {
+              "hanzi": "我给朋友打电话。",
+              "pinyin": "Wǒ gěi péngyou dǎ diànhuà.",
+              "english": "I call a friend."
+            }
+          ],
+          "pattern_hanzi": "给 + 接收者 + 所给的东西",
+          "pattern_pinyin": "gěi + jiēshōuzhě + suǒ gěi de dōngxi",
+          "pattern_pseudo_translation": "给 + <recipient> + <thing given>"
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Switch the searched-for item while keeping the question and answer natural.",
+        "model": {
+          "hanzi": "你看见我的书了吗？",
+          "pinyin": "Nǐ kànjiàn wǒ de shū le ma?",
+          "english": "Have you seen my book?"
+        },
+        "substitutions": [
+          {
+            "cue_en": "phone",
+            "model_answer": {
+              "hanzi": "你看见我的手机了吗？",
+              "pinyin": "Nǐ kànjiàn wǒ de shǒujī le ma?",
+              "english": "Have you seen my phone?"
+            },
+            "id": "build-sub-01"
+          },
+          {
+            "cue_en": "bag",
+            "model_answer": {
+              "hanzi": "你看见我的包了吗？",
+              "pinyin": "Nǐ kànjiàn wǒ de bāo le ma?",
+              "english": "Have you seen my bag?"
+            },
+            "id": "build-sub-02"
+          }
+        ]
+      },
+      "reading": {
+        "title": "A short connected story",
+        "paragraphs": [
+          {
+            "hanzi": "小红今天要去学校。她找不到书，所以给同学打电话。同学说书在教室里。",
+            "pinyin": "Xiǎo Hóng jīntiān yào qù xuéxiào. Tā zhǎo bú dào shū, suǒyǐ gěi tóngxué dǎ diànhuà. Tóngxué shuō shū zài jiàoshì lǐ.",
+            "english": "Xiao Hong is going to school today. She cannot find her book, so she calls a classmate. The classmate says it is in the classroom."
+          }
+        ],
+        "questions": [
+          {
+            "prompt_en": "Why does Xiao Hong call a classmate?",
+            "answer_en": "She cannot find her book.",
+            "id": "reading-q-01"
+          },
+          {
+            "prompt_en": "Where is the book?",
+            "answer_en": "In the classroom.",
+            "id": "reading-q-02"
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Ask if a friend has seen your book.",
+          "model_answer": {
+            "hanzi": "你看见我的书了吗？",
+            "pinyin": "Nǐ kànjiàn wǒ de shū le ma?",
+            "english": "Have you seen my book?"
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Ask someone to hand you a book.",
+          "model_answer": {
+            "hanzi": "请给我那本书。",
+            "pinyin": "Qǐng gěi wǒ nà běn shū.",
+            "english": "Please give me that book."
+          }
+        }
+      ],
+      "common_pitfall": "Do not confuse 看 (kàn, look) with 看见 (kànjiàn, perceive/see). The result is expressed in the latter.",
+      "pronunciation_focus": "In 找不到 (zhǎo bú dào), 不 becomes bú before the fourth-tone 到 (dào).",
+      "review": {
+        "can_do": [
+          "Describe common everyday actions.",
+          "Recognize actions of seeing, sitting, living and finding.",
+          "Distinguish related action verbs in context."
+        ],
+        "entry_ids": [
+          61,
+          88,
+          99,
+          101,
+          278,
+          299
+        ]
+      }
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-everyday-actions--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-everyday-actions--dialogue",
+            "kind": "section",
+            "label": "Understand the conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-everyday-actions--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-everyday-actions--pattern--pattern-1",
+            "kind": "section",
+            "label": "Apply: Looking versus seeing",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-everyday-actions--pattern--pattern-2",
+            "kind": "section",
+            "label": "Apply: Give and receive",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-everyday-actions--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-everyday-actions--build--build-sub-01",
+            "kind": "reveal",
+            "label": "Build a sentence: phone",
+            "optional": false,
+            "target_id": "build-sub-01"
+          },
+          {
+            "id": "topic-everyday-actions--build--build-sub-02",
+            "kind": "reveal",
+            "label": "Build a sentence: bag",
+            "optional": false,
+            "target_id": "build-sub-02"
+          }
+        ]
+      },
+      {
+        "id": "topic-everyday-actions--section--reading",
+        "section_key": "reading",
+        "title": "Reading comprehension",
+        "checkpoints": [
+          {
+            "id": "topic-everyday-actions--read--reading-q-01",
+            "kind": "question",
+            "label": "Why does Xiao Hong call a classmate?",
+            "optional": false,
+            "target_id": "reading-q-01"
+          },
+          {
+            "id": "topic-everyday-actions--read--reading-q-02",
+            "kind": "question",
+            "label": "Where is the book?",
+            "optional": false,
+            "target_id": "reading-q-02"
+          }
+        ]
+      },
+      {
+        "id": "topic-everyday-actions--section--speaking",
+        "section_key": "speaking",
+        "title": "Speaking practice",
+        "checkpoints": [
+          {
+            "id": "topic-everyday-actions--speak--speaking-1",
+            "kind": "speaking",
+            "label": "Ask if a friend has seen your book.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-everyday-actions--speak--speaking-2",
+            "kind": "speaking",
+            "label": "Ask someone to hand you a book.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-everyday-actions--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Common pitfalls",
+        "checkpoints": [
+          {
+            "id": "topic-everyday-actions--pitfall",
+            "kind": "section",
+            "label": "Recognize the common pitfall",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-everyday-actions--section--pronunciation",
+        "section_key": "pronunciation",
+        "title": "Pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-everyday-actions--pronunciation",
+            "kind": "section",
+            "label": "Practice the pronunciation focus",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-everyday-actions--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-everyday-actions--review",
+            "kind": "review",
+            "label": "Complete the review checklist",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-everyday-actions--section--practice",
+        "section_key": "practice",
+        "title": "Practice & optional recall quizzes",
+        "checkpoints": [
+          {
+            "id": "topic-everyday-actions--quiz--q-16-1",
+            "kind": "practice",
+            "label": "Which expression means “wear”?",
+            "optional": true,
+            "target_id": "q-16-1"
+          },
+          {
+            "id": "topic-everyday-actions--quiz--q-16-2",
+            "kind": "practice",
+            "label": "Which expression means “catch sight of”?",
+            "optional": true,
+            "target_id": "q-16-2"
+          },
+          {
+            "id": "topic-everyday-actions--quiz--q-16-3",
+            "kind": "practice",
+            "label": "Which expression means “do”?",
+            "optional": true,
+            "target_id": "q-16-3"
+          },
+          {
+            "id": "topic-everyday-actions--quiz--q-16-4",
+            "kind": "practice",
+            "label": "In the example “今天我穿新衣服。” (jīntiān wǒ chuān xīn yīfu.), what is happening?",
+            "optional": false,
+            "target_id": "q-16-4"
+          },
+          {
+            "id": "topic-everyday-actions--quiz--q-16-5",
+            "kind": "practice",
+            "label": "Write this in Mandarin: “When it is cold, please wear more clothes.”",
+            "optional": false,
+            "target_id": "q-16-5"
+          },
+          {
+            "id": "topic-everyday-actions--quiz--applied-reading-1",
+            "kind": "practice",
+            "label": "Reading comprehension: Why does Xiao Hong call a classmate?",
+            "optional": false,
+            "target_id": "applied-reading-1"
+          },
+          {
+            "id": "topic-everyday-actions--quiz--applied-reading-2",
+            "kind": "practice",
+            "label": "Reading comprehension: Where is the book?",
+            "optional": false,
+            "target_id": "applied-reading-2"
+          },
+          {
+            "id": "topic-everyday-actions--quiz--applied-speaking-1",
+            "kind": "practice",
+            "label": "Say this aloud: Ask if a friend has seen your book.",
+            "optional": false,
+            "target_id": "applied-speaking-1"
+          },
+          {
+            "id": "topic-everyday-actions--quiz--applied-speaking-2",
+            "kind": "practice",
+            "label": "Say this aloud: Ask someone to hand you a book.",
+            "optional": false,
+            "target_id": "applied-speaking-2"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 25
+}

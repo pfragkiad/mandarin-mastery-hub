@@ -1,0 +1,2043 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-daily-actions-part-5",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Actions, Decisions & Conduct (Part 5)",
+    "subtitle": "Liking posts, publishing, inventing, reacting, and preventing",
+    "description": "Talk about liking online posts, regular checks, losing items, inventing, speaking at meetings, fining, reacting, and preventing risks.",
+    "slug": "hsk5-daily-actions-part-5"
+  },
+  "classification": {
+    "primary_topic_id": "daily-actions",
+    "topic_ids": [
+      "daily-actions"
+    ],
+    "tags": [
+      "actions",
+      "media",
+      "prevention"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "everyday-routines",
+    "subtopic_ids": [
+      "everyday-routines"
+    ]
+  },
+  "learning_objectives": [
+    "Discuss digital and public actions: 点赞, 发表, 发布, 发明, 发起, and 发言.",
+    "Handle routines, contrasts, and prevention: 调, 定期, 丢失, 冻, 独立, 断, 堆, 对比, 躲, 罚, 罚款, 反应, 反映, 防, and 防止."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "业": "Characters:业",
+    "东": "Characters:东",
+    "丢": "Characters:丢",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "乱": "Characters:乱",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "些": "Characters:些",
+    "京": "Characters:京",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "仓": "Characters:仓",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "份": "Characters:份",
+    "休": "Characters:休",
+    "会": "Characters:会",
+    "伤": "Characters:伤",
+    "但": "Characters:但",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "依": "Characters:依",
+    "保": "Characters:保",
+    "修": "Characters:修",
+    "倒": "Characters:倒",
+    "候": "Characters:候",
+    "倡": "Characters:倡",
+    "停": "Characters:停",
+    "偶": "Characters:偶",
+    "偷": "Characters:偷",
+    "儿": "Characters:儿",
+    "元": "Characters:元",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "具": "Characters:具",
+    "养": "Characters:养",
+    "冒": "Characters:冒",
+    "冰": "Characters:冰",
+    "决": "Characters:决",
+    "况": "Characters:况",
+    "冷": "Characters:冷",
+    "冻": "Characters:冻",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "刚": "Characters:刚",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "刻": "Characters:刻",
+    "力": "Characters:力",
+    "办": "Characters:办",
+    "功": "Characters:功",
+    "动": "Characters:动",
+    "励": "Characters:励",
+    "北": "Characters:北",
+    "区": "Characters:区",
+    "即": "Characters:即",
+    "原": "Characters:原",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "及": "Characters:及",
+    "友": "Characters:友",
+    "反": "Characters:反",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "受": "Characters:受",
+    "另": "Characters:另",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "台": "Characters:台",
+    "司": "Characters:司",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "告": "Characters:告",
+    "员": "Characters:员",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "品": "Characters:品",
+    "商": "Characters:商",
+    "喜": "Characters:喜",
+    "器": "Characters:器",
+    "回": "Characters:回",
+    "因": "Characters:因",
+    "团": "Characters:团",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "坏": "Characters:坏",
+    "培": "Characters:培",
+    "堆": "Characters:堆",
+    "境": "Characters:境",
+    "备": "Characters:备",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "失": "Characters:失",
+    "头": "Characters:头",
+    "套": "Characters:套",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妥": "Characters:妥",
+    "子": "Characters:子",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "安": "Characters:安",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "害": "Characters:害",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "尔": "Characters:尔",
+    "就": "Characters:就",
+    "居": "Characters:居",
+    "屋": "Characters:屋",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "已": "Characters:已",
+    "布": "Characters:布",
+    "师": "Characters:师",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "并": "Characters:并",
+    "庆": "Characters:庆",
+    "库": "Characters:库",
+    "应": "Characters:应",
+    "店": "Characters:店",
+    "异": "Characters:异",
+    "式": "Characters:式",
+    "张": "Characters:张",
+    "当": "Characters:当",
+    "往": "Characters:往",
+    "待": "Characters:待",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "志": "Characters:志",
+    "忙": "Characters:忙",
+    "快": "Characters:快",
+    "忽": "Characters:忽",
+    "怎": "Characters:怎",
+    "思": "Characters:思",
+    "总": "Characters:总",
+    "息": "Characters:息",
+    "情": "Characters:情",
+    "惯": "Characters:惯",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "愿": "Characters:愿",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "戴": "Characters:戴",
+    "户": "Characters:户",
+    "找": "Characters:找",
+    "技": "Characters:技",
+    "把": "Characters:把",
+    "护": "Characters:护",
+    "报": "Characters:报",
+    "拍": "Characters:拍",
+    "损": "Characters:损",
+    "据": "Characters:据",
+    "排": "Characters:排",
+    "推": "Characters:推",
+    "措": "Characters:措",
+    "提": "Characters:提",
+    "摔": "Characters:摔",
+    "改": "Characters:改",
+    "政": "Characters:政",
+    "故": "Characters:故",
+    "效": "Characters:效",
+    "数": "Characters:数",
+    "整": "Characters:整",
+    "文": "Characters:文",
+    "料": "Characters:料",
+    "断": "Characters:断",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "施": "Characters:施",
+    "无": "Characters:无",
+    "既": "Characters:既",
+    "旦": "Characters:旦",
+    "旧": "Characters:旧",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "映": "Characters:映",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "暴": "Characters:暴",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "期": "Characters:期",
+    "本": "Characters:本",
+    "术": "Characters:术",
+    "机": "Characters:机",
+    "杂": "Characters:杂",
+    "杜": "Characters:杜",
+    "来": "Characters:来",
+    "极": "Characters:极",
+    "果": "Characters:果",
+    "枝": "Characters:枝",
+    "查": "Characters:查",
+    "树": "Characters:树",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "根": "Characters:根",
+    "案": "Characters:案",
+    "桌": "Characters:桌",
+    "检": "Characters:检",
+    "棒": "Characters:棒",
+    "楚": "Characters:楚",
+    "檐": "Characters:檐",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "款": "Characters:款",
+    "止": "Characters:止",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "比": "Characters:比",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "求": "Characters:求",
+    "河": "Characters:河",
+    "沿": "Characters:沿",
+    "法": "Characters:法",
+    "注": "Characters:注",
+    "活": "Characters:活",
+    "测": "Characters:测",
+    "消": "Characters:消",
+    "清": "Characters:清",
+    "渐": "Characters:渐",
+    "温": "Characters:温",
+    "湖": "Characters:湖",
+    "滑": "Characters:滑",
+    "满": "Characters:满",
+    "灌": "Characters:灌",
+    "灯": "Characters:灯",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "片": "Characters:片",
+    "版": "Characters:版",
+    "物": "Characters:物",
+    "特": "Characters:特",
+    "独": "Characters:独",
+    "环": "Characters:环",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "甚": "Characters:甚",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "白": "Characters:白",
+    "百": "Characters:百",
+    "的": "Characters:的",
+    "盔": "Characters:盔",
+    "省": "Characters:省",
+    "看": "Characters:看",
+    "眼": "Characters:眼",
+    "着": "Characters:着",
+    "睛": "Characters:睛",
+    "知": "Characters:知",
+    "研": "Characters:研",
+    "示": "Characters:示",
+    "社": "Characters:社",
+    "祝": "Characters:祝",
+    "禁": "Characters:禁",
+    "种": "Characters:种",
+    "积": "Characters:积",
+    "程": "Characters:程",
+    "稳": "Characters:稳",
+    "究": "Characters:究",
+    "突": "Characters:突",
+    "立": "Characters:立",
+    "章": "Characters:章",
+    "第": "Characters:第",
+    "等": "Characters:等",
+    "策": "Characters:策",
+    "管": "Characters:管",
+    "系": "Characters:系",
+    "紧": "Characters:紧",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "绝": "Characters:绝",
+    "统": "Characters:统",
+    "绳": "Characters:绳",
+    "网": "Characters:网",
+    "罚": "Characters:罚",
+    "考": "Characters:考",
+    "者": "Characters:者",
+    "肉": "Characters:肉",
+    "能": "Characters:能",
+    "至": "Characters:至",
+    "致": "Characters:致",
+    "获": "Characters:获",
+    "行": "Characters:行",
+    "表": "Characters:表",
+    "被": "Characters:被",
+    "西": "Characters:西",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "规": "Characters:规",
+    "视": "Characters:视",
+    "言": "Characters:言",
+    "警": "Characters:警",
+    "计": "Characters:计",
+    "让": "Characters:让",
+    "议": "Characters:议",
+    "记": "Characters:记",
+    "许": "Characters:许",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "评": "Characters:评",
+    "试": "Characters:试",
+    "话": "Characters:话",
+    "该": "Characters:该",
+    "说": "Characters:说",
+    "谁": "Characters:谁",
+    "调": "Characters:调",
+    "象": "Characters:象",
+    "货": "Characters:货",
+    "资": "Characters:资",
+    "赛": "Characters:赛",
+    "赞": "Characters:赞",
+    "走": "Characters:走",
+    "赶": "Characters:赶",
+    "起": "Characters:起",
+    "超": "Characters:超",
+    "路": "Characters:路",
+    "躲": "Characters:躲",
+    "车": "Characters:车",
+    "轮": "Characters:轮",
+    "软": "Characters:软",
+    "输": "Characters:输",
+    "过": "Characters:过",
+    "迎": "Characters:迎",
+    "运": "Characters:运",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "违": "Characters:违",
+    "连": "Characters:连",
+    "选": "Characters:选",
+    "逐": "Characters:逐",
+    "通": "Characters:通",
+    "速": "Characters:速",
+    "造": "Characters:造",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "采": "Characters:采",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "锁": "Characters:锁",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "队": "Characters:队",
+    "防": "Characters:防",
+    "际": "Characters:际",
+    "降": "Characters:降",
+    "随": "Characters:随",
+    "障": "Characters:障",
+    "雨": "Characters:雨",
+    "需": "Characters:需",
+    "面": "Characters:面",
+    "音": "Characters:音",
+    "须": "Characters:须",
+    "预": "Characters:预",
+    "频": "Characters:频",
+    "题": "Characters:题",
+    "风": "Characters:风",
+    "餐": "Characters:餐",
+    "骑": "Characters:骑",
+    "鼓": "Characters:鼓"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "21 HSK 5 verbs for publishing, public speaking, contrasting, and risk prevention.",
+      "focus": "Contrast 发表 (\"publish/express\" an article or opinion) with 发布 (\"release/issue\" official news/products) and 发言 (\"speak at a meeting\"), plus 反应 (\"reaction\") vs. 反映 (\"reflect/report feedback\")."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2277",
+          "hanzi": "点赞",
+          "pinyin": "diǎnzàn",
+          "meaning_en": "to like; to give a thumbs-up",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2277-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "喜欢的话就点赞吧。",
+              "pinyin": "Xǐhuan dehuà jiù diǎnzàn ba.",
+              "english": "If you like it, give it a thumbs-up.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2277-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这段视频获得了很多网友的点赞。",
+              "pinyin": "Zhè duàn shìpín huòdé le hěn duō wǎngyǒu de diǎnzàn.",
+              "english": "This video received many likes from online viewers.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2277
+            }
+          ]
+        },
+        {
+          "id": "w-2284",
+          "hanzi": "调",
+          "pinyin": "diào",
+          "meaning_en": "to transfer",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2284-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "听说你要调到北京去了？",
+              "pinyin": "Tīngshuō nǐ yào diào dào Běijīng qù le?",
+              "english": "I hear you're being transferred to Beijing?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2284-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "经理决定把他调到另一部门工作。",
+              "pinyin": "Jīnglǐ juédìng bǎ tā diào dào lìng yī bùmén gōngzuò.",
+              "english": "The manager decided to transfer him to another department.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2284
+            }
+          ]
+        },
+        {
+          "id": "w-2286",
+          "hanzi": "定期",
+          "pinyin": "dìngqī",
+          "meaning_en": "regularly; at fixed intervals",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adjective"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2286-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你平时会定期体检吗？",
+              "pinyin": "Nǐ píngshí huì dìngqī tǐjiǎn ma?",
+              "english": "Do you get regular checkups?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2286-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校定期向学生公布考试安排。",
+              "pinyin": "Xuéxiào dìngqī xiàng xuéshēng gōngbù kǎoshì ānpái.",
+              "english": "The school publishes exam schedules at regular intervals.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2286
+            }
+          ]
+        },
+        {
+          "id": "w-2287",
+          "hanzi": "丢失",
+          "pinyin": "diūshī",
+          "meaning_en": "to lose; to misplace",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2287-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我的护照丢失了。",
+              "pinyin": "Wǒ de hùzhào diūshī le.",
+              "english": "I've lost my passport.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2287-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "发现文件丢失后，她立即报告了情况。",
+              "pinyin": "Fāxiàn wénjiàn diūshī hòu, tā lìjí bàogào le qíngkuàng.",
+              "english": "After discovering the missing documents, she reported the situation immediately.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2287
+            }
+          ]
+        },
+        {
+          "id": "w-2291",
+          "hanzi": "冻",
+          "pinyin": "dòng",
+          "meaning_en": "to freeze",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2291-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "肉都冻住了。",
+              "pinyin": "Ròu dōu dòng zhù le.",
+              "english": "The meat is frozen solid.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2291-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "气温下降后，湖面逐渐冻住了。",
+              "pinyin": "Qìwēn xiàjiàng hòu, hú miàn zhújiàn dòng zhù le.",
+              "english": "As temperatures fell, the lake's surface gradually froze.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2291
+            }
+          ]
+        },
+        {
+          "id": "w-2295",
+          "hanzi": "独立",
+          "pinyin": "dúlì",
+          "meaning_en": "independent",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adjective"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2295-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "她从小就很独立。",
+              "pinyin": "Tā cóngxiǎo jiù hěn dúlì.",
+              "english": "She has been independent since childhood.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2295-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生应逐渐培养独立思考的能力。",
+              "pinyin": "Xuéshēng yīng zhújiàn péiyǎng dúlì sīkǎo de nénglì.",
+              "english": "Students should gradually develop the ability to think independently.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2295
+            }
+          ]
+        },
+        {
+          "id": "w-2303",
+          "hanzi": "断",
+          "pinyin": "duàn",
+          "meaning_en": "to break",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2303-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这根绳子断了。",
+              "pinyin": "Zhè gēn shéng zi duàn le.",
+              "english": "This rope snapped.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2303-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "因为风太大，一根树枝突然断了。",
+              "pinyin": "Yīnwèi fēng tài dà, yī gēn shùzhī tūrán duàn le.",
+              "english": "A branch suddenly snapped in the strong wind.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2303
+            }
+          ]
+        },
+        {
+          "id": "w-2304",
+          "hanzi": "堆",
+          "pinyin": "duī",
+          "meaning_en": "to pile up",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun",
+            "classifier"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2304-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "桌上堆了好多书。",
+              "pinyin": "Zhuō shàng duī le hǎoduō shū.",
+              "english": "There are piles of books on the desk.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2304-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "仓库里堆满了等待运输的货物。",
+              "pinyin": "Cāng kù lǐ duī mǎn le děngdài yùnshū de huòwù.",
+              "english": "The warehouse was piled with goods awaiting transport.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2304
+            }
+          ]
+        },
+        {
+          "id": "w-2306",
+          "hanzi": "对比",
+          "pinyin": "duìbǐ",
+          "meaning_en": "to contrast",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2306-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把这两张照片对比一下。",
+              "pinyin": "Bǎ zhè liǎng zhāng zhàopiàn duìbǐ yíxià.",
+              "english": "Compare these two photos.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2306-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "文章通过对比说明了两种方案的差异。",
+              "pinyin": "Wénzhāng tōngguò duìbǐ shuōmíng le liǎng zhǒng fāng'àn de chà yì.",
+              "english": "The article used comparison to illustrate the differences between the two plans.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2306
+            }
+          ]
+        },
+        {
+          "id": "w-2312",
+          "hanzi": "躲",
+          "pinyin": "duǒ",
+          "meaning_en": "to hide",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2312-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "快躲到屋里！",
+              "pinyin": "Kuài duǒ dào wū lǐ!",
+              "english": "Quick, hide inside!",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2312-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "孩子们躲在树后等朋友来找。",
+              "pinyin": "Háizi men duǒ zài shù hòu děng péngyou lái zhǎo.",
+              "english": "The children hid behind the tree, waiting for their friends to find them.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2312
+            }
+          ]
+        },
+        {
+          "id": "w-2316",
+          "hanzi": "发表",
+          "pinyin": "fābiǎo",
+          "meaning_en": "to issue",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2316-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你发表过文章吗？",
+              "pinyin": "Nǐ fābiǎo guo wénzhāng ma?",
+              "english": "Have you published an article?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2316-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究人员在杂志上发表了新的论文。",
+              "pinyin": "Yánjiū rényuán zài zázhì shàng fābiǎo le xīn de lùnwén.",
+              "english": "The researcher published a new paper in a journal.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2316
+            }
+          ]
+        },
+        {
+          "id": "w-2317",
+          "hanzi": "发布",
+          "pinyin": "fābù",
+          "meaning_en": "to release",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2317-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "消息什么时候发布？",
+              "pinyin": "Xiāoxi shénme shíhou fābù?",
+              "english": "When will the announcement be released?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2317-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "有关部门已正式发布最新统计数据。",
+              "pinyin": "Yǒuguān bùmén yǐ zhèngshì fābù zuì xīn tǒngjì shùjù.",
+              "english": "The relevant authorities have officially published the latest statistics.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2317
+            }
+          ]
+        },
+        {
+          "id": "w-2320",
+          "hanzi": "发明",
+          "pinyin": "fāmíng",
+          "meaning_en": "to invent",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2320-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "谁发明了这个东西？",
+              "pinyin": "Shéi / shuí fāmíng le zhège dōngxi?",
+              "english": "Who invented this?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2320-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这种技术是当地工程师发明的。",
+              "pinyin": "Zhè zhǒng jìshù shì dāngdì gōngchéngshī fāmíng de.",
+              "english": "This technology was invented by local engineers.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2320
+            }
+          ]
+        },
+        {
+          "id": "w-2321",
+          "hanzi": "发起",
+          "pinyin": "fāqǐ",
+          "meaning_en": "to originate",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2321-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这次活动是谁发起的？",
+              "pinyin": "Zhè cì huódòng shì shéi / shuí fāqǐ de?",
+              "english": "Who initiated this event?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2321-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "几名学生发起了保护环境的活动。",
+              "pinyin": "Jǐ míng xuéshēng fāqǐ le bǎohù huánjìng de huódòng.",
+              "english": "Several students launched an environmental protection campaign.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2321
+            }
+          ]
+        },
+        {
+          "id": "w-2322",
+          "hanzi": "发言",
+          "pinyin": "fāyán",
+          "meaning_en": "to make a speech",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2322-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "轮到你发言了。",
+              "pinyin": "Lún dào nǐ fāyán le.",
+              "english": "It's your turn to speak.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2322-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "代表们在会议上依次发言。",
+              "pinyin": "Dàibiǎo men zài huìyì shàng yī cì fāyán.",
+              "english": "The delegates spoke in turn at the meeting.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2322
+            }
+          ]
+        },
+        {
+          "id": "w-2324",
+          "hanzi": "罚",
+          "pinyin": "fá",
+          "meaning_en": "to punish; to fine",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2324-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他会被罚吗？",
+              "pinyin": "Tā huì bèi fá ma?",
+              "english": "Will he be punished?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2324-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "因为违反规定，他被罚了两百元。",
+              "pinyin": "Yīnwèi wéifǎn guīdìng, tā bèi fá le liǎngbǎi yuán.",
+              "english": "He was fined 200 yuan for breaking the rules.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2324
+            }
+          ]
+        },
+        {
+          "id": "w-2325",
+          "hanzi": "罚款",
+          "pinyin": "fákuǎn",
+          "meaning_en": "to fine",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2325-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "乱停车会被罚款吗？",
+              "pinyin": "Luàn tíngchē huì bèi fákuǎn ma?",
+              "english": "Will illegal parking result in a fine?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2325-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "司机因超速被罚款两百元。",
+              "pinyin": "Sījī yīn chāosù bèi fákuǎn liǎng bǎi yuán.",
+              "english": "The driver was fined 200 yuan for speeding.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2325
+            }
+          ]
+        },
+        {
+          "id": "w-2333",
+          "hanzi": "反应",
+          "pinyin": "fǎnyìng",
+          "meaning_en": "to react",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2333-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他有什么反应？",
+              "pinyin": "Tā yǒu shénme fǎnyìng?",
+              "english": "What was his reaction?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2333-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "居民对新政策的反应总体积极。",
+              "pinyin": "Jūmín duì xīn zhèng cè de fǎnyìng zǒngtǐ jījí.",
+              "english": "The residents' overall response to the new policy was positive.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2333
+            }
+          ]
+        },
+        {
+          "id": "w-2334",
+          "hanzi": "反映",
+          "pinyin": "fǎnyìng",
+          "meaning_en": "to mirror",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2334-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这反映了什么问题？",
+              "pinyin": "Zhè fǎnyìng le shénme wèntí?",
+              "english": "What problem does this reflect?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2334-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "调查数据反映了居民的实际需求。",
+              "pinyin": "Diàochá shùjù fǎnyìng le jūmín de shíjì xūqiú.",
+              "english": "The survey data reflect residents' real needs.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2334
+            }
+          ]
+        },
+        {
+          "id": "w-2340",
+          "hanzi": "防",
+          "pinyin": "fáng",
+          "meaning_en": "to guard against; to prevent; to protect against",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2340-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "出门记得锁门，得防着小偷。",
+              "pinyin": "Chūmén jìde suǒmén, děi fángzhe xiǎotōu.",
+              "english": "Remember to lock the door when you go out. You have to watch out for thieves.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2340-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "沿河居民须防河水倒灌。",
+              "pinyin": "Yánhé jūmín xū fáng héshuǐ dàoguàn.",
+              "english": "Residents along the river should take precautions against river water backing up into the area.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2340
+            }
+          ]
+        },
+        {
+          "id": "w-2341",
+          "hanzi": "防止",
+          "pinyin": "fángzhǐ",
+          "meaning_en": "to prevent",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2341-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "怎么防止感冒？",
+              "pinyin": "Zěnme fángzhǐ gǎnmào?",
+              "english": "How can we prevent catching a cold?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2341-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校采取措施防止学生受伤。",
+              "pinyin": "Xuéxiào cǎiqǔ cuòshī fángzhǐ xuéshēng shòushāng.",
+              "english": "The school took measures to prevent students from being injured.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2341
+            }
+          ]
+        },
+        {
+          "id": "w-1014",
+          "hanzi": "保护",
+          "pinyin": "bǎohù",
+          "meaning_en": "protect",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1014-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "要保护眼睛！",
+              "pinyin": "Yào bǎohù yǎnjing!",
+              "english": "Protect your eyes!",
+              "teaching_note": "Short Anki-focused spoken use of 保护; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1014-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我们应该保护环境。",
+              "pinyin": "Wǒmen yīnggāi bǎohù huánjìng.",
+              "english": "We should protect the environment.",
+              "teaching_note": "Plain descriptive or narrative use of 保护; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1014
+            }
+          ]
+        },
+        {
+          "id": "w-1590",
+          "hanzi": "庆祝",
+          "pinyin": "qìngzhù",
+          "meaning_en": "celebrate",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1590-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "一起庆祝吧！",
+              "pinyin": "Yìqǐ qìngzhù ba!",
+              "english": "Let's celebrate together!",
+              "teaching_note": "Short Anki-focused spoken use of 庆祝; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1590-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们庆祝比赛取得成功。",
+              "pinyin": "Tāmen qìngzhù bǐsài qǔdé chénggōng.",
+              "english": "They celebrated winning the game.",
+              "teaching_note": "Plain descriptive or narrative use of 庆祝; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1590
+            }
+          ]
+        },
+        {
+          "id": "w-1757",
+          "hanzi": "推出",
+          "pinyin": "tuīchū",
+          "meaning_en": "launch; introduce",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1757-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "新书推出了吗？",
+              "pinyin": "Xīn shū tuīchū le ma?",
+              "english": "Has the new book been launched?",
+              "teaching_note": "Short Anki-focused spoken use of 推出; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1757-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公司今年推出了一个新商品。",
+              "pinyin": "Gōngsī jīnnián tuīchū le yí ge xīn shāngpǐn.",
+              "english": "The company launched a new product this year.",
+              "teaching_note": "Plain descriptive or narrative use of 推出; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1757
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 点赞 (diǎnzàn)",
+        "explanation": "点赞 (diǎnzàn) means “to like; to give a thumbs-up” (verb).",
+        "example_id": "ex-2277-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 调 (diào)",
+        "explanation": "调 (diào) means “to transfer” (verb).",
+        "example_id": "ex-2284-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2277-1",
+      "ex-2284-1",
+      "ex-2286-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What is the most hassle-free way to protect machinery or personal files?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Regular inspection / checking (定期检查).",
+          "explanation": "Paragraph 1 says 定期检查都是最省事的保护办法."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 发布 or 发表, 反映, and 防止.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "社区发布了防滑提示，并欢迎居民随时反映路面结冰情况，防止行人摔倒。",
+          "explanation": "Use announcement and prevention verbs."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which verb means \"to invent\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "发表",
+              "pinyin": "fābiǎo",
+              "meaning_en": "publish/express"
+            },
+            {
+              "id": "b",
+              "hanzi": "发明",
+              "pinyin": "fāmíng",
+              "meaning_en": "invent"
+            },
+            {
+              "id": "c",
+              "hanzi": "发起",
+              "pinyin": "fāqǐ",
+              "meaning_en": "initiate"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "发明 means to invent."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb means \"to prevent\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "防止",
+              "pinyin": "fángzhǐ",
+              "meaning_en": "prevent"
+            },
+            {
+              "id": "b",
+              "hanzi": "丢失",
+              "pinyin": "diūshī",
+              "meaning_en": "lose"
+            },
+            {
+              "id": "c",
+              "hanzi": "对比",
+              "pinyin": "duìbǐ",
+              "meaning_en": "compare"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "防止 means to prevent."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which verb means \"to give a thumbs-up / like online\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "发言",
+              "pinyin": "fāyán",
+              "meaning_en": "speak"
+            },
+            {
+              "id": "b",
+              "hanzi": "点赞",
+              "pinyin": "diǎnzàn",
+              "meaning_en": "like/thumbs-up"
+            },
+            {
+              "id": "c",
+              "hanzi": "罚款",
+              "pinyin": "fákuǎn",
+              "meaning_en": "fine"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "点赞 means to like online."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Releasing an App and Checking User Feedback",
+        "context_en": "Two colleagues talk about releasing a product update, gathering user feedback, and regular maintenance.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "咱们的新软件版本昨天正式发布后，网上点赞的人好多，连专家也发表了好评！",
+            "pinyin": "Zánmen de xīn ruǎnjiàn bǎnběn zuótiān zhèngshì fābù hòu, wǎngshàng diǎnzàn de rén hǎo duō, lián zhuānjiā yě fābiǎo le hǎopíng!",
+            "english": "After our new software version officially released yesterday, lots of people liked it online, and even experts published favorable reviews!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "太棒了！不过用户也反映了一些小问题，比如定期备份偶尔会中断，咱们得赶紧对比旧版找原因，防止数据丢失。",
+            "pinyin": "Tài bàng le! Búguò yònghù yě fǎnyìng le yìxiē xiǎo wèntí, bǐrú dìngqī bèifèn ǒu’ěr huì zhōngduàn, zánmen děi gǎnjǐn duìbǐ jiùbǎn zhǎo yuányīn, fángzhǐ shùjù diūshī.",
+            "english": "Awesome! Yet users also reported a few minor issues, like scheduled backups occasionally cutting off—we need to compare with the old version right away to prevent data loss."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "明白！明天技术会我第一个发言，把大家的反应和改进方案说清楚。",
+            "pinyin": "Míngtiān jìshùhuì wǒ dì-yī ge fāyán, bǎ dàjiā de fǎnyìng hé gǎijìn fāng’àn shuō qīngchu.",
+            "english": "Got it! At tomorrow’s tech meeting I’ll speak first to explain everyone’s reactions and the improvement plan clearly."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，桌上那堆测试机我也调好参数了。外面这么冷别冻着，早点儿回去独立休息吧！",
+            "pinyin": "Hǎo, zhuōshang nà duī cèshìjī wǒ yě tiáohǎo cānshù le. Wàimiàn zhème lěng bié dòngzháo, zǎodiǎnr huíqù dúlì xiūxi ba!",
+            "english": "Okay, I’ve also adjusted parameters on that pile of test devices on the desk. It’s so cold outside—don’t freeze, head back early to rest!"
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Distinguishing 发-verbs: 发表 / 发布 / 发明 / 发起 / 发言",
+          "explanation_en": "发表 = publish article / express opinion, 发布 = release official info/software/weather alerts, 发明 = invent, 发起 = initiate/launch an event, 发言 = give a speech/speak up.",
+          "pattern_hanzi": "发表 + 意见 / 发布 + 通知 / 发明 + 工具 / 发起 + 活动",
+          "pattern_pinyin": "fābiǎo + yìjiàn / fābù + tōngzhì / fāmíng + gōngjù / fāqǐ + huódòng",
+          "pattern_pseudo_translation": "express + opinion / release + notice / invent + tool / initiate + activity",
+          "examples": [
+            {
+              "hanzi": "气象台刚发布了大风预警，大家出门要注意防风。",
+              "pinyin": "Qìxiàngtái gāng fābù le dàfēng yùjǐng, dàjiā chūmén yào zhùyì fángfēng.",
+              "english": "The weather station just issued a gale warning; watch out for wind when going out."
+            },
+            {
+              "hanzi": "她在环保志愿者发起的倡议下点赞并积极参与。",
+              "pinyin": "Tā zài huánbǎo zhìyuànzhě fāqǐ de chàngyì xià diǎnzàn bìng jījí cānyù.",
+              "english": "She liked and actively joined the initiative launched by environmental volunteers."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Reporting vs. reacting: 反映 vs. 反应, and preventing with 防止",
+          "explanation_en": "反映 = reflect a situation or report an issue to someone; 反应 = react/response; 防止 = prevent something bad from happening.",
+          "pattern_hanzi": "向 + <Leader> + 反映 + 问题 / 防止 + <Risk> + 发生",
+          "pattern_pinyin": "xiàng + <Leader> + fǎnyìng + wèntí / fángzhǐ + <Risk> + fāshēng",
+          "pattern_pseudo_translation": "to + <Leader> + report + issue / prevent + <Risk> + happen",
+          "examples": [
+            {
+              "hanzi": "居民向社区反映了路灯坏了的情况，物业很快来修好了。",
+              "pinyin": "Jūmín xiàng shèqū fǎnyìng le lùdēng huài le de qíngkuàng, wùyè hěn kuài lái xiūhǎo le.",
+              "english": "Residents reported the broken streetlight to the community, and property management soon fixed it."
+            },
+            {
+              "hanzi": "骑电动车戴头盔能有效防止意外伤害。",
+              "pinyin": "Qí diàndòngchē dài tóukuī néng yǒuxiào fángzhǐ yìwài shānghài.",
+              "english": "Wearing a helmet while riding an e-bike effectively prevents accidental injury."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 定期, 丢失, 对比, 躲, and 罚 / 罚款.",
+        "model": {
+          "hanzi": "对比这两套方案后，大家一致选了更稳妥的那套。",
+          "pinyin": "Duìbǐ zhè liǎng tào fāng’àn hòu, dàjiā yízhì xuǎn le gèng wěntuǒ de nà tào.",
+          "english": "After comparing these two plans, everyone unanimously chose the steadier one."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say illegal parking will result in a fine.",
+            "model_answer": {
+              "hanzi": "在禁止停车的路段乱停会被罚款。",
+              "pinyin": "Zài jìnzhǐ tíngchē de lùduàn luàntíng huì bèi fákuǎn.",
+              "english": "Parking illegally in a no-parking zone will incur a fine."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say we should back up files regularly so nothing gets lost.",
+            "model_answer": {
+              "hanzi": "要养成定期备份的习惯，防止文件丢失。",
+              "pinyin": "Yào yǎngchéng dìngqī bèifèn de xíguàn, fángzhǐ wénjiàn diūshī.",
+              "english": "Form the habit of backing up regularly to prevent losing files."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say when it started pouring, pedestrians ducked under the shop eaves.",
+            "model_answer": {
+              "hanzi": "突然下起暴雨，行人们连忙躲到商店屋檐下。",
+              "pinyin": "Tūrán xiàqǐ bàoyǔ, xíngrénmen liánmáng duǒdào shāngdiàn wūyán xià.",
+              "english": "When torrential rain suddenly fell, pedestrians hurried to shelter under shop eaves."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Why Regular Maintenance Prevents Big Losses",
+        "paragraphs": [
+          {
+            "hanzi": "无论是使用机器设备，还是管理个人文件，定期检查都是最省事的保护办法。很多问题在刚出现时，往往只是一点儿小故障，但如果忽视不理，就可能突然中断工作，甚至造成资料丢失。",
+            "pinyin": "Wúlùn shì shǐyòng jīqì shèbèi, háishi guǎnlǐ gèrén wénjiàn, dìngqī jiǎnchá dōu shì zuì shěngshì de bǎohù bànfǎ. Hěn duō wèntí zài gāng chūxiàn shí, wǎngwǎng zhǐshì yìdiǎnr xiǎo gùzhàng, dàn rúguǒ hūshì bù lǐ, jiù kěnéng tūrán zhōngduàn gōngzuò, shènzhì zàochéng zīliào diūshī.",
+            "english": "Whether using machinery or managing personal files, regular inspection is the most hassle-free protection. When many issues first appear they are often just tiny glitches, yet if ignored they can suddenly interrupt work or even cause data loss."
+          },
+          {
+            "hanzi": "因此，许多团队都会对比不同周期的检查效果，并鼓励成员一旦发现异常就及时反映，绝不躲避问题。这样既能防微杜渐、防止更大损失，也能让整个系统独立稳定地运行下去。",
+            "pinyin": "Yīncǐ, xǔduō tuánduì dōu huì duìbǐ bùtóng zhōuqī de jiǎnchá xiàoguǒ, bìng gǔlì chéngyuán yídàn fāxiàn yìcháng jiù jíshí fǎnyìng, jué bù duǒbì wèntí. Zhèyàng jì néng fángwēi-dùjiàn, fángzhǐ gèng dà sǔnshī, yě néng ràng zhěnggè xìtǒng dúlì wěndìng de yùnxíng xiàqù.",
+            "english": "Therefore, many teams compare inspection results across cycles and encourage members to report anomalies promptly rather than avoiding problems. This prevents bigger losses early and keeps the whole system running independently and steadily."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What can happen if a tiny glitch is ignored?",
+            "answer_en": "It can suddenly interrupt work or even cause data loss."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What do teams encourage members to do as soon as they spot an anomaly?",
+            "answer_en": "Report it promptly and never avoid the problem (及时反映，绝不躲避问题)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Talk about something you saw online using 点赞, 发布, and 对比.",
+          "model_answer": {
+            "hanzi": "我昨晚看了一个对比中外早餐的视频，拍得特别用心，我立刻给作者点了赞。",
+            "pinyin": "Wǒ zuówǎn kàn le yí ge duìbǐ Zhōng-wài zǎocān de shìpín, pāi de tèbié yòngxīn, wǒ lìkè gěi zuòzhě diǎn le zàn.",
+            "english": "Last night I watched a video comparing Chinese and foreign breakfasts; it was so well made I immediately liked it."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Explain a habit that prevents mistakes or losses using 定期, 防止, and 丢失.",
+          "model_answer": {
+            "hanzi": "我习惯定期整理桌面和备份文件，这样能有效防止重要资料丢失。",
+            "pinyin": "Wǒ xíguàn dìngqī zhěnglǐ zhuōmiàn hé bèifèn wénjiàn, zhèyàng néng yǒuxiào fángzhǐ zhòngyào zīliào diūshī.",
+            "english": "I’m used to tidying my desk and backing up files regularly, which effectively prevents losing important materials."
+          }
+        }
+      ],
+      "common_pitfall": "调 is tiáo (2nd tone, \"adjust/harmonize\": 调整, 调音量) and diào (4th tone, \"transfer/shift\": 调动, 调走).",
+      "pronunciation_focus": "反应 (fǎnyìng) and 反映 (fǎnyìng) are homophones; 罚款 (fákuǎn) moves from 2nd to 3rd tone.",
+      "review": {
+        "can_do": [
+          "Distinguish 发表, 发布, 发明, 发起, and 发言.",
+          "Contrast 反应 (reaction) and 反映 (reflect/report).",
+          "Use 定期, 对比, 丢失, 防止, and 罚款."
+        ],
+        "entry_ids": [
+          2277,
+          2284,
+          2286,
+          2287,
+          2291,
+          2295,
+          2303,
+          2304,
+          2306,
+          2312,
+          2316,
+          2317,
+          2320,
+          2321,
+          2322,
+          2324,
+          2325,
+          2333,
+          2334,
+          2340,
+          2341
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-daily-actions-part-5--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-daily-actions-part-5--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-daily-actions-part-5--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-daily-actions-part-5--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Distinguishing 发-verbs: 发表 / 发布 / 发明 / 发起 / 发言",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-5--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Reporting vs. reacting: 反映 vs. 反应, and preventing with 防止",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-daily-actions-part-5--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-daily-actions-part-5--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say illegal parking will result in a fine.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-5--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say we should back up files regularly so nothing gets lost.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-5--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say when it started pouring, pedestrians ducked under the shop eaves.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-daily-actions-part-5--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-daily-actions-part-5--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What can happen if a tiny glitch is ignored?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-5--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What do teams encourage members to do as soon as they spot an anomaly?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-daily-actions-part-5--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-daily-actions-part-5--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Talk about something you saw online using 点赞, 发布, and 对比.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-5--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Explain a habit that prevents mistakes or losses using 定期, 防止, and 丢失.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-daily-actions-part-5--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-daily-actions-part-5--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-daily-actions-part-5--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-daily-actions-part-5--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-5--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-5--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to invent\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-5--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to prevent\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-5--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to give a thumbs-up / like onl",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-daily-actions-part-5--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-daily-actions-part-5--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 24
+}

@@ -1,0 +1,2028 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-family-ties-and-generations",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Family Ties, Generations & Marriage",
+    "subtitle": "Weddings, spouses, maternal grandparents, love, and family bonds",
+    "description": "Talk about weddings, brides and grooms, maternal grandparents, family affection, romantic love, heartbreak, and divorce.",
+    "slug": "hsk5-family-ties-and-generations"
+  },
+  "classification": {
+    "primary_topic_id": "family-relationships",
+    "topic_ids": [
+      "family-relationships"
+    ],
+    "tags": [
+      "family",
+      "weddings",
+      "relationships"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Name family members and generations: 儿女, 夫妇, 老公, 老婆, 姥姥, 姥爷, 亲人, 太太, 外公, 外婆, and 子女.",
+    "Talk about weddings and romance: 宝贝, 婚礼, 恋爱, 失恋, 离婚, 新郎, 新娘, and 新人.",
+    "Express affection and bonds: 亲, 亲朋好友, 亲情, and 热爱."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "丰": "Characters:丰",
+    "临": "Characters:临",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "举": "Characters:举",
+    "么": "Characters:么",
+    "之": "Characters:之",
+    "乐": "Characters:乐",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "乡": "Characters:乡",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "互": "Characters:互",
+    "五": "Characters:五",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "京": "Characters:京",
+    "亮": "Characters:亮",
+    "亲": "Characters:亲",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "付": "Characters:付",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "份": "Characters:份",
+    "会": "Characters:会",
+    "位": "Characters:位",
+    "低": "Characters:低",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "依": "Characters:依",
+    "保": "Characters:保",
+    "信": "Characters:信",
+    "俩": "Characters:俩",
+    "候": "Characters:候",
+    "假": "Characters:假",
+    "做": "Characters:做",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "八": "Characters:八",
+    "公": "Characters:公",
+    "共": "Characters:共",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "再": "Characters:再",
+    "写": "Characters:写",
+    "决": "Characters:决",
+    "准": "Characters:准",
+    "减": "Characters:减",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "刚": "Characters:刚",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "北": "Characters:北",
+    "十": "Characters:十",
+    "单": "Characters:单",
+    "南": "Characters:南",
+    "即": "Characters:即",
+    "厉": "Characters:厉",
+    "厚": "Characters:厚",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "又": "Characters:又",
+    "友": "Characters:友",
+    "双": "Characters:双",
+    "受": "Characters:受",
+    "口": "Characters:口",
+    "叫": "Characters:叫",
+    "台": "Characters:台",
+    "司": "Characters:司",
+    "吃": "Characters:吃",
+    "各": "Characters:各",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "哄": "Characters:哄",
+    "哪": "Characters:哪",
+    "商": "Characters:商",
+    "啊": "Characters:啊",
+    "回": "Characters:回",
+    "团": "Characters:团",
+    "园": "Characters:园",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坐": "Characters:坐",
+    "坚": "Characters:坚",
+    "培": "Characters:培",
+    "壁": "Characters:壁",
+    "备": "Characters:备",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "夫": "Characters:夫",
+    "失": "Characters:失",
+    "头": "Characters:头",
+    "女": "Characters:女",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "妇": "Characters:妇",
+    "妈": "Characters:妈",
+    "妻": "Characters:妻",
+    "始": "Characters:始",
+    "姐": "Characters:姐",
+    "姥": "Characters:姥",
+    "娘": "Characters:娘",
+    "婆": "Characters:婆",
+    "婚": "Characters:婚",
+    "子": "Characters:子",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "宝": "Characters:宝",
+    "实": "Characters:实",
+    "害": "Characters:害",
+    "家": "Characters:家",
+    "宾": "Characters:宾",
+    "对": "Characters:对",
+    "封": "Characters:封",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "己": "Characters:己",
+    "师": "Characters:师",
+    "希": "Characters:希",
+    "带": "Characters:带",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "幸": "Characters:幸",
+    "店": "Characters:店",
+    "开": "Characters:开",
+    "张": "Characters:张",
+    "当": "Characters:当",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "忙": "Characters:忙",
+    "快": "Characters:快",
+    "怕": "Characters:怕",
+    "恋": "Characters:恋",
+    "情": "Characters:情",
+    "惜": "Characters:惜",
+    "惯": "Characters:惯",
+    "感": "Characters:感",
+    "慢": "Characters:慢",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "戚": "Characters:戚",
+    "才": "Characters:才",
+    "把": "Characters:把",
+    "抽": "Characters:抽",
+    "择": "Characters:择",
+    "排": "Characters:排",
+    "搬": "Characters:搬",
+    "故": "Characters:故",
+    "教": "Characters:教",
+    "散": "Characters:散",
+    "整": "Characters:整",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "旅": "Characters:旅",
+    "无": "Characters:无",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "春": "Characters:春",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "暖": "Characters:暖",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "望": "Characters:望",
+    "期": "Characters:期",
+    "末": "Characters:末",
+    "机": "Characters:机",
+    "来": "Characters:来",
+    "极": "Characters:极",
+    "棋": "Characters:棋",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "步": "Characters:步",
+    "母": "Characters:母",
+    "每": "Characters:每",
+    "气": "Characters:气",
+    "氛": "Characters:氛",
+    "汉": "Characters:汉",
+    "没": "Characters:没",
+    "注": "Characters:注",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "浓": "Characters:浓",
+    "深": "Characters:深",
+    "温": "Characters:温",
+    "漂": "Characters:漂",
+    "热": "Characters:热",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "爱": "Characters:爱",
+    "父": "Characters:父",
+    "爷": "Characters:爷",
+    "特": "Characters:特",
+    "独": "Characters:独",
+    "王": "Characters:王",
+    "玩": "Characters:玩",
+    "环": "Characters:环",
+    "现": "Characters:现",
+    "珍": "Characters:珍",
+    "琴": "Characters:琴",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "疼": "Characters:疼",
+    "的": "Characters:的",
+    "盛": "Characters:盛",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "睡": "Characters:睡",
+    "碌": "Characters:碌",
+    "示": "Characters:示",
+    "礼": "Characters:礼",
+    "祝": "Characters:祝",
+    "神": "Characters:神",
+    "福": "Characters:福",
+    "离": "Characters:离",
+    "积": "Characters:积",
+    "程": "Characters:程",
+    "立": "Characters:立",
+    "站": "Characters:站",
+    "笑": "Characters:笑",
+    "等": "Characters:等",
+    "简": "Characters:简",
+    "管": "Characters:管",
+    "精": "Characters:精",
+    "纷": "Characters:纷",
+    "终": "Characters:终",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "老": "Characters:老",
+    "聊": "Characters:聊",
+    "职": "Characters:职",
+    "聚": "Characters:聚",
+    "育": "Characters:育",
+    "能": "Characters:能",
+    "脸": "Characters:脸",
+    "自": "Characters:自",
+    "般": "Characters:般",
+    "节": "Characters:节",
+    "苦": "Characters:苦",
+    "菜": "Characters:菜",
+    "营": "Characters:营",
+    "落": "Characters:落",
+    "蛋": "Characters:蛋",
+    "行": "Characters:行",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "觉": "Characters:觉",
+    "让": "Characters:让",
+    "训": "Characters:训",
+    "讲": "Characters:讲",
+    "许": "Characters:许",
+    "论": "Characters:论",
+    "该": "Characters:该",
+    "语": "Characters:语",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "课": "Characters:课",
+    "谅": "Characters:谅",
+    "谈": "Characters:谈",
+    "谢": "Characters:谢",
+    "贝": "Characters:贝",
+    "贵": "Characters:贵",
+    "贺": "Characters:贺",
+    "赶": "Characters:赶",
+    "起": "Characters:起",
+    "身": "Characters:身",
+    "轻": "Characters:轻",
+    "辈": "Characters:辈",
+    "辛": "Characters:辛",
+    "边": "Characters:边",
+    "过": "Characters:过",
+    "迎": "Characters:迎",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "送": "Characters:送",
+    "选": "Characters:选",
+    "邀": "Characters:邀",
+    "那": "Characters:那",
+    "郎": "Characters:郎",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "钢": "Characters:钢",
+    "钱": "Characters:钱",
+    "错": "Characters:错",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "闹": "Characters:闹",
+    "陪": "Characters:陪",
+    "隔": "Characters:隔",
+    "难": "Characters:难",
+    "雨": "Characters:雨",
+    "靠": "Characters:靠",
+    "面": "Characters:面",
+    "音": "Characters:音",
+    "顾": "Characters:顾",
+    "题": "Characters:题",
+    "额": "Characters:额",
+    "风": "Characters:风",
+    "饭": "Characters:饭",
+    "馨": "Characters:馨",
+    "验": "Characters:验"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "23 HSK 5 words for family roles, weddings, romance, and deep affection.",
+      "focus": "Note regional/register pairs: 姥姥 / 姥爷 (northern colloquial) vs. 外婆 / 外公 (southern/standard) for maternal grandmother/grandfather."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2021",
+          "hanzi": "宝贝",
+          "pinyin": "bǎobèi",
+          "meaning_en": "darling; treasure",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2021-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "宝贝，快来吃饭。",
+              "pinyin": "Bǎobèi, kuài lái chī fàn.",
+              "english": "Sweetheart, come eat.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2021-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "妈妈把孩子当作宝贝。",
+              "pinyin": "Māma bǎ háizi dàngzuò bǎobèi.",
+              "english": "The mother treats her child as a treasure.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2021
+            }
+          ]
+        },
+        {
+          "id": "w-2313",
+          "hanzi": "儿女",
+          "pinyin": "érnǚ",
+          "meaning_en": "children; sons and daughters",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2313-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "她有两个儿女。",
+              "pinyin": "Tā yǒu liǎng gè érnǚ.",
+              "english": "She has two children.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2313-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "许多父母希望儿女能够独立生活。",
+              "pinyin": "Xǔduō fùmǔ xīwàng érnǚ nénggòu dúlì shēnghuó.",
+              "english": "Many parents hope their children can live independently.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2313
+            }
+          ]
+        },
+        {
+          "id": "w-2365",
+          "hanzi": "夫妇",
+          "pinyin": "fūfù",
+          "meaning_en": "a (married) couple",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2365-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那对夫妇住在隔壁。",
+              "pinyin": "Nà duì fūfù zhù zài gé bì.",
+              "english": "That couple lives next door.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2365-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "一对年老夫妇在公园里慢慢散步。",
+              "pinyin": "Yī duì nián lǎo fūfù zài gōngyuán lǐ màn màn sànbù.",
+              "english": "An elderly couple walked slowly through the park.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2365
+            }
+          ]
+        },
+        {
+          "id": "w-2513",
+          "hanzi": "婚礼",
+          "pinyin": "hūnlǐ",
+          "meaning_en": "wedding ceremony",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2513-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的婚礼什么时候办？",
+              "pinyin": "Nǐ de hūnlǐ shénme shíhou bàn?",
+              "english": "When is your wedding?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2513-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们在家乡举行了一场简单的婚礼。",
+              "pinyin": "Tāmen zài jiāxiāng jǔxíng le yī chǎng jiǎndān de hūnlǐ.",
+              "english": "They held a simple wedding ceremony in their hometown.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2513
+            }
+          ]
+        },
+        {
+          "id": "w-2686",
+          "hanzi": "老公",
+          "pinyin": "lǎogōng",
+          "meaning_en": "(coll.) husomeoneand",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2686-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "她老公在外地工作。",
+              "pinyin": "Tā lǎogōng zài wàidì gōngzuò.",
+              "english": "Her husband works out of town.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2686-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她和老公一起经营一家小店。",
+              "pinyin": "Tā hé lǎogōng yìqǐ jīngyíng yī jiā xiǎo diàn.",
+              "english": "She and her husband run a small shop together.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2686
+            }
+          ]
+        },
+        {
+          "id": "w-2687",
+          "hanzi": "老婆",
+          "pinyin": "lǎopo",
+          "meaning_en": "(coll.) wife",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2687-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你老婆今天来吗？",
+              "pinyin": "Nǐ lǎopo jīntiān lái ma?",
+              "english": "Is your wife coming today?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2687-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他和老婆商量了搬家的事情。",
+              "pinyin": "Tā hé lǎopo shāngliang le bānjiā de shìqing.",
+              "english": "He discussed moving house with his wife.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2687
+            }
+          ]
+        },
+        {
+          "id": "w-2688",
+          "hanzi": "姥姥",
+          "pinyin": "lǎolao",
+          "meaning_en": "(coll.) mother's mother",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2688-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我姥姥今年八十了。",
+              "pinyin": "Wǒ lǎolao jīnnián bā shí le.",
+              "english": "My maternal grandmother is eighty this year.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2688-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "假期里，孩子们去看望姥姥。",
+              "pinyin": "Jiàqī lǐ, háizi men qù kànwàng lǎolao.",
+              "english": "During the holidays, the children visited their maternal grandmother.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2688
+            }
+          ]
+        },
+        {
+          "id": "w-2689",
+          "hanzi": "姥爷",
+          "pinyin": "lǎoye",
+          "meaning_en": "maternal grandfather (dialectal)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2689-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我姥爷会做饭。",
+              "pinyin": "Wǒ lǎoye huì zuò fàn.",
+              "english": "My maternal grandfather can cook.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2689-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "姥爷给孩子讲了许多年轻时的故事。",
+              "pinyin": "Lǎoye gěi háizi jiǎng le xǔduō niánqīng shí de gùshi.",
+              "english": "Grandpa told the child many stories from his youth.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2689
+            }
+          ]
+        },
+        {
+          "id": "w-2698",
+          "hanzi": "离婚",
+          "pinyin": "líhūn",
+          "meaning_en": "to divorce",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2698-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "听说他们离婚了。",
+              "pinyin": "Tīngshuō tāmen líhūn le.",
+              "english": "I heard they got divorced.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2698-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "双方决定离婚后共同照顾孩子。",
+              "pinyin": "Shuāngfāng juédìng líhūn hòu gòngtóng zhàogù háizi.",
+              "english": "After deciding to divorce, both parties agreed to care for the children.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2698
+            }
+          ]
+        },
+        {
+          "id": "w-2716",
+          "hanzi": "恋爱",
+          "pinyin": "liàn’ài",
+          "meaning_en": "(romantic) love",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2716-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他们在恋爱吗？",
+              "pinyin": "Tāmen zài liàn'ài ma?",
+              "english": "Are they in a relationship?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2716-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "两人在大学期间开始恋爱。",
+              "pinyin": "Liǎng rén zài dàxué qījiān kāishǐ liàn'ài.",
+              "english": "The two began dating while at university.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2716
+            }
+          ]
+        },
+        {
+          "id": "w-2878",
+          "hanzi": "亲",
+          "pinyin": "qīn",
+          "meaning_en": "close; dear; intimate; to kiss",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "verb"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2878-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "来，让妈妈亲一下！",
+              "pinyin": "Lái, ràng māma qīn yīxià!",
+              "english": "Come here and let Mommy give you a kiss!",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2878-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她轻轻地亲了亲孩子的额头。",
+              "pinyin": "Tā qīng qīng de qīn le qīn háizi de é tóu.",
+              "english": "She gently kissed the child's forehead.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2878
+            }
+          ]
+        },
+        {
+          "id": "w-2880",
+          "hanzi": "亲朋好友",
+          "pinyin": "qīnpéng-hǎoyǒu",
+          "meaning_en": "friends and family",
+          "primary_pos_id": "fixed-expression",
+          "pos_ids": [
+            "fixed-expression"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2880-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "亲朋好友都来了。",
+              "pinyin": "Qīnpéng-hǎoyǒu dōu lái le.",
+              "english": "Friends and family have all arrived.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2880-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "婚礼邀请了双方的亲朋好友。",
+              "pinyin": "Hūnlǐ yāoqǐng le shuāngfāng de qīnpéng-hǎoyǒu.",
+              "english": "The wedding invited friends and relatives from both sides.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2880
+            }
+          ]
+        },
+        {
+          "id": "w-2882",
+          "hanzi": "亲情",
+          "pinyin": "qīnqíng",
+          "meaning_en": "family affection; family bonds",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2882-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "不管离家多远，亲情都是最重要的。",
+              "pinyin": "Bùguǎn lí jiā duō yuǎn, qīnqíng dōu shì zuì zhòngyào de.",
+              "english": "No matter how far you are from home, family bonds matter most.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2882-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "故事展现了父母与孩子之间深厚的亲情。",
+              "pinyin": "Gùshi zhǎnxiàn le fùmǔ yǔ háizi zhījiān shēnhòu de qīnqíng.",
+              "english": "The story portrays deep familial affection between parents and children.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2882
+            }
+          ]
+        },
+        {
+          "id": "w-2883",
+          "hanzi": "亲人",
+          "pinyin": "qīnrén",
+          "meaning_en": "one's close relatives",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2883-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我的亲人都住在这里。",
+              "pinyin": "Wǒ de qīnrén dōu zhù zài zhèlǐ.",
+              "english": "My relatives all live here.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2883-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "春节期间，许多人会回家与亲人团聚。",
+              "pinyin": "Chūn jié qījiān, xǔduō rén huì huí jiā yǔ qīnrén tuán jù.",
+              "english": "During Spring Festival, many people return home to reunite with relatives.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2883
+            }
+          ]
+        },
+        {
+          "id": "w-2913",
+          "hanzi": "热爱",
+          "pinyin": "rè’ài",
+          "meaning_en": "to love ardently",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2913-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我很热爱自己的工作。",
+              "pinyin": "Wǒ hěn rè'ài zìjǐ de gōngzuò.",
+              "english": "I really love my work.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2913-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "许多年轻人热爱自然，积极参加环保活动。",
+              "pinyin": "Xǔduō niánqīng rén rè'ài zìrán, jījí cānjiā huánbǎo huódòng.",
+              "english": "Many young people love nature and actively take part in environmental protection.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2913
+            }
+          ]
+        },
+        {
+          "id": "w-3003",
+          "hanzi": "失恋",
+          "pinyin": "shīliàn",
+          "meaning_en": "to lose one's love",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3003-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "听说他最近失恋了。",
+              "pinyin": "Tīngshuō tā zuìjìn shīliàn le.",
+              "english": "I heard he recently went through a breakup.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3003-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "失恋以后，她决定把更多时间用在学习上。",
+              "pinyin": "Shīliàn yǐhòu, tā juédìng bǎ gèng duō shíjiān yòng zài xuéxí shàng.",
+              "english": "After the breakup, she decided to spend more time studying.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3003
+            }
+          ]
+        },
+        {
+          "id": "w-3103",
+          "hanzi": "太太",
+          "pinyin": "tàitai",
+          "meaning_en": "married woman",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3103-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "王太太在家吗？",
+              "pinyin": "Wáng tàitai zài jiā ma?",
+              "english": "Is Mrs. Wang at home?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3103-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这位先生和他的太太一起旅行。",
+              "pinyin": "Zhè wèi xiānsheng hé tā de tàitai yìqǐ lǚxíng.",
+              "english": "The gentleman is traveling with his wife.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3103
+            }
+          ]
+        },
+        {
+          "id": "w-3168",
+          "hanzi": "外公",
+          "pinyin": "wàigōng",
+          "meaning_en": "(coll.) mother's father",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3168-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我外公会下棋。",
+              "pinyin": "Wǒ wàigōng huì xià qí.",
+              "english": "My maternal grandfather can play chess.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3168-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "每个假期，他都会去看望外公。",
+              "pinyin": "Měi gè jiàqī, tā dōu huì qù kànwàng wàigōng.",
+              "english": "He visits his maternal grandfather every holiday.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3168
+            }
+          ]
+        },
+        {
+          "id": "w-3170",
+          "hanzi": "外婆",
+          "pinyin": "wàipó",
+          "meaning_en": "(coll.) mother's mother",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3170-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我外婆住在北京。",
+              "pinyin": "Wǒ wàipó zhù zài běi jīng.",
+              "english": "My maternal grandmother lives in Beijing.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3170-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "外婆常给孩子讲以前的故事。",
+              "pinyin": "Wàipó cháng gěi háizi jiǎng yǐqián de gùshi.",
+              "english": "Grandmother often tells the child stories from the past.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3170
+            }
+          ]
+        },
+        {
+          "id": "w-3279",
+          "hanzi": "新郎",
+          "pinyin": "xīnláng",
+          "meaning_en": "bridegroom",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3279-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "新郎在门口等着。",
+              "pinyin": "Xīnláng zài ménkǒu děng zhe.",
+              "english": "The bridegroom is waiting at the entrance.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3279-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "婚礼开始前，新郎向来宾表示欢迎。",
+              "pinyin": "Hūnlǐ kāishǐ qián, xīnláng xiàng lái bīn biǎoshì huānyíng.",
+              "english": "The groom welcomed the guests before the wedding.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3279
+            }
+          ]
+        },
+        {
+          "id": "w-3280",
+          "hanzi": "新娘",
+          "pinyin": "xīnniáng",
+          "meaning_en": "bride",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3280-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "新娘今天真漂亮。",
+              "pinyin": "Xīnniáng jīntiān zhēn piàoliang.",
+              "english": "The bride looks beautiful today.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3280-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新娘和新郎一起向来宾表示感谢。",
+              "pinyin": "Xīnniáng hé xīnláng yìqǐ xiàng lái bīn biǎoshì gǎnxiè.",
+              "english": "The bride and groom thanked the guests together.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3280
+            }
+          ]
+        },
+        {
+          "id": "w-3281",
+          "hanzi": "新人",
+          "pinyin": "xīnrén",
+          "meaning_en": "newcomer",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3281-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你是这里的新人吗？",
+              "pinyin": "Nǐ shì zhèlǐ de xīnrén ma?",
+              "english": "Are you new here?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3281-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公司为新人安排了专门的培训课程。",
+              "pinyin": "Gōngsī wèi xīnrén ānpái le zhuānmén de péixùn kèchéng.",
+              "english": "The company arranged dedicated training for newcomers.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3281
+            }
+          ]
+        },
+        {
+          "id": "w-3572",
+          "hanzi": "子女",
+          "pinyin": "zǐnǚ",
+          "meaning_en": "children; sons and daughters",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3572-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的子女都在上学吗？",
+              "pinyin": "Nǐ de zǐnǚ dōu zài shàngxué ma?",
+              "english": "Are all your children in school?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3572-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "许多家长十分关注子女的教育问题。",
+              "pinyin": "Xǔduō jiāzhǎng shífēn guānzhù zǐnǚ de jiàoyù wèntí.",
+              "english": "Many parents are very concerned about their children's education.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3572
+            }
+          ]
+        },
+        {
+          "id": "w-1213",
+          "hanzi": "付",
+          "pinyin": "fù",
+          "meaning_en": "pay",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-1213-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我来付吧！",
+              "pinyin": "Wǒ lái fù ba!",
+              "english": "I'll pay!",
+              "teaching_note": "Short Anki-focused spoken use of 付; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1213-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "吃完饭后他付了钱。",
+              "pinyin": "Chī wán fàn hòu tā fù le qián.",
+              "english": "He paid after the meal.",
+              "teaching_note": "Plain descriptive or narrative use of 付; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1213
+            }
+          ]
+        },
+        {
+          "id": "w-1308",
+          "hanzi": "回信",
+          "pinyin": "huíxìn",
+          "meaning_en": "reply to a letter",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1308-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "回信写好了吗？",
+              "pinyin": "Huíxìn xiě hǎo le ma?",
+              "english": "Have you written your reply?",
+              "teaching_note": "Short Anki-focused spoken use of 回信; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1308-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她给朋友写了一封回信。",
+              "pinyin": "Tā gěi péngyou xiě le yì fēng huíxìn.",
+              "english": "She wrote a reply to her friend.",
+              "teaching_note": "Plain descriptive or narrative use of 回信; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1308
+            }
+          ]
+        },
+        {
+          "id": "w-1369",
+          "hanzi": "交流",
+          "pinyin": "jiāoliú",
+          "meaning_en": "communicate; exchange",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1369-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们多交流吧。",
+              "pinyin": "Wǒmen duō jiāoliú ba.",
+              "english": "Let's communicate more.",
+              "teaching_note": "Short Anki-focused spoken use of 交流; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1369-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "大家用汉语交流学习经验。",
+              "pinyin": "Dàjiā yòng Hànyǔ jiāoliú xuéxí jīngyàn.",
+              "english": "Everyone exchanges learning experiences in Chinese.",
+              "teaching_note": "Plain descriptive or narrative use of 交流; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1369
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 宝贝 (bǎobèi)",
+        "explanation": "宝贝 (bǎobèi) means “darling; treasure” (noun).",
+        "example_id": "ex-2021-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 儿女 (érnǚ)",
+        "explanation": "儿女 (érnǚ) means “children; sons and daughters” (noun).",
+        "example_id": "ex-2313-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2021-1",
+      "ex-2313-1",
+      "ex-2365-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "Why do adult children working away from home hurry back around Spring Festival?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "To reunite with their close relatives (与亲人团聚).",
+          "explanation": "Paragraph 1 states 外出工作的子女都会赶回家与亲人团聚."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 婚礼, 新人 or 新娘, and 亲朋好友.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "这场婚礼办得简单又温暖，亲朋好友纷纷向新郎和新娘送上祝福。",
+          "explanation": "Use wedding and family vocabulary."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"wedding ceremony\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "婚礼",
+              "pinyin": "hūnlǐ",
+              "meaning_en": "wedding ceremony"
+            },
+            {
+              "id": "b",
+              "hanzi": "恋爱",
+              "pinyin": "liàn’ài",
+              "meaning_en": "romance"
+            },
+            {
+              "id": "c",
+              "hanzi": "亲情",
+              "pinyin": "qīnqíng",
+              "meaning_en": "family bond"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "婚礼 means wedding ceremony."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which pair means \"maternal grandfather and grandmother\" (standard/southern)?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "外公 / 外婆",
+              "pinyin": "wàigōng / wàipó",
+              "meaning_en": "maternal grandparents"
+            },
+            {
+              "id": "b",
+              "hanzi": "新郎 / 新娘",
+              "pinyin": "xīnláng / xīnniáng",
+              "meaning_en": "groom / bride"
+            },
+            {
+              "id": "c",
+              "hanzi": "儿女 / 子女",
+              "pinyin": "érnǚ / zǐnǚ",
+              "meaning_en": "children"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "外公 and 外婆 mean maternal grandfather and grandmother."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which verb means \"to love ardently\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "失恋",
+              "pinyin": "shīliàn",
+              "meaning_en": "lose love"
+            },
+            {
+              "id": "b",
+              "hanzi": "热爱",
+              "pinyin": "rè’ài",
+              "meaning_en": "love ardently"
+            },
+            {
+              "id": "c",
+              "hanzi": "离婚",
+              "pinyin": "líhūn",
+              "meaning_en": "divorce"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "热爱 means to love ardently."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Attending a Cousin’s Wedding",
+        "context_en": "Two relatives chat at a wedding ceremony about the bride and groom, family elders, and family affection.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "今天的婚礼真热闹！新郎和新娘站在台上笑得好幸福，亲朋好友都来祝福这对新人了。",
+            "pinyin": "Jīntiān de hūnlǐ zhēn rènao! Xīnláng hé xīnniáng zhàn zài táishàng xiào de hǎo xìngfú, qīnpéng-hǎoyǒu dōu lái zhùfú zhè duì xīnrén le.",
+            "english": "Today’s wedding is so lively! The groom and bride look so happy smiling on stage, and friends and relatives all came to bless the newlyweds."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是啊，他们恋爱五年终于结婚了！你看坐在前排的那对夫妇，就是我姥姥和姥爷，南方亲戚习惯叫外婆、外公。",
+            "pinyin": "Shì a, tāmen liàn’ài wǔ nián zhōngyú jiéhūn le! Nǐ kàn zuò zài qiánpái de nà duì fūfù, jiùshì wǒ lǎolao hé lǎoye, nánfāng qīnqi xíguàn jiào wàipó, wàigōng.",
+            "english": "Yes, they dated for five years and finally got married! Look at that couple sitting in the front row—those are my maternal grandma and grandpa; southern relatives usually call them wàipó and wàigōng."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "两位老人看起来精神真好！儿女和亲人都在身边，这就是最珍贵的亲情啊。",
+            "pinyin": "Liǎng wèi lǎorén kàn qǐlái jīngshen zhēn hǎo! Érnǚ hé qīnrén dōu zài shēnbiān, zhè jiùshì zuì zhēnguì de qīnqíng a.",
+            "english": "Both seniors look so energetic! Having children and close relatives nearby—that is the most precious family bond."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "没错！我老公常说，哪怕平时工作再忙，也要抽时间陪陪家里的小宝贝和长辈，热爱生活就从珍惜家人开始。",
+            "pinyin": "Méicuò! Wǒ lǎogōng cháng shuō, nǎpà píngshí gōngzuò zài máng, yě yào chōu shíjiān péipei jiālǐ de xiǎo bǎobèi hé zhǎngbèi, rè’ài shēnghuó jiù cóng zhēnxī jiārén kāishǐ.",
+            "english": "Right! My husband often says that no matter how busy work is, we must make time to keep our little darling and elders company—loving life starts with cherishing family."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Talking about romance and marriage: 恋爱 / 失恋 / 结婚 / 离婚",
+          "explanation_en": "Use 谈恋爱 (\"date / be in love\"), 失恋 (\"break up / be lovelorn\"), 举行婚礼 (\"hold a wedding\"), and 离婚 (\"divorce\").",
+          "pattern_hanzi": "谈 + 恋爱 / 举行 + 婚礼 / 为 + 失恋 + 难过",
+          "pattern_pinyin": "tán + liàn’ài / jǔxíng + hūnlǐ / wèi + shīliàn + nánguò",
+          "pattern_pseudo_translation": "date / hold + wedding / sad over + breakup",
+          "examples": [
+            {
+              "hanzi": "朋友失恋以后心情很低落，我们陪他聊了一整晚。",
+              "pinyin": "Péngyou shīliàn yǐhòu xīnqíng hěn dīluò, wǒmen péi tā liáo le yì zhěng wǎn.",
+              "english": "After our friend went through a breakup he felt down, so we stayed up all night chatting with him."
+            },
+            {
+              "hanzi": "即使有些夫妇最后选择离婚，对子女的关爱也不该减少。",
+              "pinyin": "Jíshǐ yǒuxiē fūfù zuìhòu xuǎnzé líhūn, duì zǐnǚ de guān’ài yě bù gāi jiǎnshǎo.",
+              "english": "Even if some couples eventually choose divorce, care for their children shouldn’t diminish."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Expressing deep affection with 热爱 / 亲情 / 亲",
+          "explanation_en": "Use 热爱 (\"ardently love\", for life, work, hometown, sports) and 亲情 (\"family bond\") or 亲 (\"close/kiss\").",
+          "pattern_hanzi": "热爱 + <Life / Career / Art> ； 珍惜 + 亲情",
+          "pattern_pinyin": "rè’ài + <Life / Career / Art> ; zhēnxī + qīnqíng",
+          "pattern_pseudo_translation": "ardently love + <Life / Career / Art> ; cherish + family bond",
+          "examples": [
+            {
+              "hanzi": "她从小就热爱音乐，现在成了一名钢琴老师。",
+              "pinyin": "Tā cóngxiǎo jiù rè’ài yīnyuè, xiànzài chéng le yì míng gāngqín lǎoshī.",
+              "english": "She has ardently loved music since childhood and is now a piano teacher."
+            },
+            {
+              "hanzi": "妈妈亲了亲小宝贝的脸蛋，哄他安心睡觉。",
+              "pinyin": "Māma qīn le qīn xiǎo bǎobèi de liǎndàn, hǒng tā ānxīn shuìjiào.",
+              "english": "Mom kissed the little darling’s cheek and coaxed him to sleep peacefully."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 老公, 老婆, 太太, 外公, and 外婆.",
+        "model": {
+          "hanzi": "王先生和他的太太周末经常带孩子去看望外公外婆。",
+          "pinyin": "Wáng xiānsheng hé tā de tàitai zhōumò jīngcháng dài háizi qù kànwàng wàigōng wàipó.",
+          "english": "Mr. Wang and his wife often take their child to visit maternal grandpa and grandma on weekends."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say he joked that his wife is the best cook in the family.",
+            "model_answer": {
+              "hanzi": "他开玩笑说，老婆才是家里做饭最厉害的人。",
+              "pinyin": "Tā kāi wánxiào shuō, lǎopo cái shì jiālǐ zuòfàn zuì lìhai de rén.",
+              "english": "He joked that his wife is the best cook in the house."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say when I was small, my maternal grandma often told me stories.",
+            "model_answer": {
+              "hanzi": "小时候，姥姥经常给我讲好听的故事。",
+              "pinyin": "Xiǎoshíhou, lǎolao jīngcháng gěi wǒ jiǎng hǎotīng de gùshi.",
+              "english": "When I was little, Grandma often told me nice stories."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say parents work hard mainly hoping their sons and daughters live happily.",
+            "model_answer": {
+              "hanzi": "父母辛苦工作，主要就是希望儿女过得幸福。",
+              "pinyin": "Fùmǔ xīnkǔ gōngzuò, zhǔyào jiùshì xīwàng érnǚ guò de xìngfú.",
+              "english": "Parents work hard mainly hoping their sons and daughters live happily."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "What Keeps a Family Warm",
+        "paragraphs": [
+          {
+            "hanzi": "春节临近，各地外出工作的子女都会赶回家与亲人团聚。在张先生家里，老夫妇俩早早就准备好了丰盛的饭菜，等着儿女和刚结婚的新人回来过年。",
+            "pinyin": "Chūnjié línjìn, gèdì wàichū gōngzuò de zǐnǚ dōu huì gǎn huíjiā yǔ qīnrén tuánjù. Zài Zhāng xiānsheng jiālǐ, lǎo fūfù liǎ zǎozǎo jiù zhǔnbèihǎo le fēngshèng de fàncài, děngzhe érnǚ hé gāng jiéhūn de xīnrén huílái guònián.",
+            "english": "As Spring Festival approaches, adult children working away from home hurry back to reunite with loved ones. In Mr. Zhang’s home, the elderly couple prepared an abundant meal early, waiting for their children and the newlyweds to return for the New Year."
+          },
+          {
+            "hanzi": "平时大家各自忙碌，很少有机会把亲朋好友聚在一起。其实，无论是父母对孩子的疼爱，还是夫妻之间的互相体谅，这份浓浓的亲情，才是一家人面对生活风雨时最坚实的依靠。",
+            "pinyin": "Píngshí dàjiā gèzì mánglù, hěnshǎo yǒu jīhuì bǎ qīnpéng-hǎoyǒu jù zài yìqǐ. Qíshí, wúlùn shì fùmǔ duì háizi de téng’ài, háishi fūqī zhījiān de hùxiāng tǐliàng, zhè fèn nóngnóng de qīnqíng, cái shì yìjiārén miànduì shēnghuó fēngyǔ shí zuì jiānshí de yīkào.",
+            "english": "Usually everyone is busy on their own and rarely gets to gather relatives and friends together. Whether it’s parents’ love for children or mutual consideration between spouses, this deep family bond is a family’s most solid support when facing life’s storms."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "Who are the elderly couple waiting for in Mr. Zhang’s home?",
+            "answer_en": "Their children and the newlyweds (儿女和刚结婚的新人)."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What is a family’s most solid support when facing life’s storms?",
+            "answer_en": "Deep family affection / bonds (浓浓的亲情)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe a wedding or family gathering using 婚礼, 新郎, 新娘, and 亲朋好友.",
+          "model_answer": {
+            "hanzi": "去年我参加了表姐的婚礼，新郎和新娘特别般配，亲朋好友都到场祝贺，气氛特别温馨。",
+            "pinyin": "Qùnián wǒ cānjiā le biǎojiě de hūnlǐ, xīnláng hé xīnniáng tèbié bānpèi, qīnpéng-hǎoyǒu dōu dàochǎng zhùhè, qìfēn tèbié wēnxīn.",
+            "english": "Last year I attended my cousin’s wedding; the groom and bride were a great match, friends and family all came to congratulate them, and the atmosphere was so warm."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Talk about your grandparents or family bonds using 姥姥 / 外婆, 姥爷 / 外公, and 亲情.",
+          "model_answer": {
+            "hanzi": "小时候外公外婆经常带我去公园玩，现在每次回去看他们，都能感受到家里浓浓的亲情。",
+            "pinyin": "Xiǎoshíhou wàigōng wàipó jīngcháng dài wǒ qù gōngyuán wán, xiànzài měicì huíqù kàn tāmen, dōu néng gǎnshòu dào jiālǐ nóngnóng de qīnqíng.",
+            "english": "When I was young, my maternal grandparents often took me to the park; now whenever I visit them, I feel the deep family warmth at home."
+          }
+        }
+      ],
+      "common_pitfall": "新人 means \"newlyweds\" in a wedding context (祝这对新人幸福), and also \"newcomer\" at a workplace/team (职场新人).",
+      "pronunciation_focus": "太太 (tàitai), 姥姥 (lǎolao), 姥爷 (lǎoye), 老公 (lǎogōng), and 老婆 (lǎopo) use neutral tones on the second syllable in everyday speech.",
+      "review": {
+        "can_do": [
+          "Name maternal grandparents in both northern (姥姥/姥爷) and southern (外婆/外公) usage.",
+          "Talk about weddings, love, and family with 婚礼, 新郎, 新娘, 夫妇, and 亲情.",
+          "Use 热爱 and 亲朋好友 naturally."
+        ],
+        "entry_ids": [
+          2021,
+          2313,
+          2365,
+          2513,
+          2686,
+          2687,
+          2688,
+          2689,
+          2698,
+          2716,
+          2878,
+          2880,
+          2882,
+          2883,
+          2913,
+          3003,
+          3103,
+          3168,
+          3170,
+          3279,
+          3280,
+          3281,
+          3572
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-family-ties-and-generations--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-family-ties-and-generations--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-family-ties-and-generations--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-family-ties-and-generations--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Talking about romance and marriage: 恋爱 / 失恋 / 结婚 / 离婚",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-family-ties-and-generations--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Expressing deep affection with 热爱 / 亲情 / 亲",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-family-ties-and-generations--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-family-ties-and-generations--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say he joked that his wife is the best cook in the family.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-family-ties-and-generations--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say when I was small, my maternal grandma often told me stories.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-family-ties-and-generations--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say parents work hard mainly hoping their sons and daughters live happily.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-family-ties-and-generations--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-family-ties-and-generations--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: Who are the elderly couple waiting for in Mr. Zhang’s home?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-family-ties-and-generations--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What is a family’s most solid support when facing life’s storms?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-family-ties-and-generations--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-family-ties-and-generations--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe a wedding or family gathering using 婚礼, 新郎, 新娘, and 亲朋好友.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-family-ties-and-generations--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Talk about your grandparents or family bonds using 姥姥 / 外婆, 姥爷 / 外公, and 亲情.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-family-ties-and-generations--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-family-ties-and-generations--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-family-ties-and-generations--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-family-ties-and-generations--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-family-ties-and-generations--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-family-ties-and-generations--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"wedding ceremony\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-family-ties-and-generations--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which pair means \"maternal grandfather and grand",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-family-ties-and-generations--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to love ardently\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-family-ties-and-generations--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-family-ties-and-generations--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 25
+}

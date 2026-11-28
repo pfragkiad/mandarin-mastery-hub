@@ -1,0 +1,1314 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-abilities-interests",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "What I Can and Want to Do",
+    "subtitle": "Abilities, Preferences and Leisure",
+    "description": "Express what you can do, what you want and what you enjoy doing in free time.",
+    "slug": "abilities-interests"
+  },
+  "classification": {
+    "primary_topic_id": "grammar-functions",
+    "topic_ids": [
+      "grammar-functions",
+      "daily-actions",
+      "leisure-media"
+    ],
+    "tags": [
+      "ability",
+      "desire",
+      "preferences",
+      "entertainment"
+    ],
+    "course_topic_refs": [],
+    "subtopic_ids": [
+      "arts-entertainment"
+    ],
+    "primary_subtopic_id": null
+  },
+  "learning_objectives": [
+    "Express ability and intention.",
+    "Talk about preferences and leisure activities.",
+    "Recognize movies, singing and entertainment terms."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "Beginner Mandarin learners",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "东": "Characters:东",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "么": "Characters:么",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "休": "Characters:休",
+    "会": "Characters:会",
+    "但": "Characters:但",
+    "你": "Characters:你",
+    "候": "Characters:候",
+    "做": "Characters:做",
+    "儿": "Characters:儿",
+    "八": "Characters:八",
+    "写": "Characters:写",
+    "午": "Characters:午",
+    "去": "Characters:去",
+    "友": "Characters:友",
+    "可": "Characters:可",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "和": "Characters:和",
+    "唱": "Characters:唱",
+    "喜": "Characters:喜",
+    "喝": "Characters:喝",
+    "在": "Characters:在",
+    "坐": "Characters:坐",
+    "多": "Characters:多",
+    "天": "Characters:天",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "妈": "Characters:妈",
+    "妹": "Characters:妹",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "小": "Characters:小",
+    "师": "Characters:师",
+    "影": "Characters:影",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "忙": "Characters:忙",
+    "息": "Characters:息",
+    "想": "Characters:想",
+    "我": "Characters:我",
+    "房": "Characters:房",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "旁": "Characters:旁",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "服": "Characters:服",
+    "本": "Characters:本",
+    "来": "Characters:来",
+    "校": "Characters:校",
+    "欢": "Characters:欢",
+    "歌": "Characters:歌",
+    "水": "Characters:水",
+    "汉": "Characters:汉",
+    "点": "Characters:点",
+    "玩": "Characters:玩",
+    "生": "Characters:生",
+    "电": "Characters:电",
+    "的": "Characters:的",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "老": "Characters:老",
+    "能": "Characters:能",
+    "脑": "Characters:脑",
+    "茶": "Characters:茶",
+    "衣": "Characters:衣",
+    "西": "Characters:西",
+    "要": "Characters:要",
+    "视": "Characters:视",
+    "觉": "Characters:觉",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "说": "Characters:说",
+    "课": "Characters:课",
+    "起": "Characters:起",
+    "边": "Characters:边",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "那": "Characters:那",
+    "里": "Characters:里",
+    "间": "Characters:间",
+    "院": "Characters:院",
+    "主": "Characters:主",
+    "动": "Characters:动",
+    "名": "Characters:名",
+    "词": "Characters:词"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Express what you can do, what you want and what you enjoy doing in free time.",
+      "focus": "Express ability and intention."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-082",
+          "hanzi": "会",
+          "pinyin": "huì",
+          "meaning_en": "can; know how",
+          "primary_pos_id": "modal-verb",
+          "pos_ids": [
+            "modal-verb"
+          ],
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-082-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我会说汉语。",
+              "pinyin": "wǒ huì shuō Hànyǔ.",
+              "english": "I can speak Chinese.",
+              "teaching_note": "会 refers to an acquired skill, such as speaking a language."
+            },
+            {
+              "id": "ex-082-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "她会写很多汉字。",
+              "pinyin": "tā huì xiě hěn duō hànzì.",
+              "english": "She can write many Chinese characters.",
+              "teaching_note": "The modal expresses a learned skill."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 82
+            }
+          ],
+          "pos_note": "Modal use for learned ability; the full word has other uses.",
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "daily-actions"
+        },
+        {
+          "id": "w-096",
+          "hanzi": "觉得",
+          "pinyin": "juéde",
+          "meaning_en": "feel; think",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-096-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我觉得这个很好。",
+              "pinyin": "wǒ juéde zhège hěn hǎo.",
+              "english": "I think this is good.",
+              "teaching_note": "觉得 introduces a personal opinion or impression."
+            },
+            {
+              "id": "ex-096-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "学生觉得这本书很好。",
+              "pinyin": "xuéshēng juéde zhè běn shū hěn hǎo.",
+              "english": "The students think this book is good.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 96
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "daily-actions"
+        },
+        {
+          "id": "w-102",
+          "hanzi": "可以",
+          "pinyin": "kěyǐ",
+          "meaning_en": "may; can",
+          "primary_pos_id": "modal-verb",
+          "pos_ids": [
+            "modal-verb",
+            "adjective"
+          ],
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-102-1",
+              "style": "conversational",
+              "register": "polite",
+              "hanzi": "我可以坐这儿吗？",
+              "pinyin": "wǒ kěyǐ zuò zhèr ma?",
+              "english": "May I sit here?",
+              "teaching_note": "可以…吗 requests permission. 坐这儿 is natural colloquial Mandarin; 坐在这里 is an alternative."
+            },
+            {
+              "id": "ex-102-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "这里可以看书，也可以休息。",
+              "pinyin": "zhèlǐ kěyǐ kàn shū, yě kěyǐ xiūxi.",
+              "english": "You can read books and rest here.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 102
+            }
+          ],
+          "pos_note": "Modal/verb expressing permission or possibility; some lexical sources also label adjectival use.",
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "daily-actions"
+        },
+        {
+          "id": "w-145",
+          "hanzi": "能",
+          "pinyin": "néng",
+          "meaning_en": "be able to",
+          "primary_pos_id": "modal-verb",
+          "pos_ids": [
+            "modal-verb"
+          ],
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "examples": [
+            {
+              "id": "ex-145-1",
+              "style": "conversational",
+              "register": "polite",
+              "hanzi": "我能进来吗？",
+              "pinyin": "wǒ néng jìnlái ma?",
+              "english": "May I come in?",
+              "teaching_note": "能…吗 can ask whether something is possible or permitted, here entering a room."
+            },
+            {
+              "id": "ex-145-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "学生们在这里能看书，也能学习。",
+              "pinyin": "xuéshengmen zài zhèlǐ néng kàn shū, yě néng xuéxí.",
+              "english": "Students can read books and study here.",
+              "teaching_note": "The repeated modal links two activities students can do in this location."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 145
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "grammar-functions"
+        },
+        {
+          "id": "w-225",
+          "hanzi": "喜欢",
+          "pinyin": "xǐhuan",
+          "meaning_en": "like",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "examples": [
+            {
+              "id": "ex-225-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我喜欢这里。",
+              "pinyin": "wǒ xǐhuan zhèlǐ.",
+              "english": "I like it here.",
+              "teaching_note": ""
+            },
+            {
+              "id": "ex-225-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "很多孩子喜欢看电影。",
+              "pinyin": "hěn duō háizi xǐhuan kàn diànyǐng.",
+              "english": "Many children like watching movies.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 225
+            }
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "primary_topic_id": "qualities-feelings"
+        },
+        {
+          "id": "w-233",
+          "hanzi": "想",
+          "pinyin": "xiǎng",
+          "meaning_en": "think; want",
+          "primary_pos_id": "modal-verb",
+          "pos_ids": [
+            "modal-verb",
+            "verb"
+          ],
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-233-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我想学汉语。",
+              "pinyin": "wǒ xiǎng xué Hànyǔ.",
+              "english": "I want to learn Chinese.",
+              "teaching_note": "想 indicates desire or intention; 学汉语 means learn Chinese."
+            },
+            {
+              "id": "ex-233-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "我妈妈想买一件新衣服。",
+              "pinyin": "wǒ māma xiǎng mǎi yí jiàn xīn yīfu.",
+              "english": "My mom wants to buy a new item of clothing.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 233
+            }
+          ],
+          "pos_note": "Modal sense want/would like, also lexical verb think/miss.",
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "daily-actions"
+        },
+        {
+          "id": "w-252",
+          "hanzi": "要",
+          "pinyin": "yào",
+          "meaning_en": "want; will",
+          "primary_pos_id": "modal-verb",
+          "pos_ids": [
+            "modal-verb",
+            "verb"
+          ],
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-252-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我要喝水。",
+              "pinyin": "wǒ yào hē shuǐ.",
+              "english": "I want to drink water.",
+              "teaching_note": ""
+            },
+            {
+              "id": "ex-252-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "上课的时候要听老师说话。",
+              "pinyin": "shàngkè de shíhou yào tīng lǎoshī shuōhuà.",
+              "english": "You must listen to the teacher during class.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 252
+            }
+          ],
+          "pos_note": "Modal of intention/need, also a lexical verb meaning want.",
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "daily-actions"
+        },
+        {
+          "id": "w-263",
+          "hanzi": "有",
+          "pinyin": "yǒu",
+          "meaning_en": "have",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-263-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我有两本书。",
+              "pinyin": "wǒ yǒu liǎng běn shū.",
+              "english": "I have two books.",
+              "teaching_note": "有 expresses possession; 两 is used before the classifier 本."
+            },
+            {
+              "id": "ex-263-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "学校里有很多学生。",
+              "pinyin": "xuéxiào lǐ yǒu hěn duō xuéshēng.",
+              "english": "There are many students at the school.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 263
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "daily-actions"
+        },
+        {
+          "id": "w-018",
+          "hanzi": "唱",
+          "pinyin": "chàng",
+          "meaning_en": "sing",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "topic_ids": [
+            "leisure-media",
+            "daily-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-018-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "她会唱中文歌。",
+              "pinyin": "tā huì chàng Zhōngwén gē.",
+              "english": "She can sing songs in Chinese.",
+              "teaching_note": "会 marks learned ability; 中文歌 means songs sung in Chinese."
+            },
+            {
+              "id": "ex-018-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "学生们在唱歌。",
+              "pinyin": "xuéshēngmen zài chàng gē.",
+              "english": "The students are singing.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 18
+            }
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "primary_topic_id": "leisure-media"
+        },
+        {
+          "id": "w-037",
+          "hanzi": "电视",
+          "pinyin": "diànshì",
+          "meaning_en": "TV",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "leisure-media",
+            "home-objects"
+          ],
+          "examples": [
+            {
+              "id": "ex-037-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "晚上我们看电视。",
+              "pinyin": "wǎnshang wǒmen kàn diànshì.",
+              "english": "We watch TV in the evening.",
+              "teaching_note": "看电视 is the standard expression for watching television."
+            },
+            {
+              "id": "ex-037-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "这个房间里有电视，也有电脑。",
+              "pinyin": "zhège fángjiān lǐ yǒu diànshì, yě yǒu diànnǎo.",
+              "english": "There is a television and a computer in this room.",
+              "teaching_note": "Location phrase 房间里 makes the description of equipment in a room explicit."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 36
+            }
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "primary_topic_id": "leisure-media"
+        },
+        {
+          "id": "w-038",
+          "hanzi": "电影",
+          "pinyin": "diànyǐng",
+          "meaning_en": "film",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "examples": [
+            {
+              "id": "ex-038-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "今天晚上看电影吗？",
+              "pinyin": "jīntiān wǎnshang kàn diànyǐng ma?",
+              "english": "Shall we watch a movie tonight?",
+              "teaching_note": ""
+            },
+            {
+              "id": "ex-038-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "电影院今天有新电影。",
+              "pinyin": "diànyǐngyuàn jīntiān yǒu xīn diànyǐng.",
+              "english": "There is a new movie at the cinema today.",
+              "teaching_note": "Natural cinema listing; 新电影 means a new movie, with no advanced grammar."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 37
+            }
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "primary_topic_id": "leisure-media"
+        },
+        {
+          "id": "w-039",
+          "hanzi": "电影院",
+          "pinyin": "diànyǐngyuàn",
+          "meaning_en": "cinema",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "leisure-media",
+            "places-directions"
+          ],
+          "examples": [
+            {
+              "id": "ex-039-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "电影院在学校旁边。",
+              "pinyin": "diànyǐngyuàn zài xuéxiào pángbiān.",
+              "english": "The cinema is next to the school.",
+              "teaching_note": "旁边 means “beside” and functions as a location word after 学校."
+            },
+            {
+              "id": "ex-039-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "电影院晚上八点有电影。",
+              "pinyin": "diànyǐngyuàn wǎnshang bā diǎn yǒu diànyǐng.",
+              "english": "The cinema has a movie at eight tonight.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 38
+            }
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "primary_topic_id": "leisure-media"
+        },
+        {
+          "id": "w-058",
+          "hanzi": "歌",
+          "pinyin": "gē",
+          "meaning_en": "song",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "leisure-media",
+            "school-language"
+          ],
+          "examples": [
+            {
+              "id": "ex-058-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我喜欢唱歌。",
+              "pinyin": "wǒ xǐhuan chàng gē.",
+              "english": "I like singing.",
+              "teaching_note": ""
+            },
+            {
+              "id": "ex-058-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "学生们喜欢唱中文歌。",
+              "pinyin": "xuéshēngmen xǐhuan chàng Zhōngwén gē.",
+              "english": "The students like singing Chinese songs.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 59
+            }
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "primary_topic_id": "leisure-media"
+        },
+        {
+          "id": "w-075",
+          "hanzi": "好玩儿",
+          "pinyin": "hǎowánr",
+          "meaning_en": "fun",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "examples": [
+            {
+              "id": "ex-075-1",
+              "style": "conversational",
+              "register": "informal",
+              "hanzi": "这里真好玩儿！",
+              "pinyin": "zhèlǐ zhēn hǎowánr!",
+              "english": "It's really fun here!",
+              "teaching_note": ""
+            },
+            {
+              "id": "ex-075-2",
+              "style": "written",
+              "register": "written_dialogue",
+              "hanzi": "“这里有很多好玩儿的东西。”小朋友说。",
+              "pinyin": "“zhèlǐ yǒu hěn duō hǎowánr de dōngxi.” xiǎopéngyǒu shuō.",
+              "english": "“There are lots of fun things here,” the child said.",
+              "teaching_note": "The original spoken form fits naturally in quoted dialogue."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 75
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "leisure-media"
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "g-82",
+        "title": "Learned ability",
+        "explanation": "A modal verb can indicate ability acquired through learning.",
+        "example_id": "ex-082-1"
+      },
+      {
+        "id": "g-225",
+        "title": "Expressing likes",
+        "explanation": "A preference verb can take a noun or a verb phrase.",
+        "example_id": "ex-225-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-082-1",
+      "ex-082-2",
+      "ex-096-1",
+      "ex-096-2"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "q-17-1",
+          "kind": "selection",
+          "prompt": "Which expression means “can”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "会",
+              "pinyin": "huì"
+            },
+            {
+              "id": "b",
+              "hanzi": "电影",
+              "pinyin": "diànyǐng"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "The correct vocabulary entry means “can; know how”."
+        },
+        {
+          "id": "q-17-2",
+          "kind": "selection",
+          "prompt": "Which expression means “have”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "电影院",
+              "pinyin": "diànyǐngyuàn"
+            },
+            {
+              "id": "b",
+              "hanzi": "有",
+              "pinyin": "yǒu"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "The correct vocabulary entry means “have”."
+        },
+        {
+          "id": "q-17-3",
+          "kind": "selection",
+          "prompt": "Which expression means “fun”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "好玩儿",
+              "pinyin": "hǎowánr"
+            },
+            {
+              "id": "b",
+              "hanzi": "歌",
+              "pinyin": "gē"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "The correct vocabulary entry means “fun”."
+        },
+        {
+          "id": "q-17-4",
+          "kind": "comprehension",
+          "prompt": "In the example “我会说汉语。” (wǒ huì shuō Hànyǔ.), what is happening?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "I can speak Chinese.",
+          "explanation": "Use the complete sentence meaning as your guide."
+        },
+        {
+          "id": "q-17-5",
+          "kind": "production",
+          "prompt": "Write this in Mandarin: “She can write many Chinese characters.”",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "她会写很多汉字。 (tā huì xiě hěn duō hànzì.)",
+          "explanation": "Compare your answer with the example and its tone-marked pinyin."
+        },
+        {
+          "id": "applied-reading-1",
+          "kind": "comprehension",
+          "prompt": "Reading comprehension: Why can Xiaoming not go to the cinema today?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "He is busy today.",
+          "explanation": "Check against the connected reading passage, not the vocabulary cards."
+        },
+        {
+          "id": "applied-reading-2",
+          "kind": "comprehension",
+          "prompt": "Reading comprehension: When does he want to go?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Tomorrow.",
+          "explanation": "Check against the connected reading passage, not the vocabulary cards."
+        },
+        {
+          "id": "applied-speaking-1",
+          "kind": "production",
+          "prompt": "Say this aloud: Ask a friend which activity they would like to do today.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "你今天想做什么？ (Nǐ jīntiān xiǎng zuò shénme?) — What would you like to do today?",
+          "explanation": "Illustrative answer. Other natural responses may be correct."
+        },
+        {
+          "id": "applied-speaking-2",
+          "kind": "production",
+          "prompt": "Say this aloud: Explain a learned skill and one thing you cannot do today.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "我会唱歌，但是我今天不能去。 (Wǒ huì chàng gē, dànshì wǒ jīntiān bù néng qù.) — I can sing, but I cannot go today.",
+          "explanation": "Illustrative answer. Other natural responses may be correct."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "vocabulary_display": "reference_only",
+      "dialogue": {
+        "title": "What I Can and Want to Do",
+        "context_en": "Two classmates are planning what to do after class. Notice how ability and desire lead to different answers.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "你会唱歌吗？",
+            "pinyin": "Nǐ huì chàng gē ma?",
+            "english": "Can you sing?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "我会唱，但是我今天不想唱。",
+            "pinyin": "Wǒ huì chàng, dànshì wǒ jīntiān bù xiǎng chàng.",
+            "english": "I can sing, but I don't want to today."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "那你想看电影吗？",
+            "pinyin": "Nà nǐ xiǎng kàn diànyǐng ma?",
+            "english": "Then would you like to watch a movie?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "想！我们一起去吧。",
+            "pinyin": "Xiǎng! Wǒmen yìqǐ qù ba.",
+            "english": "Yes! Let's go together."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Ability: 会 (huì) versus 能 (néng)",
+          "explanation_en": "会 (huì) often refers to a learned skill; 能 (néng) refers to capability or what circumstances permit. They can overlap in some situations.",
+          "examples": [
+            {
+              "hanzi": "我也会说一点儿汉语。",
+              "pinyin": "Wǒ yě huì shuō yìdiǎnr Hànyǔ.",
+              "english": "I can also speak a little Chinese."
+            },
+            {
+              "hanzi": "我今天能去。",
+              "pinyin": "Wǒ jīntiān néng qù.",
+              "english": "I can go today (circumstances allow)."
+            }
+          ],
+          "pattern_hanzi": "主语 + 会/能 + 动词",
+          "pattern_pinyin": "zhǔyǔ + huì/néng + dòngcí",
+          "pattern_pseudo_translation": "<subject> + 会/能 + <verb>"
+        },
+        {
+          "id": "pattern-2",
+          "title": "Desire: 想 (xiǎng) versus 要 (yào)",
+          "explanation_en": "想 (xiǎng) generally makes a wish softer; 要 (yào) can express a firmer desire, intention or need. Neither is an automatic substitute for 会 (huì).",
+          "examples": [
+            {
+              "hanzi": "我想喝茶。",
+              "pinyin": "Wǒ xiǎng hē chá.",
+              "english": "I would like some tea."
+            },
+            {
+              "hanzi": "我要看这本书。",
+              "pinyin": "Wǒ yào kàn zhè běn shū.",
+              "english": "I want to read this book."
+            }
+          ],
+          "pattern_hanzi": "主语 + 想/要 + 动词/名词",
+          "pattern_pinyin": "zhǔyǔ + xiǎng/yào + dòngcí/míngcí",
+          "pattern_pseudo_translation": "<subject> + 想/要 + <verb>/<noun>"
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Change the activity while keeping the polite invitation.",
+        "model": {
+          "hanzi": "你想看电影吗？",
+          "pinyin": "Nǐ xiǎng kàn diànyǐng ma?",
+          "english": "Do you want to watch a movie?"
+        },
+        "substitutions": [
+          {
+            "cue_en": "sing",
+            "model_answer": {
+              "hanzi": "你想唱歌吗？",
+              "pinyin": "Nǐ xiǎng chàng gē ma?",
+              "english": "Do you want to sing?"
+            },
+            "id": "build-sub-01"
+          },
+          {
+            "cue_en": "drink tea",
+            "model_answer": {
+              "hanzi": "你想喝茶吗？",
+              "pinyin": "Nǐ xiǎng hē chá ma?",
+              "english": "Do you want to drink tea?"
+            },
+            "id": "build-sub-02"
+          }
+        ]
+      },
+      "reading": {
+        "title": "A short connected story",
+        "paragraphs": [
+          {
+            "hanzi": "小明会唱歌，也喜欢看电影。今天他很忙，不能去电影院。明天他想和朋友一起去。",
+            "pinyin": "Xiǎomíng huì chàng gē, yě xǐhuan kàn diànyǐng. Jīntiān tā hěn máng, bù néng qù diànyǐngyuàn. Míngtiān tā xiǎng hé péngyou yìqǐ qù.",
+            "english": "Xiaoming can sing and also likes movies. He is busy today and cannot go to the cinema. Tomorrow he wants to go with a friend."
+          },
+          {
+            "hanzi": "他今天不去电影院。",
+            "pinyin": "Tā jīntiān bú qù diànyǐngyuàn.",
+            "english": "He is not going to the cinema today."
+          }
+        ],
+        "questions": [
+          {
+            "prompt_en": "Why can Xiaoming not go to the cinema today?",
+            "answer_en": "He is busy today.",
+            "id": "reading-q-01"
+          },
+          {
+            "prompt_en": "When does he want to go?",
+            "answer_en": "Tomorrow.",
+            "id": "reading-q-02"
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Ask a friend which activity they would like to do today.",
+          "model_answer": {
+            "hanzi": "你今天想做什么？",
+            "pinyin": "Nǐ jīntiān xiǎng zuò shénme?",
+            "english": "What would you like to do today?"
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Explain a learned skill and one thing you cannot do today.",
+          "model_answer": {
+            "hanzi": "我会唱歌，但是我今天不能去。",
+            "pinyin": "Wǒ huì chàng gē, dànshì wǒ jīntiān bù néng qù.",
+            "english": "I can sing, but I cannot go today."
+          }
+        }
+      ],
+      "common_pitfall": "Do not assume 会 (huì), 能 (néng) and 想 (xiǎng) all mean “can”. Choose based on learned ability, circumstances, or desire.",
+      "pronunciation_focus": "Practise short replies: 会 (huì), 不会 (bú huì), 想 (xiǎng), 不想 (bù xiǎng).",
+      "review": {
+        "can_do": [
+          "Express ability and intention.",
+          "Talk about preferences and leisure activities.",
+          "Recognize movies, singing and entertainment terms."
+        ],
+        "entry_ids": [
+          82,
+          145,
+          225,
+          233,
+          252,
+          18,
+          37,
+          38,
+          59
+        ]
+      }
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-abilities-interests--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-abilities-interests--dialogue",
+            "kind": "section",
+            "label": "Understand the conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-abilities-interests--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-abilities-interests--pattern--pattern-1",
+            "kind": "section",
+            "label": "Apply: Ability: 会 (huì) versus 能 (néng)",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-abilities-interests--pattern--pattern-2",
+            "kind": "section",
+            "label": "Apply: Desire: 想 (xiǎng) versus 要 (yào)",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-abilities-interests--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-abilities-interests--build--build-sub-01",
+            "kind": "reveal",
+            "label": "Build a sentence: sing",
+            "optional": false,
+            "target_id": "build-sub-01"
+          },
+          {
+            "id": "topic-abilities-interests--build--build-sub-02",
+            "kind": "reveal",
+            "label": "Build a sentence: drink tea",
+            "optional": false,
+            "target_id": "build-sub-02"
+          }
+        ]
+      },
+      {
+        "id": "topic-abilities-interests--section--reading",
+        "section_key": "reading",
+        "title": "Reading comprehension",
+        "checkpoints": [
+          {
+            "id": "topic-abilities-interests--read--reading-q-01",
+            "kind": "question",
+            "label": "Why can Xiaoming not go to the cinema today?",
+            "optional": false,
+            "target_id": "reading-q-01"
+          },
+          {
+            "id": "topic-abilities-interests--read--reading-q-02",
+            "kind": "question",
+            "label": "When does he want to go?",
+            "optional": false,
+            "target_id": "reading-q-02"
+          }
+        ]
+      },
+      {
+        "id": "topic-abilities-interests--section--speaking",
+        "section_key": "speaking",
+        "title": "Speaking practice",
+        "checkpoints": [
+          {
+            "id": "topic-abilities-interests--speak--speaking-1",
+            "kind": "speaking",
+            "label": "Ask a friend which activity they would like to do today.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-abilities-interests--speak--speaking-2",
+            "kind": "speaking",
+            "label": "Explain a learned skill and one thing you cannot do today.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-abilities-interests--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Common pitfalls",
+        "checkpoints": [
+          {
+            "id": "topic-abilities-interests--pitfall",
+            "kind": "section",
+            "label": "Recognize the common pitfall",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-abilities-interests--section--pronunciation",
+        "section_key": "pronunciation",
+        "title": "Pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-abilities-interests--pronunciation",
+            "kind": "section",
+            "label": "Practice the pronunciation focus",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-abilities-interests--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-abilities-interests--review",
+            "kind": "review",
+            "label": "Complete the review checklist",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-abilities-interests--section--practice",
+        "section_key": "practice",
+        "title": "Practice & optional recall quizzes",
+        "checkpoints": [
+          {
+            "id": "topic-abilities-interests--quiz--q-17-1",
+            "kind": "practice",
+            "label": "Which expression means “can”?",
+            "optional": true,
+            "target_id": "q-17-1"
+          },
+          {
+            "id": "topic-abilities-interests--quiz--q-17-2",
+            "kind": "practice",
+            "label": "Which expression means “have”?",
+            "optional": true,
+            "target_id": "q-17-2"
+          },
+          {
+            "id": "topic-abilities-interests--quiz--q-17-3",
+            "kind": "practice",
+            "label": "Which expression means “fun”?",
+            "optional": true,
+            "target_id": "q-17-3"
+          },
+          {
+            "id": "topic-abilities-interests--quiz--q-17-4",
+            "kind": "practice",
+            "label": "In the example “我会说汉语。” (wǒ huì shuō Hànyǔ.), what is happening?",
+            "optional": false,
+            "target_id": "q-17-4"
+          },
+          {
+            "id": "topic-abilities-interests--quiz--q-17-5",
+            "kind": "practice",
+            "label": "Write this in Mandarin: “She can write many Chinese characters.”",
+            "optional": false,
+            "target_id": "q-17-5"
+          },
+          {
+            "id": "topic-abilities-interests--quiz--applied-reading-1",
+            "kind": "practice",
+            "label": "Reading comprehension: Why can Xiaoming not go to the cinema today?",
+            "optional": false,
+            "target_id": "applied-reading-1"
+          },
+          {
+            "id": "topic-abilities-interests--quiz--applied-reading-2",
+            "kind": "practice",
+            "label": "Reading comprehension: When does he want to go?",
+            "optional": false,
+            "target_id": "applied-reading-2"
+          },
+          {
+            "id": "topic-abilities-interests--quiz--applied-speaking-1",
+            "kind": "practice",
+            "label": "Say this aloud: Ask a friend which activity they would like to do today.",
+            "optional": false,
+            "target_id": "applied-speaking-1"
+          },
+          {
+            "id": "topic-abilities-interests--quiz--applied-speaking-2",
+            "kind": "practice",
+            "label": "Say this aloud: Explain a learned skill and one thing you cannot do today.",
+            "optional": false,
+            "target_id": "applied-speaking-2"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 25
+}

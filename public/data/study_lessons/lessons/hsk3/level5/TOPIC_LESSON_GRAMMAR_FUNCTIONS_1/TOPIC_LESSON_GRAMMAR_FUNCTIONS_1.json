@@ -1,0 +1,1856 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-conjunctions-and-clause-links",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Formal Conjunctions & Clause Links",
+    "subtitle": "After all, thereby, on the contrary, supposing, and rich variety",
+    "description": "Connect complex clauses with 毕竟, 便, 不然, 从不, 从而, 反而, 假如, 较, 据, 可见, 哪怕, 丰富多彩, and 各行各业.",
+    "slug": "hsk5-conjunctions-and-clause-links"
+  },
+  "classification": {
+    "primary_topic_id": "grammar-functions",
+    "topic_ids": [
+      "grammar-functions"
+    ],
+    "tags": [
+      "grammar",
+      "connectors",
+      "idioms"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Master formal and logical connectors: 毕竟, 便, 不然, 从不, 从而, 反而, 及, 假如, 较, 据, 可见, and 哪怕.",
+    "Use descriptive idioms and affixes: 本, 必, 丰富多彩, 各行各业, 化, and 品."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "业": "Characters:业",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "丰": "Characters:丰",
+    "为": "Characters:为",
+    "举": "Characters:举",
+    "么": "Characters:么",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "交": "Characters:交",
+    "产": "Characters:产",
+    "人": "Characters:人",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "价": "Characters:价",
+    "任": "Characters:任",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "但": "Characters:但",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "供": "Characters:供",
+    "依": "Characters:依",
+    "便": "Characters:便",
+    "保": "Characters:保",
+    "假": "Characters:假",
+    "做": "Characters:做",
+    "健": "Characters:健",
+    "儿": "Characters:儿",
+    "充": "Characters:充",
+    "入": "Characters:入",
+    "全": "Characters:全",
+    "共": "Characters:共",
+    "关": "Characters:关",
+    "内": "Characters:内",
+    "冰": "Characters:冰",
+    "冷": "Characters:冷",
+    "准": "Characters:准",
+    "减": "Characters:减",
+    "出": "Characters:出",
+    "划": "Characters:划",
+    "刚": "Characters:刚",
+    "初": "Characters:初",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "办": "Characters:办",
+    "功": "Characters:功",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "努": "Characters:努",
+    "化": "Characters:化",
+    "医": "Characters:医",
+    "升": "Characters:升",
+    "半": "Characters:半",
+    "协": "Characters:协",
+    "单": "Characters:单",
+    "历": "Characters:历",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "及": "Characters:及",
+    "双": "Characters:双",
+    "反": "Characters:反",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "受": "Characters:受",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "台": "Characters:台",
+    "各": "Characters:各",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "吸": "Characters:吸",
+    "告": "Characters:告",
+    "呢": "Characters:呢",
+    "周": "Characters:周",
+    "咖": "Characters:咖",
+    "品": "Characters:品",
+    "响": "Characters:响",
+    "哪": "Characters:哪",
+    "商": "Characters:商",
+    "啊": "Characters:啊",
+    "啡": "Characters:啡",
+    "善": "Characters:善",
+    "喝": "Characters:喝",
+    "嘛": "Characters:嘛",
+    "因": "Characters:因",
+    "团": "Characters:团",
+    "园": "Characters:园",
+    "困": "Characters:困",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坚": "Characters:坚",
+    "型": "Characters:型",
+    "域": "Characters:域",
+    "处": "Characters:处",
+    "备": "Characters:备",
+    "复": "Characters:复",
+    "多": "Characters:多",
+    "夜": "Characters:夜",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妥": "Characters:妥",
+    "始": "Characters:始",
+    "媒": "Characters:媒",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "富": "Characters:富",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "尝": "Characters:尝",
+    "就": "Characters:就",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "己": "Characters:己",
+    "已": "Characters:已",
+    "市": "Characters:市",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "广": "Characters:广",
+    "应": "Characters:应",
+    "店": "Characters:店",
+    "废": "Characters:废",
+    "康": "Characters:康",
+    "延": "Characters:延",
+    "建": "Characters:建",
+    "开": "Characters:开",
+    "弃": "Characters:弃",
+    "引": "Characters:引",
+    "张": "Characters:张",
+    "当": "Characters:当",
+    "彩": "Characters:彩",
+    "影": "Characters:影",
+    "往": "Characters:往",
+    "径": "Characters:径",
+    "很": "Characters:很",
+    "律": "Characters:律",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "志": "Characters:志",
+    "快": "Characters:快",
+    "怕": "Characters:怕",
+    "思": "Characters:思",
+    "急": "Characters:急",
+    "总": "Characters:总",
+    "息": "Characters:息",
+    "情": "Characters:情",
+    "想": "Characters:想",
+    "愿": "Characters:愿",
+    "慢": "Characters:慢",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "战": "Characters:战",
+    "所": "Characters:所",
+    "才": "Characters:才",
+    "找": "Characters:找",
+    "技": "Characters:技",
+    "把": "Characters:把",
+    "投": "Characters:投",
+    "报": "Characters:报",
+    "拉": "Characters:拉",
+    "拖": "Characters:拖",
+    "择": "Characters:择",
+    "持": "Characters:持",
+    "挑": "Characters:挑",
+    "挥": "Characters:挥",
+    "据": "Characters:据",
+    "捷": "Characters:捷",
+    "提": "Characters:提",
+    "改": "Characters:改",
+    "放": "Characters:放",
+    "故": "Characters:故",
+    "效": "Characters:效",
+    "数": "Characters:数",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "施": "Characters:施",
+    "无": "Characters:无",
+    "日": "Characters:日",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "易": "Characters:易",
+    "是": "Characters:是",
+    "显": "Characters:显",
+    "暖": "Characters:暖",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "望": "Characters:望",
+    "期": "Characters:期",
+    "本": "Characters:本",
+    "术": "Characters:术",
+    "机": "Characters:机",
+    "杂": "Characters:杂",
+    "来": "Characters:来",
+    "果": "Characters:果",
+    "查": "Characters:查",
+    "标": "Characters:标",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "格": "Characters:格",
+    "案": "Characters:案",
+    "梯": "Characters:梯",
+    "检": "Characters:检",
+    "次": "Characters:次",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "步": "Characters:步",
+    "母": "Characters:母",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "毕": "Characters:毕",
+    "民": "Characters:民",
+    "沛": "Characters:沛",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "涉": "Characters:涉",
+    "温": "Characters:温",
+    "滑": "Characters:滑",
+    "满": "Characters:满",
+    "灰": "Characters:灰",
+    "点": "Characters:点",
+    "热": "Characters:热",
+    "然": "Characters:然",
+    "熬": "Characters:熬",
+    "父": "Characters:父",
+    "率": "Characters:率",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "由": "Characters:由",
+    "界": "Characters:界",
+    "留": "Characters:留",
+    "病": "Characters:病",
+    "白": "Characters:白",
+    "百": "Characters:百",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "直": "Characters:直",
+    "省": "Characters:省",
+    "看": "Characters:看",
+    "眼": "Characters:眼",
+    "着": "Characters:着",
+    "知": "Characters:知",
+    "研": "Characters:研",
+    "确": "Characters:确",
+    "碑": "Characters:碑",
+    "示": "Characters:示",
+    "社": "Characters:社",
+    "秀": "Characters:秀",
+    "种": "Characters:种",
+    "积": "Characters:积",
+    "程": "Characters:程",
+    "稳": "Characters:稳",
+    "究": "Characters:究",
+    "竟": "Characters:竟",
+    "第": "Characters:第",
+    "简": "Characters:简",
+    "类": "Characters:类",
+    "精": "Characters:精",
+    "紧": "Characters:紧",
+    "累": "Characters:累",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "绩": "Characters:绩",
+    "续": "Characters:续",
+    "网": "Characters:网",
+    "考": "Characters:考",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "育": "Characters:育",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "节": "Characters:节",
+    "茶": "Characters:茶",
+    "落": "Characters:落",
+    "行": "Characters:行",
+    "衣": "Characters:衣",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "观": "Characters:观",
+    "规": "Characters:规",
+    "觉": "Characters:觉",
+    "言": "Characters:言",
+    "计": "Characters:计",
+    "议": "Characters:议",
+    "许": "Characters:许",
+    "设": "Characters:设",
+    "证": "Characters:证",
+    "词": "Characters:词",
+    "试": "Characters:试",
+    "语": "Characters:语",
+    "说": "Characters:说",
+    "调": "Characters:调",
+    "质": "Characters:质",
+    "购": "Characters:购",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "足": "Characters:足",
+    "距": "Characters:距",
+    "路": "Characters:路",
+    "踪": "Characters:踪",
+    "躁": "Characters:躁",
+    "身": "Characters:身",
+    "转": "Characters:转",
+    "轻": "Characters:轻",
+    "较": "Characters:较",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "迈": "Characters:迈",
+    "运": "Characters:运",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "违": "Characters:违",
+    "迟": "Characters:迟",
+    "追": "Characters:追",
+    "选": "Characters:选",
+    "逐": "Characters:逐",
+    "途": "Characters:途",
+    "通": "Characters:通",
+    "速": "Characters:速",
+    "遇": "Characters:遇",
+    "道": "Characters:道",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "销": "Characters:销",
+    "错": "Characters:错",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "阔": "Characters:阔",
+    "阳": "Characters:阳",
+    "阶": "Characters:阶",
+    "降": "Characters:降",
+    "院": "Characters:院",
+    "险": "Characters:险",
+    "难": "Characters:难",
+    "雨": "Characters:雨",
+    "需": "Characters:需",
+    "静": "Characters:静",
+    "项": "Characters:项",
+    "顺": "Characters:顺",
+    "须": "Characters:须",
+    "领": "Characters:领",
+    "题": "Characters:题",
+    "风": "Characters:风",
+    "馆": "Characters:馆",
+    "香": "Characters:香",
+    "验": "Characters:验",
+    "骤": "Characters:骤",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "First HSK 5 grammar & function lesson covering 18 high-value connectors, adverbs, and idioms.",
+      "focus": "Contrast 从而 (\"thus / thereby\" leading to a result) vs. 反而 (\"instead / on the contrary\"); pair 假如 (\"if\") and 哪怕 (\"even if\")."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2040",
+          "hanzi": "本",
+          "pinyin": "běn",
+          "meaning_en": "this; current (formal)",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb",
+            "pronoun"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2040-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "本周你有时间吗？",
+              "pinyin": "Běn zhōu nǐ yǒushí jiān ma?",
+              "english": "Do you have time this week?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2040-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "本次调查共有三百人参加。",
+              "pinyin": "Běn cì diàochá gòng yǒu sān bǎi rén cānjiā.",
+              "english": "A total of 300 people participated in this survey.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2040
+            }
+          ]
+        },
+        {
+          "id": "w-2049",
+          "hanzi": "必",
+          "pinyin": "bì",
+          "meaning_en": "certainly",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2049-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这样做必有风险。",
+              "pinyin": "Zhèyàng zuò bì yǒu fēngxiǎn.",
+              "english": "Doing this will surely carry risks.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2049-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "任何违反规定的行为必受到处理。",
+              "pinyin": "Rènhé wéifǎn guīdìng de xíngwéi bì shòudào chǔlǐ.",
+              "english": "Any violation of the rules will certainly be dealt with.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2049
+            }
+          ]
+        },
+        {
+          "id": "w-2053",
+          "hanzi": "毕竟",
+          "pinyin": "bìjìng",
+          "meaning_en": "after all",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2053-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他毕竟还是个孩子。",
+              "pinyin": "Tā bìjìng háishi gè háizi.",
+              "english": "After all, he is still a child.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2053-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这毕竟是一次难得的学习机会。",
+              "pinyin": "Zhè bìjìng shì yí cì nándé de xuéxí jīhuì.",
+              "english": "After all, this is a rare learning opportunity.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2053
+            }
+          ]
+        },
+        {
+          "id": "w-2057",
+          "hanzi": "便",
+          "pinyin": "biàn",
+          "meaning_en": "then; accordingly",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2057-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你不想去，便留在家里吧。",
+              "pinyin": "Nǐ bù xiǎng qù, biàn liú zài jiā lǐ ba.",
+              "english": "If you don't want to go, then stay home.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2057-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "双方达成协议后，便开始实施计划。",
+              "pinyin": "Shuāngfāng dáchéng xiéyì hòu, biàn kāishǐ shíshī jìhuà.",
+              "english": "After the two sides reached an agreement, they proceeded to implement the plan.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2057
+            }
+          ]
+        },
+        {
+          "id": "w-2078",
+          "hanzi": "不然",
+          "pinyin": "bùrán",
+          "meaning_en": "otherwise; or else",
+          "primary_pos_id": "conjunction",
+          "pos_ids": [
+            "conjunction",
+            "adjective"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2078-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "快点儿，不然就迟到了！",
+              "pinyin": "Kuài diǎn ér, bùrán jiù chídào le!",
+              "english": "Hurry up, or we'll be late!",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2078-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "必须提前检查设备，不然可能影响生产。",
+              "pinyin": "Bìxū tíqián jiǎnchá shèbèi, bùrán kěnéng yǐngxiǎng shēngchǎn.",
+              "english": "Equipment must be checked in advance; otherwise production may be affected.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2078
+            }
+          ]
+        },
+        {
+          "id": "w-2200",
+          "hanzi": "从不",
+          "pinyin": "cóng bù",
+          "meaning_en": "never",
+          "primary_pos_id": "fixed-expression",
+          "pos_ids": [
+            "fixed-expression"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2200-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我从不喝咖啡。",
+              "pinyin": "Wǒ cóng bù hē kāfēi.",
+              "english": "I never drink coffee.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2200-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他从不因为困难而放弃自己的目标。",
+              "pinyin": "Tā cóng bù yīnwèi kùnnan ér fàngqì zìjǐ de mùbiāo.",
+              "english": "He never gives up his goals because of difficulties.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2200
+            }
+          ]
+        },
+        {
+          "id": "w-2201",
+          "hanzi": "从而",
+          "pinyin": "cóng’ér",
+          "meaning_en": "therefore; thus",
+          "primary_pos_id": "conjunction",
+          "pos_ids": [
+            "conjunction"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2201-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们简化步骤，从而省了时间。",
+              "pinyin": "Wǒmen jiǎnhuà bùzhòu, cóng'ér shěng le shíjiān.",
+              "english": "We simplified the steps and thereby saved time.",
+              "teaching_note": "Shortened to the owner-requested punctuation-inclusive ceiling; original editorial draft, requiring language review."
+            },
+            {
+              "id": "ex-2201-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "道路改善了，从而减少了交通事故。",
+              "pinyin": "Dàolù gǎishàn le, cóng'ér jiǎnshǎo le jiāotōng shìgù.",
+              "english": "The roads improved, thereby reducing traffic accidents.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2201
+            }
+          ]
+        },
+        {
+          "id": "w-2331",
+          "hanzi": "反而",
+          "pinyin": "fǎn’ér",
+          "meaning_en": "on the contrary; instead",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2331-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我以为会下雨，反而出太阳了。",
+              "pinyin": "Wǒ yǐwéi huì xià yǔ, fǎn'ér chū tàiyáng le.",
+              "english": "I expected rain, but instead the sun came out.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2331-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "减少广告后，产品销量反而提高了。",
+              "pinyin": "Jiǎnshǎo guǎnggào hòu, chǎnpǐn xiāoliàng fǎn'ér tígāo le.",
+              "english": "After advertising was reduced, product sales increased instead.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2331
+            }
+          ]
+        },
+        {
+          "id": "w-2358",
+          "hanzi": "丰富多彩",
+          "pinyin": "fēngfù-duōcǎi",
+          "meaning_en": "richly colorful",
+          "primary_pos_id": "fixed-expression",
+          "pos_ids": [
+            "fixed-expression"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2358-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里的生活丰富多彩。",
+              "pinyin": "Zhèlǐ de shēnghuó fēngfù-duōcǎi.",
+              "english": "Life here is rich and varied.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2358-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校开展了丰富多彩的文化活动。",
+              "pinyin": "Xuéxiào kāizhǎn le fēngfù-duōcǎi de wénhuà huódòng.",
+              "english": "The school organized a wide variety of cultural activities.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2358
+            }
+          ]
+        },
+        {
+          "id": "w-2401",
+          "hanzi": "各行各业",
+          "pinyin": "gèháng-gèyè",
+          "meaning_en": "all walks of life; every industry",
+          "primary_pos_id": "fixed-expression",
+          "pos_ids": [
+            "fixed-expression"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2401-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "各行各业都需要人才。",
+              "pinyin": "Gèháng-gèyè dōu xūyào réncái.",
+              "english": "Every industry needs skilled people.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2401-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新技术正在改变各行各业。",
+              "pinyin": "Xīn jìshù zhèngzài gǎibiàn gèháng-gèyè.",
+              "english": "New technology is transforming all sectors.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2401
+            }
+          ]
+        },
+        {
+          "id": "w-2497",
+          "hanzi": "化",
+          "pinyin": "huà",
+          "meaning_en": "to melt; to change or transform; -ize or -ization (suffix)",
+          "primary_pos_id": "suffix",
+          "pos_ids": [
+            "suffix",
+            "verb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2497-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "冰化了。",
+              "pinyin": "Bīng huà le.",
+              "english": "The ice has melted.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2497-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医院逐步实现了病历数字化。",
+              "pinyin": "Yīyuàn zhúbù shíxiàn le bìnglì shùzìhuà.",
+              "english": "The hospital gradually digitized its medical records.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2497
+            }
+          ]
+        },
+        {
+          "id": "w-2525",
+          "hanzi": "及",
+          "pinyin": "jí",
+          "meaning_en": "and",
+          "primary_pos_id": "conjunction",
+          "pos_ids": [
+            "conjunction"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2525-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "父母及孩子都可以参加。",
+              "pinyin": "Fùmǔ jí háizi dōu kěyǐ cānjiā.",
+              "english": "Parents and children may participate.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2525-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "本次活动涉及健康及安全问题。",
+              "pinyin": "Běn cì huódòng shè jí jiànkāng jí ānquán wèntí.",
+              "english": "This event concerns health and safety.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2525
+            }
+          ]
+        },
+        {
+          "id": "w-2559",
+          "hanzi": "假如",
+          "pinyin": "jiǎrú",
+          "meaning_en": "if",
+          "primary_pos_id": "conjunction",
+          "pos_ids": [
+            "conjunction"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2559-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "假如明天下雨呢？",
+              "pinyin": "Jiǎrú míngtiān xià yǔ ne?",
+              "english": "What if it rains tomorrow?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2559-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "假如计划发生变化，我们会提前通知大家。",
+              "pinyin": "Jiǎrú jìhuà fāshēng biànhuà, wǒmen huì tíqián tōngzhī dàjiā.",
+              "english": "If the plan changes, we will notify everyone in advance.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2559
+            }
+          ]
+        },
+        {
+          "id": "w-2593",
+          "hanzi": "较",
+          "pinyin": "jiào",
+          "meaning_en": "relatively; rather; compared with",
+          "primary_pos_id": "preposition",
+          "pos_ids": [
+            "preposition",
+            "adverb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2593-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我建议选较简单的方案。",
+              "pinyin": "Wǒ jiànyì xuǎn jiào jiǎndān de fāng'àn.",
+              "english": "I suggest choosing the simpler plan.",
+              "teaching_note": "Shortened to the owner-requested punctuation-inclusive ceiling; original editorial draft, requiring language review."
+            },
+            {
+              "id": "ex-2593-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "今年的价格较去年有所下降。",
+              "pinyin": "Jīnnián de jiàgé jiào qùnián yǒu suǒ xiàjiàng.",
+              "english": "Prices this year have fallen compared with last year.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2593
+            }
+          ]
+        },
+        {
+          "id": "w-2641",
+          "hanzi": "据",
+          "pinyin": "jù",
+          "meaning_en": "according to; based on",
+          "primary_pos_id": "preposition",
+          "pos_ids": [
+            "preposition"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2641-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "据我所知，他明天会来。",
+              "pinyin": "Jù wǒ suǒ zhī, tā míngtiān huì lái.",
+              "english": "As far as I know, he’ll come tomorrow.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2641-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "据当地媒体报道，会议已经开始。",
+              "pinyin": "Jù dāngdì méitǐ bàodào, huìyì yǐjīng kāishǐ.",
+              "english": "According to local media reports, the meeting has begun.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2641
+            }
+          ]
+        },
+        {
+          "id": "w-2664",
+          "hanzi": "可见",
+          "pinyin": "kějiàn",
+          "meaning_en": "it can clearly be seen (that this is the case)",
+          "primary_pos_id": "conjunction",
+          "pos_ids": [
+            "conjunction"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2664-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "可见，这个办法有效。",
+              "pinyin": "Kějiàn, zhège bànfǎ yǒuxiào.",
+              "english": "This shows the approach is effective.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2664-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "由此可见，准备工作很重要。",
+              "pinyin": "Yóu cǐ kějiàn, zhǔnbèi gōngzuò hěn zhòngyào.",
+              "english": "This demonstrates how important preparation is.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2664
+            }
+          ]
+        },
+        {
+          "id": "w-2788",
+          "hanzi": "哪怕",
+          "pinyin": "nǎpà",
+          "meaning_en": "even",
+          "primary_pos_id": "conjunction",
+          "pos_ids": [
+            "conjunction"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2788-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "哪怕下雨我也去。",
+              "pinyin": "Nǎpà xià yǔ wǒ yě qù.",
+              "english": "I'll go even if it rains.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2788-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "哪怕遇到困难，也应努力完成目标。",
+              "pinyin": "Nǎpà yùdào kùnnan, yě yīng nǔlì wánchéng mùbiāo.",
+              "english": "Even when difficulties arise, we should try to meet our goals.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2788
+            }
+          ]
+        },
+        {
+          "id": "w-2832",
+          "hanzi": "品",
+          "pinyin": "pǐn",
+          "meaning_en": "article, product, or goods (suffix); to taste or savour",
+          "primary_pos_id": "suffix",
+          "pos_ids": [
+            "suffix",
+            "verb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2832-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你来品一品这茶，看看香不香。",
+              "pinyin": "Nǐ lái pǐn yi pǐn zhè chá, kànkan xiāng bu xiāng.",
+              "english": "Come taste this tea and see how fragrant it is.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2832-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "商店提供多种品类的日常用品。",
+              "pinyin": "Shāngdiàn tígōng duō zhǒng pǐn lèi de rìcháng yòngpǐn.",
+              "english": "The shop offers many categories of everyday goods.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2832
+            }
+          ]
+        },
+        {
+          "id": "w-1015",
+          "hanzi": "保证",
+          "pinyin": "bǎozhèng",
+          "meaning_en": "guarantee; promise",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1015-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你能保证吗？",
+              "pinyin": "Nǐ néng bǎozhèng ma?",
+              "english": "Can you promise?",
+              "teaching_note": "Short Anki-focused spoken use of 保证; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1015-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他保证明天准时到。",
+              "pinyin": "Tā bǎozhèng míngtiān zhǔnshí dào.",
+              "english": "He promises to arrive on time tomorrow.",
+              "teaching_note": "Plain descriptive or narrative use of 保证; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1015
+            }
+          ]
+        },
+        {
+          "id": "w-1320",
+          "hanzi": "积累",
+          "pinyin": "jīlěi",
+          "meaning_en": "accumulate; build up",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1320-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "要慢慢积累。",
+              "pinyin": "Yào màn màn jīlěi.",
+              "english": "You need to build it up slowly.",
+              "teaching_note": "Short Anki-focused spoken use of 积累; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1320-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学习语言需要积累词语。",
+              "pinyin": "Xuéxí yǔyán xūyào jīlěi cíyǔ.",
+              "english": "Learning a language requires building vocabulary.",
+              "teaching_note": "Plain descriptive or narrative use of 积累; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1320
+            }
+          ]
+        },
+        {
+          "id": "w-1765",
+          "hanzi": "网购",
+          "pinyin": "wǎnggòu",
+          "meaning_en": "shop online",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "examples": [
+            {
+              "id": "ex-1765-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你经常网购吗？",
+              "pinyin": "Nǐ jīngcháng wǎnggòu ma?",
+              "english": "Do you often shop online?",
+              "teaching_note": "Short Anki-focused spoken use of 网购; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1765-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她上周网购了一件衣服。",
+              "pinyin": "Tā shàng zhōu wǎnggòu le yí jiàn yīfu.",
+              "english": "She bought a piece of clothing online last week.",
+              "teaching_note": "Plain descriptive or narrative use of 网购; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1765
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 本 (běn)",
+        "explanation": "本 (běn) means “this; current (formal)” (adverb).",
+        "example_id": "ex-2040-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 必 (bì)",
+        "explanation": "必 (bì) means “certainly” (adverb).",
+        "example_id": "ex-2049-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2040-1",
+      "ex-2049-1",
+      "ex-2053-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What happens if someone gives up lightly upon hitting difficulties according to paragraph 2?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Accumulation cannot continue, and they easily quit halfway instead.",
+          "explanation": "Paragraph 2 says 不仅积累无法延续，反而容易半途而废."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 从而, 反而, and 毕竟 or 哪怕.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "哪怕遇到困难也别着急，毕竟才刚起步，冷静思考反而能找到办法，从而顺利过关。",
+          "explanation": "Contrast 反而 with 从而."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which connector means \"thereby / thus\" (leading to a result)?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "反而",
+              "pinyin": "fǎn’ér",
+              "meaning_en": "on the contrary"
+            },
+            {
+              "id": "b",
+              "hanzi": "从而",
+              "pinyin": "cóng’ér",
+              "meaning_en": "thereby"
+            },
+            {
+              "id": "c",
+              "hanzi": "不然",
+              "pinyin": "bùrán",
+              "meaning_en": "otherwise"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "从而 means thereby or thus."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which connector means \"after all\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "毕竟",
+              "pinyin": "bìjìng",
+              "meaning_en": "after all"
+            },
+            {
+              "id": "b",
+              "hanzi": "假如",
+              "pinyin": "jiǎrú",
+              "meaning_en": "if"
+            },
+            {
+              "id": "c",
+              "hanzi": "可见",
+              "pinyin": "kějiàn",
+              "meaning_en": "clearly"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "毕竟 means after all."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which idiom means \"all walks of life / all professions\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "丰富多彩",
+              "pinyin": "fēngfù-duōcǎi",
+              "meaning_en": "rich and colorful"
+            },
+            {
+              "id": "b",
+              "hanzi": "各行各业",
+              "pinyin": "gèháng-gèyè",
+              "meaning_en": "all professions"
+            },
+            {
+              "id": "c",
+              "hanzi": "从不",
+              "pinyin": "cóng bù",
+              "meaning_en": "never"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "各行各业 means all walks of life."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Connecting Ideas Clearly in Discussion",
+        "context_en": "Two colleagues talk about how people across all professions adapt to change and build rich lives.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "据报道，如今各行各业都在加速数字化转型，如果不及时学习新技能，便很容易落后。",
+            "pinyin": "Jù bàodào, rújīn gèháng-gèyè dōu zài jiāsù shùzìhuà zhuǎnxíng, rúguǒ bù jíshí xuéxí xīn jìnéng, biàn hěn róngyì luòhòu.",
+            "english": "According to reports, all trades and professions are accelerating digital transformation; if you don’t learn new skills promptly, you’ll easily fall behind."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是啊，哪怕起初觉得有点难，也必须迈出第一步。不然一直观望，反而会错过好机会。",
+            "pinyin": "Shì a, nǎpà qǐchū juéde yǒudiǎn nán, yě bìxū màichū dì-yī bù. Bùrán yìzhí guānwàng, fǎn’ér huì cuòguò hǎo jīhuì.",
+            "english": "Yes, even if it feels a bit hard at first, you must take the first step. Otherwise, just watching from the sidelines will on the contrary make you miss good opportunities."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "你从不轻言放弃，从而总能把难关变成成长阶梯。可见坚持的力量的确很大！",
+            "pinyin": "Nǐ cóng bù qīngyán fàngqì, cóng’ér zǒng néng bǎ nánguān biànchéng chéngzhǎng jiētī. Kějiàn jiānchí de lìliàng díquè hěn dà!",
+            "english": "You never give up lightly, thereby always turning obstacles into stepping stones. Clearly the power of persistence is huge!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "毕竟生活本身就丰富多彩嘛！假如我们多尝试不同领域的优秀作品，眼界自然较以前开阔得多。",
+            "pinyin": "Bìjìng shēnghuó běnshēn jiù fēngfù-duōcǎi ma! Jiǎrú wǒmen duō chángshì bùtóng lǐngyù de yōuxiù zuòpǐn, yǎnjiè zìrán jiào yǐqián kāikuò de duō.",
+            "english": "After all, life itself is rich and colorful! If we try more fine works from different fields, our horizons will naturally be much broader than before."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Cause, contrast, and deduction: 从而 / 反而 / 可见 / 毕竟",
+          "explanation_en": "从而 = thereby/thus (method → result); 反而 = on the contrary / instead; 可见 = thus it can be seen; 毕竟 = after all.",
+          "pattern_hanzi": "<Action> + 从而 + <Result> / 不但没…… + 反而…… / 毕竟 + <Reason> / 可见 + <Conclusion>",
+          "pattern_pinyin": "<Action> + cóng’ér + <Result> / búdàn méi…… + fǎn’ér…… / bìjìng + <Reason> / kějiàn + <Conclusion>",
+          "pattern_pseudo_translation": "<Action> + thereby + <Result> / not only didn’t…… + on the contrary…… / after all + <Reason> / clearly + <Conclusion>",
+          "examples": [
+            {
+              "hanzi": "他把复杂流程简化了，从而大大减少了出错率；可见细节优化多么重要。",
+              "pinyin": "Tā bǎ fùzá liúchéng jiǎnhuà le, cóng’ér dàdà jiǎnshǎo le chūcuòlǜ; kějiàn xìjié yōuhuà duōme zhòngyào.",
+              "english": "He simplified the complex workflow, thereby greatly cutting error rates; this shows how important detail optimization is."
+            },
+            {
+              "hanzi": "毕竟是第一次上台，他不但没紧张，反而发挥得比平时更自然。",
+              "pinyin": "Bìjìng shì dì-yī cì shàngtái, tā búdàn méi jǐnzhāng, fǎn’ér fāhuī de bǐ píngshí gèng zìrán.",
+              "english": "After all it was his first time on stage, yet he not only wasn’t nervous—on the contrary he performed more naturally than usual."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Hypotheticals and warnings: 假如 / 哪怕 / 不然 / 据",
+          "explanation_en": "假如 = if/supposing; 哪怕 = even if (concessive); 不然 = otherwise; 据 = according to (据调查, 据说).",
+          "pattern_hanzi": "假如 + <Condition> / 哪怕 + <Concession> + 也…… / <Advice>，不然 + <Consequence>",
+          "pattern_pinyin": "jiǎrú + <Condition> / nǎpà + <Concession> + yě…… / <Advice>, bùrán + <Consequence>",
+          "pattern_pseudo_translation": "if + <Condition> / even if + <Concession> + still…… / <Advice>, otherwise + <Consequence>",
+          "examples": [
+            {
+              "hanzi": "假如明天下雨，运动会便改在体育馆内举行，不然场地太滑了。",
+              "pinyin": "Jiǎrú míngtiān xiàyǔ, yùndònghuì biàn gǎi zài tǐyùguǎn nèi jǔxíng, bùrán chǎngdì tài huá le.",
+              "english": "If it rains tomorrow, the sports meet will move into the gym; otherwise the ground is too slippery."
+            },
+            {
+              "hanzi": "哪怕只是微小的善举，只要坚持去做，也必能温暖他人。",
+              "pinyin": "Nǎpà zhǐshì wēixiǎo de shànjǔ, zhǐyào jiānchí qù zuò, yě bì néng wēnnuǎn tārén.",
+              "english": "Even if it’s only a tiny act of kindness, as long as you keep doing it, it will surely warm others."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 丰富多彩, 各行各业, 较, 及, and 从不.",
+        "model": {
+          "hanzi": "校园里的社团活动丰富多彩，吸引了许多新生。",
+          "pinyin": "Xiàoyuán lǐ de shètuán huódòng fēngfù-duōcǎi, xīyǐn le xǔduō xīnshēng.",
+          "english": "Club activities on campus are rich and colorful, attracting many freshmen."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say volunteers from all walks of life joined the cultural festival.",
+            "model_answer": {
+              "hanzi": "来自各行各业的志愿者及市民参加了文化节。",
+              "pinyin": "Láizì gèháng-gèyè de zhìyuànzhě jí shìmín cānjiā le wénhuàjié.",
+              "english": "Volunteers and citizens from all walks of life joined the cultural festival."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say compared with last year, this year’s service quality is higher.",
+            "model_answer": {
+              "hanzi": "今年的服务质量较去年有了明显提升。",
+              "pinyin": "Jīnnián de fúwù zhìliàng jiào qùnián yǒu le míngxiǎn tíshēng.",
+              "english": "This year’s service quality has noticeably improved compared with last year."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say he never delays today’s work until tomorrow.",
+            "model_answer": {
+              "hanzi": "他从不把今天的工作拖延到明天完成。",
+              "pinyin": "Tā cóng bù bǎ jīntiān de gōngzuò tuōyán dào míngtiān wánchéng.",
+              "english": "He never puts off today’s work until tomorrow."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Why Persistence Multiplies Experience",
+        "paragraphs": [
+          {
+            "hanzi": "据一项长期追踪研究显示，各行各业的优秀从业者往往有一个共同点：他们从不满足于一时的成绩，哪怕已经取得不错口碑，也依然保持学习热情，从而在日积月累中拉开差距。",
+            "pinyin": "Jù yí xiàng chángqī zhuīzōng yánjiū xiǎnshì, gèháng-gèyè de yōuxiù cóngyèzhě wǎngwǎng yǒu yí ge gòngtóngdiǎn: tāmen cóng bù mǎnzú yú yìshí de chéngjì, nǎpà yǐjīng qǔdé búcuò kǒubēi, yě yīrán bǎochí xuéxí rèqíng, cóng’ér zài rìjī-yuèlěi zhōng lākāi chājù.",
+            "english": "According to a long-term tracking study, top practitioners across all professions share a common trait: they never settle for temporary results; even if they’ve already earned a good reputation, they still keep their passion for learning, thereby pulling ahead over time."
+          },
+          {
+            "hanzi": "假如遇到困难便轻言放弃，不仅积累无法延续，反而容易半途而废。毕竟，成功没有捷径可走，只有把每次挑战化为经验，人生才能变得更加丰富多彩。可见，持续投入才是最稳妥的选择。",
+            "pinyin": "Jiǎrú yùdào kùnnan biàn qīngyán fàngqì, bùjǐn jīlěi wúfǎ yánxù, fǎn’ér róngyì bàntú-érfèi. Bìjìng, chénggōng méiyǒu jiéjìng kě zǒu, zhǐyào bǎ měi cì tiǎozhàn huàwéi jīngyàn, rénshēng cái néng biànde gèngjiā fēngfù-duōcǎi. Kějiàn, chíxù tóurù cái shì zuì wěntuǒ de xuǎnzé.",
+            "english": "If you give up lightly upon hitting trouble, not only can accumulation not continue, you easily quit halfway instead. After all, success has no shortcut; only by turning each challenge into experience does life become richer and more colorful. Clearly, sustained investment is the surest choice."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What common trait do top practitioners across all professions share?",
+            "answer_en": "They never settle for temporary results and keep learning even after earning a good reputation."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "How does life become richer and more colorful according to paragraph 2?",
+            "answer_en": "By turning each challenge into experience through sustained investment."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Explain how a good habit leads to positive results using 从不, 从而, and 可见.",
+          "model_answer": {
+            "hanzi": "她从不熬夜，从而每天白天都精力充沛；可见规律作息对学习效率有多大帮助。",
+            "pinyin": "Tā cóng bù áoyè, cóng’ér měitiān báitiān dōu jīnglì chōngpèi; kějiàn guīlǜ zuòxī duì xuéxí xiàolǜ yǒu duō dà bāngzhù.",
+            "english": "She never stays up late, thereby staying energetic every day; clearly a regular schedule helps study efficiency greatly."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Give advice about facing setbacks using 哪怕, 毕竟, and 反而.",
+          "model_answer": {
+            "hanzi": "哪怕这次成绩不理想也别灰心，毕竟才刚开始，急躁反而影响发挥。",
+            "pinyin": "Nǎpà zhè cì chéngjì bù lǐxiǎng yě bié huīxīn, bìjìng cái gāng kāishǐ, jízào fǎn’ér yǐngxiǎng fāhuī.",
+            "english": "Even if this score isn’t ideal, don’t lose heart; after all you’re just starting, and impatience only hurts performance."
+          }
+        }
+      ],
+      "common_pitfall": "从而 introduces a natural result/consequence (\"thereby\"); 反而 introduces an unexpected opposite outcome (\"on the contrary\").",
+      "pronunciation_focus": "毕竟 (bìjìng) is 4th + 4th tone; 假如 (jiǎrú) is 3rd + 2nd tone.",
+      "review": {
+        "can_do": [
+          "Connect clauses with 从而, 反而, 可见, and 毕竟.",
+          "Express conditions with 假如, 哪怕, 不然, and 便.",
+          "Use 丰富多彩, 各行各业, 从不, 据, and 较."
+        ],
+        "entry_ids": [
+          2040,
+          2049,
+          2053,
+          2057,
+          2078,
+          2200,
+          2201,
+          2331,
+          2358,
+          2401,
+          2497,
+          2525,
+          2559,
+          2593,
+          2641,
+          2664,
+          2788,
+          2832
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-conjunctions-and-clause-links--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-conjunctions-and-clause-links--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-conjunctions-and-clause-links--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-conjunctions-and-clause-links--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Cause, contrast, and deduction: 从而 / 反而 / 可见 / 毕竟",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-conjunctions-and-clause-links--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Hypotheticals and warnings: 假如 / 哪怕 / 不然 / 据",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-conjunctions-and-clause-links--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-conjunctions-and-clause-links--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say volunteers from all walks of life joined the cultural festival.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-conjunctions-and-clause-links--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say compared with last year, this year’s service quality is higher.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-conjunctions-and-clause-links--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say he never delays today’s work until tomorrow.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-conjunctions-and-clause-links--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-conjunctions-and-clause-links--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What common trait do top practitioners across all professions share?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-conjunctions-and-clause-links--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: How does life become richer and more colorful according to paragraph 2?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-conjunctions-and-clause-links--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-conjunctions-and-clause-links--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Explain how a good habit leads to positive results using 从不, 从而, and 可见.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-conjunctions-and-clause-links--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Give advice about facing setbacks using 哪怕, 毕竟, and 反而.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-conjunctions-and-clause-links--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-conjunctions-and-clause-links--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-conjunctions-and-clause-links--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-conjunctions-and-clause-links--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-conjunctions-and-clause-links--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-conjunctions-and-clause-links--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which connector means \"thereby / thus\" (leading ",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-conjunctions-and-clause-links--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which connector means \"after all\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-conjunctions-and-clause-links--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which idiom means \"all walks of life / all profe",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-conjunctions-and-clause-links--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-conjunctions-and-clause-links--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 25
+}

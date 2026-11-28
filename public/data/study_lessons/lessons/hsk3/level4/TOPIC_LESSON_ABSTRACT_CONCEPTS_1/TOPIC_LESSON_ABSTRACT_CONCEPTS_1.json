@@ -1,0 +1,1785 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-ideas-reasons-and-meaning",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Ideas, Reasons & Meaning",
+    "subtitle": "Plans, standards, key steps, processes, and pros and cons",
+    "description": "Discuss arrangements, methods, key factors, foundations, processes, advantages, disadvantages, and achieving success.",
+    "slug": "hsk4-ideas-reasons-and-meaning"
+  },
+  "classification": {
+    "primary_topic_id": "abstract-concepts",
+    "topic_ids": [
+      "abstract-concepts"
+    ],
+    "tags": [
+      "concepts",
+      "planning",
+      "analysis"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Talk about planning and execution: 安排, 标准, 部分, 材料, 动作, 方面, 方式, and 计划.",
+    "Analyze key factors and outcomes: 改变, 关键, 过程, 好处, 坏处, and 基础.",
+    "Express achievement and change: 成功, 成为, 出现, 获得, and 获取."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "之": "Characters:之",
+    "乎": "Characters:乎",
+    "九": "Characters:九",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "争": "Characters:争",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "些": "Characters:些",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "从": "Characters:从",
+    "仔": "Characters:仔",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "份": "Characters:份",
+    "会": "Characters:会",
+    "但": "Characters:但",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "便": "Characters:便",
+    "保": "Characters:保",
+    "信": "Characters:信",
+    "值": "Characters:值",
+    "做": "Characters:做",
+    "健": "Characters:健",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "内": "Characters:内",
+    "写": "Characters:写",
+    "况": "Characters:况",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "划": "Characters:划",
+    "到": "Characters:到",
+    "制": "Characters:制",
+    "刻": "Characters:刻",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "功": "Characters:功",
+    "动": "Characters:动",
+    "努": "Characters:努",
+    "励": "Characters:励",
+    "医": "Characters:医",
+    "午": "Characters:午",
+    "即": "Characters:即",
+    "历": "Characters:历",
+    "原": "Characters:原",
+    "去": "Characters:去",
+    "又": "Characters:又",
+    "及": "Characters:及",
+    "取": "Characters:取",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "吃": "Characters:吃",
+    "合": "Characters:合",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "和": "Characters:和",
+    "哪": "Characters:哪",
+    "喜": "Characters:喜",
+    "在": "Characters:在",
+    "坏": "Characters:坏",
+    "基": "Characters:基",
+    "处": "Characters:处",
+    "备": "Characters:备",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "奖": "Characters:奖",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "始": "Characters:始",
+    "学": "Characters:学",
+    "安": "Characters:安",
+    "定": "Characters:定",
+    "宝": "Characters:宝",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "富": "Characters:富",
+    "对": "Characters:对",
+    "将": "Characters:将",
+    "工": "Characters:工",
+    "己": "Characters:己",
+    "已": "Characters:已",
+    "师": "Characters:师",
+    "希": "Characters:希",
+    "带": "Characters:带",
+    "常": "Characters:常",
+    "年": "Characters:年",
+    "并": "Characters:并",
+    "应": "Characters:应",
+    "康": "Characters:康",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "快": "Characters:快",
+    "怎": "Characters:怎",
+    "息": "Characters:息",
+    "情": "Characters:情",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "所": "Characters:所",
+    "才": "Characters:才",
+    "打": "Characters:打",
+    "找": "Characters:找",
+    "把": "Characters:把",
+    "抓": "Characters:抓",
+    "持": "Characters:持",
+    "换": "Characters:换",
+    "排": "Characters:排",
+    "推": "Characters:推",
+    "改": "Characters:改",
+    "放": "Characters:放",
+    "教": "Characters:教",
+    "散": "Characters:散",
+    "整": "Characters:整",
+    "料": "Characters:料",
+    "断": "Characters:断",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "旅": "Characters:旅",
+    "既": "Characters:既",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "易": "Characters:易",
+    "是": "Characters:是",
+    "显": "Characters:显",
+    "普": "Characters:普",
+    "暂": "Characters:暂",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "望": "Characters:望",
+    "期": "Characters:期",
+    "本": "Characters:本",
+    "机": "Characters:机",
+    "杂": "Characters:杂",
+    "材": "Characters:材",
+    "来": "Characters:来",
+    "果": "Characters:果",
+    "标": "Characters:标",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "欢": "Characters:欢",
+    "步": "Characters:步",
+    "死": "Characters:死",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "求": "Characters:求",
+    "沟": "Characters:沟",
+    "没": "Characters:没",
+    "注": "Characters:注",
+    "活": "Characters:活",
+    "游": "Characters:游",
+    "点": "Characters:点",
+    "爱": "Characters:爱",
+    "牢": "Characters:牢",
+    "独": "Characters:独",
+    "现": "Characters:现",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "的": "Characters:的",
+    "着": "Characters:着",
+    "知": "Characters:知",
+    "础": "Characters:础",
+    "硬": "Characters:硬",
+    "确": "Characters:确",
+    "种": "Characters:种",
+    "积": "Characters:积",
+    "程": "Characters:程",
+    "立": "Characters:立",
+    "站": "Characters:站",
+    "符": "Characters:符",
+    "第": "Characters:第",
+    "算": "Characters:算",
+    "精": "Characters:精",
+    "糖": "Characters:糖",
+    "累": "Characters:累",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "终": "Characters:终",
+    "经": "Characters:经",
+    "络": "Characters:络",
+    "网": "Characters:网",
+    "老": "Characters:老",
+    "考": "Characters:考",
+    "耐": "Characters:耐",
+    "背": "Characters:背",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "舞": "Characters:舞",
+    "获": "Characters:获",
+    "行": "Characters:行",
+    "要": "Characters:要",
+    "觉": "Characters:觉",
+    "言": "Characters:言",
+    "计": "Characters:计",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "识": "Characters:识",
+    "试": "Characters:试",
+    "该": "Characters:该",
+    "详": "Characters:详",
+    "语": "Characters:语",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "课": "Characters:课",
+    "调": "Characters:调",
+    "财": "Characters:财",
+    "贵": "Characters:贵",
+    "资": "Characters:资",
+    "赛": "Characters:赛",
+    "起": "Characters:起",
+    "蹈": "Characters:蹈",
+    "身": "Characters:身",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "迟": "Characters:迟",
+    "适": "Characters:适",
+    "通": "Characters:通",
+    "逼": "Characters:逼",
+    "遍": "Characters:遍",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "键": "Characters:键",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "际": "Characters:际",
+    "难": "Characters:难",
+    "需": "Characters:需",
+    "面": "Characters:面",
+    "音": "Characters:音",
+    "项": "Characters:项",
+    "频": "Characters:频",
+    "题": "Characters:题",
+    "飞": "Characters:飞",
+    "马": "Characters:马",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "First abstract-concepts lesson covering 19 HSK 4 nouns and verbs for planning, analysis, and results.",
+      "focus": "Contrast 方面 (aspect/side: 这方面) with 方式 (method/way: 生活方式), and 好处 (benefit) with 坏处 (harm/drawback)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1005",
+          "hanzi": "安排",
+          "pinyin": "ānpái",
+          "meaning_en": "arrange; plan",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1005-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你安排好了吗？",
+              "pinyin": "Nǐ ānpái hǎo le ma?",
+              "english": "Have you arranged everything?",
+              "teaching_note": "Short Anki-focused spoken use of 安排; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1005-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师安排了明天的考试。",
+              "pinyin": "Lǎoshī ānpái le míngtiān de kǎoshì.",
+              "english": "The teacher arranged tomorrow's exam.",
+              "teaching_note": "Plain descriptive or narrative use of 安排; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1005
+            }
+          ]
+        },
+        {
+          "id": "w-1032",
+          "hanzi": "标准",
+          "pinyin": "biāozhǔn",
+          "meaning_en": "standard; criterion",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adjective"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1032-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "标准是什么？",
+              "pinyin": "Biāozhǔn shì shénme?",
+              "english": "What's the standard?",
+              "teaching_note": "Short Anki-focused spoken use of 标准; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1032-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这项工作有自己的标准。",
+              "pinyin": "Zhè xiàng gōngzuò yǒu zìjǐ de biāozhǔn.",
+              "english": "This work has its own standards.",
+              "teaching_note": "Plain descriptive or narrative use of 标准; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1032
+            }
+          ]
+        },
+        {
+          "id": "w-1057",
+          "hanzi": "部分",
+          "pinyin": "bùfen",
+          "meaning_en": "part; portion",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1057-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这一部分难吗？",
+              "pinyin": "Zhè yí bùfen nán ma?",
+              "english": "Is this part difficult?",
+              "teaching_note": "Short Anki-focused spoken use of 部分; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1057-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "课程分为三个部分。",
+              "pinyin": "Kèchéng fēnwéi sān ge bùfen.",
+              "english": "The course is divided into three parts.",
+              "teaching_note": "Plain descriptive or narrative use of 部分; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1057
+            }
+          ]
+        },
+        {
+          "id": "w-1061",
+          "hanzi": "材料",
+          "pinyin": "cáiliào",
+          "meaning_en": "material; data",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1061-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "材料带了吗？",
+              "pinyin": "Cáiliào dài le ma?",
+              "english": "Did you bring the materials?",
+              "teaching_note": "Short Anki-focused spoken use of 材料; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1061-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师准备了学习材料。",
+              "pinyin": "Lǎoshī zhǔnbèi le xuéxí cáiliào.",
+              "english": "The teacher prepared study materials.",
+              "teaching_note": "Plain descriptive or narrative use of 材料; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1061
+            }
+          ]
+        },
+        {
+          "id": "w-1077",
+          "hanzi": "成功",
+          "pinyin": "chénggōng",
+          "meaning_en": "succeed; successful",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adjective"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1077-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "成功了！",
+              "pinyin": "Chénggōng le!",
+              "english": "We did it!",
+              "teaching_note": "Short Anki-focused spoken use of 成功; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1077-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她努力学习，终于成功了。",
+              "pinyin": "Tā nǔlì xuéxí, zhōngyú chénggōng le.",
+              "english": "She studied hard and finally succeeded.",
+              "teaching_note": "Plain descriptive or narrative use of 成功; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1077
+            }
+          ]
+        },
+        {
+          "id": "w-1078",
+          "hanzi": "成为",
+          "pinyin": "chéngwéi",
+          "meaning_en": "become",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1078-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你想成为医生吗？",
+              "pinyin": "Nǐ xiǎng chéngwéi yīshēng ma?",
+              "english": "Do you want to become a doctor?",
+              "teaching_note": "Short Anki-focused spoken use of 成为; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1078-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她希望将来成为老师。",
+              "pinyin": "Tā xīwàng jiānglái chéngwéi lǎoshī.",
+              "english": "She hopes to become a teacher in the future.",
+              "teaching_note": "Plain descriptive or narrative use of 成为; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1078
+            }
+          ]
+        },
+        {
+          "id": "w-1090",
+          "hanzi": "出现",
+          "pinyin": "chūxiàn",
+          "meaning_en": "appear; emerge",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1090-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他怎么出现了？",
+              "pinyin": "Tā zěnme chūxiàn le?",
+              "english": "How did he appear?",
+              "teaching_note": "Short Anki-focused spoken use of 出现; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1090-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "问题出现以后，我们马上讨论。",
+              "pinyin": "Wèntí chūxiàn yǐhòu, wǒmen mǎshàng tǎolùn.",
+              "english": "After the problem arose, we discussed it immediately.",
+              "teaching_note": "Plain descriptive or narrative use of 出现; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1090
+            }
+          ]
+        },
+        {
+          "id": "w-1167",
+          "hanzi": "动作",
+          "pinyin": "dòngzuò",
+          "meaning_en": "movement; action",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1167-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个动作难吗？",
+              "pinyin": "Zhège dòngzuò nán ma?",
+              "english": "Is this movement hard?",
+              "teaching_note": "Short Anki-focused spoken use of 动作; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1167-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "教练教了大家一个动作。",
+              "pinyin": "Jiàoliàn jiāo le dàjiā yí ge dòngzuò.",
+              "english": "The coach taught everyone a movement.",
+              "teaching_note": "Plain descriptive or narrative use of 动作; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1167
+            }
+          ]
+        },
+        {
+          "id": "w-1193",
+          "hanzi": "方面",
+          "pinyin": "fāngmiàn",
+          "meaning_en": "aspect; side",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1193-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "哪方面？",
+              "pinyin": "Nǎ fāngmiàn?",
+              "english": "Which aspect?",
+              "teaching_note": "Short Anki-focused spoken use of 方面; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1193-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我们从三个方面讨论问题。",
+              "pinyin": "Wǒmen cóng sān ge fāngmiàn tǎolùn wèntí.",
+              "english": "We discussed the problem from three angles.",
+              "teaching_note": "Plain descriptive or narrative use of 方面; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1193
+            }
+          ]
+        },
+        {
+          "id": "w-1194",
+          "hanzi": "方式",
+          "pinyin": "fāngshì",
+          "meaning_en": "way; method",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1194-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "换一种方式吧。",
+              "pinyin": "Huàn yì zhǒng fāngshì ba.",
+              "english": "Let's try another way.",
+              "teaching_note": "Short Anki-focused spoken use of 方式; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1194-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他喜欢用自己的方式学习。",
+              "pinyin": "Tā xǐhuan yòng zìjǐ de fāngshì xuéxí.",
+              "english": "He likes studying in his own way.",
+              "teaching_note": "Plain descriptive or narrative use of 方式; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1194
+            }
+          ]
+        },
+        {
+          "id": "w-1219",
+          "hanzi": "改变",
+          "pinyin": "gǎibiàn",
+          "meaning_en": "change; alter",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1219-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你改变主意了？",
+              "pinyin": "Nǐ gǎibiàn zhǔyi le?",
+              "english": "Did you change your mind?",
+              "teaching_note": "Short Anki-focused spoken use of 改变; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1219-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "旅行改变了他的生活。",
+              "pinyin": "Lǚxíng gǎibiàn le tā de shēnghuó.",
+              "english": "Travel changed his life.",
+              "teaching_note": "Plain descriptive or narrative use of 改变; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1219
+            }
+          ]
+        },
+        {
+          "id": "w-1269",
+          "hanzi": "关键",
+          "pinyin": "guānjiàn",
+          "meaning_en": "key; crucial",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adjective"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1269-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "关键是什么？",
+              "pinyin": "Guānjiàn shì shénme?",
+              "english": "What's the key point?",
+              "teaching_note": "Short Anki-focused spoken use of 关键; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1269-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "时间是成功的关键。",
+              "pinyin": "Shíjiān shì chénggōng de guānjiàn.",
+              "english": "Time is the key to success.",
+              "teaching_note": "Plain descriptive or narrative use of 关键; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1269
+            }
+          ]
+        },
+        {
+          "id": "w-1282",
+          "hanzi": "过程",
+          "pinyin": "guòchéng",
+          "meaning_en": "process; course",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1282-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "过程难吗？",
+              "pinyin": "Guòchéng nán ma?",
+              "english": "Was the process difficult?",
+              "teaching_note": "Short Anki-focused spoken use of 过程; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1282-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学习的过程需要耐心。",
+              "pinyin": "Xuéxí de guòchéng xūyào nàixīn.",
+              "english": "Learning requires patience throughout the process.",
+              "teaching_note": "Plain descriptive or narrative use of 过程; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1282
+            }
+          ]
+        },
+        {
+          "id": "w-1290",
+          "hanzi": "好处",
+          "pinyin": "hǎochù",
+          "meaning_en": "benefit; advantage",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1290-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "有什么好处？",
+              "pinyin": "Yǒu shénme hǎochù?",
+              "english": "What are the benefits?",
+              "teaching_note": "Short Anki-focused spoken use of 好处; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1290-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "经常运动对健康有好处。",
+              "pinyin": "Jīngcháng yùndòng duì jiànkāng yǒu hǎochù.",
+              "english": "Regular exercise is good for your health.",
+              "teaching_note": "Plain descriptive or narrative use of 好处; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1290
+            }
+          ]
+        },
+        {
+          "id": "w-1304",
+          "hanzi": "坏处",
+          "pinyin": "huàichù",
+          "meaning_en": "disadvantage; harm",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1304-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这样有什么坏处？",
+              "pinyin": "Zhèyàng yǒu shénme huàichù?",
+              "english": "What are the drawbacks?",
+              "teaching_note": "Short Anki-focused spoken use of 坏处; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1304-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "吃太多糖对身体有坏处。",
+              "pinyin": "Chī tài duō táng duì shēntǐ yǒu huàichù.",
+              "english": "Eating too much sugar is bad for your health.",
+              "teaching_note": "Plain descriptive or narrative use of 坏处; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1304
+            }
+          ]
+        },
+        {
+          "id": "w-1316",
+          "hanzi": "获得",
+          "pinyin": "huòdé",
+          "meaning_en": "obtain; acquire",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1316-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你获得什么了？",
+              "pinyin": "Nǐ huòdé shénme le?",
+              "english": "What did you get?",
+              "teaching_note": "Short Anki-focused spoken use of 获得; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1316-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她获得了比赛的第一名。",
+              "pinyin": "Tā huòdé le bǐsài de dì yī míng.",
+              "english": "She won first place in the contest.",
+              "teaching_note": "Plain descriptive or narrative use of 获得; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1316
+            }
+          ]
+        },
+        {
+          "id": "w-1318",
+          "hanzi": "获取",
+          "pinyin": "huòqǔ",
+          "meaning_en": "obtain; retrieve",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1318-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "去哪里获取信息？",
+              "pinyin": "Qù nǎlǐ huòqǔ xìnxī?",
+              "english": "Where can I get information?",
+              "teaching_note": "Short Anki-focused spoken use of 获取; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1318-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生可以从网站获取资料。",
+              "pinyin": "Xuéshēng kěyǐ cóng wǎngzhàn huòqǔ zīliào.",
+              "english": "Students can obtain materials from the website.",
+              "teaching_note": "Plain descriptive or narrative use of 获取; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1318
+            }
+          ]
+        },
+        {
+          "id": "w-1323",
+          "hanzi": "基础",
+          "pinyin": "jīchǔ",
+          "meaning_en": "foundation; basis",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1323-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "基础很重要。",
+              "pinyin": "Jīchǔ hěn zhòngyào.",
+              "english": "The basics are important.",
+              "teaching_note": "Short Anki-focused spoken use of 基础; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1323-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学好基础才能学得更快。",
+              "pinyin": "Xué hǎo jīchǔ cái néng xué de gèng kuài.",
+              "english": "A solid foundation helps you learn faster.",
+              "teaching_note": "Plain descriptive or narrative use of 基础; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1323
+            }
+          ]
+        },
+        {
+          "id": "w-1327",
+          "hanzi": "计划",
+          "pinyin": "jìhuà",
+          "meaning_en": "plan; project",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1327-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "有什么计划？",
+              "pinyin": "Yǒu shénme jìhuà?",
+              "english": "What's the plan?",
+              "teaching_note": "Short Anki-focused spoken use of 计划; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1327-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我们计划明年去旅游。",
+              "pinyin": "Wǒmen jìhuà míngnián qù lǚyóu.",
+              "english": "We plan to travel next year.",
+              "teaching_note": "Plain descriptive or narrative use of 计划; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1327
+            }
+          ]
+        },
+        {
+          "id": "w-0503",
+          "hanzi": "爱人",
+          "pinyin": "àiren",
+          "meaning_en": "spouse; husband or wife",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0503-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你爱人在哪儿工作？",
+              "pinyin": "nǐ àiren zài nǎr gōngzuò?",
+              "english": "Where does your spouse work?",
+              "teaching_note": "Short everyday spoken use of 爱人."
+            },
+            {
+              "id": "ex-0503-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他的爱人是一名医生。",
+              "pinyin": "tā de àiren shì yì míng yīshēng.",
+              "english": "His spouse is a doctor.",
+              "teaching_note": "Simple descriptive or narrative use of 爱人."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 503
+            }
+          ]
+        },
+        {
+          "id": "w-0735",
+          "hanzi": "刻",
+          "pinyin": "kè",
+          "meaning_en": "quarter of an hour; a moment (time unit)",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier",
+            "verb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0735-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "现在九点一刻。",
+              "pinyin": "xiànzài jiǔ diǎn yí kè.",
+              "english": "It's quarter past nine now.",
+              "teaching_note": "Editorially revised for a cumulative HSK 1–3 vocabulary ceiling while preserving the intended headword sense."
+            },
+            {
+              "id": "ex-0735-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "飞机下午三点一刻起飞。",
+              "pinyin": "fēijī xiàwǔ sān diǎn yí kè qǐfēi.",
+              "english": "The plane takes off at 3:15 p.m.",
+              "teaching_note": "刻 marks a quarter hour in a departure schedule."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 735
+            }
+          ]
+        },
+        {
+          "id": "w-0920",
+          "hanzi": "要求",
+          "pinyin": "yāoqiú",
+          "meaning_en": "require; demand; request",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts",
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0920-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "老师有什么要求？",
+              "pinyin": "lǎoshī yǒu shénme yāoqiú?",
+              "english": "What does the teacher require?",
+              "teaching_note": "Short everyday spoken use of 要求."
+            },
+            {
+              "id": "ex-0920-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校要求学生上课不要迟到。",
+              "pinyin": "xuéxiào yāoqiú xuéshēng shàngkè bú yào chídào.",
+              "english": "The school requires students not to be late for class.",
+              "teaching_note": "Editorially revised for a cumulative HSK 1–3 vocabulary ceiling while preserving the intended headword sense."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 920
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 安排 (ānpái)",
+        "explanation": "安排 (ānpái) means “arrange; plan” (verb).",
+        "example_id": "ex-1005-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 标准 (biāozhǔn)",
+        "explanation": "标准 (biāozhǔn) means “standard; criterion” (noun).",
+        "example_id": "ex-1032-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1005-1",
+      "ex-1032-1",
+      "ex-1057-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "Why does paragraph 2 say adjusting your way of doing things isn’t a bad thing?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Because building a solid foundation and acquiring knowledge from materials builds abilities that become valuable wealth.",
+          "explanation": "Paragraph 2 explains how focusing on foundation and learning makes the process itself valuable."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 关键, 基础, and 好处 or 方式.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "找到适合自己的学习方式是关键，这样既能打好基础，又有很多好处。",
+          "explanation": "Use abstract concept nouns in a coherent argument."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"key / crucial point\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "过程",
+              "pinyin": "guòchéng",
+              "meaning_en": "process"
+            },
+            {
+              "id": "b",
+              "hanzi": "关键",
+              "pinyin": "guānjiàn",
+              "meaning_en": "key"
+            },
+            {
+              "id": "c",
+              "hanzi": "标准",
+              "pinyin": "biāozhǔn",
+              "meaning_en": "standard"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "关键 means key or crucial point."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which noun means \"disadvantage / harm\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "好处",
+              "pinyin": "hǎochù",
+              "meaning_en": "benefit"
+            },
+            {
+              "id": "b",
+              "hanzi": "坏处",
+              "pinyin": "huàichù",
+              "meaning_en": "harm/disadvantage"
+            },
+            {
+              "id": "c",
+              "hanzi": "材料",
+              "pinyin": "cáiliào",
+              "meaning_en": "material"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "坏处 means disadvantage or harm."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which verb means \"to become\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "成为",
+              "pinyin": "chéngwéi",
+              "meaning_en": "become"
+            },
+            {
+              "id": "b",
+              "hanzi": "出现",
+              "pinyin": "chūxiàn",
+              "meaning_en": "appear"
+            },
+            {
+              "id": "c",
+              "hanzi": "安排",
+              "pinyin": "ānpái",
+              "meaning_en": "arrange"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "成为 means to become."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Analyzing a New Study Plan",
+        "context_en": "Two students discuss how to arrange study materials, weigh pros and cons, and build a solid foundation.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "你下学期的学习计划安排好了吗？我觉得打好基础才是成功的关键！",
+            "pinyin": "Nǐ xià xuéqī de xuéxí jìhuà ānpái hǎo le ma? Wǒ juéde dǎhǎo jīchǔ cái shì chénggōng de guānjiàn!",
+            "english": "Have you arranged your study plan for next semester? I think building a solid foundation is the key to success!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "安排好了，我打算改变以前死记硬背的方式，先从网上获取一些音频材料。",
+            "pinyin": "Ānpái hǎo le, wǒ dǎsuàn gǎibiàn yǐqián sǐjì-yìngbèi de fāngshì, xiān cóng wǎngshàng huòqǔ yìxiē yīnpín cáiliào.",
+            "english": "All arranged—I plan to change my old rote-memorization method and first get some audio materials online."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "这确实有很多好处，不过也有坏处：网上内容太杂，如果没标准，容易抓不住重点。",
+            "pinyin": "Zhè quèshí yǒu hěn duō hǎochù, búguò yě yǒu huàichù: wǎngshàng nèiróng tài zá, rúguǒ méi biāozhǔn, róngyì zhuā bu zhù zhòngdiǎn.",
+            "english": "That really has many benefits, though it has a downside too: online content is messy, and without standards it’s easy to miss the main points."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "说得对！所以在学习过程中，我会在听力和阅读两方面定好标准，争取获得更大进步。",
+            "pinyin": "Shuō de duì! Suǒyǐ zài xuéxí guòchéng zhōng, wǒ huì zài tīnglì hé yuèdú liǎng fāngmiàn dìnghǎo biāozhǔn, zhēngqǔ huòdé gèng dà jìnbù.",
+            "english": "True! So during the learning process I’ll set clear standards in both listening and reading to strive for bigger progress."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Weighing pros and cons with 有好处 / 有坏处",
+          "explanation_en": "Use 对 + target + 有好处 / 没坏处 (\"beneficial / no harm to\") or 好处在于…… (\"the benefit lies in...\").",
+          "pattern_hanzi": "<Action> + 对 + <Target> + 有好处 / 也有坏处",
+          "pattern_pinyin": "<Action> + duì + <Target> + yǒu hǎochù / yě yǒu huàichù",
+          "pattern_pseudo_translation": "<Action> + toward + <Target> + has benefits / also has drawbacks",
+          "examples": [
+            {
+              "hanzi": "每天早起散步对身体有很多好处，几乎没有坏处。",
+              "pinyin": "Měitiān zǎoqǐ sànbù duì shēntǐ yǒu hěn duō hǎochù, jīhū méiyǒu huàichù.",
+              "english": "Waking up early to walk every day has many benefits for the body and almost no downsides."
+            },
+            {
+              "hanzi": "在信息时代，从网络获取知识已成为很普遍的方式。",
+              "pinyin": "Zài xìnxī shídài, cóng wǎngluò huòqǔ zhīshi yǐ chéngwéi hěn pǔbiàn de fāngshì.",
+              "english": "In the information age, obtaining knowledge online has become a very common method."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Talking about key steps and processes with 关键 / 过程 / 成为",
+          "explanation_en": "Use 关键 (\"key/crucial\") as noun or adjective, 过程 (\"process\"), and 成为 (\"become\").",
+          "pattern_hanzi": "<Step> + 是 + <Goal> + 的关键 ； 在 + <Process> + 过程中",
+          "pattern_pinyin": "<Step> + shì + <Goal> + de guānjiàn ; zài + <Process> + guòchéng zhōng",
+          "pattern_pseudo_translation": "<Step> + is + <Goal> + key ; during + <Process>",
+          "examples": [
+            {
+              "hanzi": "在练习舞蹈的过程中，每个动作都要符合标准。",
+              "pinyin": "Zài liànxí wǔdǎo de guòchéng zhōng, měi ge dòngzuò dōu yào fúhé biāozhǔn.",
+              "english": "During the process of practicing dance, every movement must meet the standard."
+            },
+            {
+              "hanzi": "只要不断努力，这份经历最终会成为你成功的基础。",
+              "pinyin": "Zhǐyào búduàn nǔlì, zhè fèn jīnglì zuìzhōng huì chéngwéi nǐ chénggōng de jīchǔ.",
+              "english": "As long as you keep working hard, this experience will eventually become the foundation of your success."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 部分, 出现, 方面, and 获得.",
+        "model": {
+          "hanzi": "这本书的大部分内容都很实用，值得仔细读。",
+          "pinyin": "Zhè běn shū de dà bùfen nèiróng dōu hěn shíyòng, zhídé zǐxì dú.",
+          "english": "Most parts of this book are very practical and worth reading carefully."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say if new problems appear during work, we should communicate promptly.",
+            "model_answer": {
+              "hanzi": "如果在工作中出现新问题，我们应该及时沟通。",
+              "pinyin": "Rúguǒ zài gōngzuò zhōng chūxiàn xīn wèntí, wǒmen yīnggāi jíshí gōutōng.",
+              "english": "If new problems appear during work, we should communicate promptly."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say she made clear progress in both speaking and writing aspects.",
+            "model_answer": {
+              "hanzi": "她在口语和写作两方面都获得了明显进步。",
+              "pinyin": "Tā zài kǒuyǔ hé xiězuò liǎng fāngmiàn dōu huòdé le míngxiǎn jìnbù.",
+              "english": "She gained clear progress in both speaking and writing."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say good habits are the foundation for becoming an independent person.",
+            "model_answer": {
+              "hanzi": "好习惯是成为一个独立的人的重要基础。",
+              "pinyin": "Hǎo xíguàn shì chéngwéi yí ge dúlì de rén de zhòngyào jīchǔ.",
+              "english": "Good habits are an important foundation for becoming an independent person."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Why Process Matters as Much as Results",
+        "paragraphs": [
+          {
+            "hanzi": "很多人在开始做一件事之前，都会先制定一份详细的计划，希望最终能够成功。但在实际推进的过程中，往往会出现一些意想不到的情况，逼着我们改变原来的安排。",
+            "pinyin": "Hěn duō rén zài kāishǐ zuò yí jiàn shì zhīqián, dōu huì xiān zhìdìng yí fèn xiángxì de jìhuà, xīwàng zuìzhōng nénggòu chénggōng. Dàn zài shíjì tuījìn de guòchéng zhōng, wǎngwǎng huì chūxiàn yìxiē yìxiǎngbudào de qíngkuàng, bīzhe wǒmen gǎibiàn yuánlái de ānpái.",
+            "english": "Before starting something, many people make a detailed plan hoping to succeed in the end. Yet during actual implementation, unexpected situations often appear, forcing us to change our original arrangements."
+          },
+          {
+            "hanzi": "其实，调整做事方式并不是坏事。只要把部分精力放在打牢基础上，不断从学习材料中获取新知识，即使暂时没达到最高标准，你在这个过程中积累的能力也会成为宝贵财富。",
+            "pinyin": "Qíshí, tiáozhěng zuòshì fāngshì bìng bú shì huàishì. Zhǐyào bǎ bùfen jīnglì fàngzài dǎláo jīchǔ shàng, búduàn cóng xuéxí cáiliào zhōng huòqǔ xīn zhīshi, jíshǐ zànshí méi dádào zuìgāo biāozhǔn, nǐ zài zhège guòchéng zhōng jīlěi de nénglì yě huì chéngwéi bǎoguì cáifù.",
+            "english": "Actually, adjusting how you work isn’t a bad thing. As long as you put part of your energy into building a firm foundation and keep acquiring new knowledge from study materials, even if you don’t reach the highest standard right away, the abilities accumulated in the process will become valuable wealth."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What often happens during the actual process of carrying out a plan?",
+            "answer_en": "Unexpected situations appear, forcing us to change our original arrangements."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What becomes valuable wealth even if you haven’t reached the highest standard yet?",
+            "answer_en": "The abilities accumulated during the process."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Talk about the benefits and drawbacks of studying online using 好处, 坏处, 方式, and 材料.",
+          "model_answer": {
+            "hanzi": "在网上获取学习材料的方式很方便，这是最大的好处；坏处是信息太多，容易分散注意力。",
+            "pinyin": "Zài wǎngshàng huòqǔ xuéxí cáiliào de fāngshì hěn fāngbiàn, zhè shì zuì dà de hǎochù; huàichù shì xìnxī tài duō, róngyì fēnsàn zhùyìlì.",
+            "english": "Getting study materials online is very convenient—that’s the biggest benefit; the downside is too much information easily distracts you."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Explain what you think is key to succeeding in a goal using 关键, 基础, and 过程.",
+          "model_answer": {
+            "hanzi": "想学好一门语言，关键在于打好基础，并在每天练习的过程中保持耐心。",
+            "pinyin": "Xiǎng xuéhǎo yì mén yǔyán, guānjiàn zàiyú dǎhǎo jīchǔ, bìng zài měitiān liànxí de guòchéng zhōng bǎochí nàixīn.",
+            "english": "To learn a language well, the key lies in building a solid foundation and staying patient during daily practice."
+          }
+        }
+      ],
+      "common_pitfall": "获得 and 获取 both mean \"obtain\", but 获得 is broader (获得成功, 获得机会, 获得奖励), while 获取 emphasizes actively retrieving or acquiring resources/info (获取信息, 获取材料).",
+      "pronunciation_focus": "好处 (hǎochù) and 坏处 (huàichù) use fourth-tone chù in standard HSK 4 pronunciation; 过程 (guòchéng) moves from 4th to 2nd tone.",
+      "review": {
+        "can_do": [
+          "Discuss plans and standards with 安排, 计划, 标准, and 基础.",
+          "Analyze pros, cons, and processes with 好处, 坏处, 关键, and 过程.",
+          "Contrast 方面, 方式, 获得, and 获取."
+        ],
+        "entry_ids": [
+          1005,
+          1032,
+          1057,
+          1061,
+          1077,
+          1078,
+          1090,
+          1167,
+          1193,
+          1194,
+          1219,
+          1269,
+          1282,
+          1290,
+          1304,
+          1316,
+          1318,
+          1323,
+          1327
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-ideas-reasons-and-meaning--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-ideas-reasons-and-meaning--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-ideas-reasons-and-meaning--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-ideas-reasons-and-meaning--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Weighing pros and cons with 有好处 / 有坏处",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-ideas-reasons-and-meaning--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Talking about key steps and processes with 关键 / 过程 / 成为",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-ideas-reasons-and-meaning--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-ideas-reasons-and-meaning--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say if new problems appear during work, we should communicate promptly.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-ideas-reasons-and-meaning--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say she made clear progress in both speaking and writing aspects.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-ideas-reasons-and-meaning--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say good habits are the foundation for becoming an independent person.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-ideas-reasons-and-meaning--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-ideas-reasons-and-meaning--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What often happens during the actual process of carrying out a plan?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-ideas-reasons-and-meaning--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What becomes valuable wealth even if you haven’t reached the highest standard yet?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-ideas-reasons-and-meaning--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-ideas-reasons-and-meaning--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Talk about the benefits and drawbacks of studying online using 好处, 坏处, 方式, and 材料.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-ideas-reasons-and-meaning--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Explain what you think is key to succeeding in a goal using 关键, 基础, and 过程.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-ideas-reasons-and-meaning--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-ideas-reasons-and-meaning--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-ideas-reasons-and-meaning--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-ideas-reasons-and-meaning--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-ideas-reasons-and-meaning--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-ideas-reasons-and-meaning--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"key / crucial point\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-ideas-reasons-and-meaning--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"disadvantage / harm\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-ideas-reasons-and-meaning--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to become\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-ideas-reasons-and-meaning--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-ideas-reasons-and-meaning--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 24
+}

@@ -1,0 +1,1989 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-engineering-devices-and-tools",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Machinery, Devices & Engineering",
+    "subtitle": "High-tech devices, robots, batteries, screens, and testing",
+    "description": "Talk about high-tech gadgets, robots, electric appliances, batteries, charging, screens, testing, R&D, and registering.",
+    "slug": "hsk5-engineering-devices-and-tools"
+  },
+  "classification": {
+    "primary_topic_id": "science-technology",
+    "topic_ids": [
+      "science-technology"
+    ],
+    "tags": [
+      "engineering",
+      "devices",
+      "innovation"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "engineering-devices",
+    "subtopic_ids": [
+      "engineering-devices"
+    ]
+  },
+  "learning_objectives": [
+    "Name devices and tech parts: 电池, 电动, 电器, 工具, 机器, 机器人, 家电, 键, 屏幕, and 设备.",
+    "Discuss innovation and testing: 测试, 充电, 调研, 高科技, 功能, 计算, 实行, 试验, 先进, 研制, 应用, and 注册."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "万": "Characters:万",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "业": "Characters:业",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "么": "Characters:么",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "产": "Characters:产",
+    "亲": "Characters:亲",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "价": "Characters:价",
+    "企": "Characters:企",
+    "会": "Characters:会",
+    "体": "Characters:体",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "倍": "Characters:倍",
+    "值": "Characters:值",
+    "做": "Characters:做",
+    "停": "Characters:停",
+    "充": "Characters:充",
+    "先": "Characters:先",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "兴": "Characters:兴",
+    "具": "Characters:具",
+    "册": "Characters:册",
+    "冬": "Characters:冬",
+    "决": "Characters:决",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "制": "Characters:制",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "办": "Characters:办",
+    "功": "Characters:功",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "努": "Characters:努",
+    "医": "Characters:医",
+    "十": "Characters:十",
+    "千": "Characters:千",
+    "卖": "Characters:卖",
+    "卷": "Characters:卷",
+    "厂": "Characters:厂",
+    "又": "Characters:又",
+    "反": "Characters:反",
+    "发": "Characters:发",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "台": "Characters:台",
+    "号": "Characters:号",
+    "司": "Characters:司",
+    "各": "Characters:各",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "听": "Characters:听",
+    "员": "Characters:员",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "品": "Characters:品",
+    "哪": "Characters:哪",
+    "喜": "Characters:喜",
+    "器": "Characters:器",
+    "回": "Characters:回",
+    "团": "Characters:团",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "均": "Characters:均",
+    "坏": "Characters:坏",
+    "城": "Characters:城",
+    "域": "Characters:域",
+    "境": "Characters:境",
+    "增": "Characters:增",
+    "处": "Characters:处",
+    "备": "Characters:备",
+    "复": "Characters:复",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "套": "Characters:套",
+    "好": "Characters:好",
+    "子": "Characters:子",
+    "季": "Characters:季",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "室": "Characters:室",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "居": "Characters:居",
+    "屏": "Characters:屏",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "已": "Characters:已",
+    "市": "Characters:市",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "幕": "Characters:幕",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "并": "Characters:并",
+    "广": "Characters:广",
+    "应": "Characters:应",
+    "店": "Characters:店",
+    "度": "Characters:度",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "引": "Characters:引",
+    "弹": "Characters:弹",
+    "录": "Characters:录",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "忘": "Characters:忘",
+    "快": "Characters:快",
+    "怎": "Characters:怎",
+    "性": "Characters:性",
+    "怪": "Characters:怪",
+    "总": "Characters:总",
+    "感": "Characters:感",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "户": "Characters:户",
+    "手": "Characters:手",
+    "才": "Characters:才",
+    "扫": "Characters:扫",
+    "技": "Characters:技",
+    "把": "Characters:把",
+    "按": "Characters:按",
+    "挥": "Characters:挥",
+    "提": "Characters:提",
+    "操": "Characters:操",
+    "收": "Characters:收",
+    "放": "Characters:放",
+    "效": "Characters:效",
+    "数": "Characters:数",
+    "整": "Characters:整",
+    "料": "Characters:料",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "日": "Characters:日",
+    "旧": "Characters:旧",
+    "时": "Characters:时",
+    "是": "Characters:是",
+    "显": "Characters:显",
+    "晰": "Characters:晰",
+    "智": "Characters:智",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "术": "Characters:术",
+    "机": "Characters:机",
+    "材": "Characters:材",
+    "来": "Characters:来",
+    "查": "Characters:查",
+    "校": "Characters:校",
+    "案": "Characters:案",
+    "检": "Characters:检",
+    "楚": "Characters:楚",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "款": "Characters:款",
+    "止": "Characters:止",
+    "正": "Characters:正",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "民": "Characters:民",
+    "求": "Characters:求",
+    "池": "Characters:池",
+    "汽": "Characters:汽",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "泛": "Characters:泛",
+    "注": "Characters:注",
+    "洁": "Characters:洁",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "测": "Characters:测",
+    "清": "Characters:清",
+    "渠": "Characters:渠",
+    "物": "Characters:物",
+    "率": "Characters:率",
+    "环": "Characters:环",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "疗": "Characters:疗",
+    "的": "Characters:的",
+    "盘": "Characters:盘",
+    "省": "Characters:省",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "研": "Characters:研",
+    "确": "Characters:确",
+    "示": "Characters:示",
+    "离": "Characters:离",
+    "种": "Characters:种",
+    "科": "Characters:科",
+    "程": "Characters:程",
+    "稳": "Characters:稳",
+    "究": "Characters:究",
+    "算": "Characters:算",
+    "箱": "Characters:箱",
+    "系": "Characters:系",
+    "红": "Characters:红",
+    "经": "Characters:经",
+    "给": "Characters:给",
+    "统": "Characters:统",
+    "续": "Characters:续",
+    "老": "Characters:老",
+    "而": "Characters:而",
+    "耐": "Characters:耐",
+    "背": "Characters:背",
+    "能": "Characters:能",
+    "脑": "Characters:脑",
+    "自": "Characters:自",
+    "航": "Characters:航",
+    "色": "Characters:色",
+    "节": "Characters:节",
+    "行": "Characters:行",
+    "表": "Characters:表",
+    "装": "Characters:装",
+    "要": "Characters:要",
+    "规": "Characters:规",
+    "觉": "Characters:觉",
+    "解": "Characters:解",
+    "计": "Characters:计",
+    "认": "Characters:认",
+    "记": "Characters:记",
+    "设": "Characters:设",
+    "试": "Characters:试",
+    "该": "Characters:该",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "调": "Characters:调",
+    "账": "Characters:账",
+    "购": "Characters:购",
+    "贵": "Characters:贵",
+    "赛": "Characters:赛",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "趣": "Characters:趣",
+    "车": "Characters:车",
+    "软": "Characters:软",
+    "辆": "Characters:辆",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "通": "Characters:通",
+    "速": "Characters:速",
+    "道": "Characters:道",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "采": "Characters:采",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "钟": "Characters:钟",
+    "钮": "Characters:钮",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "队": "Characters:队",
+    "除": "Characters:除",
+    "难": "Characters:难",
+    "集": "Characters:集",
+    "需": "Characters:需",
+    "项": "Characters:项",
+    "领": "Characters:领",
+    "验": "Characters:验",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "22 HSK 5 engineering, hardware, and R&D vocabulary items.",
+      "focus": "Contrast 研制 (\"research and manufacture/develop a product\") with 试验 (\"test/trial\") and 测试 (\"test/measure performance\")."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2096",
+          "hanzi": "测试",
+          "pinyin": "cèshì",
+          "meaning_en": "to test (machinery etc)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "engineering-devices",
+          "subtopic_ids": [
+            "engineering-devices"
+          ],
+          "examples": [
+            {
+              "id": "ex-2096-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "新软件测试完了吗？",
+              "pinyin": "Xīn ruǎnjiàn cèshì wán le ma?",
+              "english": "Has the new software been tested?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2096-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "该产品上市前经过了多次测试。",
+              "pinyin": "Gāi chǎnpǐn shàng shì qián jīngguò le duō cì cèshì.",
+              "english": "The product underwent repeated testing before release.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2096
+            }
+          ]
+        },
+        {
+          "id": "w-2159",
+          "hanzi": "充电",
+          "pinyin": "chōngdiàn",
+          "meaning_en": "to recharge (a battery)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "engineering-devices",
+          "subtopic_ids": [
+            "engineering-devices"
+          ],
+          "examples": [
+            {
+              "id": "ex-2159-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "手机得充电了。",
+              "pinyin": "Shǒujī de chōngdiàn le.",
+              "english": "My phone needs charging.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2159-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "电动汽车可以在这里充电。",
+              "pinyin": "Diàndòng qìchē kěyǐ zài zhèlǐ chōngdiàn.",
+              "english": "Electric cars can be charged here.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2159
+            }
+          ]
+        },
+        {
+          "id": "w-2278",
+          "hanzi": "电池",
+          "pinyin": "diànchí",
+          "meaning_en": "battery",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "engineering-devices",
+          "subtopic_ids": [
+            "engineering-devices"
+          ],
+          "examples": [
+            {
+              "id": "ex-2278-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "手机电池没电了。",
+              "pinyin": "Shǒujī diànchí méi diàn le.",
+              "english": "My phone battery has run out.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2278-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请把旧电池放到回收箱里。",
+              "pinyin": "Qǐng bǎ jiù diànchí fàng dào huíshōu xiāng lǐ.",
+              "english": "Please put old batteries in the recycling box.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2278
+            }
+          ]
+        },
+        {
+          "id": "w-2279",
+          "hanzi": "电动",
+          "pinyin": "diàndòng",
+          "meaning_en": "electric-powered",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "engineering-devices",
+          "subtopic_ids": [
+            "engineering-devices"
+          ],
+          "examples": [
+            {
+              "id": "ex-2279-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这车是电动的吗？",
+              "pinyin": "Zhè chē shì diàndòng de ma?",
+              "english": "Is this car electric?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2279-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "该城市正在增加电动公交车的数量。",
+              "pinyin": "Gāi chéngshì zhèngzài zēngjiā diàndòng gōngjiāochē de shùliàng.",
+              "english": "The city is increasing the number of electric buses.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2279
+            }
+          ]
+        },
+        {
+          "id": "w-2280",
+          "hanzi": "电器",
+          "pinyin": "diànqì",
+          "meaning_en": "(electrical) appliance",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "engineering-devices",
+          "subtopic_ids": [
+            "engineering-devices"
+          ],
+          "examples": [
+            {
+              "id": "ex-2280-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "家里有哪些电器？",
+              "pinyin": "Jiā lǐ yǒu nǎxiē diànqì?",
+              "english": "What electrical appliances do you have at home?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2280-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "旧电器应按规定回收处理。",
+              "pinyin": "Jiù diànqì yīng àn guīdìng huíshōu chǔlǐ.",
+              "english": "Old electrical appliances should be recycled according to regulations.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2280
+            }
+          ]
+        },
+        {
+          "id": "w-2285",
+          "hanzi": "调研",
+          "pinyin": "diàoyán",
+          "meaning_en": "to investigate and research",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "engineering-devices",
+          "subtopic_ids": [
+            "engineering-devices"
+          ],
+          "examples": [
+            {
+              "id": "ex-2285-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们正在做调研。",
+              "pinyin": "Wǒmen zhèngzài zuò diàoyán.",
+              "english": "We're conducting research.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2285-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "团队通过问卷调研了居民的出行需求。",
+              "pinyin": "Tuánduì tōngguò wènjuàn diàoyán le jūmín de chūxíng xūqiú.",
+              "english": "The team used a questionnaire to study residents' transportation needs.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2285
+            }
+          ]
+        },
+        {
+          "id": "w-2390",
+          "hanzi": "高科技",
+          "pinyin": "gāokējì",
+          "meaning_en": "high tech; high technology",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "engineering-devices",
+          "subtopic_ids": [
+            "engineering-devices"
+          ],
+          "examples": [
+            {
+              "id": "ex-2390-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你对高科技感兴趣吗？",
+              "pinyin": "Nǐ duì gāokējì gǎn xìngqù ma?",
+              "english": "Are you interested in high technology?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2390-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "高科技企业正在开发新产品。",
+              "pinyin": "Gāokējì qǐyè zhèngzài kāifā xīn chǎnpǐn.",
+              "english": "High-tech companies are developing new products.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2390
+            }
+          ]
+        },
+        {
+          "id": "w-2409",
+          "hanzi": "工具",
+          "pinyin": "gōngjù",
+          "meaning_en": "tool",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "engineering-devices",
+          "subtopic_ids": [
+            "engineering-devices"
+          ],
+          "examples": [
+            {
+              "id": "ex-2409-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个工具怎么用？",
+              "pinyin": "Zhège gōngjù zěnme yòng?",
+              "english": "How do you use this tool?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2409-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员使用专门工具检查设备。",
+              "pinyin": "Gōngzuò rényuán shǐyòng zhuānmén gōngjù jiǎnchá shèbèi.",
+              "english": "Staff used specialized tools to inspect the equipment.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2409
+            }
+          ]
+        },
+        {
+          "id": "w-2416",
+          "hanzi": "功能",
+          "pinyin": "gōngnéng",
+          "meaning_en": "function; capability",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "engineering-devices",
+          "subtopic_ids": [
+            "engineering-devices"
+          ],
+          "examples": [
+            {
+              "id": "ex-2416-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个按钮有什么功能？",
+              "pinyin": "Zhège àn niǔ yǒu shénme gōngnéng?",
+              "english": "What does this button do?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2416-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这款软件新增了多个实用功能。",
+              "pinyin": "Zhè kuǎn ruǎnjiàn xīn zēng le duō gè shíyòng gōngnéng.",
+              "english": "The software gained several useful new features.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2416
+            }
+          ]
+        },
+        {
+          "id": "w-2521",
+          "hanzi": "机器",
+          "pinyin": "jīqì",
+          "meaning_en": "machine",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "engineering-devices",
+          "subtopic_ids": [
+            "engineering-devices"
+          ],
+          "examples": [
+            {
+              "id": "ex-2521-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这台机器坏了。",
+              "pinyin": "Zhè tái jīqì huài le.",
+              "english": "This machine is broken.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2521-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工厂采用新的机器提高了生产效率。",
+              "pinyin": "Gōngchǎng cǎiyòng xīn de jīqì tígāo le shēngchǎn xiàolǜ.",
+              "english": "The factory adopted new machines to improve production efficiency.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2521
+            }
+          ]
+        },
+        {
+          "id": "w-2522",
+          "hanzi": "机器人",
+          "pinyin": "jīqìrén",
+          "meaning_en": "robot",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "engineering-devices",
+          "subtopic_ids": [
+            "engineering-devices"
+          ],
+          "examples": [
+            {
+              "id": "ex-2522-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喜欢机器人吗？",
+              "pinyin": "Nǐ xǐhuan jīqìrén ma?",
+              "english": "Do you like robots?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2522-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "机器人可以完成部分重复性工作。",
+              "pinyin": "Jīqìrén kěyǐ wánchéng bùfen chóngfù xìng gōngzuò.",
+              "english": "Robots can perform some repetitive tasks.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2522
+            }
+          ]
+        },
+        {
+          "id": "w-2539",
+          "hanzi": "计算",
+          "pinyin": "jìsuàn",
+          "meaning_en": "to count",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "engineering-devices",
+          "subtopic_ids": [
+            "engineering-devices"
+          ],
+          "examples": [
+            {
+              "id": "ex-2539-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "帮我计算一下总价。",
+              "pinyin": "Bāng wǒ jìsuàn yíxià zǒng jià.",
+              "english": "Please calculate the total price.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2539-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究人员用软件计算了平均值。",
+              "pinyin": "Yánjiū rényuán yòng ruǎnjiàn jìsuàn le píngjūn zhí.",
+              "english": "The researchers used software to calculate the average.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2539
+            }
+          ]
+        },
+        {
+          "id": "w-2555",
+          "hanzi": "家电",
+          "pinyin": "jiādiàn",
+          "meaning_en": "household electric appliance",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "engineering-devices",
+          "subtopic_ids": [
+            "engineering-devices"
+          ],
+          "examples": [
+            {
+              "id": "ex-2555-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这家店卖家电吗？",
+              "pinyin": "Zhè jiā diàn mài jiādiàn ma?",
+              "english": "Does this shop sell household appliances?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2555-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "旧家电应通过正规渠道回收。",
+              "pinyin": "Jiù jiādiàn yīng tōngguò zhèng guī qú dào huíshōu.",
+              "english": "Used household appliances should be recycled through authorized channels.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2555
+            }
+          ]
+        },
+        {
+          "id": "w-2578",
+          "hanzi": "键",
+          "pinyin": "jiàn",
+          "meaning_en": "key (on a piano or computer keyboard)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "engineering-devices",
+          "subtopic_ids": [
+            "engineering-devices"
+          ],
+          "examples": [
+            {
+              "id": "ex-2578-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "按一下这个键。",
+              "pinyin": "Àn yíxià zhège jiàn.",
+              "english": "Press this key.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2578-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "键盘上的每个键都有不同的作用。",
+              "pinyin": "Jiàn pán shàng de měi gè jiàn dōu yǒu bù tóng de zuòyòng.",
+              "english": "Each key on the keyboard serves a different function.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2578
+            }
+          ]
+        },
+        {
+          "id": "w-2847",
+          "hanzi": "屏幕",
+          "pinyin": "píngmù",
+          "meaning_en": "screen (TV, computer or movie)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "engineering-devices",
+          "subtopic_ids": [
+            "engineering-devices"
+          ],
+          "examples": [
+            {
+              "id": "ex-2847-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我的电脑屏幕坏了。",
+              "pinyin": "Wǒ de diànnǎo píngmù huài le.",
+              "english": "My computer screen is broken.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2847-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "大屏幕上显示着最新的比赛比分。",
+              "pinyin": "Dà píngmù shàng xiǎnshì zhe zuì xīn de bǐsài bǐfēn.",
+              "english": "The large screen displayed the latest match score.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2847
+            }
+          ]
+        },
+        {
+          "id": "w-2972",
+          "hanzi": "设备",
+          "pinyin": "shèbèi",
+          "meaning_en": "equipment; facilities; installations",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "engineering-devices",
+          "subtopic_ids": [
+            "engineering-devices"
+          ],
+          "examples": [
+            {
+              "id": "ex-2972-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这套设备贵吗？",
+              "pinyin": "Zhè tào shèbèi guì ma?",
+              "english": "Is this equipment expensive?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2972-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工厂正在安装新的生产设备。",
+              "pinyin": "Gōngchǎng zhèngzài ānzhuāng xīn de shēngchǎn shèbèi.",
+              "english": "The factory is installing new production equipment.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2972
+            }
+          ]
+        },
+        {
+          "id": "w-3021",
+          "hanzi": "实行",
+          "pinyin": "shíxíng",
+          "meaning_en": "to implement; to put into practice",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "engineering-devices",
+          "subtopic_ids": [
+            "engineering-devices"
+          ],
+          "examples": [
+            {
+              "id": "ex-3021-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "学校会实行新规定吗？",
+              "pinyin": "Xuéxiào huì shíxíng xīn guīdìng ma?",
+              "english": "Will the school put the new rule into effect?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3021-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公司决定从下月起实行弹性工作时间。",
+              "pinyin": "Gōngsī juédìng cóng xià yuè qǐ shíxíng tán xìng gōngzuò shíjiān.",
+              "english": "The company decided to introduce flexible working hours starting next month.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3021
+            }
+          ]
+        },
+        {
+          "id": "w-3038",
+          "hanzi": "试验",
+          "pinyin": "shìyàn",
+          "meaning_en": "experiment",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "engineering-devices",
+          "subtopic_ids": [
+            "engineering-devices"
+          ],
+          "examples": [
+            {
+              "id": "ex-3038-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个办法试验过了吗？",
+              "pinyin": "Zhège bànfǎ shìyàn guo le ma?",
+              "english": "Has this method been tested?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3038-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新设备在正式使用前需要经过多次试验。",
+              "pinyin": "Xīn shèbèi zài zhèngshì shǐyòng qián xūyào jīngguò duō cì shìyàn.",
+              "english": "New equipment must undergo repeated tests before entering service.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3038
+            }
+          ]
+        },
+        {
+          "id": "w-3232",
+          "hanzi": "先进",
+          "pinyin": "xiānjìn",
+          "meaning_en": "advanced (technology)",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "engineering-devices",
+          "subtopic_ids": [
+            "engineering-devices"
+          ],
+          "examples": [
+            {
+              "id": "ex-3232-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这套设备很先进。",
+              "pinyin": "Zhè tào shèbèi hěn xiānjìn.",
+              "english": "This equipment is very advanced.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3232-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公司引进了先进的生产技术。",
+              "pinyin": "Gōngsī yǐnjìn le xiānjìn de shēngchǎn jìshù.",
+              "english": "The company introduced advanced production technology.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3232
+            }
+          ]
+        },
+        {
+          "id": "w-3329",
+          "hanzi": "研制",
+          "pinyin": "yánzhì",
+          "meaning_en": "to research and manufacture; to research and to develop",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "engineering-devices",
+          "subtopic_ids": [
+            "engineering-devices"
+          ],
+          "examples": [
+            {
+              "id": "ex-3329-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "新设备研制成功了吗？",
+              "pinyin": "Xīn shèbèi yánzhì chénggōng le ma?",
+              "english": "Was the new device successfully developed?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3329-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究团队经过多年努力研制出新材料。",
+              "pinyin": "Yánjiū tuánduì jīngguò duō nián nǔlì yánzhì chū xīn cáiliào.",
+              "english": "After years of work, the research team developed a new material.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3329
+            }
+          ]
+        },
+        {
+          "id": "w-3385",
+          "hanzi": "应用",
+          "pinyin": "yìngyòng",
+          "meaning_en": "to put to use",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adjective"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "engineering-devices",
+          "subtopic_ids": [
+            "engineering-devices"
+          ],
+          "examples": [
+            {
+              "id": "ex-3385-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个技术怎么应用？",
+              "pinyin": "Zhège jìshù zěnme yìngyòng?",
+              "english": "How is this technology applied?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3385-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新技术已广泛应用于医疗领域。",
+              "pinyin": "Xīn jìshù yǐ guǎngfàn yìngyòng yú yīliáo lǐngyù.",
+              "english": "The new technology is widely used in healthcare.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3385
+            }
+          ]
+        },
+        {
+          "id": "w-3552",
+          "hanzi": "注册",
+          "pinyin": "zhùcè",
+          "meaning_en": "to register",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "engineering-devices",
+          "subtopic_ids": [
+            "engineering-devices"
+          ],
+          "examples": [
+            {
+              "id": "ex-3552-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你注册账号了吗？",
+              "pinyin": "Nǐ zhùcè zhànghào le ma?",
+              "english": "Have you registered an account?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3552-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新用户需要先注册才能使用平台。",
+              "pinyin": "Xīn yònghù xūyào xiān zhùcè cái néng shǐyòng píngtái.",
+              "english": "New users must register before using the platform.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3552
+            }
+          ]
+        },
+        {
+          "id": "w-1161",
+          "hanzi": "调查",
+          "pinyin": "diàochá",
+          "meaning_en": "investigate; survey",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-1161-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你调查过吗？",
+              "pinyin": "Nǐ diàochá guò ma?",
+              "english": "Have you investigated it?",
+              "teaching_note": "Short Anki-focused spoken use of 调查; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1161-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们调查了学生的看法。",
+              "pinyin": "Tāmen diàochá le xuéshēng de kànfǎ.",
+              "english": "They surveyed students' opinions.",
+              "teaching_note": "Plain descriptive or narrative use of 调查; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1161
+            }
+          ]
+        },
+        {
+          "id": "w-1344",
+          "hanzi": "家长",
+          "pinyin": "jiāzhǎng",
+          "meaning_en": "parent; guardian",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships",
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1344-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "家长都来了吗？",
+              "pinyin": "Jiāzhǎng dōu lái le ma?",
+              "english": "Have all the parents arrived?",
+              "teaching_note": "Short Anki-focused spoken use of 家长; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1344-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师今天和家长开会。",
+              "pinyin": "Lǎoshī jīntiān hé jiāzhǎng kāihuì.",
+              "english": "The teacher met with parents today.",
+              "teaching_note": "Plain descriptive or narrative use of 家长; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1344
+            }
+          ]
+        },
+        {
+          "id": "w-1668",
+          "hanzi": "使用",
+          "pinyin": "shǐyòng",
+          "meaning_en": "use; employ",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1668-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "怎么使用这个？",
+              "pinyin": "Zěnme shǐyòng zhège?",
+              "english": "How do I use this?",
+              "teaching_note": "Short Anki-focused spoken use of 使用; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1668-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生可以使用学校的电脑。",
+              "pinyin": "Xuéshēng kěyǐ shǐyòng xuéxiào de diànnǎo.",
+              "english": "Students can use the school's computers.",
+              "teaching_note": "Plain descriptive or narrative use of 使用; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1668
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 测试 (cèshì)",
+        "explanation": "测试 (cèshì) means “to test (machinery etc)” (verb).",
+        "example_id": "ex-2096-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 充电 (chōngdiàn)",
+        "explanation": "充电 (chōngdiàn) means “to recharge (a battery)” (verb).",
+        "example_id": "ex-2159-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2096-1",
+      "ex-2159-1",
+      "ex-2278-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "When does technology reach its greatest value according to paragraph 2?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "When advanced technology is applied to solving everyday life matters.",
+          "explanation": "Paragraph 2 says 只有把先进技术真正应用到解决生活小事上，科技才能发挥最大价值."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 设备, 测试, and 电池 or 充电.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "这款新设备经过多次电池测试后，充电速度比以前快了一倍。",
+          "explanation": "Use engineering and device vocabulary."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"battery\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "屏幕",
+              "pinyin": "píngmù",
+              "meaning_en": "screen"
+            },
+            {
+              "id": "b",
+              "hanzi": "电池",
+              "pinyin": "diànchí",
+              "meaning_en": "battery"
+            },
+            {
+              "id": "c",
+              "hanzi": "设备",
+              "pinyin": "shèbèi",
+              "meaning_en": "equipment"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "电池 means battery."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb means \"to register (an account)\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "注册",
+              "pinyin": "zhùcè",
+              "meaning_en": "register"
+            },
+            {
+              "id": "b",
+              "hanzi": "充电",
+              "pinyin": "chōngdiàn",
+              "meaning_en": "charge"
+            },
+            {
+              "id": "c",
+              "hanzi": "计算",
+              "pinyin": "jìsuàn",
+              "meaning_en": "calculate"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "注册 means to register."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which adjective means \"advanced (technology)\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "电动",
+              "pinyin": "diàndòng",
+              "meaning_en": "electric"
+            },
+            {
+              "id": "b",
+              "hanzi": "先进",
+              "pinyin": "xiānjìn",
+              "meaning_en": "advanced"
+            },
+            {
+              "id": "c",
+              "hanzi": "高科技",
+              "pinyin": "gāokējì",
+              "meaning_en": "high-tech"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "先进 means advanced."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Visiting a Smart-Home Tech Expo",
+        "context_en": "Two friends explore an exhibition of advanced household appliances, robots, and battery tech.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "这次展会上的高科技设备真多！你看那个智能家电机器人，屏幕又大又清楚。",
+            "pinyin": "Zhè cì zhǎnhuì shàng de gāokējì shèbèi zhēn duō! Nǐ kàn nàge zhìnéng jiādiàn jīqìrén, píngmù yòu dà yòu qīngchu.",
+            "english": "There are so many high-tech devices at this expo! Look at that smart home-appliance robot—its screen is big and clear."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "听说它的电池技术很先进，充电十分钟就能用一整天，而且集成了十几种实用功能！",
+            "pinyin": "Tīngshuō tā de diànchí jìshù hěn xiānjìn, chōngdiàn shí fēnzhōng jiù néng yòng yì zhěng tiān, érqiě jíchéng le shí jǐ zhǒng shíyòng gōngnéng!",
+            "english": "I heard its battery tech is very advanced—charging for ten minutes lasts a whole day, and it integrates over a dozen practical functions!"
+          },
+          {
+            "speaker": "A",
+            "hanzi": "研发团队先做了一年的市场调研，又反复试验、测试安全性能，才正式研制出来并应用到日常电器里。",
+            "pinyin": "Yánfā tuánduì xiān zuò le yì nián de shìchǎng diàoyán, yòu fǎnfù shìyàn, cèshì ānquán xìngnéng, cái zhèngshì yánzhì chūlái bìng yìngyòng dào rìcháng diànqì lǐ.",
+            "english": "The R&D team first did a year of market research, then repeatedly trialed and tested safety performance before developing it and applying it to everyday appliances."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "难怪！咱们用手机注册一下体验账号，就能按屏幕上的键亲自试试操作了。",
+            "pinyin": "Nánguài! Zánmen yòng shǒujī zhùcè yíxià tǐyàn zhànghào, jiù néng àn píngmù shàng de jiàn qīnzì shìshi cāozuò le.",
+            "english": "No wonder! If we register a trial account with our phones, we can press the keys on the screen and try operating it ourselves."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Describing R&D and practical use: 研制 / 测试 / 应用到",
+          "explanation_en": "Use 研制 (\"develop/manufacture\"), 测试 (\"test\"), and 把……应用到…… (\"apply ... to ...\").",
+          "pattern_hanzi": "研制 + <Product> / 把 + <Tech> + 应用到 + <Field>",
+          "pattern_pinyin": "yánzhì + <Product> / bǎ + <Tech> + yìngyòng dào + <Field>",
+          "pattern_pseudo_translation": "develop + <Product> / apply + <Tech> + to + <Field>",
+          "examples": [
+            {
+              "hanzi": "工程师们正在研制一种更耐用的电动工具。",
+              "pinyin": "Gōngchéngshīmen zhèngzài yánzhì yì zhǒng gèng nàiyòng de diàndòng gōngjù.",
+              "english": "Engineers are developing a more durable electric power tool."
+            },
+            {
+              "hanzi": "这项先进技术已经广泛应用到医疗设备中。",
+              "pinyin": "Zhè xiàng xiānjìn jìshù yǐjīng guǎngfàn yìngyòng dào yīliáo shèbèi zhōng.",
+              "english": "This advanced technology has been widely applied to medical equipment."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Talking about features, charging, and policies: 功能 / 充电 / 实行",
+          "explanation_en": "Use 具备……功能 (\"have ... functions\"), 给……充电 (\"charge ...\"), and 实行 + 制度/办法 (\"implement a system/policy\").",
+          "pattern_hanzi": "给 + <Device> + 充电 / 实行 + <Policy / Standard>",
+          "pattern_pinyin": "gěi + <Device> + chōngdiàn / shíxíng + <Policy / Standard>",
+          "pattern_pseudo_translation": "charge + <Device> / implement + <Policy / Standard>",
+          "examples": [
+            {
+              "hanzi": "出门前别忘了给手机和备用电池充电。",
+              "pinyin": "Chūmén qián bié wàng le gěi shǒujī hé bèiyòng diànchí chōngdiàn.",
+              "english": "Don’t forget to charge your phone and spare battery before going out."
+            },
+            {
+              "hanzi": "新系统将从下月起正式实行，操作计算速度会更快。",
+              "pinyin": "Xīn xìtǒng jiāng cóng xià yuè qǐ zhèngshì shíxíng, cāozuò jìsuàn sùdù huì gèng kuài.",
+              "english": "The new system will officially take effect next month, and calculation speed will be faster."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 机器, 键, 家电, 试验, and 注册.",
+        "model": {
+          "hanzi": "按下那个红色的键，机器就会自动停止运行。",
+          "pinyin": "Ànxià nàge hóngsè de jiàn, jīqì jiù huì zìdòng tíngzhǐ yùnxíng.",
+          "english": "Press that red key/button, and the machine will automatically stop running."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say buying energy-saving household appliances saves electricity over time.",
+            "model_answer": {
+              "hanzi": "购买节能家电长期下来能省不少电。",
+              "pinyin": "Gòumǎi jiénéng jiādiàn chángqī xiàlái néng shěng bùshǎo diàn.",
+              "english": "Buying energy-saving home appliances saves quite a bit of electricity over time."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say after repeated trials, the electric car passed the winter range test.",
+            "model_answer": {
+              "hanzi": "经过反复试验，这辆电动车通过了冬季续航测试。",
+              "pinyin": "Jīngguò fǎnfù shìyàn, zhè liàng diàndòngchē tōngguò le dōngjì xùháng cèshì.",
+              "english": "After repeated trials, this electric car passed the winter range test."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say new users need to register an account before using all features.",
+            "model_answer": {
+              "hanzi": "新用户需要先注册账号，才能使用全部功能。",
+              "pinyin": "Xīn yònghù xūyào xiān zhùcè zhànghào, cái néng shǐyòng quánbù gōngnéng.",
+              "english": "New users need to register an account first before using all features."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "How Smart Tools Enter Everyday Homes",
+        "paragraphs": [
+          {
+            "hanzi": "十年前，人们说到机器人，总觉得那是实验室里的高科技产品；而今天，扫地机器人、智能家电已经走进了千家万户。这背后离不开科研人员长期的调研与研制。",
+            "pinyin": "Shí nián qián, rénmen shuōdào jīqìrén, zǒng juéde nà shì shíyànshì lǐ de gāokējì chǎnpǐn; ér jīntiān, sǎodì jīqìrén, zhìnéng jiādiàn yǐjīng zǒujìn le qiānjiā-wànhù. Zhè bèihòu líbukāi kēyán rényuán chángqī de diàoyán yǔ yánzhì.",
+            "english": "Ten years ago, when people mentioned robots, they felt those were high-tech lab products; today, robot vacuums and smart appliances have entered countless homes. Behind this lies long-term research and development by engineers."
+          },
+          {
+            "hanzi": "一款新设备上市前，工程师不仅要设计好屏幕、按键和电池充电方案，还要经过上千次安全测试，确认在各种环境下都能稳定工作。只有把先进技术真正应用到解决生活小事上，科技才能发挥最大价值。",
+            "pinyin": "Yì kuǎn xīn shèbèi shàngshì qián, gōngchéngshī bùjǐn yào shèjì hǎo píngmù, ànjiàn hé diànchí chōngdiàn fāng’àn, hái yào jīngguò shàngqiān cì ānquán cèshì, quèrèn zài gèzhǒng huánjìng xià dōu néng wěndìng gōngzuò. Zhǐyào bǎ xiānjìn jìshù zhēnzhèng yìngyòng dào jiějué shēnghuó xiǎoshì shàng, kējì cái néng fāhuī zuì dà jiàzhí.",
+            "english": "Before a new device hits the market, engineers must not only design the screen, keys, and battery charging plan, but also run over a thousand safety tests to confirm stable operation in all environments. Only by applying advanced technology to solving everyday matters does tech reach its greatest value."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What lies behind smart appliances entering countless homes today?",
+            "answer_en": "Long-term research and development (长期的调研与研制) by researchers."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What must engineers run over a thousand times before a new device hits the market?",
+            "answer_en": "Safety tests (安全测试)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe a smart device or appliance you find useful using 设备, 功能, 屏幕, and 充电.",
+          "model_answer": {
+            "hanzi": "我最常用的智能设备是电子手表，屏幕很清晰，除了看时间还有运动记录功能，充一次电能用一周。",
+            "pinyin": "Wǒ zuì chángyòng de zhìnéng shèbèi shì diànzǐ shǒubiǎo, píngmù hěn qīngxī, chúle kàn shíjiān hái yǒu yùndòng jìlù gōngnéng, chōng yí cì diàn néng yòng yì zhōu.",
+            "english": "The smart device I use most is a smartwatch—the screen is clear, besides telling time it tracks workouts, and one charge lasts a week."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Talk about how technology helps daily life using 机器人, 先进, and 应用.",
+          "model_answer": {
+            "hanzi": "现在先进的机器人技术已经应用到物流和清洁中，成了人们生活中的好工具。",
+            "pinyin": "Xiànzài xiānjìn de jīqìrén jìshù yǐjīng yìngyòng dào wùliú hé qīngjié zhōng, chéng le rénmen shēnghuó zhōng de hǎo gōngjù.",
+            "english": "Now advanced robotics is already applied to logistics and cleaning, becoming a great tool in people’s lives."
+          }
+        }
+      ],
+      "common_pitfall": "电器 refers to any electrical appliance/device in general, while 家电 is specifically short for 家用电器 (\"household appliances\" like fridges, washers, AC).",
+      "pronunciation_focus": "电池 (diànchí) moves from 4th to 2nd tone; 先进 (xiānjìn) moves from 1st to 4th tone.",
+      "review": {
+        "can_do": [
+          "Name devices and components like 电池, 电器, 家电, 屏幕, 键, and 设备.",
+          "Discuss testing and R&D with 测试, 调研, 试验, 研制, and 应用.",
+          "Use 注册 and 充电 in everyday tech scenarios."
+        ],
+        "entry_ids": [
+          2096,
+          2159,
+          2278,
+          2279,
+          2280,
+          2285,
+          2390,
+          2409,
+          2416,
+          2521,
+          2522,
+          2539,
+          2555,
+          2578,
+          2847,
+          2972,
+          3021,
+          3038,
+          3232,
+          3329,
+          3385,
+          3552
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-engineering-devices-and-tools--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-engineering-devices-and-tools--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-engineering-devices-and-tools--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-engineering-devices-and-tools--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Describing R&D and practical use: 研制 / 测试 / 应用到",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-engineering-devices-and-tools--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Talking about features, charging, and policies: 功能 / 充电 / 实行",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-engineering-devices-and-tools--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-engineering-devices-and-tools--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say buying energy-saving household appliances saves electricity over time.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-engineering-devices-and-tools--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say after repeated trials, the electric car passed the winter range test.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-engineering-devices-and-tools--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say new users need to register an account before using all features.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-engineering-devices-and-tools--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-engineering-devices-and-tools--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What lies behind smart appliances entering countless homes today?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-engineering-devices-and-tools--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What must engineers run over a thousand times before a new device hits the market?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-engineering-devices-and-tools--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-engineering-devices-and-tools--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe a smart device or appliance you find useful using 设备, 功能, 屏幕, and 充电.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-engineering-devices-and-tools--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Talk about how technology helps daily life using 机器人, 先进, and 应用.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-engineering-devices-and-tools--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-engineering-devices-and-tools--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-engineering-devices-and-tools--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-engineering-devices-and-tools--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-engineering-devices-and-tools--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-engineering-devices-and-tools--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"battery\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-engineering-devices-and-tools--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to register (an account)\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-engineering-devices-and-tools--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which adjective means \"advanced (technology)\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-engineering-devices-and-tools--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-engineering-devices-and-tools--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 24
+}

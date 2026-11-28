@@ -1,0 +1,1716 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-rooms-furniture-and-attire",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Rooms, Household Spaces & Attire",
+    "subtitle": "Rooms, bedding, housework, suits, scarves, and gloves",
+    "description": "Talk about rooms in a home, household chores, quilts and sheets, and clothing accessories like suits, ties, jeans, scarves, and slippers.",
+    "slug": "hsk5-rooms-furniture-and-attire"
+  },
+  "classification": {
+    "primary_topic_id": "home-objects",
+    "topic_ids": [
+      "home-objects"
+    ],
+    "tags": [
+      "home",
+      "clothing",
+      "household"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "home-household",
+    "subtopic_ids": [
+      "home-household",
+      "clothing-accessories"
+    ]
+  },
+  "learning_objectives": [
+    "Name home spaces and furnishings: 被子, 窗台, 床单, 房屋, 柜子, 家务, 书房, 卧室, 阳台, and 住房.",
+    "Name clothing and accessories: 领带, 牛仔裤, 手套, 拖鞋, 围巾, and 西装."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "个": "Characters:个",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "于": "Characters:于",
+    "些": "Characters:些",
+    "亮": "Characters:亮",
+    "人": "Characters:人",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "仔": "Characters:仔",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "会": "Characters:会",
+    "但": "Characters:但",
+    "住": "Characters:住",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "佩": "Characters:佩",
+    "依": "Characters:依",
+    "保": "Characters:保",
+    "俩": "Characters:俩",
+    "修": "Characters:修",
+    "做": "Characters:做",
+    "像": "Characters:像",
+    "儿": "Characters:儿",
+    "充": "Characters:充",
+    "先": "Characters:先",
+    "光": "Characters:光",
+    "入": "Characters:入",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "共": "Characters:共",
+    "具": "Characters:具",
+    "再": "Characters:再",
+    "冬": "Characters:冬",
+    "冷": "Characters:冷",
+    "净": "Characters:净",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "刚": "Characters:刚",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "刻": "Characters:刻",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "办": "Characters:办",
+    "功": "Characters:功",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "努": "Characters:努",
+    "十": "Characters:十",
+    "单": "Characters:单",
+    "卧": "Characters:卧",
+    "厚": "Characters:厚",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "友": "Characters:友",
+    "受": "Characters:受",
+    "变": "Characters:变",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "台": "Characters:台",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "员": "Characters:员",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "哈": "Characters:哈",
+    "哪": "Characters:哪",
+    "啦": "Characters:啦",
+    "善": "Characters:善",
+    "喜": "Characters:喜",
+    "回": "Characters:回",
+    "围": "Characters:围",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坏": "Characters:坏",
+    "坐": "Characters:坐",
+    "城": "Characters:城",
+    "处": "Characters:处",
+    "备": "Characters:备",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "套": "Characters:套",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "子": "Characters:子",
+    "存": "Characters:存",
+    "季": "Characters:季",
+    "学": "Characters:学",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "室": "Characters:室",
+    "家": "Characters:家",
+    "寓": "Characters:寓",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "居": "Characters:居",
+    "屋": "Characters:屋",
+    "属": "Characters:属",
+    "山": "Characters:山",
+    "工": "Characters:工",
+    "巾": "Characters:巾",
+    "市": "Characters:市",
+    "布": "Characters:布",
+    "带": "Characters:带",
+    "常": "Characters:常",
+    "干": "Characters:干",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "并": "Characters:并",
+    "床": "Characters:床",
+    "应": "Characters:应",
+    "府": "Characters:府",
+    "庭": "Characters:庭",
+    "建": "Characters:建",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "张": "Characters:张",
+    "归": "Characters:归",
+    "当": "Characters:当",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "快": "Characters:快",
+    "怕": "Characters:怕",
+    "性": "Characters:性",
+    "想": "Characters:想",
+    "感": "Characters:感",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "戴": "Characters:戴",
+    "户": "Characters:户",
+    "房": "Characters:房",
+    "手": "Characters:手",
+    "才": "Characters:才",
+    "打": "Characters:打",
+    "把": "Characters:把",
+    "担": "Characters:担",
+    "拖": "Characters:拖",
+    "拾": "Characters:拾",
+    "拿": "Characters:拿",
+    "挂": "Characters:挂",
+    "损": "Characters:损",
+    "换": "Characters:换",
+    "掉": "Characters:掉",
+    "搬": "Characters:搬",
+    "摆": "Characters:摆",
+    "操": "Characters:操",
+    "擦": "Characters:擦",
+    "收": "Characters:收",
+    "改": "Characters:改",
+    "放": "Characters:放",
+    "政": "Characters:政",
+    "整": "Characters:整",
+    "文": "Characters:文",
+    "料": "Characters:料",
+    "新": "Characters:新",
+    "旁": "Characters:旁",
+    "旧": "Characters:旧",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "晒": "Characters:晒",
+    "暖": "Characters:暖",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "服": "Characters:服",
+    "末": "Characters:末",
+    "本": "Characters:本",
+    "机": "Characters:机",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "松": "Characters:松",
+    "果": "Characters:果",
+    "柜": "Characters:柜",
+    "查": "Characters:查",
+    "样": "Characters:样",
+    "桌": "Characters:桌",
+    "检": "Characters:检",
+    "植": "Characters:植",
+    "欢": "Characters:欢",
+    "正": "Characters:正",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "没": "Characters:没",
+    "洒": "Characters:洒",
+    "洗": "Characters:洗",
+    "活": "Characters:活",
+    "深": "Characters:深",
+    "清": "Characters:清",
+    "温": "Characters:温",
+    "游": "Characters:游",
+    "满": "Characters:满",
+    "漏": "Characters:漏",
+    "然": "Characters:然",
+    "爽": "Characters:爽",
+    "牛": "Characters:牛",
+    "特": "Characters:特",
+    "猫": "Characters:猫",
+    "班": "Characters:班",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "白": "Characters:白",
+    "的": "Characters:的",
+    "盆": "Characters:盆",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "睡": "Characters:睡",
+    "知": "Characters:知",
+    "租": "Characters:租",
+    "积": "Characters:积",
+    "空": "Characters:空",
+    "穿": "Characters:穿",
+    "窗": "Characters:窗",
+    "立": "Characters:立",
+    "算": "Characters:算",
+    "类": "Characters:类",
+    "系": "Characters:系",
+    "红": "Characters:红",
+    "终": "Characters:终",
+    "给": "Characters:给",
+    "绿": "Characters:绿",
+    "置": "Characters:置",
+    "老": "Characters:老",
+    "考": "Characters:考",
+    "者": "Characters:者",
+    "能": "Characters:能",
+    "脖": "Characters:脖",
+    "脱": "Characters:脱",
+    "舒": "Characters:舒",
+    "色": "Characters:色",
+    "花": "Characters:花",
+    "落": "Characters:落",
+    "蓝": "Characters:蓝",
+    "虽": "Characters:虽",
+    "衣": "Characters:衣",
+    "被": "Characters:被",
+    "装": "Characters:装",
+    "裤": "Characters:裤",
+    "西": "Characters:西",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "角": "Characters:角",
+    "让": "Characters:让",
+    "议": "Characters:议",
+    "设": "Characters:设",
+    "试": "Characters:试",
+    "谢": "Characters:谢",
+    "贵": "Characters:贵",
+    "资": "Characters:资",
+    "起": "Characters:起",
+    "跑": "Characters:跑",
+    "身": "Characters:身",
+    "轻": "Characters:轻",
+    "较": "Characters:较",
+    "边": "Characters:边",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "迷": "Characters:迷",
+    "适": "Characters:适",
+    "通": "Characters:通",
+    "遇": "Characters:遇",
+    "道": "Characters:道",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "门": "Characters:门",
+    "间": "Characters:间",
+    "阳": "Characters:阳",
+    "障": "Characters:障",
+    "雨": "Characters:雨",
+    "需": "Characters:需",
+    "震": "Characters:震",
+    "静": "Characters:静",
+    "面": "Characters:面",
+    "鞋": "Characters:鞋",
+    "领": "Characters:领",
+    "风": "Characters:风",
+    "香": "Characters:香",
+    "馨": "Characters:馨",
+    "验": "Characters:验",
+    "齐": "Characters:齐"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "16 HSK 5 vocabulary items for home rooms, bedding, housework, and attire.",
+      "focus": "Note formal vs. everyday attire: 西装 + 领带 (suit + tie) vs. 牛仔裤 + 拖鞋 (jeans + slippers), and winter items 围巾 + 手套 (scarf + gloves)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2039",
+          "hanzi": "被子",
+          "pinyin": "bèizi",
+          "meaning_en": "quilt",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "home-household",
+          "subtopic_ids": [
+            "home-household"
+          ],
+          "examples": [
+            {
+              "id": "ex-2039-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我的被子在哪儿？",
+              "pinyin": "Wǒ de bèizi zài nǎr?",
+              "english": "Where is my quilt?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2039-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "天气冷了，她换了一床厚被子。",
+              "pinyin": "Tiānqì lěng le, tā huàn le yī chuáng hòu bèizi.",
+              "english": "As the weather turned cold, she switched to a thick quilt.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2039
+            }
+          ]
+        },
+        {
+          "id": "w-2188",
+          "hanzi": "窗台",
+          "pinyin": "chuāngtái",
+          "meaning_en": "window sill",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "home-household",
+          "subtopic_ids": [
+            "home-household"
+          ],
+          "examples": [
+            {
+              "id": "ex-2188-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "窗台上有盆花。",
+              "pinyin": "Chuāngtái shàng yǒu pén huā.",
+              "english": "There's a potted plant on the windowsill.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2188-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "猫安静地坐在窗台上看外面。",
+              "pinyin": "Māo ānjìng de zuò zài chuāngtái shàng kàn wàimiàn.",
+              "english": "The cat sat quietly on the windowsill, looking outside.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2188
+            }
+          ]
+        },
+        {
+          "id": "w-2189",
+          "hanzi": "床单",
+          "pinyin": "chuángdān",
+          "meaning_en": "bed sheet",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "home-household",
+          "subtopic_ids": [
+            "home-household"
+          ],
+          "examples": [
+            {
+              "id": "ex-2189-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这条床单洗干净了吗？",
+              "pinyin": "Zhè tiáo chuángdān xǐ gānjìng le ma?",
+              "english": "Has this bedsheet been washed clean?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2189-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员每天更换客房的床单。",
+              "pinyin": "Gōngzuò rényuán měi tiān gēnghuàn kè fáng de chuángdān.",
+              "english": "Staff change the guest-room bedsheets every day.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2189
+            }
+          ]
+        },
+        {
+          "id": "w-2342",
+          "hanzi": "房屋",
+          "pinyin": "fángwū",
+          "meaning_en": "house",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "home-household",
+          "subtopic_ids": [
+            "home-household"
+          ],
+          "examples": [
+            {
+              "id": "ex-2342-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这些房屋很旧。",
+              "pinyin": "Zhèxiē fángwū hěn jiù.",
+              "english": "These houses are very old.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2342-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "部分房屋在地震后受到损坏。",
+              "pinyin": "Bùfen fángwū zài dìzhèn hòu shòudào sǔn huài.",
+              "english": "Some houses were damaged after the earthquake.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2342
+            }
+          ]
+        },
+        {
+          "id": "w-2446",
+          "hanzi": "柜子",
+          "pinyin": "guìzi",
+          "meaning_en": "cupboard",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "home-household",
+          "subtopic_ids": [
+            "home-household"
+          ],
+          "examples": [
+            {
+              "id": "ex-2446-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "文件放在哪个柜子里？",
+              "pinyin": "Wénjiàn fàng zài nǎge guìzi lǐ?",
+              "english": "Which cabinet has the documents?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2446-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "办公室里有一个专门存放资料的柜子。",
+              "pinyin": "Bàngōngshì lǐ yǒu yí ge zhuānmén cúnfàng zīliào de guìzi.",
+              "english": "The office has a cabinet specifically for storing documents.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2446
+            }
+          ]
+        },
+        {
+          "id": "w-2556",
+          "hanzi": "家务",
+          "pinyin": "jiāwù",
+          "meaning_en": "household duties",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "home-household",
+          "subtopic_ids": [
+            "home-household"
+          ],
+          "examples": [
+            {
+              "id": "ex-2556-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你每天做家务吗？",
+              "pinyin": "Nǐ měi tiān zuò jiāwù ma?",
+              "english": "Do you do housework every day?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2556-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "家庭成员应当共同分担家务。",
+              "pinyin": "Jiātíng chéngyuán yīngdāng gòngtóng fēn dān jiāwù.",
+              "english": "Family members should share household chores.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2556
+            }
+          ]
+        },
+        {
+          "id": "w-2726",
+          "hanzi": "领带",
+          "pinyin": "lǐngdài",
+          "meaning_en": "necktie",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "clothing-accessories",
+          "subtopic_ids": [
+            "clothing-accessories"
+          ],
+          "examples": [
+            {
+              "id": "ex-2726-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你今天要打领带吗？",
+              "pinyin": "Nǐ jīntiān yào dǎ lǐngdài ma?",
+              "english": "Are you wearing a tie today?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2726-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "参加正式会议时，他穿上西装并系好领带。",
+              "pinyin": "Cānjiā zhèngshì huìyì shí, tā chuān shàng xīzhuāng bìng jì hǎo lǐngdài.",
+              "english": "For the formal meeting, he put on a suit and tied his necktie.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2726
+            }
+          ]
+        },
+        {
+          "id": "w-2802",
+          "hanzi": "牛仔裤",
+          "pinyin": "niúzǎikù",
+          "meaning_en": "jeans",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "clothing-accessories",
+          "subtopic_ids": [
+            "clothing-accessories"
+          ],
+          "examples": [
+            {
+              "id": "ex-2802-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我想买条牛仔裤。",
+              "pinyin": "Wǒ xiǎng mǎi tiáo niúzǎikù.",
+              "english": "I want to buy a pair of jeans.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2802-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她穿着蓝色牛仔裤去上班。",
+              "pinyin": "Tā chuān zhe lán sè niúzǎikù qù shàngbān.",
+              "english": "She wore blue jeans to work.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2802
+            }
+          ]
+        },
+        {
+          "id": "w-3049",
+          "hanzi": "手套",
+          "pinyin": "shǒutào",
+          "meaning_en": "glove",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "clothing-accessories",
+          "subtopic_ids": [
+            "clothing-accessories"
+          ],
+          "examples": [
+            {
+              "id": "ex-3049-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "天冷了，戴上手套。",
+              "pinyin": "Tiān lěng le, dài shàng shǒutào.",
+              "english": "It's cold; put on your gloves.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3049-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员佩戴手套操作实验设备。",
+              "pinyin": "Gōngzuò rényuán pèi dài shǒutào cāozuò shíyàn shèbèi.",
+              "english": "Staff wore gloves when handling laboratory equipment.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3049
+            }
+          ]
+        },
+        {
+          "id": "w-3056",
+          "hanzi": "书房",
+          "pinyin": "shūfáng",
+          "meaning_en": "study (room)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "home-household",
+          "subtopic_ids": [
+            "home-household"
+          ],
+          "examples": [
+            {
+              "id": "ex-3056-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他在书房里工作。",
+              "pinyin": "Tā zài shūfáng lǐ gōngzuò.",
+              "english": "He works in the study.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3056-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "书房的书桌上放着几本参考书。",
+              "pinyin": "Shūfáng de shū zhuō shàng fàng zhe jǐ běn cānkǎo shū.",
+              "english": "Several reference books sat on the desk in the study.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3056
+            }
+          ]
+        },
+        {
+          "id": "w-3166",
+          "hanzi": "拖鞋",
+          "pinyin": "tuōxié",
+          "meaning_en": "slippers",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "clothing-accessories",
+          "subtopic_ids": [
+            "clothing-accessories"
+          ],
+          "examples": [
+            {
+              "id": "ex-3166-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我的拖鞋在哪儿？",
+              "pinyin": "Wǒ de tuōxié zài nǎr?",
+              "english": "Where are my slippers?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3166-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "进入房间前，游客需要换上拖鞋。",
+              "pinyin": "Jìnrù fángjiān qián, yóukè xūyào huàn shàng tuōxié.",
+              "english": "Visitors must change into slippers before entering the room.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3166
+            }
+          ]
+        },
+        {
+          "id": "w-3187",
+          "hanzi": "围巾",
+          "pinyin": "wéijīn",
+          "meaning_en": "scarf",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "clothing-accessories",
+          "subtopic_ids": [
+            "clothing-accessories"
+          ],
+          "examples": [
+            {
+              "id": "ex-3187-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "天冷了，戴条围巾。",
+              "pinyin": "Tiān lěng le, dài tiáo wéijīn.",
+              "english": "It's cold; wear a scarf.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3187-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她把红色围巾围在脖子上。",
+              "pinyin": "Tā bǎ hóngsè wéijīn wéi zài bó zi shàng.",
+              "english": "She wrapped a red scarf around her neck.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3187
+            }
+          ]
+        },
+        {
+          "id": "w-3203",
+          "hanzi": "卧室",
+          "pinyin": "wòshì",
+          "meaning_en": "bedroom",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "home-household",
+          "subtopic_ids": [
+            "home-household"
+          ],
+          "examples": [
+            {
+              "id": "ex-3203-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的卧室大吗？",
+              "pinyin": "Nǐ de wòshì dà ma?",
+              "english": "Is your bedroom big?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3203-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "卧室里放着一张床和一个书柜。",
+              "pinyin": "Wòshì lǐ fàng zhe yī zhāng chuáng hé yí ge shū guì.",
+              "english": "The bedroom contains a bed and a bookcase.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3203
+            }
+          ]
+        },
+        {
+          "id": "w-3222",
+          "hanzi": "西装",
+          "pinyin": "xīzhuāng",
+          "meaning_en": "suit",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "clothing-accessories",
+          "subtopic_ids": [
+            "clothing-accessories"
+          ],
+          "examples": [
+            {
+              "id": "ex-3222-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "开会要穿西装吗？",
+              "pinyin": "Kāihuì yào chuān xīzhuāng ma?",
+              "english": "Do we need to wear suits to the meeting?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3222-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他穿着深色西装参加了正式会议。",
+              "pinyin": "Tā chuān zhe shēn sè xīzhuāng cānjiā le zhèngshì huìyì.",
+              "english": "He wore a dark suit to the formal meeting.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3222
+            }
+          ]
+        },
+        {
+          "id": "w-3333",
+          "hanzi": "阳台",
+          "pinyin": "yángtái",
+          "meaning_en": "balcony",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "home-household",
+          "subtopic_ids": [
+            "home-household"
+          ],
+          "examples": [
+            {
+              "id": "ex-3333-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这间房有阳台吗？",
+              "pinyin": "Zhè jiān fáng yǒu yángtái ma?",
+              "english": "Does this room have a balcony?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3333-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "从公寓的阳台可以看到远处的山。",
+              "pinyin": "Cóng gōngyù de yángtái kěyǐ kàn dào yuǎn chǔ de shān.",
+              "english": "The distant mountains can be seen from the apartment balcony.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3333
+            }
+          ]
+        },
+        {
+          "id": "w-3549",
+          "hanzi": "住房",
+          "pinyin": "zhùfáng",
+          "meaning_en": "housing",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "home-household",
+          "subtopic_ids": [
+            "home-household"
+          ],
+          "examples": [
+            {
+              "id": "ex-3549-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里的住房贵吗？",
+              "pinyin": "Zhèlǐ de zhùfáng guì ma?",
+              "english": "Is housing expensive here?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3549-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "当地政府正在改善居民住房条件。",
+              "pinyin": "Dāngdì zhèngfǔ zhèngzài gǎishàn jūmín zhùfáng tiáojiàn.",
+              "english": "The local government is improving housing conditions for residents.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3549
+            }
+          ]
+        },
+        {
+          "id": "w-1077",
+          "hanzi": "成功",
+          "pinyin": "chénggōng",
+          "meaning_en": "succeed; successful",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adjective"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1077-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "成功了！",
+              "pinyin": "Chénggōng le!",
+              "english": "We did it!",
+              "teaching_note": "Short Anki-focused spoken use of 成功; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1077-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她努力学习，终于成功了。",
+              "pinyin": "Tā nǔlì xuéxí, zhōngyú chénggōng le.",
+              "english": "She studied hard and finally succeeded.",
+              "teaching_note": "Plain descriptive or narrative use of 成功; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1077
+            }
+          ]
+        },
+        {
+          "id": "w-1341",
+          "hanzi": "家具",
+          "pinyin": "jiājù",
+          "meaning_en": "furniture",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "home-household",
+          "subtopic_ids": [
+            "home-household"
+          ],
+          "examples": [
+            {
+              "id": "ex-1341-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里有家具吗？",
+              "pinyin": "Zhèlǐ yǒu jiājù ma?",
+              "english": "Is there furniture here?",
+              "teaching_note": "Short Anki-focused spoken use of 家具; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1341-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "房间里有一些新家具。",
+              "pinyin": "Fángjiān lǐ yǒu yìxiē xīn jiājù.",
+              "english": "There is some new furniture in the room.",
+              "teaching_note": "Plain descriptive or narrative use of 家具; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1341
+            }
+          ]
+        },
+        {
+          "id": "w-1468",
+          "hanzi": "俩",
+          "pinyin": "liǎ",
+          "meaning_en": "two people (colloquial)",
+          "primary_pos_id": "quantifier",
+          "pos_ids": [
+            "quantifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1468-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你们俩去哪儿？",
+              "pinyin": "Nǐmen liǎ qù nǎr?",
+              "english": "Where are you two going?",
+              "teaching_note": "Short Anki-focused spoken use of 俩; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1468-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们俩从小就是朋友。",
+              "pinyin": "Tāmen liǎ cóngxiǎo jiùshì péngyou.",
+              "english": "The two of them have been friends since childhood.",
+              "teaching_note": "Plain descriptive or narrative use of 俩; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1468
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 被子 (bèizi)",
+        "explanation": "被子 (bèizi) means “quilt” (noun).",
+        "example_id": "ex-2039-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 窗台 (chuāngtái)",
+        "explanation": "窗台 (chuāngtái) means “window sill” (noun).",
+        "example_id": "ex-2188-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2039-1",
+      "ex-2188-1",
+      "ex-2189-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What four seasonal clothing items are sorted into the closet in paragraph 1?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Suits, jeans, scarves, and gloves (西装、牛仔裤、围巾和手套).",
+          "explanation": "Paragraph 1 lists 西装、牛仔裤、围巾和手套."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 卧室 or 阳台, 家务, and 被子 or 拖鞋.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "周末做家务时，我把卧室的被子搬到阳台晒了晒，穿好拖鞋把地面擦干净了。",
+          "explanation": "Use household nouns naturally."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"study (room)\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "卧室",
+              "pinyin": "wòshì",
+              "meaning_en": "bedroom"
+            },
+            {
+              "id": "b",
+              "hanzi": "书房",
+              "pinyin": "shūfáng",
+              "meaning_en": "study room"
+            },
+            {
+              "id": "c",
+              "hanzi": "阳台",
+              "pinyin": "yángtái",
+              "meaning_en": "balcony"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "书房 means study room."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which noun means \"slippers\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "拖鞋",
+              "pinyin": "tuōxié",
+              "meaning_en": "slippers"
+            },
+            {
+              "id": "b",
+              "hanzi": "手套",
+              "pinyin": "shǒutào",
+              "meaning_en": "gloves"
+            },
+            {
+              "id": "c",
+              "hanzi": "围巾",
+              "pinyin": "wéijīn",
+              "meaning_en": "scarf"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "拖鞋 means slippers."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which noun means \"bed sheet\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "被子",
+              "pinyin": "bèizi",
+              "meaning_en": "quilt"
+            },
+            {
+              "id": "b",
+              "hanzi": "窗台",
+              "pinyin": "chuāngtái",
+              "meaning_en": "windowsill"
+            },
+            {
+              "id": "c",
+              "hanzi": "床单",
+              "pinyin": "chuángdān",
+              "meaning_en": "bed sheet"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "床单 means bed sheet."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Tidying the Apartment and Getting Dressed",
+        "context_en": "A couple tidies up the bedroom, balcony, and study while getting ready for work and a cold morning.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "今天太阳真好，我把卧室的被子和床单拿到阳台上晒一晒，做完家务家里就清爽多了！",
+            "pinyin": "Jīntiān tàiyáng zhēn hǎo, wǒ bǎ wòshì de bèizi hé chuángdān nádào yángtái shàng shài yi shài, zuòwán jiāwù jiālǐ jiù qīngshuǎng duō le!",
+            "english": "The sun is so nice today—I’ll take the bedroom quilt and bed sheet out to the balcony to air; once housework is done, the place feels so fresh!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "谢谢！对了，我那套深蓝色西装和领带挂在哪个柜子里？今天要见重要客户，不能穿牛仔裤了。",
+            "pinyin": "Xièxie! Duìle, wǒ nà tào shēnlánsè xīzhuāng hé lǐngdài guà zài nǎge guìzi lǐ? Jīntiān yào jiàn zhòngyào kèhù, bù néng chuān niúzǎikù le.",
+            "english": "Thanks! By the way, which closet/cupboard are my dark blue suit and tie hanging in? I’m meeting an important client today so I can’t wear jeans."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "就在书房旁边的衣柜里。外面风大，窗台上我给你放了围巾和手套，换了鞋再出门，别穿着拖鞋就往下跑！",
+            "pinyin": "Jiù zài shūfáng pángbiān de yīguì lǐ. Wàimiàn fēng dà, chuāngtái shàng wǒ gěi nǐ fàng le wéijīn hé shǒutào, huàn le xié zài chūmén, bié chuānzhe tuōxié jiù wǎngxià pǎo!",
+            "english": "Right in the wardrobe next to the study. It’s windy outside—I put a scarf and gloves on the windowsill for you; change your shoes before heading out so you don’t run down in slippers!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "哈哈，知道啦！虽然咱们这套住房面积不算大，但你收拾得像新房屋一样温馨。",
+            "pinyin": "Hāhā, zhīdào la! Suīrán zánmen zhè tào zhùfáng miànjī bú suàn dà, dàn nǐ shōushi de xiàng xīn fángwū yíyàng wēnxīn.",
+            "english": "Haha, got it! Even though our housing isn’t huge, you keep it as cozy as a brand-new house."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Describing home organization with 柜子 / 阳台 / 窗台 / 书房",
+          "explanation_en": "Use 把 + item + 放在/挂在 + 柜子里 / 窗台上 / 阳台上 to describe where household items are kept.",
+          "pattern_hanzi": "把 + <Item> + 放 / 挂 + 在 + 柜子里 / 窗台上 / 阳台上",
+          "pattern_pinyin": "bǎ + <Item> + fàng / guà + zài + guìzi lǐ / chuāngtái shàng / yángtái shàng",
+          "pattern_pseudo_translation": "put / hang + <Item> + in cupboard / on windowsill / on balcony",
+          "examples": [
+            {
+              "hanzi": "阳台的窗台上摆着几盆绿植，看着很有生机。",
+              "pinyin": "Yángtái de chuāngtái shàng bǎizhe jǐ pén lǜzhí, kànzhe hěn yǒu shēngjī.",
+              "english": "Several green plants sit on the balcony windowsill, looking full of life."
+            },
+            {
+              "hanzi": "书房的柜子里整整齐齐地放着工具书和资料。",
+              "pinyin": "Shūfáng de guìzi lǐ zhěngzhěng-qíqí de fàngzhe gōngjùshū hé zīliào.",
+              "english": "Reference books and materials are neatly stored inside the study cabinet."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Matching attire to occasions: 西装 + 领带 vs. 牛仔裤 / 围巾 / 手套",
+          "explanation_en": "Use 穿西装打领带 (\"wear a suit and tie\"), 戴围巾/手套 (\"wear a scarf/gloves\"), and 穿牛仔裤/拖鞋 (\"wear jeans/slippers\").",
+          "pattern_hanzi": "穿 + 西装 + 打 + 领带 / 戴 + 围巾 + 和 + 手套",
+          "pattern_pinyin": "chuān + xīzhuāng + dǎ + lǐngdài / dài + wéijīn + hé + shǒutào",
+          "pattern_pseudo_translation": "wear + suit + tie + necktie / wear + scarf + and + gloves",
+          "examples": [
+            {
+              "hanzi": "参加正式面试时，他穿了一套合身的西装，还打了领带。",
+              "pinyin": "Cānjiā zhèngshì miànshì shí, tā chuān le yí tào héshēn de xīzhuāng, hái dǎ le lǐngdài.",
+              "english": "When attending the formal interview, he wore a well-fitting suit and a tie."
+            },
+            {
+              "hanzi": "一进门先把鞋子换成舒适的拖鞋，再脱掉围巾和手套。",
+              "pinyin": "Yì jìnmén xiān bǎ xiézi huànchéng shūshì de tuōxié, zài tuōdiào wéijīn hé shǒutào.",
+              "english": "As soon as you enter, change into comfortable slippers first, then take off your scarf and gloves."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 被子, 床单, 家务, 房屋, and 住房.",
+        "model": {
+          "hanzi": "周末全家人一起分担家务，很快就收拾干净了。",
+          "pinyin": "Zhōumò quánjiārén yìqǐ fēndān jiāwù, hěn kuài jiù shōushi gānjìng le.",
+          "english": "On weekends the whole family shares housework and tidies up quickly."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say clean bed sheets and a warm quilt help you sleep soundly.",
+            "model_answer": {
+              "hanzi": "干净的床单和暖和的被子能让人睡得更香。",
+              "pinyin": "Gānjìng de chuángdān hé nuǎnhuo de bèizi néng ràng rén shuì de gèng xiāng.",
+              "english": "Clean bed sheets and a warm quilt help you sleep more soundly."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say the city built new public housing to improve residents’ living conditions.",
+            "model_answer": {
+              "hanzi": "城市修建了新的保障性住房，改善了居民的居住条件。",
+              "pinyin": "Chéngshì xiūjiàn le xīn de bǎozhàngxìng zhùfáng, gǎishàn le jūmín de jūzhù tiáojiàn.",
+              "english": "The city built new affordable housing, improving residents’ living conditions."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say after heavy rain, check whether any old houses have leaks.",
+            "model_answer": {
+              "hanzi": "下完大雨后，要检查老房屋有没有漏水。",
+              "pinyin": "Xiàwán dàyǔ hòu, yào jiǎnchá lǎo fángwū yǒu méiyǒu lòushuǐ.",
+              "english": "After heavy rain, check whether old houses have any leaks."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Making a Small Apartment Feel Like Home",
+        "paragraphs": [
+          {
+            "hanzi": "刚工作的年轻人租住的住房面积通常不大，往往只有一间卧室和一个小阳台。但只要用心打理家务，小空间也能变得十分舒适。周末洗完床单、晒好被子，把换季的西装、牛仔裤、围巾和手套分类收进柜子，屋子立刻整齐明亮起来。",
+            "pinyin": "Gāng gōngzuò de niánqīngrén zūzhù de zhùfáng miànjī tōngcháng bú dà, wǎngwǎng zhǐ yǒu yì jiān wòshì hé yí ge xiǎo yángtái. Dàn zhǐyào yòngxīn dǎlǐ jiāwù, xiǎo kōngjiān yě néng biànde shífēn shūshì. Zhōumò xǐwán chuángdān, shàihǎo bèizi, bǎ huànjì de xīzhuāng, niúzǎikù, wéijīn hé shǒutào fēnlèi shōujìn guìzi, wūzi lìkè zhěngqí míngliàng qǐlái.",
+            "english": "Housing rented by young people who just started working is usually small, often just one bedroom and a small balcony. Yet as long as you care for housework thoughtfully, a small space becomes very cozy. On weekends after washing bed sheets, sunning the quilt, and sorting off-season suits, jeans, scarves, and gloves into the closet, the room immediately looks neat and bright."
+          },
+          {
+            "hanzi": "如果还能在窗台放几盆小花，或者把角落布置成迷你书房，下班回家换上拖鞋，哪怕房子是租来的，生活依然充满温暖与归属感。",
+            "pinyin": "Rúguǒ hái néng zài chuāngtái fàng jǐ pén xiǎohuā, huòzhě bǎ jiǎoluò bùzhì chéng mínǐ shūfáng, xiàbān huíjiā huànshàng tuōxié, nǎpà fángzi shì zū lái de, shēnghuó yīrán chōngmǎn wēnnuǎn yǔ guīshǔgǎn.",
+            "english": "If you can also place a few small flower pots on the windowsill, or set up a corner as a mini study, then coming home after work and changing into slippers, even a rented place is full of warmth and belonging."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What rooms does a small rented apartment for young workers often have?",
+            "answer_en": "One bedroom and a small balcony (一间卧室和一个小阳台)."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What two small touches make a rented place feel even warmer in paragraph 2?",
+            "answer_en": "Putting small flower pots on the windowsill or setting up a corner as a mini study."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe your favorite room at home using 卧室 or 书房, 阳台, 窗台, and 柜子.",
+          "model_answer": {
+            "hanzi": "我最喜欢家里的书房，窗台正对着阳台，旁边摆着大书柜，白天阳光洒进来特别舒服。",
+            "pinyin": "Wǒ zuì xǐhuan jiālǐ de shūfáng, chuāngtái zhèng duìzhe yángtái, pángbiān bǎizhe dà shūguì, báitiān yángguāng sǎ jìnlái tèbié shūfu.",
+            "english": "I like my study best—the windowsill faces the balcony, with a big bookcase beside it, and daytime sunlight feels super comfortable."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Talk about what you wear in different seasons or occasions using 西装, 领带, 牛仔裤, 围巾, or 手套.",
+          "model_answer": {
+            "hanzi": "平时上班我喜欢穿牛仔裤，比较轻松；遇到正式场合才穿西装打领带。冬天出门一定会戴围巾和手套。",
+            "pinyin": "Píngshí shàngbān wǒ xǐhuan chuān niúzǎikù, bǐjiào qīngsōng; yùdào zhèngshì chǎnghé cái chuān xīzhuāng dǎ lǐngdài. Dōngtiān chūmén yídìng huì dài wéijīn hé shǒutào.",
+            "english": "Usually at work I like wearing jeans, which is relaxed; only on formal occasions do I wear a suit and tie. In winter I always wear a scarf and gloves."
+          }
+        }
+      ],
+      "common_pitfall": "In Chinese, clothes are paired with 穿 (穿西装, 穿牛仔裤, 穿拖鞋), ties with 打 or 系 (打领带), and accessories like scarves and gloves with 戴 (戴围巾, 戴手套).",
+      "pronunciation_focus": "柜子 (guìzi) and 被子 (bèizi) end in neutral syllables; 家务 (jiāwù) moves from 1st to 4th tone.",
+      "review": {
+        "can_do": [
+          "Name home rooms and items: 卧室, 书房, 阳台, 窗台, 柜子, 被子, and 床单.",
+          "Distinguish 房屋 and 住房.",
+          "Use correct wear verbs for 西装, 领带, 牛仔裤, 围巾, 手套, and 拖鞋."
+        ],
+        "entry_ids": [
+          2039,
+          2188,
+          2189,
+          2342,
+          2446,
+          2556,
+          2726,
+          2802,
+          3049,
+          3056,
+          3166,
+          3187,
+          3203,
+          3222,
+          3333,
+          3549
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-rooms-furniture-and-attire--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-rooms-furniture-and-attire--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-rooms-furniture-and-attire--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-rooms-furniture-and-attire--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Describing home organization with 柜子 / 阳台 / 窗台 / 书房",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-rooms-furniture-and-attire--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Matching attire to occasions: 西装 + 领带 vs. 牛仔裤 / 围巾 / 手套",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-rooms-furniture-and-attire--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-rooms-furniture-and-attire--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say clean bed sheets and a warm quilt help you sleep soundly.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-rooms-furniture-and-attire--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say the city built new public housing to improve residents’ living conditions.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-rooms-furniture-and-attire--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say after heavy rain, check whether any old houses have leaks.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-rooms-furniture-and-attire--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-rooms-furniture-and-attire--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What rooms does a small rented apartment for young workers often have?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-rooms-furniture-and-attire--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What two small touches make a rented place feel even warmer in paragraph 2?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-rooms-furniture-and-attire--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-rooms-furniture-and-attire--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe your favorite room at home using 卧室 or 书房, 阳台, 窗台, and 柜子.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-rooms-furniture-and-attire--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Talk about what you wear in different seasons or occasions using 西装, 领带, 牛仔裤, 围巾, or 手套.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-rooms-furniture-and-attire--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-rooms-furniture-and-attire--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-rooms-furniture-and-attire--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-rooms-furniture-and-attire--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-rooms-furniture-and-attire--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-rooms-furniture-and-attire--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"study (room)\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-rooms-furniture-and-attire--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"slippers\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-rooms-furniture-and-attire--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"bed sheet\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-rooms-furniture-and-attire--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-rooms-furniture-and-attire--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

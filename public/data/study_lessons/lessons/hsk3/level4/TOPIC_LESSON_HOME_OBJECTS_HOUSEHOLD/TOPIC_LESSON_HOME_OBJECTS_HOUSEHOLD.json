@@ -1,0 +1,1415 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-home-furniture-and-spaces",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Home Interiors & Furniture",
+    "subtitle": "Kitchens, living rooms, windows, furniture, and backpacks",
+    "description": "Talk about rooms in the home (living room, kitchen, restroom), windows, furniture, knives, watches, sweaters, and hanging things.",
+    "slug": "hsk4-home-furniture-and-spaces"
+  },
+  "classification": {
+    "primary_topic_id": "home-objects",
+    "topic_ids": [
+      "home-objects"
+    ],
+    "tags": [
+      "home",
+      "furniture",
+      "rooms"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "home-household",
+    "subtopic_ids": [
+      "home-household"
+    ]
+  },
+  "learning_objectives": [
+    "Name home spaces: 客厅, 厨房, 厕所, 窗, and 窗户.",
+    "Name household items and gear: 家具, 刀, 表, 牌, 背包, and 毛衣.",
+    "Use 挂 for hanging pictures, clothes, or signs."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "个": "Characters:个",
+    "么": "Characters:么",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "二": "Characters:二",
+    "些": "Characters:些",
+    "亮": "Characters:亮",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "会": "Characters:会",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "你": "Characters:你",
+    "候": "Characters:候",
+    "做": "Characters:做",
+    "停": "Characters:停",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "具": "Characters:具",
+    "写": "Characters:写",
+    "决": "Characters:决",
+    "净": "Characters:净",
+    "出": "Characters:出",
+    "刀": "Characters:刀",
+    "刚": "Characters:刚",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "勿": "Characters:勿",
+    "包": "Characters:包",
+    "十": "Characters:十",
+    "午": "Characters:午",
+    "半": "Characters:半",
+    "卫": "Characters:卫",
+    "厅": "Characters:厅",
+    "厕": "Characters:厕",
+    "厨": "Characters:厨",
+    "去": "Characters:去",
+    "又": "Characters:又",
+    "友": "Characters:友",
+    "变": "Characters:变",
+    "可": "Characters:可",
+    "台": "Characters:台",
+    "吃": "Characters:吃",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "吹": "Characters:吹",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "哪": "Characters:哪",
+    "啊": "Characters:啊",
+    "喜": "Characters:喜",
+    "园": "Characters:园",
+    "在": "Characters:在",
+    "坐": "Characters:坐",
+    "块": "Characters:块",
+    "堂": "Characters:堂",
+    "墙": "Characters:墙",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "套": "Characters:套",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "妈": "Characters:妈",
+    "姐": "Characters:姐",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "客": "Characters:客",
+    "室": "Characters:室",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "层": "Characters:层",
+    "屋": "Characters:屋",
+    "已": "Characters:已",
+    "带": "Characters:带",
+    "幅": "Characters:幅",
+    "干": "Characters:干",
+    "座": "Characters:座",
+    "开": "Characters:开",
+    "张": "Characters:张",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "忙": "Characters:忙",
+    "快": "Characters:快",
+    "我": "Characters:我",
+    "户": "Characters:户",
+    "房": "Characters:房",
+    "所": "Characters:所",
+    "手": "Characters:手",
+    "打": "Characters:打",
+    "扰": "Characters:扰",
+    "把": "Characters:把",
+    "挂": "Characters:挂",
+    "挑": "Characters:挑",
+    "换": "Characters:换",
+    "搬": "Characters:搬",
+    "摆": "Characters:摆",
+    "擦": "Characters:擦",
+    "收": "Characters:收",
+    "放": "Characters:放",
+    "教": "Characters:教",
+    "整": "Characters:整",
+    "新": "Characters:新",
+    "旁": "Characters:旁",
+    "时": "Characters:时",
+    "星": "Characters:星",
+    "是": "Characters:是",
+    "暖": "Characters:暖",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "期": "Characters:期",
+    "木": "Characters:木",
+    "末": "Characters:末",
+    "机": "Characters:机",
+    "极": "Characters:极",
+    "果": "Characters:果",
+    "架": "Characters:架",
+    "校": "Characters:校",
+    "桌": "Characters:桌",
+    "椅": "Characters:椅",
+    "楼": "Characters:楼",
+    "欢": "Characters:欢",
+    "正": "Characters:正",
+    "毛": "Characters:毛",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "池": "Characters:池",
+    "没": "Characters:没",
+    "洗": "Characters:洗",
+    "湿": "Characters:湿",
+    "火": "Characters:火",
+    "点": "Characters:点",
+    "热": "Characters:热",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "爷": "Characters:爷",
+    "片": "Characters:片",
+    "牌": "Characters:牌",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "画": "Characters:画",
+    "的": "Characters:的",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "碗": "Characters:碗",
+    "离": "Characters:离",
+    "穿": "Characters:穿",
+    "窗": "Characters:窗",
+    "红": "Characters:红",
+    "经": "Characters:经",
+    "老": "Characters:老",
+    "背": "Characters:背",
+    "能": "Characters:能",
+    "色": "Characters:色",
+    "花": "Characters:花",
+    "菜": "Characters:菜",
+    "衣": "Characters:衣",
+    "表": "Characters:表",
+    "装": "Characters:装",
+    "要": "Characters:要",
+    "视": "Characters:视",
+    "语": "Characters:语",
+    "请": "Characters:请",
+    "赵": "Characters:赵",
+    "起": "Characters:起",
+    "车": "Characters:车",
+    "边": "Characters:边",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "透": "Characters:透",
+    "遍": "Characters:遍",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "锅": "Characters:锅",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "闷": "Characters:闷",
+    "阳": "Characters:阳",
+    "靠": "Characters:靠",
+    "面": "Characters:面",
+    "风": "Characters:风",
+    "饭": "Characters:饭",
+    "馆": "Characters:馆",
+    "齐": "Characters:齐"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Household rooms, furniture, and everyday home items.",
+      "focus": "Use 挂 (guà) for hanging things on a wall or hook, and 把 for knives (一把刀)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1021",
+          "hanzi": "背包",
+          "pinyin": "bēibāo",
+          "meaning_en": "backpack",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1021-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "背包在哪儿？",
+              "pinyin": "Bēibāo zài nǎr?",
+              "english": "Where is the backpack?",
+              "teaching_note": "Short Anki-focused spoken use of 背包; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1021-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他的背包放在椅子上。",
+              "pinyin": "Tā de bēibāo fàng zài yǐzi shàng.",
+              "english": "His backpack is on the chair.",
+              "teaching_note": "Plain descriptive or narrative use of 背包; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1021
+            }
+          ]
+        },
+        {
+          "id": "w-1033",
+          "hanzi": "表",
+          "pinyin": "biǎo",
+          "meaning_en": "watch; table; form",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "home-household",
+          "subtopic_ids": [
+            "home-household"
+          ],
+          "examples": [
+            {
+              "id": "ex-1033-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "表在哪儿？",
+              "pinyin": "Biǎo zài nǎr?",
+              "english": "Where is the watch?",
+              "teaching_note": "Short Anki-focused spoken use of 表; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1033-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请在这张表上写名字。",
+              "pinyin": "Qǐng zài zhè zhāng biǎo shàng xiě míngzi.",
+              "english": "Please write your name on this form.",
+              "teaching_note": "Plain written/descriptive use of 表; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1033
+            }
+          ]
+        },
+        {
+          "id": "w-1066",
+          "hanzi": "厕所",
+          "pinyin": "cèsuǒ",
+          "meaning_en": "toilet; restroom",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1066-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "厕所在哪儿？",
+              "pinyin": "Cèsuǒ zài nǎr?",
+              "english": "Where's the restroom?",
+              "teaching_note": "Short Anki-focused spoken use of 厕所; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1066-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家饭馆的厕所在二楼。",
+              "pinyin": "Zhè jiā fànguǎn de cèsuǒ zài èr lóu.",
+              "english": "This restaurant's restroom is on the second floor.",
+              "teaching_note": "Plain descriptive or narrative use of 厕所; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1066
+            }
+          ]
+        },
+        {
+          "id": "w-1093",
+          "hanzi": "厨房",
+          "pinyin": "chúfáng",
+          "meaning_en": "kitchen",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects",
+            "food-drink"
+          ],
+          "primary_subtopic_id": "home-household",
+          "subtopic_ids": [
+            "home-household"
+          ],
+          "examples": [
+            {
+              "id": "ex-1093-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "厨房在哪儿？",
+              "pinyin": "Chúfáng zài nǎr?",
+              "english": "Where is the kitchen?",
+              "teaching_note": "Short Anki-focused spoken use of 厨房; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1093-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "妈妈正在厨房做饭。",
+              "pinyin": "Māma zhèngzài chúfáng zuò fàn.",
+              "english": "Mom is cooking in the kitchen.",
+              "teaching_note": "Plain descriptive or narrative use of 厨房; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1093
+            }
+          ]
+        },
+        {
+          "id": "w-1095",
+          "hanzi": "窗",
+          "pinyin": "chuāng",
+          "meaning_en": "window",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "home-household",
+          "subtopic_ids": [
+            "home-household"
+          ],
+          "examples": [
+            {
+              "id": "ex-1095-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把窗打开吧。",
+              "pinyin": "Bǎ chuāng dǎkāi ba.",
+              "english": "Open the window.",
+              "teaching_note": "Short Anki-focused spoken use of 窗; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1095-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "房间里的窗很大。",
+              "pinyin": "Fángjiān lǐ de chuāng hěn dà.",
+              "english": "The window in the room is large.",
+              "teaching_note": "Plain written/descriptive use of 窗; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1095
+            }
+          ]
+        },
+        {
+          "id": "w-1096",
+          "hanzi": "窗户",
+          "pinyin": "chuānghu",
+          "meaning_en": "window",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "home-household",
+          "subtopic_ids": [
+            "home-household"
+          ],
+          "examples": [
+            {
+              "id": "ex-1096-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "窗户开着吗？",
+              "pinyin": "Chuānghu kāi zhe ma?",
+              "english": "Is the window open?",
+              "teaching_note": "Short Anki-focused spoken use of 窗户; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1096-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "教室的窗户很大。",
+              "pinyin": "Jiàoshì de chuānghu hěn dà.",
+              "english": "The classroom windows are large.",
+              "teaching_note": "Plain descriptive or narrative use of 窗户; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1096
+            }
+          ]
+        },
+        {
+          "id": "w-1137",
+          "hanzi": "刀",
+          "pinyin": "dāo",
+          "meaning_en": "knife",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1137-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "刀在哪里？",
+              "pinyin": "Dāo zài nǎlǐ?",
+              "english": "Where is the knife?",
+              "teaching_note": "Short Anki-focused spoken use of 刀; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1137-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "做饭时，他把刀放在桌上。",
+              "pinyin": "Zuò fàn shí, tā bǎ dāo fàng zài zhuō shàng.",
+              "english": "While preparing food, he put the knife on the table.",
+              "teaching_note": "Plain written/descriptive use of 刀; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1137
+            }
+          ]
+        },
+        {
+          "id": "w-1268",
+          "hanzi": "挂",
+          "pinyin": "guà",
+          "meaning_en": "hang; suspend",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1268-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "挂在这里吧！",
+              "pinyin": "Guà zài zhèlǐ ba!",
+              "english": "Hang it here!",
+              "teaching_note": "Short Anki-focused spoken use of 挂; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1268-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他把照片挂在房间里。",
+              "pinyin": "Tā bǎ zhàopiàn guà zài fángjiān lǐ.",
+              "english": "He hung the photo in the room.",
+              "teaching_note": "Plain descriptive or narrative use of 挂; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1268
+            }
+          ]
+        },
+        {
+          "id": "w-1341",
+          "hanzi": "家具",
+          "pinyin": "jiājù",
+          "meaning_en": "furniture",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "home-household",
+          "subtopic_ids": [
+            "home-household"
+          ],
+          "examples": [
+            {
+              "id": "ex-1341-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里有家具吗？",
+              "pinyin": "Zhèlǐ yǒu jiājù ma?",
+              "english": "Is there furniture here?",
+              "teaching_note": "Short Anki-focused spoken use of 家具; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1341-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "房间里有一些新家具。",
+              "pinyin": "Fángjiān lǐ yǒu yìxiē xīn jiājù.",
+              "english": "There is some new furniture in the room.",
+              "teaching_note": "Plain descriptive or narrative use of 家具; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1341
+            }
+          ]
+        },
+        {
+          "id": "w-1432",
+          "hanzi": "客厅",
+          "pinyin": "kètīng",
+          "meaning_en": "living room",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "home-household",
+          "subtopic_ids": [
+            "home-household"
+          ],
+          "examples": [
+            {
+              "id": "ex-1432-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "客厅里有人吗？",
+              "pinyin": "Kètīng lǐ yǒu rén ma?",
+              "english": "Is there anyone in the living room?",
+              "teaching_note": "Short Anki-focused spoken use of 客厅; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1432-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们在客厅看电视。",
+              "pinyin": "Tāmen zài kètīng kàn diànshì.",
+              "english": "They watch TV in the living room.",
+              "teaching_note": "Plain descriptive or narrative use of 客厅; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1432
+            }
+          ]
+        },
+        {
+          "id": "w-1498",
+          "hanzi": "毛衣",
+          "pinyin": "máoyī",
+          "meaning_en": "sweater",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1498-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "毛衣暖和吗？",
+              "pinyin": "Máoyī nuǎnhuo ma?",
+              "english": "Is the sweater warm?",
+              "teaching_note": "Short Anki-focused spoken use of 毛衣; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1498-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她今天穿了一件红色的毛衣。",
+              "pinyin": "Tā jīntiān chuān le yí jiàn hóngsè de máoyī.",
+              "english": "She wore a red sweater today.",
+              "teaching_note": "Plain descriptive or narrative use of 毛衣; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1498
+            }
+          ]
+        },
+        {
+          "id": "w-1546",
+          "hanzi": "牌",
+          "pinyin": "pái",
+          "meaning_en": "brand; sign; card",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1546-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你用的手机是什么牌的？",
+              "pinyin": "Nǐ yòng de shǒujī shì shénme pái de?",
+              "english": "What brand is your phone?",
+              "teaching_note": "Conversational use of 牌; editorial revision, not independently certified."
+            },
+            {
+              "id": "ex-1546-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "周末，老人们喜欢在公园里打牌。",
+              "pinyin": "Zhōumò, lǎorénmen xǐhuan zài gōngyuán lǐ dǎ pái.",
+              "english": "On weekends, the older people like to play cards in the park.",
+              "teaching_note": "Written use of 牌; editorial revision, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1546
+            }
+          ]
+        },
+        {
+          "id": "w-0509",
+          "hanzi": "搬家",
+          "pinyin": "bānjiā",
+          "meaning_en": "move house",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "home-household",
+          "subtopic_ids": [
+            "home-household"
+          ],
+          "examples": [
+            {
+              "id": "ex-0509-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你什么时候搬家？",
+              "pinyin": "nǐ shénme shíhou bānjiā?",
+              "english": "When are you moving house?",
+              "teaching_note": "Short everyday spoken use of 搬家."
+            },
+            {
+              "id": "ex-0509-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "姐姐下个月要搬家。",
+              "pinyin": "jiějie xià gè yuè yào bānjiā.",
+              "english": "My older sister will move house next month.",
+              "teaching_note": "Simple descriptive or narrative use of 搬家."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 509
+            }
+          ]
+        },
+        {
+          "id": "w-0623",
+          "hanzi": "房子",
+          "pinyin": "fángzi",
+          "meaning_en": "house; home",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "home-household",
+          "subtopic_ids": [
+            "home-household"
+          ],
+          "examples": [
+            {
+              "id": "ex-0623-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是你的房子吗？",
+              "pinyin": "zhè shì nǐ de fángzi ma?",
+              "english": "Is this your house?",
+              "teaching_note": "Short everyday spoken use of 房子."
+            },
+            {
+              "id": "ex-0623-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们的房子离学校很近。",
+              "pinyin": "tāmen de fángzi lí xuéxiào hěn jìn.",
+              "english": "Their house is near the school.",
+              "teaching_note": "Simple descriptive or narrative use of 房子."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 623
+            }
+          ]
+        },
+        {
+          "id": "w-0879",
+          "hanzi": "屋子",
+          "pinyin": "wūzi",
+          "meaning_en": "room; house",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "home-household",
+          "subtopic_ids": [
+            "home-household"
+          ],
+          "examples": [
+            {
+              "id": "ex-0879-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这间屋子真大！",
+              "pinyin": "zhè jiān wūzi zhēn dà!",
+              "english": "This room is so big!",
+              "teaching_note": "Short everyday spoken use of 屋子."
+            },
+            {
+              "id": "ex-0879-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "爷爷住在一间小屋子里。",
+              "pinyin": "yéye zhù zài yì jiān xiǎo wūzi lǐ.",
+              "english": "Grandpa lives in a small house.",
+              "teaching_note": "Simple descriptive or narrative use of 屋子."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 879
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 背包 (bēibāo)",
+        "explanation": "背包 (bēibāo) means “backpack” (noun).",
+        "example_id": "ex-1021-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 表 (biǎo)",
+        "explanation": "表 (biǎo) means “watch; table; form” (noun).",
+        "example_id": "ex-1033-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1021-1",
+      "ex-1033-1",
+      "ex-1066-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What did Xiao Zhao do right before heading out to lunch?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "He changed into a clean sweater and put on his backpack.",
+          "explanation": "The second paragraph says 他换上干净的毛衣，背起背包出门."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 客厅 or 厨房 and 窗户 or 挂.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "客厅的墙上挂着一幅画，打开窗户就能看到花园。",
+          "explanation": "Use household nouns and 挂 naturally."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"living room\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "厨房",
+              "pinyin": "chúfáng",
+              "meaning_en": "kitchen"
+            },
+            {
+              "id": "b",
+              "hanzi": "客厅",
+              "pinyin": "kètīng",
+              "meaning_en": "living room"
+            },
+            {
+              "id": "c",
+              "hanzi": "厕所",
+              "pinyin": "cèsuǒ",
+              "meaning_en": "restroom"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "客厅 means living room."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb means \"to hang / suspend\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "挂",
+              "pinyin": "guà",
+              "meaning_en": "hang"
+            },
+            {
+              "id": "b",
+              "hanzi": "背",
+              "pinyin": "bēi",
+              "meaning_en": "carry on back"
+            },
+            {
+              "id": "c",
+              "hanzi": "擦",
+              "pinyin": "cā",
+              "meaning_en": "wipe"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "挂 means to hang."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which noun means \"furniture\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "背包",
+              "pinyin": "bēibāo",
+              "meaning_en": "backpack"
+            },
+            {
+              "id": "b",
+              "hanzi": "家具",
+              "pinyin": "jiājù",
+              "meaning_en": "furniture"
+            },
+            {
+              "id": "c",
+              "hanzi": "窗户",
+              "pinyin": "chuānghu",
+              "meaning_en": "window"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "家具 means furniture."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Setting Up the Living Room and Kitchen",
+        "context_en": "Two roommates arrange furniture and look for things around the apartment.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "咱们的客厅真亮堂，打开窗户就能吹到风！",
+            "pinyin": "Zánmen de kètīng zhēn liàngtang, dǎkāi chuānghu jiù néng chuī dào fēng!",
+            "english": "Our living room is so bright—opening the window lets the breeze right in!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是啊，新买的家具都摆好了，墙上还挂了一幅画。",
+            "pinyin": "Shì a, xīn mǎi de jiājù dōu bǎi hǎo le, qiángshàng hái guà le yì fú huà.",
+            "english": "Yes, the newly bought furniture is all arranged, and a painting is hung on the wall too."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "对了，我刚买的水果放厨房里了，水果刀在哪儿？",
+            "pinyin": "Duìle, wǒ gāng mǎi de shuǐguǒ fàng chúfáng lǐ le, shuǐguǒdāo zài nǎr?",
+            "english": "By the way, I put the fruit I just bought in the kitchen—where is the fruit knife?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "在洗菜池旁边的架子上。你背包和毛衣别放椅子上，挂到衣架上吧。",
+            "pinyin": "Zài xǐcàichí pángbiān de jiàzi shàng. Nǐ bēibāo hé máoyī bié fàng yǐzi shàng, guà dào yījià shàng ba.",
+            "english": "On the rack next to the sink. Don’t leave your backpack and sweater on the chair—hang them on the coat rack."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Hanging things with 挂",
+          "explanation_en": "Use <Place> + 挂着 + <Item> for an ongoing state, or 把 + <Item> + 挂在 + <Place> for the action.",
+          "pattern_hanzi": "<Place> + 挂着 + <Item>  /  把 + <Item> + 挂在 + <Place>",
+          "pattern_pinyin": "<Place> + guà zhe + <Item>  /  bǎ + <Item> + guà zài + <Place>",
+          "pattern_pseudo_translation": "<Place> + hangs + <Item>  /  take + <Item> + hang at + <Place>",
+          "examples": [
+            {
+              "hanzi": "门上挂着一块“请勿打扰”的牌子。",
+              "pinyin": "Ménshàng guà zhe yí kuài “Qǐng wù dǎrǎo” de páizi.",
+              "english": "A “Do Not Disturb” sign is hanging on the door."
+            },
+            {
+              "hanzi": "他把湿毛衣挂在了阳台窗边。",
+              "pinyin": "Tā bǎ shī máoyī guà zài le yángtái chuāngbiān.",
+              "english": "He hung the wet sweater by the balcony window."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Using 窗 / 窗户",
+          "explanation_en": "窗户 (chuānghu) is the full everyday word for window; 窗 (chuāng) appears in compounds like 窗外, 窗边, and 靠窗.",
+          "pattern_hanzi": "打开 / 关上 + 窗户  /  坐在 + 窗边",
+          "pattern_pinyin": "dǎkāi / guānshàng + chuānghu  /  zuò zài + chuāngbiān",
+          "pattern_pseudo_translation": "open / close + window  /  sit at + window-side",
+          "examples": [
+            {
+              "hanzi": "天气闷热，快把客厅的窗户打开透透气。",
+              "pinyin": "Tiānqì mēnrè, kuài bǎ kètīng de chuānghu dǎkāi tòutòu qì.",
+              "english": "The weather is stuffy—hurry and open the living room window for fresh air."
+            },
+            {
+              "hanzi": "我喜欢坐火车时挑一个靠窗的座位。",
+              "pinyin": "Wǒ xǐhuan zuò huǒchē shí tiāo yí ge kào chuāng de zuòwèi.",
+              "english": "I like picking a window seat when taking the train."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Describe rooms, watches, and household gear.",
+        "model": {
+          "hanzi": "厨房干净极了，刀和碗都收得整整齐齐。",
+          "pinyin": "Chúfáng gānjìng jíle, dāo hé wǎn dōu shōu de zhěngzhěngqíqí.",
+          "english": "The kitchen is spotless; the knives and bowls are all put away neatly."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say my watch stopped; maybe the battery is dead.",
+            "model_answer": {
+              "hanzi": "我的手表停了，可能是没电了。",
+              "pinyin": "Wǒ de shǒubiǎo tíng le, kěnéng shì méi diàn le.",
+              "english": "My watch stopped; maybe the battery is dead."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say I packed a warm sweater in my backpack.",
+            "model_answer": {
+              "hanzi": "我在背包里装了一件暖和的毛衣。",
+              "pinyin": "Wǒ zài bēibāo lǐ zhuāng le yí jiàn nuǎnhuo de máoyī.",
+              "english": "I packed a warm sweater in my backpack."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say excuse me, where is the restroom in this building?",
+            "model_answer": {
+              "hanzi": "请问，这层楼的厕所在哪边？",
+              "pinyin": "Qǐngwèn, zhè céng lóu de cèsuǒ zài nǎbiān?",
+              "english": "Excuse me, which side is the restroom on this floor?"
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Cleaning Up the Apartment",
+        "paragraphs": [
+          {
+            "hanzi": "星期天上午，小赵决定把家里的家具好好擦一遍。他先擦了客厅的桌子和窗户，然后又把厨房里的刀和锅碗洗干净。",
+            "pinyin": "Xīngqītiān shàngwǔ, Xiǎo Zhào juédìng bǎ jiālǐ de jiājù hǎohāo cā yí biàn. Tā xiān cā le kètīng de zhuōzi hé chuānghu, ránhòu yòu bǎ chúfáng lǐ de dāo hé guōwǎn xǐ gānjìng.",
+            "english": "On Sunday morning, Xiao Zhao decided to wipe down all the furniture at home. He first wiped the living room table and windows, then washed the knives, pots, and bowls in the kitchen clean."
+          },
+          {
+            "hanzi": "忙完以后，他看了看表，已经十一点半了。他换上干净的毛衣，背起背包出门去和朋友吃午饭。",
+            "pinyin": "Máng wán yǐhòu, tā kàn le kan biǎo, yǐjīng shíyī diǎn bàn le. Tā huàn shàng gānjìng de máoyī, bēi qǐ bēibāo chūmén qù hé péngyou chī wǔfàn.",
+            "english": "After finishing up, he checked his watch—it was already 11:30. He changed into a clean sweater, put on his backpack, and headed out to have lunch with friends."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What did Xiao Zhao clean in the living room and kitchen?",
+            "answer_en": "The living room table and windows, and the knives, pots, and bowls in the kitchen."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What time was it when he finished cleaning?",
+            "answer_en": "11:30 a.m."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe your living room or kitchen using 客厅, 厨房, 家具, or 窗户.",
+          "model_answer": {
+            "hanzi": "我家客厅的窗户很大，里面放着一套木头家具。",
+            "pinyin": "Wǒ jiā kètīng de chuānghu hěn dà, lǐmiàn fàng zhe yí tào mùtou jiājù.",
+            "english": "My living room window is very big, and there is a set of wooden furniture inside."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Say what you keep in your backpack using 背包 and 表 or 毛衣.",
+          "model_answer": {
+            "hanzi": "天气多变的时候，我会在背包里多带一件毛衣。",
+            "pinyin": "Tiānqì duōbiàn de shíhou, wǒ huì zài bēibāo lǐ duō dài yí jiàn máoyī.",
+            "english": "When the weather is changeable, I carry an extra sweater in my backpack."
+          }
+        }
+      ],
+      "common_pitfall": "厕所用语：厕所 (cèsuǒ) is common in daily speech, while 卫生间 or 洗手间 sounds softer and more polite in restaurants or offices.",
+      "pronunciation_focus": "窗户 (chuānghu) uses neutral-tone hu; 背包 (bēibāo) has two flat first tones (not bèibāo).",
+      "review": {
+        "can_do": [
+          "Name rooms like 客厅, 厨房, and 厕所.",
+          "Use 挂 for hanging items.",
+          "Name furniture and items like 家具, 窗户, 刀, 表, 背包, and 毛衣."
+        ],
+        "entry_ids": [
+          1021,
+          1033,
+          1066,
+          1093,
+          1095,
+          1096,
+          1137,
+          1268,
+          1341,
+          1432,
+          1498,
+          1546
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-home-furniture-and-spaces--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-home-furniture-and-spaces--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-home-furniture-and-spaces--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-home-furniture-and-spaces--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Hanging things with 挂",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-home-furniture-and-spaces--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Using 窗 / 窗户",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-home-furniture-and-spaces--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-home-furniture-and-spaces--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say my watch stopped; maybe the battery is dead.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-home-furniture-and-spaces--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say I packed a warm sweater in my backpack.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-home-furniture-and-spaces--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say excuse me, where is the restroom in this building?",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-home-furniture-and-spaces--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-home-furniture-and-spaces--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What did Xiao Zhao clean in the living room and kitchen?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-home-furniture-and-spaces--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What time was it when he finished cleaning?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-home-furniture-and-spaces--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-home-furniture-and-spaces--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe your living room or kitchen using 客厅, 厨房, 家具, or 窗户.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-home-furniture-and-spaces--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Say what you keep in your backpack using 背包 and 表 or 毛衣.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-home-furniture-and-spaces--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-home-furniture-and-spaces--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-home-furniture-and-spaces--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-home-furniture-and-spaces--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-home-furniture-and-spaces--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-home-furniture-and-spaces--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"living room\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-home-furniture-and-spaces--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to hang / suspend\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-home-furniture-and-spaces--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"furniture\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-home-furniture-and-spaces--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-home-furniture-and-spaces--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 18
+}

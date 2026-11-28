@@ -1,0 +1,1955 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-abstract-concepts-part-1",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Abstract Concepts, Systems & Ideas (Part 1)",
+    "subtitle": "Background, essence, differences, achievements, and extent",
+    "description": "Discuss abstract structure and outcomes using 背景, 本领, 本质, 表面, 差别, 差距, 成分, 成果, 成就, and 程度.",
+    "slug": "hsk5-abstract-concepts-part-1"
+  },
+  "classification": {
+    "primary_topic_id": "abstract-concepts",
+    "topic_ids": [
+      "abstract-concepts"
+    ],
+    "tags": [
+      "abstract",
+      "concepts",
+      "analysis"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Analyze depth, surface, and difference: 背后, 背景, 本领, 本质, 表面, 差别, 差距, 成分, 成果, 成就, and 程度.",
+    "Handle concrete and temporal terms in context: 宝, 闭幕式, 饼, 才, 彩色, 曾, 车辆, 池, 翅膀, and 初."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "业": "Characters:业",
+    "丛": "Characters:丛",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "临": "Characters:临",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "举": "Characters:举",
+    "么": "Characters:么",
+    "之": "Characters:之",
+    "乐": "Characters:乐",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "乡": "Characters:乡",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "五": "Characters:五",
+    "京": "Characters:京",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "他": "Characters:他",
+    "付": "Characters:付",
+    "令": "Characters:令",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "任": "Characters:任",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "伤": "Characters:伤",
+    "似": "Characters:似",
+    "但": "Characters:但",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "佩": "Characters:佩",
+    "便": "Characters:便",
+    "做": "Characters:做",
+    "停": "Characters:停",
+    "儿": "Characters:儿",
+    "光": "Characters:光",
+    "入": "Characters:入",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "写": "Characters:写",
+    "决": "Characters:决",
+    "减": "Characters:减",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "列": "Characters:列",
+    "刚": "Characters:刚",
+    "初": "Characters:初",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "办": "Characters:办",
+    "功": "Characters:功",
+    "动": "Characters:动",
+    "努": "Characters:努",
+    "包": "Characters:包",
+    "化": "Characters:化",
+    "北": "Characters:北",
+    "十": "Characters:十",
+    "却": "Characters:却",
+    "原": "Characters:原",
+    "去": "Characters:去",
+    "取": "Characters:取",
+    "受": "Characters:受",
+    "口": "Characters:口",
+    "古": "Characters:古",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "吃": "Characters:吃",
+    "各": "Characters:各",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "否": "Characters:否",
+    "听": "Characters:听",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "哪": "Characters:哪",
+    "啊": "Characters:啊",
+    "因": "Characters:因",
+    "团": "Characters:团",
+    "园": "Characters:园",
+    "困": "Characters:困",
+    "国": "Characters:国",
+    "图": "Characters:图",
+    "在": "Characters:在",
+    "场": "Characters:场",
+    "坏": "Characters:坏",
+    "坚": "Characters:坚",
+    "城": "Characters:城",
+    "基": "Characters:基",
+    "士": "Characters:士",
+    "处": "Characters:处",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "央": "Characters:央",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "妈": "Characters:妈",
+    "始": "Characters:始",
+    "子": "Characters:子",
+    "存": "Characters:存",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "安": "Characters:安",
+    "定": "Characters:定",
+    "宝": "Characters:宝",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "尖": "Characters:尖",
+    "就": "Characters:就",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "己": "Characters:己",
+    "市": "Characters:市",
+    "常": "Characters:常",
+    "幕": "Characters:幕",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "度": "Characters:度",
+    "座": "Characters:座",
+    "庭": "Characters:庭",
+    "建": "Characters:建",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "张": "Characters:张",
+    "彩": "Characters:彩",
+    "影": "Characters:影",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "急": "Characters:急",
+    "情": "Characters:情",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "愿": "Characters:愿",
+    "慢": "Characters:慢",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "所": "Characters:所",
+    "手": "Characters:手",
+    "才": "Characters:才",
+    "扎": "Characters:扎",
+    "打": "Characters:打",
+    "把": "Characters:把",
+    "护": "Characters:护",
+    "报": "Characters:报",
+    "担": "Characters:担",
+    "拍": "Characters:拍",
+    "择": "Characters:择",
+    "持": "Characters:持",
+    "按": "Characters:按",
+    "损": "Characters:损",
+    "据": "Characters:据",
+    "授": "Characters:授",
+    "掌": "Characters:掌",
+    "提": "Characters:提",
+    "插": "Characters:插",
+    "握": "Characters:握",
+    "收": "Characters:收",
+    "放": "Characters:放",
+    "故": "Characters:故",
+    "教": "Characters:教",
+    "数": "Characters:数",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "无": "Characters:无",
+    "日": "Characters:日",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "易": "Characters:易",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "显": "Characters:显",
+    "晚": "Characters:晚",
+    "景": "Characters:景",
+    "曾": "Characters:曾",
+    "最": "Characters:最",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "本": "Characters:本",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "松": "Characters:松",
+    "极": "Characters:极",
+    "果": "Characters:果",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "桌": "Characters:桌",
+    "次": "Characters:次",
+    "款": "Characters:款",
+    "正": "Characters:正",
+    "步": "Characters:步",
+    "每": "Characters:每",
+    "民": "Characters:民",
+    "水": "Characters:水",
+    "汉": "Characters:汉",
+    "汗": "Characters:汗",
+    "池": "Characters:池",
+    "法": "Characters:法",
+    "注": "Characters:注",
+    "流": "Characters:流",
+    "海": "Characters:海",
+    "清": "Characters:清",
+    "源": "Characters:源",
+    "满": "Characters:满",
+    "点": "Characters:点",
+    "烤": "Characters:烤",
+    "然": "Characters:然",
+    "煌": "Characters:煌",
+    "照": "Characters:照",
+    "片": "Characters:片",
+    "物": "Characters:物",
+    "环": "Characters:环",
+    "理": "Characters:理",
+    "电": "Characters:电",
+    "画": "Characters:画",
+    "病": "Characters:病",
+    "的": "Characters:的",
+    "盘": "Characters:盘",
+    "相": "Characters:相",
+    "省": "Characters:省",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "知": "Characters:知",
+    "研": "Characters:研",
+    "磨": "Characters:磨",
+    "示": "Characters:示",
+    "秀": "Characters:秀",
+    "种": "Characters:种",
+    "科": "Characters:科",
+    "程": "Characters:程",
+    "究": "Characters:究",
+    "站": "Characters:站",
+    "筑": "Characters:筑",
+    "精": "Characters:精",
+    "紧": "Characters:紧",
+    "纸": "Characters:纸",
+    "线": "Characters:线",
+    "练": "Characters:练",
+    "组": "Characters:组",
+    "经": "Characters:经",
+    "给": "Characters:给",
+    "缩": "Characters:缩",
+    "翅": "Characters:翅",
+    "而": "Characters:而",
+    "育": "Characters:育",
+    "背": "Characters:背",
+    "能": "Characters:能",
+    "膀": "Characters:膀",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "色": "Characters:色",
+    "节": "Characters:节",
+    "花": "Characters:花",
+    "荷": "Characters:荷",
+    "获": "Characters:获",
+    "蓝": "Characters:蓝",
+    "虽": "Characters:虽",
+    "蝴": "Characters:蝴",
+    "蝶": "Characters:蝶",
+    "行": "Characters:行",
+    "表": "Characters:表",
+    "被": "Characters:被",
+    "装": "Characters:装",
+    "要": "Characters:要",
+    "规": "Characters:规",
+    "视": "Characters:视",
+    "让": "Characters:让",
+    "议": "Characters:议",
+    "许": "Characters:许",
+    "论": "Characters:论",
+    "访": "Characters:访",
+    "语": "Characters:语",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "象": "Characters:象",
+    "质": "Characters:质",
+    "资": "Characters:资",
+    "赋": "Characters:赋",
+    "赏": "Characters:赏",
+    "赛": "Characters:赛",
+    "赞": "Characters:赞",
+    "赢": "Characters:赢",
+    "走": "Characters:走",
+    "趟": "Characters:趟",
+    "距": "Characters:距",
+    "路": "Characters:路",
+    "车": "Characters:车",
+    "软": "Characters:软",
+    "轻": "Characters:轻",
+    "辆": "Characters:辆",
+    "辈": "Characters:辈",
+    "辉": "Characters:辉",
+    "边": "Characters:边",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "选": "Characters:选",
+    "逐": "Characters:逐",
+    "通": "Characters:通",
+    "速": "Characters:速",
+    "道": "Characters:道",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "键": "Characters:键",
+    "门": "Characters:门",
+    "闭": "Characters:闭",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "队": "Characters:队",
+    "际": "Characters:际",
+    "难": "Characters:难",
+    "雨": "Characters:雨",
+    "需": "Characters:需",
+    "静": "Characters:静",
+    "靠": "Characters:靠",
+    "面": "Characters:面",
+    "音": "Characters:音",
+    "顶": "Characters:顶",
+    "项": "Characters:项",
+    "须": "Characters:须",
+    "顾": "Characters:顾",
+    "领": "Characters:领",
+    "题": "Characters:题",
+    "飞": "Characters:飞",
+    "食": "Characters:食",
+    "饼": "Characters:饼",
+    "高": "Characters:高",
+    "鱼": "Characters:鱼",
+    "鸟": "Characters:鸟"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "First HSK 5 abstract concepts lesson covering 21 nouns, adverbs, and analytical terms.",
+      "focus": "Distinguish 差别 (\"difference in kind/features\") vs. 差距 (\"gap/disparity\"); contrast 成果 (\"tangible result\") vs. 成就 (\"major achievement\")."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2020",
+          "hanzi": "宝",
+          "pinyin": "bǎo",
+          "meaning_en": "treasure; precious",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2020-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是我家的宝。",
+              "pinyin": "Zhè shì wǒ jiā de bǎo.",
+              "english": "This is a treasure in my family.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2020-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这件古物被视为国宝。",
+              "pinyin": "Zhè jiàn gǔ wù bèi shìwéi guó bǎo.",
+              "english": "This ancient object is regarded as a national treasure.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2020
+            }
+          ]
+        },
+        {
+          "id": "w-2037",
+          "hanzi": "背后",
+          "pinyin": "bèihòu",
+          "meaning_en": "behind",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2037-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别站在我背后！",
+              "pinyin": "Bié zhàn zài wǒ bèihòu!",
+              "english": "Do not stand behind me!",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2037-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "事情的背后还有其他原因。",
+              "pinyin": "Shìqing de bèihòu hái yǒu qítā yuányīn.",
+              "english": "There are other reasons behind this.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2037
+            }
+          ]
+        },
+        {
+          "id": "w-2038",
+          "hanzi": "背景",
+          "pinyin": "bèijǐng",
+          "meaning_en": "background; backdrop; context",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2038-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你知道这件事的背景吗？",
+              "pinyin": "Nǐ zhīdào zhè jiàn shì de bèijǐng ma?",
+              "english": "Do you know the background to this?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2038-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这部电影以北京为背景。",
+              "pinyin": "Zhè bù diànyǐng yǐ běi jīng wèi bèijǐng.",
+              "english": "This film is set in Beijing.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2038
+            }
+          ]
+        },
+        {
+          "id": "w-2042",
+          "hanzi": "本领",
+          "pinyin": "běnlǐng",
+          "meaning_en": "skill",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2042-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他有什么本领？",
+              "pinyin": "Tā yǒu shénme běnlǐng?",
+              "english": "What skills does he have?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2042-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这项工作需要很多本领。",
+              "pinyin": "Zhè xiàng gōngzuò xūyào hěn duō běnlǐng.",
+              "english": "This job requires many skills.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2042
+            }
+          ]
+        },
+        {
+          "id": "w-2044",
+          "hanzi": "本质",
+          "pinyin": "běnzhì",
+          "meaning_en": "essence",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2044-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "问题的本质是什么？",
+              "pinyin": "Wèntí de běnzhì shì shénme?",
+              "english": "What is the essence of the problem?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2044-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "两种办法在本质上不同。",
+              "pinyin": "Liǎng zhǒng bànfǎ zài běnzhì shàng bù tóng.",
+              "english": "The two approaches differ fundamentally.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2044
+            }
+          ]
+        },
+        {
+          "id": "w-2054",
+          "hanzi": "闭幕式",
+          "pinyin": "bìmùshì",
+          "meaning_en": "closing ceremony",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2054-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "闭幕式几点开始？",
+              "pinyin": "Bìmùshì jǐ diǎn kāishǐ?",
+              "english": "What time does the closing ceremony begin?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2054-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "运动会的闭幕式在周日举行。",
+              "pinyin": "Yùndònghuì de bìmùshì zài zhōu rì jǔxíng.",
+              "english": "The sports meeting’s closing ceremony will be held on Sunday.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2054
+            }
+          ]
+        },
+        {
+          "id": "w-2063",
+          "hanzi": "表面",
+          "pinyin": "biǎomiàn",
+          "meaning_en": "surface",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2063-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "桌子表面有水。",
+              "pinyin": "Zhuōzi biǎomiàn yǒu shuǐ.",
+              "english": "There is water on the surface of the table.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2063-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "虽然表面平静，他心里却十分紧张。",
+              "pinyin": "Suīrán biǎomiàn píngjìng, tā xīnlǐ què shífēn jǐnzhāng.",
+              "english": "Although he seemed calm outwardly, he was extremely nervous inside.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2063
+            }
+          ]
+        },
+        {
+          "id": "w-2067",
+          "hanzi": "饼",
+          "pinyin": "bǐng",
+          "meaning_en": "cake; biscuit",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2067-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个饼好吃吗？",
+              "pinyin": "Zhège bǐng hǎochī ma?",
+              "english": "Is this pastry tasty?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2067-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "妈妈烤了几个小饼，放在盘子里。",
+              "pinyin": "Māma kǎo le jǐ gè xiǎo bǐng, fàng zài pánzi lǐ.",
+              "english": "Mom baked several small cakes and put them on a plate.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2067
+            }
+          ]
+        },
+        {
+          "id": "w-2083",
+          "hanzi": "才",
+          "pinyin": "cái",
+          "meaning_en": "ability; talent",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2083-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他很有才。",
+              "pinyin": "Tā hěn yǒu cái.",
+              "english": "He is very talented.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2083-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这位年轻音乐家很有才，受到大家的赞赏。",
+              "pinyin": "Zhè wèi niánqīng yīnyuè jiā hěn yǒu cái, shòudào dàjiā de zàn shǎng.",
+              "english": "The young musician is talented and widely admired.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2083
+            }
+          ]
+        },
+        {
+          "id": "w-2088",
+          "hanzi": "彩色",
+          "pinyin": "cǎisè",
+          "meaning_en": "colored; multicolored",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2088-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我想要彩色照片。",
+              "pinyin": "Wǒ xiǎng yào cǎisè zhàopiàn.",
+              "english": "I want a color photograph.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2088-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这本书配有多张彩色插图。",
+              "pinyin": "Zhè běn shū pèi yǒu duō zhāng cǎisè chā tú.",
+              "english": "The book includes several color illustrations.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2088
+            }
+          ]
+        },
+        {
+          "id": "w-2097",
+          "hanzi": "曾",
+          "pinyin": "céng",
+          "meaning_en": "once",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2097-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你曾来过这里吗？",
+              "pinyin": "Nǐ céng lái guo zhèlǐ ma?",
+              "english": "Have you ever been here before?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2097-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这座建筑曾是一所学校。",
+              "pinyin": "Zhè zuò jiànzhù céng shì yī suǒ xuéxiào.",
+              "english": "This building was once a school.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2097
+            }
+          ]
+        },
+        {
+          "id": "w-2100",
+          "hanzi": "差别",
+          "pinyin": "chābié",
+          "meaning_en": "difference; distinction; disparity",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2100-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这两个有什么差别？",
+              "pinyin": "Zhè liǎng gè yǒu shénme chābié?",
+              "english": "What's the difference between these two?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2100-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "两组数据之间存在明显差别。",
+              "pinyin": "Liǎng zǔ shùjù zhījiān cúnzài míngxiǎn chābié.",
+              "english": "There is a clear difference between the two data sets.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2100
+            }
+          ]
+        },
+        {
+          "id": "w-2101",
+          "hanzi": "差距",
+          "pinyin": "chājù",
+          "meaning_en": "disparity",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2101-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们的水平还有差距。",
+              "pinyin": "Wǒmen de shuǐpíng hái yǒu chājù.",
+              "english": "There is still a gap in our abilities.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2101-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "城乡之间的收入差距有所缩小。",
+              "pinyin": "Chéng xiāng zhījiān de shōurù chājù yǒu suǒ suōxiǎo.",
+              "english": "The income gap between urban and rural areas has narrowed somewhat.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2101
+            }
+          ]
+        },
+        {
+          "id": "w-2126",
+          "hanzi": "车辆",
+          "pinyin": "chēliàng",
+          "meaning_en": "vehicles",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2126-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这条路车辆太多。",
+              "pinyin": "Zhè tiáo lù chēliàng tài duō.",
+              "english": "There are too many vehicles on this road.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2126-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "所有车辆必须按照规定停车。",
+              "pinyin": "Suǒyǒu chēliàng bìxū ànzhào guīdìng tíngchē.",
+              "english": "All vehicles must park according to the regulations.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2126
+            }
+          ]
+        },
+        {
+          "id": "w-2137",
+          "hanzi": "成分",
+          "pinyin": "chéngfèn",
+          "meaning_en": "composition; ingredient; element; component",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2137-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个里面有什么成分？",
+              "pinyin": "Zhège lǐmiàn yǒu shénme chéngfèn?",
+              "english": "What ingredients are in this?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2137-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "食品包装上列出了主要成分。",
+              "pinyin": "Shípǐn bāozhuāng shàng liè chū le zhǔyào chéngfèn.",
+              "english": "The food packaging lists the main ingredients.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2137
+            }
+          ]
+        },
+        {
+          "id": "w-2138",
+          "hanzi": "成果",
+          "pinyin": "chéngguǒ",
+          "meaning_en": "result; achievement",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2138-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "研究有新成果了吗？",
+              "pinyin": "Yánjiū yǒu xīn chéngguǒ le ma?",
+              "english": "Has the research produced new results?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2138-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "本次会议展示了最新的研究成果。",
+              "pinyin": "Běn cì huìyì zhǎnshì le zuì xīn de yánjiū chéngguǒ.",
+              "english": "The conference presented the latest research findings.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2138
+            }
+          ]
+        },
+        {
+          "id": "w-2139",
+          "hanzi": "成就",
+          "pinyin": "chéngjiù",
+          "meaning_en": "achievement; accomplishment",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2139-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你取得什么成就了？",
+              "pinyin": "Nǐ qǔdé shénme chéngjiù le?",
+              "english": "What have you achieved?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2139-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她多年来取得了许多重要成就。",
+              "pinyin": "Tā duō nián lái qǔdé le xǔduō zhòngyào chéngjiù.",
+              "english": "She has achieved many important things over the years.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2139
+            }
+          ]
+        },
+        {
+          "id": "w-2151",
+          "hanzi": "程度",
+          "pinyin": "chéngdù",
+          "meaning_en": "degree; level; extent",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2151-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的汉语到什么程度了？",
+              "pinyin": "Nǐ de Hànyǔ dào shénme chéngdù le?",
+              "english": "How far has your Chinese progressed?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2151-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "不同程度的损坏需要不同的处理方式。",
+              "pinyin": "Bù tóng chéngdù de sǔn huài xūyào bù tóng de chǔlǐ fāngshì.",
+              "english": "Different degrees of damage require different responses.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2151
+            }
+          ]
+        },
+        {
+          "id": "w-2154",
+          "hanzi": "池",
+          "pinyin": "chí",
+          "meaning_en": "pond; pool",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2154-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "池里的水很清。",
+              "pinyin": "Chí lǐ de shuǐ hěn qīng.",
+              "english": "The water in the pond is clear.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2154-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这座公园中央有一个小池。",
+              "pinyin": "Zhè zuò gōngyuán zhōng yāng yǒu yí ge xiǎo chí.",
+              "english": "There is a small pond in the center of the park.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2154
+            }
+          ]
+        },
+        {
+          "id": "w-2157",
+          "hanzi": "翅膀",
+          "pinyin": "chìbǎng",
+          "meaning_en": "wing",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2157-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那只鸟的翅膀受伤了。",
+              "pinyin": "Nà zhī niǎo de chìbǎng shòushāng le.",
+              "english": "That bird's wing is injured.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2157-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "蝴蝶轻轻拍动翅膀，飞向花丛。",
+              "pinyin": "Húdié qīng qīng pāi dòng chìbǎng, fēi xiàng huā cóng.",
+              "english": "The butterfly gently fluttered its wings toward the flowers.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2157
+            }
+          ]
+        },
+        {
+          "id": "w-2175",
+          "hanzi": "初",
+          "pinyin": "chū",
+          "meaning_en": "beginning; early part (of a period); at first",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adverb",
+            "prefix"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2175-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我五月初要去一趟上海。",
+              "pinyin": "Wǒ wǔyuè chū yào qù yī tàng Shànghǎi.",
+              "english": "I'm making a trip to Shanghai in early May.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2175-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "明年初，新线路将正式开通。",
+              "pinyin": "Míngnián chū, xīn xiànlù jiāng zhèngshì kāitōng.",
+              "english": "The new route will officially open early next year.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2175
+            }
+          ]
+        },
+        {
+          "id": "w-1091",
+          "hanzi": "出行",
+          "pinyin": "chūxíng",
+          "meaning_en": "travel; go out",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1091-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "出行方便吗？",
+              "pinyin": "Chūxíng fāngbiàn ma?",
+              "english": "Is travel convenient?",
+              "teaching_note": "Short Anki-focused spoken use of 出行; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1091-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "下雨时出行要小心。",
+              "pinyin": "Xià yǔ shí chūxíng yào xiǎoxīn.",
+              "english": "Take care when traveling in rainy weather.",
+              "teaching_note": "Plain descriptive or narrative use of 出行; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1091
+            }
+          ]
+        },
+        {
+          "id": "w-1301",
+          "hanzi": "护士",
+          "pinyin": "hùshi",
+          "meaning_en": "nurse",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1301-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "护士在哪里？",
+              "pinyin": "Hùshi zài nǎlǐ?",
+              "english": "Where's the nurse?",
+              "teaching_note": "Short Anki-focused spoken use of 护士; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1301-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "护士正在照顾病人。",
+              "pinyin": "Hùshi zhèngzài zhàogù bìngrén.",
+              "english": "The nurse is taking care of a patient.",
+              "teaching_note": "Plain descriptive or narrative use of 护士; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1301
+            }
+          ]
+        },
+        {
+          "id": "w-1650",
+          "hanzi": "省",
+          "pinyin": "shěng",
+          "meaning_en": "province",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-1650-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你住哪个省？",
+              "pinyin": "Nǐ zhù nǎge shěng?",
+              "english": "Which province do you live in?",
+              "teaching_note": "Short Anki-focused spoken use of 省; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1650-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个省有很多城市。",
+              "pinyin": "Zhège shěng yǒu hěn duō chéngshì.",
+              "english": "This province has many cities.",
+              "teaching_note": "Plain descriptive or narrative use of 省; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1650
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 宝 (bǎo)",
+        "explanation": "宝 (bǎo) means “treasure; precious” (noun).",
+        "example_id": "ex-2020-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 背后 (bèihòu)",
+        "explanation": "背后 (bèihòu) means “behind” (noun).",
+        "example_id": "ex-2037-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2020-1",
+      "ex-2037-1",
+      "ex-2038-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What must you do besides honing real skills to reap satisfying outcomes?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "See the essence of things, distinguish differences between choices, and refine every link to the utmost.",
+          "explanation": "Paragraph 2 lists 看清事物的本质, 分清差别, and 把每个环节做到极致程度."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences contrasting 差别 and 差距, or 表面 and 本质.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "表面上这两道题差不多，本质却有差别；只有多练习才能缩小差距。",
+          "explanation": "Use analytical nouns accurately."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"gap / disparity\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "差距",
+              "pinyin": "chājù",
+              "meaning_en": "gap/disparity"
+            },
+            {
+              "id": "b",
+              "hanzi": "成分",
+              "pinyin": "chéngfèn",
+              "meaning_en": "ingredient/component"
+            },
+            {
+              "id": "c",
+              "hanzi": "表面",
+              "pinyin": "biǎomiàn",
+              "meaning_en": "surface"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "差距 means a measurable gap or disparity."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which noun means \"essence / true nature\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "背景",
+              "pinyin": "bèijǐng",
+              "meaning_en": "background"
+            },
+            {
+              "id": "b",
+              "hanzi": "本质",
+              "pinyin": "běnzhì",
+              "meaning_en": "essence"
+            },
+            {
+              "id": "c",
+              "hanzi": "本领",
+              "pinyin": "běnlǐng",
+              "meaning_en": "skill"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "本质 means essence or true nature."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which word means \"closing ceremony\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "闭幕式",
+              "pinyin": "bìmùshì",
+              "meaning_en": "closing ceremony"
+            },
+            {
+              "id": "b",
+              "hanzi": "成果",
+              "pinyin": "chéngguǒ",
+              "meaning_en": "outcome"
+            },
+            {
+              "id": "c",
+              "hanzi": "程度",
+              "pinyin": "chéngdù",
+              "meaning_en": "extent"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "闭幕式 means closing ceremony."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Looking Beyond the Surface",
+        "context_en": "Two mentors talk after a closing ceremony about the hard work behind an athlete’s achievements.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "昨晚的闭幕式精彩极了！这位年轻选手能在国际赛场上取得这么大的成就，真让人佩服。",
+            "pinyin": "Zuówǎn de bìmùshì jīngcǎi jí le! Zhè wèi niánqīng xuǎnshǒu néng zài guójì sàichǎng shàng qǔdé zhème dà de chéngjiù, zhēn ràng rén pèifú.",
+            "english": "Last night’s closing ceremony was wonderful! It’s truly admirable that this young athlete achieved so much on the international stage."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是啊，表面上看他赢得很轻松，其实背后付出了常人难以想象的汗水，每一项成果都来之不易。",
+            "pinyin": "Shì a, biǎomiàn shàng kàn tā yíng de hěn qīngsōng, qíshí bèihòu fùchū le chángrén nányǐ xiǎngxiàng de hànshuì, měi yí xiàng chéngguǒ dōu láizhī-búyì.",
+            "english": "Yes—on the surface his win looked effortless, yet behind it he poured in unimaginable sweat; every single result was hard-won."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "他曾说过，自己最初和顶尖高手之间差距很大，正是靠每天练就扎实本领，才把差距缩小到这种程度。",
+            "pinyin": "Tā céng shuōguo, zìjǐ zuìchū hé dǐngjiān gāoshǒu zhījiān chājù hěn dà, zhèng shì kào měitiān liànjiù zhāshi běnlǐng, cái bǎ chājù suōxiǎo dào zhè zhǒng chéngdù.",
+            "english": "He once said the gap between him and top players was huge at first; it was only by honing solid skills daily that he narrowed the gap to this degree."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "看来无论是什么文化背景，成功的本质都是一样的：天赋只是其中一小部分成分，坚持才是关键。",
+            "pinyin": "Kànlái wúlùn shì shénme wénhuà bèijǐng, chénggōng de běnzhì dōu shì yíyàng de: tiānfù zhǐshì qízhōng yì xiǎo bùfen chéngfèn, jiānchí cái shì guānjiàn.",
+            "english": "It seems no matter what cultural background one has, the essence of success is the same: talent is only a small ingredient, while persistence is key."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Distinguishing 差别 vs. 差距, and 表面 vs. 本质",
+          "explanation_en": "差别 = difference (in traits/meaning); 差距 = gap/disparity (measurable distance); 表面 = surface/appearance; 本质 = essence/true nature.",
+          "pattern_hanzi": "有 + 差别 / 缩小 + 差距 / 表面 + 上 / 本质 + 上",
+          "pattern_pinyin": "yǒu + chābié / suōxiǎo + chājù / biǎomiàn + shàng / běnzhì + shàng",
+          "pattern_pseudo_translation": "have + difference / narrow + gap / surface + on / essence + in",
+          "examples": [
+            {
+              "hanzi": "这两种做法表面上相似，本质上却有很大差别。",
+              "pinyin": "Zhè liǎng zhǒng zuòfǎ biǎomiàn shàng xiāngsì, běnzhì shàng què yǒu hěn dà chābié.",
+              "english": "These two approaches look similar on the surface, yet differ greatly in essence."
+            },
+            {
+              "hanzi": "经过一年努力，城乡之间的教育资源差距正在逐步缩小。",
+              "pinyin": "Jīngguò yì nián nǔlì, chéngxiāng zhījiān de jiàoyù zīyuán chājù zhèngzài zhúbù suōxiǎo.",
+              "english": "After a year of effort, the gap in educational resources between urban and rural areas is gradually narrowing."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Measuring results and skill: 成果 / 成就 / 程度 / 本领",
+          "explanation_en": "成果 = concrete fruit/outcome (research, labor); 成就 = notable achievement; 程度 = degree/extent; 本领 = skill/capability.",
+          "pattern_hanzi": "取得 + 成果 / 成就 / 到…… + 程度 / 掌握 + 本领",
+          "pattern_pinyin": "qǔdé + chéngguǒ / chéngjiù / dào…… + chéngdù / zhǎngwò + běnlǐng",
+          "pattern_pseudo_translation": "achieve + outcome / achievement / to…… + extent / master + skill",
+          "examples": [
+            {
+              "hanzi": "科研团队把最新研究成果展示给了来访的市民。",
+              "pinyin": "Kēyán tuánduì bǎ zuìxīn yánjiū chéngguǒ zhǎnshì gěi le láifǎng de shìmín.",
+              "english": "The research team showcased its latest research outcomes to visiting citizens."
+            },
+            {
+              "hanzi": "学好一门外语需要掌握听说读写各项本领，急不得。",
+              "pinyin": "Xuéhǎo yì mén wàiyǔ xūyào zhǎngwò tīngshuō-dúxiě gè xiàng běnlǐng, jíbude.",
+              "english": "Mastering a foreign language requires building listening, speaking, reading, and writing skills—you can’t rush it."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 曾, 彩色, 车辆, 池, and 翅膀.",
+        "model": {
+          "hanzi": "他曾在那所大学担任过客座教授。",
+          "pinyin": "Tā céng zài nà suǒ dàxué dānrèn guo kèzuò jiàoshòu.",
+          "english": "He once served as a visiting professor at that university."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say the children painted colorful fish beside the lotus pond.",
+            "model_answer": {
+              "hanzi": "孩子们在荷花池边画出了彩色的鱼儿。",
+              "pinyin": "Háizimen zài héhuāchí biān huàchū le cǎisè de yúr.",
+              "english": "The children painted colorful fish beside the lotus pond."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say incoming vehicles must slow down near the school gate.",
+            "model_answer": {
+              "hanzi": "过往车辆在学校门口必须减速慢行。",
+              "pinyin": "Guòwǎng chēliàng zài xuéxiào ménkǒu bìxū jiǎnsù mànxíng.",
+              "english": "Passing vehicles must slow down at the school gate."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say the bird spread its wings and flew toward the sky.",
+            "model_answer": {
+              "hanzi": "小鸟展开翅膀，向着蓝天飞去。",
+              "pinyin": "Xiǎoniǎo zhǎnkāi chìbǎng, xiàngzhe lántiān fēiqù.",
+              "english": "The little bird spread its wings and flew toward the blue sky."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Seeing the Story Behind Every Achievement",
+        "paragraphs": [
+          {
+            "hanzi": "我们在报纸上经常看到名人的辉煌成就，但很少有人注意成功背后的故事。事实上，许多优秀人才在事业之初也曾面临重重困难，与行业前辈之间存在不小的差距。",
+            "pinyin": "Wǒmen zài bàozhǐ shàng jīngcháng kàndào míngrén de huīhuáng chéngjiù, dàn hěn shǎo yǒu rén zhùyì chénggōng bèihòu de gùshi. Shìshí shàng, xǔduō yōuxiù réncái zài shìyè zhī chū yě céng miànlín chóngchóng kùnnan, yǔ hángyè qiánbèi zhījiān cúnzài bù xiǎo de chājù.",
+            "english": "We often read about famous people’s brilliant achievements in the newspaper, yet few notice the stories behind their success. In fact, many talented people also faced layers of difficulty at the start of their careers and had a sizable gap compared with senior peers."
+          },
+          {
+            "hanzi": "决定一个人能走多远的，往往不是家庭背景或表面光环，而是他是否愿意花时间打磨真本领。只有看清事物的本质，分清不同选择之间的差别，把每一个环节做到极致程度，才有可能收获令人满意的成果。",
+            "pinyin": "Juédìng yí ge rén néng zǒu duō yuǎn de, wǎngwǎng bú shì jiātíng bèijǐng huò biǎomiàn guānghuán, érshì tā shìfǒu yuànyì huā shíjiān dǎmó zhēn běnlǐng. Zhǐyào kànqīng shìwù de běnzhì, fēnqīng bùtóng xuǎnzé zhījiān de chābié, bǎ měi yí ge huánjié zuòdào jízhì chéngdù, cái yǒu kěnéng shōuhuò lìng rén mǎnyì de chéngguǒ.",
+            "english": "What decides how far a person goes is often not family background or surface glamour, but whether they’re willing to spend time honing real skills. Only by seeing the essence of things and distinguishing differences between choices can one reap satisfying outcomes."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What did many talented people face at the start of their careers?",
+            "answer_en": "Layers of difficulty and a sizable gap compared with senior peers."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What decides how far a person can go according to paragraph 2?",
+            "answer_en": "Whether they are willing to spend time honing real skills, rather than family background or surface glamour."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Compare two products or methods using 表面, 本质, and 差别.",
+          "model_answer": {
+            "hanzi": "这两款软件表面功能差不多，但在数据安全这个本质问题上有很大差别。",
+            "pinyin": "Zhè liǎng kuǎn ruǎnjiàn biǎomiàn gōngnéng chàbuduō, dàn zài shùjù ānquán zhège běnzhì wèntí shàng yǒu hěn dà chābié.",
+            "english": "These two apps have similar surface features, yet differ greatly on the essential issue of data security."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Talk about narrowing a skill gap using 差距, 本领, and 程度.",
+          "model_answer": {
+            "hanzi": "刚开始我和大家的差距很明显，但练好基本本领以后，口语流利程度提高了不少。",
+            "pinyin": "Gāng kāishǐ wǒ hé dàjiā de chājù hěn míngxiǎn, dàn liànhǎo jīběn běnlǐng yǐhòu, kǒuyǔ liúlì chéngdù tígāo le bù shǎo.",
+            "english": "At first the gap between me and others was obvious, but after building basic skills, my speaking fluency improved a lot."
+          }
+        }
+      ],
+      "common_pitfall": "差别 refers to qualitative differences (文化差别); 差距 refers to a measurable gap or disparity (收入差距, 缩小差距).",
+      "pronunciation_focus": "成果 (chéngguǒ) vs. 成就 (chéngjiù): both start with 2nd-tone chéng.",
+      "review": {
+        "can_do": [
+          "Contrast 差别 vs. 差距, and 表面 vs. 本质.",
+          "Use 背景, 本领, 成分, 成果, 成就, and 程度.",
+          "Use temporal/concrete words like 曾, 闭幕式, 彩色, 车辆, and 翅膀."
+        ],
+        "entry_ids": [
+          2020,
+          2037,
+          2038,
+          2042,
+          2044,
+          2054,
+          2063,
+          2067,
+          2083,
+          2088,
+          2097,
+          2100,
+          2101,
+          2126,
+          2137,
+          2138,
+          2139,
+          2151,
+          2154,
+          2157,
+          2175
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-abstract-concepts-part-1--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-abstract-concepts-part-1--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-abstract-concepts-part-1--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-abstract-concepts-part-1--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Distinguishing 差别 vs. 差距, and 表面 vs. 本质",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-abstract-concepts-part-1--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Measuring results and skill: 成果 / 成就 / 程度 / 本领",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-abstract-concepts-part-1--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-abstract-concepts-part-1--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say the children painted colorful fish beside the lotus pond.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-abstract-concepts-part-1--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say incoming vehicles must slow down near the school gate.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-abstract-concepts-part-1--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say the bird spread its wings and flew toward the sky.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-abstract-concepts-part-1--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-abstract-concepts-part-1--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What did many talented people face at the start of their careers?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-abstract-concepts-part-1--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What decides how far a person can go according to paragraph 2?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-abstract-concepts-part-1--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-abstract-concepts-part-1--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Compare two products or methods using 表面, 本质, and 差别.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-abstract-concepts-part-1--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Talk about narrowing a skill gap using 差距, 本领, and 程度.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-abstract-concepts-part-1--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-abstract-concepts-part-1--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-abstract-concepts-part-1--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-abstract-concepts-part-1--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-abstract-concepts-part-1--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-abstract-concepts-part-1--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"gap / disparity\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-abstract-concepts-part-1--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"essence / true nature\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-abstract-concepts-part-1--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which word means \"closing ceremony\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-abstract-concepts-part-1--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-abstract-concepts-part-1--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 24
+}

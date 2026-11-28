@@ -1,0 +1,1727 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-language-writing-and-learning",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Language, Writing & Study Methods",
+    "subtitle": "Subjects, credits, literature, writing, and academic life",
+    "description": "Discuss school subjects, exam papers, credits, educational backgrounds, scholars, literature, writing, pinyin, and tone of voice.",
+    "slug": "hsk5-language-writing-and-learning"
+  },
+  "classification": {
+    "primary_topic_id": "school-language",
+    "topic_ids": [
+      "school-language"
+    ],
+    "tags": [
+      "academics",
+      "writing",
+      "subjects"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Discuss academic structure: 升级, 实习, 试卷, 题目, 学分, 学科, 学历, 学年, 学术, and 学者.",
+    "Talk about language and literature: 拼音, 文学, 写作, 语气, 语文, 语音, and 字母."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "业": "Characters:业",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "了": "Characters:了",
+    "于": "Characters:于",
+    "些": "Characters:些",
+    "亮": "Characters:亮",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "份": "Characters:份",
+    "企": "Characters:企",
+    "会": "Characters:会",
+    "但": "Characters:但",
+    "位": "Characters:位",
+    "低": "Characters:低",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "供": "Characters:供",
+    "保": "Characters:保",
+    "修": "Characters:修",
+    "倍": "Characters:倍",
+    "候": "Characters:候",
+    "假": "Characters:假",
+    "做": "Characters:做",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "入": "Characters:入",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "典": "Characters:典",
+    "内": "Characters:内",
+    "写": "Characters:写",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "划": "Characters:划",
+    "刚": "Characters:刚",
+    "初": "Characters:初",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "力": "Characters:力",
+    "功": "Characters:功",
+    "加": "Characters:加",
+    "助": "Characters:助",
+    "励": "Characters:励",
+    "升": "Characters:升",
+    "半": "Characters:半",
+    "卷": "Characters:卷",
+    "历": "Characters:历",
+    "原": "Characters:原",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "又": "Characters:又",
+    "发": "Characters:发",
+    "古": "Characters:古",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "司": "Characters:司",
+    "各": "Characters:各",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "听": "Characters:听",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "哪": "Characters:哪",
+    "啦": "Characters:啦",
+    "喜": "Characters:喜",
+    "嘴": "Characters:嘴",
+    "四": "Characters:四",
+    "因": "Characters:因",
+    "团": "Characters:团",
+    "园": "Characters:园",
+    "固": "Characters:固",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "场": "Characters:场",
+    "基": "Characters:基",
+    "填": "Characters:填",
+    "增": "Characters:增",
+    "声": "Characters:声",
+    "备": "Characters:备",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "妹": "Characters:妹",
+    "始": "Characters:始",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "审": "Characters:审",
+    "室": "Characters:室",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "对": "Characters:对",
+    "将": "Characters:将",
+    "履": "Characters:履",
+    "岗": "Characters:岗",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "己": "Characters:己",
+    "布": "Characters:布",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "应": "Characters:应",
+    "底": "Characters:底",
+    "度": "Characters:度",
+    "开": "Characters:开",
+    "强": "Characters:强",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "必": "Characters:必",
+    "快": "Characters:快",
+    "态": "Characters:态",
+    "怎": "Characters:怎",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "战": "Characters:战",
+    "所": "Characters:所",
+    "才": "Characters:才",
+    "打": "Characters:打",
+    "找": "Characters:找",
+    "技": "Characters:技",
+    "把": "Characters:把",
+    "招": "Characters:招",
+    "拥": "Characters:拥",
+    "择": "Characters:择",
+    "拼": "Characters:拼",
+    "拿": "Characters:拿",
+    "指": "Characters:指",
+    "挺": "Characters:挺",
+    "换": "Characters:换",
+    "掌": "Characters:掌",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "收": "Characters:收",
+    "教": "Characters:教",
+    "数": "Characters:数",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "暑": "Characters:暑",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "本": "Characters:本",
+    "术": "Characters:术",
+    "机": "Characters:机",
+    "来": "Characters:来",
+    "构": "Characters:构",
+    "查": "Characters:查",
+    "标": "Characters:标",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "核": "Characters:核",
+    "格": "Characters:格",
+    "检": "Characters:检",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "正": "Characters:正",
+    "段": "Characters:段",
+    "母": "Characters:母",
+    "每": "Characters:每",
+    "毕": "Characters:毕",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "求": "Characters:求",
+    "汉": "Characters:汉",
+    "添": "Characters:添",
+    "清": "Characters:清",
+    "满": "Characters:满",
+    "点": "Characters:点",
+    "炼": "Characters:炼",
+    "然": "Characters:然",
+    "版": "Characters:版",
+    "犹": "Characters:犹",
+    "现": "Characters:现",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "申": "Characters:申",
+    "畅": "Characters:畅",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "眼": "Characters:眼",
+    "着": "Characters:着",
+    "知": "Characters:知",
+    "研": "Characters:研",
+    "础": "Characters:础",
+    "确": "Characters:确",
+    "社": "Characters:社",
+    "科": "Characters:科",
+    "积": "Characters:积",
+    "程": "Characters:程",
+    "究": "Characters:究",
+    "答": "Characters:答",
+    "算": "Characters:算",
+    "篇": "Characters:篇",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "经": "Characters:经",
+    "统": "Characters:统",
+    "继": "Characters:继",
+    "续": "Characters:续",
+    "编": "Characters:编",
+    "置": "Characters:置",
+    "老": "Characters:老",
+    "考": "Characters:考",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "职": "Characters:职",
+    "聘": "Characters:聘",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "虽": "Characters:虽",
+    "行": "Characters:行",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "观": "Characters:观",
+    "规": "Characters:规",
+    "觉": "Characters:觉",
+    "言": "Characters:言",
+    "计": "Characters:计",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "让": "Characters:让",
+    "议": "Characters:议",
+    "讲": "Characters:讲",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "证": "Characters:证",
+    "识": "Characters:识",
+    "试": "Characters:试",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "读": "Characters:读",
+    "课": "Characters:课",
+    "调": "Characters:调",
+    "豫": "Characters:豫",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "跑": "Characters:跑",
+    "跟": "Characters:跟",
+    "践": "Characters:践",
+    "转": "Characters:转",
+    "软": "Characters:软",
+    "辑": "Characters:辑",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "适": "Characters:适",
+    "选": "Characters:选",
+    "通": "Characters:通",
+    "道": "Characters:道",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "钻": "Characters:钻",
+    "锻": "Characters:锻",
+    "门": "Characters:门",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "队": "Characters:队",
+    "际": "Characters:际",
+    "除": "Characters:除",
+    "障": "Characters:障",
+    "难": "Characters:难",
+    "需": "Characters:需",
+    "音": "Characters:音",
+    "韵": "Characters:韵",
+    "顺": "Characters:顺",
+    "须": "Characters:须",
+    "题": "Characters:题",
+    "验": "Characters:验",
+    "高": "Characters:高",
+    "鼓": "Characters:鼓"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Second HSK 5 school lesson covering 17 academic and linguistic terms.",
+      "focus": "Contrast 语气 (\"tone of voice / mood in speech\") with 语音 (\"speech sounds / phonetics\") and 语文 (\"Chinese language & literature subject\")."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2831",
+          "hanzi": "拼音",
+          "pinyin": "pīnyīn",
+          "meaning_en": "pinyin; phonetic spelling",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2831-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个字的拼音是什么？",
+              "pinyin": "Zhège zì de pīnyīn shì shénme?",
+              "english": "What's the pinyin for this character?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2831-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学习拼音有助于初学者掌握汉语发音。",
+              "pinyin": "Xuéxí pīnyīn yǒuzhùyú chū xuézhě zhǎngwò Hànyǔ fāyīn.",
+              "english": "Learning pinyin helps beginners master Mandarin pronunciation.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2831
+            }
+          ]
+        },
+        {
+          "id": "w-2990",
+          "hanzi": "升级",
+          "pinyin": "shēngjí",
+          "meaning_en": "to go up by one grade; to be promoted",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2990-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "软件需要升级了。",
+              "pinyin": "Ruǎnjiàn xūyào shēngjí le.",
+              "english": "The software needs upgrading.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2990-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家公司正在升级原有的技术系统。",
+              "pinyin": "Zhè jiā gōngsī zhèngzài shēngjí yuán yǒu de jìshù xìtǒng.",
+              "english": "The company is upgrading its existing technical systems.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2990
+            }
+          ]
+        },
+        {
+          "id": "w-3019",
+          "hanzi": "实习",
+          "pinyin": "shíxí",
+          "meaning_en": "to practice",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3019-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你在哪里实习？",
+              "pinyin": "Nǐ zài nǎlǐ shíxí?",
+              "english": "Where are you doing your internship?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3019-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "大学生可以通过实习积累工作经验。",
+              "pinyin": "Dàxuéshēng kěyǐ tōngguò shíxí jīlěi gōngzuò jīngyàn.",
+              "english": "University students can gain work experience through internships.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3019
+            }
+          ]
+        },
+        {
+          "id": "w-3037",
+          "hanzi": "试卷",
+          "pinyin": "shìjuàn",
+          "meaning_en": "examination paper",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3037-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "试卷发下来了吗？",
+              "pinyin": "Shìjuàn fā xiàlái le ma?",
+              "english": "Have the exam papers been handed out?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3037-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师认真检查了所有学生的试卷。",
+              "pinyin": "Lǎoshī rènzhēn jiǎnchá le suǒyǒu xuéshēng de shìjuàn.",
+              "english": "The teacher carefully checked all the students' exam papers.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3037
+            }
+          ]
+        },
+        {
+          "id": "w-3118",
+          "hanzi": "题目",
+          "pinyin": "tímù",
+          "meaning_en": "subject",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3118-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个题目太难了。",
+              "pinyin": "Zhège tímù tài nán le.",
+              "english": "This question is too difficult.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3118-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生需要从指定题目中选择一个进行研究。",
+              "pinyin": "Xuéshēng xūyào cóng zhǐ dìng tímù zhōng xuǎnzé yí ge jìnxíng yánjiū.",
+              "english": "Students need to select one of the assigned topics for research.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3118
+            }
+          ]
+        },
+        {
+          "id": "w-3200",
+          "hanzi": "文学",
+          "pinyin": "wénxué",
+          "meaning_en": "literature",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3200-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喜欢中国文学吗？",
+              "pinyin": "Nǐ xǐhuan Zhōngguó wénxué ma?",
+              "english": "Do you like Chinese literature?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3200-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这所大学开设了现代文学研究课程。",
+              "pinyin": "Zhè suǒ dàxué kāi shè le xiàndài wénxué yánjiū kèchéng.",
+              "english": "The university offers courses in modern literary studies.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3200
+            }
+          ]
+        },
+        {
+          "id": "w-3275",
+          "hanzi": "写作",
+          "pinyin": "xiězuò",
+          "meaning_en": "to write",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3275-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喜欢写作吗？",
+              "pinyin": "Nǐ xǐhuan xiězuò ma?",
+              "english": "Do you like writing?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3275-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校鼓励学生通过写作表达自己的观点。",
+              "pinyin": "Xuéxiào gǔlì xuéshēng tōngguò xiězuò biǎodá zìjǐ de guāndiǎn.",
+              "english": "The school encourages students to express their views through writing.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3275
+            }
+          ]
+        },
+        {
+          "id": "w-3309",
+          "hanzi": "学分",
+          "pinyin": "xuéfēn",
+          "meaning_en": "course credit",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3309-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这门课有几个学分？",
+              "pinyin": "Zhè mén kè yǒu jǐ gè xuéfēn?",
+              "english": "How many credits is this course worth?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3309-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生必须修满规定学分才能毕业。",
+              "pinyin": "Xuéshēng bìxū xiū mǎn guīdìng xuéfēn cái néng bìyè.",
+              "english": "Students must earn the required credits to graduate.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3309
+            }
+          ]
+        },
+        {
+          "id": "w-3310",
+          "hanzi": "学科",
+          "pinyin": "xuékē",
+          "meaning_en": "subject",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3310-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你最喜欢哪个学科？",
+              "pinyin": "Nǐ zuì xǐhuan nǎge xuékē?",
+              "english": "Which subject do you like best?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3310-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这所大学拥有多个研究学科。",
+              "pinyin": "Zhè suǒ dàxué yōngyǒu duō gè yánjiū xuékē.",
+              "english": "The university has several fields of study.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3310
+            }
+          ]
+        },
+        {
+          "id": "w-3311",
+          "hanzi": "学历",
+          "pinyin": "xuélì",
+          "meaning_en": "educational background",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3311-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个岗位要求什么学历？",
+              "pinyin": "Zhège gǎng wèi yāoqiú shénme xuélì?",
+              "english": "What educational qualifications does this position require?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3311-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "申请人需要提供相关学历证明。",
+              "pinyin": "Shēnqǐng rén xūyào tígōng xiāngguān xuélì zhèngmíng.",
+              "english": "Applicants need to provide evidence of their qualifications.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3311
+            }
+          ]
+        },
+        {
+          "id": "w-3312",
+          "hanzi": "学年",
+          "pinyin": "xuénián",
+          "meaning_en": "academic year",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3312-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "新学年什么时候开始？",
+              "pinyin": "Xīn xuénián shénme shíhou kāishǐ?",
+              "english": "When does the new academic year begin?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3312-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校计划在下学年增加新的课程。",
+              "pinyin": "Xuéxiào jìhuà zài xià xuénián zēngjiā xīn de kèchéng.",
+              "english": "The school plans to add new courses next academic year.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3312
+            }
+          ]
+        },
+        {
+          "id": "w-3313",
+          "hanzi": "学术",
+          "pinyin": "xuéshù",
+          "meaning_en": "learning",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3313-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是学术会议吗？",
+              "pinyin": "Zhè shì xuéshù huìyì ma?",
+              "english": "Is this an academic conference?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3313-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究团队发表了多篇学术论文。",
+              "pinyin": "Yánjiū tuánduì fābiǎo le duō piān xuéshù lùnwén.",
+              "english": "The research team published several academic papers.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3313
+            }
+          ]
+        },
+        {
+          "id": "w-3314",
+          "hanzi": "学者",
+          "pinyin": "xuézhě",
+          "meaning_en": "scholar",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3314-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这位学者研究什么？",
+              "pinyin": "Zhè wèi xuézhě yánjiū shénme?",
+              "english": "What does this scholar research?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3314-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "多位学者参加了本次研究讨论。",
+              "pinyin": "Duō wèi xuézhě cānjiā le běn cì yánjiū tǎolùn.",
+              "english": "Several scholars attended the research discussion.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3314
+            }
+          ]
+        },
+        {
+          "id": "w-3418",
+          "hanzi": "语气",
+          "pinyin": "yǔqì",
+          "meaning_en": "tone",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3418-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你说话语气太重了。",
+              "pinyin": "Nǐ shuōhuà yǔqì tài chóng le.",
+              "english": "Your tone is too harsh.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3418-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "同一句话可能因语气不同而表达不同态度。",
+              "pinyin": "Tóngyī jù huà kěnéng yīn yǔqì bù tóng ér biǎodá bù tóng tàidù.",
+              "english": "The same sentence may express different attitudes depending on tone.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3418
+            }
+          ]
+        },
+        {
+          "id": "w-3419",
+          "hanzi": "语文",
+          "pinyin": "yǔwén",
+          "meaning_en": "Chinese language and literature (school subject)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3419-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喜欢语文课吗？",
+              "pinyin": "Nǐ xǐhuan yǔwén kè ma?",
+              "english": "Do you like Chinese language class?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3419-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "语文教学强调阅读、写作和语言表达能力。",
+              "pinyin": "Yǔwén jiàoxué qiángdiào yuèdú, xiězuò hé yǔyán biǎodá nénglì.",
+              "english": "Chinese language teaching emphasizes reading, writing, and communication.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3419
+            }
+          ]
+        },
+        {
+          "id": "w-3420",
+          "hanzi": "语音",
+          "pinyin": "yǔyīn",
+          "meaning_en": "speech sounds",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3420-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这段语音听不清。",
+              "pinyin": "Zhè duàn yǔyīn tīng bù qīng.",
+              "english": "I can't hear this voice recording clearly.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3420-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "语音识别技术能够把说话内容转换成文字。",
+              "pinyin": "Yǔyīn shí bié jìshù nénggòu bǎ shuōhuà nèiróng zhuǎn huàn chéng wénzì.",
+              "english": "Speech recognition technology can convert spoken words into text.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3420
+            }
+          ]
+        },
+        {
+          "id": "w-3579",
+          "hanzi": "字母",
+          "pinyin": "zìmǔ",
+          "meaning_en": "letter (of the alphabet)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3579-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个字母怎么读？",
+              "pinyin": "Zhège zìmǔ zěnme dú?",
+              "english": "How do you pronounce this letter?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3579-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学习外语时，需要掌握相关字母的发音。",
+              "pinyin": "Xuéxí wàiyǔ shí, xūyào zhǎngwò xiāngguān zìmǔ de fāyīn.",
+              "english": "When learning a foreign language, one needs to learn how its letters are pronounced.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3579
+            }
+          ]
+        },
+        {
+          "id": "w-1023",
+          "hanzi": "倍",
+          "pinyin": "bèi",
+          "meaning_en": "times; fold",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1023-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "大了两倍吗？",
+              "pinyin": "Dà le liǎng bèi ma?",
+              "english": "Is it twice as big?",
+              "teaching_note": "Short Anki-focused spoken use of 倍; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1023-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "今年的收入是去年的两倍。",
+              "pinyin": "Jīnnián de shōurù shì qùnián de liǎng bèi.",
+              "english": "This year's income is twice last year's.",
+              "teaching_note": "Plain descriptive or narrative use of 倍; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1023
+            }
+          ]
+        },
+        {
+          "id": "w-1422",
+          "hanzi": "考生",
+          "pinyin": "kǎoshēng",
+          "meaning_en": "exam candidate",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1422-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "考生都到了吗？",
+              "pinyin": "Kǎoshēng dōu dào le ma?",
+              "english": "Have all exam candidates arrived?",
+              "teaching_note": "Short Anki-focused spoken use of 考生; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1422-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "考生正在教室里准备考试。",
+              "pinyin": "Kǎoshēng zhèngzài jiàoshì lǐ zhǔnbèi kǎoshì.",
+              "english": "The candidates are preparing for the exam in the classroom.",
+              "teaching_note": "Plain descriptive or narrative use of 考生; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1422
+            }
+          ]
+        },
+        {
+          "id": "w-1694",
+          "hanzi": "数字",
+          "pinyin": "shùzì",
+          "meaning_en": "numeral; digit",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1694-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个数字对吗？",
+              "pinyin": "Zhège shùzì duì ma?",
+              "english": "Is this number correct?",
+              "teaching_note": "Short Anki-focused spoken use of 数字; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1694-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请在这里填写数字。",
+              "pinyin": "Qǐng zài zhèlǐ tiánxiě shùzì.",
+              "english": "Please fill in the numbers here.",
+              "teaching_note": "Plain written/descriptive use of 数字; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1694
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 拼音 (pīnyīn)",
+        "explanation": "拼音 (pīnyīn) means “pinyin; phonetic spelling” (verb).",
+        "example_id": "ex-2831-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 升级 (shēngjí)",
+        "explanation": "升级 (shēngjí) means “to go up by one grade; to be promoted” (verb).",
+        "example_id": "ex-2990-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2831-1",
+      "ex-2990-1",
+      "ex-3019-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do upper-year students focus on besides academic topics and graduation theses?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Doing off-campus internships at companies or research institutes.",
+          "explanation": "Paragraph 2 says 走出校园去企业或研究机构实习也格外重要."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 学分, 实习, and 学历 or 写作.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "修满所有学分拿到本科学历后，我又去做了半年实习，锻炼了自己的公文写作能力。",
+          "explanation": "Use academic and career-prep vocabulary."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"course credit\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "学历",
+              "pinyin": "xuélì",
+              "meaning_en": "degree/background"
+            },
+            {
+              "id": "b",
+              "hanzi": "学分",
+              "pinyin": "xuéfēn",
+              "meaning_en": "course credit"
+            },
+            {
+              "id": "c",
+              "hanzi": "学年",
+              "pinyin": "xuénián",
+              "meaning_en": "academic year"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "学分 means course credit."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which noun means \"examination paper\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "试卷",
+              "pinyin": "shìjuàn",
+              "meaning_en": "exam paper"
+            },
+            {
+              "id": "b",
+              "hanzi": "题目",
+              "pinyin": "tímù",
+              "meaning_en": "question/topic"
+            },
+            {
+              "id": "c",
+              "hanzi": "文学",
+              "pinyin": "wénxué",
+              "meaning_en": "literature"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "试卷 means examination paper."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which noun means \"tone of voice\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "语音",
+              "pinyin": "yǔyīn",
+              "meaning_en": "speech sound"
+            },
+            {
+              "id": "b",
+              "hanzi": "语气",
+              "pinyin": "yǔqì",
+              "meaning_en": "tone of voice"
+            },
+            {
+              "id": "c",
+              "hanzi": "字母",
+              "pinyin": "zìmǔ",
+              "meaning_en": "letter"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "语气 means tone of voice."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Planning Credits, Internships, and Literature",
+        "context_en": "Two university students talk about course credits, a tough exam paper, and an internship.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "这学年的必修学科都修完了吗？差几个学分才能顺利升级？",
+            "pinyin": "Zhè xuénián de bìxiū xuékē dōu xiūwán le ma? Chà jǐ ge xuéfēn cái néng shùnlì shēngjí?",
+            "english": "Have you finished this academic year’s required subjects? How many credits are left to move up a grade smoothly?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "只差两分啦！昨天刚考完古代文学，试卷最后那道写作题目挺考验学术功底的。",
+            "pinyin": "Zhǐ chà liǎng fēn la! Zuótiān gāng kǎowán gǔdài wénxué, shìjuàn zuìhòu nà dào xiězuò tímù tǐng kǎoyàn xuéshù gōngdǐ de.",
+            "english": "Only two credits left! Yesterday I just finished the classical literature exam—the last essay prompt on the exam paper really tested academic grounding."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "我妹妹今年也在学语文拼音和声母韵母字母表，她说语音和说话语气都很有讲究。",
+            "pinyin": "Wǒ mèimei jīnnián yě zài xué yǔwén pīnyīn hé shēngmǔ yùnmǔ zìmǔbiǎo, tā shuō yǔyīn hé shuōhuà yǔqì dōu hěn yǒu jiǎngjiu.",
+            "english": "My younger sister is also learning Chinese pinyin and the alphabet chart this year; she says both speech sounds and speaking tone are quite nuanced."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实！对了，暑假我打算去一家出版社实习，跟着几位老学者多学点儿编辑经验，以后找工作学历和实践都有保障。",
+            "pinyin": "Quèshí! Duìle, shǔjià wǒ dǎsuàn qù yì jiā chūbǎnshè shíxí, gēnzhe jǐ wèi lǎo xuézhě duō xué diǎnr biānjí jīngyàn, yǐhòu zhǎo gōngzuò xuélì hé shíjiàn dōu yǒu bǎozhàng.",
+            "english": "Indeed! By the way, this summer I plan to intern at a publishing house and learn editing from several senior scholars, so later when job hunting both my academic degree and practical experience are solid."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Talking about courses and exams: 学分 / 学科 / 试卷 / 题目",
+          "explanation_en": "Use 修学分 (\"earn credits\"), 选修/必修学科 (\"elective/required subject\"), 发试卷 (\"hand out exam papers\"), and 审题目 (\"read the prompt\").",
+          "pattern_hanzi": "修满 + 学分 / 试卷上的 + 题目 + 很 + <Adj>",
+          "pattern_pinyin": "xiūmǎn + xuéfēn / shìjuàn shàng de + tímù + hěn + <Adj>",
+          "pattern_pseudo_translation": "complete + credits / on the exam paper + questions + very + <Adj>",
+          "examples": [
+            {
+              "hanzi": "学生必须修满规定学分，才能进入下一学年。",
+              "pinyin": "Xuéshēng bìxū xiūmǎn guīdìng xuéfēn, cái néng jìnrù xià yì xuénián.",
+              "english": "Students must complete the required credits before entering the next academic year."
+            },
+            {
+              "hanzi": "做试卷时先看清写作题目，别跑题了。",
+              "pinyin": "Zuò shìjuàn shí xiān kànqīng xiězuò tímù, bié pǎotí le.",
+              "english": "When doing an exam paper, read the writing prompt clearly first so you don’t go off-topic."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Distinguishing language terms: 拼音 / 字母 / 语音 / 语气",
+          "explanation_en": "拼音 = phonetic spelling, 字母 = alphabet letter, 语音 = speech sounds/phonetics, and 语气 = tone/attitude in speaking.",
+          "pattern_hanzi": "用 + 拼音 + 标出 + 语音 / 说话的 + 语气 + 很 + <Adj>",
+          "pattern_pinyin": "yòng + pīnyīn + biāochū + yǔyīn / shuōhuà de + yǔqì + hěn + <Adj>",
+          "pattern_pseudo_translation": "use + pinyin + mark + speech sound / speaking + tone + very + <Adj>",
+          "examples": [
+            {
+              "hanzi": "一年级语文课先教字母和拼音，帮助孩子掌握标准语音。",
+              "pinyin": "Yì niánjí yǔwénkè xiān jiāo zìmǔ hé pīnyīn, bāngzhù háizi zhǎngwò biāozhǔn yǔyīn.",
+              "english": "First-grade Chinese class first teaches letters and pinyin to help children master standard speech sounds."
+            },
+            {
+              "hanzi": "他虽然嘴上答应了，但语气里听得出还有些犹豫。",
+              "pinyin": "Tā suīrán zuǐshàng dāying le, dàn yǔqì lǐ tīngdechū hái yǒuxiē yóuyù.",
+              "english": "Although he agreed verbally, you could hear some hesitation in his tone of voice."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 升级, 实习, 学历, 学术, and 学者.",
+        "model": {
+          "hanzi": "很多企业招聘时不仅看学历，也看重实习经历。",
+          "pinyin": "Hěn duō qǐyè zhāopìn shí bùjǐn kàn xuélì, yě kànzhòng shíxí jīnglì.",
+          "english": "When recruiting, many companies look not only at educational background, but also value internship experience."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say after passing all exams, the software and students both upgraded smoothly.",
+            "model_answer": {
+              "hanzi": "通过所有考核后，同学们顺利升级到了高年级。",
+              "pinyin": "Tōngguò suǒyǒu kǎohé hòu, tóngxuémen shùnlì shēngjí dào le gāo niánjí.",
+              "english": "After passing all assessments, the students moved up smoothly to the upper grade."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say several famous scholars attended the international academic conference.",
+            "model_answer": {
+              "hanzi": "多位知名学者参加了这次国际学术会议。",
+              "pinyin": "Duō wèi zhīmíng xuézhě cānjiā le zhè cì guójì xuéshù huìyì.",
+              "english": "Several well-known scholars attended this international academic conference."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say reading classic literature improves your own writing style.",
+            "model_answer": {
+              "hanzi": "多读经典文学作品能提高自己的写作水平。",
+              "pinyin": "Duō dú jīngdiǎn wénxué zuòpǐn néng tígāo zìjǐ de xiězuò shuǐpíng.",
+              "english": "Reading classic works of literature improves your own writing level."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Balancing Academic Study and Internships",
+        "paragraphs": [
+          {
+            "hanzi": "在大学四年的学习中，每个学年都有不同的重点。低年级时，学生主要打好各门基础学科的底子，修满规定学分，同时通过大量阅读语文和文学经典来提升写作能力。",
+            "pinyin": "Zài dàxué sì nián de xuéxí zhōng, měi ge xuénián dōu yǒu bùtóng de zhòngdiǎn. Dī niánjí shí, xuéshēng zhǔyào dǎhǎo gè mén jīchǔ xuékē de dǐzi, xiūmǎn guīdìng xuéfēn, tóngshí tōngguò dàliàng yuèdú yǔwén hé wénxué jīngdiǎn lái tíshēng xiězuò nénglì.",
+            "english": "Across four years of university, each academic year has a different focus. In lower years, students mainly build foundations in basic subjects, complete required credits, and improve writing through reading language and literature classics."
+          },
+          {
+            "hanzi": "到了高年级，除了继续钻研学术题目、准备毕业论文，走出校园去企业或研究机构实习也格外重要。这不仅能让你把试卷上的知识用起来，还能向行业学者学习实战经验，为将来求职增添一份亮眼的履历。",
+            "pinyin": "Dào le gāo niánjí, chúle jìxù zuānyán xuéshù tímù, zhǔnbèi bìyè lùnwén, zǒuchū xiàoyuán qù qǐyè huò yánjiū jīgòu shíxí yě géwài zhòngyào. Zhè bùjǐn néng ràng nǐ bǎ shìjuàn shàng de zhīshi yòng qǐlái, hái néng xiàng hángyè xuézhě xuéxí shízhàn jīngyàn, wèi jiānglái qiúzhí zēngtiān yí fèn liàngyǎn de lǚlì.",
+            "english": "In upper years, besides continuing to research academic topics and prepare a graduation thesis, stepping off campus to intern at companies or research institutes is especially important. It lets you apply textbook knowledge and learn practical experience from field scholars."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "How do students in lower university years improve their writing ability?",
+            "answer_en": "By reading language and literature classics extensively."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "Why is off-campus internship especially important in upper years?",
+            "answer_en": "It lets students apply knowledge and learn practical experience from field scholars."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Talk about your favorite school subject or writing experience using 学科, 文学, 写作, or 题目.",
+          "model_answer": {
+            "hanzi": "我最喜欢的学科是现代文学，每次写完老师布置的写作题目，都觉得表达更顺畅了。",
+            "pinyin": "Wǒ zuì xǐhuan de xuékē shì xiàndài wénxué, měicì xiěwán lǎoshī bùzhì de xiězuò tímù, dōu juéde biǎodá gèng shùnchàng le.",
+            "english": "My favorite subject is modern literature; every time I finish a writing prompt assigned by the teacher, I feel my expression is smoother."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Discuss whether degree or internship matters more using 学历, 实习, and 学术.",
+          "model_answer": {
+            "hanzi": "学历和学术基础固然重要，但大学期间的实习经历同样能帮我们更快适应职场。",
+            "pinyin": "Xuélì hé xuéshù jīchǔ gùrán zhòngyào, dàn dàxué qījiān de shíxí jīnglì tóngyàng néng bāng wǒmen gèng kuài shìyìng zhíchǎng.",
+            "english": "Educational background and academic foundation certainly matter, yet college internship experience equally helps us adapt faster to the workplace."
+          }
+        }
+      ],
+      "common_pitfall": "升级 means both \"to advance to the next grade in school\" and \"to upgrade software/equipment/systems\" (系统升级).",
+      "pronunciation_focus": "字母 (zìmǔ) moves from 4th to 3rd tone; 学者 (xuézhě) moves from 2nd to 3rd tone.",
+      "review": {
+        "can_do": [
+          "Talk about credits, subjects, grades, and internships.",
+          "Distinguish 拼音, 字母, 语音, 语气, and 语文.",
+          "Discuss literature, writing, and scholarship."
+        ],
+        "entry_ids": [
+          2831,
+          2990,
+          3019,
+          3037,
+          3118,
+          3200,
+          3275,
+          3309,
+          3310,
+          3311,
+          3312,
+          3313,
+          3314,
+          3418,
+          3419,
+          3420,
+          3579
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-language-writing-and-learning--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-language-writing-and-learning--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-language-writing-and-learning--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-language-writing-and-learning--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Talking about courses and exams: 学分 / 学科 / 试卷 / 题目",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-language-writing-and-learning--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Distinguishing language terms: 拼音 / 字母 / 语音 / 语气",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-language-writing-and-learning--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-language-writing-and-learning--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say after passing all exams, the software and students both upgraded smoothly.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-language-writing-and-learning--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say several famous scholars attended the international academic conference.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-language-writing-and-learning--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say reading classic literature improves your own writing style.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-language-writing-and-learning--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-language-writing-and-learning--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: How do students in lower university years improve their writing ability?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-language-writing-and-learning--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: Why is off-campus internship especially important in upper years?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-language-writing-and-learning--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-language-writing-and-learning--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Talk about your favorite school subject or writing experience using 学科, 文学, 写作, or 题目.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-language-writing-and-learning--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Discuss whether degree or internship matters more using 学历, 实习, and 学术.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-language-writing-and-learning--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-language-writing-and-learning--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-language-writing-and-learning--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-language-writing-and-learning--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-language-writing-and-learning--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-language-writing-and-learning--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"course credit\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-language-writing-and-learning--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"examination paper\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-language-writing-and-learning--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"tone of voice\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-language-writing-and-learning--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-language-writing-and-learning--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

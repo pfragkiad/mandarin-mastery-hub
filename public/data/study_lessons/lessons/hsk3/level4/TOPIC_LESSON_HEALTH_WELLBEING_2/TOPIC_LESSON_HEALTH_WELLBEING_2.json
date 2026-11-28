@@ -1,0 +1,1588 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-fitness-rest-and-recovery",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Fitness, Rest & Recovery",
+    "subtitle": "Checkups, pain, blood, hygiene, and managing stress",
+    "description": "Discuss medical checkups, body temperature and weight, headaches, waking up, hygiene, and handling pressure.",
+    "slug": "hsk4-fitness-rest-and-recovery"
+  },
+  "classification": {
+    "primary_topic_id": "health-wellbeing",
+    "topic_ids": [
+      "health-wellbeing"
+    ],
+    "tags": [
+      "checkup",
+      "hygiene",
+      "wellbeing"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Talk about health metrics and checkups: 体检, 体温, 体重, 血, and 生命.",
+    "Describe pain, injury, and rest: 受伤, 躺, 痛, 头痛, and 醒.",
+    "Discuss mental and daily wellbeing: 卫生, 心, 压力, 身, and 牙膏."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "乐": "Characters:乐",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "于": "Characters:于",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "休": "Characters:休",
+    "会": "Characters:会",
+    "伤": "Characters:伤",
+    "位": "Characters:位",
+    "体": "Characters:体",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "便": "Characters:便",
+    "保": "Characters:保",
+    "候": "Characters:候",
+    "做": "Characters:做",
+    "健": "Characters:健",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "六": "Characters:六",
+    "其": "Characters:其",
+    "决": "Characters:决",
+    "况": "Characters:况",
+    "净": "Characters:净",
+    "准": "Characters:准",
+    "减": "Characters:减",
+    "出": "Characters:出",
+    "切": "Characters:切",
+    "划": "Characters:划",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "化": "Characters:化",
+    "医": "Characters:医",
+    "午": "Characters:午",
+    "卫": "Characters:卫",
+    "却": "Characters:却",
+    "厉": "Characters:厉",
+    "压": "Characters:压",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "又": "Characters:又",
+    "及": "Characters:及",
+    "受": "Characters:受",
+    "变": "Characters:变",
+    "另": "Characters:另",
+    "只": "Characters:只",
+    "司": "Characters:司",
+    "吃": "Characters:吃",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "员": "Characters:员",
+    "味": "Characters:味",
+    "命": "Characters:命",
+    "和": "Characters:和",
+    "哪": "Characters:哪",
+    "因": "Characters:因",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "备": "Characters:备",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "头": "Characters:头",
+    "奏": "Characters:奏",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "子": "Characters:子",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "害": "Characters:害",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "工": "Characters:工",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "干": "Characters:干",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "床": "Characters:床",
+    "度": "Characters:度",
+    "庭": "Characters:庭",
+    "康": "Characters:康",
+    "开": "Characters:开",
+    "张": "Characters:张",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "快": "Characters:快",
+    "态": "Characters:态",
+    "总": "Characters:总",
+    "息": "Characters:息",
+    "惜": "Characters:惜",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "慢": "Characters:慢",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "手": "Characters:手",
+    "才": "Characters:才",
+    "打": "Characters:打",
+    "扛": "Characters:扛",
+    "把": "Characters:把",
+    "护": "Characters:护",
+    "抽": "Characters:抽",
+    "拼": "Characters:拼",
+    "持": "Characters:持",
+    "指": "Characters:指",
+    "按": "Characters:按",
+    "排": "Characters:排",
+    "摔": "Characters:摔",
+    "支": "Characters:支",
+    "放": "Characters:放",
+    "效": "Characters:效",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "最": "Characters:最",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "期": "Characters:期",
+    "来": "Characters:来",
+    "果": "Characters:果",
+    "查": "Characters:查",
+    "标": "Characters:标",
+    "校": "Characters:校",
+    "检": "Characters:检",
+    "次": "Characters:次",
+    "正": "Characters:正",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "水": "Characters:水",
+    "汉": "Characters:汉",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "注": "Characters:注",
+    "洗": "Characters:洗",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "测": "Characters:测",
+    "液": "Characters:液",
+    "温": "Characters:温",
+    "点": "Characters:点",
+    "爱": "Characters:爱",
+    "牙": "Characters:牙",
+    "特": "Characters:特",
+    "状": "Characters:状",
+    "现": "Characters:现",
+    "球": "Characters:球",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "留": "Characters:留",
+    "病": "Characters:病",
+    "痛": "Characters:痛",
+    "的": "Characters:的",
+    "盖": "Characters:盖",
+    "目": "Characters:目",
+    "看": "Characters:看",
+    "着": "Characters:着",
+    "睡": "Characters:睡",
+    "破": "Characters:破",
+    "神": "Characters:神",
+    "种": "Characters:种",
+    "穿": "Characters:穿",
+    "算": "Characters:算",
+    "精": "Characters:精",
+    "紧": "Characters:紧",
+    "练": "Characters:练",
+    "组": "Characters:组",
+    "细": "Characters:细",
+    "织": "Characters:织",
+    "结": "Characters:结",
+    "考": "Characters:考",
+    "能": "Characters:能",
+    "腿": "Characters:腿",
+    "膏": "Characters:膏",
+    "膝": "Characters:膝",
+    "节": "Characters:节",
+    "血": "Characters:血",
+    "行": "Characters:行",
+    "衣": "Characters:衣",
+    "要": "Characters:要",
+    "视": "Characters:视",
+    "觉": "Characters:觉",
+    "解": "Characters:解",
+    "让": "Characters:让",
+    "试": "Characters:试",
+    "语": "Characters:语",
+    "说": "Characters:说",
+    "赛": "Characters:赛",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "跤": "Characters:跤",
+    "路": "Characters:路",
+    "跳": "Characters:跳",
+    "身": "Characters:身",
+    "躺": "Characters:躺",
+    "轻": "Characters:轻",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "道": "Characters:道",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "醒": "Characters:醒",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "钱": "Characters:钱",
+    "错": "Characters:错",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "队": "Characters:队",
+    "静": "Characters:静",
+    "非": "Characters:非",
+    "音": "Characters:音",
+    "顺": "Characters:顺",
+    "题": "Characters:题",
+    "饭": "Characters:饭",
+    "馆": "Characters:馆"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Second health lesson covering medical checkups, pain, mental pressure, and daily hygiene.",
+      "focus": "Note 痛 (ache/painful) and 头痛 (headache), plus 血 (read xiě in colloquial speech when standalone, and xuè in compounds)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1642",
+          "hanzi": "身",
+          "pinyin": "shēn",
+          "meaning_en": "body; person",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "classifier"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1642-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你身上有钱吗？",
+              "pinyin": "Nǐ shēn shàng yǒu qián ma?",
+              "english": "Do you have money on you?",
+              "teaching_note": "Short Anki-focused spoken use of 身; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1642-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她身上穿着一件新衣服。",
+              "pinyin": "Tā shēn shàng chuān zhe yí jiàn xīn yīfu.",
+              "english": "She is wearing new clothes.",
+              "teaching_note": "Plain descriptive or narrative use of 身; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1642
+            }
+          ]
+        },
+        {
+          "id": "w-1648",
+          "hanzi": "生命",
+          "pinyin": "shēngmìng",
+          "meaning_en": "life; living being",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1648-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你觉得生命中最重要的是什么？",
+              "pinyin": "Nǐ juéde shēngmìng zhōng zuì zhòngyào de shì shénme?",
+              "english": "What do you think matters most in life?",
+              "teaching_note": "Conversational use of 生命; editorial revision, not independently certified."
+            },
+            {
+              "id": "ex-1648-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "每个人的生命都很重要。",
+              "pinyin": "Měi ge rén de shēngmìng dōu hěn zhòngyào.",
+              "english": "Every person’s life is important.",
+              "teaching_note": "Plain written/descriptive use of 生命; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1648
+            }
+          ]
+        },
+        {
+          "id": "w-1685",
+          "hanzi": "受伤",
+          "pinyin": "shòushāng",
+          "meaning_en": "be injured; get hurt",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1685-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你受伤了吗？",
+              "pinyin": "Nǐ shòushāng le ma?",
+              "english": "Are you hurt?",
+              "teaching_note": "Short Anki-focused spoken use of 受伤; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1685-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "比赛中有一位运动员受伤了。",
+              "pinyin": "Bǐsài zhōng yǒu yí wèi yùndòngyuán shòushāng le.",
+              "english": "An athlete was injured during the match.",
+              "teaching_note": "Plain descriptive or narrative use of 受伤; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1685
+            }
+          ]
+        },
+        {
+          "id": "w-1721",
+          "hanzi": "躺",
+          "pinyin": "tǎng",
+          "meaning_en": "lie down; recline",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1721-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "躺一会儿吧。",
+              "pinyin": "Tǎng yíhuìr ba.",
+              "english": "Lie down for a while.",
+              "teaching_note": "Short Anki-focused spoken use of 躺; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1721-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他躺在床上看书。",
+              "pinyin": "Tā tǎng zài chuáng shàng kàn shū.",
+              "english": "He's lying on the bed reading.",
+              "teaching_note": "Plain descriptive or narrative use of 躺; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1721
+            }
+          ]
+        },
+        {
+          "id": "w-1732",
+          "hanzi": "体检",
+          "pinyin": "tǐjiǎn",
+          "meaning_en": "medical checkup",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1732-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你体检了吗？",
+              "pinyin": "Nǐ tǐjiǎn le ma?",
+              "english": "Have you had a checkup?",
+              "teaching_note": "Short Anki-focused spoken use of 体检; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1732-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公司每年安排大家体检。",
+              "pinyin": "Gōngsī měi nián ānpái dàjiā tǐjiǎn.",
+              "english": "The company arranges annual checkups for everyone.",
+              "teaching_note": "Plain written/descriptive use of 体检; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1732
+            }
+          ]
+        },
+        {
+          "id": "w-1733",
+          "hanzi": "体温",
+          "pinyin": "tǐwēn",
+          "meaning_en": "body temperature",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1733-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "体温多少？",
+              "pinyin": "Tǐwēn duōshao?",
+              "english": "What's your temperature?",
+              "teaching_note": "Short Anki-focused spoken use of 体温; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1733-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医生正在检查孩子的体温。",
+              "pinyin": "Yīshēng zhèngzài jiǎnchá háizi de tǐwēn.",
+              "english": "The doctor is checking the child’s temperature.",
+              "teaching_note": "Plain descriptive or narrative use of 体温; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1733
+            }
+          ]
+        },
+        {
+          "id": "w-1734",
+          "hanzi": "体重",
+          "pinyin": "tǐzhòng",
+          "meaning_en": "body weight",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1734-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的体重是多少？",
+              "pinyin": "Nǐ de tǐzhòng shì duōshao?",
+              "english": "How much do you weigh?",
+              "teaching_note": "Short Anki-focused spoken use of 体重; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1734-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他最近的体重没有变化。",
+              "pinyin": "Tā zuìjìn de tǐzhòng méiyǒu biànhuà.",
+              "english": "His weight hasn't changed recently.",
+              "teaching_note": "Plain descriptive or narrative use of 体重; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1734
+            }
+          ]
+        },
+        {
+          "id": "w-1750",
+          "hanzi": "痛",
+          "pinyin": "tòng",
+          "meaning_en": "painful; sore",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "adverb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1750-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里很痛。",
+              "pinyin": "Zhèlǐ hěn tòng.",
+              "english": "It hurts here.",
+              "teaching_note": "Short Anki-focused spoken use of 痛; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1750-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他的腿很痛，不能走路。",
+              "pinyin": "Tā de tuǐ hěn tòng, bù néng zǒulù.",
+              "english": "His leg hurts and he can't walk.",
+              "teaching_note": "Plain descriptive or narrative use of 痛; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1750
+            }
+          ]
+        },
+        {
+          "id": "w-1751",
+          "hanzi": "头痛",
+          "pinyin": "tóutòng",
+          "meaning_en": "headache",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1751-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我有点头痛。",
+              "pinyin": "Wǒ yǒu diǎn tóutòng.",
+              "english": "I have a slight headache.",
+              "teaching_note": "Short Anki-focused spoken use of 头痛; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1751-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他头痛得不能看书。",
+              "pinyin": "Tā tóutòng de bù néng kàn shū.",
+              "english": "His headache is so bad that he cannot read.",
+              "teaching_note": "Plain descriptive or narrative use of 头痛; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1751
+            }
+          ]
+        },
+        {
+          "id": "w-1772",
+          "hanzi": "卫生",
+          "pinyin": "wèishēng",
+          "meaning_en": "hygiene; health; sanitary",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1772-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个饭馆卫生吗？",
+              "pinyin": "Zhège fànguǎn wèishēng ma?",
+              "english": "Is this restaurant hygienic?",
+              "teaching_note": "Short Anki-focused spoken use of 卫生; editorial revision, not independently native-certified."
+            },
+            {
+              "id": "ex-1772-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "吃饭前洗手是好习惯，也很卫生。",
+              "pinyin": "Chī fàn qián xǐ shǒu shì hǎo xíguàn, yě hěn wèishēng.",
+              "english": "Washing hands before meals is a good, hygienic habit.",
+              "teaching_note": "Plain descriptive or narrative use of 卫生; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1772
+            }
+          ]
+        },
+        {
+          "id": "w-1818",
+          "hanzi": "血",
+          "pinyin": "xiě",
+          "meaning_en": "blood",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1818-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "流血了吗？",
+              "pinyin": "Liú xiě le ma?",
+              "english": "Are you bleeding?",
+              "teaching_note": "Short Anki-focused spoken use of 血; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1818-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医生检查了病人的血。",
+              "pinyin": "Yīshēng jiǎnchá le bìngrén de xiě.",
+              "english": "The doctor examined the patient's blood.",
+              "teaching_note": "Plain descriptive or narrative use of 血; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1818
+            }
+          ]
+        },
+        {
+          "id": "w-1819",
+          "hanzi": "心",
+          "pinyin": "xīn",
+          "meaning_en": "heart; mind",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1819-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我太紧张了，心跳得很快！",
+              "pinyin": "Wǒ tài jǐnzhāng le, xīn tiào de hěn kuài!",
+              "english": "I’m so nervous my heart is beating fast!",
+              "teaching_note": "Conversational use of 心; editorial revision, not independently certified."
+            },
+            {
+              "id": "ex-1819-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医生说，他的心还在跳。",
+              "pinyin": "Yīshēng shuō, tā de xīn hái zài tiào.",
+              "english": "The doctor said his heart was still beating.",
+              "teaching_note": "Written use of 心; editorial revision, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1819
+            }
+          ]
+        },
+        {
+          "id": "w-1827",
+          "hanzi": "醒",
+          "pinyin": "xǐng",
+          "meaning_en": "wake up; become awake",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1827-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你醒了吗？",
+              "pinyin": "Nǐ xǐng le ma?",
+              "english": "Are you awake?",
+              "teaching_note": "Short Anki-focused spoken use of 醒; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1827-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他早上六点就醒了。",
+              "pinyin": "Tā zǎoshang liù diǎn jiù xǐng le.",
+              "english": "He woke up at six in the morning.",
+              "teaching_note": "Plain descriptive or narrative use of 醒; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1827
+            }
+          ]
+        },
+        {
+          "id": "w-1840",
+          "hanzi": "压力",
+          "pinyin": "yālì",
+          "meaning_en": "pressure; stress",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1840-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "压力大吗？",
+              "pinyin": "Yālì dà ma?",
+              "english": "Are you under pressure?",
+              "teaching_note": "Short Anki-focused spoken use of 压力; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1840-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "考试快到了，学生的压力很大。",
+              "pinyin": "Kǎoshì kuài dào le, xuéshēng de yālì hěn dà.",
+              "english": "The exam is near, and students are under a lot of pressure.",
+              "teaching_note": "Plain descriptive or narrative use of 压力; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1840
+            }
+          ]
+        },
+        {
+          "id": "w-1841",
+          "hanzi": "牙膏",
+          "pinyin": "yágāo",
+          "meaning_en": "toothpaste",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1841-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "牙膏用完了。",
+              "pinyin": "Yágāo yòng wán le.",
+              "english": "We've run out of toothpaste.",
+              "teaching_note": "Short Anki-focused spoken use of 牙膏; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1841-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这种牙膏味道很好。",
+              "pinyin": "Zhè zhǒng yágāo wèidào hěn hǎo.",
+              "english": "This toothpaste has a pleasant flavor.",
+              "teaching_note": "Plain descriptive or narrative use of 牙膏; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1841
+            }
+          ]
+        },
+        {
+          "id": "w-0572",
+          "hanzi": "打算",
+          "pinyin": "dǎsuàn",
+          "meaning_en": "plan; intend",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0572-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你打算去哪儿？",
+              "pinyin": "nǐ dǎsuàn qù nǎr?",
+              "english": "Where do you plan to go?",
+              "teaching_note": "Short everyday spoken use of 打算."
+            },
+            {
+              "id": "ex-0572-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我打算明年去中国留学。",
+              "pinyin": "wǒ dǎsuàn míngnián qù Zhōngguó liúxué.",
+              "english": "I plan to study in China next year.",
+              "teaching_note": "Simple descriptive or narrative use of 打算."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 572
+            }
+          ]
+        },
+        {
+          "id": "w-0709",
+          "hanzi": "节目",
+          "pinyin": "jiémù",
+          "meaning_en": "program; show",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "examples": [
+            {
+              "id": "ex-0709-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "晚上有什么节目？",
+              "pinyin": "wǎnshang yǒu shénme jiémù?",
+              "english": "What shows are on tonight?",
+              "teaching_note": "Editorially revised for a cumulative HSK 1–3 vocabulary ceiling while preserving the intended headword sense."
+            },
+            {
+              "id": "ex-0709-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "电视上有一个好看的节目。",
+              "pinyin": "diànshì shàng yǒu yí ge hǎokàn de jiémù.",
+              "english": "There is an interesting show on TV.",
+              "teaching_note": "Simple descriptive or narrative use of 节目."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 709
+            }
+          ]
+        },
+        {
+          "id": "w-0987",
+          "hanzi": "主要",
+          "pinyin": "zhǔyào",
+          "meaning_en": "main; principal",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0987-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "主要问题是什么？",
+              "pinyin": "zhǔyào wèntí shì shénme?",
+              "english": "What's the main issue?",
+              "teaching_note": "Short everyday spoken use of 主要."
+            },
+            {
+              "id": "ex-0987-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学习汉语的主要方法是多练习。",
+              "pinyin": "xuéxí Hànyǔ de zhǔyào fāngfǎ shì duō liànxí.",
+              "english": "The main way to learn Chinese is to practice a lot.",
+              "teaching_note": "Simple descriptive or narrative use of 主要."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 987
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 身 (shēn)",
+        "explanation": "身 (shēn) means “body; person” (noun).",
+        "example_id": "ex-1642-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 生命 (shēngmìng)",
+        "explanation": "生命 (shēngmìng) means “life; living being” (noun).",
+        "example_id": "ex-1648-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1642-1",
+      "ex-1648-1",
+      "ex-1685-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "Why do many modern people ignore headaches or poor sleep?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Because they think they can just tough it out and it will pass.",
+          "explanation": "Paragraph 1 says 总想着扛一扛就过去了."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 体检 and 压力 or 卫生.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "今年体检结果不错，说明我平时注意卫生、学会减轻压力的做法很有效。",
+          "explanation": "Connect health habits with checkup results."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which verb/noun means \"medical checkup\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "体检",
+              "pinyin": "tǐjiǎn",
+              "meaning_en": "medical checkup"
+            },
+            {
+              "id": "b",
+              "hanzi": "体温",
+              "pinyin": "tǐwēn",
+              "meaning_en": "body temperature"
+            },
+            {
+              "id": "c",
+              "hanzi": "体重",
+              "pinyin": "tǐzhòng",
+              "meaning_en": "body weight"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "体检 means medical checkup."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb means \"to lie down\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "醒",
+              "pinyin": "xǐng",
+              "meaning_en": "wake up"
+            },
+            {
+              "id": "b",
+              "hanzi": "躺",
+              "pinyin": "tǎng",
+              "meaning_en": "lie down"
+            },
+            {
+              "id": "c",
+              "hanzi": "受伤",
+              "pinyin": "shòushāng",
+              "meaning_en": "get injured"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "躺 means to lie down or recline."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which noun means \"pressure / stress\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "卫生",
+              "pinyin": "wèishēng",
+              "meaning_en": "hygiene"
+            },
+            {
+              "id": "b",
+              "hanzi": "生命",
+              "pinyin": "shēngmìng",
+              "meaning_en": "life"
+            },
+            {
+              "id": "c",
+              "hanzi": "压力",
+              "pinyin": "yālì",
+              "meaning_en": "pressure"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "压力 means pressure or stress."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Annual Checkup and Managing Stress",
+        "context_en": "Two colleagues talk about their company health checkup, a headache, and relieving stress.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "今天的年度体检你去了吗？测体温和体重的时候排队的人多不多？",
+            "pinyin": "Jīntiān de niándù tǐjiǎn nǐ qù le ma? Cè tǐwēn hé tǐzhòng de shíhou páiduì de rén duō bu duō?",
+            "english": "Did you go to today’s annual checkup? Were there many people in line when checking temperature and weight?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "我一早就去了，人不多，抽血也很快。不过最近工作压力大，早上醒来有点儿头痛。",
+            "pinyin": "Wǒ yìzǎo jiù qù le, rén bù duō, chōuxiě yě hěn kuài. Búguò zuìjìn gōngzuò yālì dà, zǎoshang xǐnglái yǒudiǎnr tóutòng.",
+            "english": "I went first thing in the morning—not many people, and the blood draw was quick too. Though work stress has been high lately, so I woke up with a slight headache."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "那你中午躺下休息一会儿吧，别太拼命，生命和健康才是最重要的。",
+            "pinyin": "Nà nǐ zhōngwǔ tǎngxia xiūxi yíhuìr ba, bié tài pīnmìng, shēngmìng hé jiànkāng cái shì zuì zhòngyào de.",
+            "english": "Then lie down and rest a bit at noon—don’t push too hard; life and health are what matter most."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "你说得对！另外出门前我还得顺便买支牙膏，家里卫生间的快用完了。",
+            "pinyin": "Nǐ shuō de duì! Lìngwài chūmén qián wǒ hái děi shùnbiàn mǎi zhī yágāo, jiālǐ wèishēngjiān de kuài yòngwán le.",
+            "english": "You’re right! Also before heading out I need to buy a tube of toothpaste—the one in our bathroom is almost finished."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Measuring and describing checkup items with 测 / 量 + 体温 / 体重",
+          "explanation_en": "Use 测 (measure) or 量 (measure) with 体温 (body temperature) and 体重 (body weight), and 体检 for a full checkup.",
+          "pattern_hanzi": "测 / 量 + 体温 / 体重 ； 做 + 体检",
+          "pattern_pinyin": "cè / liáng + tǐwēn / tǐzhòng ; zuò + tǐjiǎn",
+          "pattern_pseudo_translation": "measure + temperature / weight ; do + checkup",
+          "examples": [
+            {
+              "hanzi": "医生先帮她量了体温，又问了最近体重有没有变化。",
+              "pinyin": "Yīshēng xiān bāng tā liáng le tǐwēn, yòu wèn le zuìjìn tǐzhòng yǒu méiyǒu biànhuà.",
+              "english": "The doctor first took her temperature, then asked whether her weight had changed recently."
+            },
+            {
+              "hanzi": "打球时不小心摔了一跤，还好腿没有受伤，只是有点儿痛。",
+              "pinyin": "Dǎqiú shí bù xiǎoxīn shuāi le yì jiāo, háihǎo tuǐ méiyǒu shòushāng, zhǐshì yǒudiǎnr tòng.",
+              "english": "When playing ball he accidentally fell, luckily his leg wasn’t injured, just a little sore."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Talking about stress and mindset with 压力 and 心",
+          "explanation_en": "Pair 压力 with 大 (high stress) or 减轻 (relieve stress), and 心 with 细心, 开心, or 放在心上.",
+          "pattern_hanzi": "<Subject> + 压力 + 很大 / 别把 + <Thing> + 放在心上",
+          "pattern_pinyin": "<Subject> + yālì + hěn dà / bié bǎ + <Thing> + fàng zài xīnshang",
+          "pattern_pseudo_translation": "<Subject> + pressure + very big / don’t put + <Thing> + on heart",
+          "examples": [
+            {
+              "hanzi": "考试前压力大的时候，听听轻音乐能让心静下来。",
+              "pinyin": "Kǎoshì qián yālì dà de shíhou, tīngting qīngyīnyuè néng ràng xīn jìng xiàlái.",
+              "english": "When stress is high before exams, listening to soft music can calm your mind."
+            },
+            {
+              "hanzi": "他穿了一身干净的运动服，准备去参加体检。",
+              "pinyin": "Tā chuān le yì shēn gānjìng de yùndòngfú, zhǔnbèi qù cānjiā tǐjiǎn.",
+              "english": "He put on a clean set of sportswear and got ready to go for his checkup."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 躺, 醒, 痛, 卫生, and 血.",
+        "model": {
+          "hanzi": "她因为头痛得厉害，决定先在床上躺一会儿。",
+          "pinyin": "Tā yīnwèi tóutòng de lìhai, juédìng xiān zài chuángshang tǎng yíhuìr.",
+          "english": "Because she had a bad headache, she decided to lie on the bed for a while first."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say he woke up early this morning and felt full of energy.",
+            "model_answer": {
+              "hanzi": "他今天早上很早就醒了，精神特别好。",
+              "pinyin": "Tā jīntiān zǎoshang hěn zǎo jiù xǐng le, jīngshen tèbié hǎo.",
+              "english": "He woke up very early this morning and felt in great spirits."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say keeping home hygiene helps protect the whole family’s health.",
+            "model_answer": {
+              "hanzi": "注意家庭卫生有助于保护全家人的健康。",
+              "pinyin": "Zhùyì jiātíng wèishēng yǒuzhùyú bǎohù quánjiārén de jiànkāng.",
+              "english": "Paying attention to home hygiene helps protect the whole family’s health."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say his finger bled a little when cutting fruit.",
+            "model_answer": {
+              "hanzi": "切水果时他不小心划破手指，流了一点儿血。",
+              "pinyin": "Qiē shuǐguǒ shí tā bù xiǎoxīn huápò shǒuzhǐ, liú le yìdiǎnr xiě.",
+              "english": "When cutting fruit he accidentally nicked his finger and bled a little."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Why Regular Checkups Matter",
+        "paragraphs": [
+          {
+            "hanzi": "现代人生活节奏快，学习或工作压力常常很大，有时候明明觉得头痛、睡不好，却总想着扛一扛就过去了。",
+            "pinyin": "Xiàndàirén shēnghuó jiézòu kuài, xuéxí huò gōngzuò yālì chángcháng hěn dà, yǒu shíhou míngmíng juéde tóutòng, shuì bu hǎo, què zǒng xiǎngzhe káng yi káng jiù guòqù le.",
+            "english": "Modern people live at a fast pace, and study or work pressure is often heavy; sometimes even when they clearly have headaches or sleep poorly, they think they can just tough it out."
+          },
+          {
+            "hanzi": "其实，定期去做一次体检非常必要。检查体温、体重和血液指标，能帮我们及时了解身体状况。爱惜生命，就要从注意个人卫生、按时休息做起，让身心都保持在好状态。",
+            "pinyin": "Qíshí, dìngqī qù zuò yí cì tǐjiǎn fēicháng bìyào. Jiǎnchá tǐwēn, tǐzhòng hé xuèyè zhǐbiāo, néng bāng wǒmen jíshí liǎojiě shēntǐ zhuàngkuàng. Àixī shēngmìng, jiù yào cóng zhùyì gèrén wèishēng, ànshí xiūxi zuòqǐ, ràng shēnxīn dōu bǎochí zài hǎo zhuàngtài.",
+            "english": "In fact, going for a regular checkup is very necessary. Checking body temperature, weight, and blood indicators helps us understand our physical condition in time. Cherishing life starts with personal hygiene and resting on time so both body and mind stay in good shape."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What three checkup items are mentioned in paragraph 2?",
+            "answer_en": "Body temperature (体温), body weight (体重), and blood indicators (血液指标)."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What should cherishing life start with?",
+            "answer_en": "Paying attention to personal hygiene and resting on time."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Talk about how you handle stress using 压力, 躺, or 心.",
+          "model_answer": {
+            "hanzi": "觉得压力大的时候，我会先躺下来听听音乐，让心慢慢安静下来。",
+            "pinyin": "Juéde yālì dà de shíhou, wǒ huì xiān tǎng xiàlái tīngting yīnyuè, ràng xīn mànmàn ānjìng xiàlái.",
+            "english": "When I feel under a lot of pressure, I lie down and listen to music so my mind can slowly calm down."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Describe a medical checkup or minor injury using 体检, 体温, 受伤, or 痛.",
+          "model_answer": {
+            "hanzi": "上个月学校组织体检，我的体温和体重都正常，医生说平时多注意保护膝盖别受伤就行。",
+            "pinyin": "Shàng ge yuè xuéxiào zǔzhī tǐjiǎn, wǒ de tǐwēn hé tǐzhòng dōu zhèngcháng, yīshēng shuō píngshí duō zhùyì bǎohù xīgài bié shòushāng jiù xíng.",
+            "english": "Last month the school organized a checkup; my temperature and weight were both normal, and the doctor said just be careful to protect my knees from getting injured."
+          }
+        }
+      ],
+      "common_pitfall": "身 can be a classifier for a full outfit of clothes (穿了一身新衣服) as well as a morpheme for body/self (全身, 身心).",
+      "pronunciation_focus": "血 is pronounced xiě in colloquial standalone phrases (流血) and xuè in formal/medical compounds (血液, 血压).",
+      "review": {
+        "can_do": [
+          "Talk about checkups with 体检, 体温, and 体重.",
+          "Describe pain, injury, and waking up with 痛, 头痛, 受伤, 躺, and 醒.",
+          "Discuss hygiene and stress with 卫生, 牙膏, 心, and 压力."
+        ],
+        "entry_ids": [
+          1642,
+          1648,
+          1685,
+          1721,
+          1732,
+          1733,
+          1734,
+          1750,
+          1751,
+          1772,
+          1818,
+          1819,
+          1827,
+          1840,
+          1841
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-fitness-rest-and-recovery--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-fitness-rest-and-recovery--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-fitness-rest-and-recovery--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-fitness-rest-and-recovery--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Measuring and describing checkup items with 测 / 量 + 体温 / 体重",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-fitness-rest-and-recovery--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Talking about stress and mindset with 压力 and 心",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-fitness-rest-and-recovery--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-fitness-rest-and-recovery--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say he woke up early this morning and felt full of energy.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-fitness-rest-and-recovery--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say keeping home hygiene helps protect the whole family’s health.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-fitness-rest-and-recovery--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say his finger bled a little when cutting fruit.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-fitness-rest-and-recovery--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-fitness-rest-and-recovery--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What three checkup items are mentioned in paragraph 2?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-fitness-rest-and-recovery--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What should cherishing life start with?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-fitness-rest-and-recovery--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-fitness-rest-and-recovery--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Talk about how you handle stress using 压力, 躺, or 心.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-fitness-rest-and-recovery--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Describe a medical checkup or minor injury using 体检, 体温, 受伤, or 痛.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-fitness-rest-and-recovery--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-fitness-rest-and-recovery--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-fitness-rest-and-recovery--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-fitness-rest-and-recovery--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-fitness-rest-and-recovery--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-fitness-rest-and-recovery--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which verb/noun means \"medical checkup\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-fitness-rest-and-recovery--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to lie down\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-fitness-rest-and-recovery--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"pressure / stress\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-fitness-rest-and-recovery--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-fitness-rest-and-recovery--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

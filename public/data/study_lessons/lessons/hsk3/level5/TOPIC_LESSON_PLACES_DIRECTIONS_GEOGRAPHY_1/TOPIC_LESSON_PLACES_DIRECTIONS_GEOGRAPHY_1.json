@@ -1,0 +1,1760 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-regions-cities-and-venues",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Regions, Cities & Public Venues",
+    "subtitle": "Districts, plazas, geography, Africa, and space",
+    "description": "Talk about city districts, plazas, regions, geography, Africa, positions/status, distance, and facing directions.",
+    "slug": "hsk5-regions-cities-and-venues"
+  },
+  "classification": {
+    "primary_topic_id": "places-directions",
+    "topic_ids": [
+      "places-directions"
+    ],
+    "tags": [
+      "geography",
+      "places",
+      "directions"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "geography-places",
+    "subtopic_ids": [
+      "geography-places"
+    ]
+  },
+  "learning_objectives": [
+    "Name places and regions: 本地, 场所, 城区, 地面, 地区, 非洲, 广场, and 空间.",
+    "Express direction, status, and extent: 背, 朝, 处于, 处, 地理, 地位, 方, 广大, and 距."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "业": "Characters:业",
+    "东": "Characters:东",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "乘": "Characters:乘",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "五": "Characters:五",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "会": "Characters:会",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "余": "Characters:余",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "便": "Characters:便",
+    "保": "Characters:保",
+    "候": "Characters:候",
+    "假": "Characters:假",
+    "做": "Characters:做",
+    "健": "Characters:健",
+    "傍": "Characters:傍",
+    "儿": "Characters:儿",
+    "允": "Characters:允",
+    "先": "Characters:先",
+    "公": "Characters:公",
+    "共": "Characters:共",
+    "关": "Characters:关",
+    "具": "Characters:具",
+    "内": "Characters:内",
+    "农": "Characters:农",
+    "出": "Characters:出",
+    "划": "Characters:划",
+    "利": "Characters:利",
+    "到": "Characters:到",
+    "制": "Characters:制",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "包": "Characters:包",
+    "化": "Characters:化",
+    "北": "Characters:北",
+    "区": "Characters:区",
+    "医": "Characters:医",
+    "卖": "Characters:卖",
+    "南": "Characters:南",
+    "博": "Characters:博",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "又": "Characters:又",
+    "双": "Characters:双",
+    "发": "Characters:发",
+    "受": "Characters:受",
+    "口": "Characters:口",
+    "只": "Characters:只",
+    "司": "Characters:司",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "听": "Characters:听",
+    "吸": "Characters:吸",
+    "呢": "Characters:呢",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "品": "Characters:品",
+    "响": "Characters:响",
+    "啊": "Characters:啊",
+    "善": "Characters:善",
+    "喜": "Characters:喜",
+    "喷": "Characters:喷",
+    "四": "Characters:四",
+    "园": "Characters:园",
+    "国": "Characters:国",
+    "图": "Characters:图",
+    "圆": "Characters:圆",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "块": "Characters:块",
+    "城": "Characters:城",
+    "堵": "Characters:堵",
+    "增": "Characters:增",
+    "处": "Characters:处",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "套": "Characters:套",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "季": "Characters:季",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "安": "Characters:安",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "室": "Characters:室",
+    "家": "Characters:家",
+    "宽": "Characters:宽",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "居": "Characters:居",
+    "展": "Characters:展",
+    "山": "Characters:山",
+    "差": "Characters:差",
+    "己": "Characters:己",
+    "市": "Characters:市",
+    "师": "Characters:师",
+    "带": "Characters:带",
+    "常": "Characters:常",
+    "干": "Characters:干",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "广": "Characters:广",
+    "店": "Characters:店",
+    "座": "Characters:座",
+    "建": "Characters:建",
+    "开": "Characters:开",
+    "异": "Characters:异",
+    "形": "Characters:形",
+    "影": "Characters:影",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "快": "Characters:快",
+    "态": "Characters:态",
+    "意": "Characters:意",
+    "愿": "Characters:愿",
+    "我": "Characters:我",
+    "房": "Characters:房",
+    "所": "Characters:所",
+    "护": "Characters:护",
+    "抽": "Characters:抽",
+    "据": "Characters:据",
+    "排": "Characters:排",
+    "操": "Characters:操",
+    "改": "Characters:改",
+    "放": "Characters:放",
+    "政": "Characters:政",
+    "教": "Characters:教",
+    "敞": "Characters:敞",
+    "散": "Characters:散",
+    "数": "Characters:数",
+    "整": "Characters:整",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "施": "Characters:施",
+    "日": "Characters:日",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "显": "Characters:显",
+    "晚": "Characters:晚",
+    "晨": "Characters:晨",
+    "景": "Characters:景",
+    "暴": "Characters:暴",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "朝": "Characters:朝",
+    "期": "Characters:期",
+    "末": "Characters:末",
+    "本": "Characters:本",
+    "机": "Characters:机",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "果": "Characters:果",
+    "栋": "Characters:栋",
+    "树": "Characters:树",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "根": "Characters:根",
+    "棒": "Characters:棒",
+    "欢": "Characters:欢",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "步": "Characters:步",
+    "段": "Characters:段",
+    "每": "Characters:每",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "泉": "Characters:泉",
+    "注": "Characters:注",
+    "洲": "Characters:洲",
+    "活": "Characters:活",
+    "清": "Characters:清",
+    "游": "Characters:游",
+    "湿": "Characters:湿",
+    "点": "Characters:点",
+    "烟": "Characters:烟",
+    "然": "Characters:然",
+    "片": "Characters:片",
+    "物": "Characters:物",
+    "特": "Characters:特",
+    "状": "Characters:状",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "百": "Characters:百",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "直": "Characters:直",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "社": "Characters:社",
+    "种": "Characters:种",
+    "积": "Characters:积",
+    "空": "Characters:空",
+    "站": "Characters:站",
+    "等": "Characters:等",
+    "筑": "Characters:筑",
+    "策": "Characters:策",
+    "管": "Characters:管",
+    "米": "Characters:米",
+    "约": "Characters:约",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "给": "Characters:给",
+    "缓": "Characters:缓",
+    "置": "Characters:置",
+    "老": "Characters:老",
+    "聊": "Characters:聊",
+    "肩": "Characters:肩",
+    "育": "Characters:育",
+    "背": "Characters:背",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "舞": "Characters:舞",
+    "荫": "Characters:荫",
+    "街": "Characters:街",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "观": "Characters:观",
+    "规": "Characters:规",
+    "视": "Characters:视",
+    "计": "Characters:计",
+    "让": "Characters:让",
+    "许": "Characters:许",
+    "设": "Characters:设",
+    "识": "Characters:识",
+    "试": "Characters:试",
+    "该": "Characters:该",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "课": "Characters:课",
+    "走": "Characters:走",
+    "赶": "Characters:赶",
+    "越": "Characters:越",
+    "足": "Characters:足",
+    "距": "Characters:距",
+    "路": "Characters:路",
+    "跳": "Characters:跳",
+    "身": "Characters:身",
+    "车": "Characters:车",
+    "边": "Characters:边",
+    "过": "Characters:过",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "通": "Characters:通",
+    "速": "Characters:速",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "采": "Characters:采",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "铁": "Characters:铁",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "间": "Characters:间",
+    "阔": "Characters:阔",
+    "阶": "Characters:阶",
+    "限": "Characters:限",
+    "随": "Characters:随",
+    "雨": "Characters:雨",
+    "静": "Characters:静",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "领": "Characters:领",
+    "风": "Characters:风",
+    "饼": "Characters:饼",
+    "馆": "Characters:馆",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "First HSK 5 places and geography lesson covering 17 spatial and regional terms.",
+      "focus": "Note 处于 + state/position (\"be in a state of\"), 朝 + direction (\"facing/toward\"), and 距 + place + distance (\"at a distance from\")."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2036",
+          "hanzi": "背",
+          "pinyin": "bèi",
+          "meaning_en": "back; to carry on the back",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb",
+            "adjective"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-2036-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你背得动这个包吗？",
+              "pinyin": "Nǐ bèi de dòng zhège bāo ma?",
+              "english": "Can you carry this bag on your back?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2036-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他背着一个大书包上学。",
+              "pinyin": "Tā bèi zhe yí ge dà shūbāo shàngxué.",
+              "english": "He carries a big schoolbag on his back to school.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2036
+            }
+          ]
+        },
+        {
+          "id": "w-2041",
+          "hanzi": "本地",
+          "pinyin": "běndì",
+          "meaning_en": "local",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-2041-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你是本地人吗？",
+              "pinyin": "Nǐ shì běndì rén ma?",
+              "english": "Are you a local?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2041-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家店主要卖本地水果。",
+              "pinyin": "Zhè jiā diàn zhǔyào mài běndì shuǐguǒ.",
+              "english": "This shop mainly sells locally grown fruit.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2041
+            }
+          ]
+        },
+        {
+          "id": "w-2116",
+          "hanzi": "场所",
+          "pinyin": "chǎngsuǒ",
+          "meaning_en": "place; location",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-2116-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里是公共场所。",
+              "pinyin": "Zhèlǐ shì gōnggòng chǎngsuǒ.",
+              "english": "This is a public place.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2116-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "多数室内公共场所对吸烟有限制。",
+              "pinyin": "Duōshù shìnèi gōnggòng chǎngsuǒ duì xīyān yǒu xiànzhì.",
+              "english": "Most indoor public places restrict smoking.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2116
+            }
+          ]
+        },
+        {
+          "id": "w-2121",
+          "hanzi": "朝",
+          "pinyin": "cháo",
+          "meaning_en": "toward; facing",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "preposition"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-2121-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "请朝这边看。",
+              "pinyin": "Qǐng cháo zhèbiān kàn.",
+              "english": "Please look this way.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2121-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "清晨，他朝着东方缓缓走去。",
+              "pinyin": "Qīng chén, tā cháo zhe dōngfāng huǎn huǎn zǒu qù.",
+              "english": "At dawn, he walked slowly toward the east.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2121
+            }
+          ]
+        },
+        {
+          "id": "w-2149",
+          "hanzi": "城区",
+          "pinyin": "chéngqū",
+          "meaning_en": "city district",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-2149-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我住在老城区。",
+              "pinyin": "Wǒ zhù zài lǎo chéngqū.",
+              "english": "I live in the old urban district.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2149-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "城市正在改善老城区的交通设施。",
+              "pinyin": "Chéngshì zhèngzài gǎishàn lǎo chéngqū de jiāotōng shèshī.",
+              "english": "The city is improving transportation facilities in older districts.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2149
+            }
+          ]
+        },
+        {
+          "id": "w-2181",
+          "hanzi": "处于",
+          "pinyin": "chǔyú",
+          "meaning_en": "to be in (some state, position, or condition)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-2181-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们处于什么位置？",
+              "pinyin": "Wǒmen chǔyú shénme wèizhì?",
+              "english": "Where are we situated?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2181-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "该地区目前处于快速发展阶段。",
+              "pinyin": "Gāi dìqū mùqián chǔyú kuàisù fāzhǎn jiēduàn.",
+              "english": "The region is currently in a phase of rapid development.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2181
+            }
+          ]
+        },
+        {
+          "id": "w-2182",
+          "hanzi": "处",
+          "pinyin": "chù",
+          "meaning_en": "place; office",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-2182-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你往高处走。",
+              "pinyin": "Nǐ wǎng gāo chù zǒu.",
+              "english": "Walk toward higher ground.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2182-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "远处有一座小山。",
+              "pinyin": "Yuǎn chù yǒu yī zuò xiǎo shān.",
+              "english": "There is a small hill in the distance.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2182
+            }
+          ]
+        },
+        {
+          "id": "w-2269",
+          "hanzi": "地理",
+          "pinyin": "dìlǐ",
+          "meaning_en": "geography",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-2269-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喜欢学地理吗？",
+              "pinyin": "Nǐ xǐhuan xué dìlǐ ma?",
+              "english": "Do you like studying geography?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2269-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "地理条件会影响一个地区的农业发展。",
+              "pinyin": "Dìlǐ tiáojiàn huì yǐngxiǎng yí ge dìqū de nóngyè fāzhǎn.",
+              "english": "Geographical conditions can influence a region's agricultural development.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2269
+            }
+          ]
+        },
+        {
+          "id": "w-2270",
+          "hanzi": "地面",
+          "pinyin": "dìmiàn",
+          "meaning_en": "floor",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-2270-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "地面有点儿湿。",
+              "pinyin": "Dìmiàn yǒudiǎnr shī.",
+              "english": "The floor is a bit wet.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2270-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "暴雨过后，地面上出现了大片积水。",
+              "pinyin": "Bàoyǔ guo hòu, dìmiàn shàng chūxiàn le dà piàn jī shuǐ.",
+              "english": "After the downpour, large puddles formed on the ground.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2270
+            }
+          ]
+        },
+        {
+          "id": "w-2271",
+          "hanzi": "地区",
+          "pinyin": "dìqū",
+          "meaning_en": "local",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-2271-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个地区很安静。",
+              "pinyin": "Zhège dìqū hěn ānjìng.",
+              "english": "This district is very quiet.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2271-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "不同地区的气候条件差异明显。",
+              "pinyin": "Bù tóng dìqū de qìhòu tiáojiàn chà yì míngxiǎn.",
+              "english": "Climate conditions vary significantly among regions.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2271
+            }
+          ]
+        },
+        {
+          "id": "w-2272",
+          "hanzi": "地位",
+          "pinyin": "dìwèi",
+          "meaning_en": "position",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-2272-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "她在公司地位很高。",
+              "pinyin": "Tā zài gōngsī dìwèi hěn gāo.",
+              "english": "She holds a high position in the company.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2272-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "教育在社会发展中具有重要地位。",
+              "pinyin": "Jiàoyù zài shèhuì fāzhǎn zhōng jùyǒu zhòngyào dìwèi.",
+              "english": "Education holds an important place in social development.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2272
+            }
+          ]
+        },
+        {
+          "id": "w-2338",
+          "hanzi": "方",
+          "pinyin": "fāng",
+          "meaning_en": "direction; square",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-2338-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这块饼干是方的。",
+              "pinyin": "Zhè kuài bǐnggān shì fāng de.",
+              "english": "This cookie is square.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2338-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "设计师采用了方的和圆的两种形状。",
+              "pinyin": "Shèjìshī cǎiyòng le fāng de hé yuán de liǎng zhǒng xíngzhuàng.",
+              "english": "The designer used two shapes: square and round.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2338
+            }
+          ]
+        },
+        {
+          "id": "w-2347",
+          "hanzi": "非洲",
+          "pinyin": "Fēizhōu",
+          "meaning_en": "Africa",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-2347-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你去过非洲吗？",
+              "pinyin": "Nǐ qù guo Fēizhōu ma?",
+              "english": "Have you ever been to Africa?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2347-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "非洲有许多不同的国家。",
+              "pinyin": "Fēizhōu yǒu xǔduō bù tóng de guójiā.",
+              "english": "There are many different countries in Africa.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2347
+            }
+          ]
+        },
+        {
+          "id": "w-2440",
+          "hanzi": "广场",
+          "pinyin": "guǎngchǎng",
+          "meaning_en": "public square; plaza",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-2440-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "广场上有很多人。",
+              "pinyin": "Guǎngchǎng shàng yǒu hěn duō rén.",
+              "english": "There are lots of people in the square.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2440-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "周末，居民常在城市广场参加活动。",
+              "pinyin": "Zhōumò, jūmín cháng zài chéngshì guǎngchǎng cānjiā huódòng.",
+              "english": "On weekends, residents often attend events in the city square.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2440
+            }
+          ]
+        },
+        {
+          "id": "w-2441",
+          "hanzi": "广大",
+          "pinyin": "guǎngdà",
+          "meaning_en": "vast; extensive; broad or large in number (of a group)",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-2441-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "请广大乘客保管好自己的随身物品。",
+              "pinyin": "Qǐng guǎngdà chéngkè bǎoguǎn hǎo zìjǐ de suíshēn wùpǐn.",
+              "english": "Passengers, please keep your belongings safe.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2441-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这一政策得到了广大居民的关注。",
+              "pinyin": "Zhè yī zhèng cè dédào le guǎngdà jūmín de guānzhù.",
+              "english": "The policy attracted widespread attention among residents.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2441
+            }
+          ]
+        },
+        {
+          "id": "w-2643",
+          "hanzi": "距",
+          "pinyin": "jù",
+          "meaning_en": "at a distance of",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-2643-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里距车站有多远？",
+              "pinyin": "Zhèlǐ jù chēzhàn yǒu duō yuǎn?",
+              "english": "How far is it from here to the station?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2643-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校距市中心大约三公里。",
+              "pinyin": "Xuéxiào jù shì zhōngxīn dàyuē sān gōnglǐ.",
+              "english": "The school is about three kilometers from the city center.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2643
+            }
+          ]
+        },
+        {
+          "id": "w-2671",
+          "hanzi": "空间",
+          "pinyin": "kōngjiān",
+          "meaning_en": "space; room",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-2671-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里有足够的空间吗？",
+              "pinyin": "Zhèlǐ yǒu zúgòu de kōngjiān ma?",
+              "english": "Is there enough space here?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2671-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新设计增加了房间的使用空间。",
+              "pinyin": "Xīn shèjì zēngjiā le fángjiān de shǐyòng kōngjiān.",
+              "english": "The new design increased the room's usable space.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2671
+            }
+          ]
+        },
+        {
+          "id": "w-1169",
+          "hanzi": "堵车",
+          "pinyin": "dǔchē",
+          "meaning_en": "traffic jam",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1169-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "又堵车了！",
+              "pinyin": "Yòu dǔchē le!",
+              "english": "Traffic is jammed again!",
+              "teaching_note": "Short Anki-focused spoken use of 堵车; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1169-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "下雨天这条路经常堵车。",
+              "pinyin": "Xià yǔ tiān zhè tiáo lù jīngcháng dǔchē.",
+              "english": "This road often gets congested when it rains.",
+              "teaching_note": "Plain descriptive or narrative use of 堵车; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1169
+            }
+          ]
+        },
+        {
+          "id": "w-1348",
+          "hanzi": "假日",
+          "pinyin": "jiàrì",
+          "meaning_en": "holiday; day off",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1348-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "假日有什么安排？",
+              "pinyin": "Jiàrì yǒu shénme ānpái?",
+              "english": "What are your holiday plans?",
+              "teaching_note": "Short Anki-focused spoken use of 假日; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1348-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "假日里公园有很多游客。",
+              "pinyin": "Jiàrì lǐ gōngyuán yǒu hěn duō yóukè.",
+              "english": "The park has many visitors on holidays.",
+              "teaching_note": "Plain descriptive or narrative use of 假日; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1348
+            }
+          ]
+        },
+        {
+          "id": "w-1792",
+          "hanzi": "细心",
+          "pinyin": "xìxīn",
+          "meaning_en": "careful; attentive",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1792-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你做事真细心。",
+              "pinyin": "Nǐ zuò shì zhēn xìxīn.",
+              "english": "You're very careful in your work.",
+              "teaching_note": "Short Anki-focused spoken use of 细心; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1792-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她是一位细心的医生。",
+              "pinyin": "Tā shì yí wèi xìxīn de yīshēng.",
+              "english": "She is a careful doctor.",
+              "teaching_note": "Plain descriptive or narrative use of 细心; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1792
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 背 (bèi)",
+        "explanation": "背 (bèi) means “back; to carry on the back” (noun).",
+        "example_id": "ex-2036-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 本地 (běndì)",
+        "explanation": "本地 (běndì) means “local” (noun).",
+        "example_id": "ex-2041-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2036-1",
+      "ex-2041-1",
+      "ex-2116-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "Why is the status of vibrant public spaces growing in urban life?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Because they serve the broad public’s spare-time life with convenient cultural and fitness venues.",
+          "explanation": "Paragraph 2 explains how plazas with libraries and fitness zones serve citizens’ spare-time life."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 距, 朝, and 广场 or 处于.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "新博物馆距中心广场不到一公里，门口正朝南，目前处于试开放阶段。",
+          "explanation": "Use distance, direction, and state verbs accurately."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which verb means \"to be in (a state/position)\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "处于",
+              "pinyin": "chǔyú",
+              "meaning_en": "be in a state"
+            },
+            {
+              "id": "b",
+              "hanzi": "朝",
+              "pinyin": "cháo",
+              "meaning_en": "facing"
+            },
+            {
+              "id": "c",
+              "hanzi": "距",
+              "pinyin": "jù",
+              "meaning_en": "distant from"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "处于 means to be in a state or position."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which noun means \"public square / plaza\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "城区",
+              "pinyin": "chéngqū",
+              "meaning_en": "city district"
+            },
+            {
+              "id": "b",
+              "hanzi": "广场",
+              "pinyin": "guǎngchǎng",
+              "meaning_en": "plaza"
+            },
+            {
+              "id": "c",
+              "hanzi": "地面",
+              "pinyin": "dìmiàn",
+              "meaning_en": "ground"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "广场 means public square or plaza."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which preposition means \"toward / facing\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "距",
+              "pinyin": "jù",
+              "meaning_en": "distant from"
+            },
+            {
+              "id": "b",
+              "hanzi": "朝",
+              "pinyin": "cháo",
+              "meaning_en": "toward/facing"
+            },
+            {
+              "id": "c",
+              "hanzi": "方",
+              "pinyin": "fāng",
+              "meaning_en": "direction/square"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "朝 means toward or facing."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Exploring the City Center and Geography Exhibition",
+        "context_en": "Two friends meet at a city plaza to visit a geography exhibition and talk about urban spaces.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "咱们现在所处的中心广场就在老城区里，距地铁站只有三百米，交通真方便！",
+            "pinyin": "Zánmen xiànzài suǒ chǔ de zhōngxīn guǎngchǎng jiù zài lǎo chéngqū lǐ, jù dìtiězhàn zhǐ yǒu sānbǎi mǐ, jiāotōng zhēn fāngbiàn!",
+            "english": "The central plaza where we are right now is right in the old city district, just 300 meters from the subway station—so convenient!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是啊，这片公共场所空间很开阔，本地居民和广大游客都喜欢朝喷泉这边散步。",
+            "pinyin": "Shì a, zhè piàn gōnggòng chǎngsuǒ kōngjiān hěn kāikuò, běndì jūmín hé guǎngdà yóukè dōu xǐhuan cháo pēnquán zhèbiān sànbù.",
+            "english": "Yes, this public space is very open; local residents and broad crowds of tourists all like strolling toward the fountain."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "前面那栋朝南的建筑就是地理博物馆，今天正好有非洲自然地理展！",
+            "pinyin": "Qiánmiàn nà dòng cháonán de jiànzhù jiùshì dìlǐ bówùguǎn, jīntiān zhènghǎo yǒu Fēizhōu zìrán dìlǐzhǎn!",
+            "english": "That south-facing building ahead is the geography museum—today there happens to be an African physical geography exhibition!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "太棒了！我背着相机呢，听说非洲很多地区在生态保护方面处于领先地位，正好去长长见识。",
+            "pinyin": "Tài bàng le! Wǒ bēizhe xiàngjī ne, tīngshuō Fēizhōu hěn duō dìqū zài shēngtài bǎohù fāngmiàn chǔyú lǐngxiān dìwèi, zhènghǎo qù zhǎngzhang jiànshi.",
+            "english": "Awesome! I’m carrying my camera on my back; I heard many regions in Africa hold a leading position in ecological protection, so it’s a great chance to broaden our horizons."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Stating position and status with 处于 + State/Position and 距 + Distance",
+          "explanation_en": "Use 处于 (\"be in a condition/stage/position\", formal) with nouns like 地位, 阶段, 状态, and 距 + place + distance.",
+          "pattern_hanzi": "<Subject> + 处于 + <State / Position> / 距 + <Place> + <Distance>",
+          "pattern_pinyin": "<Subject> + chǔyú + <State / Position> / jù + <Place> + <Distance>",
+          "pattern_pseudo_translation": "<Subject> + is in + <State / Position> / at distance from + <Place> + <Distance>",
+          "examples": [
+            {
+              "hanzi": "目前这个城区正处于快速发展的关键时期。",
+              "pinyin": "Mùqián zhège chéngqū zhèng chǔyú kuàisù fāzhǎn de guānjiàn shíqī.",
+              "english": "Currently this city district is in a crucial period of rapid development."
+            },
+            {
+              "hanzi": "新图书馆距学校大门不到五百米。",
+              "pinyin": "Xīn túshūguǎn jù xuéxiào dàmén bú dào wǔbǎi mǐ.",
+              "english": "The new library is less than 500 meters from the school’s main gate."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Indicating orientation and carrying: 朝 + Direction / 背 + Bag",
+          "explanation_en": "Use 朝 (\"facing / toward\", e.g. 朝东, 朝前走) and 背 (bēi, \"carry on the back\", vs. bèi, \"back/recite\").",
+          "pattern_hanzi": "朝 + <Direction> + 走 / 背着 + <Bag>",
+          "pattern_pinyin": "cháo + <Direction> + zǒu / bēizhe + <Bag>",
+          "pattern_pseudo_translation": "toward + <Direction> + walk / carrying on back + <Bag>",
+          "examples": [
+            {
+              "hanzi": "出了广场大门一直朝东走，就能看到车站。",
+              "pinyin": "Chū le guǎngchǎng dàmén yìzhí cháo dōng zǒu, jiù néng kàndào chēzhàn.",
+              "english": "Exiting the plaza gate and walking straight east, you’ll see the station."
+            },
+            {
+              "hanzi": "他背着双肩包站在地面平整的操场上。",
+              "pinyin": "Tā bēizhe shuāngjiānbāo zhàn zài dìmiàn píngzhěng de cāochǎng shàng.",
+              "english": "He stood on the smooth ground of the sports field carrying a backpack."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 本地, 场所, 处, 广大, and 方.",
+        "model": {
+          "hanzi": "这家本地老店在城区里有着很高的地位。",
+          "pinyin": "Zhè jiā běndì lǎodiàn zài chéngqū lǐ yǒuzhe hěn gāo de dìwèi.",
+          "english": "This local time-honored shop holds high standing in the city district."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say smoking is not allowed in indoor public places.",
+            "model_answer": {
+              "hanzi": "室内公共场所不允许抽烟。",
+              "pinyin": "Shìnèi gōnggòng chǎngsuǒ bù yǔnxǔ chōuyān.",
+              "english": "Smoking is not permitted in indoor public places."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say the new policy brought convenience to the broad public.",
+            "model_answer": {
+              "hanzi": "新政策给广大市民带来了实实在在的方便。",
+              "pinyin": "Xīn zhèngcè gěi guǎngdà shìmín dàilái le shíshízàizài de fāngbiàn.",
+              "english": "The new policy brought real convenience to the broad public."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say guests came from afar to visit this scenic spot.",
+            "model_answer": {
+              "hanzi": "许多客人从远方赶来参观这处风景区。",
+              "pinyin": "Xǔduō kèrén cóng yuǎnfāng gǎnlái cānguān zhè chù fēngjǐngqū.",
+              "english": "Many guests traveled from afar to visit this scenic spot."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Designing Livable City Plazas",
+        "paragraphs": [
+          {
+            "hanzi": "在现代城市规划中，公共空间的设计越来越受到重视。一个好的城市广场，不仅要地理位置便利、距居民区不远，还要有宽敞平整的地面和足够的树荫，让本地居民一年四季都愿意来这里散步聊天。",
+            "pinyin": "Zài xiàndài chéngshì guīhuà zhōng, gōnggòng kōngjiān de shèjì yuèláiyuè shòudào zhòngshì. Yí ge hǎo de chéngshì guǎngchǎng, bùjǐn yào dìlǐ wèizhì biànlì, jù jūmínqū bù yuǎn, hái yào yǒu kuānchang píngzhěng de dìmiàn hé zúgòu de shùyīn, ràng běndì jūmín yì nián sì jì dōu yuànyì lái zhèlǐ sànbù liáotiān.",
+            "english": "In modern urban planning, the design of public spaces is receiving increasing attention. A good city plaza needs not only a convenient geographic location not far from residential areas, but also wide, flat ground and enough shade so local residents want to stroll and chat here all year round."
+          },
+          {
+            "hanzi": "此外，许多城区还会根据不同地区的特点，在广场周边配套图书馆、健身区等文化场所，服务广大市民的业余生活。如今，这样的活力空间在城市生活中的地位越来越重要。",
+            "pinyin": "Cǐwài, xǔduō chéngqū hái huì gēnjù bùtóng dìqū de tèdiǎn, zài guǎngchǎng zhōubiān pèitào túshūguǎn, jiànshēnqū děng wénhuà chǎngsuǒ, fúwù guǎngdà shìmín de yèyú shēnghuó. Rújīn, zhèyàng de huólì kōngjiān zài chéngshì shēnghuó zhōng de dìwèi yuèláiyuè zhòngyào.",
+            "english": "Furthermore, many city districts add cultural venues like libraries and fitness zones around plazas based on regional traits, serving the broad public’s spare-time life. Today, such vibrant spaces hold an increasingly important status in urban life."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What physical features should a good city plaza have besides a convenient location?",
+            "answer_en": "Wide, flat ground and enough tree shade."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What cultural venues do many districts add around plazas?",
+            "answer_en": "Libraries and fitness zones (图书馆、健身区等)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe a plaza or neighborhood in your city using 城区, 广场, 空间, and 本地.",
+          "model_answer": {
+            "hanzi": "我住的城区中心有一个大广场，空间很开阔，每天傍晚都有很多本地居民在那里跳舞、散步。",
+            "pinyin": "Wǒ zhù de chéngqū zhōngxīn yǒu yí ge dà guǎngchǎng, kōngjiān hěn kāikuò, měitiān bàngwǎn dōu yǒu hěn duō běndì jūmín zài nàlǐ tiàowǔ, sànbù.",
+            "english": "In the center of my district there’s a big plaza with wide-open space; every evening many local residents dance and stroll there."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Give simple directions or describe location using 朝, 距, and 处于.",
+          "model_answer": {
+            "hanzi": "图书馆距公园只有五百米，出门朝北走就到了，它处于整条街最安静的地段。",
+            "pinyin": "Túshūguǎn jù gōngyuán zhǐ yǒu wǔbǎi mǐ, chūmén cháo běi zǒu jiù dào le, tā chǔyú zhěng tiáo jiē zuì ānjìng de dìduàn.",
+            "english": "The library is just 500 meters from the park—head north out the door and you’re there; it sits in the quietest section of the whole street."
+          }
+        }
+      ],
+      "common_pitfall": "背 has two common readings: bēi (1st tone, \"carry on one’s back\": 背书包) and bèi (4th tone, \"back / recite from memory\": 后背, 背课文).",
+      "pronunciation_focus": "处于 (chǔyú) moves from 3rd to 2nd tone; 广场 (guǎngchǎng) uses two third tones (spoken 2nd + 3rd).",
+      "review": {
+        "can_do": [
+          "Name urban and geographic spaces with 城区, 广场, 场所, 地区, 空间, and 本地.",
+          "Express location, distance, and status with 朝, 距, and 处于.",
+          "Use 地位, 广大, 地理, and 非洲."
+        ],
+        "entry_ids": [
+          2036,
+          2041,
+          2116,
+          2121,
+          2149,
+          2181,
+          2182,
+          2269,
+          2270,
+          2271,
+          2272,
+          2338,
+          2347,
+          2440,
+          2441,
+          2643,
+          2671
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-regions-cities-and-venues--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-regions-cities-and-venues--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-regions-cities-and-venues--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-regions-cities-and-venues--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Stating position and status with 处于 + State/Position and 距 + Distance",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-regions-cities-and-venues--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Indicating orientation and carrying: 朝 + Direction / 背 + Bag",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-regions-cities-and-venues--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-regions-cities-and-venues--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say smoking is not allowed in indoor public places.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-regions-cities-and-venues--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say the new policy brought convenience to the broad public.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-regions-cities-and-venues--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say guests came from afar to visit this scenic spot.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-regions-cities-and-venues--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-regions-cities-and-venues--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What physical features should a good city plaza have besides a convenient location?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-regions-cities-and-venues--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What cultural venues do many districts add around plazas?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-regions-cities-and-venues--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-regions-cities-and-venues--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe a plaza or neighborhood in your city using 城区, 广场, 空间, and 本地.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-regions-cities-and-venues--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Give simple directions or describe location using 朝, 距, and 处于.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-regions-cities-and-venues--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-regions-cities-and-venues--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-regions-cities-and-venues--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-regions-cities-and-venues--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-regions-cities-and-venues--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-regions-cities-and-venues--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to be in (a state/position)\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-regions-cities-and-venues--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"public square / plaza\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-regions-cities-and-venues--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which preposition means \"toward / facing\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-regions-cities-and-venues--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-regions-cities-and-venues--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

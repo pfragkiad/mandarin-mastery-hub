@@ -1,0 +1,1388 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-family-and-friends",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Introducing Family and Friends",
+    "subtitle": "Relationships, Relatives and Friendship",
+    "description": "Introduce family members, friends and people close to you.",
+    "slug": "family-and-friends"
+  },
+  "classification": {
+    "primary_topic_id": "family-relationships",
+    "topic_ids": [
+      "family-relationships",
+      "people-identity"
+    ],
+    "tags": [
+      "family",
+      "relationships"
+    ],
+    "course_topic_refs": [],
+    "subtopic_ids": [],
+    "primary_subtopic_id": null
+  },
+  "learning_objectives": [
+    "Identify common relatives and relationship words.",
+    "Introduce friends and family members.",
+    "Understand short descriptions of family life."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "Beginner Mandarin learners",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "东": "Characters:东",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "二": "Characters:二",
+    "五": "Characters:五",
+    "些": "Characters:些",
+    "人": "Characters:人",
+    "今": "Characters:今",
+    "他": "Characters:他",
+    "们": "Characters:们",
+    "会": "Characters:会",
+    "住": "Characters:住",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "做": "Characters:做",
+    "儿": "Characters:儿",
+    "八": "Characters:八",
+    "公": "Characters:公",
+    "几": "Characters:几",
+    "医": "Characters:医",
+    "十": "Characters:十",
+    "午": "Characters:午",
+    "去": "Characters:去",
+    "友": "Characters:友",
+    "司": "Characters:司",
+    "吗": "Characters:吗",
+    "和": "Characters:和",
+    "哥": "Characters:哥",
+    "唱": "Characters:唱",
+    "喜": "Characters:喜",
+    "四": "Characters:四",
+    "回": "Characters:回",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "坐": "Characters:坐",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "女": "Characters:女",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "妈": "Characters:妈",
+    "妹": "Characters:妹",
+    "姐": "Characters:姐",
+    "子": "Characters:子",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "家": "Characters:家",
+    "小": "Characters:小",
+    "岁": "Characters:岁",
+    "工": "Characters:工",
+    "市": "Characters:市",
+    "师": "Characters:师",
+    "年": "Characters:年",
+    "开": "Characters:开",
+    "弟": "Characters:弟",
+    "影": "Characters:影",
+    "很": "Characters:很",
+    "我": "Characters:我",
+    "文": "Characters:文",
+    "旁": "Characters:旁",
+    "星": "Characters:星",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "期": "Characters:期",
+    "校": "Characters:校",
+    "欢": "Characters:欢",
+    "歌": "Characters:歌",
+    "每": "Characters:每",
+    "火": "Characters:火",
+    "点": "Characters:点",
+    "爱": "Characters:爱",
+    "爸": "Characters:爸",
+    "猫": "Characters:猫",
+    "玩": "Characters:玩",
+    "现": "Characters:现",
+    "班": "Characters:班",
+    "生": "Characters:生",
+    "电": "Characters:电",
+    "男": "Characters:男",
+    "的": "Characters:的",
+    "看": "Characters:看",
+    "老": "Characters:老",
+    "西": "Characters:西",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "起": "Characters:起",
+    "超": "Characters:超",
+    "车": "Characters:车",
+    "边": "Characters:边",
+    "这": "Characters:这",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "院": "Characters:院",
+    "饭": "Characters:饭",
+    "主": "Characters:主",
+    "事": "Characters:事",
+    "份": "Characters:份",
+    "名": "Characters:名",
+    "所": "Characters:所",
+    "拥": "Characters:拥",
+    "物": "Characters:物",
+    "词": "Characters:词",
+    "语": "Characters:语",
+    "身": "Characters:身"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Introduce family members, friends and people close to you.",
+      "focus": "Identify common relatives and relationship words."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-001",
+          "hanzi": "爱",
+          "pinyin": "ài",
+          "meaning_en": "love; like",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "topic_ids": [
+            "family-relationships",
+            "qualities-feelings"
+          ],
+          "examples": [
+            {
+              "id": "ex-001-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我爱我的家。",
+              "pinyin": "wǒ ài wǒ de jiā.",
+              "english": "I love my family.",
+              "teaching_note": "爱 expresses strong affection here; 家 can refer both to the home and to one’s family."
+            },
+            {
+              "id": "ex-001-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "爸爸爱看中文电影。",
+              "pinyin": "bàba ài kàn Zhōngwén diànyǐng.",
+              "english": "Dad loves watching Chinese-language movies.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "family-relationships"
+        },
+        {
+          "id": "w-003",
+          "hanzi": "爸爸",
+          "pinyin": "bàba",
+          "meaning_en": "father",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "family-relationships",
+            "people-identity"
+          ],
+          "examples": [
+            {
+              "id": "ex-003-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我爸爸是老师。",
+              "pinyin": "wǒ bàba shì lǎoshī.",
+              "english": "My father is a teacher.",
+              "teaching_note": "爸爸 is a familiar kinship noun, and the possessive 的 is often omitted before close family terms."
+            },
+            {
+              "id": "ex-003-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "爸爸在家做饭。",
+              "pinyin": "bàba zài jiā zuò fàn.",
+              "english": "Dad is cooking at home.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "family-relationships"
+        },
+        {
+          "id": "w-032",
+          "hanzi": "弟弟",
+          "pinyin": "dìdi",
+          "meaning_en": "younger brother",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "family-relationships",
+            "people-identity"
+          ],
+          "examples": [
+            {
+              "id": "ex-032-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我弟弟十岁。",
+              "pinyin": "wǒ dìdi shí suì.",
+              "english": "My younger brother is ten.",
+              "teaching_note": "Age is commonly stated as person + number + 岁, without 是."
+            },
+            {
+              "id": "ex-032-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "弟弟和姐姐一起上学。",
+              "pinyin": "dìdi hé jiějie yìqǐ shàngxué.",
+              "english": "The younger brother and older sister go to school together.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 31
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "family-relationships"
+        },
+        {
+          "id": "w-048",
+          "hanzi": "儿子",
+          "pinyin": "érzi",
+          "meaning_en": "son",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "family-relationships",
+            "people-identity"
+          ],
+          "examples": [
+            {
+              "id": "ex-048-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我儿子喜欢猫。",
+              "pinyin": "wǒ érzi xǐhuan māo.",
+              "english": "My son likes cats.",
+              "teaching_note": "儿子 specifies one’s son; 喜欢 is followed by the thing liked."
+            },
+            {
+              "id": "ex-048-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "他的儿子今年上小学。",
+              "pinyin": "tā de érzi jīnnián shàng xiǎoxué.",
+              "english": "His son is attending primary school this year.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 48
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "family-relationships"
+        },
+        {
+          "id": "w-059",
+          "hanzi": "哥哥",
+          "pinyin": "gēge",
+          "meaning_en": "older brother",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "family-relationships",
+            "people-identity"
+          ],
+          "examples": [
+            {
+              "id": "ex-059-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我哥哥在工作。",
+              "pinyin": "wǒ gēge zài gōngzuò.",
+              "english": "My older brother is working.",
+              "teaching_note": "在 before a verb marks ongoing activity; the brother is working now."
+            },
+            {
+              "id": "ex-059-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "哥哥每天坐火车上班。",
+              "pinyin": "gēge měitiān zuò huǒchē shàngbān.",
+              "english": "The older brother takes the train to work every day.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 58
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "family-relationships"
+        },
+        {
+          "id": "w-068",
+          "hanzi": "孩子",
+          "pinyin": "háizi",
+          "meaning_en": "child",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "family-relationships",
+            "people-identity"
+          ],
+          "examples": [
+            {
+              "id": "ex-068-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "那个孩子五岁。",
+              "pinyin": "nàge háizi wǔ suì.",
+              "english": "That child is five years old.",
+              "teaching_note": "五岁 gives the child’s age; Chinese does not need a verb equivalent to “be.”"
+            },
+            {
+              "id": "ex-068-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "孩子们在学校学习。",
+              "pinyin": "háizimen zài xuéxiào xuéxí.",
+              "english": "The children study at school.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 68
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "family-relationships"
+        },
+        {
+          "id": "w-086",
+          "hanzi": "家",
+          "pinyin": "jiā",
+          "meaning_en": "home; family",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "classifier"
+          ],
+          "topic_ids": [
+            "family-relationships",
+            "home-objects"
+          ],
+          "examples": [
+            {
+              "id": "ex-086-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我现在回家。",
+              "pinyin": "wǒ xiànzài huí jiā.",
+              "english": "I am going home now.",
+              "teaching_note": "回家 means go back home, with no need for 在 before 家."
+            },
+            {
+              "id": "ex-086-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "他的家在学校旁边。",
+              "pinyin": "tā de jiā zài xuéxiào pángbiān.",
+              "english": "His home is next to the school.",
+              "teaching_note": "Here the target word refers to the place where he lives."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 86
+            }
+          ],
+          "pos_note": "Home/family noun; also a classifier for businesses/families.",
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "family-relationships"
+        },
+        {
+          "id": "w-087",
+          "hanzi": "家人",
+          "pinyin": "jiārén",
+          "meaning_en": "family members",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "family-relationships",
+            "people-identity"
+          ],
+          "examples": [
+            {
+              "id": "ex-087-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我的家人都很好。",
+              "pinyin": "wǒ de jiārén dōu hěn hǎo.",
+              "english": "My family members are all well.",
+              "teaching_note": "家人 refers to family members; 都 confirms that the whole group is doing well."
+            },
+            {
+              "id": "ex-087-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "星期天，他和家人一起去超市买东西。",
+              "pinyin": "xīngqītiān, tā hé jiārén yìqǐ qù chāoshì mǎi dōngxi.",
+              "english": "On Sunday, he went shopping at the supermarket with his family.",
+              "teaching_note": "The target word means family members collectively."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 87
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "family-relationships"
+        },
+        {
+          "id": "w-092",
+          "hanzi": "姐姐",
+          "pinyin": "jiějie",
+          "meaning_en": "older sister",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "family-relationships",
+            "people-identity"
+          ],
+          "examples": [
+            {
+              "id": "ex-092-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我姐姐会开车。",
+              "pinyin": "wǒ jiějie huì kāichē.",
+              "english": "My older sister can drive.",
+              "teaching_note": "会开车 indicates the learned ability to drive."
+            },
+            {
+              "id": "ex-092-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "姐姐每天上午八点去公司上班。",
+              "pinyin": "jiějie měitiān shàngwǔ bā diǎn qù gōngsī shàngbān.",
+              "english": "My older sister goes to work at the office at eight every morning.",
+              "teaching_note": "The family term can stand on its own when the relationship is understood."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 92
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "family-relationships"
+        },
+        {
+          "id": "w-114",
+          "hanzi": "妈妈",
+          "pinyin": "māma",
+          "meaning_en": "mother",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "family-relationships",
+            "people-identity"
+          ],
+          "examples": [
+            {
+              "id": "ex-114-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我妈妈是医生。",
+              "pinyin": "wǒ māma shì yīshēng.",
+              "english": "My mother is a doctor.",
+              "teaching_note": "妈妈 can be used directly before a description without a possessive 的."
+            },
+            {
+              "id": "ex-114-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "妈妈每天晚上和我一起读书。",
+              "pinyin": "māma měitiān wǎnshang hé wǒ yìqǐ dúshū.",
+              "english": "Mom reads with me every evening.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 114
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "family-relationships"
+        },
+        {
+          "id": "w-123",
+          "hanzi": "妹妹",
+          "pinyin": "mèimei",
+          "meaning_en": "younger sister",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "family-relationships",
+            "people-identity"
+          ],
+          "examples": [
+            {
+              "id": "ex-123-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我妹妹是学生。",
+              "pinyin": "wǒ mèimei shì xuéshēng.",
+              "english": "My younger sister is a student.",
+              "teaching_note": "妹妹 refers to one’s younger sister and is a familiar family term."
+            },
+            {
+              "id": "ex-123-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "妹妹每天和姐姐一起上学。",
+              "pinyin": "mèimei měitiān hé jiějie yìqǐ shàngxué.",
+              "english": "The younger sister goes to school with her older sister every day.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 123
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "family-relationships"
+        },
+        {
+          "id": "w-143",
+          "hanzi": "男朋友",
+          "pinyin": "nánpéngyou",
+          "meaning_en": "boyfriend",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "family-relationships",
+            "people-identity"
+          ],
+          "examples": [
+            {
+              "id": "ex-143-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "她的男朋友是医生。",
+              "pinyin": "tā de nánpéngyou shì yīshēng.",
+              "english": "Her boyfriend is a doctor.",
+              "teaching_note": "男朋友 ordinarily means boyfriend, not merely a male friend."
+            },
+            {
+              "id": "ex-143-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "她的男朋友在医院上班。",
+              "pinyin": "tā de nánpéngyou zài yīyuàn shàngbān.",
+              "english": "Her boyfriend works at a hospital.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 143
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "family-relationships"
+        },
+        {
+          "id": "w-153",
+          "hanzi": "女儿",
+          "pinyin": "nǚ'ér",
+          "meaning_en": "daughter",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "family-relationships",
+            "people-identity"
+          ],
+          "examples": [
+            {
+              "id": "ex-153-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我的女儿很喜欢书。",
+              "pinyin": "wǒ de nǚ'ér hěn xǐhuan shū.",
+              "english": "My daughter likes books very much.",
+              "teaching_note": "女儿 means daughter; 很喜欢 increases the strength of the preference."
+            },
+            {
+              "id": "ex-153-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "她的女儿今年五岁。",
+              "pinyin": "tā de nǚ'ér jīnnián wǔ suì.",
+              "english": "Her daughter is five years old this year.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 153
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "family-relationships"
+        },
+        {
+          "id": "w-154",
+          "hanzi": "女朋友",
+          "pinyin": "nǚpéngyou",
+          "meaning_en": "girlfriend",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "family-relationships",
+            "people-identity"
+          ],
+          "examples": [
+            {
+              "id": "ex-154-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "他的女朋友会说中文。",
+              "pinyin": "tā de nǚpéngyou huì shuō Zhōngwén.",
+              "english": "His girlfriend can speak Chinese.",
+              "teaching_note": "女朋友 normally identifies a romantic partner."
+            },
+            {
+              "id": "ex-154-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "他的女朋友也在这家公司工作。",
+              "pinyin": "tā de nǚpéngyou yě zài zhè jiā gōngsī gōngzuò.",
+              "english": "His girlfriend also works at this company.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 154
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "family-relationships"
+        },
+        {
+          "id": "w-156",
+          "hanzi": "朋友",
+          "pinyin": "péngyou",
+          "meaning_en": "friend",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "family-relationships",
+            "people-identity"
+          ],
+          "examples": [
+            {
+              "id": "ex-156-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "他是我的好朋友。",
+              "pinyin": "tā shì wǒ de hǎo péngyou.",
+              "english": "He is my good friend.",
+              "teaching_note": "好朋友 means a good or close friend, not a romantic partner."
+            },
+            {
+              "id": "ex-156-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "我的朋友住在学校旁边。",
+              "pinyin": "wǒ de péngyou zhù zài xuéxiào pángbiān.",
+              "english": "My friend lives next to the school.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 156
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "family-relationships"
+        },
+        {
+          "id": "w-235",
+          "hanzi": "小朋友",
+          "pinyin": "xiǎopéngyou",
+          "meaning_en": "child; little friend",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "family-relationships",
+            "people-identity"
+          ],
+          "examples": [
+            {
+              "id": "ex-235-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "这些小朋友在玩。",
+              "pinyin": "zhèxiē xiǎopéngyou zài wán.",
+              "english": "These children are playing.",
+              "teaching_note": "小朋友 is a friendly way to refer to young children."
+            },
+            {
+              "id": "ex-235-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "小朋友们每天上午在学校学习。",
+              "pinyin": "xiǎopéngyoumen měitiān shàngwǔ zài xuéxiào xuéxí.",
+              "english": "The children study at school every morning.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 235
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "family-relationships"
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "g-3",
+        "title": "Family terms as nouns",
+        "explanation": "A kinship term can follow a possessive pronoun directly.",
+        "example_id": "ex-003-1"
+      },
+      {
+        "id": "g-86",
+        "title": "Home or family",
+        "explanation": "The same noun can refer to a home or a family, depending on context.",
+        "example_id": "ex-086-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-001-1",
+      "ex-001-2",
+      "ex-003-1",
+      "ex-003-2"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "q-09-1",
+          "kind": "selection",
+          "prompt": "Which expression means “love”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "爱",
+              "pinyin": "ài"
+            },
+            {
+              "id": "b",
+              "hanzi": "男朋友",
+              "pinyin": "nánpéngyou"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "The correct vocabulary entry means “love; like”."
+        },
+        {
+          "id": "q-09-2",
+          "kind": "selection",
+          "prompt": "Which expression means “older sister”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "女儿",
+              "pinyin": "nǚ'ér"
+            },
+            {
+              "id": "b",
+              "hanzi": "姐姐",
+              "pinyin": "jiějie"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "The correct vocabulary entry means “older sister”."
+        },
+        {
+          "id": "q-09-3",
+          "kind": "selection",
+          "prompt": "Which expression means “child”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "小朋友",
+              "pinyin": "xiǎopéngyou"
+            },
+            {
+              "id": "b",
+              "hanzi": "女朋友",
+              "pinyin": "nǚpéngyou"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "The correct vocabulary entry means “child; little friend”."
+        },
+        {
+          "id": "q-09-4",
+          "kind": "comprehension",
+          "prompt": "In the example “我爱我的家。” (wǒ ài wǒ de jiā.), what is happening?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "I love my family.",
+          "explanation": "Use the complete sentence meaning as your guide."
+        },
+        {
+          "id": "q-09-5",
+          "kind": "production",
+          "prompt": "Write this in Mandarin: “Dad loves watching Chinese-language movies.”",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "爸爸爱看中文电影。 (bàba ài kàn Zhōngwén diànyǐng.)",
+          "explanation": "Compare your answer with the example and its tone-marked pinyin."
+        },
+        {
+          "id": "applied-reading-1",
+          "kind": "comprehension",
+          "prompt": "Reading comprehension: How many younger siblings does the speaker have?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Two.",
+          "explanation": "Check against the connected reading passage, not the vocabulary cards."
+        },
+        {
+          "id": "applied-reading-2",
+          "kind": "comprehension",
+          "prompt": "Reading comprehension: Who likes reading?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "The younger sister.",
+          "explanation": "Check against the connected reading passage, not the vocabulary cards."
+        },
+        {
+          "id": "applied-speaking-1",
+          "kind": "production",
+          "prompt": "Say this aloud: Introduce one family member.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "这是我妈妈。 (Zhè shì wǒ māma.) — This is my mom.",
+          "explanation": "Illustrative answer. Other natural responses may be correct."
+        },
+        {
+          "id": "applied-speaking-2",
+          "kind": "production",
+          "prompt": "Say this aloud: Ask how many people are in someone’s family.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "你家有几个人？ (Nǐ jiā yǒu jǐ ge rén?) — How many people are in your family?",
+          "explanation": "Illustrative answer. Other natural responses may be correct."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "vocabulary_display": "reference_only",
+      "dialogue": {
+        "title": "Introducing Family and Friends",
+        "context_en": "Two new classmates introduce the people in their families and clarify family relationships.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "你家有几个人？",
+            "pinyin": "Nǐ jiā yǒu jǐ ge rén?",
+            "english": "How many people are in your family?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "有四个人：爸爸、妈妈、姐姐和我。",
+            "pinyin": "Yǒu sì ge rén: bàba, māma, jiějie hé wǒ.",
+            "english": "Four: Dad, Mom, my older sister, and me."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "你姐姐是学生吗？",
+            "pinyin": "Nǐ jiějie shì xuéshēng ma?",
+            "english": "Is your older sister a student?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是，她在大学学习。",
+            "pinyin": "Shì, tā zài dàxué xuéxí.",
+            "english": "Yes, she studies at university."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Family ownership with 的 (de)",
+          "explanation_en": "Use 的 (de) after a possessor when emphasizing whose person or thing it is. In close family relationships 的 is often omitted in natural speech.",
+          "examples": [
+            {
+              "hanzi": "这是我的哥哥。",
+              "pinyin": "Zhè shì wǒ de gēge.",
+              "english": "This is my older brother."
+            },
+            {
+              "hanzi": "我妈妈在家。",
+              "pinyin": "Wǒ māma zài jiā.",
+              "english": "My mom is at home."
+            }
+          ],
+          "pattern_hanzi": "人 + 的 + 名词",
+          "pattern_pinyin": "rén + de + míngcí",
+          "pattern_pseudo_translation": "<person> + 的 + <noun>"
+        },
+        {
+          "id": "pattern-2",
+          "title": "Introducing a relationship",
+          "explanation_en": "是 (shì) identifies someone; 有 (yǒu) tells what people or things someone has. Keep the predicates distinct.",
+          "examples": [
+            {
+              "hanzi": "她是我妹妹。",
+              "pinyin": "Tā shì wǒ mèimei.",
+              "english": "She is my younger sister."
+            },
+            {
+              "hanzi": "我有两个孩子。",
+              "pinyin": "Wǒ yǒu liǎng ge háizi.",
+              "english": "I have two children."
+            }
+          ],
+          "pattern_hanzi": "主语 + 是 + 身份 / 主语 + 有 + 所拥有的事物",
+          "pattern_pinyin": "zhǔyǔ + shì + shēnfèn / zhǔyǔ + yǒu + suǒ yǒngyǒu de shìwù",
+          "pattern_pseudo_translation": "<subject> + 是 + <identity> / <subject> + 有 + <thing owned>"
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Change the family relationship in your introduction.",
+        "model": {
+          "hanzi": "这是我姐姐。",
+          "pinyin": "Zhè shì wǒ jiějie.",
+          "english": "This is my older sister."
+        },
+        "substitutions": [
+          {
+            "cue_en": "younger brother",
+            "model_answer": {
+              "hanzi": "这是我弟弟。",
+              "pinyin": "Zhè shì wǒ dìdi.",
+              "english": "This is my younger brother."
+            },
+            "id": "build-sub-01"
+          },
+          {
+            "cue_en": "older brother",
+            "model_answer": {
+              "hanzi": "这是我哥哥。",
+              "pinyin": "Zhè shì wǒ gēge.",
+              "english": "This is my older brother."
+            },
+            "id": "build-sub-02"
+          }
+        ]
+      },
+      "reading": {
+        "title": "A short connected story",
+        "paragraphs": [
+          {
+            "hanzi": "我有一个弟弟，也有一个妹妹。弟弟喜欢唱歌，妹妹喜欢看书。我们都是好朋友。",
+            "pinyin": "Wǒ yǒu yí ge dìdi, yě yǒu yí ge mèimei. Dìdi xǐhuan chàng gē, mèimei xǐhuan kàn shū. Wǒmen dōu shì hǎo péngyou.",
+            "english": "I have a younger brother and a younger sister. My brother likes singing, and my sister likes reading. We are all good friends."
+          }
+        ],
+        "questions": [
+          {
+            "prompt_en": "How many younger siblings does the speaker have?",
+            "answer_en": "Two.",
+            "id": "reading-q-01"
+          },
+          {
+            "prompt_en": "Who likes reading?",
+            "answer_en": "The younger sister.",
+            "id": "reading-q-02"
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Introduce one family member.",
+          "model_answer": {
+            "hanzi": "这是我妈妈。",
+            "pinyin": "Zhè shì wǒ māma.",
+            "english": "This is my mom."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Ask how many people are in someone’s family.",
+          "model_answer": {
+            "hanzi": "你家有几个人？",
+            "pinyin": "Nǐ jiā yǒu jǐ ge rén?",
+            "english": "How many people are in your family?"
+          }
+        }
+      ],
+      "common_pitfall": "哥哥 (gēge) is an older brother; 弟弟 (dìdi) is a younger brother. Do not use them interchangeably.",
+      "pronunciation_focus": "Many kinship words reduplicate with a neutral second syllable: māma, bàba, gēge, dìdi.",
+      "review": {
+        "can_do": [
+          "Identify common relatives and relationship words.",
+          "Introduce friends and family members.",
+          "Understand short descriptions of family life."
+        ],
+        "entry_ids": [
+          3,
+          31,
+          58,
+          68,
+          86,
+          92,
+          114,
+          123,
+          156
+        ]
+      }
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-family-and-friends--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-family-and-friends--dialogue",
+            "kind": "section",
+            "label": "Understand the conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-family-and-friends--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-family-and-friends--pattern--pattern-1",
+            "kind": "section",
+            "label": "Apply: Family ownership with 的 (de)",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-family-and-friends--pattern--pattern-2",
+            "kind": "section",
+            "label": "Apply: Introducing a relationship",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-family-and-friends--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-family-and-friends--build--build-sub-01",
+            "kind": "reveal",
+            "label": "Build a sentence: younger brother",
+            "optional": false,
+            "target_id": "build-sub-01"
+          },
+          {
+            "id": "topic-family-and-friends--build--build-sub-02",
+            "kind": "reveal",
+            "label": "Build a sentence: older brother",
+            "optional": false,
+            "target_id": "build-sub-02"
+          }
+        ]
+      },
+      {
+        "id": "topic-family-and-friends--section--reading",
+        "section_key": "reading",
+        "title": "Reading comprehension",
+        "checkpoints": [
+          {
+            "id": "topic-family-and-friends--read--reading-q-01",
+            "kind": "question",
+            "label": "How many younger siblings does the speaker have?",
+            "optional": false,
+            "target_id": "reading-q-01"
+          },
+          {
+            "id": "topic-family-and-friends--read--reading-q-02",
+            "kind": "question",
+            "label": "Who likes reading?",
+            "optional": false,
+            "target_id": "reading-q-02"
+          }
+        ]
+      },
+      {
+        "id": "topic-family-and-friends--section--speaking",
+        "section_key": "speaking",
+        "title": "Speaking practice",
+        "checkpoints": [
+          {
+            "id": "topic-family-and-friends--speak--speaking-1",
+            "kind": "speaking",
+            "label": "Introduce one family member.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-family-and-friends--speak--speaking-2",
+            "kind": "speaking",
+            "label": "Ask how many people are in someone’s family.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-family-and-friends--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Common pitfalls",
+        "checkpoints": [
+          {
+            "id": "topic-family-and-friends--pitfall",
+            "kind": "section",
+            "label": "Recognize the common pitfall",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-family-and-friends--section--pronunciation",
+        "section_key": "pronunciation",
+        "title": "Pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-family-and-friends--pronunciation",
+            "kind": "section",
+            "label": "Practice the pronunciation focus",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-family-and-friends--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-family-and-friends--review",
+            "kind": "review",
+            "label": "Complete the review checklist",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-family-and-friends--section--practice",
+        "section_key": "practice",
+        "title": "Practice & optional recall quizzes",
+        "checkpoints": [
+          {
+            "id": "topic-family-and-friends--quiz--q-09-1",
+            "kind": "practice",
+            "label": "Which expression means “love”?",
+            "optional": true,
+            "target_id": "q-09-1"
+          },
+          {
+            "id": "topic-family-and-friends--quiz--q-09-2",
+            "kind": "practice",
+            "label": "Which expression means “older sister”?",
+            "optional": true,
+            "target_id": "q-09-2"
+          },
+          {
+            "id": "topic-family-and-friends--quiz--q-09-3",
+            "kind": "practice",
+            "label": "Which expression means “child”?",
+            "optional": true,
+            "target_id": "q-09-3"
+          },
+          {
+            "id": "topic-family-and-friends--quiz--q-09-4",
+            "kind": "practice",
+            "label": "In the example “我爱我的家。” (wǒ ài wǒ de jiā.), what is happening?",
+            "optional": false,
+            "target_id": "q-09-4"
+          },
+          {
+            "id": "topic-family-and-friends--quiz--q-09-5",
+            "kind": "practice",
+            "label": "Write this in Mandarin: “Dad loves watching Chinese-language movies.”",
+            "optional": false,
+            "target_id": "q-09-5"
+          },
+          {
+            "id": "topic-family-and-friends--quiz--applied-reading-1",
+            "kind": "practice",
+            "label": "Reading comprehension: How many younger siblings does the speaker have?",
+            "optional": false,
+            "target_id": "applied-reading-1"
+          },
+          {
+            "id": "topic-family-and-friends--quiz--applied-reading-2",
+            "kind": "practice",
+            "label": "Reading comprehension: Who likes reading?",
+            "optional": false,
+            "target_id": "applied-reading-2"
+          },
+          {
+            "id": "topic-family-and-friends--quiz--applied-speaking-1",
+            "kind": "practice",
+            "label": "Say this aloud: Introduce one family member.",
+            "optional": false,
+            "target_id": "applied-speaking-1"
+          },
+          {
+            "id": "topic-family-and-friends--quiz--applied-speaking-2",
+            "kind": "practice",
+            "label": "Say this aloud: Ask how many people are in someone’s family.",
+            "optional": false,
+            "target_id": "applied-speaking-2"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 25
+}

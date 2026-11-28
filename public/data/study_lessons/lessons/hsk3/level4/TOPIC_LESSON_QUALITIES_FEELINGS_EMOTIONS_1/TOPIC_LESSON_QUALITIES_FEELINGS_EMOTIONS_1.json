@@ -1,0 +1,1520 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-positive-feelings-and-attitudes",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Positive Feelings & Attitudes",
+    "subtitle": "Being moved, proud, worried, shy, or regretful",
+    "description": "Express inner feelings and reactions including annoyance, worry, emotion, shyness, regret, doubt, excitement, and pride.",
+    "slug": "hsk4-positive-feelings-and-attitudes"
+  },
+  "classification": {
+    "primary_topic_id": "qualities-feelings",
+    "topic_ids": [
+      "qualities-feelings"
+    ],
+    "tags": [
+      "emotions",
+      "feelings",
+      "psychology"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "emotions-attitudes",
+    "subtopic_ids": [
+      "emotions-attitudes"
+    ]
+  },
+  "learning_objectives": [
+    "Distinguish 感-family words: 感动, 感觉, 感情, 感人, and 感受.",
+    "Express positive pride and excitement: 得意, 激动, and 骄傲.",
+    "Express worry, shyness, regret, and doubt: 烦, 烦恼, 害羞, 后悔, and 怀疑."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "万": "Characters:万",
+    "上": "Characters:上",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "业": "Characters:业",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "之": "Characters:之",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "乡": "Characters:乡",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "付": "Characters:付",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "伍": "Characters:伍",
+    "会": "Characters:会",
+    "住": "Characters:住",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "信": "Characters:信",
+    "傲": "Characters:傲",
+    "儿": "Characters:儿",
+    "充": "Characters:充",
+    "入": "Characters:入",
+    "全": "Characters:全",
+    "其": "Characters:其",
+    "写": "Characters:写",
+    "决": "Characters:决",
+    "冷": "Characters:冷",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "刚": "Characters:刚",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "功": "Characters:功",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "勇": "Characters:勇",
+    "十": "Characters:十",
+    "千": "Characters:千",
+    "半": "Characters:半",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "友": "Characters:友",
+    "反": "Characters:反",
+    "发": "Characters:发",
+    "受": "Characters:受",
+    "只": "Characters:只",
+    "台": "Characters:台",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "听": "Characters:听",
+    "告": "Characters:告",
+    "员": "Characters:员",
+    "呢": "Characters:呢",
+    "和": "Characters:和",
+    "哪": "Characters:哪",
+    "喜": "Characters:喜",
+    "困": "Characters:困",
+    "在": "Characters:在",
+    "夕": "Characters:夕",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "失": "Characters:失",
+    "女": "Characters:女",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "子": "Characters:子",
+    "季": "Characters:季",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "害": "Characters:害",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "对": "Characters:对",
+    "封": "Characters:封",
+    "小": "Characters:小",
+    "尝": "Characters:尝",
+    "就": "Characters:就",
+    "工": "Characters:工",
+    "己": "Characters:己",
+    "师": "Characters:师",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "弃": "Characters:弃",
+    "当": "Characters:当",
+    "录": "Characters:录",
+    "影": "Characters:影",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "志": "Characters:志",
+    "怀": "Characters:怀",
+    "怎": "Characters:怎",
+    "息": "Characters:息",
+    "恼": "Characters:恼",
+    "悔": "Characters:悔",
+    "您": "Characters:您",
+    "情": "Characters:情",
+    "惜": "Characters:惜",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "愿": "Characters:愿",
+    "慢": "Characters:慢",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "所": "Characters:所",
+    "才": "Characters:才",
+    "扬": "Characters:扬",
+    "找": "Characters:找",
+    "把": "Characters:把",
+    "挚": "Characters:挚",
+    "挺": "Characters:挺",
+    "支": "Characters:支",
+    "收": "Characters:收",
+    "放": "Characters:放",
+    "故": "Characters:故",
+    "敢": "Characters:敢",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "春": "Characters:春",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "本": "Characters:本",
+    "村": "Characters:村",
+    "来": "Characters:来",
+    "极": "Characters:极",
+    "林": "Characters:林",
+    "果": "Characters:果",
+    "校": "Characters:校",
+    "棒": "Characters:棒",
+    "欢": "Characters:欢",
+    "母": "Characters:母",
+    "比": "Characters:比",
+    "毕": "Characters:毕",
+    "气": "Characters:气",
+    "汉": "Characters:汉",
+    "没": "Characters:没",
+    "活": "Characters:活",
+    "消": "Characters:消",
+    "深": "Characters:深",
+    "满": "Characters:满",
+    "演": "Characters:演",
+    "激": "Characters:激",
+    "点": "Characters:点",
+    "烦": "Characters:烦",
+    "父": "Characters:父",
+    "片": "Characters:片",
+    "特": "Characters:特",
+    "猜": "Characters:猜",
+    "现": "Characters:现",
+    "珍": "Characters:珍",
+    "班": "Characters:班",
+    "球": "Characters:球",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "留": "Characters:留",
+    "疑": "Characters:疑",
+    "的": "Characters:的",
+    "直": "Characters:直",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "笑": "Characters:笑",
+    "等": "Characters:等",
+    "算": "Characters:算",
+    "篮": "Characters:篮",
+    "纪": "Characters:纪",
+    "绩": "Characters:绩",
+    "缩": "Characters:缩",
+    "羞": "Characters:羞",
+    "老": "Characters:老",
+    "考": "Characters:考",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "聊": "Characters:聊",
+    "肯": "Characters:肯",
+    "能": "Characters:能",
+    "脑": "Characters:脑",
+    "脸": "Characters:脸",
+    "自": "Characters:自",
+    "节": "Characters:节",
+    "苦": "Characters:苦",
+    "表": "Characters:表",
+    "被": "Characters:被",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "觉": "Characters:觉",
+    "言": "Characters:言",
+    "认": "Characters:认",
+    "让": "Characters:让",
+    "记": "Characters:记",
+    "讲": "Characters:讲",
+    "识": "Characters:识",
+    "诉": "Characters:诉",
+    "试": "Characters:试",
+    "语": "Characters:语",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "谈": "Characters:谈",
+    "谜": "Characters:谜",
+    "谢": "Characters:谢",
+    "赛": "Characters:赛",
+    "起": "Characters:起",
+    "辛": "Characters:辛",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "退": "Characters:退",
+    "遇": "Characters:遇",
+    "道": "Characters:道",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "间": "Characters:间",
+    "队": "Characters:队",
+    "难": "Characters:难",
+    "露": "Characters:露",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "骄": "Characters:骄",
+    "鼓": "Characters:鼓"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "First emotion lesson focusing on 13 HSK 4 feeling and attitude words.",
+      "focus": "Compare 感动 (be moved) vs. 感人 (moving/touching, describing a story/movie), and 骄傲 (proud of achievement, or arrogant) vs. 得意 (smug/pleased with oneself)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1145",
+          "hanzi": "得意",
+          "pinyin": "déyì",
+          "meaning_en": "proud of oneself; pleased",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-1145-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你很得意吗？",
+              "pinyin": "Nǐ hěn déyì ma?",
+              "english": "Are you pleased with yourself?",
+              "teaching_note": "Short Anki-focused spoken use of 得意; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1145-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "比赛成功后，他十分得意。",
+              "pinyin": "Bǐsài chénggōng hòu, tā shífēn déyì.",
+              "english": "He was very proud after winning the match.",
+              "teaching_note": "Plain descriptive or narrative use of 得意; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1145
+            }
+          ]
+        },
+        {
+          "id": "w-1190",
+          "hanzi": "烦",
+          "pinyin": "fán",
+          "meaning_en": "annoyed; troublesome",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-1190-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "真烦！",
+              "pinyin": "Zhēn fán!",
+              "english": "How annoying!",
+              "teaching_note": "Short Anki-focused spoken use of 烦; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1190-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作上的事让他很烦。",
+              "pinyin": "Gōngzuò shàng de shì ràng tā hěn fán.",
+              "english": "Things at work are really bothering him.",
+              "teaching_note": "Written use of 烦; editorial revision, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1190
+            }
+          ]
+        },
+        {
+          "id": "w-1191",
+          "hanzi": "烦恼",
+          "pinyin": "fánnǎo",
+          "meaning_en": "worry; troubles",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-1191-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "有什么烦恼吗？",
+              "pinyin": "Yǒu shénme fánnǎo ma?",
+              "english": "What's troubling you?",
+              "teaching_note": "Short Anki-focused spoken use of 烦恼; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1191-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她把自己的烦恼告诉朋友。",
+              "pinyin": "Tā bǎ zìjǐ de fánnǎo gàosu péngyou.",
+              "english": "She told her friend about her worries.",
+              "teaching_note": "Plain descriptive or narrative use of 烦恼; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1191
+            }
+          ]
+        },
+        {
+          "id": "w-1228",
+          "hanzi": "感动",
+          "pinyin": "gǎndòng",
+          "meaning_en": "be moved; touched",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-1228-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "太感动了！",
+              "pinyin": "Tài gǎndòng le!",
+              "english": "That's so touching!",
+              "teaching_note": "Short Anki-focused spoken use of 感动; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1228-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她的故事让我很感动。",
+              "pinyin": "Tā de gùshi ràng wǒ hěn gǎndòng.",
+              "english": "Her story moved me greatly.",
+              "teaching_note": "Plain descriptive or narrative use of 感动; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1228
+            }
+          ]
+        },
+        {
+          "id": "w-1229",
+          "hanzi": "感觉",
+          "pinyin": "gǎnjué",
+          "meaning_en": "feel; feeling",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-1229-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你有什么感觉？",
+              "pinyin": "Nǐ yǒu shénme gǎnjué?",
+              "english": "How do you feel?",
+              "teaching_note": "Short Anki-focused spoken use of 感觉; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1229-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我感觉今天比昨天冷。",
+              "pinyin": "Wǒ gǎnjué jīntiān bǐ zuótiān lěng.",
+              "english": "I feel it's colder today than yesterday.",
+              "teaching_note": "Plain descriptive or narrative use of 感觉; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1229
+            }
+          ]
+        },
+        {
+          "id": "w-1230",
+          "hanzi": "感情",
+          "pinyin": "gǎnqíng",
+          "meaning_en": "emotion; affection",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-1230-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "感情好吗？",
+              "pinyin": "Gǎnqíng hǎo ma?",
+              "english": "Is your relationship good?",
+              "teaching_note": "Short Anki-focused spoken use of 感情; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1230-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们之间有很深的感情。",
+              "pinyin": "Tāmen zhījiān yǒu hěn shēn de gǎnqíng.",
+              "english": "They have deep affection for each other.",
+              "teaching_note": "Plain descriptive or narrative use of 感情; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1230
+            }
+          ]
+        },
+        {
+          "id": "w-1231",
+          "hanzi": "感人",
+          "pinyin": "gǎnrén",
+          "meaning_en": "moving; touching",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-1231-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个故事真感人！",
+              "pinyin": "Zhège gùshi zhēn gǎnrén!",
+              "english": "That story is so moving!",
+              "teaching_note": "Short Anki-focused spoken use of 感人; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1231-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这部电影的故事很感人。",
+              "pinyin": "Zhè bù diànyǐng de gùshi hěn gǎnrén.",
+              "english": "This film has a touching story.",
+              "teaching_note": "Plain descriptive or narrative use of 感人; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1231
+            }
+          ]
+        },
+        {
+          "id": "w-1232",
+          "hanzi": "感受",
+          "pinyin": "gǎnshòu",
+          "meaning_en": "experience; feel",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-1232-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的感受是什么？",
+              "pinyin": "Nǐ de gǎnshòu shì shénme?",
+              "english": "What was your experience?",
+              "teaching_note": "Short Anki-focused spoken use of 感受; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1232-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他谈了学习汉语的感受。",
+              "pinyin": "Tā tán le xuéxí Hànyǔ de gǎnshòu.",
+              "english": "He talked about his experience of learning Chinese.",
+              "teaching_note": "Plain descriptive or narrative use of 感受; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1232
+            }
+          ]
+        },
+        {
+          "id": "w-1284",
+          "hanzi": "害羞",
+          "pinyin": "hàixiū",
+          "meaning_en": "shy; bashful",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-1284-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "她有点儿害羞。",
+              "pinyin": "Tā yǒudiǎnr hàixiū.",
+              "english": "She's a little shy.",
+              "teaching_note": "Short Anki-focused spoken use of 害羞; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1284-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "那个孩子见到不认识的人会害羞。",
+              "pinyin": "Nàge háizi jiàn dào bú rènshi de rén huì hàixiū.",
+              "english": "That child gets shy around people they do not know.",
+              "teaching_note": "Plain written/descriptive use of 害羞; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1284
+            }
+          ]
+        },
+        {
+          "id": "w-1296",
+          "hanzi": "后悔",
+          "pinyin": "hòuhuǐ",
+          "meaning_en": "regret",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-1296-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "后悔了吗？",
+              "pinyin": "Hòuhuǐ le ma?",
+              "english": "Do you regret it?",
+              "teaching_note": "Short Anki-focused spoken use of 后悔; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1296-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他后悔没有早点出门。",
+              "pinyin": "Tā hòuhuǐ méiyǒu zǎo diǎn chūmén.",
+              "english": "He regrets not leaving earlier.",
+              "teaching_note": "Plain descriptive or narrative use of 后悔; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1296
+            }
+          ]
+        },
+        {
+          "id": "w-1303",
+          "hanzi": "怀疑",
+          "pinyin": "huáiyí",
+          "meaning_en": "doubt; suspect",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-1303-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你怀疑我吗？",
+              "pinyin": "Nǐ huáiyí wǒ ma?",
+              "english": "Do you suspect me?",
+              "teaching_note": "Short Anki-focused spoken use of 怀疑; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1303-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他怀疑这个消息不是真的。",
+              "pinyin": "Tā huáiyí zhège xiāoxi bú shì zhēn de.",
+              "english": "He doubts that this news is true.",
+              "teaching_note": "Plain descriptive or narrative use of 怀疑; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1303
+            }
+          ]
+        },
+        {
+          "id": "w-1324",
+          "hanzi": "激动",
+          "pinyin": "jīdòng",
+          "meaning_en": "excited; moved",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-1324-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "太激动了！",
+              "pinyin": "Tài jīdòng le!",
+              "english": "I'm so excited!",
+              "teaching_note": "Short Anki-focused spoken use of 激动; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1324-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "听到好消息他十分激动。",
+              "pinyin": "Tīng dào hǎo xiāoxi tā shífēn jīdòng.",
+              "english": "He was very excited to hear the good news.",
+              "teaching_note": "Plain descriptive or narrative use of 激动; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1324
+            }
+          ]
+        },
+        {
+          "id": "w-1372",
+          "hanzi": "骄傲",
+          "pinyin": "jiāo’ào",
+          "meaning_en": "proud; arrogant",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "noun"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-1372-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你觉得很骄傲吗？",
+              "pinyin": "Nǐ juéde hěn jiāo’ào ma?",
+              "english": "Do you feel proud?",
+              "teaching_note": "Short Anki-focused spoken use of 骄傲; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1372-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "父母为孩子的成绩感到骄傲。",
+              "pinyin": "Fùmǔ wèi háizi de chéngjì gǎndào jiāo’ào.",
+              "english": "The parents feel proud of their child's grades.",
+              "teaching_note": "Plain descriptive or narrative use of 骄傲; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1372
+            }
+          ]
+        },
+        {
+          "id": "w-0522",
+          "hanzi": "比赛",
+          "pinyin": "bǐsài",
+          "meaning_en": "competition; match; compete",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "examples": [
+            {
+              "id": "ex-0522-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你参加比赛吗？",
+              "pinyin": "nǐ cānjiā bǐsài ma?",
+              "english": "Are you entering the competition?",
+              "teaching_note": "Short everyday spoken use of 比赛."
+            },
+            {
+              "id": "ex-0522-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校明天有篮球比赛。",
+              "pinyin": "xuéxiào míngtiān yǒu lánqiú bǐsài.",
+              "english": "The school has a basketball match tomorrow.",
+              "teaching_note": "Editorially revised for a cumulative HSK 1–3 vocabulary ceiling while preserving the intended headword sense."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 522
+            }
+          ]
+        },
+        {
+          "id": "w-0694",
+          "hanzi": "季节",
+          "pinyin": "jìjié",
+          "meaning_en": "season of year",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0694-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你最喜欢哪个季节？",
+              "pinyin": "nǐ zuì xǐhuan nǎge jìjié?",
+              "english": "Which season do you like best?",
+              "teaching_note": "Short everyday spoken use of 季节."
+            },
+            {
+              "id": "ex-0694-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "春天是我最喜欢的季节。",
+              "pinyin": "chūntiān shì wǒ zuì xǐhuan de jìjié.",
+              "english": "Spring is my favorite season.",
+              "teaching_note": "Simple descriptive or narrative use of 季节."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 694
+            }
+          ]
+        },
+        {
+          "id": "w-0941",
+          "hanzi": "用",
+          "pinyin": "yòng",
+          "meaning_en": "use; employ",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0941-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个怎么用？",
+              "pinyin": "zhège zěnme yòng?",
+              "english": "How do you use this?",
+              "teaching_note": "Short everyday spoken use of 用."
+            },
+            {
+              "id": "ex-0941-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生用电脑学习汉语。",
+              "pinyin": "xuéshēng yòng diànnǎo xuéxí Hànyǔ.",
+              "english": "The student uses a computer to learn Chinese.",
+              "teaching_note": "Simple descriptive or narrative use of 用."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 941
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 得意 (déyì)",
+        "explanation": "得意 (déyì) means “proud of oneself; pleased” (adjective).",
+        "example_id": "ex-1145-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 烦 (fán)",
+        "explanation": "烦 (fán) means “annoyed; troublesome” (adjective).",
+        "example_id": "ex-1190-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1145-1",
+      "ex-1190-1",
+      "ex-1191-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What contrast in feelings over the year did the letter record?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "From shyness and self-doubt when joining to excitement and growth in competitions.",
+          "explanation": "Paragraph 1 says 从刚入队时的害羞和怀疑自己，到后来在比赛中的激动与成长."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 感动 or 感人 and 骄傲 or 后悔.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "这个真实的故事非常感人，让我感动极了，也决定以后勇敢尝试，不留后悔。",
+          "explanation": "Use emotion words naturally."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which word describes a movie or story that touches people?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "感动",
+              "pinyin": "gǎndòng",
+              "meaning_en": "be moved"
+            },
+            {
+              "id": "b",
+              "hanzi": "感人",
+              "pinyin": "gǎnrén",
+              "meaning_en": "touching"
+            },
+            {
+              "id": "c",
+              "hanzi": "害羞",
+              "pinyin": "hàixiū",
+              "meaning_en": "shy"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "感人 describes something touching/moving."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb means \"to regret\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "后悔",
+              "pinyin": "hòuhuǐ",
+              "meaning_en": "regret"
+            },
+            {
+              "id": "b",
+              "hanzi": "怀疑",
+              "pinyin": "huáiyí",
+              "meaning_en": "doubt"
+            },
+            {
+              "id": "c",
+              "hanzi": "激动",
+              "pinyin": "jīdòng",
+              "meaning_en": "excited"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "后悔 means to regret."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which noun means \"worry / troubles\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "感情",
+              "pinyin": "gǎnqíng",
+              "meaning_en": "affection"
+            },
+            {
+              "id": "b",
+              "hanzi": "烦恼",
+              "pinyin": "fánnǎo",
+              "meaning_en": "worry"
+            },
+            {
+              "id": "c",
+              "hanzi": "感觉",
+              "pinyin": "gǎnjué",
+              "meaning_en": "feeling"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "烦恼 means worry or troubles."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Talking Through Feelings After a Speech",
+        "context_en": "Two classmates share how they felt after watching a touching speech and overcoming shyness.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "刚才林老师讲的那个故事太感人了，我听完心里特别感动！",
+            "pinyin": "Gāngcái Lín lǎoshī jiǎng de nàge gùshi tài gǎnrén le, wǒ tīngwán xīnli tèbié gǎndòng!",
+            "english": "The story Teacher Lin just told was so touching—after hearing it I felt deeply moved!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "我也是，现在还有点儿激动呢。本来我上台发言前老是害羞，还怀疑自己讲不好。",
+            "pinyin": "Wǒ yě shì, xiànzài hái yǒudiǎnr jīdòng ne. Běnlái wǒ shàngtái fāyán qián lǎoshì hàixiū, hái huáiyí zìjǐ jiǎng bu hǎo.",
+            "english": "Me too, I’m still a bit excited. Originally before speaking on stage I was always shy and even doubted I could speak well."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "你今天表现得那么棒，全班都为你感到骄傲！如果当时退缩了，现在肯定会后悔。",
+            "pinyin": "Nǐ jīntiān biǎoxiàn de nàme bàng, quánbān dōu wèi nǐ gǎndào jiāo’ào! Rúguǒ dāngshí tuìsuō le, xiànzài kěndìng huì hòuhuǐ.",
+            "english": "You performed so well today—the whole class feels proud of you! If you had backed out then, you’d definitely regret it now."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "谢谢！其实一上台我就没那么多烦恼了，只觉得把真实的感受说出来，感觉真好。",
+            "pinyin": "Xièxie! Qíshí yì shàngtái wǒ jiù méi nàme duō fánnǎo le, zhǐ juéde bǎ zhēnshí de gǎnshòu shuō chūlái, gǎnjué zhēn hǎo.",
+            "english": "Thanks! Actually once I got on stage I didn’t have so many worries anymore—just sharing my real feelings felt great."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Using 感-words accurately: 感动 / 感人 / 感觉 / 感受 / 感情",
+          "explanation_en": "People feel 感动 (\"moved\"), stories are 感人 (\"moving\"), 感觉 is a gut feeling/sense, 感受 is an inner experience, and 感情 is affection/relationship.",
+          "pattern_hanzi": "<Story> + 很感人，让 + <Person> + 很感动",
+          "pattern_pinyin": "<Story> + hěn gǎnrén, ràng + <Person> + hěn gǎndòng",
+          "pattern_pseudo_translation": "<Story> + very touching, makes + <Person> + very moved",
+          "examples": [
+            {
+              "hanzi": "这部电影的感情真挚，情节非常感人。",
+              "pinyin": "Zhè bù diànyǐng de gǎnqíng zhēnzhì, qíngjié fēicháng gǎnrén.",
+              "english": "This movie’s emotions are sincere, and the plot is very touching."
+            },
+            {
+              "hanzi": "住在乡村半年后，我对慢生活有了全新的感受。",
+              "pinyin": "Zhù zài xiāngcūn bànnián hòu, wǒ duì mànshēnghuó yǒu le quánxīn de gǎnshòu.",
+              "english": "After living in the countryside for half a year, I gained a whole new feeling about slow living."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Being proud or regretful with 为……骄傲 / 后悔 + Verb",
+          "explanation_en": "Use 为 + someone + 感到骄傲 (\"feel proud of someone\") and 后悔 + verb/clause (\"regret doing/not doing\").",
+          "pattern_hanzi": "为 + <Person> + 感到 + 骄傲 / 后悔 + 没 + <Verb>",
+          "pattern_pinyin": "wèi + <Person> + gǎndào + jiāo’ào / hòuhuǐ + méi + <Verb>",
+          "pattern_pseudo_translation": "for + <Person> + feel + proud / regret + not + <Verb>",
+          "examples": [
+            {
+              "hanzi": "他考上了理想的大学，全家人都在为他骄傲。",
+              "pinyin": "Tā kǎoshàng le lǐxiǎng de dàxué, quánjiārén dōu zài wèi tā jiāo’ào.",
+              "english": "He got into his dream university, and the whole family is proud of him."
+            },
+            {
+              "hanzi": "别等到失去了才后悔没有好好珍惜。",
+              "pinyin": "Bié děngdào shīqù le cái hòuhuǐ méiyǒu hǎohāo zhēnxī.",
+              "english": "Don’t wait until you’ve lost something to regret not cherishing it."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 得意, 烦, 烦恼, 害羞, and 怀疑.",
+        "model": {
+          "hanzi": "他猜对了谜语，脸上露出得意的笑容。",
+          "pinyin": "Tā cāiduì le míyǔ, liǎnshang lùchū déyì de xiàoróng.",
+          "english": "He guessed the riddle right and showed a pleased smile on his face."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say whenever you feel annoyed or worried, talking with a friend helps.",
+            "model_answer": {
+              "hanzi": "心里觉得烦或者有烦恼时，找朋友聊一聊会好很多。",
+              "pinyin": "Xīnli juéde fán huòzhě yǒu fánnǎo shí, zhǎo péngyou liáo yi liáo huì hǎo hěn duō.",
+              "english": "When you feel annoyed or have worries, chatting with a friend helps a lot."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say the little girl felt shy when praised in front of guests.",
+            "model_answer": {
+              "hanzi": "当着客人的面被表扬，小女孩有点儿害羞。",
+              "pinyin": "Dāngzhe kèrén de miàn bèi biǎoyáng, xiǎo nǚhái yǒudiǎnr hàixiū.",
+              "english": "Praised in front of guests, the little girl felt a bit shy."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say never doubt your own ability when facing difficulties.",
+            "model_answer": {
+              "hanzi": "遇到困难时，千万不要怀疑自己的能力。",
+              "pinyin": "Yùdào kùnnan shí, qiānwàn bú yào huáiyí zìjǐ de nénglì.",
+              "english": "When facing difficulties, never doubt your own ability."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "A Letter That Touched the Whole Team",
+        "paragraphs": [
+          {
+            "hanzi": "毕业前夕，队长收到了新队员们一起写的一封信。信里记录了大家这一年来的真实感受：从刚入队时的害羞和怀疑自己，到后来在比赛中的激动与成长。",
+            "pinyin": "Bìyè qiánxī, duìzhǎng shōudào le xīn duìyuánmen yìqǐ xiě de yì fēng xìn. Xìn lǐ jìlù le dàjiā zhè yì nián lái de zhēnshí gǎnshòu: cóng gāng rùduì shí de hàixiū hé huáiyí zìjǐ, dào hòulái zài bǐsài zhōng de jīdòng yǔ chéngzhǎng.",
+            "english": "Right before graduation, the team captain received a letter written together by the new members. It recorded everyone’s real feelings over the year: from shyness and self-doubt upon joining to excitement and growth during competitions."
+          },
+          {
+            "hanzi": "队长读着读着，心里十分感动，觉得平时所有的辛苦和烦恼都算不了什么。信的最后写道：“谢谢您一直没有放弃我们，让我们从不后悔加入这支充满感情的队伍。”",
+            "pinyin": "Duìzhǎng dúzhe dúzhe, xīnli shífēn gǎndòng, juéde píngshí suǒyǒu de xīnkǔ hé fánnǎo dōu suàn bu liǎo shénme. Xìn de zuìhòu xiědào: \"Xièxie nín yìzhí méiyǒu fàngqì wǒmen, ràng wǒmen cóng bù hòuhuǐ jiārù zhè zhī chōngmǎn gǎnqíng de duìwu.\"",
+            "english": "As the captain read on, she felt deeply moved and felt all the usual hardships and worries were nothing. The end of the letter wrote: \"Thank you for never giving up on us, so we never regret joining this warm, affectionate team.\""
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "Who wrote the letter to the team captain before graduation?",
+            "answer_en": "The new team members together (新队员们一起写的)."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "How did the captain feel while reading the letter?",
+            "answer_en": "Deeply moved (十分感动)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe a movie or story that moved you using 感人, 感动, and 感受.",
+          "model_answer": {
+            "hanzi": "昨天看的纪录片特别感人，我看得非常感动，对志愿者的付出也有了更深的感受。",
+            "pinyin": "Zuótiān kàn de jìlùpiàn tèbié gǎnrén, wǒ kàn de fēicháng gǎndòng, duì zhìyuànzhě de fùchū yě yǒu le gèng shēn de gǎnshòu.",
+            "english": "The documentary I watched yesterday was very touching; I was deeply moved and gained a deeper appreciation for volunteers’ dedication."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Talk about something you are proud of or glad you didn’t regret using 骄傲, 激动, or 后悔.",
+          "model_answer": {
+            "hanzi": "去年鼓起勇气参加中文演讲时我特别激动，现在一点儿也不后悔，反而挺骄傲的。",
+            "pinyin": "Qùnián gǔqǐ yǒngqì cānjiā Zhōngwén yǎnjiǎng shí wǒ tèbié jīdòng, xiànzài yìdiǎnr yě bù hòuhuǐ, fǎn’ér tǐng jiāo’ào de.",
+            "english": "When I gathered the courage to join the Chinese speech contest last year I was super excited; now I have zero regrets and actually feel quite proud."
+          }
+        }
+      ],
+      "common_pitfall": "骄傲 can be positive (\"proud of someone/something\": 为你骄傲) or negative (\"arrogant/conceited\": 别太骄傲); context makes the meaning clear.",
+      "pronunciation_focus": "烦恼 (fánnǎo) moves from 2nd to 3rd tone; 害羞 (hàixiū) moves from 4th to 1st tone.",
+      "review": {
+        "can_do": [
+          "Distinguish 感动, 感人, 感觉, 感受, and 感情.",
+          "Express pride, excitement, and shyness.",
+          "Talk about worries, regret, and doubt with 烦恼, 后悔, and 怀疑."
+        ],
+        "entry_ids": [
+          1145,
+          1190,
+          1191,
+          1228,
+          1229,
+          1230,
+          1231,
+          1232,
+          1284,
+          1296,
+          1303,
+          1324,
+          1372
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-positive-feelings-and-attitudes--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-positive-feelings-and-attitudes--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-positive-feelings-and-attitudes--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-positive-feelings-and-attitudes--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Using 感-words accurately: 感动 / 感人 / 感觉 / 感受 / 感情",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-positive-feelings-and-attitudes--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Being proud or regretful with 为……骄傲 / 后悔 + Verb",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-positive-feelings-and-attitudes--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-positive-feelings-and-attitudes--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say whenever you feel annoyed or worried, talking with a friend helps.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-positive-feelings-and-attitudes--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say the little girl felt shy when praised in front of guests.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-positive-feelings-and-attitudes--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say never doubt your own ability when facing difficulties.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-positive-feelings-and-attitudes--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-positive-feelings-and-attitudes--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: Who wrote the letter to the team captain before graduation?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-positive-feelings-and-attitudes--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: How did the captain feel while reading the letter?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-positive-feelings-and-attitudes--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-positive-feelings-and-attitudes--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe a movie or story that moved you using 感人, 感动, and 感受.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-positive-feelings-and-attitudes--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Talk about something you are proud of or glad you didn’t regret using 骄傲, 激动, or 后悔.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-positive-feelings-and-attitudes--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-positive-feelings-and-attitudes--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-positive-feelings-and-attitudes--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-positive-feelings-and-attitudes--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-positive-feelings-and-attitudes--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-positive-feelings-and-attitudes--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which word describes a movie or story that touch",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-positive-feelings-and-attitudes--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to regret\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-positive-feelings-and-attitudes--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"worry / troubles\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-positive-feelings-and-attitudes--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-positive-feelings-and-attitudes--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

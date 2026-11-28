@@ -1,0 +1,1947 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-careers-and-workplace",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Careers, Interviews & Workplace Life",
+    "subtitle": "Applying for jobs, interviews, business trips, and duties",
+    "description": "Talk about job hunting, interviews, departments, factories, responsibilities, management, and working overtime.",
+    "slug": "hsk4-careers-and-workplace"
+  },
+  "classification": {
+    "primary_topic_id": "work-jobs",
+    "topic_ids": [
+      "work-jobs"
+    ],
+    "tags": [
+      "careers",
+      "interviews",
+      "workplace"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Talk about job hunting and majors: 招聘, 应聘, 申请, 面试, 专业, and 职业.",
+    "Name workplace structures and roles: 单位, 部门, 工厂, 厂, 工人, and 负责人.",
+    "Describe duties and work routines: 办公, 办理, 办事, 负责, 责任, 管理, 任务, 出差, 打工, 干活儿, 加班, and 经济."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "专": "Characters:专",
+    "业": "Characters:业",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "也": "Characters:也",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "些": "Characters:些",
+    "产": "Characters:产",
+    "亲": "Characters:亲",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "任": "Characters:任",
+    "份": "Characters:份",
+    "会": "Characters:会",
+    "但": "Characters:但",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "供": "Characters:供",
+    "信": "Characters:信",
+    "假": "Characters:假",
+    "偶": "Characters:偶",
+    "儿": "Characters:儿",
+    "入": "Characters:入",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "刘": "Characters:刘",
+    "利": "Characters:利",
+    "到": "Characters:到",
+    "制": "Characters:制",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "医": "Characters:医",
+    "十": "Characters:十",
+    "午": "Characters:午",
+    "单": "Characters:单",
+    "卡": "Characters:卡",
+    "厂": "Characters:厂",
+    "厅": "Characters:厅",
+    "历": "Characters:历",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "发": "Characters:发",
+    "司": "Characters:司",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "听": "Characters:听",
+    "员": "Characters:员",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "咖": "Characters:咖",
+    "哪": "Characters:哪",
+    "啡": "Characters:啡",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "处": "Characters:处",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "始": "Characters:始",
+    "子": "Characters:子",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "完": "Characters:完",
+    "客": "Characters:客",
+    "室": "Characters:室",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "尔": "Characters:尔",
+    "就": "Characters:就",
+    "岗": "Characters:岗",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "己": "Characters:己",
+    "师": "Characters:师",
+    "带": "Characters:带",
+    "常": "Characters:常",
+    "干": "Characters:干",
+    "应": "Characters:应",
+    "店": "Characters:店",
+    "开": "Characters:开",
+    "当": "Characters:当",
+    "很": "Characters:很",
+    "忙": "Characters:忙",
+    "快": "Characters:快",
+    "怎": "Characters:怎",
+    "息": "Characters:息",
+    "情": "Characters:情",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "愿": "Characters:愿",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "战": "Characters:战",
+    "户": "Characters:户",
+    "手": "Characters:手",
+    "打": "Characters:打",
+    "找": "Characters:找",
+    "承": "Characters:承",
+    "投": "Characters:投",
+    "担": "Characters:担",
+    "招": "Characters:招",
+    "择": "Characters:择",
+    "挑": "Characters:挑",
+    "提": "Characters:提",
+    "新": "Characters:新",
+    "旁": "Characters:旁",
+    "旅": "Characters:旅",
+    "日": "Characters:日",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "暑": "Characters:暑",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "期": "Characters:期",
+    "机": "Characters:机",
+    "来": "Characters:来",
+    "样": "Characters:样",
+    "械": "Characters:械",
+    "棒": "Characters:棒",
+    "正": "Characters:正",
+    "母": "Characters:母",
+    "每": "Characters:每",
+    "毕": "Characters:毕",
+    "求": "Characters:求",
+    "汉": "Characters:汉",
+    "活": "Characters:活",
+    "济": "Characters:济",
+    "游": "Characters:游",
+    "满": "Characters:满",
+    "点": "Characters:点",
+    "热": "Characters:热",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "父": "Characters:父",
+    "爸": "Characters:爸",
+    "现": "Characters:现",
+    "班": "Characters:班",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "申": "Characters:申",
+    "百": "Characters:百",
+    "的": "Characters:的",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "站": "Characters:站",
+    "简": "Characters:简",
+    "算": "Characters:算",
+    "管": "Characters:管",
+    "经": "Characters:经",
+    "给": "Characters:给",
+    "续": "Characters:续",
+    "网": "Characters:网",
+    "老": "Characters:老",
+    "者": "Characters:者",
+    "职": "Characters:职",
+    "聘": "Characters:聘",
+    "自": "Characters:自",
+    "虽": "Characters:虽",
+    "行": "Characters:行",
+    "要": "Characters:要",
+    "计": "Characters:计",
+    "认": "Characters:认",
+    "让": "Characters:让",
+    "证": "Characters:证",
+    "识": "Characters:识",
+    "试": "Characters:试",
+    "语": "Characters:语",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "读": "Characters:读",
+    "谁": "Characters:谁",
+    "负": "Characters:负",
+    "责": "Characters:责",
+    "费": "Characters:费",
+    "赚": "Characters:赚",
+    "起": "Characters:起",
+    "跟": "Characters:跟",
+    "车": "Characters:车",
+    "软": "Characters:软",
+    "边": "Characters:边",
+    "这": "Characters:这",
+    "适": "Characters:适",
+    "选": "Characters:选",
+    "造": "Characters:造",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "铁": "Characters:铁",
+    "银": "Characters:银",
+    "门": "Characters:门",
+    "间": "Characters:间",
+    "需": "Characters:需",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "顺": "Characters:顺",
+    "顾": "Characters:顾",
+    "饭": "Characters:饭",
+    "馆": "Characters:馆",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Comprehensive HSK 4 workplace, career, and management vocabulary.",
+      "focus": "Contrast 招聘 (\"recruit / hire\") with 应聘 (\"apply for a job\"), and use 负责 for \"be responsible for\"."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1010",
+          "hanzi": "办公",
+          "pinyin": "bàngōng",
+          "meaning_en": "work in an office",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1010-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你在哪儿办公？",
+              "pinyin": "Nǐ zài nǎr bàngōng?",
+              "english": "Where do you work?",
+              "teaching_note": "Short Anki-focused spoken use of 办公; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1010-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "经理每天在这里办公。",
+              "pinyin": "Jīnglǐ měi tiān zài zhèlǐ bàngōng.",
+              "english": "The manager works here every day.",
+              "teaching_note": "Plain descriptive or narrative use of 办公; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1010
+            }
+          ]
+        },
+        {
+          "id": "w-1011",
+          "hanzi": "办理",
+          "pinyin": "bànlǐ",
+          "meaning_en": "handle; process",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1011-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "去哪儿办理？",
+              "pinyin": "Qù nǎr bànlǐ?",
+              "english": "Where can I apply for it?",
+              "teaching_note": "Short Anki-focused spoken use of 办理; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1011-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她去银行办理新卡。",
+              "pinyin": "Tā qù yínháng bànlǐ xīn kǎ.",
+              "english": "She went to the bank to arrange a new card.",
+              "teaching_note": "Plain descriptive or narrative use of 办理; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1011
+            }
+          ]
+        },
+        {
+          "id": "w-1012",
+          "hanzi": "办事",
+          "pinyin": "bànshì",
+          "meaning_en": "run errands; handle matters",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1012-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你今天要办事吗？",
+              "pinyin": "Nǐ jīntiān yào bànshì ma?",
+              "english": "Do you have errands today?",
+              "teaching_note": "Short Anki-focused spoken use of 办事; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1012-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他在公司办事很认真。",
+              "pinyin": "Tā zài gōngsī bànshì hěn rènzhēn.",
+              "english": "He handles company matters carefully.",
+              "teaching_note": "Plain descriptive or narrative use of 办事; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1012
+            }
+          ]
+        },
+        {
+          "id": "w-1058",
+          "hanzi": "部门",
+          "pinyin": "bùmén",
+          "meaning_en": "department",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1058-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你在哪个部门？",
+              "pinyin": "Nǐ zài nǎge bùmén?",
+              "english": "Which department are you in?",
+              "teaching_note": "Short Anki-focused spoken use of 部门; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1058-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个部门给大家提供服务。",
+              "pinyin": "Zhège bùmén gěi dàjiā tígōng fúwù.",
+              "english": "This department provides services to everyone.",
+              "teaching_note": "Plain descriptive or narrative use of 部门; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1058
+            }
+          ]
+        },
+        {
+          "id": "w-1072",
+          "hanzi": "厂",
+          "pinyin": "chǎng",
+          "meaning_en": "factory; plant",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1072-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是工厂吗？",
+              "pinyin": "Zhè shì gōng chǎng ma?",
+              "english": "Is this a factory?",
+              "teaching_note": "Short Anki-focused spoken use of 厂; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1072-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我的父亲在一家工厂工作。",
+              "pinyin": "Wǒ de fùqīn zài yì jiā gōng chǎng gōngzuò.",
+              "english": "My father works in a factory.",
+              "teaching_note": "Plain descriptive or narrative use of 厂; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1072
+            }
+          ]
+        },
+        {
+          "id": "w-1088",
+          "hanzi": "出差",
+          "pinyin": "chūchāi",
+          "meaning_en": "go on a business trip",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1088-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你要出差吗？",
+              "pinyin": "Nǐ yào chūchāi ma?",
+              "english": "Are you going on a business trip?",
+              "teaching_note": "Short Anki-focused spoken use of 出差; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1088-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "经理下周去外地出差。",
+              "pinyin": "Jīnglǐ xià zhōu qù wàidì chūchāi.",
+              "english": "The manager will travel for work next week.",
+              "teaching_note": "Plain descriptive or narrative use of 出差; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1088
+            }
+          ]
+        },
+        {
+          "id": "w-1116",
+          "hanzi": "打工",
+          "pinyin": "dǎgōng",
+          "meaning_en": "work part-time; do manual work",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1116-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你在哪里打工？",
+              "pinyin": "Nǐ zài nǎlǐ dǎgōng?",
+              "english": "Where do you work part-time?",
+              "teaching_note": "Short Anki-focused spoken use of 打工; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1116-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他在饭馆打工赚学费。",
+              "pinyin": "Tā zài fànguǎn dǎgōng zhuàn xuéfèi.",
+              "english": "He works in a restaurant to earn tuition money.",
+              "teaching_note": "Plain descriptive or narrative use of 打工; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1116
+            }
+          ]
+        },
+        {
+          "id": "w-1134",
+          "hanzi": "单位",
+          "pinyin": "dānwèi",
+          "meaning_en": "work unit; organization",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1134-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你在哪个单位工作？",
+              "pinyin": "Nǐ zài nǎge dānwèi gōngzuò?",
+              "english": "Which organization do you work for?",
+              "teaching_note": "Short Anki-focused spoken use of 单位; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1134-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个单位有一百个人。",
+              "pinyin": "Zhège dānwèi yǒu yì bǎi ge rén.",
+              "english": "There are one hundred people in this organization.",
+              "teaching_note": "Plain written/descriptive use of 单位; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1134
+            }
+          ]
+        },
+        {
+          "id": "w-1214",
+          "hanzi": "负责",
+          "pinyin": "fùzé",
+          "meaning_en": "be responsible for",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adjective"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1214-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你负责什么？",
+              "pinyin": "Nǐ fùzé shénme?",
+              "english": "What are you responsible for?",
+              "teaching_note": "Short Anki-focused spoken use of 负责; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1214-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他负责公司的日常工作。",
+              "pinyin": "Tā fùzé gōngsī de rìcháng gōngzuò.",
+              "english": "He is responsible for the company's daily work.",
+              "teaching_note": "Plain descriptive or narrative use of 负责; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1214
+            }
+          ]
+        },
+        {
+          "id": "w-1215",
+          "hanzi": "负责人",
+          "pinyin": "fùzérén",
+          "meaning_en": "person in charge",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1215-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "负责人是谁？",
+              "pinyin": "Fùzérén shì shéi?",
+              "english": "Who is in charge?",
+              "teaching_note": "Short Anki-focused spoken use of 负责人; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1215-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "部门负责人今天来开会。",
+              "pinyin": "Bùmén fùzérén jīntiān lái kāihuì.",
+              "english": "The department head is coming to a meeting today.",
+              "teaching_note": "Plain descriptive or narrative use of 负责人; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1215
+            }
+          ]
+        },
+        {
+          "id": "w-1234",
+          "hanzi": "干活儿",
+          "pinyin": "gànhuór",
+          "meaning_en": "do work; labor",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1234-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "出去干活儿吗？",
+              "pinyin": "Chūqù gànhuór ma?",
+              "english": "Going out to work?",
+              "teaching_note": "Short Anki-focused spoken use of 干活儿; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1234-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "父亲每天在地里干活儿。",
+              "pinyin": "Fùqīn měi tiān zài de lǐ gànhuór.",
+              "english": "Father works in the fields every day.",
+              "teaching_note": "Plain descriptive or narrative use of 干活儿; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1234
+            }
+          ]
+        },
+        {
+          "id": "w-1250",
+          "hanzi": "工厂",
+          "pinyin": "gōngchǎng",
+          "meaning_en": "factory",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1250-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "工厂在哪里？",
+              "pinyin": "Gōngchǎng zài nǎlǐ?",
+              "english": "Where is the factory?",
+              "teaching_note": "Short Anki-focused spoken use of 工厂; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1250-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家工厂有很多工人。",
+              "pinyin": "Zhè jiā gōngchǎng yǒu hěn duō gōngrén.",
+              "english": "This factory employs many workers.",
+              "teaching_note": "Plain descriptive or narrative use of 工厂; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1250
+            }
+          ]
+        },
+        {
+          "id": "w-1251",
+          "hanzi": "工人",
+          "pinyin": "gōngrén",
+          "meaning_en": "worker",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1251-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你爸爸是工人吗？",
+              "pinyin": "Nǐ bàba shì gōngrén ma?",
+              "english": "Is your father a worker?",
+              "teaching_note": "Short Anki-focused spoken use of 工人; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1251-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这些工人每天很早上班。",
+              "pinyin": "Zhèxiē gōngrén měi tiān hěn zǎoshang bān.",
+              "english": "These workers start work early every day.",
+              "teaching_note": "Plain descriptive or narrative use of 工人; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1251
+            }
+          ]
+        },
+        {
+          "id": "w-1273",
+          "hanzi": "管理",
+          "pinyin": "guǎnlǐ",
+          "meaning_en": "manage; management",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1273-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你负责管理吗？",
+              "pinyin": "Nǐ fùzé guǎnlǐ ma?",
+              "english": "Are you in charge of management?",
+              "teaching_note": "Short Anki-focused spoken use of 管理; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1273-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "经理管理这个部门。",
+              "pinyin": "Jīnglǐ guǎnlǐ zhège bùmén.",
+              "english": "The manager manages this department.",
+              "teaching_note": "Plain descriptive or narrative use of 管理; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1273
+            }
+          ]
+        },
+        {
+          "id": "w-1334",
+          "hanzi": "加班",
+          "pinyin": "jiābān",
+          "meaning_en": "work overtime",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1334-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今天晚上要加班吗？",
+              "pinyin": "Jīntiān wǎnshang yào jiābān ma?",
+              "english": "Do you have to work overtime tonight?",
+              "teaching_note": "Short Anki-focused spoken use of 加班; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1334-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "经理昨天加班到晚上十点。",
+              "pinyin": "Jīnglǐ zuótiān jiābān dào wǎnshang shí diǎn.",
+              "english": "The manager worked until ten last night.",
+              "teaching_note": "Plain descriptive or narrative use of 加班; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1334
+            }
+          ]
+        },
+        {
+          "id": "w-1396",
+          "hanzi": "经济",
+          "pinyin": "jīngjì",
+          "meaning_en": "economy; economic",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adjective"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1396-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "经济怎么样？",
+              "pinyin": "Jīngjì zěnmeyàng?",
+              "english": "How's the economy?",
+              "teaching_note": "Short Anki-focused spoken use of 经济; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1396-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "旅游对当地经济有好处。",
+              "pinyin": "Lǚyóu duì dāng de jīngjì yǒu hǎochù.",
+              "english": "Tourism benefits the local economy.",
+              "teaching_note": "Plain descriptive or narrative use of 经济; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1396
+            }
+          ]
+        },
+        {
+          "id": "w-1510",
+          "hanzi": "面试",
+          "pinyin": "miànshì",
+          "meaning_en": "job interview",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1510-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "面试几点开始？",
+              "pinyin": "Miànshì jǐ diǎn kāishǐ?",
+              "english": "What time is the interview?",
+              "teaching_note": "Short Anki-focused spoken use of 面试; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1510-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她明天去公司参加面试。",
+              "pinyin": "Tā míngtiān qù gōngsī cānjiā miànshì.",
+              "english": "She has a job interview at the company tomorrow.",
+              "teaching_note": "Plain descriptive or narrative use of 面试; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1510
+            }
+          ]
+        },
+        {
+          "id": "w-1614",
+          "hanzi": "任务",
+          "pinyin": "rènwu",
+          "meaning_en": "task; assignment",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1614-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "任务完成了吗？",
+              "pinyin": "Rènwu wánchéng le ma?",
+              "english": "Is the task finished?",
+              "teaching_note": "Short Anki-focused spoken use of 任务; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1614-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师给了我们一个新任务。",
+              "pinyin": "Lǎoshī gěi le wǒmen yí ge xīn rènwu.",
+              "english": "The teacher gave us a new task.",
+              "teaching_note": "Plain descriptive or narrative use of 任务; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1614
+            }
+          ]
+        },
+        {
+          "id": "w-1641",
+          "hanzi": "申请",
+          "pinyin": "shēnqǐng",
+          "meaning_en": "apply; submit an application",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1641-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你申请了吗？",
+              "pinyin": "Nǐ shēnqǐng le ma?",
+              "english": "Have you applied?",
+              "teaching_note": "Short Anki-focused spoken use of 申请; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1641-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他正在申请一份新工作。",
+              "pinyin": "Tā zhèngzài shēnqǐng yí fèn xīn gōngzuò.",
+              "english": "He is applying for a new job.",
+              "teaching_note": "Plain descriptive or narrative use of 申请; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1641
+            }
+          ]
+        },
+        {
+          "id": "w-1876",
+          "hanzi": "应聘",
+          "pinyin": "yìngpìn",
+          "meaning_en": "apply for a job",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1876-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你去应聘了吗？",
+              "pinyin": "Nǐ qù yìngpìn le ma?",
+              "english": "Did you apply for the job?",
+              "teaching_note": "Short Anki-focused spoken use of 应聘; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1876-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她正在应聘一份新工作。",
+              "pinyin": "Tā zhèngzài yìngpìn yí fèn xīn gōngzuò.",
+              "english": "She is applying for a new job.",
+              "teaching_note": "Plain descriptive or narrative use of 应聘; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1876
+            }
+          ]
+        },
+        {
+          "id": "w-1920",
+          "hanzi": "责任",
+          "pinyin": "zérèn",
+          "meaning_en": "responsibility; duty",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1920-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是谁的责任？",
+              "pinyin": "Zhè shì shéi de zérèn?",
+              "english": "Whose responsibility is this?",
+              "teaching_note": "Short Anki-focused spoken use of 责任; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1920-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "照顾孩子是父母的责任。",
+              "pinyin": "Zhàogù háizi shì fùmǔ de zérèn.",
+              "english": "Taking care of children is the parents' responsibility.",
+              "teaching_note": "Plain descriptive or narrative use of 责任; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1920
+            }
+          ]
+        },
+        {
+          "id": "w-1923",
+          "hanzi": "招聘",
+          "pinyin": "zhāopìn",
+          "meaning_en": "recruit; hire",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1923-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你们在招聘吗？",
+              "pinyin": "Nǐmen zài zhāopìn ma?",
+              "english": "Are you hiring?",
+              "teaching_note": "Short Anki-focused spoken use of 招聘; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1923-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家公司正在招聘工人。",
+              "pinyin": "Zhè jiā gōngsī zhèngzài zhāopìn gōngrén.",
+              "english": "This company is hiring workers.",
+              "teaching_note": "Plain descriptive or narrative use of 招聘; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1923
+            }
+          ]
+        },
+        {
+          "id": "w-1949",
+          "hanzi": "职业",
+          "pinyin": "zhíyè",
+          "meaning_en": "occupation; profession",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1949-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的职业是什么？",
+              "pinyin": "Nǐ de zhíyè shì shénme?",
+              "english": "What's your profession?",
+              "teaching_note": "Short Anki-focused spoken use of 职业; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1949-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医生是一个重要的职业。",
+              "pinyin": "Yīshēng shì yí ge zhòngyào de zhíyè.",
+              "english": "Being a doctor is an important profession.",
+              "teaching_note": "Plain descriptive or narrative use of 职业; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1949
+            }
+          ]
+        },
+        {
+          "id": "w-1969",
+          "hanzi": "专业",
+          "pinyin": "zhuānyè",
+          "meaning_en": "major; specialty; professional",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adjective"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1969-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你学什么专业？",
+              "pinyin": "Nǐ xué shénme zhuānyè?",
+              "english": "What is your major?",
+              "teaching_note": "Short Anki-focused spoken use of 专业; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1969-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她在大学读汉语专业。",
+              "pinyin": "Tā zài dàxué dú Hànyǔ zhuānyè.",
+              "english": "She is majoring in Chinese at university.",
+              "teaching_note": "Plain written/descriptive use of 专业; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1969
+            }
+          ]
+        },
+        {
+          "id": "w-0512",
+          "hanzi": "办公室",
+          "pinyin": "bàngōngshì",
+          "meaning_en": "office",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0512-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "办公室在哪儿？",
+              "pinyin": "bàngōngshì zài nǎr?",
+              "english": "Where is the office?",
+              "teaching_note": "Short everyday spoken use of 办公室."
+            },
+            {
+              "id": "ex-0512-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师正在办公室工作。",
+              "pinyin": "lǎoshī zhèngzài bàngōngshì gōngzuò.",
+              "english": "The teacher is working in the office.",
+              "teaching_note": "Simple descriptive or narrative use of 办公室."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 512
+            }
+          ]
+        },
+        {
+          "id": "w-0718",
+          "hanzi": "经理",
+          "pinyin": "jīnglǐ",
+          "meaning_en": "manager",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0718-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "经理在吗？",
+              "pinyin": "jīnglǐ zài ma?",
+              "english": "Is the manager here?",
+              "teaching_note": "Short everyday spoken use of 经理."
+            },
+            {
+              "id": "ex-0718-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "经理今天下午开会。",
+              "pinyin": "jīnglǐ jīntiān xiàwǔ kāihuì.",
+              "english": "The manager has a meeting this afternoon.",
+              "teaching_note": "Simple descriptive or narrative use of 经理."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 718
+            }
+          ]
+        },
+        {
+          "id": "w-0859",
+          "hanzi": "同事",
+          "pinyin": "tóngshì",
+          "meaning_en": "colleague; coworker",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0859-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你认识我的同事吗？",
+              "pinyin": "nǐ rènshi wǒ de tóngshì ma?",
+              "english": "Do you know my colleague?",
+              "teaching_note": "Short everyday spoken use of 同事."
+            },
+            {
+              "id": "ex-0859-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他的同事都很热情。",
+              "pinyin": "tā de tóngshì dōu hěn rèqíng.",
+              "english": "His coworkers are all friendly.",
+              "teaching_note": "Simple descriptive or narrative use of 同事."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 859
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 办公 (bàngōng)",
+        "explanation": "办公 (bàngōng) means “work in an office” (verb).",
+        "example_id": "ex-1010-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 办理 (bànlǐ)",
+        "explanation": "办理 (bànlǐ) means “handle; process” (verb).",
+        "example_id": "ex-1011-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1010-1",
+      "ex-1011-1",
+      "ex-1012-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "How does Xiao Liu feel about his career even though he is busy?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "He is very satisfied with his career.",
+          "explanation": "The passage ends with 但他对自己的职业很满意."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences about applying for a job using 招聘, 应聘, or 面试.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "我在网上看到这家公司的招聘信息，明天就去参加面试。",
+          "explanation": "Use 招聘/应聘/面试 naturally."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which verb means \"to go on a business trip\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "加班",
+              "pinyin": "jiābān",
+              "meaning_en": "work overtime"
+            },
+            {
+              "id": "b",
+              "hanzi": "出差",
+              "pinyin": "chūchāi",
+              "meaning_en": "go on business trip"
+            },
+            {
+              "id": "c",
+              "hanzi": "打工",
+              "pinyin": "dǎgōng",
+              "meaning_en": "work part-time"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "出差 means to travel for business."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which noun means \"responsibility / duty\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "任务",
+              "pinyin": "rènwu",
+              "meaning_en": "task"
+            },
+            {
+              "id": "b",
+              "hanzi": "责任",
+              "pinyin": "zérèn",
+              "meaning_en": "responsibility"
+            },
+            {
+              "id": "c",
+              "hanzi": "部门",
+              "pinyin": "bùmén",
+              "meaning_en": "department"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "责任 means responsibility or duty."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which verb means \"to apply for a job\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "招聘",
+              "pinyin": "zhāopìn",
+              "meaning_en": "recruit"
+            },
+            {
+              "id": "b",
+              "hanzi": "应聘",
+              "pinyin": "yìngpìn",
+              "meaning_en": "apply for a job"
+            },
+            {
+              "id": "c",
+              "hanzi": "办理",
+              "pinyin": "bànlǐ",
+              "meaning_en": "handle"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "应聘 means to apply for a job."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Preparing for a Job Interview",
+        "context_en": "Two graduates talk about applying for a job and preparing for an interview.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "听说那家公司正在招聘，你去应聘了吗？",
+            "pinyin": "Tīngshuō nà jiā gōngsī zhèngzài zhāopìn, nǐ qù yìngpìn le ma?",
+            "english": "I heard that company is hiring—did you apply?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "投了简历！他们看中我的专业是经济管理，明天让我去面试。",
+            "pinyin": "Tóu le jiǎnlì! Tāmen kànzhòng wǒ de zhuānyè shì jīngjì guǎnlǐ, míngtiān ràng wǒ qù miànshì.",
+            "english": "I submitted my resume! They liked that my major is economic management and asked me to interview tomorrow."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "真棒！那个部门的负责人对任务要求高吗？",
+            "pinyin": "Zhēn bàng! Nàge bùmén de fùzérén duì rènwu yāoqiú gāo ma?",
+            "english": "Awesome! Does the person in charge of that department have high demands for tasks?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "听说工作很有挑战，有时需要出差或者加班，但我愿意承担责任。",
+            "pinyin": "Tīngshuō gōngzuò hěn yǒu tiǎozhàn, yǒu shí xūyào chūchāi huòzhě jiābān, dàn wǒ yuànyì chéngdān zérèn.",
+            "english": "I heard the work is challenging and sometimes requires business trips or overtime, but I’m willing to take responsibility."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Being in charge of something with 负责",
+          "explanation_en": "Use 负责 (fùzé) + noun/verb phrase to say who is responsible for a task or area.",
+          "pattern_hanzi": "<Person / Department> + 负责 + <Task / Area>",
+          "pattern_pinyin": "<Person / Department> + fùzé + <Task / Area>",
+          "pattern_pseudo_translation": "<Person / Department> + is responsible for + <Task / Area>",
+          "examples": [
+            {
+              "hanzi": "他负责管理公司的客户服务部门。",
+              "pinyin": "Tā fùzé guǎnlǐ gōngsī de kèhù fúwù bùmén.",
+              "english": "He is responsible for managing the company’s customer service department."
+            },
+            {
+              "hanzi": "这位负责人主要负责招聘新员工。",
+              "pinyin": "Zhè wèi fùzérén zhǔyào fùzé zhāopìn xīn yuángōng.",
+              "english": "This person in charge is mainly responsible for recruiting new employees."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Handling procedures with 办理",
+          "explanation_en": "办理 (bànlǐ) is used for official or formal procedures (visas, cards, check-in, applications).",
+          "pattern_hanzi": "去 + <Office / Desk> + 办理 + <Procedure>",
+          "pattern_pinyin": "qù + <Office / Desk> + bànlǐ + <Procedure>",
+          "pattern_pseudo_translation": "go + <Office / Desk> + process + <Procedure>",
+          "examples": [
+            {
+              "hanzi": "请带好证件去大厅办理入住手续。",
+              "pinyin": "Qǐng dài hǎo zhèngjiàn qù dàtīng bànlǐ rùzhù shǒuxù.",
+              "english": "Please bring your ID to the lobby to handle check-in procedures."
+            },
+            {
+              "hanzi": "他正在申请办理新的工作证件。",
+              "pinyin": "Tā zhèngzài shēnqǐng bànlǐ xīn de gōngzuò zhèngjiàn.",
+              "english": "He is applying to process a new work ID."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Talk about factories, work units, and part-time jobs.",
+        "model": {
+          "hanzi": "工厂里的工人们干活儿非常认真。",
+          "pinyin": "Gōngchǎng lǐ de gōngrénmen gànhuór fēicháng rènzhēn.",
+          "english": "The workers in the factory work very conscientiously."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say she worked part-time at a café during summer break.",
+            "model_answer": {
+              "hanzi": "暑假期间她在一家咖啡店打工。",
+              "pinyin": "Shǔjià qījiān tā zài yì jiā kāfēidiàn dǎgōng.",
+              "english": "During summer break she worked part-time at a café."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say his work unit is right next to the subway station.",
+            "model_answer": {
+              "hanzi": "他的工作单位就在地铁站旁边。",
+              "pinyin": "Tā de gōngzuò dānwèi jiù zài dìtiězhàn pángbiān.",
+              "english": "His work unit is right next to the subway station."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say choosing a career that fits you is important.",
+            "model_answer": {
+              "hanzi": "选择一份适合自己的职业很重要。",
+              "pinyin": "Xuǎnzé yí fèn shìhé zìjǐ de zhíyè hěn zhòngyào.",
+              "english": "Choosing a career that suits you is very important."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "A New Job at the Factory",
+        "paragraphs": [
+          {
+            "hanzi": "小刘大学学的是机械专业。毕业后，他应聘了一家制造厂的岗位，面试很顺利，很快就成了这家单位的一名员工。",
+            "pinyin": "Xiǎo Liú dàxué xué de shì jīxiè zhuānyè. Bìyè hòu, tā yìngpìn le yì jiā zhìzàochǎng de gǎngwèi, miànshì hěn shùnlì, hěn kuài jiù chéng le zhè jiā dānwèi de yì míng yuángōng.",
+            "english": "Xiao Liu majored in machinery at university. After graduating, he applied for a position at a manufacturing plant; the interview went smoothly, and he soon became an employee at this work unit."
+          },
+          {
+            "hanzi": "现在他在生产部门办公，有时要去车间看工人干活儿，偶尔也会跟着负责人去外地出差。虽然忙，但他对自己的职业很满意。",
+            "pinyin": "Xiànzài tā zài shēngchǎn bùmén bàngōng, yǒu shí yào qù chējiān kàn gōngrén gànhuór, ǒu’ěr yě huì gēn zhe fùzérén qù wàidì chūchāi. Suīrán máng, dàn tā duì zìjǐ de zhíyè hěn mǎnyì.",
+            "english": "Now he works in the production department; sometimes he goes to the workshop to watch the workers, and occasionally goes on business trips out of town with the person in charge. Although busy, he is very satisfied with his career."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What was Xiao Liu’s university major?",
+            "answer_en": "Machinery (机械专业)."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "Who does he occasionally go on business trips with?",
+            "answer_en": "The person in charge (负责人)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Talk about your major, job, or dream career using 专业 and 职业.",
+          "model_answer": {
+            "hanzi": "我学的是计算机专业，以后想找一份和软件开发有关的职业。",
+            "pinyin": "Wǒ xué de shì jìsuànjī zhuānyè, yǐhòu xiǎng zhǎo yí fèn hé ruǎnjiàn kāifā yǒuguān de zhíyè.",
+            "english": "My major is computer science, and in the future I want a career related to software development."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Describe a time you worked overtime or handled a task using 加班, 任务, or 负责.",
+          "model_answer": {
+            "hanzi": "上周为了完成一个重要任务，我们部门的同事一起加班了两天。",
+            "pinyin": "Shàng zhōu wèile wánchéng yí ge zhòngyào rènwu, wǒmen bùmén de tóngshì yìqǐ jiābān le liǎng tiān.",
+            "english": "Last week, in order to finish an important task, colleagues in our department worked overtime together for two days."
+          }
+        }
+      ],
+      "common_pitfall": "招聘 means the company is hiring/recruiting; 应聘 means the candidate is applying for the job. Never confuse who is hiring and who is applying.",
+      "pronunciation_focus": "出差 (chūchāi) uses flat chāi (not chà); 干活儿 (gànhuór) pairs fourth-tone gàn with rising erhua huór.",
+      "review": {
+        "can_do": [
+          "Talk about hiring, applying, and interviewing.",
+          "Name departments, factories, and work units.",
+          "Describe duties, business trips, and overtime."
+        ],
+        "entry_ids": [
+          1010,
+          1011,
+          1012,
+          1058,
+          1072,
+          1088,
+          1116,
+          1134,
+          1214,
+          1215,
+          1234,
+          1250,
+          1251,
+          1273,
+          1334,
+          1396,
+          1510,
+          1614,
+          1641,
+          1876,
+          1920,
+          1923,
+          1949,
+          1969
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-careers-and-workplace--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-careers-and-workplace--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-careers-and-workplace--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-careers-and-workplace--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Being in charge of something with 负责",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-careers-and-workplace--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Handling procedures with 办理",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-careers-and-workplace--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-careers-and-workplace--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say she worked part-time at a café during summer break.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-careers-and-workplace--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say his work unit is right next to the subway station.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-careers-and-workplace--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say choosing a career that fits you is important.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-careers-and-workplace--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-careers-and-workplace--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What was Xiao Liu’s university major?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-careers-and-workplace--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: Who does he occasionally go on business trips with?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-careers-and-workplace--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-careers-and-workplace--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Talk about your major, job, or dream career using 专业 and 职业.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-careers-and-workplace--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Describe a time you worked overtime or handled a task using 加班, 任务, or 负责.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-careers-and-workplace--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-careers-and-workplace--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-careers-and-workplace--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-careers-and-workplace--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-careers-and-workplace--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-careers-and-workplace--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to go on a business trip\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-careers-and-workplace--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"responsibility / duty\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-careers-and-workplace--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to apply for a job\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-careers-and-workplace--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-careers-and-workplace--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 25
+}

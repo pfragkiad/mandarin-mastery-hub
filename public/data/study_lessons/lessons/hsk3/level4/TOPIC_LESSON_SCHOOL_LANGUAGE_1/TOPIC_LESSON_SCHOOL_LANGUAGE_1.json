@@ -1,0 +1,1518 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-study-subjects-and-degrees",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Subjects, Degrees & Academic Life",
+    "subtitle": "Applying for exams, degrees, forms, and scores",
+    "description": "Talk about signing up for exams, undergraduate and doctoral studies, scholarships, translation, and scores.",
+    "slug": "hsk4-study-subjects-and-degrees"
+  },
+  "classification": {
+    "primary_topic_id": "school-language",
+    "topic_ids": [
+      "school-language"
+    ],
+    "tags": [
+      "exams",
+      "university",
+      "degrees"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Talk about registration and exams: 报名, 报考, 表格, 笔试, 高考, and 答案.",
+    "Discuss degrees and academic rewards: 本科, 博士, 毕业, and 奖学金.",
+    "Handle classroom and language tasks: 功课, 词语, 翻译, 分数, and 点名."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "专": "Characters:专",
+    "业": "Characters:业",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "了": "Characters:了",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "位": "Characters:位",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "例": "Characters:例",
+    "做": "Characters:做",
+    "先": "Characters:先",
+    "入": "Characters:入",
+    "公": "Characters:公",
+    "再": "Characters:再",
+    "写": "Characters:写",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "刚": "Characters:刚",
+    "利": "Characters:利",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "办": "Characters:办",
+    "功": "Characters:功",
+    "加": "Characters:加",
+    "午": "Characters:午",
+    "博": "Characters:博",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "又": "Characters:又",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "可": "Characters:可",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "告": "Characters:告",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "哪": "Characters:哪",
+    "四": "Characters:四",
+    "因": "Characters:因",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "填": "Characters:填",
+    "士": "Characters:士",
+    "备": "Characters:备",
+    "复": "Characters:复",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "奖": "Characters:奖",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "室": "Characters:室",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "师": "Characters:师",
+    "希": "Characters:希",
+    "席": "Characters:席",
+    "帮": "Characters:帮",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "张": "Characters:张",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "快": "Characters:快",
+    "怎": "Characters:怎",
+    "思": "Characters:思",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "懂": "Characters:懂",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "所": "Characters:所",
+    "打": "Characters:打",
+    "把": "Characters:把",
+    "报": "Characters:报",
+    "拿": "Characters:拿",
+    "攻": "Characters:攻",
+    "放": "Characters:放",
+    "教": "Characters:教",
+    "数": "Characters:数",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "最": "Characters:最",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "望": "Characters:望",
+    "本": "Characters:本",
+    "李": "Characters:李",
+    "束": "Characters:束",
+    "来": "Characters:来",
+    "样": "Characters:样",
+    "格": "Characters:格",
+    "案": "Characters:案",
+    "次": "Characters:次",
+    "正": "Characters:正",
+    "段": "Characters:段",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "毕": "Characters:毕",
+    "水": "Characters:水",
+    "汉": "Characters:汉",
+    "点": "Characters:点",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "申": "Characters:申",
+    "留": "Characters:留",
+    "的": "Characters:的",
+    "直": "Characters:直",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "研": "Characters:研",
+    "硕": "Characters:硕",
+    "确": "Characters:确",
+    "秀": "Characters:秀",
+    "科": "Characters:科",
+    "究": "Characters:究",
+    "章": "Characters:章",
+    "笔": "Characters:笔",
+    "等": "Characters:等",
+    "答": "Characters:答",
+    "算": "Characters:算",
+    "结": "Characters:结",
+    "继": "Characters:继",
+    "绩": "Characters:绩",
+    "续": "Characters:续",
+    "缺": "Characters:缺",
+    "网": "Characters:网",
+    "翻": "Characters:翻",
+    "老": "Characters:老",
+    "考": "Characters:考",
+    "肯": "Characters:肯",
+    "能": "Characters:能",
+    "英": "Characters:英",
+    "获": "Characters:获",
+    "行": "Characters:行",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "诉": "Characters:诉",
+    "词": "Characters:词",
+    "译": "Characters:译",
+    "试": "Characters:试",
+    "语": "Characters:语",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "读": "Characters:读",
+    "课": "Characters:课",
+    "赛": "Characters:赛",
+    "过": "Characters:过",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "遇": "Characters:遇",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "释": "Characters:释",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "金": "Characters:金",
+    "错": "Characters:错",
+    "难": "Characters:难",
+    "顺": "Characters:顺",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "University applications, degree levels, exams, and coursework vocabulary.",
+      "focus": "Contrast 报名 (\"sign up / register for an activity or test\") with 报考 (\"register to sit an entrance/qualification exam\")."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1016",
+          "hanzi": "报考",
+          "pinyin": "bàokǎo",
+          "meaning_en": "apply for an exam",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1016-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你要报考吗？",
+              "pinyin": "Nǐ yào bàokǎo ma?",
+              "english": "Are you going to apply for the exam?",
+              "teaching_note": "Short Anki-focused spoken use of 报考; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1016-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他今年报考了大学。",
+              "pinyin": "Tā jīnnián bàokǎo le dàxué.",
+              "english": "He applied to a university this year.",
+              "teaching_note": "Plain descriptive or narrative use of 报考; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1016
+            }
+          ]
+        },
+        {
+          "id": "w-1017",
+          "hanzi": "报名",
+          "pinyin": "bàomíng",
+          "meaning_en": "register; sign up",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1017-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你报名了吗？",
+              "pinyin": "Nǐ bàomíng le ma?",
+              "english": "Have you signed up?",
+              "teaching_note": "Short Anki-focused spoken use of 报名; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1017-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生可以在网上报名。",
+              "pinyin": "Xuéshēng kěyǐ zài wǎngshang bàomíng.",
+              "english": "Students can register online.",
+              "teaching_note": "Plain descriptive or narrative use of 报名; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1017
+            }
+          ]
+        },
+        {
+          "id": "w-1024",
+          "hanzi": "本科",
+          "pinyin": "běnkē",
+          "meaning_en": "undergraduate study",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1024-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你读本科吗？",
+              "pinyin": "Nǐ dú běnkē ma?",
+              "english": "Are you studying for a bachelor's degree?",
+              "teaching_note": "Short Anki-focused spoken use of 本科; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1024-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她在大学读本科。",
+              "pinyin": "Tā zài dàxué dú běnkē.",
+              "english": "She is pursuing her undergraduate degree at university.",
+              "teaching_note": "Plain descriptive or narrative use of 本科; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1024
+            }
+          ]
+        },
+        {
+          "id": "w-1028",
+          "hanzi": "笔试",
+          "pinyin": "bǐshì",
+          "meaning_en": "written examination",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1028-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "笔试难吗？",
+              "pinyin": "Bǐshì nán ma?",
+              "english": "Was the written test difficult?",
+              "teaching_note": "Short Anki-focused spoken use of 笔试; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1028-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "明天上午进行笔试。",
+              "pinyin": "Míngtiān shàngwǔ jìnxíng bǐshì.",
+              "english": "The written exam will take place tomorrow morning.",
+              "teaching_note": "Plain descriptive or narrative use of 笔试; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1028
+            }
+          ]
+        },
+        {
+          "id": "w-1029",
+          "hanzi": "毕业",
+          "pinyin": "bìyè",
+          "meaning_en": "graduate; finish school",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1029-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你毕业了吗？",
+              "pinyin": "Nǐ bìyè le ma?",
+              "english": "Have you graduated?",
+              "teaching_note": "Short Anki-focused spoken use of 毕业; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1029-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她去年从大学毕业。",
+              "pinyin": "Tā qùnián cóng dàxué bìyè.",
+              "english": "She graduated from university last year.",
+              "teaching_note": "Plain descriptive or narrative use of 毕业; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1029
+            }
+          ]
+        },
+        {
+          "id": "w-1034",
+          "hanzi": "表格",
+          "pinyin": "biǎogé",
+          "meaning_en": "form; table",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1034-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "有表格吗？",
+              "pinyin": "Yǒu biǎogé ma?",
+              "english": "Do you have a form?",
+              "teaching_note": "Short Anki-focused spoken use of 表格; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1034-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请把名字写在表格上。",
+              "pinyin": "Qǐng bǎ míngzi xiě zài biǎogé shàng.",
+              "english": "Please write your name on the form.",
+              "teaching_note": "Plain descriptive or narrative use of 表格; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1034
+            }
+          ]
+        },
+        {
+          "id": "w-1042",
+          "hanzi": "博士",
+          "pinyin": "bóshì",
+          "meaning_en": "PhD; doctorate",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1042-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你是博士吗？",
+              "pinyin": "Nǐ shì bóshì ma?",
+              "english": "Do you have a doctorate?",
+              "teaching_note": "Short Anki-focused spoken use of 博士; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1042-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他正在大学读博士。",
+              "pinyin": "Tā zhèngzài dàxué dú bóshì.",
+              "english": "He is working toward a doctorate at university.",
+              "teaching_note": "Plain descriptive or narrative use of 博士; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1042
+            }
+          ]
+        },
+        {
+          "id": "w-1098",
+          "hanzi": "词语",
+          "pinyin": "cíyǔ",
+          "meaning_en": "word; expression",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1098-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个词语什么意思？",
+              "pinyin": "Zhège cíyǔ shénme yìsi?",
+              "english": "What does this expression mean?",
+              "teaching_note": "Short Anki-focused spoken use of 词语; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1098-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师解释了新的词语。",
+              "pinyin": "Lǎoshī jiěshì le xīn de cíyǔ.",
+              "english": "The teacher explained a new expression.",
+              "teaching_note": "Plain descriptive or narrative use of 词语; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1098
+            }
+          ]
+        },
+        {
+          "id": "w-1114",
+          "hanzi": "答案",
+          "pinyin": "dá’àn",
+          "meaning_en": "answer; solution",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language",
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1114-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "答案是什么？",
+              "pinyin": "Dá’àn shì shénme?",
+              "english": "What's the answer?",
+              "teaching_note": "Short Anki-focused spoken use of 答案; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1114-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师告诉了我们正确答案。",
+              "pinyin": "Lǎoshī gàosu le wǒmen zhèngquè dá’àn.",
+              "english": "The teacher told us the correct answer.",
+              "teaching_note": "Plain descriptive or narrative use of 答案; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1114
+            }
+          ]
+        },
+        {
+          "id": "w-1157",
+          "hanzi": "点名",
+          "pinyin": "diǎnmíng",
+          "meaning_en": "call the roll",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1157-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "老师点名了吗？",
+              "pinyin": "Lǎoshī diǎnmíng le ma?",
+              "english": "Did the teacher take attendance?",
+              "teaching_note": "Short Anki-focused spoken use of 点名; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1157-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师每天上课前点名。",
+              "pinyin": "Lǎoshī měi tiān shàngkè qián diǎnmíng.",
+              "english": "The teacher calls roll before class every day.",
+              "teaching_note": "Plain descriptive or narrative use of 点名; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1157
+            }
+          ]
+        },
+        {
+          "id": "w-1189",
+          "hanzi": "翻译",
+          "pinyin": "fānyì",
+          "meaning_en": "translate; translation",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1189-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "帮我翻译吧。",
+              "pinyin": "Bāng wǒ fānyì ba.",
+              "english": "Please translate it for me.",
+              "teaching_note": "Short Anki-focused spoken use of 翻译; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1189-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她把文章翻译为中文。",
+              "pinyin": "Tā bǎ wénzhāng fānyì wèi Zhōngwén.",
+              "english": "She translated the article into Chinese.",
+              "teaching_note": "Plain descriptive or narrative use of 翻译; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1189
+            }
+          ]
+        },
+        {
+          "id": "w-1201",
+          "hanzi": "分数",
+          "pinyin": "fēnshù",
+          "meaning_en": "score; points",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1201-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "分数出来了吗？",
+              "pinyin": "Fēnshù chūlái le ma?",
+              "english": "Are the scores out?",
+              "teaching_note": "Short Anki-focused spoken use of 分数; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1201-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她这次考试分数很高。",
+              "pinyin": "Tā zhè cì kǎoshì fēnshù hěn gāo.",
+              "english": "She got a high score on this exam.",
+              "teaching_note": "Plain descriptive or narrative use of 分数; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1201
+            }
+          ]
+        },
+        {
+          "id": "w-1237",
+          "hanzi": "高考",
+          "pinyin": "gāokǎo",
+          "meaning_en": "college entrance examination",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1237-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "要参加高考吗？",
+              "pinyin": "Yào cānjiā gāokǎo ma?",
+              "english": "Are you taking the college entrance exam?",
+              "teaching_note": "Short Anki-focused spoken use of 高考; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1237-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "高考对很多学生很重要。",
+              "pinyin": "Gāokǎo duì hěn duō xuéshēng hěn zhòngyào.",
+              "english": "The university entrance exam is important to many students.",
+              "teaching_note": "Plain descriptive or narrative use of 高考; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1237
+            }
+          ]
+        },
+        {
+          "id": "w-1257",
+          "hanzi": "功课",
+          "pinyin": "gōngkè",
+          "meaning_en": "homework; schoolwork",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1257-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "功课做完了吗？",
+              "pinyin": "Gōngkè zuò wán le ma?",
+              "english": "Have you finished your homework?",
+              "teaching_note": "Short Anki-focused spoken use of 功课; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1257-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她每天认真做功课。",
+              "pinyin": "Tā měi tiān rènzhēn zuò gōngkè.",
+              "english": "She does her schoolwork carefully every day.",
+              "teaching_note": "Plain descriptive or narrative use of 功课; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1257
+            }
+          ]
+        },
+        {
+          "id": "w-1361",
+          "hanzi": "奖学金",
+          "pinyin": "jiǎngxuéjīn",
+          "meaning_en": "scholarship",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1361-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你申请奖学金了吗？",
+              "pinyin": "Nǐ shēnqǐng jiǎngxuéjīn le ma?",
+              "english": "Did you apply for a scholarship?",
+              "teaching_note": "Short Anki-focused spoken use of 奖学金; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1361-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "优秀学生可以获得奖学金。",
+              "pinyin": "Yōuxiù xuéshēng kěyǐ huòdé jiǎngxuéjīn.",
+              "english": "Excellent students may receive scholarships.",
+              "teaching_note": "Plain descriptive or narrative use of 奖学金; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1361
+            }
+          ]
+        },
+        {
+          "id": "w-0559",
+          "hanzi": "成绩",
+          "pinyin": "chéngjì",
+          "meaning_en": "grades; results",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0559-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "考试成绩怎么样？",
+              "pinyin": "kǎoshì chéngjì zěnmeyàng?",
+              "english": "How were your exam results?",
+              "teaching_note": "Short everyday spoken use of 成绩."
+            },
+            {
+              "id": "ex-0559-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他的汉语成绩很好。",
+              "pinyin": "tā de Hànyǔ chéngjì hěn hǎo.",
+              "english": "His Chinese grades are very good.",
+              "teaching_note": "Simple descriptive or narrative use of 成绩."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 559
+            }
+          ]
+        },
+        {
+          "id": "w-0759",
+          "hanzi": "留学",
+          "pinyin": "liúxué",
+          "meaning_en": "study abroad",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0759-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你想去留学吗？",
+              "pinyin": "nǐ xiǎng qù liúxué ma?",
+              "english": "Do you want to study abroad?",
+              "teaching_note": "Short everyday spoken use of 留学."
+            },
+            {
+              "id": "ex-0759-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她明年去中国留学。",
+              "pinyin": "tā míngnián qù Zhōngguó liúxué.",
+              "english": "She will study abroad in China next year.",
+              "teaching_note": "Simple descriptive or narrative use of 留学."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 759
+            }
+          ]
+        },
+        {
+          "id": "w-0999",
+          "hanzi": "作业",
+          "pinyin": "zuòyè",
+          "meaning_en": "homework; assignment",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0999-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "作业写完了吗？",
+              "pinyin": "zuòyè xiě wán le ma?",
+              "english": "Have you finished the homework?",
+              "teaching_note": "Short everyday spoken use of 作业."
+            },
+            {
+              "id": "ex-0999-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生放学后在家做作业。",
+              "pinyin": "xuéshēng fàngxué hòu zài jiā zuò zuòyè.",
+              "english": "The student does homework at home after school.",
+              "teaching_note": "Simple descriptive or narrative use of 作业."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 999
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 报考 (bàokǎo)",
+        "explanation": "报考 (bàokǎo) means “apply for an exam” (verb).",
+        "example_id": "ex-1016-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 报名 (bàomíng)",
+        "explanation": "报名 (bàomíng) means “register; sign up” (verb).",
+        "example_id": "ex-1017-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1016-1",
+      "ex-1017-1",
+      "ex-1024-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What did Li Ming never miss during his four years of undergraduate study?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "The teacher’s roll call (点名).",
+          "explanation": "The first paragraph says 从不缺席老师的点名."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 报名 or 报考 and 分数 or 奖学金.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "他填好表格报考了那所大学，笔试分数很高，还拿到了奖学金。",
+          "explanation": "Use exam and academic terms naturally."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"scholarship\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "奖学金",
+              "pinyin": "jiǎngxuéjīn",
+              "meaning_en": "scholarship"
+            },
+            {
+              "id": "b",
+              "hanzi": "分数",
+              "pinyin": "fēnshù",
+              "meaning_en": "score"
+            },
+            {
+              "id": "c",
+              "hanzi": "表格",
+              "pinyin": "biǎogé",
+              "meaning_en": "form"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "奖学金 means scholarship."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb means \"to translate\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "点名",
+              "pinyin": "diǎnmíng",
+              "meaning_en": "call roll"
+            },
+            {
+              "id": "b",
+              "hanzi": "翻译",
+              "pinyin": "fānyì",
+              "meaning_en": "translate"
+            },
+            {
+              "id": "c",
+              "hanzi": "毕业",
+              "pinyin": "bìyè",
+              "meaning_en": "graduate"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "翻译 means to translate."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which noun means \"undergraduate study\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "博士",
+              "pinyin": "bóshì",
+              "meaning_en": "PhD"
+            },
+            {
+              "id": "b",
+              "hanzi": "本科",
+              "pinyin": "běnkē",
+              "meaning_en": "undergraduate"
+            },
+            {
+              "id": "c",
+              "hanzi": "笔试",
+              "pinyin": "bǐshì",
+              "meaning_en": "written exam"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "本科 means undergraduate study."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Signing Up for the Exam",
+        "context_en": "Two university students discuss applying for a graduate program and a scholarship.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "你本科快毕业了吧？打算报考哪个大学？",
+            "pinyin": "Nǐ běnkē kuài bìyè le ba? Dǎsuàn bàokǎo nǎge dàxué?",
+            "english": "You’re about to finish your undergrad, right? Which university do you plan to apply to take the entrance exam for?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "我昨天刚填好报名表格，准备考翻译专业，希望能拿到奖学金。",
+            "pinyin": "Wǒ zuótiān gāng tián hǎo bàomíng biǎogé, zhǔnbèi kǎo fānyì zhuānyè, xīwàng néng nádào jiǎngxuéjīn.",
+            "english": "Yesterday I just filled out the registration form—I plan to test for the translation major and hope to win a scholarship."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "那你最近功课肯定很多，笔试的词语和答案都复习得怎么样？",
+            "pinyin": "Nà nǐ zuìjìn gōngkè kěndìng hěn duō, bǐshì de cíyǔ hé dá’àn dōu fùxí de zěnmeyàng?",
+            "english": "Then you must have lots of schoolwork lately—how is your review of the written-exam vocabulary and answers going?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "还不错，分数一次比一次高！对了，上课快点名了，咱们快进教室吧。",
+            "pinyin": "Hái búcuò, fēnshù yí cì bǐ yí cì gāo! Duìle, shàngkè kuài diǎnmíng le, zánmen kuài jìn jiàoshì ba.",
+            "english": "Pretty good—my scores are higher each time! By the way, roll call is about to start in class, let’s hurry inside."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Translating between languages with 翻译",
+          "explanation_en": "Use 把 + text + 翻译成 + target language to say what you translate something into.",
+          "pattern_hanzi": "把 + <Text> + 翻译成 + <Language>",
+          "pattern_pinyin": "bǎ + <Text> + fānyì chéng + <Language>",
+          "pattern_pseudo_translation": "take + <Text> + translate into + <Language>",
+          "examples": [
+            {
+              "hanzi": "请把这段中文翻译成英文。",
+              "pinyin": "Qǐng bǎ zhè duàn Zhōngwén fānyì chéng Yīngwén.",
+              "english": "Please translate this Chinese passage into English."
+            },
+            {
+              "hanzi": "他不仅做口头翻译，也翻译过几本小说。",
+              "pinyin": "Tā bùjǐn zuò kǒutóu fānyì, yě fānyì guò jǐ běn xiǎoshuō.",
+              "english": "He not only does spoken interpreting, he has also translated several novels."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Signing up with 报名 / 报考",
+          "explanation_en": "报名 (bàomíng) means signing up for any course, event, or test; 报考 (bàokǎo) specifically means registering to take an entrance or qualifying exam.",
+          "pattern_hanzi": "报名 + 参加 + <Activity>  /  报考 + <School / Exam>",
+          "pattern_pinyin": "bàomíng + cānjiā + <Activity>  /  bàokǎo + <School / Exam>",
+          "pattern_pseudo_translation": "register + join + <Activity>  /  apply to test for + <School / Exam>",
+          "examples": [
+            {
+              "hanzi": "想参加汉语比赛的同学可以去办公室报名。",
+              "pinyin": "Xiǎng cānjiā Hànyǔ bǐsài de tóngxué kěyǐ qù bàngōngshì bàomíng.",
+              "english": "Students who want to join the Chinese contest can go to the office to sign up."
+            },
+            {
+              "hanzi": "今年报考博士研究生的人数比去年多。",
+              "pinyin": "Jīnnián bàokǎo bóshì yánjiūshēng de rénshù bǐ qùnián duō.",
+              "english": "This year the number of candidates applying for doctoral programs is higher than last year."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Talk about exams, forms, and academic progress.",
+        "model": {
+          "hanzi": "高考结束以后，他顺利考上了理想大学。",
+          "pinyin": "Gāokǎo jiéshù yǐhòu, tā shùnlì kǎoshàng le lǐxiǎng dàxué.",
+          "english": "After the college entrance exam ended, he smoothly got into his ideal university."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say please fill out this form and check the answers.",
+            "model_answer": {
+              "hanzi": "请填好这张表格，再对一下答案。",
+              "pinyin": "Qǐng tián hǎo zhè zhāng biǎogé, zài duì yíxià dá’àn.",
+              "english": "Please fill out this form and then check the answers."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say he graduated last year and won a scholarship.",
+            "model_answer": {
+              "hanzi": "他去年毕业时获得了一等奖学金。",
+              "pinyin": "Tā qùnián bìyè shí huòdé le yì děng jiǎngxuéjīn.",
+              "english": "When he graduated last year, he won a first-class scholarship."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say the teacher calls roll before every class.",
+            "model_answer": {
+              "hanzi": "老师每次上课前都会先点名。",
+              "pinyin": "Lǎoshī měi cì shàngkè qián dōu huì xiān diǎnmíng.",
+              "english": "The teacher always calls the roll before every class."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "From High School to Doctorate",
+        "paragraphs": [
+          {
+            "hanzi": "李明高中参加高考以后，进入一所大学读本科。四年里，他每天认真做功课，从不缺席老师的点名。",
+            "pinyin": "Lǐ Míng gāozhōng cānjiā gāokǎo yǐhòu, jìnrù yì suǒ dàxué dú běnkē. Sì nián lǐ, tā měitiān rènzhēn zuò gōngkè, cóngbù quēxí lǎoshī de diǎnmíng.",
+            "english": "After taking the college entrance exam in high school, Li Ming entered a university for his bachelor’s degree. Over four years, he did his coursework earnestly every day and never missed roll call."
+          },
+          {
+            "hanzi": "因为笔试分数一直很高，他每年都拿到奖学金。本科毕业以后，他又继续攻读硕士和博士学位。",
+            "pinyin": "Yīnwèi bǐshì fēnshù yìzhí hěn gāo, tā měi nián dōu nádào jiǎngxuéjīn. Běnkē bìyè yǐhòu, tā yòu jìxù gōngdú shuòshì hé bóshì xuéwèi.",
+            "english": "Because his written exam scores were consistently high, he won a scholarship every year. After graduating with his bachelor’s, he went on to pursue master’s and doctoral degrees."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "Why did Li Ming win a scholarship every year?",
+            "answer_en": "Because his written exam scores were consistently high."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What degrees did he pursue after finishing his bachelor’s?",
+            "answer_en": "Master’s and doctoral degrees."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Say what you have signed up for or plan to study using 报名 or 毕业.",
+          "model_answer": {
+            "hanzi": "我报名参加了下个月的汉语水平考试，希望能考个好分数。",
+            "pinyin": "Wǒ bàomíng cānjiā le xià ge yuè de Hànyǔ Shuǐpíng Kǎoshì, xīwàng néng kǎo ge hǎo fēnshù.",
+            "english": "I signed up for next month’s HSK exam and hope to get a good score."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Talk about translating or learning new words using 翻译 and 词语.",
+          "model_answer": {
+            "hanzi": "遇到不懂的词语时，我会先看例句，再试着翻译。",
+            "pinyin": "Yùdào bù dǒng de cíyǔ shí, wǒ huì xiān kàn lìjù, zài shì zhe fānyì.",
+            "english": "When I run into expressions I don’t understand, I look at example sentences first and then try translating."
+          }
+        }
+      ],
+      "common_pitfall": "毕业 is a separable verb (\"graduate\"): say 从这所大学毕业 (\"graduate from this university\"), NEVER *毕业这所大学.",
+      "pronunciation_focus": "奖学金 (jiǎngxuéjīn) moves from third to second to first tone; 翻译 (fānyì) moves from flat fān to falling yì.",
+      "review": {
+        "can_do": [
+          "Talk about exams, registration, and scores.",
+          "Name degree stages: 本科, 博士, and 毕业.",
+          "Use 翻译, 表格, 答案, and 点名."
+        ],
+        "entry_ids": [
+          1016,
+          1017,
+          1024,
+          1028,
+          1029,
+          1034,
+          1042,
+          1098,
+          1114,
+          1157,
+          1189,
+          1201,
+          1237,
+          1257,
+          1361
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-study-subjects-and-degrees--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-study-subjects-and-degrees--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-study-subjects-and-degrees--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-study-subjects-and-degrees--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Translating between languages with 翻译",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-study-subjects-and-degrees--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Signing up with 报名 / 报考",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-study-subjects-and-degrees--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-study-subjects-and-degrees--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say please fill out this form and check the answers.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-study-subjects-and-degrees--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say he graduated last year and won a scholarship.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-study-subjects-and-degrees--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say the teacher calls roll before every class.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-study-subjects-and-degrees--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-study-subjects-and-degrees--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: Why did Li Ming win a scholarship every year?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-study-subjects-and-degrees--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What degrees did he pursue after finishing his bachelor’s?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-study-subjects-and-degrees--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-study-subjects-and-degrees--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Say what you have signed up for or plan to study using 报名 or 毕业.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-study-subjects-and-degrees--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Talk about translating or learning new words using 翻译 and 词语.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-study-subjects-and-degrees--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-study-subjects-and-degrees--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-study-subjects-and-degrees--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-study-subjects-and-degrees--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-study-subjects-and-degrees--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-study-subjects-and-degrees--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"scholarship\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-study-subjects-and-degrees--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to translate\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-study-subjects-and-degrees--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"undergraduate study\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-study-subjects-and-degrees--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-study-subjects-and-degrees--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

@@ -1,0 +1,1550 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-order-range-and-totals",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Order, Range & Totals",
+    "subtitle": "Minority vs. all, temperatures, trips, and approximations",
+    "description": "Express small amounts, minorities, temperatures in Celsius, trips, projects, seats, and approximations like 以内 and 左右.",
+    "slug": "hsk4-order-range-and-totals"
+  },
+  "classification": {
+    "primary_topic_id": "numbers-quantities",
+    "topic_ids": [
+      "numbers-quantities"
+    ],
+    "tags": [
+      "numbers",
+      "classifiers",
+      "approximations"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Express quantities and bounds: 少量, 少数, 许多, 所有, 以内, and 左右.",
+    "Use classifiers for poems, machines, trips, projects, and seats: 首, 台, 趟, 项, and 座.",
+    "Talk about numbers and temperatures: 数, 数量, 数字, and 摄氏度."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "习": "Characters:习",
+    "了": "Characters:了",
+    "二": "Characters:二",
+    "五": "Characters:五",
+    "些": "Characters:些",
+    "京": "Characters:京",
+    "人": "Characters:人",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "价": "Characters:价",
+    "任": "Characters:任",
+    "份": "Characters:份",
+    "会": "Characters:会",
+    "位": "Characters:位",
+    "作": "Characters:作",
+    "做": "Characters:做",
+    "儿": "Characters:儿",
+    "元": "Characters:元",
+    "公": "Characters:公",
+    "共": "Characters:共",
+    "内": "Characters:内",
+    "写": "Characters:写",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "分": "Characters:分",
+    "划": "Characters:划",
+    "刚": "Characters:刚",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "北": "Characters:北",
+    "十": "Characters:十",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "发": "Characters:发",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "台": "Characters:台",
+    "右": "Characters:右",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "唱": "Characters:唱",
+    "商": "Characters:商",
+    "喜": "Characters:喜",
+    "回": "Characters:回",
+    "园": "Characters:园",
+    "在": "Characters:在",
+    "场": "Characters:场",
+    "坐": "Characters:坐",
+    "堂": "Characters:堂",
+    "填": "Characters:填",
+    "备": "Characters:备",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "始": "Characters:始",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "室": "Characters:室",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "山": "Characters:山",
+    "岁": "Characters:岁",
+    "州": "Characters:州",
+    "工": "Characters:工",
+    "左": "Characters:左",
+    "布": "Characters:布",
+    "年": "Characters:年",
+    "店": "Characters:店",
+    "度": "Characters:度",
+    "座": "Characters:座",
+    "开": "Characters:开",
+    "影": "Characters:影",
+    "往": "Characters:往",
+    "待": "Characters:待",
+    "很": "Characters:很",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "所": "Characters:所",
+    "才": "Characters:才",
+    "把": "Characters:把",
+    "报": "Characters:报",
+    "择": "Characters:择",
+    "排": "Characters:排",
+    "提": "Characters:提",
+    "搬": "Characters:搬",
+    "摄": "Characters:摄",
+    "教": "Characters:教",
+    "数": "Characters:数",
+    "文": "Characters:文",
+    "料": "Characters:料",
+    "新": "Characters:新",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "来": "Characters:来",
+    "杭": "Characters:杭",
+    "松": "Characters:松",
+    "果": "Characters:果",
+    "校": "Characters:校",
+    "核": "Characters:核",
+    "格": "Characters:格",
+    "楚": "Characters:楚",
+    "楼": "Characters:楼",
+    "概": "Characters:概",
+    "欢": "Characters:欢",
+    "歌": "Characters:歌",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "氏": "Characters:氏",
+    "气": "Characters:气",
+    "汤": "Characters:汤",
+    "油": "Characters:油",
+    "活": "Characters:活",
+    "清": "Characters:清",
+    "温": "Characters:温",
+    "火": "Characters:火",
+    "点": "Characters:点",
+    "现": "Characters:现",
+    "生": "Characters:生",
+    "电": "Characters:电",
+    "百": "Characters:百",
+    "的": "Characters:的",
+    "盐": "Characters:盐",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "研": "Characters:研",
+    "确": "Characters:确",
+    "礼": "Characters:礼",
+    "离": "Characters:离",
+    "秋": "Characters:秋",
+    "程": "Characters:程",
+    "究": "Characters:究",
+    "策": "Characters:策",
+    "算": "Characters:算",
+    "糖": "Characters:糖",
+    "纸": "Characters:纸",
+    "细": "Characters:细",
+    "给": "Characters:给",
+    "置": "Characters:置",
+    "考": "Characters:考",
+    "能": "Characters:能",
+    "脑": "Characters:脑",
+    "舒": "Characters:舒",
+    "节": "Characters:节",
+    "菜": "Characters:菜",
+    "衣": "Characters:衣",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "计": "Characters:计",
+    "认": "Characters:认",
+    "许": "Characters:许",
+    "设": "Characters:设",
+    "试": "Characters:试",
+    "请": "Characters:请",
+    "课": "Characters:课",
+    "资": "Characters:资",
+    "赛": "Characters:赛",
+    "走": "Characters:走",
+    "超": "Characters:超",
+    "趟": "Characters:趟",
+    "足": "Characters:足",
+    "跑": "Characters:跑",
+    "路": "Characters:路",
+    "车": "Characters:车",
+    "轻": "Characters:轻",
+    "较": "Characters:较",
+    "过": "Characters:过",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "选": "Characters:选",
+    "遍": "Characters:遍",
+    "道": "Characters:道",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "钟": "Characters:钟",
+    "钱": "Characters:钱",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "需": "Characters:需",
+    "面": "Characters:面",
+    "项": "Characters:项",
+    "预": "Characters:预",
+    "题": "Characters:题",
+    "首": "Characters:首",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Remaining HSK 4 quantity bounds, numerals, and specialized classifiers.",
+      "focus": "Place 左右 (\"approximately\") and 以内 (\"within / no more than\") after a number + unit."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1636",
+          "hanzi": "少量",
+          "pinyin": "shǎoliàng",
+          "meaning_en": "small amount",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1636-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "加少量盐就好。",
+              "pinyin": "Jiā shǎoliàng yán jiù hǎo.",
+              "english": "Just add a little salt.",
+              "teaching_note": "Short Anki-focused spoken use of 少量; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1636-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这道菜只需要少量的油。",
+              "pinyin": "Zhè dào cài zhī xūyào shǎoliàng de yóu.",
+              "english": "This dish needs only a little oil.",
+              "teaching_note": "Plain descriptive or narrative use of 少量; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1636
+            }
+          ]
+        },
+        {
+          "id": "w-1637",
+          "hanzi": "少数",
+          "pinyin": "shǎoshù",
+          "meaning_en": "a minority; small number",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1637-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "只有少数人来吗？",
+              "pinyin": "Zhǐyǒu shǎoshù rén lái ma?",
+              "english": "Are only a few people coming?",
+              "teaching_note": "Short Anki-focused spoken use of 少数; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1637-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "少数学生选择了这个课程。",
+              "pinyin": "Shǎoshù xuéshēng xuǎnzé le zhège kèchéng.",
+              "english": "A small number of students chose this course.",
+              "teaching_note": "Plain descriptive or narrative use of 少数; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1637
+            }
+          ]
+        },
+        {
+          "id": "w-1640",
+          "hanzi": "摄氏度",
+          "pinyin": "shèshìdù",
+          "meaning_en": "degrees Celsius",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1640-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今天多少摄氏度？",
+              "pinyin": "Jīntiān duōshao shèshìdù?",
+              "english": "How many degrees Celsius is it today?",
+              "teaching_note": "Short Anki-focused spoken use of 摄氏度; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1640-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "今天的气温是二十摄氏度。",
+              "pinyin": "Jīntiān de qìwēn shì èr shí shèshìdù.",
+              "english": "Today's temperature is twenty degrees Celsius.",
+              "teaching_note": "Plain descriptive or narrative use of 摄氏度; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1640
+            }
+          ]
+        },
+        {
+          "id": "w-1681",
+          "hanzi": "首",
+          "pinyin": "shǒu",
+          "meaning_en": "classifier for songs; poems",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1681-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "唱一首歌吧！",
+              "pinyin": "Chàng yì shǒu gē ba!",
+              "english": "Sing a song!",
+              "teaching_note": "Short Anki-focused spoken use of 首; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1681-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她写了一首新歌。",
+              "pinyin": "Tā xiě le yì shǒu xīn gē.",
+              "english": "She wrote a new song.",
+              "teaching_note": "Plain descriptive or narrative use of 首; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1681
+            }
+          ]
+        },
+        {
+          "id": "w-1692",
+          "hanzi": "数",
+          "pinyin": "shù",
+          "meaning_en": "number; numeral",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "numeral"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1692-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个数是多少？",
+              "pinyin": "Zhège shù shì duōshao?",
+              "english": "What is this number?",
+              "teaching_note": "Short Anki-focused spoken use of 数; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1692-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请把这些数写在纸上。",
+              "pinyin": "Qǐng bǎ zhèxiē shù xiě zài zhǐ shàng.",
+              "english": "Please write these numbers on the paper.",
+              "teaching_note": "Plain written/descriptive use of 数; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1692
+            }
+          ]
+        },
+        {
+          "id": "w-1693",
+          "hanzi": "数量",
+          "pinyin": "shùliàng",
+          "meaning_en": "quantity; amount",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1693-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "数量够了吗？",
+              "pinyin": "Shùliàng gòu le ma?",
+              "english": "Is the quantity enough?",
+              "teaching_note": "Short Anki-focused spoken use of 数量; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1693-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个商店的商品数量很多。",
+              "pinyin": "Zhège shāngdiàn de shāngpǐn shùliàng hěn duō.",
+              "english": "This store has a large quantity of goods.",
+              "teaching_note": "Plain descriptive or narrative use of 数量; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1693
+            }
+          ]
+        },
+        {
+          "id": "w-1694",
+          "hanzi": "数字",
+          "pinyin": "shùzì",
+          "meaning_en": "numeral; digit",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1694-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个数字对吗？",
+              "pinyin": "Zhège shùzì duì ma?",
+              "english": "Is this number correct?",
+              "teaching_note": "Short Anki-focused spoken use of 数字; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1694-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请在这里填写数字。",
+              "pinyin": "Qǐng zài zhèlǐ tiánxiě shùzì.",
+              "english": "Please fill in the numbers here.",
+              "teaching_note": "Plain written/descriptive use of 数字; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1694
+            }
+          ]
+        },
+        {
+          "id": "w-1713",
+          "hanzi": "所有",
+          "pinyin": "suǒyǒu",
+          "meaning_en": "all; every",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1713-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "所有人都到了吗？",
+              "pinyin": "Suǒyǒu rén dōu dào le ma?",
+              "english": "Has everyone arrived?",
+              "teaching_note": "Short Anki-focused spoken use of 所有; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1713-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "所有学生都参加了考试。",
+              "pinyin": "Suǒyǒu xuéshēng dōu cānjiā le kǎoshì.",
+              "english": "All the students took the exam.",
+              "teaching_note": "Plain descriptive or narrative use of 所有; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1713
+            }
+          ]
+        },
+        {
+          "id": "w-1714",
+          "hanzi": "台",
+          "pinyin": "tái",
+          "meaning_en": "classifier for machines; stage",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier",
+            "noun"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1714-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "一台电脑多少钱？",
+              "pinyin": "Yì tái diànnǎo duōshao qián?",
+              "english": "How much is one computer?",
+              "teaching_note": "Short Anki-focused spoken use of 台; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1714-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这间教室有十台电脑。",
+              "pinyin": "Zhè jiān jiàoshì yǒu shí tái diànnǎo.",
+              "english": "This classroom has ten computers.",
+              "teaching_note": "Plain descriptive or narrative use of 台; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1714
+            }
+          ]
+        },
+        {
+          "id": "w-1722",
+          "hanzi": "趟",
+          "pinyin": "tàng",
+          "meaning_en": "trip; classifier for journeys",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1722-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "去了一趟吗？",
+              "pinyin": "Qù le yí tàng ma?",
+              "english": "Did you make the trip?",
+              "teaching_note": "Short Anki-focused spoken use of 趟; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1722-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他上周去了一趟学校。",
+              "pinyin": "Tā shàng zhōu qù le yí tàng xuéxiào.",
+              "english": "He went to the school once last week.",
+              "teaching_note": "Plain descriptive or narrative use of 趟; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1722
+            }
+          ]
+        },
+        {
+          "id": "w-1810",
+          "hanzi": "项",
+          "pinyin": "xiàng",
+          "meaning_en": "classifier for projects; items",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1810-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "有几项任务？",
+              "pinyin": "Yǒu jǐ xiàng rènwu?",
+              "english": "How many tasks are there?",
+              "teaching_note": "Short Anki-focused spoken use of 项; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1810-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "今年学校有三项新计划。",
+              "pinyin": "Jīnnián xuéxiào yǒu sān xiàng xīn jìhuà.",
+              "english": "The school has three new projects this year.",
+              "teaching_note": "Plain descriptive or narrative use of 项; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1810
+            }
+          ]
+        },
+        {
+          "id": "w-1836",
+          "hanzi": "许多",
+          "pinyin": "xǔduō",
+          "meaning_en": "many; a lot of",
+          "primary_pos_id": "numeral",
+          "pos_ids": [
+            "numeral"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1836-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里有许多人。",
+              "pinyin": "Zhèlǐ yǒu xǔduō rén.",
+              "english": "There are lots of people here.",
+              "teaching_note": "Short Anki-focused spoken use of 许多; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1836-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "许多学生喜欢学习中文。",
+              "pinyin": "Xǔduō xuéshēng xǐhuan xuéxí Zhōngwén.",
+              "english": "Many students like studying Chinese.",
+              "teaching_note": "Plain descriptive or narrative use of 许多; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1836
+            }
+          ]
+        },
+        {
+          "id": "w-1868",
+          "hanzi": "以内",
+          "pinyin": "yǐnèi",
+          "meaning_en": "within; no more than",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1868-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "十分钟以内吗？",
+              "pinyin": "Shí fēnzhōng yǐnèi ma?",
+              "english": "Within ten minutes?",
+              "teaching_note": "Short Anki-focused spoken use of 以内; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1868-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请在一周以内完成这项任务。",
+              "pinyin": "Qǐng zài yì zhōu yǐnèi wánchéng zhè xiàng rènwu.",
+              "english": "Please finish the task within a week.",
+              "teaching_note": "Plain descriptive or narrative use of 以内; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1868
+            }
+          ]
+        },
+        {
+          "id": "w-1990",
+          "hanzi": "左右",
+          "pinyin": "zuǒyòu",
+          "meaning_en": "approximately; around",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1990-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "十分钟左右吧。",
+              "pinyin": "Shí fēnzhōng zuǒyòu ba.",
+              "english": "About ten minutes.",
+              "teaching_note": "Short Anki-focused spoken use of 左右; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1990-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校离这里两公里左右。",
+              "pinyin": "Xuéxiào lí zhèlǐ liǎng gōnglǐ zuǒyòu.",
+              "english": "The school is about two kilometers from here.",
+              "teaching_note": "Plain written/descriptive use of 左右; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1990
+            }
+          ]
+        },
+        {
+          "id": "w-1997",
+          "hanzi": "座",
+          "pinyin": "zuò",
+          "meaning_en": "classifier for seats; seat",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1997-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里有一座山。",
+              "pinyin": "Zhèlǐ yǒu yí zuò shān.",
+              "english": "There is a mountain here.",
+              "teaching_note": "Short Anki-focused spoken use of 座; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1997-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校前面有两座楼。",
+              "pinyin": "Xuéxiào qiánmiàn yǒu liǎng zuò lóu.",
+              "english": "There are two buildings in front of the school.",
+              "teaching_note": "Plain written/descriptive use of 座; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1997
+            }
+          ]
+        },
+        {
+          "id": "w-0573",
+          "hanzi": "大概",
+          "pinyin": "dàgài",
+          "meaning_en": "probably; roughly",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "adverb",
+            "noun"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0573-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他大概十点来。",
+              "pinyin": "tā dàgài shí diǎn lái.",
+              "english": "He'll probably come at ten.",
+              "teaching_note": "Short everyday spoken use of 大概."
+            },
+            {
+              "id": "ex-0573-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这里大概有二十个人。",
+              "pinyin": "zhèlǐ dàgài yǒu èr shí gè rén.",
+              "english": "There are roughly twenty people here.",
+              "teaching_note": "Simple descriptive or narrative use of 大概."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 573
+            }
+          ]
+        },
+        {
+          "id": "w-0931",
+          "hanzi": "以上",
+          "pinyin": "yǐshàng",
+          "meaning_en": "above; more than",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0931-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个电影，十岁以上才能看吗？",
+              "pinyin": "zhège diànyǐng, shí suì yǐshàng cái néng kàn ma?",
+              "english": "Do you have to be at least ten to watch this movie?",
+              "teaching_note": "Short everyday spoken use of 以上."
+            },
+            {
+              "id": "ex-0931-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "十岁以上的孩子可以参加比赛。",
+              "pinyin": "shí suì yǐshàng de háizi kěyǐ cānjiā bǐsài.",
+              "english": "Children over ten may enter the competition.",
+              "teaching_note": "Simple descriptive or narrative use of 以上."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 931
+            }
+          ]
+        },
+        {
+          "id": "w-0934",
+          "hanzi": "以下",
+          "pinyin": "yǐxià",
+          "meaning_en": "below; under; less than",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0934-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "五岁以下的孩子可以进来吗？",
+              "pinyin": "wǔ suì yǐxià de háizi kěyǐ jìnlái ma?",
+              "english": "May children under five come in?",
+              "teaching_note": "Editorially revised for a cumulative HSK 1–3 vocabulary ceiling while preserving the intended headword sense."
+            },
+            {
+              "id": "ex-0934-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "以下是今天的问题。",
+              "pinyin": "yǐxià shì jīntiān de wèntí.",
+              "english": "Here are today’s questions.",
+              "teaching_note": "Simple descriptive or narrative use of 以下."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 934
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 少量 (shǎoliàng)",
+        "explanation": "少量 (shǎoliàng) means “small amount” (adjective).",
+        "example_id": "ex-1636-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 少数 (shǎoshù)",
+        "explanation": "少数 (shǎoshù) means “a minority; small number” (noun).",
+        "example_id": "ex-1637-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1636-1",
+      "ex-1637-1",
+      "ex-1640-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "Name two quantity details the passage says must be confirmed in advance when planning an event.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "How many seats the auditorium has, how many devices are needed, or how many copies of materials each person receives.",
+          "explanation": "The first paragraph lists seats, devices, and material copies."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 以内 or 左右 and 趟 or 台.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "我明天去一趟学校，二十分钟以内就能把两台电脑搬回来。",
+          "explanation": "Use bounds and classifiers naturally."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which classifier is used for songs and poems?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "首",
+              "pinyin": "shǒu",
+              "meaning_en": "for songs/poems"
+            },
+            {
+              "id": "b",
+              "hanzi": "台",
+              "pinyin": "tái",
+              "meaning_en": "for machines"
+            },
+            {
+              "id": "c",
+              "hanzi": "座",
+              "pinyin": "zuò",
+              "meaning_en": "for buildings/mountains"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "首 is the classifier for songs and poems."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which phrase means \"within / no more than\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "左右",
+              "pinyin": "zuǒyòu",
+              "meaning_en": "around"
+            },
+            {
+              "id": "b",
+              "hanzi": "以内",
+              "pinyin": "yǐnèi",
+              "meaning_en": "within"
+            },
+            {
+              "id": "c",
+              "hanzi": "许多",
+              "pinyin": "xǔduō",
+              "meaning_en": "many"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "以内 means within or no more than."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which word means \"degrees Celsius\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "摄氏度",
+              "pinyin": "shèshìdù",
+              "meaning_en": "degrees Celsius"
+            },
+            {
+              "id": "b",
+              "hanzi": "数量",
+              "pinyin": "shùliàng",
+              "meaning_en": "quantity"
+            },
+            {
+              "id": "c",
+              "hanzi": "数字",
+              "pinyin": "shùzì",
+              "meaning_en": "digit"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "摄氏度 means degrees Celsius."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Checking Weather, Seats, and Project Counts",
+        "context_en": "Two colleagues review event logistics, temperatures, and equipment.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "明天的活动安排在礼堂，那座礼堂一共有多少个座位？",
+            "pinyin": "Míngtiān de huódòng ānpái zài lǐtáng, nà zuò lǐtáng yígòng yǒu duōshao ge zuòwèi?",
+            "english": "Tomorrow’s event is in the auditorium—how many seats does that auditorium have in total?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "大概三百个左右，足够坐下所有来参加的同学了。",
+            "pinyin": "Dàgài sānbǎi ge zuǒyòu, zúgòu zuòxià suǒyǒu lái cānjiā de tóngxué le.",
+            "english": "Around 300 or so, enough to seat all the students who are coming."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "太好了！对了，我刚才看天气预报，明天最高气温二十五摄氏度，很舒服。",
+            "pinyin": "Tài hǎo le! Duìle, wǒ gāngcái kàn tiānqì yùbào, míngtiān zuìgāo qìwēn èrshíwǔ shèshìdù, hěn shūfu.",
+            "english": "Great! By the way, I checked the forecast—tomorrow’s high is 25 degrees Celsius, very comfortable."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "那真好！现场还需要两台电脑和许多资料，我待会儿跑一趟办公室搬过来。",
+            "pinyin": "Nà zhēn hǎo! Xiànchǎng hái xūyào liǎng tái diànnǎo hé xǔduō zīliào, wǒ dāihuìr pǎo yí tàng bàngōngshì bān guòlái.",
+            "english": "That’s great! On-site we also need two computers and lots of materials—I’ll make a trip to the office in a bit to bring them over."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Approximations and limits with 左右 / 以内",
+          "explanation_en": "Place 左右 (zuǒyòu, \"around / about\") or 以内 (yǐnèi, \"within / under\") directly after a number + measure word.",
+          "pattern_hanzi": "<Number + Unit> + 左右 / 以内",
+          "pattern_pinyin": "<Number + Unit> + zuǒyòu / yǐnèi",
+          "pattern_pseudo_translation": "<Number + Unit> + around / within",
+          "examples": [
+            {
+              "hanzi": "从我家到学校走路十分钟以内就能到。",
+              "pinyin": "Cóng wǒ jiā dào xuéxiào zǒulù shí fēnzhōng yǐnèi jiù néng dào.",
+              "english": "From my home to school you can get there within ten minutes on foot."
+            },
+            {
+              "hanzi": "这件大衣的价格在五百元左右。",
+              "pinyin": "Zhè jiàn dàyī de jiàgé zài wǔbǎi yuán zuǒyòu.",
+              "english": "The price of this coat is around 500 yuan."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Counting trips, songs, and projects",
+          "explanation_en": "Use 趟 (tàng) for round-trip journeys, 首 (shǒu) for songs/poems, and 项 (xiàng) for projects/tasks/rules.",
+          "pattern_hanzi": "一 + 趟 + <Trip>  /  一 + 首 + 歌  /  一 + 项 + 工作",
+          "pattern_pinyin": "yí + tàng + <Trip>  /  yì + shǒu + gē  /  yí + xiàng + gōngzuò",
+          "pattern_pseudo_translation": "one + trip + <Trip>  /  one + song + song  /  one + item + work",
+          "examples": [
+            {
+              "hanzi": "去年秋天我去了一趟杭州。",
+              "pinyin": "Qùnián qiūtiān wǒ qù le yí tàng Hángzhōu.",
+              "english": "Last autumn I made a trip to Hangzhou."
+            },
+            {
+              "hanzi": "她给我们唱了一首很有名的中文歌。",
+              "pinyin": "Tā gěi wǒmen chàng le yì shǒu hěn yǒumíng de Zhōngwén gē.",
+              "english": "She sang a very famous Chinese song for us."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice quantities, minorities, and numeric expressions.",
+        "model": {
+          "hanzi": "只有少数人去过那座山，许多人还在计划中。",
+          "pinyin": "Zhǐyǒu shǎoshù rén qù guò nà zuò shān, xǔduō rén hái zài jìhuà zhōng.",
+          "english": "Only a small minority of people have been to that mountain; many people are still planning."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say add a small amount of sugar to the soup.",
+            "model_answer": {
+              "hanzi": "汤里只需要加少量糖就够了。",
+              "pinyin": "Tāng lǐ zhǐ xūyào jiā shǎoliàng táng jiù gòu le.",
+              "english": "You only need to add a small amount of sugar to the soup."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say please check all the numbers in this table.",
+            "model_answer": {
+              "hanzi": "请核对一下表格里的所有数字。",
+              "pinyin": "Qǐng héduì yíxià biǎogé lǐ de suǒyǒu shùzì.",
+              "english": "Please verify all the digits/numbers in this table."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say this is an important research project.",
+            "model_answer": {
+              "hanzi": "这是一项很重要的研究工作。",
+              "pinyin": "Zhè shì yí xiàng hěn zhòngyào de yánjiū gōngzuò.",
+              "english": "This is a very important research project."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Counting the Details",
+        "paragraphs": [
+          {
+            "hanzi": "做活动策划时，数字和数量一定要算清楚。比如礼堂有多少座位、现场需要几台设备、每个人发几份资料，所有细节都要提前确认。",
+            "pinyin": "Zuò huódòng cèhuà shí, shùzì hé shùliàng yídìng yào suàn qīngchu. Bǐrú lǐtáng yǒu duōshao zuòwèi, xiànchǎng xūyào jǐ tái shèbèi, měi ge rén fā jǐ fèn zīliào, suǒyǒu xìjié dōu yào tíqián quèrèn.",
+            "english": "When planning an event, numbers and quantities must be calculated clearly. For example, how many seats the auditorium has, how many devices are needed on site, and how many copies of materials to hand out—all details must be confirmed in advance."
+          },
+          {
+            "hanzi": "如果人数在一百人以内，准备工作就比较轻松；超过两百人时，往往需要多跑几趟，提前两天就开始布置。",
+            "pinyin": "Rúguǒ rénshù zài yìbǎi rén yǐnèi, zhǔnbèi gōngzuò jiù bǐjiào qīngsōng; chāoguò liǎngbǎi rén shí, wǎngwǎng xūyào duō pǎo jǐ tàng, tíqián liǎng tiān jiù kāishǐ bùzhì.",
+            "english": "If the headcount is within 100 people, preparation is fairly easy; when it exceeds 200, you often need to make a few extra trips and start setting up two days in advance."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What happens if the headcount is within 100 people?",
+            "answer_en": "Preparation work is relatively easy."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What is often needed when the headcount exceeds 200?",
+            "answer_en": "Making a few extra trips and starting setup two days in advance."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "State your local temperature and an approximate distance using 摄氏度 and 左右.",
+          "model_answer": {
+            "hanzi": "今天外面大概二十摄氏度左右，走去公园只要十分钟以内。",
+            "pinyin": "Jīntiān wàimiàn dàgài èrshí shèshìdù zuǒyòu, zǒu qù gōngyuán zhǐyào shí fēnzhōng yǐnèi.",
+            "english": "Outside today it’s around 20 degrees Celsius, and walking to the park takes under ten minutes."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Talk about a trip or a song you like using 趟 or 首.",
+          "model_answer": {
+            "hanzi": "我最喜欢那首中文歌，去北京那一趟在火车上听了好几遍。",
+            "pinyin": "Wǒ zuì xǐhuan nà shǒu Zhōngwén gē, qù Běijīng nà yí tàng zài huǒchē shàng tīng le hǎo jǐ biàn.",
+            "english": "I like that Chinese song best; on that trip to Beijing I listened to it several times on the train."
+          }
+        }
+      ],
+      "common_pitfall": "少量 is used for uncountable or bulk amounts (\"a small amount of water/sugar\"), whereas 少数 is used for countable groups (\"a minority of people/students\").",
+      "pronunciation_focus": "摄氏度 (shèshìdù) has three consecutive fourth tones; 左右 (zuǒyòu) moves from third tone to fourth tone.",
+      "review": {
+        "can_do": [
+          "Express bounds with 以内 and 左右.",
+          "Use 首, 台, 趟, 项, and 座.",
+          "Contrast 少量 and 少数, and state temperatures in 摄氏度."
+        ],
+        "entry_ids": [
+          1636,
+          1637,
+          1640,
+          1681,
+          1692,
+          1693,
+          1694,
+          1713,
+          1714,
+          1722,
+          1810,
+          1836,
+          1868,
+          1990,
+          1997
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-order-range-and-totals--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-order-range-and-totals--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-order-range-and-totals--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-order-range-and-totals--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Approximations and limits with 左右 / 以内",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-order-range-and-totals--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Counting trips, songs, and projects",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-order-range-and-totals--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-order-range-and-totals--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say add a small amount of sugar to the soup.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-order-range-and-totals--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say please check all the numbers in this table.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-order-range-and-totals--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say this is an important research project.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-order-range-and-totals--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-order-range-and-totals--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What happens if the headcount is within 100 people?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-order-range-and-totals--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What is often needed when the headcount exceeds 200?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-order-range-and-totals--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-order-range-and-totals--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: State your local temperature and an approximate distance using 摄氏度 and 左右.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-order-range-and-totals--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Talk about a trip or a song you like using 趟 or 首.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-order-range-and-totals--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-order-range-and-totals--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-order-range-and-totals--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-order-range-and-totals--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-order-range-and-totals--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-order-range-and-totals--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which classifier is used for songs and poems?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-order-range-and-totals--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which phrase means \"within / no more than\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-order-range-and-totals--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which word means \"degrees Celsius\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-order-range-and-totals--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-order-range-and-totals--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

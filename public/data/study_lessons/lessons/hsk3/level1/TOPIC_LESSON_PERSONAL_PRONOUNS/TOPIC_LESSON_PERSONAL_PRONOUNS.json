@@ -1,0 +1,1173 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-personal-pronouns",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Talking About People",
+    "subtitle": "Personal Pronouns and Who Is Who",
+    "description": "Refer to yourself and other people using Mandarin personal pronouns.",
+    "slug": "personal-pronouns"
+  },
+  "classification": {
+    "primary_topic_id": "reference-questions",
+    "topic_ids": [
+      "reference-questions",
+      "people-identity"
+    ],
+    "tags": [
+      "pronouns",
+      "personal-reference"
+    ],
+    "course_topic_refs": [],
+    "subtopic_ids": [],
+    "primary_subtopic_id": null
+  },
+  "learning_objectives": [
+    "Identify first-, second- and third-person pronouns.",
+    "Distinguish singular and plural forms.",
+    "Recognize polite forms of address."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "Beginner Mandarin learners",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "么": "Characters:么",
+    "九": "Characters:九",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "会": "Characters:会",
+    "你": "Characters:你",
+    "写": "Characters:写",
+    "午": "Characters:午",
+    "去": "Characters:去",
+    "友": "Characters:友",
+    "只": "Characters:只",
+    "叫": "Characters:叫",
+    "可": "Characters:可",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "吗": "Characters:吗",
+    "和": "Characters:和",
+    "哥": "Characters:哥",
+    "唱": "Characters:唱",
+    "喜": "Characters:喜",
+    "在": "Characters:在",
+    "坐": "Characters:坐",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "姐": "Characters:姐",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "家": "Characters:家",
+    "小": "Characters:小",
+    "师": "Characters:师",
+    "年": "Characters:年",
+    "很": "Characters:很",
+    "您": "Characters:您",
+    "我": "Characters:我",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "来": "Characters:来",
+    "校": "Characters:校",
+    "欢": "Characters:欢",
+    "歌": "Characters:歌",
+    "每": "Characters:每",
+    "汉": "Characters:汉",
+    "火": "Characters:火",
+    "点": "Characters:点",
+    "猫": "Characters:猫",
+    "玩": "Characters:玩",
+    "班": "Characters:班",
+    "生": "Characters:生",
+    "的": "Characters:的",
+    "看": "Characters:看",
+    "老": "Characters:老",
+    "语": "Characters:语",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "读": "Characters:读",
+    "课": "Characters:课",
+    "起": "Characters:起",
+    "车": "Characters:车",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "问": "Characters:问",
+    "代": "Characters:代",
+    "份": "Characters:份",
+    "动": "Characters:动",
+    "词": "Characters:词",
+    "身": "Characters:身"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Refer to yourself and other people using Mandarin personal pronouns.",
+      "focus": "Identify first-, second- and third-person pronouns."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-026",
+          "hanzi": "大家",
+          "pinyin": "dàjiā",
+          "meaning_en": "everyone",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "topic_ids": [
+            "reference-questions"
+          ],
+          "examples": [
+            {
+              "id": "ex-026-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "大家都来了。",
+              "pinyin": "dàjiā dōu lái le.",
+              "english": "Everyone has come.",
+              "teaching_note": "大家 refers to everyone present or in the relevant group; 都 reinforces “all.”"
+            },
+            {
+              "id": "ex-026-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "大家下午两点来上课。",
+              "pinyin": "dàjiā xiàwǔ liǎng diǎn lái shàngkè.",
+              "english": "Everyone comes to class at two in the afternoon.",
+              "teaching_note": "A simple class schedule: 来上课 describes coming to attend a lesson."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 26
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "reference-questions"
+        },
+        {
+          "id": "w-146",
+          "hanzi": "你",
+          "pinyin": "nǐ",
+          "meaning_en": "you",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "topic_ids": [
+            "reference-questions"
+          ],
+          "examples": [
+            {
+              "id": "ex-146-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "你好，你是新学生吗？",
+              "pinyin": "nǐ hǎo, nǐ shì xīn xuéshēng ma?",
+              "english": "Hello, are you a new student?",
+              "teaching_note": ""
+            },
+            {
+              "id": "ex-146-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "你可以在这里看书。",
+              "pinyin": "nǐ kěyǐ zài zhèlǐ kàn shū.",
+              "english": "You can read books here.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 146
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "reference-questions"
+        },
+        {
+          "id": "w-148",
+          "hanzi": "你们",
+          "pinyin": "nǐmen",
+          "meaning_en": "you (plural)",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "topic_ids": [
+            "reference-questions"
+          ],
+          "examples": [
+            {
+              "id": "ex-148-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "你们今天上课吗？",
+              "pinyin": "nǐmen jīntiān shàngkè ma?",
+              "english": "Do you all have class today?",
+              "teaching_note": "你们 addresses two or more people; 吗 marks a yes–no question."
+            },
+            {
+              "id": "ex-148-2",
+              "style": "written",
+              "register": "written_dialogue",
+              "hanzi": "老师说：“你们明天上午九点来上课。”",
+              "pinyin": "lǎoshī shuō: “nǐmen míngtiān shàngwǔ jiǔ diǎn lái shàngkè.”",
+              "english": "The teacher said, “Come to class tomorrow at nine in the morning.”",
+              "teaching_note": "The teacher addresses a group directly in the quotation."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 148
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "reference-questions"
+        },
+        {
+          "id": "w-150",
+          "hanzi": "您",
+          "pinyin": "nín",
+          "meaning_en": "you (polite)",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "topic_ids": [
+            "reference-questions"
+          ],
+          "examples": [
+            {
+              "id": "ex-150-1",
+              "style": "conversational",
+              "register": "polite",
+              "hanzi": "您好，请问您叫什么名字？",
+              "pinyin": "nín hǎo, qǐngwèn nín jiào shénme míngzi?",
+              "english": "Hello, may I ask your name?",
+              "teaching_note": "您 is the respectful form of 你, useful when addressing an unfamiliar adult."
+            },
+            {
+              "id": "ex-150-2",
+              "style": "written",
+              "register": "written_dialogue",
+              "hanzi": "“您好，请进。”老师说。",
+              "pinyin": "“nín hǎo, qǐng jìn.” lǎoshī shuō.",
+              "english": "“Hello, please come in,” the teacher said.",
+              "teaching_note": "The respectful form of “you” is part of the greeting."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 150
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "reference-questions"
+        },
+        {
+          "id": "w-200",
+          "hanzi": "他",
+          "pinyin": "tā",
+          "meaning_en": "he",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "topic_ids": [
+            "reference-questions"
+          ],
+          "examples": [
+            {
+              "id": "ex-200-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "他是我的哥哥。",
+              "pinyin": "tā shì wǒ de gēge.",
+              "english": "He is my older brother.",
+              "teaching_note": "他 is the third-person pronoun for a male person; 哥哥 is older brother."
+            },
+            {
+              "id": "ex-200-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "他每天坐火车上班。",
+              "pinyin": "tā měitiān zuò huǒchē shàngbān.",
+              "english": "He takes the train to work every day.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 200
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "reference-questions"
+        },
+        {
+          "id": "w-201",
+          "hanzi": "它",
+          "pinyin": "tā",
+          "meaning_en": "it",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "topic_ids": [
+            "reference-questions"
+          ],
+          "examples": [
+            {
+              "id": "ex-201-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "它是一只猫。",
+              "pinyin": "tā shì yì zhī māo.",
+              "english": "It is a cat.",
+              "teaching_note": "它 generally refers to animals or things in writing; 只 counts the cat."
+            },
+            {
+              "id": "ex-201-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "这只猫很小，它喜欢玩。",
+              "pinyin": "zhè zhī māo hěn xiǎo, tā xǐhuan wán.",
+              "english": "This cat is very small; it likes playing.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 202
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "reference-questions"
+        },
+        {
+          "id": "w-202",
+          "hanzi": "她",
+          "pinyin": "tā",
+          "meaning_en": "she",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "topic_ids": [
+            "reference-questions"
+          ],
+          "examples": [
+            {
+              "id": "ex-202-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "她是我的姐姐。",
+              "pinyin": "tā shì wǒ de jiějie.",
+              "english": "She is my older sister.",
+              "teaching_note": "她 is the written third-person pronoun for a female person."
+            },
+            {
+              "id": "ex-202-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "她会说中文，也会唱歌。",
+              "pinyin": "tā huì shuō Zhōngwén, yě huì chàng gē.",
+              "english": "She can speak Chinese and can also sing.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 204
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "reference-questions"
+        },
+        {
+          "id": "w-203",
+          "hanzi": "他们",
+          "pinyin": "tāmen",
+          "meaning_en": "they (male/mixed)",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "topic_ids": [
+            "reference-questions"
+          ],
+          "examples": [
+            {
+              "id": "ex-203-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "他们在学校。",
+              "pinyin": "tāmen zài xuéxiào.",
+              "english": "They are at school.",
+              "teaching_note": "他们 is plural “they” for males or mixed groups in ordinary writing."
+            },
+            {
+              "id": "ex-203-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "他们每天上午上课。",
+              "pinyin": "tāmen měitiān shàngwǔ shàngkè.",
+              "english": "They have class every morning.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 201
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "reference-questions"
+        },
+        {
+          "id": "w-204",
+          "hanzi": "它们",
+          "pinyin": "tāmen",
+          "meaning_en": "they (nonhuman)",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "topic_ids": [
+            "reference-questions"
+          ],
+          "examples": [
+            {
+              "id": "ex-204-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "它们都是小猫。",
+              "pinyin": "tāmen dōu shì xiǎomāo.",
+              "english": "They are all kittens.",
+              "teaching_note": "它们 is the written plural form for animals or things, here kittens."
+            },
+            {
+              "id": "ex-204-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "这里有三只猫，它们都很小。",
+              "pinyin": "zhèlǐ yǒu sān zhī māo, tāmen dōu hěn xiǎo.",
+              "english": "There are three cats here; they are all small.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 203
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "reference-questions"
+        },
+        {
+          "id": "w-205",
+          "hanzi": "她们",
+          "pinyin": "tāmen",
+          "meaning_en": "they (female)",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "topic_ids": [
+            "reference-questions"
+          ],
+          "examples": [
+            {
+              "id": "ex-205-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "她们都是学生。",
+              "pinyin": "tāmen dōu shì xuéshēng.",
+              "english": "They are all students.",
+              "teaching_note": "她们 refers to a group of women or girls in written Chinese."
+            },
+            {
+              "id": "ex-205-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "她们喜欢一起读书。",
+              "pinyin": "tāmen xǐhuan yìqǐ dúshū.",
+              "english": "They [female] like reading together.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 205
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "reference-questions"
+        },
+        {
+          "id": "w-221",
+          "hanzi": "我",
+          "pinyin": "wǒ",
+          "meaning_en": "I; me",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "topic_ids": [
+            "reference-questions"
+          ],
+          "examples": [
+            {
+              "id": "ex-221-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我喜欢汉语。",
+              "pinyin": "wǒ xǐhuan Hànyǔ.",
+              "english": "I like Chinese.",
+              "teaching_note": "我 is the first-person singular pronoun; the sentence states a personal preference."
+            },
+            {
+              "id": "ex-221-2",
+              "style": "written",
+              "register": "written_dialogue",
+              "hanzi": "“我每天上午在学校学习汉语。”她说。",
+              "pinyin": "“wǒ měitiān shàngwǔ zài xuéxiào xuéxí hànyǔ.” tā shuō.",
+              "english": "“I study Chinese at school every morning,” she said.",
+              "teaching_note": "The first-person pronoun refers to the quoted speaker."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 221
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "reference-questions"
+        },
+        {
+          "id": "w-222",
+          "hanzi": "我们",
+          "pinyin": "wǒmen",
+          "meaning_en": "we",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "topic_ids": [
+            "reference-questions"
+          ],
+          "examples": [
+            {
+              "id": "ex-222-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我们一起学习。",
+              "pinyin": "wǒmen yìqǐ xuéxí.",
+              "english": "We study together.",
+              "teaching_note": "我们 is “we”; 一起 emphasizes acting as a group."
+            },
+            {
+              "id": "ex-222-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "去年，我们一起在这个学校学习。",
+              "pinyin": "qùnián, wǒmen yìqǐ zài zhè ge xuéxiào xuéxí.",
+              "english": "Last year, we studied together at this school.",
+              "teaching_note": "The opening time word places this first-person account in the past."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 222
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "reference-questions"
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "g-146",
+        "title": "Direct address",
+        "explanation": "Mandarin uses dedicated second-person pronouns and a polite form.",
+        "example_id": "ex-146-1"
+      },
+      {
+        "id": "g-221",
+        "title": "Referring to yourself",
+        "explanation": "Personal pronouns normally appear before the verb in a simple statement.",
+        "example_id": "ex-221-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-026-1",
+      "ex-026-2",
+      "ex-146-1",
+      "ex-146-2"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "q-01-1",
+          "kind": "selection",
+          "prompt": "Which expression means “everyone”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "大家",
+              "pinyin": "dàjiā"
+            },
+            {
+              "id": "b",
+              "hanzi": "她们",
+              "pinyin": "tāmen"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "The correct vocabulary entry means “everyone”."
+        },
+        {
+          "id": "q-01-2",
+          "kind": "selection",
+          "prompt": "Which expression means “she”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "我",
+              "pinyin": "wǒ"
+            },
+            {
+              "id": "b",
+              "hanzi": "她",
+              "pinyin": "tā"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "The correct vocabulary entry means “she”."
+        },
+        {
+          "id": "q-01-3",
+          "kind": "selection",
+          "prompt": "Which expression means “we”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "我们",
+              "pinyin": "wǒmen"
+            },
+            {
+              "id": "b",
+              "hanzi": "大家",
+              "pinyin": "dàjiā"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "The correct vocabulary entry means “we”."
+        },
+        {
+          "id": "q-01-4",
+          "kind": "comprehension",
+          "prompt": "In the example “大家都来了。” (dàjiā dōu lái le.), what is happening?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Everyone has come.",
+          "explanation": "Use the complete sentence meaning as your guide."
+        },
+        {
+          "id": "q-01-5",
+          "kind": "production",
+          "prompt": "Write this in Mandarin: “Everyone comes to class at two in the afternoon.”",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "大家下午两点来上课。 (dàjiā xiàwǔ liǎng diǎn lái shàngkè.)",
+          "explanation": "Compare your answer with the example and its tone-marked pinyin."
+        },
+        {
+          "id": "applied-reading-1",
+          "kind": "comprehension",
+          "prompt": "Reading comprehension: Who does 我们 (wǒmen) refer to in this passage?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "The speaker and their older sister.",
+          "explanation": "Check against the connected reading passage, not the vocabulary cards."
+        },
+        {
+          "id": "applied-reading-2",
+          "kind": "comprehension",
+          "prompt": "Reading comprehension: Are they at the same school?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Yes.",
+          "explanation": "Check against the connected reading passage, not the vocabulary cards."
+        },
+        {
+          "id": "applied-speaking-1",
+          "kind": "production",
+          "prompt": "Say this aloud: Address several classmates with a yes/no question.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "你们是学生吗？ (Nǐmen shì xuéshēng ma?) — Are you all students?",
+          "explanation": "Illustrative answer. Other natural responses may be correct."
+        },
+        {
+          "id": "applied-speaking-2",
+          "kind": "production",
+          "prompt": "Say this aloud: Point to a pet and say it is a cat.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "它是一只小猫。 (Tā shì yì zhī xiǎo māo.) — It is a small cat.",
+          "explanation": "Illustrative answer. Other natural responses may be correct."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "vocabulary_display": "reference_only",
+      "dialogue": {
+        "title": "Talking About People",
+        "context_en": "A group of classmates identifies who is speaking, whom they address, and whom they refer to.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "你们是学生吗？",
+            "pinyin": "Nǐmen shì xuéshēng ma?",
+            "english": "Are you all students?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是，我们都是学生。",
+            "pinyin": "Shì, wǒmen dōu shì xuéshēng.",
+            "english": "Yes, we are all students."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "她也是学生吗？",
+            "pinyin": "Tā yě shì xuéshēng ma?",
+            "english": "Is she a student too?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是，她是我同学。",
+            "pinyin": "Shì, tā shì wǒ tóngxué.",
+            "english": "Yes, she is my classmate."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Person and number",
+          "explanation_en": "我 (wǒ) and 我们 (wǒmen) represent the speaker and a group including the speaker. 你 (nǐ) and 你们 (nǐmen) address one or multiple people; 他们 (tāmen) refers to a group.",
+          "examples": [
+            {
+              "hanzi": "他们是老师。",
+              "pinyin": "Tāmen shì lǎoshī.",
+              "english": "They are teachers."
+            },
+            {
+              "hanzi": "我们是朋友。",
+              "pinyin": "Wǒmen shì péngyou.",
+              "english": "We are friends."
+            }
+          ],
+          "pattern_hanzi": "代词 + 是 + 身份",
+          "pattern_pinyin": "dàicí + shì + shēnfèn",
+          "pattern_pseudo_translation": "<pronoun> + 是 + <identity>"
+        },
+        {
+          "id": "pattern-2",
+          "title": "Written 他 (tā), 她 (tā), 它 (tā)",
+          "explanation_en": "These are pronounced identically in standard Mandarin but use different written characters for typical male, female, and nonhuman referents. Do not invent pronunciation differences.",
+          "examples": [
+            {
+              "hanzi": "她在看书。",
+              "pinyin": "Tā zài kàn shū.",
+              "english": "She is reading."
+            },
+            {
+              "hanzi": "它是一只小猫。",
+              "pinyin": "Tā shì yì zhī xiǎo māo.",
+              "english": "It is a small cat."
+            }
+          ],
+          "pattern_hanzi": "他/她/它 + 动词",
+          "pattern_pinyin": "tā/tā/tā + dòngcí",
+          "pattern_pseudo_translation": "他/她/它 + <verb>"
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Change the pronoun while keeping the identity predicate.",
+        "model": {
+          "hanzi": "我是学生。",
+          "pinyin": "Wǒ shì xuéshēng.",
+          "english": "I am a student."
+        },
+        "substitutions": [
+          {
+            "cue_en": "we",
+            "model_answer": {
+              "hanzi": "我们是学生。",
+              "pinyin": "Wǒmen shì xuéshēng.",
+              "english": "We are students."
+            },
+            "id": "build-sub-01"
+          },
+          {
+            "cue_en": "they",
+            "model_answer": {
+              "hanzi": "他们是学生。",
+              "pinyin": "Tāmen shì xuéshēng.",
+              "english": "They are students."
+            },
+            "id": "build-sub-02"
+          }
+        ]
+      },
+      "reading": {
+        "title": "A short connected story",
+        "paragraphs": [
+          {
+            "hanzi": "我和姐姐都是学生，我们在一个学校。她喜欢读书，我喜欢写汉字。我们每天一起去学校。",
+            "pinyin": "Wǒ hé jiějie dōu shì xuéshēng, wǒmen zài yí ge xuéxiào. Tā xǐhuan dúshū, wǒ xǐhuan xiě Hànzì. Wǒmen měi tiān yìqǐ qù xuéxiào.",
+            "english": "My older sister and I are both students at the same school. She likes reading, and I like writing Chinese characters. We go to school together every day."
+          }
+        ],
+        "questions": [
+          {
+            "prompt_en": "Who does 我们 (wǒmen) refer to in this passage?",
+            "answer_en": "The speaker and their older sister.",
+            "id": "reading-q-01"
+          },
+          {
+            "prompt_en": "Are they at the same school?",
+            "answer_en": "Yes.",
+            "id": "reading-q-02"
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Address several classmates with a yes/no question.",
+          "model_answer": {
+            "hanzi": "你们是学生吗？",
+            "pinyin": "Nǐmen shì xuéshēng ma?",
+            "english": "Are you all students?"
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Point to a pet and say it is a cat.",
+          "model_answer": {
+            "hanzi": "它是一只小猫。",
+            "pinyin": "Tā shì yì zhī xiǎo māo.",
+            "english": "It is a small cat."
+          }
+        }
+      ],
+      "common_pitfall": "他 (tā), 她 (tā) and 它 (tā) have the same pronunciation, so written gender/animacy distinctions must not be treated as different sounds.",
+      "pronunciation_focus": "Practise third-tone sandhi in 你好 (nǐ hǎo), typically pronounced approximately ní hǎo in connected speech, while lexical pinyin remains nǐ hǎo.",
+      "review": {
+        "can_do": [
+          "Identify first-, second- and third-person pronouns.",
+          "Distinguish singular and plural forms.",
+          "Recognize polite forms of address."
+        ],
+        "entry_ids": [
+          146,
+          148,
+          200,
+          202,
+          204,
+          201,
+          221,
+          222
+        ]
+      }
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-personal-pronouns--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-personal-pronouns--dialogue",
+            "kind": "section",
+            "label": "Understand the conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-personal-pronouns--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-personal-pronouns--pattern--pattern-1",
+            "kind": "section",
+            "label": "Apply: Person and number",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-personal-pronouns--pattern--pattern-2",
+            "kind": "section",
+            "label": "Apply: Written 他 (tā), 她 (tā), 它 (tā)",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-personal-pronouns--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-personal-pronouns--build--build-sub-01",
+            "kind": "reveal",
+            "label": "Build a sentence: we",
+            "optional": false,
+            "target_id": "build-sub-01"
+          },
+          {
+            "id": "topic-personal-pronouns--build--build-sub-02",
+            "kind": "reveal",
+            "label": "Build a sentence: they",
+            "optional": false,
+            "target_id": "build-sub-02"
+          }
+        ]
+      },
+      {
+        "id": "topic-personal-pronouns--section--reading",
+        "section_key": "reading",
+        "title": "Reading comprehension",
+        "checkpoints": [
+          {
+            "id": "topic-personal-pronouns--read--reading-q-01",
+            "kind": "question",
+            "label": "Who does 我们 (wǒmen) refer to in this passage?",
+            "optional": false,
+            "target_id": "reading-q-01"
+          },
+          {
+            "id": "topic-personal-pronouns--read--reading-q-02",
+            "kind": "question",
+            "label": "Are they at the same school?",
+            "optional": false,
+            "target_id": "reading-q-02"
+          }
+        ]
+      },
+      {
+        "id": "topic-personal-pronouns--section--speaking",
+        "section_key": "speaking",
+        "title": "Speaking practice",
+        "checkpoints": [
+          {
+            "id": "topic-personal-pronouns--speak--speaking-1",
+            "kind": "speaking",
+            "label": "Address several classmates with a yes/no question.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-personal-pronouns--speak--speaking-2",
+            "kind": "speaking",
+            "label": "Point to a pet and say it is a cat.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-personal-pronouns--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Common pitfalls",
+        "checkpoints": [
+          {
+            "id": "topic-personal-pronouns--pitfall",
+            "kind": "section",
+            "label": "Recognize the common pitfall",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-personal-pronouns--section--pronunciation",
+        "section_key": "pronunciation",
+        "title": "Pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-personal-pronouns--pronunciation",
+            "kind": "section",
+            "label": "Practice the pronunciation focus",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-personal-pronouns--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-personal-pronouns--review",
+            "kind": "review",
+            "label": "Complete the review checklist",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-personal-pronouns--section--practice",
+        "section_key": "practice",
+        "title": "Practice & optional recall quizzes",
+        "checkpoints": [
+          {
+            "id": "topic-personal-pronouns--quiz--q-01-1",
+            "kind": "practice",
+            "label": "Which expression means “everyone”?",
+            "optional": true,
+            "target_id": "q-01-1"
+          },
+          {
+            "id": "topic-personal-pronouns--quiz--q-01-2",
+            "kind": "practice",
+            "label": "Which expression means “she”?",
+            "optional": true,
+            "target_id": "q-01-2"
+          },
+          {
+            "id": "topic-personal-pronouns--quiz--q-01-3",
+            "kind": "practice",
+            "label": "Which expression means “we”?",
+            "optional": true,
+            "target_id": "q-01-3"
+          },
+          {
+            "id": "topic-personal-pronouns--quiz--q-01-4",
+            "kind": "practice",
+            "label": "In the example “大家都来了。” (dàjiā dōu lái le.), what is happening?",
+            "optional": false,
+            "target_id": "q-01-4"
+          },
+          {
+            "id": "topic-personal-pronouns--quiz--q-01-5",
+            "kind": "practice",
+            "label": "Write this in Mandarin: “Everyone comes to class at two in the afternoon.”",
+            "optional": false,
+            "target_id": "q-01-5"
+          },
+          {
+            "id": "topic-personal-pronouns--quiz--applied-reading-1",
+            "kind": "practice",
+            "label": "Reading comprehension: Who does 我们 (wǒmen) refer to in this passage?",
+            "optional": false,
+            "target_id": "applied-reading-1"
+          },
+          {
+            "id": "topic-personal-pronouns--quiz--applied-reading-2",
+            "kind": "practice",
+            "label": "Reading comprehension: Are they at the same school?",
+            "optional": false,
+            "target_id": "applied-reading-2"
+          },
+          {
+            "id": "topic-personal-pronouns--quiz--applied-speaking-1",
+            "kind": "practice",
+            "label": "Say this aloud: Address several classmates with a yes/no question.",
+            "optional": false,
+            "target_id": "applied-speaking-1"
+          },
+          {
+            "id": "topic-personal-pronouns--quiz--applied-speaking-2",
+            "kind": "practice",
+            "label": "Say this aloud: Point to a pet and say it is a cat.",
+            "optional": false,
+            "target_id": "applied-speaking-2"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 25
+}

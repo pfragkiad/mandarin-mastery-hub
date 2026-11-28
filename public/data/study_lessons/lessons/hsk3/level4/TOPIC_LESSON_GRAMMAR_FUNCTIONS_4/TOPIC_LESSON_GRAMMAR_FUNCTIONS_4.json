@@ -1,0 +1,1823 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-adverbs-of-attitude-and-focus",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Adverbs of Attitude & Focus",
+    "subtitle": "Rhetorical questions, contrast, degree, and \"still / even\"",
+    "description": "Master rhetorical 难道, contrast words 却 and 然而, frequency 偶尔, degree 十分 / 稍微, and 甚至 / 仍然.",
+    "slug": "hsk4-adverbs-of-attitude-and-focus"
+  },
+  "classification": {
+    "primary_topic_id": "grammar-functions",
+    "topic_ids": [
+      "grammar-functions"
+    ],
+    "tags": [
+      "grammar",
+      "contrast",
+      "adverbs"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Contrast and sequence ideas: 另, 另外, 其次, 却, 然而, and 甚至.",
+    "Ask rhetorical and yes/no questions: 难道, 能否, 能够, and interjection 嗯.",
+    "Express frequency, degree, and persistence: 偶尔, 千万, 确实, 任何, 仍, 仍然, 稍, 稍微, and 十分."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "万": "Characters:万",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "个": "Characters:个",
+    "么": "Characters:么",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "仍": "Characters:仍",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "任": "Characters:任",
+    "份": "Characters:份",
+    "休": "Characters:休",
+    "会": "Characters:会",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "保": "Characters:保",
+    "信": "Characters:信",
+    "候": "Characters:候",
+    "做": "Characters:做",
+    "偶": "Characters:偶",
+    "偷": "Characters:偷",
+    "儿": "Characters:儿",
+    "允": "Characters:允",
+    "先": "Characters:先",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "共": "Characters:共",
+    "其": "Characters:其",
+    "再": "Characters:再",
+    "决": "Characters:决",
+    "冷": "Characters:冷",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "划": "Characters:划",
+    "别": "Characters:别",
+    "刮": "Characters:刮",
+    "到": "Characters:到",
+    "制": "Characters:制",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "劝": "Characters:劝",
+    "办": "Characters:办",
+    "功": "Characters:功",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "努": "Characters:努",
+    "十": "Characters:十",
+    "千": "Characters:千",
+    "午": "Characters:午",
+    "半": "Characters:半",
+    "印": "Characters:印",
+    "危": "Characters:危",
+    "即": "Characters:即",
+    "却": "Characters:却",
+    "历": "Characters:历",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "反": "Characters:反",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "另": "Characters:另",
+    "只": "Characters:只",
+    "叮": "Characters:叮",
+    "可": "Characters:可",
+    "台": "Characters:台",
+    "史": "Characters:史",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "否": "Characters:否",
+    "吸": "Characters:吸",
+    "呢": "Characters:呢",
+    "周": "Characters:周",
+    "味": "Characters:味",
+    "咖": "Characters:咖",
+    "咱": "Characters:咱",
+    "咸": "Characters:咸",
+    "哪": "Characters:哪",
+    "啡": "Characters:啡",
+    "喜": "Characters:喜",
+    "喝": "Characters:喝",
+    "嗯": "Characters:嗯",
+    "嘱": "Characters:嘱",
+    "回": "Characters:回",
+    "园": "Characters:园",
+    "图": "Characters:图",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "坚": "Characters:坚",
+    "城": "Characters:城",
+    "备": "Characters:备",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "夜": "Characters:夜",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "奏": "Characters:奏",
+    "奶": "Characters:奶",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "学": "Characters:学",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "尔": "Characters:尔",
+    "尝": "Characters:尝",
+    "就": "Characters:就",
+    "工": "Characters:工",
+    "己": "Characters:己",
+    "市": "Characters:市",
+    "师": "Characters:师",
+    "带": "Characters:带",
+    "帮": "Characters:帮",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "底": "Characters:底",
+    "度": "Characters:度",
+    "开": "Characters:开",
+    "弃": "Characters:弃",
+    "张": "Characters:张",
+    "影": "Characters:影",
+    "彻": "Characters:彻",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "志": "Characters:志",
+    "忘": "Characters:忘",
+    "忙": "Characters:忙",
+    "怕": "Characters:怕",
+    "思": "Characters:思",
+    "怪": "Characters:怪",
+    "恨": "Characters:恨",
+    "息": "Characters:息",
+    "您": "Characters:您",
+    "情": "Characters:情",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "愿": "Characters:愿",
+    "慢": "Characters:慢",
+    "懂": "Characters:懂",
+    "懒": "Characters:懒",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "所": "Characters:所",
+    "手": "Characters:手",
+    "才": "Characters:才",
+    "打": "Characters:打",
+    "报": "Characters:报",
+    "抽": "Characters:抽",
+    "担": "Characters:担",
+    "持": "Characters:持",
+    "排": "Characters:排",
+    "提": "Characters:提",
+    "收": "Characters:收",
+    "放": "Characters:放",
+    "效": "Characters:效",
+    "散": "Characters:散",
+    "日": "Characters:日",
+    "旧": "Characters:旧",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "末": "Characters:末",
+    "本": "Characters:本",
+    "机": "Characters:机",
+    "来": "Characters:来",
+    "松": "Characters:松",
+    "果": "Characters:果",
+    "某": "Characters:某",
+    "标": "Characters:标",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "步": "Characters:步",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "毛": "Characters:毛",
+    "气": "Characters:气",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "演": "Characters:演",
+    "点": "Characters:点",
+    "烟": "Characters:烟",
+    "热": "Characters:热",
+    "然": "Characters:然",
+    "熬": "Characters:熬",
+    "爱": "Characters:爱",
+    "率": "Characters:率",
+    "王": "Characters:王",
+    "现": "Characters:现",
+    "球": "Characters:球",
+    "甚": "Characters:甚",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "留": "Characters:留",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "眼": "Characters:眼",
+    "着": "Characters:着",
+    "知": "Characters:知",
+    "确": "Characters:确",
+    "神": "Characters:神",
+    "稍": "Characters:稍",
+    "空": "Characters:空",
+    "等": "Characters:等",
+    "答": "Characters:答",
+    "精": "Characters:精",
+    "紧": "Characters:紧",
+    "累": "Characters:累",
+    "纪": "Characters:纪",
+    "练": "Characters:练",
+    "给": "Characters:给",
+    "继": "Characters:继",
+    "续": "Characters:续",
+    "绷": "Characters:绷",
+    "羽": "Characters:羽",
+    "老": "Characters:老",
+    "考": "Characters:考",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "腾": "Characters:腾",
+    "自": "Characters:自",
+    "至": "Characters:至",
+    "色": "Characters:色",
+    "节": "Characters:节",
+    "菜": "Characters:菜",
+    "虽": "Characters:虽",
+    "衫": "Characters:衫",
+    "衬": "Characters:衬",
+    "要": "Characters:要",
+    "解": "Characters:解",
+    "计": "Characters:计",
+    "讨": "Characters:讨",
+    "讲": "Characters:讲",
+    "许": "Characters:许",
+    "论": "Characters:论",
+    "试": "Characters:试",
+    "话": "Characters:话",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "读": "Characters:读",
+    "课": "Characters:课",
+    "谢": "Characters:谢",
+    "责": "Characters:责",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "跑": "Characters:跑",
+    "路": "Characters:路",
+    "身": "Characters:身",
+    "车": "Characters:车",
+    "轻": "Characters:轻",
+    "过": "Characters:过",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "连": "Characters:连",
+    "道": "Characters:道",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "醒": "Characters:醒",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "错": "Characters:错",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "险": "Characters:险",
+    "难": "Characters:难",
+    "集": "Characters:集",
+    "雨": "Characters:雨",
+    "需": "Characters:需",
+    "面": "Characters:面",
+    "题": "Characters:题",
+    "风": "Characters:风",
+    "饮": "Characters:饮",
+    "首": "Characters:首",
+    "马": "Characters:马",
+    "高": "Characters:高",
+    "黄": "Characters:黄"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Fourth grammar-functions lesson covering 19 high-frequency HSK 4 adverbs and conjunctions.",
+      "focus": "Contrast 却 (adverb placed after subject: 他却没去) with 然而 (conjunction placed at clause start: 然而，他没去)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1480",
+          "hanzi": "另",
+          "pinyin": "lìng",
+          "meaning_en": "another; other",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun",
+            "adverb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1480-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "另有安排吗？",
+              "pinyin": "Lìng yǒu ānpái ma?",
+              "english": "Is there another arrangement?",
+              "teaching_note": "Short Anki-focused spoken use of 另; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1480-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "另一个学生今天没来。",
+              "pinyin": "Lìng yí ge xuéshēng jīntiān méi lái.",
+              "english": "Another student didn't come today.",
+              "teaching_note": "Plain descriptive or narrative use of 另; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1480
+            }
+          ]
+        },
+        {
+          "id": "w-1481",
+          "hanzi": "另外",
+          "pinyin": "lìngwài",
+          "meaning_en": "besides; in addition",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun",
+            "adverb",
+            "conjunction"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1481-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "另外还有什么？",
+              "pinyin": "Lìngwài hái yǒu shénme?",
+              "english": "Anything else?",
+              "teaching_note": "Short Anki-focused spoken use of 另外; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1481-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "另外，我们还要讨论时间。",
+              "pinyin": "Lìngwài, wǒmen hái yào tǎolùn shíjiān.",
+              "english": "In addition, we need to discuss the time.",
+              "teaching_note": "Plain descriptive or narrative use of 另外; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1481
+            }
+          ]
+        },
+        {
+          "id": "w-1525",
+          "hanzi": "难道",
+          "pinyin": "nándào",
+          "meaning_en": "could it be; surely not",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1525-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "难道你忘了？",
+              "pinyin": "Nándào nǐ wàng le?",
+              "english": "Did you really forget?",
+              "teaching_note": "Short Anki-focused spoken use of 难道; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1525-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "“难道这不是你的书吗？”她问。",
+              "pinyin": "“Nándào zhè bú shì nǐ de shū ma?” tā wèn.",
+              "english": "“Isn’t this your book?” she asked.",
+              "teaching_note": "Quoted dialogue in written narrative of 难道; editorial revision, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1525
+            }
+          ]
+        },
+        {
+          "id": "w-1531",
+          "hanzi": "能否",
+          "pinyin": "néng fǒu",
+          "meaning_en": "whether one can",
+          "primary_pos_id": "fixed-expression",
+          "pos_ids": [
+            "fixed-expression"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1531-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你能否帮我？",
+              "pinyin": "Nǐ néng fǒu bāng wǒ?",
+              "english": "Could you help me?",
+              "teaching_note": "Short Anki-focused spoken use of 能否; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1531-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师问他能否明天到学校。",
+              "pinyin": "Lǎoshī wèn tā néngfǒu míngtiān dào xuéxiào.",
+              "english": "The teacher asked whether he could come to school the next day.",
+              "teaching_note": "Written use of 能否; editorial revision, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1531
+            }
+          ]
+        },
+        {
+          "id": "w-1532",
+          "hanzi": "能够",
+          "pinyin": "nénggòu",
+          "meaning_en": "be able to",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1532-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你能够做吗？",
+              "pinyin": "Nǐ nénggòu zuò ma?",
+              "english": "Can you do it?",
+              "teaching_note": "Short Anki-focused spoken use of 能够; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1532-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他能够自己完成工作。",
+              "pinyin": "Tā nénggòu zìjǐ wánchéng gōngzuò.",
+              "english": "He can finish the work himself.",
+              "teaching_note": "Plain descriptive or narrative use of 能够; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1532
+            }
+          ]
+        },
+        {
+          "id": "w-1534",
+          "hanzi": "嗯",
+          "pinyin": "ǹg",
+          "meaning_en": "mm; yes (interjection)",
+          "primary_pos_id": "interjection",
+          "pos_ids": [
+            "interjection"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1534-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "嗯，我知道了。",
+              "pinyin": "Ǹg, wǒ zhīdào le.",
+              "english": "Mm, I see.",
+              "teaching_note": "Short Anki-focused spoken use of 嗯; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1534-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "“嗯，我同意。”她回答。",
+              "pinyin": "“ ǹg, wǒ tóngyì. ” tā huídá.",
+              "english": "“Mm, I agree,” she replied.",
+              "teaching_note": "Plain descriptive or narrative use of 嗯; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1534
+            }
+          ]
+        },
+        {
+          "id": "w-1541",
+          "hanzi": "偶尔",
+          "pinyin": "ǒu’ěr",
+          "meaning_en": "occasionally; once in a while",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb",
+            "adjective"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1541-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我偶尔喝咖啡。",
+              "pinyin": "Wǒ ǒu’ěr hē kāfēi.",
+              "english": "I drink coffee occasionally.",
+              "teaching_note": "Short Anki-focused spoken use of 偶尔; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1541-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他偶尔去公园跑步。",
+              "pinyin": "Tā ǒu’ěr qù gōngyuán pǎobù.",
+              "english": "He sometimes runs in the park.",
+              "teaching_note": "Plain descriptive or narrative use of 偶尔; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1541
+            }
+          ]
+        },
+        {
+          "id": "w-1567",
+          "hanzi": "其次",
+          "pinyin": "qícì",
+          "meaning_en": "next; secondly",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1567-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "其次呢？",
+              "pinyin": "Qícì ne?",
+              "english": "What comes next?",
+              "teaching_note": "Short Anki-focused spoken use of 其次; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1567-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "首先要学习，其次要练习。",
+              "pinyin": "Shǒuxiān yào xuéxí, qícì yào liànxí.",
+              "english": "First study, then practice.",
+              "teaching_note": "Plain descriptive or narrative use of 其次; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1567
+            }
+          ]
+        },
+        {
+          "id": "w-1575",
+          "hanzi": "千万",
+          "pinyin": "qiānwàn",
+          "meaning_en": "by all means; must",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1575-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "千万别忘了！",
+              "pinyin": "Qiānwàn bié wàng le!",
+              "english": "Please don't forget!",
+              "teaching_note": "Short Anki-focused spoken use of 千万; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1575-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "考试前千万不要太紧张。",
+              "pinyin": "Kǎoshì qián qiānwàn búyào tài jǐnzhāng.",
+              "english": "Don't get too nervous before an exam.",
+              "teaching_note": "Plain descriptive or narrative use of 千万; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1575
+            }
+          ]
+        },
+        {
+          "id": "w-1606",
+          "hanzi": "却",
+          "pinyin": "què",
+          "meaning_en": "but; however; yet",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1606-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我想去，却没时间。",
+              "pinyin": "Wǒ xiǎng qù, què méi shíjiān.",
+              "english": "I want to go, but I have no time.",
+              "teaching_note": "Short Anki-focused spoken use of 却; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1606-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他很累，却还在工作。",
+              "pinyin": "Tā hěn lèi, què hái zài gōngzuò.",
+              "english": "He is tired, yet he is still working.",
+              "teaching_note": "Plain descriptive or narrative use of 却; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1606
+            }
+          ]
+        },
+        {
+          "id": "w-1607",
+          "hanzi": "确实",
+          "pinyin": "quèshí",
+          "meaning_en": "indeed; really; certainly",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1607-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这确实很好。",
+              "pinyin": "Zhè quèshí hěn hǎo.",
+              "english": "This really is good.",
+              "teaching_note": "Short Anki-focused spoken use of 确实; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1607-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个办法确实有用。",
+              "pinyin": "Zhège bànfǎ quèshí yǒuyòng.",
+              "english": "This method really is useful.",
+              "teaching_note": "Plain descriptive or narrative use of 确实; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1607
+            }
+          ]
+        },
+        {
+          "id": "w-1608",
+          "hanzi": "然而",
+          "pinyin": "rán’ér",
+          "meaning_en": "however; nevertheless",
+          "primary_pos_id": "conjunction",
+          "pos_ids": [
+            "conjunction"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1608-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我想去，然而没时间。",
+              "pinyin": "Wǒ xiǎng qù, rán’ér méi shíjiān.",
+              "english": "I want to go, however I have no time.",
+              "teaching_note": "Short Anki-focused spoken use of 然而; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1608-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "天气很冷，然而大家还是来了。",
+              "pinyin": "Tiānqì hěn lěng, rán’ér dàjiā háishi lái le.",
+              "english": "It was cold, yet everyone still came.",
+              "teaching_note": "Plain descriptive or narrative use of 然而; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1608
+            }
+          ]
+        },
+        {
+          "id": "w-1613",
+          "hanzi": "任何",
+          "pinyin": "rènhé",
+          "meaning_en": "any; whichever",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1613-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "任何人都可以来。",
+              "pinyin": "Rènhé rén dōu kěyǐ lái.",
+              "english": "Anyone can come.",
+              "teaching_note": "Short Anki-focused spoken use of 任何; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1613-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这里不允许任何人吸烟。",
+              "pinyin": "Zhèlǐ bù yǔnxǔ rènhé rén xī yān.",
+              "english": "No one is allowed to smoke here.",
+              "teaching_note": "Plain descriptive or narrative use of 任何; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1613
+            }
+          ]
+        },
+        {
+          "id": "w-1616",
+          "hanzi": "仍",
+          "pinyin": "réng",
+          "meaning_en": "still; nevertheless",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1616-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你仍想去吗？",
+              "pinyin": "Nǐ réng xiǎng qù ma?",
+              "english": "Do you still want to go?",
+              "teaching_note": "Short Anki-focused spoken use of 仍; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1616-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "下雨了，他仍去学校。",
+              "pinyin": "Xià yǔ le, tā réng qù xuéxiào.",
+              "english": "It rained, but he still went to school.",
+              "teaching_note": "Plain descriptive or narrative use of 仍; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1616
+            }
+          ]
+        },
+        {
+          "id": "w-1617",
+          "hanzi": "仍然",
+          "pinyin": "réngrán",
+          "meaning_en": "still; as before",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1617-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你仍然喜欢吗？",
+              "pinyin": "Nǐ réngrán xǐhuan ma?",
+              "english": "Do you still like it?",
+              "teaching_note": "Short Anki-focused spoken use of 仍然; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1617-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她仍然住在这个城市。",
+              "pinyin": "Tā réngrán zhù zài zhège chéngshì.",
+              "english": "She still lives in this city.",
+              "teaching_note": "Plain descriptive or narrative use of 仍然; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1617
+            }
+          ]
+        },
+        {
+          "id": "w-1633",
+          "hanzi": "稍",
+          "pinyin": "shāo",
+          "meaning_en": "a little; slightly",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1633-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "稍等一下。",
+              "pinyin": "Shāo děng yíxià.",
+              "english": "Please wait a moment.",
+              "teaching_note": "Short Anki-focused spoken use of 稍; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1633-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "“请稍等，老师马上就来。”她说。",
+              "pinyin": "“Qǐng shāo děng, lǎoshī mǎshàng jiù lái,” tā shuō.",
+              "english": "“Please wait a moment. The teacher will be right here,” she said.",
+              "teaching_note": "Quoted dialogue in written narrative of 稍; editorial revision, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1633
+            }
+          ]
+        },
+        {
+          "id": "w-1634",
+          "hanzi": "稍微",
+          "pinyin": "shāowēi",
+          "meaning_en": "a little; slightly",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1634-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "稍微慢一点儿。",
+              "pinyin": "Shāowēi màn yìdiǎnr.",
+              "english": "A little slower, please.",
+              "teaching_note": "Short Anki-focused spoken use of 稍微; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1634-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "今天的天气稍微冷一点。",
+              "pinyin": "Jīntiān de tiānqì shāowēi lěng yì diǎn.",
+              "english": "The weather is a little colder today.",
+              "teaching_note": "Plain descriptive or narrative use of 稍微; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1634
+            }
+          ]
+        },
+        {
+          "id": "w-1645",
+          "hanzi": "甚至",
+          "pinyin": "shènzhì",
+          "meaning_en": "even; so much as",
+          "primary_pos_id": "conjunction",
+          "pos_ids": [
+            "conjunction"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1645-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他甚至没说谢谢。",
+              "pinyin": "Tā shènzhì méi shuō xièxie.",
+              "english": "He didn't even say thank you.",
+              "teaching_note": "Short Anki-focused spoken use of 甚至; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1645-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这本书很难，甚至老师也不懂。",
+              "pinyin": "Zhè běn shū hěn nán, shènzhì lǎoshī yě bù dǒng.",
+              "english": "This book is so difficult that even the teacher doesn't understand it.",
+              "teaching_note": "Plain descriptive or narrative use of 甚至; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1645
+            }
+          ]
+        },
+        {
+          "id": "w-1657",
+          "hanzi": "十分",
+          "pinyin": "shífēn",
+          "meaning_en": "very; extremely",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1657-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这十分重要。",
+              "pinyin": "Zhè shífēn zhòngyào.",
+              "english": "This is extremely important.",
+              "teaching_note": "Short Anki-focused spoken use of 十分; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1657-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这是一件十分有意思的事。",
+              "pinyin": "Zhè shì yí jiàn shífēn yǒu yìsi de shì.",
+              "english": "This is a very interesting matter.",
+              "teaching_note": "Plain descriptive or narrative use of 十分; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1657
+            }
+          ]
+        },
+        {
+          "id": "w-0513",
+          "hanzi": "半天",
+          "pinyin": "bàntiān",
+          "meaning_en": "half a day; a long while",
+          "primary_pos_id": "quantifier",
+          "pos_ids": [
+            "quantifier"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0513-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我等了半天！",
+              "pinyin": "wǒ děng le bàntiān!",
+              "english": "I've been waiting for ages!",
+              "teaching_note": "Short everyday spoken use of 半天."
+            },
+            {
+              "id": "ex-0513-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我们上午上了半天课。",
+              "pinyin": "wǒmen shàngwǔ shàng le bàntiān kè.",
+              "english": "We had classes for half a day in the morning.",
+              "teaching_note": "Simple descriptive or narrative use of 半天."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 513
+            }
+          ]
+        },
+        {
+          "id": "w-0681",
+          "hanzi": "黄色",
+          "pinyin": "huángsè",
+          "meaning_en": "yellow; yellow color",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-0681-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我要黄色的。",
+              "pinyin": "wǒ yào huángsè de.",
+              "english": "I want the yellow one.",
+              "teaching_note": "Short everyday spoken use of 黄色."
+            },
+            {
+              "id": "ex-0681-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她买了一件黄色的衬衫。",
+              "pinyin": "tā mǎi le yí jiàn huángsè de chènshān.",
+              "english": "She bought a yellow shirt.",
+              "teaching_note": "Simple descriptive or narrative use of 黄色."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 681
+            }
+          ]
+        },
+        {
+          "id": "w-0950",
+          "hanzi": "羽毛球",
+          "pinyin": "yǔmáoqiú",
+          "meaning_en": "badminton",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "examples": [
+            {
+              "id": "ex-0950-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你会打羽毛球吗？",
+              "pinyin": "nǐ huì dǎ yǔmáoqiú ma?",
+              "english": "Can you play badminton?",
+              "teaching_note": "Short everyday spoken use of 羽毛球."
+            },
+            {
+              "id": "ex-0950-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我们周末在公园打羽毛球。",
+              "pinyin": "wǒmen zhōumò zài gōngyuán dǎ yǔmáoqiú.",
+              "english": "We play badminton in the park on weekends.",
+              "teaching_note": "Simple descriptive or narrative use of 羽毛球."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 950
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 另 (lìng)",
+        "explanation": "另 (lìng) means “another; other” (pronoun).",
+        "example_id": "ex-1480-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 另外 (lìngwài)",
+        "explanation": "另外 (lìngwài) means “besides; in addition” (pronoun).",
+        "example_id": "ex-1481-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1480-1",
+      "ex-1481-1",
+      "ex-1525-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What happens after you relax according to paragraph 2?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Efficiency actually improves, and you can go farther while keeping your love for life.",
+          "explanation": "Paragraph 2 states 放轻松以后，效率反而确实提高了，甚至能比以前走得更远."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 然而 or 却 and 仍然 or 千万.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "外面刮着大风，他却仍然坚持出门；我叮嘱他路上千万小心。",
+          "explanation": "Use contrast and warning adverbs accurately."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which adverb means \"by all means / must\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "偶尔",
+              "pinyin": "ǒu’ěr",
+              "meaning_en": "occasionally"
+            },
+            {
+              "id": "b",
+              "hanzi": "千万",
+              "pinyin": "qiānwàn",
+              "meaning_en": "by all means"
+            },
+            {
+              "id": "c",
+              "hanzi": "稍微",
+              "pinyin": "shāowēi",
+              "meaning_en": "slightly"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "千万 means by all means or be sure to."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which word is used for rhetorical questions (\"surely not / could it be\")?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "难道",
+              "pinyin": "nándào",
+              "meaning_en": "could it be"
+            },
+            {
+              "id": "b",
+              "hanzi": "然而",
+              "pinyin": "rán’ér",
+              "meaning_en": "however"
+            },
+            {
+              "id": "c",
+              "hanzi": "其次",
+              "pinyin": "qícì",
+              "meaning_en": "secondly"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "难道 introduces rhetorical questions."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which adverb means \"still / as before\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "甚至",
+              "pinyin": "shènzhì",
+              "meaning_en": "even"
+            },
+            {
+              "id": "b",
+              "hanzi": "仍然",
+              "pinyin": "réngrán",
+              "meaning_en": "still"
+            },
+            {
+              "id": "c",
+              "hanzi": "确实",
+              "pinyin": "quèshí",
+              "meaning_en": "indeed"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "仍然 means still or as before."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Weighing a Surprise Decision",
+        "context_en": "Two friends discuss whether someone can finish a project on time, using contrast, emphasis, and rhetorical questions.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "嗯，小王最近十分忙，他难道还有时间参加周末的志愿者活动吗？",
+            "pinyin": "Ǹg, Xiǎo Wáng zuìjìn shífēn máng, tā nándào hái yǒu shíjiān cānjiā zhōumò de zhìyuànzhě huódòng ma?",
+            "english": "Mm, Xiao Wang has been super busy lately—surely he doesn’t still have time to join the weekend volunteer event?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "他确实很忙，然而他仍然报名了！他说任何时候都想抽空帮帮别人，甚至连休息日都愿意腾出来。",
+            "pinyin": "Tā quèshí hěn máng, rán’ér tā réngrán bàomíng le! Tā shuō rènhé shíhou dōu xiǎng chōukòng bāngbang biérén, shènzhì lián xiūxirì dōu yuànyì téng chūlái.",
+            "english": "He is indeed busy, yet he still signed up! He said anytime he wants to make time to help others, even freeing up his day off."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "真了不起！不过咱们能否劝他稍微放慢一点儿节奏？身体才是最重要的。",
+            "pinyin": "Zhēn liǎobuqǐ! Búguò zánmen néng fǒu quàn tā shāowēi fàngmàn yìdiǎnr jiézòu? Shēntǐ cái shì zuì zhòngyào de.",
+            "english": "Truly admirable! Still, can we persuade him to slow his pace down slightly? Health is what matters most."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "说得对，首先提醒他别熬夜，其次周末活动咱们多帮他分担，另外千万别忘了给他带点儿热饮！",
+            "pinyin": "Shuō de duì, shǒuxiān tíxǐng tā bié áoyè, qícì zhōumò huódòng zánmen duō bāng tā fēndān, lìngwài qiānwàn bié wàng le gěi tā dài diǎnr rèyǐn!",
+            "english": "You’re right—first remind him not to stay up late, secondly let’s share more of the weekend work with him, and besides, be sure not to forget to bring him a warm drink!"
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Using 却 (adverb) vs. 然而 (conjunction) for contrast",
+          "explanation_en": "Place 却 after the subject (他却不去), while 然而 stands at the beginning of the second clause.",
+          "pattern_hanzi": "<Clause 1>，<Subject> + 却 + <Verb> / <Clause 1>，然而 + <Clause 2>",
+          "pattern_pinyin": "<Clause 1>, <Subject> + què + <Verb> / <Clause 1>, rán’ér + <Clause 2>",
+          "pattern_pseudo_translation": "<Clause 1>, <Subject> + however + <Verb> / <Clause 1>, nevertheless + <Clause 2>",
+          "examples": [
+            {
+              "hanzi": "他平时话不多，上台演讲时却十分自信。",
+              "pinyin": "Tā píngshí huà bù duō, shàngtái yǎnjiǎng shí què shífēn zìxìn.",
+              "english": "He usually doesn’t say much, yet when giving a speech on stage he is extremely confident."
+            },
+            {
+              "hanzi": "虽然尝试了很多次，然而问题仍没有彻底解决。",
+              "pinyin": "Suīrán chángshì le hěn duō cì, rán’ér wèntí réng méiyǒu chèdǐ jiějué.",
+              "english": "Although we tried many times, nevertheless the problem still hasn’t been completely solved."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Rhetorical emphasis with 难道……吗 and strong reminders with 千万",
+          "explanation_en": "Use 难道……吗 (\"could it be / surely...?\") to challenge an assumption, and 千万 + 别/要 (\"by all means / be sure to\") for urgent advice.",
+          "pattern_hanzi": "难道 + <Statement> + 吗？ / 千万 + 别 / 要 + <Verb>",
+          "pattern_pinyin": "nándào + <Statement> + ma? / qiānwàn + bié / yào + <Verb>",
+          "pattern_pseudo_translation": "could it be + <Statement> + ? / by all means + don’t / must + <Verb>",
+          "examples": [
+            {
+              "hanzi": "这么好的机会，难道你真的不想试试吗？",
+              "pinyin": "Zhème hǎo de jīhuì, nándào nǐ zhēn de bù xiǎng shìshi ma?",
+              "english": "With such a great opportunity, surely you don’t really not want to try?"
+            },
+            {
+              "hanzi": "开车时千万别看手机，哪怕偶尔看一眼也很危险。",
+              "pinyin": "Kāichē shí qiānwàn bié kàn shǒujī, nǎpà ǒu’ěr kàn yì yǎn yě hěn wēixiǎn.",
+              "english": "By all means don’t look at your phone while driving—even glancing occasionally is dangerous."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 另, 另外, 能否, 能够, 稍, and 甚至.",
+        "model": {
+          "hanzi": "这道菜稍微有点儿咸，不过味道仍然不错。",
+          "pinyin": "Zhè dào cài shāowēi yǒudiǎnr xián, búguò wèidào réngrán búcuò.",
+          "english": "This dish is slightly salty, though the flavor is still good."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say please wait a moment; we can print another copy for you.",
+            "model_answer": {
+              "hanzi": "请稍等一下，我们能够另打印一份给您。",
+              "pinyin": "Qǐng shāoděng yíxià, wǒmen nénggòu lìng dǎyìn yí fèn gěi nín.",
+              "english": "Please wait a moment; we can print another copy for you."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say whether the plan can succeed depends on everyone’s effort.",
+            "model_answer": {
+              "hanzi": "这个计划能否成功，取决于大家的共同努力。",
+              "pinyin": "Zhège jìhuà néng fǒu chénggōng, qǔjué yú dàjiā de gòngtóng nǔlì.",
+              "english": "Whether this plan can succeed depends on everyone’s joint effort."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say he likes reading history, and even collects old maps.",
+            "model_answer": {
+              "hanzi": "他喜欢读历史书，甚至还收集了不少旧地图。",
+              "pinyin": "Tā xǐhuan dú lìshǐ shū, shènzhì hái shōují le bùshǎo jiù dìtú.",
+              "english": "He likes reading history books and even collects quite a few old maps."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Why Moderation Beats Extremes",
+        "paragraphs": [
+          {
+            "hanzi": "很多人制定目标时十分热情，恨不得一天完成所有任务，然而坚持不了几天就累得放弃了。难道学习或工作只能这样紧绷着吗？其实完全不是。",
+            "pinyin": "Hěn duō rén zhìdìng mùbiāo shí shífēn rèqíng, hènbude yì tiān wánchéng suǒyǒu rènwu, rán’ér jiānchí bu liǎo jǐ tiān jiù lèi de fàngqì le. Nándào xuéxí huò gōngzuò zhǐ néng zhèyàng jǐnbēngzhe ma? Qíshí wánquán bú shì.",
+            "english": "When setting goals, many people are extremely enthusiastic and wish they could finish every task in one day; however, after a few days they get too tired and quit. Must study or work really be that tense? Actually, not at all."
+          },
+          {
+            "hanzi": "首先，任何长期计划都需要留出休息空间；其次，即使某天稍微偷懒或者偶尔进度慢一点儿，也千万不要责怪自己。你会发现，放轻松以后，效率反而确实提高了，甚至能比以前走得更远，仍然保持着对生活的热爱。",
+            "pinyin": "Shǒuxiān, rènhé chángqī jìhuà dōu xūyào liúchū xiūxi kōngjiān; qícì, jíshǐ mǒu tiān shāowēi tōulǎn huòzhě ǒu’ěr jìndù màn yìdiǎnr, yě qiānwàn bú yào zéguài zìjǐ. Nǐ huì fāxiàn, fàng qīngsōng yǐhòu, xiàolǜ fǎn’ér quèshí tígāo le, shènzhì néng bǐ yǐqián zǒu de gèng yuǎn, réngrán bǎochízhe duì shēnghuó de rè’ài.",
+            "english": "First, any long-term plan needs room for rest; second, even if you slack off slightly one day or occasionally move slower, by all means don’t blame yourself. You’ll find that after relaxing, efficiency actually improves, and you can even go farther than before while still keeping your love for life."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "Why do many enthusiastic people quit after a few days?",
+            "answer_en": "Because they try to do too much too fast and get too tired."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What two things does paragraph 2 list with 首先 and 其次?",
+            "answer_en": "First, any long-term plan needs room for rest; second, don’t blame yourself if you occasionally move slower."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe something surprising or admirable using 确实, 却 or 然而, and 仍然.",
+          "model_answer": {
+            "hanzi": "那位老奶奶年纪确实很大了，然而她仍然每天去公园散步，精神比很多年轻人都好。",
+            "pinyin": "Nà wèi lǎonǎinai niánjì quèshí hěn dà le, rán’ér tā réngrán měitiān qù gōngyuán sànbù, jīngshen bǐ hěn duō niánqīngrén dōu hǎo.",
+            "english": "That grandmother is indeed quite old, yet she still walks in the park every day and has better spirits than many young people."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Give a friend advice using 千万, 稍微, and 偶尔.",
+          "model_answer": {
+            "hanzi": "备考的时候千万别熬太晚，偶尔稍微放松一下，看看电影再继续，效果会更好。",
+            "pinyin": "Bèikǎo de shíhou qiānwàn bié áo tài wǎn, ǒu’ěr shāowēi fàngsōng yíxià, kànkan diànyǐng zài jìxù, xiàoguǒ huì gèng hǎo.",
+            "english": "When preparing for exams, by all means don’t stay up too late; occasionally relaxing slightly to watch a movie before continuing works even better."
+          }
+        }
+      ],
+      "common_pitfall": "任何 (\"any\") is used in statements with 都/也 (任何人都知道), questions (有任何问题吗？), and conditionals, never as a standalone affirmative like English \"any\" without 都.",
+      "pronunciation_focus": "嗯 is pronounced ǹg (falling tone interjection); 千万 (qiānwàn) moves from 1st to 4th tone.",
+      "review": {
+        "can_do": [
+          "Contrast clauses with 却 and 然而.",
+          "Ask rhetorical questions with 难道 and 能否.",
+          "Use 千万, 确实, 稍微, 偶尔, 甚至, and 仍然."
+        ],
+        "entry_ids": [
+          1480,
+          1481,
+          1525,
+          1531,
+          1532,
+          1534,
+          1541,
+          1567,
+          1575,
+          1606,
+          1607,
+          1608,
+          1613,
+          1616,
+          1617,
+          1633,
+          1634,
+          1645,
+          1657
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-adverbs-of-attitude-and-focus--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-adverbs-of-attitude-and-focus--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-adverbs-of-attitude-and-focus--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-adverbs-of-attitude-and-focus--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Using 却 (adverb) vs. 然而 (conjunction) for contrast",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-adverbs-of-attitude-and-focus--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Rhetorical emphasis with 难道……吗 and strong reminders with 千万",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-adverbs-of-attitude-and-focus--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-adverbs-of-attitude-and-focus--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say please wait a moment; we can print another copy for you.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-adverbs-of-attitude-and-focus--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say whether the plan can succeed depends on everyone’s effort.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-adverbs-of-attitude-and-focus--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say he likes reading history, and even collects old maps.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-adverbs-of-attitude-and-focus--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-adverbs-of-attitude-and-focus--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: Why do many enthusiastic people quit after a few days?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-adverbs-of-attitude-and-focus--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What two things does paragraph 2 list with 首先 and 其次?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-adverbs-of-attitude-and-focus--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-adverbs-of-attitude-and-focus--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe something surprising or admirable using 确实, 却 or 然而, and 仍然.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-adverbs-of-attitude-and-focus--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Give a friend advice using 千万, 稍微, and 偶尔.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-adverbs-of-attitude-and-focus--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-adverbs-of-attitude-and-focus--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-adverbs-of-attitude-and-focus--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-adverbs-of-attitude-and-focus--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-adverbs-of-attitude-and-focus--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-adverbs-of-attitude-and-focus--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which adverb means \"by all means / must\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-adverbs-of-attitude-and-focus--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which word is used for rhetorical questions (\"su",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-adverbs-of-attitude-and-focus--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which adverb means \"still / as before\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-adverbs-of-attitude-and-focus--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-adverbs-of-attitude-and-focus--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 25
+}

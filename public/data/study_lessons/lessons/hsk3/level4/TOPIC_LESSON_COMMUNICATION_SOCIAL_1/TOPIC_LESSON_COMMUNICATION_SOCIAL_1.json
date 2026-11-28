@@ -1,0 +1,1616 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-expressing-and-discussing",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Expressing, Discussing & Explaining",
+    "subtitle": "Expressing, praising, apologizing, replying, and suggesting",
+    "description": "Express gratitude, apologies, praise, encouragement, opposition, suggestions, and replies.",
+    "slug": "hsk4-expressing-and-discussing"
+  },
+  "classification": {
+    "primary_topic_id": "communication-social",
+    "topic_ids": [
+      "communication-social"
+    ],
+    "tags": [
+      "communication",
+      "replies",
+      "courtesy"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Express social responses: 感谢, 道歉, 表扬, 鼓励, 反对, 表示, and 答应.",
+    "Send and answer messages: 短信, 发送, 回复, 回信, 答, and 广告.",
+    "Greet, apologize for bothering, and suggest: 打招呼, 打扰, 喊, and 建议."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "久": "Characters:久",
+    "么": "Characters:么",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "亏": "Characters:亏",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "会": "Characters:会",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "信": "Characters:信",
+    "儿": "Characters:儿",
+    "免": "Characters:免",
+    "写": "Characters:写",
+    "决": "Characters:决",
+    "准": "Characters:准",
+    "出": "Characters:出",
+    "刚": "Characters:刚",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "励": "Characters:励",
+    "医": "Characters:医",
+    "午": "Characters:午",
+    "原": "Characters:原",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "及": "Characters:及",
+    "友": "Characters:友",
+    "反": "Characters:反",
+    "发": "Characters:发",
+    "可": "Characters:可",
+    "吃": "Characters:吃",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "告": "Characters:告",
+    "呢": "Characters:呢",
+    "周": "Characters:周",
+    "呼": "Characters:呼",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "商": "Characters:商",
+    "喊": "Characters:喊",
+    "回": "Characters:回",
+    "图": "Characters:图",
+    "在": "Characters:在",
+    "堵": "Characters:堵",
+    "声": "Characters:声",
+    "备": "Characters:备",
+    "复": "Characters:复",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "头": "Characters:头",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "妈": "Characters:妈",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "定": "Characters:定",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "封": "Characters:封",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "居": "Characters:居",
+    "工": "Characters:工",
+    "己": "Characters:己",
+    "已": "Characters:已",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "年": "Characters:年",
+    "广": "Characters:广",
+    "应": "Characters:应",
+    "店": "Characters:店",
+    "建": "Characters:建",
+    "当": "Characters:当",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "忙": "Characters:忙",
+    "快": "Characters:快",
+    "怎": "Characters:怎",
+    "思": "Characters:思",
+    "您": "Characters:您",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "我": "Characters:我",
+    "才": "Characters:才",
+    "打": "Characters:打",
+    "扬": "Characters:扬",
+    "扰": "Characters:扰",
+    "把": "Characters:把",
+    "招": "Characters:招",
+    "收": "Characters:收",
+    "放": "Characters:放",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "昨": "Characters:昨",
+    "晚": "Characters:晚",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "末": "Characters:末",
+    "本": "Characters:本",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "楼": "Characters:楼",
+    "歉": "Characters:歉",
+    "正": "Characters:正",
+    "步": "Characters:步",
+    "每": "Characters:每",
+    "汉": "Characters:汉",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "点": "Characters:点",
+    "炼": "Characters:炼",
+    "物": "Characters:物",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "的": "Characters:的",
+    "真": "Characters:真",
+    "睡": "Characters:睡",
+    "短": "Characters:短",
+    "示": "Characters:示",
+    "礼": "Characters:礼",
+    "社": "Characters:社",
+    "答": "Characters:答",
+    "经": "Characters:经",
+    "给": "Characters:给",
+    "网": "Characters:网",
+    "老": "Characters:老",
+    "聚": "Characters:聚",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "认": "Characters:认",
+    "议": "Characters:议",
+    "识": "Characters:识",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "谢": "Characters:谢",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "趣": "Characters:趣",
+    "跟": "Characters:跟",
+    "路": "Characters:路",
+    "车": "Characters:车",
+    "过": "Characters:过",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "迟": "Characters:迟",
+    "送": "Characters:送",
+    "道": "Characters:道",
+    "邮": "Characters:邮",
+    "邻": "Characters:邻",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "错": "Characters:错",
+    "锻": "Characters:锻",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "非": "Characters:非",
+    "题": "Characters:题",
+    "餐": "Characters:餐",
+    "饭": "Characters:饭",
+    "馆": "Characters:馆",
+    "马": "Characters:马",
+    "高": "Characters:高",
+    "鼓": "Characters:鼓"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Core interpersonal communication verbs for agreeing, praising, thanking, apologizing, and replying.",
+      "focus": "Use 答应 for agreeing to a request or promising, and 打扰 for politely saying \"sorry to bother you\"."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1035",
+          "hanzi": "表示",
+          "pinyin": "biǎoshì",
+          "meaning_en": "express; indicate",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1035-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你想表示什么？",
+              "pinyin": "Nǐ xiǎng biǎoshì shénme?",
+              "english": "What do you want to express?",
+              "teaching_note": "Short Anki-focused spoken use of 表示; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1035-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他用点头表示同意。",
+              "pinyin": "Tā yòng diǎntóu biǎoshì tóngyì.",
+              "english": "He nodded to indicate agreement.",
+              "teaching_note": "Plain descriptive or narrative use of 表示; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1035
+            }
+          ]
+        },
+        {
+          "id": "w-1037",
+          "hanzi": "表扬",
+          "pinyin": "biǎoyáng",
+          "meaning_en": "praise; commend",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1037-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "老师表扬你了吗？",
+              "pinyin": "Lǎoshī biǎoyáng nǐ le ma?",
+              "english": "Did the teacher praise you?",
+              "teaching_note": "Short Anki-focused spoken use of 表扬; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1037-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师表扬了认真学习的学生。",
+              "pinyin": "Lǎoshī biǎoyáng le rènzhēn xuéxí de xuéshēng.",
+              "english": "The teacher praised the students who studied hard.",
+              "teaching_note": "Plain descriptive or narrative use of 表扬; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1037
+            }
+          ]
+        },
+        {
+          "id": "w-1111",
+          "hanzi": "答应",
+          "pinyin": "dāying",
+          "meaning_en": "agree to; promise",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1111-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你答应了吗？",
+              "pinyin": "Nǐ dāying le ma?",
+              "english": "Have you agreed?",
+              "teaching_note": "Short Anki-focused spoken use of 答应; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1111-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她答应明天来帮忙。",
+              "pinyin": "Tā dāying míngtiān lái bāngmáng.",
+              "english": "She agreed to come help tomorrow.",
+              "teaching_note": "Plain descriptive or narrative use of 答应; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1111
+            }
+          ]
+        },
+        {
+          "id": "w-1113",
+          "hanzi": "答",
+          "pinyin": "dá",
+          "meaning_en": "answer",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1113-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你来答吧。",
+              "pinyin": "Nǐ lái dá ba.",
+              "english": "You answer, then.",
+              "teaching_note": "Short Anki-focused spoken use of 答; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1113-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生回答了老师的问题。",
+              "pinyin": "Xuéshēng huí dá le lǎoshī de wèntí.",
+              "english": "The students answered the teacher's question.",
+              "teaching_note": "Plain descriptive or narrative use of 答; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1113
+            }
+          ]
+        },
+        {
+          "id": "w-1117",
+          "hanzi": "打扰",
+          "pinyin": "dǎrǎo",
+          "meaning_en": "disturb; bother",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1117-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "打扰一下，可以吗？",
+              "pinyin": "Dǎrǎo yíxià, kěyǐ ma?",
+              "english": "Excuse me, may I?",
+              "teaching_note": "Short Anki-focused spoken use of 打扰; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1117-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请不要打扰正在学习的学生。",
+              "pinyin": "Qǐng búyào dǎrǎo zhèngzài xuéxí de xuéshēng.",
+              "english": "Please don't disturb students who are studying.",
+              "teaching_note": "Plain descriptive or narrative use of 打扰; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1117
+            }
+          ]
+        },
+        {
+          "id": "w-1120",
+          "hanzi": "打招呼",
+          "pinyin": "dǎ zhāohu",
+          "meaning_en": "greet; say hello",
+          "primary_pos_id": "fixed-expression",
+          "pos_ids": [
+            "fixed-expression"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1120-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "去打招呼吧！",
+              "pinyin": "Qù dǎ zhāohu ba!",
+              "english": "Go say hello!",
+              "teaching_note": "Short Anki-focused spoken use of 打招呼; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1120-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "见到老师时要打招呼。",
+              "pinyin": "Jiàn dào lǎoshī shí yào dǎ zhāohu.",
+              "english": "You should greet the teacher when you see them.",
+              "teaching_note": "Plain descriptive or narrative use of 打招呼; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1120
+            }
+          ]
+        },
+        {
+          "id": "w-1144",
+          "hanzi": "道歉",
+          "pinyin": "dàoqiàn",
+          "meaning_en": "apologize",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1144-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "快去道歉吧。",
+              "pinyin": "Kuài qù dàoqiàn ba.",
+              "english": "Go apologize quickly.",
+              "teaching_note": "Short Anki-focused spoken use of 道歉; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1144-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他向老师道歉了。",
+              "pinyin": "Tā xiàng lǎoshī dàoqiàn le.",
+              "english": "He apologized to the teacher.",
+              "teaching_note": "Plain descriptive or narrative use of 道歉; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1144
+            }
+          ]
+        },
+        {
+          "id": "w-1172",
+          "hanzi": "短信",
+          "pinyin": "duǎnxìn",
+          "meaning_en": "text message",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1172-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "发短信给我吧。",
+              "pinyin": "Fā duǎnxìn gěi wǒ ba.",
+              "english": "Send me a text.",
+              "teaching_note": "Short Anki-focused spoken use of 短信; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1172-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他给老师发了一条短信。",
+              "pinyin": "Tā gěi lǎoshī fā le yì tiáo duǎnxìn.",
+              "english": "He sent the teacher a text message.",
+              "teaching_note": "Plain descriptive or narrative use of 短信; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1172
+            }
+          ]
+        },
+        {
+          "id": "w-1186",
+          "hanzi": "发送",
+          "pinyin": "fāsòng",
+          "meaning_en": "send; transmit",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1186-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "可以发送了吗？",
+              "pinyin": "Kěyǐ fāsòng le ma?",
+              "english": "Can I send it now?",
+              "teaching_note": "Short Anki-focused spoken use of 发送; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1186-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她把文件发送给了老师。",
+              "pinyin": "Tā bǎ wénjiàn fāsòng gěi le lǎoshī.",
+              "english": "She sent the document to the teacher.",
+              "teaching_note": "Plain descriptive or narrative use of 发送; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1186
+            }
+          ]
+        },
+        {
+          "id": "w-1192",
+          "hanzi": "反对",
+          "pinyin": "fǎnduì",
+          "meaning_en": "oppose",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1192-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我反对。",
+              "pinyin": "Wǒ fǎnduì.",
+              "english": "I object.",
+              "teaching_note": "Short Anki-focused spoken use of 反对; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1192-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "很多学生反对这个决定。",
+              "pinyin": "Hěn duō xuéshēng fǎnduì zhège juédìng.",
+              "english": "Many students oppose this decision.",
+              "teaching_note": "Plain descriptive or narrative use of 反对; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1192
+            }
+          ]
+        },
+        {
+          "id": "w-1233",
+          "hanzi": "感谢",
+          "pinyin": "gǎnxiè",
+          "meaning_en": "thank; express gratitude",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1233-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "感谢你！",
+              "pinyin": "Gǎnxiè nǐ!",
+              "english": "Thank you!",
+              "teaching_note": "Short Anki-focused spoken use of 感谢; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1233-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我们感谢老师的帮助。",
+              "pinyin": "Wǒmen gǎnxiè lǎoshī de bāngzhù.",
+              "english": "We are grateful for the teacher's help.",
+              "teaching_note": "Plain descriptive or narrative use of 感谢; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1233
+            }
+          ]
+        },
+        {
+          "id": "w-1265",
+          "hanzi": "鼓励",
+          "pinyin": "gǔlì",
+          "meaning_en": "encourage",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1265-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "老师鼓励我了！",
+              "pinyin": "Lǎoshī gǔlì wǒ le!",
+              "english": "The teacher encouraged me!",
+              "teaching_note": "Short Anki-focused spoken use of 鼓励; editorial revision, not independently native-certified."
+            },
+            {
+              "id": "ex-1265-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师鼓励学生多说汉语。",
+              "pinyin": "Lǎoshī gǔlì xuéshēng duō shuō Hànyǔ.",
+              "english": "The teacher encourages students to speak more Chinese.",
+              "teaching_note": "Plain descriptive or narrative use of 鼓励; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1265
+            }
+          ]
+        },
+        {
+          "id": "w-1276",
+          "hanzi": "广告",
+          "pinyin": "guǎnggào",
+          "meaning_en": "advertisement; ad",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1276-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个广告真有趣！",
+              "pinyin": "Zhège guǎnggào zhēn yǒuqù!",
+              "english": "This advertisement is really interesting!",
+              "teaching_note": "Short Anki-focused spoken use of 广告; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1276-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "商店在网上放了广告。",
+              "pinyin": "Shāngdiàn zài wǎngshang fàng le guǎnggào.",
+              "english": "The store posted an advertisement online.",
+              "teaching_note": "Plain descriptive or narrative use of 广告; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1276
+            }
+          ]
+        },
+        {
+          "id": "w-1287",
+          "hanzi": "喊",
+          "pinyin": "hǎn",
+          "meaning_en": "shout; call out",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1287-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别喊了！",
+              "pinyin": "Bié hǎn le!",
+              "english": "Stop shouting!",
+              "teaching_note": "Short Anki-focused spoken use of 喊; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1287-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他大声喊了我的名字。",
+              "pinyin": "Tā dà shēng hǎn le wǒ de míngzi.",
+              "english": "He called my name loudly.",
+              "teaching_note": "Plain descriptive or narrative use of 喊; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1287
+            }
+          ]
+        },
+        {
+          "id": "w-1307",
+          "hanzi": "回复",
+          "pinyin": "huífù",
+          "meaning_en": "reply; respond",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1307-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你回复了吗？",
+              "pinyin": "Nǐ huífù le ma?",
+              "english": "Have you replied?",
+              "teaching_note": "Short Anki-focused spoken use of 回复; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1307-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他今天回复了我的邮件。",
+              "pinyin": "Tā jīntiān huífù le wǒ de yóujiàn.",
+              "english": "He replied to my email today.",
+              "teaching_note": "Plain descriptive or narrative use of 回复; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1307
+            }
+          ]
+        },
+        {
+          "id": "w-1308",
+          "hanzi": "回信",
+          "pinyin": "huíxìn",
+          "meaning_en": "reply to a letter",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1308-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "回信写好了吗？",
+              "pinyin": "Huíxìn xiě hǎo le ma?",
+              "english": "Have you written your reply?",
+              "teaching_note": "Short Anki-focused spoken use of 回信; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1308-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她给朋友写了一封回信。",
+              "pinyin": "Tā gěi péngyou xiě le yì fēng huíxìn.",
+              "english": "She wrote a reply to her friend.",
+              "teaching_note": "Plain descriptive or narrative use of 回信; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1308
+            }
+          ]
+        },
+        {
+          "id": "w-1352",
+          "hanzi": "建议",
+          "pinyin": "jiànyì",
+          "meaning_en": "suggest; suggestion",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1352-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你有什么建议？",
+              "pinyin": "Nǐ yǒu shénme jiànyì?",
+              "english": "Do you have any suggestions?",
+              "teaching_note": "Short Anki-focused spoken use of 建议; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1352-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师建议我们多听中文。",
+              "pinyin": "Lǎoshī jiànyì wǒmen duō tīng Zhōngwén.",
+              "english": "The teacher suggests we listen to more Chinese.",
+              "teaching_note": "Plain descriptive or narrative use of 建议; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1352
+            }
+          ]
+        },
+        {
+          "id": "w-0682",
+          "hanzi": "回答",
+          "pinyin": "huídá",
+          "meaning_en": "answer; respond",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0682-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你能回答吗？",
+              "pinyin": "nǐ néng huídá ma?",
+              "english": "Can you answer?",
+              "teaching_note": "Short everyday spoken use of 回答."
+            },
+            {
+              "id": "ex-0682-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生回答了老师的问题。",
+              "pinyin": "xuéshēng huídá le lǎoshī de wèntí.",
+              "english": "The student answered the teacher's question.",
+              "teaching_note": "Simple descriptive or narrative use of 回答."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 682
+            }
+          ]
+        },
+        {
+          "id": "w-0837",
+          "hanzi": "收到",
+          "pinyin": "shōudào",
+          "meaning_en": "receive; get",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0837-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你收到邮件了吗？",
+              "pinyin": "nǐ shōudào yóujiàn le ma?",
+              "english": "Did you receive the email?",
+              "teaching_note": "Short everyday spoken use of 收到."
+            },
+            {
+              "id": "ex-0837-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她收到了朋友的礼物。",
+              "pinyin": "tā shōudào le péngyou de lǐwù.",
+              "english": "She received a gift from a friend.",
+              "teaching_note": "Simple descriptive or narrative use of 收到."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 837
+            }
+          ]
+        },
+        {
+          "id": "w-0860",
+          "hanzi": "同意",
+          "pinyin": "tóngyì",
+          "meaning_en": "agree; consent",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0860-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我同意！",
+              "pinyin": "wǒ tóngyì!",
+              "english": "I agree!",
+              "teaching_note": "Short everyday spoken use of 同意."
+            },
+            {
+              "id": "ex-0860-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师同意了我们的办法。",
+              "pinyin": "lǎoshī tóngyì le wǒmen de bànfǎ.",
+              "english": "The teacher agreed to our approach.",
+              "teaching_note": "Simple descriptive or narrative use of 同意."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 860
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 表示 (biǎoshì)",
+        "explanation": "表示 (biǎoshì) means “express; indicate” (verb).",
+        "example_id": "ex-1035-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 表扬 (biǎoyáng)",
+        "explanation": "表扬 (biǎoyáng) means “praise; commend” (verb).",
+        "example_id": "ex-1037-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1035-1",
+      "ex-1037-1",
+      "ex-1111-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "How soon did Xiao Zhou receive his teacher’s reply letter?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Two days later.",
+          "explanation": "The second paragraph says 两天后他就收到了回信."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 道歉 or 感谢 and 建议 or 回复.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "我向你道歉，昨天太忙没及时回复短信；我建议今晚一起吃饭。",
+          "explanation": "Use communication verbs naturally."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which verb means \"to apologize\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "表扬",
+              "pinyin": "biǎoyáng",
+              "meaning_en": "praise"
+            },
+            {
+              "id": "b",
+              "hanzi": "道歉",
+              "pinyin": "dàoqiàn",
+              "meaning_en": "apologize"
+            },
+            {
+              "id": "c",
+              "hanzi": "反对",
+              "pinyin": "fǎnduì",
+              "meaning_en": "oppose"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "道歉 means to apologize."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb means \"to disturb / bother\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "打扰",
+              "pinyin": "dǎrǎo",
+              "meaning_en": "disturb"
+            },
+            {
+              "id": "b",
+              "hanzi": "打招呼",
+              "pinyin": "dǎ zhāohu",
+              "meaning_en": "greet"
+            },
+            {
+              "id": "c",
+              "hanzi": "答应",
+              "pinyin": "dāying",
+              "meaning_en": "agree"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "打扰 means to disturb or bother."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which noun means \"text message\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "广告",
+              "pinyin": "guǎnggào",
+              "meaning_en": "advertisement"
+            },
+            {
+              "id": "b",
+              "hanzi": "短信",
+              "pinyin": "duǎnxìn",
+              "meaning_en": "text message"
+            },
+            {
+              "id": "c",
+              "hanzi": "回信",
+              "pinyin": "huíxìn",
+              "meaning_en": "reply letter"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "短信 means text message."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Thanks, Apologies, and Suggestions",
+        "context_en": "Xiao Lin thanks a colleague for helping and replies to a text message.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "不好意思打扰你一下，刚才我给你发送了一条短信，收到了吗？",
+            "pinyin": "Bù hǎoyìsi dǎrǎo nǐ yíxià, gāngcái wǒ gěi nǐ fāsòng le yì tiáo duǎnxìn, shōudào le ma?",
+            "english": "Sorry to bother you for a moment—I sent you a text message just now, did you get it?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "收到了，我正准备回复你呢！今天多亏你帮忙，经理刚才还表扬了我们部门。",
+            "pinyin": "Shōudào le, wǒ zhèng zhǔnbèi huífù nǐ ne! Jīntiān duōkuī nǐ bāngmáng, jīnglǐ gāngcái hái biǎoyáng le wǒmen bùmén.",
+            "english": "Got it, I was just about to reply! Thanks to your help today, the manager even praised our department just now."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "太好了！不过我昨天迟到了，还没来得及向大家道歉呢。",
+            "pinyin": "Tài hǎo le! Búguò wǒ zuótiān chídào le, hái méi láidejí xiàng dàjiā dàoqiàn ne.",
+            "english": "Great! Though I was late yesterday and haven’t had time to apologize to everyone yet."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "别放在心上，大家都很感谢你的鼓励。对了，我建议下周聚餐，你答应吗？",
+            "pinyin": "Bié fàng zài xīnshang, dàjiā dōu hěn gǎnxiè nǐ de gǔlì. Duìle, wǒ jiànyì xià zhōu jùcān, nǐ dāying ma?",
+            "english": "Don’t take it to heart—everyone is grateful for your encouragement. By the way, I suggest a team dinner next week, do you agree?"
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Apologizing and greeting with 向 / 跟",
+          "explanation_en": "Say 向 / 跟 + person + 道歉 (\"apologize to someone\") and 跟 + person + 打招呼 (\"say hello to someone\").",
+          "pattern_hanzi": "向 / 跟 + <Person> + 道歉 / 打招呼",
+          "pattern_pinyin": "xiàng / gēn + <Person> + dàoqiàn / dǎ zhāohu",
+          "pattern_pseudo_translation": "toward / with + <Person> + apologize / greet",
+          "examples": [
+            {
+              "hanzi": "发现自己错了，他马上向朋友道歉。",
+              "pinyin": "Fāxiàn zìjǐ cuò le, tā mǎshàng xiàng péngyou dàoqiàn.",
+              "english": "Realizing he was wrong, he immediately apologized to his friend."
+            },
+            {
+              "hanzi": "见到老师和邻居，要主动打招呼。",
+              "pinyin": "Jiàndào lǎoshī hé línjū, yào zhǔdòng dǎ zhāohu.",
+              "english": "When seeing teachers and neighbors, take the initiative to say hello."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Making a suggestion with 建议",
+          "explanation_en": "建议 (jiànyì) works as a verb (\"suggest that…\") or a noun (\"a suggestion\").",
+          "pattern_hanzi": "<Person> + 建议 + (<Someone>) + <Action>",
+          "pattern_pinyin": "<Person> + jiànyì + (<Someone>) + <Action>",
+          "pattern_pseudo_translation": "<Person> + suggests + (<Someone>) + <Action>",
+          "examples": [
+            {
+              "hanzi": "医生建议他每天早睡早起，多锻炼。",
+              "pinyin": "Yīshēng jiànyì tā měitiān zǎo shuì zǎo qǐ, duō duànliàn.",
+              "english": "The doctor suggested he sleep and wake early every day and exercise more."
+            },
+            {
+              "hanzi": "没有人反对这个好建议。",
+              "pinyin": "Méiyǒu rén fǎnduì zhège hǎo jiànyì.",
+              "english": "Nobody opposed this good suggestion."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice praising, encouraging, and replying.",
+        "model": {
+          "hanzi": "老师的话给了我很大的鼓励，我表示非常感谢。",
+          "pinyin": "Lǎoshī de huà gěi le wǒ hěn dà de gǔlì, wǒ biǎoshì fēicháng gǎnxiè.",
+          "english": "The teacher’s words gave me great encouragement, and I express deep gratitude."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say she agreed to help us this weekend.",
+            "model_answer": {
+              "hanzi": "她已经答应周末来帮我们了。",
+              "pinyin": "Tā yǐjīng dāying zhōumò lái bāng wǒmen le.",
+              "english": "She has already agreed to come help us this weekend."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say you received an advertisement text and didn’t reply.",
+            "model_answer": {
+              "hanzi": "我收到了一条广告短信，没有回复。",
+              "pinyin": "Wǒ shōudào le yì tiáo guǎnggào duǎnxìn, méiyǒu huífù.",
+              "english": "I received an advertisement text and didn’t reply."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say Mom called out from downstairs to come eat.",
+            "model_answer": {
+              "hanzi": "妈妈在楼下喊我们快去吃饭。",
+              "pinyin": "Māma zài lóuxià hǎn wǒmen kuài qù chīfàn.",
+              "english": "Mom called out from downstairs for us to come eat quickly."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "A Thoughtful Reply",
+        "paragraphs": [
+          {
+            "hanzi": "上个月，小周写了一封信给以前的高中老师，感谢老师当年的鼓励。他原本以为老师工作忙，可能过很久才会回信。",
+            "pinyin": "Shàng ge yuè, Xiǎo Zhōu xiě le yì fēng xìn gěi yǐqián de gāozhōng lǎoshī, gǎnxiè lǎoshī dāngnián de gǔlì. Tā yuánběn yǐwéi lǎoshī gōngzuò máng, kěnéng guò hěn jiǔ cái huì huíxìn.",
+            "english": "Last month, Xiao Zhou wrote a letter to his former high school teacher to thank the teacher for the encouragement back then. He originally thought the teacher was busy and might take a long time to reply."
+          },
+          {
+            "hanzi": "没想到两天后他就收到了回信。老师在信里不仅表扬了他的进步，还建议他多参加社会活动，多认识新朋友。",
+            "pinyin": "Méi xiǎngdào liǎng tiān hòu tā jiù shōudào le huíxìn. Lǎoshī zài xìn lǐ bùjǐn biǎoyáng le tā de jìnbù, hái jiànyì tā duō cānjiā shèhuì huódòng, duō rènshi xīn péngyou.",
+            "english": "Unexpectedly, two days later he received a reply. In the letter, the teacher not only praised his progress, but also suggested he join more community activities and meet more new friends."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "Why did Xiao Zhou write to his former high school teacher?",
+            "answer_en": "To thank the teacher for the encouragement back then."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What did the teacher suggest in the reply letter?",
+            "answer_en": "Joining more community activities and meeting more new friends."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Politely interrupt someone and ask a question using 打扰.",
+          "model_answer": {
+            "hanzi": "不好意思打扰您一下，请问去图书馆怎么走？",
+            "pinyin": "Bù hǎoyìsi dǎrǎo nín yíxià, qǐngwèn qù túshūguǎn zěnme zǒu?",
+            "english": "Sorry to bother you for a moment—could you tell me how to get to the library?"
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Make a polite suggestion to a friend using 建议.",
+          "model_answer": {
+            "hanzi": "我建议咱们明天上午早点儿出发，免得路上堵车。",
+            "pinyin": "Wǒ jiànyì zánmen míngtiān shàngwǔ zǎodiǎnr chūfā, miǎnde lùshang dǔchē.",
+            "english": "I suggest we leave a little earlier tomorrow morning so we avoid traffic jams."
+          }
+        }
+      ],
+      "common_pitfall": "道歉 (\"apologize\") is a separable verb: say 向他道歉 (\"apologize to him\"), NEVER *道歉他.",
+      "pronunciation_focus": "答应 (dāying) uses neutral tone on ying when meaning \"agree / promise\"; 鼓励 (gǔlì) moves from third tone to fourth tone.",
+      "review": {
+        "can_do": [
+          "Thank, apologize, praise, and encourage.",
+          "Send and reply to texts or letters.",
+          "Make suggestions and greet people politely."
+        ],
+        "entry_ids": [
+          1035,
+          1037,
+          1111,
+          1113,
+          1117,
+          1120,
+          1144,
+          1172,
+          1186,
+          1192,
+          1233,
+          1265,
+          1276,
+          1287,
+          1307,
+          1308,
+          1352
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-expressing-and-discussing--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-expressing-and-discussing--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-expressing-and-discussing--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-expressing-and-discussing--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Apologizing and greeting with 向 / 跟",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-expressing-and-discussing--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Making a suggestion with 建议",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-expressing-and-discussing--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-expressing-and-discussing--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say she agreed to help us this weekend.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-expressing-and-discussing--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say you received an advertisement text and didn’t reply.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-expressing-and-discussing--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say Mom called out from downstairs to come eat.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-expressing-and-discussing--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-expressing-and-discussing--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: Why did Xiao Zhou write to his former high school teacher?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-expressing-and-discussing--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What did the teacher suggest in the reply letter?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-expressing-and-discussing--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-expressing-and-discussing--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Politely interrupt someone and ask a question using 打扰.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-expressing-and-discussing--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Make a polite suggestion to a friend using 建议.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-expressing-and-discussing--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-expressing-and-discussing--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-expressing-and-discussing--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-expressing-and-discussing--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-expressing-and-discussing--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-expressing-and-discussing--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to apologize\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-expressing-and-discussing--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to disturb / bother\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-expressing-and-discussing--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"text message\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-expressing-and-discussing--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-expressing-and-discussing--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

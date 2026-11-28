@@ -1,0 +1,1571 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-sports-press-and-leisure",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Sports, Press & Leisure Activities",
+    "subtitle": "Champions, finals, documentaries, poetry, and calligraphy",
+    "description": "Talk about TV stations, news media, documentaries, films, track and field (high jump, long jump), champions, finals, poetry, and calligraphy.",
+    "slug": "hsk5-sports-press-and-leisure"
+  },
+  "classification": {
+    "primary_topic_id": "leisure-media",
+    "topic_ids": [
+      "leisure-media"
+    ],
+    "tags": [
+      "sports",
+      "media",
+      "literature"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "media-literature",
+    "subtopic_ids": [
+      "media-literature",
+      "sports-recreation"
+    ]
+  },
+  "learning_objectives": [
+    "Discuss sports and broadcasts: 电视台, 冠军, 纪录片, 决赛, 媒体, 跑道, 赛场, 跳高, 跳远, and 影片.",
+    "Talk about literature and arts: 诗, 诗人, and 书法."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "丝": "Characters:丝",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "么": "Characters:么",
+    "之": "Characters:之",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "争": "Characters:争",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "些": "Characters:些",
+    "产": "Characters:产",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "们": "Characters:们",
+    "休": "Characters:休",
+    "众": "Characters:众",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "伤": "Characters:伤",
+    "位": "Characters:位",
+    "体": "Characters:体",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "候": "Characters:候",
+    "偶": "Characters:偶",
+    "像": "Characters:像",
+    "儿": "Characters:儿",
+    "入": "Characters:入",
+    "全": "Characters:全",
+    "关": "Characters:关",
+    "写": "Characters:写",
+    "军": "Characters:军",
+    "农": "Characters:农",
+    "冠": "Characters:冠",
+    "决": "Characters:决",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "则": "Characters:则",
+    "创": "Characters:创",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "刻": "Characters:刻",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "努": "Characters:努",
+    "化": "Characters:化",
+    "区": "Characters:区",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "反": "Characters:反",
+    "发": "Characters:发",
+    "受": "Characters:受",
+    "变": "Characters:变",
+    "古": "Characters:古",
+    "另": "Characters:另",
+    "只": "Characters:只",
+    "台": "Characters:台",
+    "各": "Characters:各",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "听": "Characters:听",
+    "员": "Characters:员",
+    "呢": "Characters:呢",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "品": "Characters:品",
+    "响": "Characters:响",
+    "哪": "Characters:哪",
+    "唐": "Characters:唐",
+    "喜": "Characters:喜",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "型": "Characters:型",
+    "墨": "Characters:墨",
+    "声": "Characters:声",
+    "备": "Characters:备",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "头": "Characters:头",
+    "夺": "Characters:夺",
+    "奏": "Characters:奏",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "媒": "Characters:媒",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "安": "Characters:安",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "导": "Characters:导",
+    "将": "Characters:将",
+    "尊": "Characters:尊",
+    "小": "Characters:小",
+    "尔": "Characters:尔",
+    "就": "Characters:就",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "帖": "Characters:帖",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "并": "Characters:并",
+    "开": "Characters:开",
+    "当": "Characters:当",
+    "录": "Characters:录",
+    "彩": "Characters:彩",
+    "影": "Characters:影",
+    "往": "Characters:往",
+    "径": "Characters:径",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "总": "Characters:总",
+    "情": "Characters:情",
+    "感": "Characters:感",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "手": "Characters:手",
+    "打": "Characters:打",
+    "把": "Characters:把",
+    "抒": "Characters:抒",
+    "报": "Characters:报",
+    "拍": "Characters:拍",
+    "拿": "Characters:拿",
+    "挥": "Characters:挥",
+    "据": "Characters:据",
+    "掌": "Characters:掌",
+    "接": "Characters:接",
+    "描": "Characters:描",
+    "提": "Characters:提",
+    "摄": "Characters:摄",
+    "播": "Characters:播",
+    "支": "Characters:支",
+    "收": "Characters:收",
+    "放": "Characters:放",
+    "故": "Characters:故",
+    "教": "Characters:教",
+    "数": "Characters:数",
+    "文": "Characters:文",
+    "断": "Characters:断",
+    "新": "Characters:新",
+    "无": "Characters:无",
+    "日": "Characters:日",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "映": "Characters:映",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "普": "Characters:普",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "末": "Characters:末",
+    "本": "Characters:本",
+    "村": "Characters:村",
+    "来": "Characters:来",
+    "松": "Characters:松",
+    "校": "Characters:校",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "欣": "Characters:欣",
+    "段": "Characters:段",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "毛": "Characters:毛",
+    "气": "Characters:气",
+    "氛": "Characters:氛",
+    "水": "Characters:水",
+    "汗": "Characters:汗",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "济": "Characters:济",
+    "演": "Characters:演",
+    "激": "Characters:激",
+    "点": "Characters:点",
+    "烈": "Characters:烈",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "燃": "Characters:燃",
+    "爷": "Characters:爷",
+    "片": "Characters:片",
+    "特": "Characters:特",
+    "球": "Characters:球",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "田": "Characters:田",
+    "电": "Characters:电",
+    "画": "Characters:画",
+    "留": "Characters:留",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "直": "Characters:直",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "瞬": "Characters:瞬",
+    "短": "Characters:短",
+    "社": "Characters:社",
+    "秀": "Characters:秀",
+    "程": "Characters:程",
+    "站": "Characters:站",
+    "笔": "Characters:笔",
+    "算": "Characters:算",
+    "精": "Characters:精",
+    "纪": "Characters:纪",
+    "练": "Characters:练",
+    "经": "Characters:经",
+    "络": "Characters:络",
+    "绩": "Characters:绩",
+    "续": "Characters:续",
+    "网": "Characters:网",
+    "群": "Characters:群",
+    "老": "Characters:老",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "育": "Characters:育",
+    "背": "Characters:背",
+    "自": "Characters:自",
+    "舞": "Characters:舞",
+    "色": "Characters:色",
+    "节": "Characters:节",
+    "获": "Characters:获",
+    "著": "Characters:著",
+    "行": "Characters:行",
+    "要": "Characters:要",
+    "观": "Characters:观",
+    "视": "Characters:视",
+    "觉": "Characters:觉",
+    "认": "Characters:认",
+    "训": "Characters:训",
+    "记": "Characters:记",
+    "讲": "Characters:讲",
+    "论": "Characters:论",
+    "访": "Characters:访",
+    "诗": "Characters:诗",
+    "该": "Characters:该",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "课": "Characters:课",
+    "谁": "Characters:谁",
+    "赏": "Characters:赏",
+    "赛": "Characters:赛",
+    "赢": "Characters:赢",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "跑": "Characters:跑",
+    "跳": "Characters:跳",
+    "轻": "Characters:轻",
+    "过": "Characters:过",
+    "迎": "Characters:迎",
+    "运": "Characters:运",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "连": "Characters:连",
+    "述": "Characters:述",
+    "退": "Characters:退",
+    "选": "Characters:选",
+    "通": "Characters:通",
+    "逢": "Characters:逢",
+    "道": "Characters:道",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "采": "Characters:采",
+    "重": "Characters:重",
+    "镜": "Characters:镜",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "闯": "Characters:闯",
+    "间": "Characters:间",
+    "队": "Characters:队",
+    "阶": "Characters:阶",
+    "集": "Characters:集",
+    "静": "Characters:静",
+    "非": "Characters:非",
+    "项": "Characters:项",
+    "频": "Characters:频",
+    "馆": "Characters:馆",
+    "首": "Characters:首",
+    "高": "Characters:高",
+    "鼓": "Characters:鼓"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "13 HSK 5 vocabulary items bridging athletics, news media, film, poetry, and calligraphy.",
+      "focus": "Contrast 纪录片 (\"documentary film\") with 影片 (\"film/movie\" in general), and 跳高 (\"high jump\") with 跳远 (\"long jump\")."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2282",
+          "hanzi": "电视台",
+          "pinyin": "diànshìtái",
+          "meaning_en": "television station",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "examples": [
+            {
+              "id": "ex-2282-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "她在电视台工作。",
+              "pinyin": "Tā zài diànshìtái gōngzuò.",
+              "english": "She works at a TV station.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2282-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "当地电视台对这次活动进行了报道。",
+              "pinyin": "Dāngdì diànshìtái duì zhè cì huódòng jìnxíng le bàodào.",
+              "english": "The local TV station reported on the event.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2282
+            }
+          ]
+        },
+        {
+          "id": "w-2435",
+          "hanzi": "冠军",
+          "pinyin": "guànjūn",
+          "meaning_en": "champion",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "examples": [
+            {
+              "id": "ex-2435-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "谁拿了冠军？",
+              "pinyin": "Shéi / shuí ná le guànjūn?",
+              "english": "Who won the championship?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2435-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这位运动员连续两年获得冠军。",
+              "pinyin": "Zhè wèi yùndòngyuán liánxù liǎng nián huòdé guànjūn.",
+              "english": "The athlete won the championship two years in a row.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2435
+            }
+          ]
+        },
+        {
+          "id": "w-2545",
+          "hanzi": "纪录片",
+          "pinyin": "jìlùpiàn",
+          "meaning_en": "newsreel",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "examples": [
+            {
+              "id": "ex-2545-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我喜欢看纪录片。",
+              "pinyin": "Wǒ xǐhuan kàn jìlùpiàn.",
+              "english": "I like watching documentaries.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2545-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这部纪录片记录了农村地区的生活变化。",
+              "pinyin": "Zhè bù jìlùpiàn jìlù le nóngcūn dìqū de shēnghuó biànhuà.",
+              "english": "The documentary records changes in rural life.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2545
+            }
+          ]
+        },
+        {
+          "id": "w-2645",
+          "hanzi": "决赛",
+          "pinyin": "juésài",
+          "meaning_en": "finals (of a competition)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "examples": [
+            {
+              "id": "ex-2645-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "谁进入决赛了？",
+              "pinyin": "Shéi / shuí jìnrù juésài le?",
+              "english": "Who made it to the final?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2645-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "两支球队将在周末的决赛中争夺冠军。",
+              "pinyin": "Liǎng zhī qiúduì jiāng zài zhōumò de juésài zhōng zhēng duó guànjūn.",
+              "english": "The two teams will compete for the title in the weekend final.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2645
+            }
+          ]
+        },
+        {
+          "id": "w-2757",
+          "hanzi": "媒体",
+          "pinyin": "méitǐ",
+          "meaning_en": "media, esp. news media",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "examples": [
+            {
+              "id": "ex-2757-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你从哪个媒体看到的？",
+              "pinyin": "Nǐ cóng nǎge méitǐ kàn dào de?",
+              "english": "Which media outlet did you see that on?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2757-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "媒体报道了本地区最新的经济数据。",
+              "pinyin": "Méitǐ bàodào le běndì qū zuì xīn de jīngjì shùjù.",
+              "english": "The media reported the latest regional economic data.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2757
+            }
+          ]
+        },
+        {
+          "id": "w-2814",
+          "hanzi": "跑道",
+          "pinyin": "pǎodào",
+          "meaning_en": "athletic track",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "examples": [
+            {
+              "id": "ex-2814-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "学校有跑道吗？",
+              "pinyin": "Xuéxiào yǒu pǎodào ma?",
+              "english": "Does the school have a running track?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2814-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "运动员在跑道上进行日常训练。",
+              "pinyin": "Yùndòngyuán zài pǎodào shàng jìnxíng rìcháng xùnliàn.",
+              "english": "The athletes train regularly on the track.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2814
+            }
+          ]
+        },
+        {
+          "id": "w-2942",
+          "hanzi": "赛场",
+          "pinyin": "sàichǎng",
+          "meaning_en": "racetrack",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "examples": [
+            {
+              "id": "ex-2942-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "赛场上有很多观众。",
+              "pinyin": "Sàichǎng shàng yǒu hěn duō guānzhòng.",
+              "english": "There are many spectators at the venue.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2942-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "运动员走进赛场时，全场响起掌声。",
+              "pinyin": "Yùndòngyuán zǒu jìn sàichǎng shí, quán chǎng xiǎng qǐ zhǎngshēng.",
+              "english": "The crowd applauded as the athletes entered the competition venue.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2942
+            }
+          ]
+        },
+        {
+          "id": "w-3007",
+          "hanzi": "诗",
+          "pinyin": "shī",
+          "meaning_en": "poem; poetry",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "examples": [
+            {
+              "id": "ex-3007-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你会背这首诗吗？",
+              "pinyin": "Nǐ huì bēi zhè shǒu shī ma?",
+              "english": "Can you recite this poem?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3007-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这位诗人的作品收录了多首描写自然的诗。",
+              "pinyin": "Zhè wèi shī rén de zuòpǐn shōu lù le duō shǒu miáo xiě zìrán de shī.",
+              "english": "The poet's collection includes many poems depicting nature.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3007
+            }
+          ]
+        },
+        {
+          "id": "w-3008",
+          "hanzi": "诗人",
+          "pinyin": "shīrén",
+          "meaning_en": "poet",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "examples": [
+            {
+              "id": "ex-3008-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你最喜欢哪位诗人？",
+              "pinyin": "Nǐ zuì xǐhuan nǎ wèi shīrén?",
+              "english": "Who is your favorite poet?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3008-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这位诗人的作品反映了当时的社会生活。",
+              "pinyin": "Zhè wèi shīrén de zuòpǐn fǎnyìng le dāngshí de shèhuì shēnghuó.",
+              "english": "The poet's works reflect social life of that period.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3008
+            }
+          ]
+        },
+        {
+          "id": "w-3055",
+          "hanzi": "书法",
+          "pinyin": "shūfǎ",
+          "meaning_en": "calligraphy",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "examples": [
+            {
+              "id": "ex-3055-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你练过书法吗？",
+              "pinyin": "Nǐ liàn guo shūfǎ ma?",
+              "english": "Have you practiced calligraphy?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3055-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校开了一门中国书法课。",
+              "pinyin": "Xuéxiào kāi le yī mén Zhōngguó shūfǎ kè.",
+              "english": "The school offers a Chinese calligraphy course.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3055
+            }
+          ]
+        },
+        {
+          "id": "w-3134",
+          "hanzi": "跳高",
+          "pinyin": "tiàogāo",
+          "meaning_en": "high jump (athletics)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "examples": [
+            {
+              "id": "ex-3134-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你参加跳高比赛吗？",
+              "pinyin": "Nǐ cānjiā tiàogāo bǐsài ma?",
+              "english": "Are you entering the high jump?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3134-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他在运动会上获得跳高冠军。",
+              "pinyin": "Tā zài yùndònghuì shàng huòdé tiàogāo guànjūn.",
+              "english": "He won the high jump at the sports meeting.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3134
+            }
+          ]
+        },
+        {
+          "id": "w-3135",
+          "hanzi": "跳远",
+          "pinyin": "tiàoyuǎn",
+          "meaning_en": "long jump (athletics)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "examples": [
+            {
+              "id": "ex-3135-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他参加跳远了吗？",
+              "pinyin": "Tā cānjiā tiàoyuǎn le ma?",
+              "english": "Did he compete in the long jump?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3135-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她在运动会上获得了跳远比赛的冠军。",
+              "pinyin": "Tā zài yùndònghuì shàng huòdé le tiàoyuǎn bǐsài de guànjūn.",
+              "english": "She won the long-jump event at the sports meet.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3135
+            }
+          ]
+        },
+        {
+          "id": "w-3382",
+          "hanzi": "影片",
+          "pinyin": "yǐngpiàn",
+          "meaning_en": "a copy of a film",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "examples": [
+            {
+              "id": "ex-3382-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你看过这部影片吗？",
+              "pinyin": "Nǐ kàn guo zhè bù yǐngpiàn ma?",
+              "english": "Have you seen this film?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3382-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "该影片通过普通人的故事反映了社会变化。",
+              "pinyin": "Gāi yǐngpiàn tōngguò pǔtōng rén de gùshi fǎnyìng le shèhuì biànhuà.",
+              "english": "The film reflects social change through the stories of ordinary people.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3382
+            }
+          ]
+        },
+        {
+          "id": "w-1063",
+          "hanzi": "参赛",
+          "pinyin": "cānsài",
+          "meaning_en": "compete; enter a contest",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "examples": [
+            {
+              "id": "ex-1063-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你要参赛吗？",
+              "pinyin": "Nǐ yào cānsài ma?",
+              "english": "Are you competing?",
+              "teaching_note": "Short Anki-focused spoken use of 参赛; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1063-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他准备参赛并努力练习。",
+              "pinyin": "Tā zhǔnbèi cānsài bìng nǔlì liànxí.",
+              "english": "He is preparing to compete and practicing hard.",
+              "teaching_note": "Plain descriptive or narrative use of 参赛; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1063
+            }
+          ]
+        },
+        {
+          "id": "w-1271",
+          "hanzi": "观众",
+          "pinyin": "guānzhòng",
+          "meaning_en": "audience; spectator",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1271-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "观众都来了吗？",
+              "pinyin": "Guānzhòng dōu lái le ma?",
+              "english": "Has the audience arrived?",
+              "teaching_note": "Short Anki-focused spoken use of 观众; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1271-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "观众认真观看演出。",
+              "pinyin": "Guānzhòng rènzhēn guānkàn yǎnchū.",
+              "english": "The audience watched the performance attentively.",
+              "teaching_note": "Plain descriptive or narrative use of 观众; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1271
+            }
+          ]
+        },
+        {
+          "id": "w-1875",
+          "hanzi": "赢得",
+          "pinyin": "yíngdé",
+          "meaning_en": "win; gain",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "examples": [
+            {
+              "id": "ex-1875-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他赢得了什么？",
+              "pinyin": "Tā yíngdé le shénme?",
+              "english": "What did he win?",
+              "teaching_note": "Short Anki-focused spoken use of 赢得; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1875-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她赢得了大家的尊重。",
+              "pinyin": "Tā yíngdé le dàjiā de zūnzhòng.",
+              "english": "She earned everyone's respect.",
+              "teaching_note": "Plain descriptive or narrative use of 赢得; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1875
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 电视台 (diànshìtái)",
+        "explanation": "电视台 (diànshìtái) means “television station” (noun).",
+        "example_id": "ex-2282-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 冠军 (guànjūn)",
+        "explanation": "冠军 (guànjūn) means “champion” (noun).",
+        "example_id": "ex-2435-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2282-1",
+      "ex-2435-1",
+      "ex-2545-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do people who practice calligraphy daily experience in every stroke?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "The rhythm of life (生活的节奏).",
+          "explanation": "Paragraph 2 ends with 在一笔一画中体会生活的节奏."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 决赛, 冠军, and 媒体 or 纪录片.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "他在跳高决赛中赢得冠军后，多家媒体都采访了他，电视台还打算拍一部纪录片。",
+          "explanation": "Use sports and media nouns accurately."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"documentary film\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "纪录片",
+              "pinyin": "jìlùpiàn",
+              "meaning_en": "documentary"
+            },
+            {
+              "id": "b",
+              "hanzi": "电视台",
+              "pinyin": "diànshìtái",
+              "meaning_en": "TV station"
+            },
+            {
+              "id": "c",
+              "hanzi": "决赛",
+              "pinyin": "juésài",
+              "meaning_en": "finals"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "纪录片 means documentary."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which noun means \"calligraphy\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "诗",
+              "pinyin": "shī",
+              "meaning_en": "poem"
+            },
+            {
+              "id": "b",
+              "hanzi": "书法",
+              "pinyin": "shūfǎ",
+              "meaning_en": "calligraphy"
+            },
+            {
+              "id": "c",
+              "hanzi": "跑道",
+              "pinyin": "pǎodào",
+              "meaning_en": "track"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "书法 means calligraphy."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which sport is 跳远?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "high jump",
+              "pinyin": "tiàogāo",
+              "meaning_en": "跳高"
+            },
+            {
+              "id": "b",
+              "hanzi": "long jump",
+              "pinyin": "tiàoyuǎn",
+              "meaning_en": "跳远"
+            },
+            {
+              "id": "c",
+              "hanzi": "sprint",
+              "pinyin": "duǎnpǎo",
+              "meaning_en": "短跑"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "跳远 means long jump."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Finals Day at the Stadium and a Sports Documentary",
+        "context_en": "Two friends talk about track finals on TV, a documentary film, and a poet’s calligraphy exhibition.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "昨天电视台直播的田径决赛你看了吗？赛场跑道上的气氛太燃了！",
+            "pinyin": "Zuótiān diànshìtái zhíbō de tiánjìng juésài nǐ kàn le ma? Sàichǎng pǎodào shàng de qìfēn tài rán le!",
+            "english": "Did you watch the track-and-field finals broadcast by the TV station yesterday? The atmosphere on the stadium track was electric!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "看了！不仅短跑精彩，跳高和跳远项目的冠军争夺也特别激烈，各大媒体今天都在报道。",
+            "pinyin": "Kàn le! Bùjǐn duǎnpǎo jīngcǎi, tiàogāo hé tiàoyuǎn xiàngmù de guànjūn zhēngduó yě tèbié jīliè, gè dà méitǐ jīntiān dōu zài bàodào.",
+            "english": "I watched! Not only were the sprints exciting, the battle for champion in high jump and long jump was intense too—major media are all reporting it today."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "听说体育频道下周还要播一部关于老教练的纪录片，影片拍了好几年呢。",
+            "pinyin": "Tīngshuō tǐyù píndào xiàzhōu hái yào bō yí bù guānyú lǎo jiàoliàn de jìlùpiàn, yǐngpiàn pāi le hǎo jǐ nián ne.",
+            "english": "I heard the sports channel will air a documentary next week about a veteran coach—the film took several years to shoot."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "到时候一定看！对了，周末文化馆有古代诗人的诗集与书法展，咱们一起去看看？",
+            "pinyin": "Dào shíhou yídìng kàn! Duìle, zhōumò wénhuàguǎn yǒu gǔdài shīrén de shījí yǔ shūfǎzhǎn, zánmen yìqǐ qù kànkan?",
+            "english": "Definitely watching that! By the way, this weekend the cultural hall has an exhibition of ancient poets’ poetry and calligraphy—want to go together?"
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Talking about competitions and media: 决赛 / 冠军 / 媒体 / 纪录片",
+          "explanation_en": "Use 闯入/进入决赛 (\"reach the finals\"), 夺得/获得冠军 (\"win the championship\"), 媒体报道 (\"media coverage\"), and 拍摄纪录片 (\"shoot a documentary\").",
+          "pattern_hanzi": "进入 + 决赛 / 夺得 + 冠军 / 观看 + 纪录片",
+          "pattern_pinyin": "jìnrù + juésài / duódé + guànjūn / guānkàn + jìlùpiàn",
+          "pattern_pseudo_translation": "enter + finals / win + champion / watch + documentary",
+          "examples": [
+            {
+              "hanzi": "那位年轻选手在跳远决赛中发挥出色，夺得了冠军。",
+              "pinyin": "Nà wèi niánqīng xuǎnshǒu zài tiàoyuǎn juésài zhōng fāhuī chūsè, duódé le guànjūn.",
+              "english": "That young athlete performed brilliantly in the long jump finals and won the championship."
+            },
+            {
+              "hanzi": "这部纪录片真实记录了赛场背后运动员的汗水。",
+              "pinyin": "Zhè bù jìlùpiàn zhēnshí jìlù le sàichǎng bèihòu yùndòngyuán de hànshuǐ.",
+              "english": "This documentary authentically records athletes’ sweat behind the arena."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Discussing poetry and calligraphy: 诗 / 诗人 / 书法",
+          "explanation_en": "Use 写诗 / 读诗 (\"write/read poetry\"), 著名诗人 (\"famous poet\"), and 练书法 (\"practice calligraphy\").",
+          "pattern_hanzi": "欣赏 + 诗人 + 的 + 诗 / 练习 + 毛笔 + 书法",
+          "pattern_pinyin": "xīnshǎng + shīrén + de + shī / liànxí + máobǐ + shūfǎ",
+          "pattern_pseudo_translation": "appreciate + poet + poem / practice + brush + calligraphy",
+          "examples": [
+            {
+              "hanzi": "很多古代诗人不仅会写诗，书法水平也非常高。",
+              "pinyin": "Hěn duō gǔdài shīrén bùjǐn huì xiěshī, shūfǎ shuǐpíng yě fēicháng gāo.",
+              "english": "Many ancient poets could not only write poetry, their calligraphy level was also very high."
+            },
+            {
+              "hanzi": "爷爷退休后每天早上练一小时书法，觉得心特别静。",
+              "pinyin": "Yéye tuìxiū hòu měitiān zǎoshang liàn yì xiǎoshí shūfǎ, juéde xīn tèbié jìng.",
+              "english": "After retiring, Grandpa practices calligraphy for an hour every morning and feels very calm."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 电视台, 跑道, 跳高, and 影片.",
+        "model": {
+          "hanzi": "运动员们站在跑道起点，准备迎接决赛。",
+          "pinyin": "Yùndòngyuánmen zhàn zài pǎodào qǐdiǎn, zhǔnbèi yíngjiē juésài.",
+          "english": "The athletes stood at the starting line of the track, ready for the finals."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say the local TV station aired an inspiring sports film last night.",
+            "model_answer": {
+              "hanzi": "昨晚本地电视台播放了一部感人的体育影片。",
+              "pinyin": "Zuówǎn běndì diànshìtái bōfàng le yí bù gǎnrén de tǐyù yǐngpiàn.",
+              "english": "Last night the local TV station aired a touching sports film."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say she has practiced high jump for three years and improved a lot.",
+            "model_answer": {
+              "hanzi": "她练习跳高三年了，成绩提高了很多。",
+              "pinyin": "Tā liànxí tiàogāo sān nián le, chéngjì tígāo le hěn duō.",
+              "english": "She has practiced high jump for three years and improved her results a lot."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say social media and traditional TV both covered the finals.",
+            "model_answer": {
+              "hanzi": "网络媒体和电视台都对这次决赛进行了报道。",
+              "pinyin": "Wǎngluò méitǐ hé diànshìtái dōu duì zhè cì juésài jìnxíng le bàodào.",
+              "english": "Online media and TV stations both covered these finals."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Capturing Moments on the Field and on Paper",
+        "paragraphs": [
+          {
+            "hanzi": "每逢大型运动会进入决赛阶段，赛场跑道上总是精彩不断。无论是跳高、跳远还是长跑，冠军的产生往往只在一瞬间，而电视台和媒体记者则用镜头把这些激动人心的时刻留了下来。",
+            "pinyin": "Měiféng dàxíng yùndònghuì jìnrù juésài jiēduàn, sàichǎng pǎodào shàng zǒngshì jīngcǎi búduàn. Wúlùn shì tiàogāo, tiàoyuǎn háishi chángpǎo, guànjūn de chǎnshēng wǎngwǎng zhǐ zài yí shùnjiān, ér diànshìtái hé méitǐ jìzhě zé yòng jìngtóu bǎ zhèxiē jīdòng rénxīn de shíkè liú le xiàlái.",
+            "english": "Whenever a major sports meet enters the finals stage, excitement unfolds nonstop on the stadium track. Whether high jump, long jump, or distance running, a champion is often decided in an instant, while TV stations and media reporters preserve these thrilling moments through their lenses."
+          },
+          {
+            "hanzi": "赛场之外，另一群创作者则用文字和笔墨记录生活。就像古代诗人用短诗抒发情感，当代导演也通过纪录片和优秀影片讲述普通人的故事；还有人每天安静练习书法，在一笔一画中体会生活的节奏。",
+            "pinyin": "Sàichǎng zhīwài, lìng yì qún chuàngzuòzhě zé yòng wénzì hé bǐmò jìlù shēnghuó. Jiù xiàng gǔdài shīrén yòng duǎnshī shūfā qínggǎn, dāngdài dǎoyǎn yě tōngguò jìlùpiàn hé yōuxiù yǐngpiàn jiǎngshù pǔtōngrén de gùshi; hái yǒu rén měitiān ānjìng liànxí shūfǎ, zài yìbǐ-yíhuà zhōng tǐhuì shēnghuó de jiézòu.",
+            "english": "Outside the arena, another group of creators record life with words and ink. Just as ancient poets expressed feelings through short poems, modern directors tell ordinary people’s stories through documentaries and fine films; others quietly practice calligraphy daily, sensing life’s rhythm in every stroke."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "How do TV stations and media reporters preserve thrilling sports moments?",
+            "answer_en": "Through their camera lenses (用镜头留了下来)."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "How do contemporary directors tell ordinary people’s stories according to paragraph 2?",
+            "answer_en": "Through documentaries and fine films (通过纪录片和优秀影片)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe a sports match or documentary you watched using 决赛, 冠军, 纪录片, or 媒体.",
+          "model_answer": {
+            "hanzi": "我前几天看了一部体育纪录片，影片拍了选手从受伤到在决赛夺得冠军的过程，特别鼓舞人。",
+            "pinyin": "Wǒ qián jǐ tiān kàn le yí bù tǐyù jìlùpiàn, yǐngpiàn pāi le xuǎnshǒu cóng shòushāng dào zài juésài duódé guànjūn de guòchéng, tèbié gǔwǔ rén.",
+            "english": "A few days ago I watched a sports documentary; the film captured an athlete going from injury to winning the championship in the finals—truly inspiring."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Talk about poetry or calligraphy using 诗, 诗人, and 书法.",
+          "model_answer": {
+            "hanzi": "我很喜欢读唐代诗人的诗，周末偶尔也会照着字帖练一会儿书法，感觉非常放松。",
+            "pinyin": "Wǒ hěn xǐhuan dú Tángdài shīrén de shī, zhōumò ǒu’ěr yě huì zhàozhe zìtiě liàn yíhuìr shūfǎ, gǎnjué fēicháng fàngsōng.",
+            "english": "I love reading Tang dynasty poets’ poems, and on weekends I occasionally practice calligraphy from a copybook—it feels very relaxing."
+          }
+        }
+      ],
+      "common_pitfall": "纪录片 (\"documentary\") uses 纪录 with 丝-radical 纪; 记录 (\"to record / a written record\") uses 记 with 讠-radical.",
+      "pronunciation_focus": "冠军 (guànjūn) moves from 4th to 1st tone; 跳远 (tiàoyuǎn) moves from 4th to 3rd tone.",
+      "review": {
+        "can_do": [
+          "Talk about sports events with 决赛, 冠军, 跑道, 赛场, 跳高, and 跳远.",
+          "Discuss media with 电视台, 媒体, 纪录片, and 影片.",
+          "Talk about 诗, 诗人, and 书法."
+        ],
+        "entry_ids": [
+          2282,
+          2435,
+          2545,
+          2645,
+          2757,
+          2814,
+          2942,
+          3007,
+          3008,
+          3055,
+          3134,
+          3135,
+          3382
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-sports-press-and-leisure--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-sports-press-and-leisure--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-sports-press-and-leisure--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-sports-press-and-leisure--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Talking about competitions and media: 决赛 / 冠军 / 媒体 / 纪录片",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-sports-press-and-leisure--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Discussing poetry and calligraphy: 诗 / 诗人 / 书法",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-sports-press-and-leisure--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-sports-press-and-leisure--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say the local TV station aired an inspiring sports film last night.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-sports-press-and-leisure--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say she has practiced high jump for three years and improved a lot.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-sports-press-and-leisure--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say social media and traditional TV both covered the finals.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-sports-press-and-leisure--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-sports-press-and-leisure--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: How do TV stations and media reporters preserve thrilling sports moments?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-sports-press-and-leisure--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: How do contemporary directors tell ordinary people’s stories according to paragraph 2?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-sports-press-and-leisure--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-sports-press-and-leisure--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe a sports match or documentary you watched using 决赛, 冠军, 纪录片, or 媒体.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-sports-press-and-leisure--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Talk about poetry or calligraphy using 诗, 诗人, and 书法.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-sports-press-and-leisure--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-sports-press-and-leisure--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-sports-press-and-leisure--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-sports-press-and-leisure--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-sports-press-and-leisure--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-sports-press-and-leisure--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"documentary film\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-sports-press-and-leisure--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"calligraphy\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-sports-press-and-leisure--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which sport is 跳远?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-sports-press-and-leisure--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-sports-press-and-leisure--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

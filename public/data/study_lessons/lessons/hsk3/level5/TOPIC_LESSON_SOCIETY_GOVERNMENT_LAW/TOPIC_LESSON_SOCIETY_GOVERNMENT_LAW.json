@@ -1,0 +1,1568 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-government-law-and-rights",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Government, Law, Rules & Rights",
+    "subtitle": "Law, rights, duties, courts, evidence, and government",
+    "description": "Discuss legal rights and duties, reporting to police, courts, evidence, lawful vs. illegal actions, and government.",
+    "slug": "hsk5-government-law-and-rights"
+  },
+  "classification": {
+    "primary_topic_id": "society-government-law",
+    "topic_ids": [
+      "society-government-law"
+    ],
+    "tags": [
+      "law",
+      "rights",
+      "government"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "law-rights",
+    "subtopic_ids": [
+      "law-rights",
+      "government-politics"
+    ]
+  },
+  "learning_objectives": [
+    "Discuss law and justice: 报警, 法院, 合法, 违法, 违反, and 证据.",
+    "Talk about rights, duties, and public life: 权, 权利, 义务, 国庆, 政府, 政治, and 中华民族."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "世": "Characters:世",
+    "业": "Characters:业",
+    "丢": "Characters:丢",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "举": "Characters:举",
+    "久": "Characters:久",
+    "么": "Characters:么",
+    "义": "Characters:义",
+    "之": "Characters:之",
+    "也": "Characters:也",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "予": "Characters:予",
+    "事": "Characters:事",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "享": "Characters:享",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "他": "Characters:他",
+    "付": "Characters:付",
+    "代": "Characters:代",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "任": "Characters:任",
+    "企": "Characters:企",
+    "会": "Characters:会",
+    "传": "Characters:传",
+    "伤": "Characters:伤",
+    "伴": "Characters:伴",
+    "位": "Characters:位",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "供": "Characters:供",
+    "依": "Characters:依",
+    "保": "Characters:保",
+    "假": "Characters:假",
+    "做": "Characters:做",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "共": "Characters:共",
+    "关": "Characters:关",
+    "兴": "Characters:兴",
+    "养": "Characters:养",
+    "冒": "Characters:冒",
+    "决": "Characters:决",
+    "况": "Characters:况",
+    "冷": "Characters:冷",
+    "出": "Characters:出",
+    "则": "Characters:则",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "制": "Characters:制",
+    "刻": "Characters:刻",
+    "力": "Characters:力",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "化": "Characters:化",
+    "华": "Characters:华",
+    "历": "Characters:历",
+    "去": "Characters:去",
+    "及": "Characters:及",
+    "反": "Characters:反",
+    "发": "Characters:发",
+    "受": "Characters:受",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "史": "Characters:史",
+    "各": "Characters:各",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "告": "Characters:告",
+    "员": "Characters:员",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "哪": "Characters:哪",
+    "善": "Characters:善",
+    "喜": "Characters:喜",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "城": "Characters:城",
+    "基": "Characters:基",
+    "境": "Characters:境",
+    "处": "Characters:处",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "失": "Characters:失",
+    "女": "Characters:女",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "威": "Characters:威",
+    "子": "Characters:子",
+    "存": "Characters:存",
+    "学": "Characters:学",
+    "守": "Characters:守",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "审": "Characters:审",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "寻": "Characters:寻",
+    "将": "Characters:将",
+    "就": "Characters:就",
+    "履": "Characters:履",
+    "己": "Characters:己",
+    "市": "Characters:市",
+    "布": "Characters:布",
+    "帮": "Characters:帮",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "并": "Characters:并",
+    "广": "Characters:广",
+    "庆": "Characters:庆",
+    "序": "Characters:序",
+    "应": "Characters:应",
+    "底": "Characters:底",
+    "府": "Characters:府",
+    "度": "Characters:度",
+    "强": "Characters:强",
+    "当": "Characters:当",
+    "录": "Characters:录",
+    "径": "Characters:径",
+    "很": "Characters:很",
+    "律": "Characters:律",
+    "必": "Characters:必",
+    "快": "Characters:快",
+    "怎": "Characters:怎",
+    "总": "Characters:总",
+    "悠": "Characters:悠",
+    "情": "Characters:情",
+    "惩": "Characters:惩",
+    "感": "Characters:感",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "所": "Characters:所",
+    "才": "Characters:才",
+    "打": "Characters:打",
+    "抚": "Characters:抚",
+    "护": "Characters:护",
+    "报": "Characters:报",
+    "持": "Characters:持",
+    "按": "Characters:按",
+    "据": "Characters:据",
+    "提": "Characters:提",
+    "支": "Characters:支",
+    "收": "Characters:收",
+    "改": "Characters:改",
+    "政": "Characters:政",
+    "效": "Characters:效",
+    "教": "Characters:教",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "族": "Characters:族",
+    "无": "Characters:无",
+    "既": "Characters:既",
+    "时": "Characters:时",
+    "是": "Characters:是",
+    "普": "Characters:普",
+    "更": "Characters:更",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "期": "Characters:期",
+    "未": "Characters:未",
+    "本": "Characters:本",
+    "权": "Characters:权",
+    "来": "Characters:来",
+    "果": "Characters:果",
+    "某": "Characters:某",
+    "样": "Characters:样",
+    "案": "Characters:案",
+    "欢": "Characters:欢",
+    "欺": "Characters:欺",
+    "款": "Characters:款",
+    "正": "Characters:正",
+    "母": "Characters:母",
+    "每": "Characters:每",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "求": "Characters:求",
+    "没": "Characters:没",
+    "治": "Characters:治",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "消": "Characters:消",
+    "然": "Characters:然",
+    "爱": "Characters:爱",
+    "父": "Characters:父",
+    "物": "Characters:物",
+    "环": "Characters:环",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "由": "Characters:由",
+    "界": "Characters:界",
+    "留": "Characters:留",
+    "的": "Characters:的",
+    "益": "Characters:益",
+    "直": "Characters:直",
+    "相": "Characters:相",
+    "真": "Characters:真",
+    "研": "Characters:研",
+    "确": "Characters:确",
+    "社": "Characters:社",
+    "祝": "Characters:祝",
+    "票": "Characters:票",
+    "种": "Characters:种",
+    "秩": "Characters:秩",
+    "程": "Characters:程",
+    "税": "Characters:税",
+    "稳": "Characters:稳",
+    "究": "Characters:究",
+    "立": "Characters:立",
+    "第": "Characters:第",
+    "策": "Characters:策",
+    "算": "Characters:算",
+    "管": "Characters:管",
+    "籍": "Characters:籍",
+    "纠": "Characters:纠",
+    "纳": "Characters:纳",
+    "纷": "Characters:纷",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "统": "Characters:统",
+    "维": "Characters:维",
+    "罚": "Characters:罚",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "聊": "Characters:聊",
+    "育": "Characters:育",
+    "胁": "Characters:胁",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "药": "Characters:药",
+    "营": "Characters:营",
+    "行": "Characters:行",
+    "要": "Characters:要",
+    "规": "Characters:规",
+    "解": "Characters:解",
+    "警": "Characters:警",
+    "讨": "Characters:讨",
+    "让": "Characters:让",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "证": "Characters:证",
+    "诉": "Characters:诉",
+    "读": "Characters:读",
+    "课": "Characters:课",
+    "谐": "Characters:谐",
+    "负": "Characters:负",
+    "财": "Characters:财",
+    "责": "Characters:责",
+    "费": "Characters:费",
+    "起": "Characters:起",
+    "趣": "Characters:趣",
+    "身": "Characters:身",
+    "过": "Characters:过",
+    "近": "Characters:近",
+    "这": "Characters:这",
+    "违": "Characters:违",
+    "途": "Characters:途",
+    "通": "Characters:通",
+    "遇": "Characters:遇",
+    "道": "Characters:道",
+    "遵": "Characters:遵",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "错": "Characters:错",
+    "门": "Characters:门",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "院": "Characters:院",
+    "集": "Characters:集",
+    "静": "Characters:静",
+    "靠": "Characters:靠",
+    "面": "Characters:面",
+    "须": "Characters:须",
+    "首": "Characters:首",
+    "驶": "Characters:驶",
+    "驾": "Characters:驾",
+    "骗": "Characters:骗"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "13 HSK 5 vocabulary items for law, civic rights and duties, courts, and government.",
+      "focus": "Contrast 权利 (\"rights/entitlements\") with 义务 (\"duty/obligation\"), and 违法 (\"break the law\", verb-object/adj) with 违反 (\"violate\" a rule/law/agreement)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2033",
+          "hanzi": "报警",
+          "pinyin": "bàojǐng",
+          "meaning_en": "to sound an alarm",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "examples": [
+            {
+              "id": "ex-2033-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "快报警！",
+              "pinyin": "Kuài bàojǐng!",
+              "english": "Call the police, quickly!",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2033-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "发现有人受伤后，他立刻报警。",
+              "pinyin": "Fāxiàn yǒu rén shòushāng hòu, tā lìkè bàojǐng.",
+              "english": "After finding someone injured, he immediately called the police.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2033
+            }
+          ]
+        },
+        {
+          "id": "w-2326",
+          "hanzi": "法院",
+          "pinyin": "fǎyuàn",
+          "meaning_en": "court of law",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "examples": [
+            {
+              "id": "ex-2326-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "法院在哪儿？",
+              "pinyin": "Fǎyuàn zài nǎr?",
+              "english": "Where is the courthouse?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2326-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "法院将依法处理这起案件。",
+              "pinyin": "Fǎyuàn jiāng yī fǎ chǔlǐ zhè qǐ àn jiàn.",
+              "english": "The court will handle the case according to law.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2326
+            }
+          ]
+        },
+        {
+          "id": "w-2451",
+          "hanzi": "国庆",
+          "pinyin": "guóqìng",
+          "meaning_en": "National Day",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "government-politics",
+          "subtopic_ids": [
+            "government-politics"
+          ],
+          "examples": [
+            {
+              "id": "ex-2451-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "国庆有什么活动？",
+              "pinyin": "Guóqìng yǒu shénme huódòng?",
+              "english": "What events are there for National Day?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2451-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "国庆期间，城市广场举行了庆祝活动。",
+              "pinyin": "Guóqìng qījiān, chéngshì guǎngchǎng jǔxíng le qìngzhù huódòng.",
+              "english": "Celebrations were held in the city square during National Day.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2451
+            }
+          ]
+        },
+        {
+          "id": "w-2475",
+          "hanzi": "合法",
+          "pinyin": "héfǎ",
+          "meaning_en": "lawful",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "examples": [
+            {
+              "id": "ex-2475-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这样做合法吗？",
+              "pinyin": "Zhèyàng zuò héfǎ ma?",
+              "english": "Is doing this legal?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2475-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "企业必须遵守相关法律，确保经营活动合法。",
+              "pinyin": "Qǐyè bìxū zūnshǒu xiāngguān fǎlǜ, quèbǎo jīngyíng huódòng héfǎ.",
+              "english": "Businesses must comply with relevant laws to ensure their operations are legal.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2475
+            }
+          ]
+        },
+        {
+          "id": "w-2898",
+          "hanzi": "权",
+          "pinyin": "quán",
+          "meaning_en": "power; right; authority",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adverb"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "examples": [
+            {
+              "id": "ex-2898-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他有权这样做吗？",
+              "pinyin": "Tā yǒu quán zhèyàng zuò ma?",
+              "english": "Does he have the authority to do this?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2898-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "在某些情况下，负责人有权作出决定。",
+              "pinyin": "Zài mǒu xiē qíngkuàng xià, fùzérén yǒu quán zuòchū juédìng.",
+              "english": "In some cases, the person in charge has the authority to make decisions.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2898
+            }
+          ]
+        },
+        {
+          "id": "w-2899",
+          "hanzi": "权利",
+          "pinyin": "quánlì",
+          "meaning_en": "right (i.e. an entitlement to something)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "examples": [
+            {
+              "id": "ex-2899-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "每个人都有受教育的权利。",
+              "pinyin": "Měi gèrén dōu yǒu shòu jiàoyù de quánlì.",
+              "english": "Everyone has a right to education.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2899-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "法律保护公民的基本权利。",
+              "pinyin": "Fǎlǜ bǎohù gōng mín de jīběn quánlì.",
+              "english": "The law protects citizens' basic rights.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2899
+            }
+          ]
+        },
+        {
+          "id": "w-3184",
+          "hanzi": "违法",
+          "pinyin": "wéifǎ",
+          "meaning_en": "illegal",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "examples": [
+            {
+              "id": "ex-3184-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这样做可能违法。",
+              "pinyin": "Zhèyàng zuò kěnéng wéifǎ.",
+              "english": "Doing this may be illegal.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3184-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "违法行为应依法受到处理。",
+              "pinyin": "Wéifǎ xíngwéi yīng yī fǎ shòudào chǔlǐ.",
+              "english": "Illegal acts should be dealt with according to law.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3184
+            }
+          ]
+        },
+        {
+          "id": "w-3185",
+          "hanzi": "违反",
+          "pinyin": "wéifǎn",
+          "meaning_en": "to violate (a law)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "examples": [
+            {
+              "id": "ex-3185-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你违反了规定。",
+              "pinyin": "Nǐ wéifǎn le guīdìng.",
+              "english": "You violated the rules.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3185-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "违反交通法规的驾驶员可能受到罚款处罚。",
+              "pinyin": "Wéifǎn jiāotōng fǎ guī de jiàshǐ yuán kěnéng shòudào fákuǎn chǔ fá.",
+              "english": "Drivers who violate traffic regulations may be fined.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3185
+            }
+          ]
+        },
+        {
+          "id": "w-3366",
+          "hanzi": "义务",
+          "pinyin": "yìwù",
+          "meaning_en": "duty",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adjective"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "examples": [
+            {
+              "id": "ex-3366-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "帮助别人是我们的义务。",
+              "pinyin": "Bāngzhù biérén shì wǒmen de yìwù.",
+              "english": "Helping others is our duty.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3366-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "企业必须履行合同规定的义务。",
+              "pinyin": "Qǐyè bìxū lǚ xíng hétóng guīdìng de yìwù.",
+              "english": "Companies must fulfill their contractual obligations.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3366
+            }
+          ]
+        },
+        {
+          "id": "w-3494",
+          "hanzi": "证据",
+          "pinyin": "zhèngjù",
+          "meaning_en": "evidence",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "examples": [
+            {
+              "id": "ex-3494-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "有什么证据吗？",
+              "pinyin": "Yǒu shénme zhèngjù ma?",
+              "english": "Is there any evidence?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3494-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "报告提供了支持这一结论的证据。",
+              "pinyin": "Bàogào tígōng le zhīchí zhè yī jiélùn de zhèngjù.",
+              "english": "The report provides evidence supporting this conclusion.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3494
+            }
+          ]
+        },
+        {
+          "id": "w-3496",
+          "hanzi": "政府",
+          "pinyin": "zhèngfǔ",
+          "meaning_en": "government",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "government-politics",
+          "subtopic_ids": [
+            "government-politics"
+          ],
+          "examples": [
+            {
+              "id": "ex-3496-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "政府公布了新政策吗？",
+              "pinyin": "Zhèngfǔ gōngbù le xīn zhèng cè ma?",
+              "english": "Has the government announced a new policy?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3496-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "当地政府正在改善公共交通。",
+              "pinyin": "Dāngdì zhèngfǔ zhèngzài gǎishàn gōnggòng jiāotōng.",
+              "english": "The local government is improving public transportation.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3496
+            }
+          ]
+        },
+        {
+          "id": "w-3497",
+          "hanzi": "政治",
+          "pinyin": "zhèngzhì",
+          "meaning_en": "politics",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "government-politics",
+          "subtopic_ids": [
+            "government-politics"
+          ],
+          "examples": [
+            {
+              "id": "ex-3497-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你对政治感兴趣吗？",
+              "pinyin": "Nǐ duì zhèngzhì gǎn xìngqù ma?",
+              "english": "Are you interested in politics?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3497-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究课程讨论了不同国家的政治制度。",
+              "pinyin": "Yánjiū kèchéng tǎolùn le bù tóng guójiā de zhèngzhì zhìdù.",
+              "english": "The course discusses political systems in different countries.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3497
+            }
+          ]
+        },
+        {
+          "id": "w-3521",
+          "hanzi": "中华民族",
+          "pinyin": "Zhōnghuá Mínzú",
+          "meaning_en": "the Chinese nation",
+          "primary_pos_id": "fixed-expression",
+          "pos_ids": [
+            "fixed-expression"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "government-politics",
+          "subtopic_ids": [
+            "government-politics"
+          ],
+          "examples": [
+            {
+              "id": "ex-3521-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你了解中华民族的历史吗？",
+              "pinyin": "Nǐ liǎojiě Zhōnghuá Mínzú de lìshǐ ma?",
+              "english": "Do you know the history of the Chinese nation?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3521-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "中华民族有悠久的历史文化。",
+              "pinyin": "Zhōnghuá Mínzú yǒu yōujiǔ de lìshǐ wénhuà.",
+              "english": "The Chinese nation has a long history and culture.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3521
+            }
+          ]
+        },
+        {
+          "id": "w-1192",
+          "hanzi": "反对",
+          "pinyin": "fǎnduì",
+          "meaning_en": "oppose",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1192-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我反对。",
+              "pinyin": "Wǒ fǎnduì.",
+              "english": "I object.",
+              "teaching_note": "Short Anki-focused spoken use of 反对; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1192-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "很多学生反对这个决定。",
+              "pinyin": "Hěn duō xuéshēng fǎnduì zhège juédìng.",
+              "english": "Many students oppose this decision.",
+              "teaching_note": "Plain descriptive or narrative use of 反对; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1192
+            }
+          ]
+        },
+        {
+          "id": "w-1273",
+          "hanzi": "管理",
+          "pinyin": "guǎnlǐ",
+          "meaning_en": "manage; management",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1273-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你负责管理吗？",
+              "pinyin": "Nǐ fùzé guǎnlǐ ma?",
+              "english": "Are you in charge of management?",
+              "teaching_note": "Short Anki-focused spoken use of 管理; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1273-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "经理管理这个部门。",
+              "pinyin": "Jīnglǐ guǎnlǐ zhège bùmén.",
+              "english": "The manager manages this department.",
+              "teaching_note": "Plain descriptive or narrative use of 管理; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1273
+            }
+          ]
+        },
+        {
+          "id": "w-1893",
+          "hanzi": "有效",
+          "pinyin": "yǒuxiào",
+          "meaning_en": "effective; valid",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1893-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个办法有效吗？",
+              "pinyin": "Zhège bànfǎ yǒuxiào ma?",
+              "english": "Does this method work?",
+              "teaching_note": "Short Anki-focused spoken use of 有效; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1893-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这种药对感冒很有效。",
+              "pinyin": "Zhè zhǒng yào duì gǎnmào hěn yǒuxiào.",
+              "english": "This medicine is very effective against colds.",
+              "teaching_note": "Plain descriptive or narrative use of 有效; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1893
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 报警 (bàojǐng)",
+        "explanation": "报警 (bàojǐng) means “to sound an alarm” (verb).",
+        "example_id": "ex-2033-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 法院 (fǎyuàn)",
+        "explanation": "法院 (fǎyuàn) means “court of law” (noun).",
+        "example_id": "ex-2326-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2033-1",
+      "ex-2326-1",
+      "ex-2451-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What can people do when facing a contract dispute?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Collect evidence and seek fair handling from a court.",
+          "explanation": "Paragraph 1 says 遇到合同纠纷时，也可以收集好证据，向法院寻求公平处理."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 权利, 义务, and 违法 or 证据.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "公民有维护自身合法权利的自由，也有不做违法之事的义务。",
+          "explanation": "Use civic and legal vocabulary accurately."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"evidence / proof\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "法院",
+              "pinyin": "fǎyuàn",
+              "meaning_en": "court"
+            },
+            {
+              "id": "b",
+              "hanzi": "证据",
+              "pinyin": "zhèngjù",
+              "meaning_en": "evidence"
+            },
+            {
+              "id": "c",
+              "hanzi": "义务",
+              "pinyin": "yìwù",
+              "meaning_en": "duty"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "证据 means evidence or proof."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb means \"to report to the police\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "报警",
+              "pinyin": "bàojǐng",
+              "meaning_en": "call police"
+            },
+            {
+              "id": "b",
+              "hanzi": "违反",
+              "pinyin": "wéifǎn",
+              "meaning_en": "violate"
+            },
+            {
+              "id": "c",
+              "hanzi": "合法",
+              "pinyin": "héfǎ",
+              "meaning_en": "lawful"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "报警 means to report to the police."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which noun means \"duty / obligation\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "权利",
+              "pinyin": "quánlì",
+              "meaning_en": "right"
+            },
+            {
+              "id": "b",
+              "hanzi": "政治",
+              "pinyin": "zhèngzhì",
+              "meaning_en": "politics"
+            },
+            {
+              "id": "c",
+              "hanzi": "义务",
+              "pinyin": "yìwù",
+              "meaning_en": "duty"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "义务 means duty or obligation."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Protecting Consumer Rights Lawfully",
+        "context_en": "Two friends discuss what to do if someone violates a contract, preserving evidence, and civic rights.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "如果遇到有人欺骗消费者、违反合同规定，咱们怎么保护自己的合法权利？",
+            "pinyin": "Rúguǒ yùdào yǒu rén qīpiàn xiāofèizhě, wéifǎn hétóng guīdìng, zánmen zěnme bǎohù zìjǐ de héfǎ quánlì?",
+            "english": "If we run into someone deceiving consumers or violating contract rules, how do we protect our lawful rights?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "首先一定要保留好聊天记录、发票这些证据！要是对方有违法行为，就立刻报警或者向法院起诉。",
+            "pinyin": "Shǒuxiān yídìng yào bǎoliú hǎo liáotiān jìlù, fāpiào zhèxiē zhèngjù! Yàoshi duìfāng yǒu wéifǎ xíngwéi, jiù lìkè bàojǐng huòzhě xiàng fǎyuàn qǐsù.",
+            "english": "First, be sure to keep evidence like chat logs and invoices! If the other party broke the law, call the police or sue in court right away."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "有道理！政府近年来也一直在加强消费者权益保护，让大家维权更有底气。",
+            "pinyin": "Yǒu dàolǐ! Zhèngfǔ jìnnián lái yě yìzhí zài jiāqiáng xiāofèizhě quányì bǎohù, ràng dàjiā wéiquán gèng yǒu dǐqì.",
+            "english": "Makes sense! In recent years the government has also kept strengthening consumer rights protection, giving people more confidence to defend their rights."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "没错，每个人既享有受法律保护的权利，也有遵守法律的义务。对了，快到国庆假期了，你打算去哪儿？",
+            "pinyin": "Méicuò, měi ge rén jì xiǎngyǒu shòu fǎlǜ bǎohù de quánlì, yě yǒu zūnshǒu fǎlǜ de yìwù. Duìle, kuài dào Guóqìng jiàqī le, nǐ dǎsuàn qù nǎr?",
+            "english": "Right—everyone both enjoys rights protected by law and has the duty to obey the law. By the way, the National Day holiday is coming soon—where are you planning to go?"
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Balancing rights and duties: 享有 + 权利 / 履行 + 义务",
+          "explanation_en": "Use 权利 (\"right/entitlement\") with 享有 or 保护, and 义务 (\"obligation/duty\") with 履行 or 有……的义务.",
+          "pattern_hanzi": "<Person> + 既享有 + <Right> + 的权利，也有 + <Action> + 的义务",
+          "pattern_pinyin": "<Person> + jì xiǎngyǒu + <Right> + de quánlì, yě yǒu + <Action> + de yìwù",
+          "pattern_pseudo_translation": "<Person> + both enjoys + <Right> + right, and has + <Action> + duty",
+          "examples": [
+            {
+              "hanzi": "公民既有享受公共服务的权利，也有按时纳税的义务。",
+              "pinyin": "Gōngmín jì yǒu xiǎngshòu gōnggòng fúwù de quánlì, yě yǒu ànshí nàshuì de yìwù.",
+              "english": "Citizens both have the right to enjoy public services and the duty to pay taxes on time."
+            },
+            {
+              "hanzi": "父母有抚养和教育未成年子女的法定义务。",
+              "pinyin": "Fùmǔ yǒu fǔyǎng hé jiàoyù wèichéngnián zǐnǚ de fǎdìng yìwù.",
+              "english": "Parents have the legal duty to raise and educate minor children."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Lawful vs. unlawful actions: 合法 / 违法 / 违反 / 证据",
+          "explanation_en": "合法 = legal/lawful, 违法 = illegal/break the law, 违反 + rule/law/contract = violate, and 证据 = evidence/proof.",
+          "pattern_hanzi": "合法 + <Right / Business> / 违反 + <Rule / Law> / 提供 + 证据",
+          "pattern_pinyin": "héfǎ + <Right / Business> / wéifǎn + <Rule / Law> / tígōng + zhèngjù",
+          "pattern_pseudo_translation": "lawful + <Right / Business> / violate + <Rule / Law> / provide + evidence",
+          "examples": [
+            {
+              "hanzi": "只要是合法经营，政府都会给予支持和保护。",
+              "pinyin": "Zhǐyào shì héfǎ jīngyíng, zhèngfǔ dōu huì jǐyǔ zhīchí hé bǎohù.",
+              "english": "As long as it is lawful business operation, the government will give support and protection."
+            },
+            {
+              "hanzi": "法院审理案件时，必须依靠真实有效的证据。",
+              "pinyin": "Fǎyuàn shěnlǐ ànjiàn shí, bìxū yīkào zhēnshí yǒuxiào de zhèngjù.",
+              "english": "When a court tries a case, it must rely on genuine and valid evidence."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 报警, 权, 政治, 国庆, and 中华民族.",
+        "model": {
+          "hanzi": "发现有人违法时，要保持冷静并及时报警。",
+          "pinyin": "Fāxiàn yǒu rén wéifǎ shí, yào bǎochí lěngjìng bìng jíshí bàojǐng.",
+          "english": "When discovering someone breaking the law, stay calm and call the police promptly."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say nobody has the right to violate traffic rules.",
+            "model_answer": {
+              "hanzi": "任何人都无权违反交通规则。",
+              "pinyin": "Rènhé rén dōu wúquán wéifǎn jiāotōng guīzé.",
+              "english": "Nobody has the right to violate traffic rules."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say she likes reading books about world history and politics.",
+            "model_answer": {
+              "hanzi": "她平时喜欢阅读世界历史和政治方面的书籍。",
+              "pinyin": "Tā píngshí xǐhuan yuèdú shìjiè lìshǐ hé zhèngzhì fāngmiàn de shūjí.",
+              "english": "She usually enjoys reading books on world history and politics."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say during the National Day holiday, people celebrate the shared culture of the Chinese nation.",
+            "model_answer": {
+              "hanzi": "国庆期间，人们会举办各种活动庆祝中华民族的传统文化。",
+              "pinyin": "Guóqìng qījiān, rénmen huì jǔbàn gèzhǒng huódòng qìngzhù Zhōnghuá Mínzú de chuántǒng wénhuà.",
+              "english": "During National Day, people hold all kinds of events celebrating the traditional culture of the Chinese nation."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Rights, Duties, and Rule of Law",
+        "paragraphs": [
+          {
+            "hanzi": "在现代社会里，法律不仅用来惩罚违法行为，更重要的作用是保护每个人的合法权利。遇到财物丢失或安全受到威胁时，人们可以第一时间报警；遇到合同纠纷时，也可以收集好证据，向法院寻求公平处理。",
+            "pinyin": "Zài xiàndài shèhuì lǐ, fǎlǜ bùjǐn yònglái chéngfá wéifǎ xíngwéi, gèng zhòngyào de zuòyòng shì bǎohù měi ge rén de héfǎ quánlì. Yùdào cáiwù diūshī huò ānquán shòudào wēixié shí, rénmen kěyǐ dì-yī shíjiān bàojǐng; yùdào hétóng jiūfēn shí, yě kěyǐ shōují hǎo zhèngjù, xiàng fǎyuàn xúnqiú gōngpíng chǔlǐ.",
+            "english": "In modern society, law is not only used to punish illegal acts—its more important role is protecting everyone’s lawful rights. When encountering lost property or safety threats, people can call the police immediately; when facing contract disputes, they can gather evidence and seek fair handling from the court."
+          },
+          {
+            "hanzi": "当然，权利与义务总是相伴而行。政府通过完善制度维护公共秩序，而每一位普通市民也有义务不违反公共规则。只有人人守法，社会才能更加稳定和谐。",
+            "pinyin": "Dāngrán, quánlì yǔ yìwù zǒngshì xiāngbàn ér xíng. Zhèngfǔ tōngguò wánshàn zhìdù wéihù gōnggòng zhìxù, ér měi yí wèi pǔtōng shìmín yě yǒu yìwù bù wéifǎn gōnggòng guīzé. Zhǐyào rénrén shǒufǎ, shèhuì cái néng gèngjiā wěndìng héxié.",
+            "english": "Of course, rights and duties always go hand in hand. The government maintains public order by improving systems, while every ordinary citizen also has a duty not to violate public rules. Only when everyone abides by the law can society become more stable and harmonious."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What is the more important role of law besides punishing illegal acts?",
+            "answer_en": "Protecting everyone’s lawful rights (保护每个人的合法权利)."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What duty does every ordinary citizen have according to paragraph 2?",
+            "answer_en": "Not to violate public rules (不违反公共规则)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Explain what someone should do in a dispute using 证据, 合法, and 法院 or 报警.",
+          "model_answer": {
+            "hanzi": "遇到消费纠纷时，首先要保存好合同和付款记录作为证据，这样才能通过合法途径向法院起诉或报警维权。",
+            "pinyin": "Yùdào xiāofèi jiūfēn shí, shǒuxiān yào bǎocún hǎo hétóng hé fùkuǎn jìlù zuòwéi zhèngjù, zhèyàng cái néng tōngguò héfǎ tújìng xiàng fǎyuàn qǐsù huò bàojǐng wéiquán.",
+            "english": "When facing a consumer dispute, first save the contract and payment records as evidence so you can sue in court or call the police through lawful channels."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Discuss rights and duties in daily life using 权利, 义务, and 违反.",
+          "model_answer": {
+            "hanzi": "我们有在公共场所自由活动的权利，同时也有不违反规则、爱护环境的义务。",
+            "pinyin": "Wǒmen yǒu zài gōnggòng chǎngsuǒ zìyóu huódòng de quánlì, tóngshí yě yǒu bù wéifǎn guīzé, àihù huánjìng de yìwù.",
+            "english": "We have the right to move freely in public places, and at the same time the duty not to violate rules and to care for the environment."
+          }
+        }
+      ],
+      "common_pitfall": "权利 (quánlì, \"legal/civic right\", paired with 义务) is distinct from 权力 (quánlì, \"political power/authority\").",
+      "pronunciation_focus": "法院 (fǎyuàn) moves from 3rd to 4th tone; 政府 (zhèngfǔ) moves from 4th to 3rd tone.",
+      "review": {
+        "can_do": [
+          "Talk about law, courts, police, and evidence with 法院, 报警, and 证据.",
+          "Contrast 合法, 违法, and 违反.",
+          "Discuss rights, duties, and government with 权利, 义务, and 政府."
+        ],
+        "entry_ids": [
+          2033,
+          2326,
+          2451,
+          2475,
+          2898,
+          2899,
+          3184,
+          3185,
+          3366,
+          3494,
+          3496,
+          3497,
+          3521
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-government-law-and-rights--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-government-law-and-rights--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-government-law-and-rights--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-government-law-and-rights--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Balancing rights and duties: 享有 + 权利 / 履行 + 义务",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-government-law-and-rights--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Lawful vs. unlawful actions: 合法 / 违法 / 违反 / 证据",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-government-law-and-rights--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-government-law-and-rights--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say nobody has the right to violate traffic rules.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-government-law-and-rights--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say she likes reading books about world history and politics.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-government-law-and-rights--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say during the National Day holiday, people celebrate the shared culture of the Chinese nation.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-government-law-and-rights--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-government-law-and-rights--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What is the more important role of law besides punishing illegal acts?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-government-law-and-rights--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What duty does every ordinary citizen have according to paragraph 2?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-government-law-and-rights--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-government-law-and-rights--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Explain what someone should do in a dispute using 证据, 合法, and 法院 or 报警.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-government-law-and-rights--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Discuss rights and duties in daily life using 权利, 义务, and 违反.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-government-law-and-rights--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-government-law-and-rights--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-government-law-and-rights--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-government-law-and-rights--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-government-law-and-rights--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-government-law-and-rights--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"evidence / proof\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-government-law-and-rights--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to report to the police\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-government-law-and-rights--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"duty / obligation\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-government-law-and-rights--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-government-law-and-rights--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

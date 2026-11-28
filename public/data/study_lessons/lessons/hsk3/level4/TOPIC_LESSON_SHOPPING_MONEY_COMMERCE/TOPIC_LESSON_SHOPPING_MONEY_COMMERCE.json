@@ -1,0 +1,1406 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-shopping-and-commerce",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Shopping, Goods & Receipts",
+    "subtitle": "Online shopping, discounts, delivery, and product quality",
+    "description": "Talk about shopping online and in markets, ordering goods, discounts, courier delivery, business, and quality.",
+    "slug": "hsk4-shopping-and-commerce"
+  },
+  "classification": {
+    "primary_topic_id": "shopping-money",
+    "topic_ids": [
+      "shopping-money"
+    ],
+    "tags": [
+      "shopping",
+      "ecommerce",
+      "quality"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "shopping-commerce",
+    "subtopic_ids": [
+      "shopping-commerce"
+    ]
+  },
+  "learning_objectives": [
+    "Shop online and offline: 购物, 网购, 购买, 订, 市场, 商品, and 货.",
+    "Discuss deals, delivery, and quality: 打折, 快递, and 质量.",
+    "Talk about renting and business: 出租 and 生意."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "且": "Characters:且",
+    "东": "Characters:东",
+    "丢": "Characters:丢",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "也": "Characters:也",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "些": "Characters:些",
+    "产": "Characters:产",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "仔": "Characters:仔",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "件": "Characters:件",
+    "价": "Characters:价",
+    "会": "Characters:会",
+    "你": "Characters:你",
+    "便": "Characters:便",
+    "信": "Characters:信",
+    "候": "Characters:候",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "全": "Characters:全",
+    "八": "Characters:八",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "决": "Characters:决",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "动": "Characters:动",
+    "午": "Characters:午",
+    "卡": "Characters:卡",
+    "厂": "Characters:厂",
+    "去": "Characters:去",
+    "双": "Characters:双",
+    "发": "Characters:发",
+    "可": "Characters:可",
+    "各": "Characters:各",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "哪": "Characters:哪",
+    "商": "Characters:商",
+    "喜": "Characters:喜",
+    "因": "Characters:因",
+    "在": "Characters:在",
+    "场": "Characters:场",
+    "备": "Characters:备",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "失": "Characters:失",
+    "套": "Characters:套",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "子": "Characters:子",
+    "定": "Characters:定",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "屋": "Characters:屋",
+    "工": "Characters:工",
+    "已": "Characters:已",
+    "市": "Characters:市",
+    "希": "Characters:希",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "店": "Characters:店",
+    "度": "Characters:度",
+    "开": "Characters:开",
+    "张": "Characters:张",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "快": "Characters:快",
+    "怎": "Characters:怎",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "房": "Characters:房",
+    "手": "Characters:手",
+    "打": "Characters:打",
+    "折": "Characters:折",
+    "挺": "Characters:挺",
+    "提": "Characters:提",
+    "搞": "Characters:搞",
+    "收": "Characters:收",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "望": "Characters:望",
+    "期": "Characters:期",
+    "末": "Characters:末",
+    "机": "Characters:机",
+    "来": "Characters:来",
+    "样": "Characters:样",
+    "欢": "Characters:欢",
+    "正": "Characters:正",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "活": "Characters:活",
+    "火": "Characters:火",
+    "点": "Characters:点",
+    "热": "Characters:热",
+    "物": "Characters:物",
+    "现": "Characters:现",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "的": "Characters:的",
+    "直": "Characters:直",
+    "看": "Characters:看",
+    "知": "Characters:知",
+    "票": "Characters:票",
+    "种": "Characters:种",
+    "租": "Characters:租",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "网": "Characters:网",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "节": "Characters:节",
+    "菜": "Characters:菜",
+    "蔬": "Characters:蔬",
+    "行": "Characters:行",
+    "衣": "Characters:衣",
+    "要": "Characters:要",
+    "订": "Characters:订",
+    "让": "Characters:让",
+    "评": "Characters:评",
+    "货": "Characters:货",
+    "质": "Characters:质",
+    "购": "Characters:购",
+    "贵": "Characters:贵",
+    "起": "Characters:起",
+    "超": "Characters:超",
+    "较": "Characters:较",
+    "边": "Characters:边",
+    "过": "Characters:过",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "送": "Characters:送",
+    "适": "Characters:适",
+    "递": "Characters:递",
+    "速": "Characters:速",
+    "道": "Characters:道",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "量": "Characters:量",
+    "银": "Characters:银",
+    "门": "Characters:门",
+    "间": "Characters:间",
+    "闹": "Characters:闹",
+    "非": "Characters:非",
+    "鞋": "Characters:鞋",
+    "顾": "Characters:顾",
+    "鲜": "Characters:鲜"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Commerce, retail, online shopping, and delivery vocabulary.",
+      "focus": "Use 打 + number + 折 for percentage discounts (打八折 = 20% off, paying 80%)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1092",
+          "hanzi": "出租",
+          "pinyin": "chūzū",
+          "meaning_en": "rent out",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "examples": [
+            {
+              "id": "ex-1092-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这房间出租吗？",
+              "pinyin": "Zhè fángjiān chūzū ma?",
+              "english": "Is this room for rent?",
+              "teaching_note": "Short Anki-focused spoken use of 出租; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1092-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "房东决定出租这个房间。",
+              "pinyin": "Fángdōng juédìng chūzū zhège fángjiān.",
+              "english": "The landlord decided to rent out this room.",
+              "teaching_note": "Plain descriptive or narrative use of 出租; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1092
+            }
+          ]
+        },
+        {
+          "id": "w-1121",
+          "hanzi": "打折",
+          "pinyin": "dǎzhé",
+          "meaning_en": "be discounted",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "examples": [
+            {
+              "id": "ex-1121-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里打折吗？",
+              "pinyin": "Zhèlǐ dǎzhé ma?",
+              "english": "Is there a discount here?",
+              "teaching_note": "Short Anki-focused spoken use of 打折; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1121-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家商店的衣服正在打折。",
+              "pinyin": "Zhè jiā shāngdiàn de yīfu zhèngzài dǎzhé.",
+              "english": "Clothes at this store are on sale.",
+              "teaching_note": "Plain descriptive or narrative use of 打折; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1121
+            }
+          ]
+        },
+        {
+          "id": "w-1163",
+          "hanzi": "订",
+          "pinyin": "dìng",
+          "meaning_en": "order; book",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "examples": [
+            {
+              "id": "ex-1163-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "订两张票吧。",
+              "pinyin": "Dìng liǎng zhāng piào ba.",
+              "english": "Let's book two tickets.",
+              "teaching_note": "Short Anki-focused spoken use of 订; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1163-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他提前订了一个房间。",
+              "pinyin": "Tā tíqián dìng le yí ge fángjiān.",
+              "english": "He booked a room in advance.",
+              "teaching_note": "Plain written/descriptive use of 订; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1163
+            }
+          ]
+        },
+        {
+          "id": "w-1260",
+          "hanzi": "购买",
+          "pinyin": "gòumǎi",
+          "meaning_en": "purchase; buy",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "examples": [
+            {
+              "id": "ex-1260-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你想购买什么？",
+              "pinyin": "Nǐ xiǎng gòumǎi shénme?",
+              "english": "What would you like to purchase?",
+              "teaching_note": "Short Anki-focused spoken use of 购买; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1260-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "顾客可以在网上购买。",
+              "pinyin": "Gùkè kěyǐ zài wǎngshang gòumǎi.",
+              "english": "Customers can buy online.",
+              "teaching_note": "Plain descriptive or narrative use of 购买; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1260
+            }
+          ]
+        },
+        {
+          "id": "w-1261",
+          "hanzi": "购物",
+          "pinyin": "gòuwù",
+          "meaning_en": "shopping",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "examples": [
+            {
+              "id": "ex-1261-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "去购物吧！",
+              "pinyin": "Qù gòuwù ba!",
+              "english": "Let's go shopping!",
+              "teaching_note": "Short Anki-focused spoken use of 购物; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1261-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她周末常去商场购物。",
+              "pinyin": "Tā zhōumò cháng qù shāngchǎng gòuwù.",
+              "english": "She often goes shopping at the mall on weekends.",
+              "teaching_note": "Plain descriptive or narrative use of 购物; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1261
+            }
+          ]
+        },
+        {
+          "id": "w-1315",
+          "hanzi": "货",
+          "pinyin": "huò",
+          "meaning_en": "goods; merchandise",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "examples": [
+            {
+              "id": "ex-1315-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "货到了吗？",
+              "pinyin": "Huò dào le ma?",
+              "english": "Have the goods arrived?",
+              "teaching_note": "Short Anki-focused spoken use of 货; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1315-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "商店今天收到了新货。",
+              "pinyin": "Shāngdiàn jīntiān shōudào le xīn huò.",
+              "english": "The store received new goods today.",
+              "teaching_note": "Plain descriptive or narrative use of 货; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1315
+            }
+          ]
+        },
+        {
+          "id": "w-1443",
+          "hanzi": "快递",
+          "pinyin": "kuàidì",
+          "meaning_en": "delivery; courier",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "examples": [
+            {
+              "id": "ex-1443-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "快递到了吗？",
+              "pinyin": "Kuàidì dào le ma?",
+              "english": "Has the parcel arrived?",
+              "teaching_note": "Short Anki-focused spoken use of 快递; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1443-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他今天收到一个快递。",
+              "pinyin": "Tā jīntiān shōudào yí ge kuàidì.",
+              "english": "He received a parcel today.",
+              "teaching_note": "Plain descriptive or narrative use of 快递; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1443
+            }
+          ]
+        },
+        {
+          "id": "w-1631",
+          "hanzi": "商品",
+          "pinyin": "shāngpǐn",
+          "meaning_en": "product; goods",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "examples": [
+            {
+              "id": "ex-1631-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这些商品贵吗？",
+              "pinyin": "Zhèxiē shāngpǐn guì ma?",
+              "english": "Are these products expensive?",
+              "teaching_note": "Short Anki-focused spoken use of 商品; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1631-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "商店里有很多不同的商品。",
+              "pinyin": "Shāngdiàn lǐ yǒu hěn duō bù tóng de shāngpǐn.",
+              "english": "The store sells many different kinds of products.",
+              "teaching_note": "Plain descriptive or narrative use of 商品; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1631
+            }
+          ]
+        },
+        {
+          "id": "w-1649",
+          "hanzi": "生意",
+          "pinyin": "shēngyi",
+          "meaning_en": "business; trade",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "examples": [
+            {
+              "id": "ex-1649-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "生意怎么样？",
+              "pinyin": "Shēngyi zěnmeyàng?",
+              "english": "How's business?",
+              "teaching_note": "Short Anki-focused spoken use of 生意; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1649-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家商店的生意很好。",
+              "pinyin": "Zhè jiā shāngdiàn de shēngyi hěn hǎo.",
+              "english": "Business is good at this store.",
+              "teaching_note": "Plain descriptive or narrative use of 生意; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1649
+            }
+          ]
+        },
+        {
+          "id": "w-1670",
+          "hanzi": "市场",
+          "pinyin": "shìchǎng",
+          "meaning_en": "market; marketplace",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "examples": [
+            {
+              "id": "ex-1670-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "市场在那边。",
+              "pinyin": "Shìchǎng zài nàbiān.",
+              "english": "The market is over there.",
+              "teaching_note": "Short Anki-focused spoken use of 市场; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1670-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个市场每天早上都很热闹。",
+              "pinyin": "Zhège shìchǎng měi tiān zǎoshang dōu hěn rènao.",
+              "english": "This market is lively every morning.",
+              "teaching_note": "Plain descriptive or narrative use of 市场; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1670
+            }
+          ]
+        },
+        {
+          "id": "w-1765",
+          "hanzi": "网购",
+          "pinyin": "wǎnggòu",
+          "meaning_en": "shop online",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "examples": [
+            {
+              "id": "ex-1765-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你经常网购吗？",
+              "pinyin": "Nǐ jīngcháng wǎnggòu ma?",
+              "english": "Do you often shop online?",
+              "teaching_note": "Short Anki-focused spoken use of 网购; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1765-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她上周网购了一件衣服。",
+              "pinyin": "Tā shàng zhōu wǎnggòu le yí jiàn yīfu.",
+              "english": "She bought a piece of clothing online last week.",
+              "teaching_note": "Plain descriptive or narrative use of 网购; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1765
+            }
+          ]
+        },
+        {
+          "id": "w-1956",
+          "hanzi": "质量",
+          "pinyin": "zhìliàng",
+          "meaning_en": "quality",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "examples": [
+            {
+              "id": "ex-1956-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "质量怎么样？",
+              "pinyin": "Zhìliàng zěnmeyàng?",
+              "english": "How is the quality?",
+              "teaching_note": "Short Anki-focused spoken use of 质量; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1956-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个工厂的商品质量很好。",
+              "pinyin": "Zhège gōngchǎng de shāngpǐn zhìliàng hěn hǎo.",
+              "english": "The products from this factory are high quality.",
+              "teaching_note": "Plain descriptive or narrative use of 质量; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1956
+            }
+          ]
+        },
+        {
+          "id": "w-0907",
+          "hanzi": "信用卡",
+          "pinyin": "xìnyòngkǎ",
+          "meaning_en": "credit card",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-0907-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "能用信用卡吗？",
+              "pinyin": "néng yòng xìnyòngkǎ ma?",
+              "english": "Can I use a credit card?",
+              "teaching_note": "Short everyday spoken use of 信用卡."
+            },
+            {
+              "id": "ex-0907-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他用信用卡买了机票。",
+              "pinyin": "tā yòng xìnyòngkǎ mǎi le jīpiào.",
+              "english": "He bought a plane ticket with a credit card.",
+              "teaching_note": "Simple descriptive or narrative use of 信用卡."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 907
+            }
+          ]
+        },
+        {
+          "id": "w-0936",
+          "hanzi": "银行",
+          "pinyin": "yínháng",
+          "meaning_en": "bank",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-0936-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "银行在哪儿？",
+              "pinyin": "yínháng zài nǎr?",
+              "english": "Where is the bank?",
+              "teaching_note": "Short everyday spoken use of 银行."
+            },
+            {
+              "id": "ex-0936-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家银行周末不开门。",
+              "pinyin": "zhè jiā yínháng zhōumò bù kāi mén.",
+              "english": "This bank is closed on weekends.",
+              "teaching_note": "Simple descriptive or narrative use of 银行."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 936
+            }
+          ]
+        },
+        {
+          "id": "w-0937",
+          "hanzi": "银行卡",
+          "pinyin": "yínhángkǎ",
+          "meaning_en": "bank card",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-0937-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "银行卡丢了！",
+              "pinyin": "yínhángkǎ diū le!",
+              "english": "I've lost my bank card!",
+              "teaching_note": "Short everyday spoken use of 银行卡."
+            },
+            {
+              "id": "ex-0937-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她用银行卡买了机票。",
+              "pinyin": "tā yòng yínhángkǎ mǎi le jīpiào.",
+              "english": "She bought a plane ticket with her bank card.",
+              "teaching_note": "Simple descriptive or narrative use of 银行卡."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 937
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 出租 (chūzū)",
+        "explanation": "出租 (chūzū) means “rent out” (verb).",
+        "example_id": "ex-1092-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 打折 (dǎzhé)",
+        "explanation": "打折 (dǎzhé) means “be discounted” (verb).",
+        "example_id": "ex-1121-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1092-1",
+      "ex-1121-1",
+      "ex-1163-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "Why do shoppers compare quality and delivery speed before purchasing online?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "To avoid buying unsuitable goods.",
+          "explanation": "The passage says 免得买到不合适的货."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 网购 or 打折 and 快递 or 质量.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "我昨天网购了一双打折的鞋，希望快递快点儿到，质量也不要让我失望。",
+          "explanation": "Use commerce terms naturally."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which word means \"product / merchandise\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "商品",
+              "pinyin": "shāngpǐn",
+              "meaning_en": "product"
+            },
+            {
+              "id": "b",
+              "hanzi": "生意",
+              "pinyin": "shēngyi",
+              "meaning_en": "business"
+            },
+            {
+              "id": "c",
+              "hanzi": "市场",
+              "pinyin": "shìchǎng",
+              "meaning_en": "market"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "商品 means product or merchandise."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which word means \"delivery / courier\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "网购",
+              "pinyin": "wǎnggòu",
+              "meaning_en": "shop online"
+            },
+            {
+              "id": "b",
+              "hanzi": "快递",
+              "pinyin": "kuàidì",
+              "meaning_en": "delivery / courier"
+            },
+            {
+              "id": "c",
+              "hanzi": "打折",
+              "pinyin": "dǎzhé",
+              "meaning_en": "discount"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "快递 means courier/express delivery."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which word means \"quality\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "质量",
+              "pinyin": "zhìliàng",
+              "meaning_en": "quality"
+            },
+            {
+              "id": "b",
+              "hanzi": "出租",
+              "pinyin": "chūzū",
+              "meaning_en": "rent out"
+            },
+            {
+              "id": "c",
+              "hanzi": "货",
+              "pinyin": "huò",
+              "meaning_en": "goods"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "质量 means quality."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Buying Online vs. In Store",
+        "context_en": "Two friends talk about buying a jacket during a sale and waiting for delivery.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "你这件外套是在商场买的，还是网购的？",
+            "pinyin": "Nǐ zhè jiàn wàitào shì zài shāngchǎng mǎi de, háishi wǎnggòu de?",
+            "english": "Did you buy this jacket at a mall or online?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "网购的！上周末那家店搞活动打折，质量也挺好的。",
+            "pinyin": "Wǎnggòu de! Shàng zhōumò nà jiā diàn gǎo huódòng dǎzhé, zhìliàng yě tǐng hǎo de.",
+            "english": "Online! Last weekend that shop had a sale with discounts, and the quality is quite good too."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "快递几天到的？我昨天也订了两件商品，不知道什么时候能收到货。",
+            "pinyin": "Kuàidì jǐ tiān dào de? Wǒ zuótiān yě dìng le liǎng jiàn shāngpǐn, bù zhīdào shénme shíhou néng shōudào huò.",
+            "english": "How many days did delivery take? Yesterday I also ordered two items and wonder when the goods will arrive."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "两天就到了，这家店的生意一直很火，发货很快。",
+            "pinyin": "Liǎng tiān jiù dào le, zhè jiā diàn de shēngyi yìzhí hěn huǒ, fā huò hěn kuài.",
+            "english": "It arrived in two days—this shop’s business has always been booming and they ship fast."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Expressing discounts with 打……折",
+          "explanation_en": "Chinese expresses discounts by the percentage you PAY: 打八折 means paying 80% (20% off); 打折 alone means \"on sale / discounted\".",
+          "pattern_hanzi": "<Shop / Product> + 打 + (<Number>) + 折",
+          "pattern_pinyin": "<Shop / Product> + dǎ + (<Number>) + zhé",
+          "pattern_pseudo_translation": "<Shop / Product> + discount + (<Number>) + tenths",
+          "examples": [
+            {
+              "hanzi": "过节期间，超市里的很多商品都打八折。",
+              "pinyin": "Guòjié qījiān, chāoshì lǐ de hěn duō shāngpǐn dōu dǎ bā zhé.",
+              "english": "During the festival, many goods in the supermarket are 20% off."
+            },
+            {
+              "hanzi": "这家新开的书店今天全场打折。",
+              "pinyin": "Zhè jiā xīn kāi de shūdiàn jīntiān quánchǎng dǎzhé.",
+              "english": "This newly opened bookstore has storewide discounts today."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Ordering and receiving delivery with 订 / 快递",
+          "explanation_en": "Use 订 (dìng) for ordering/booking items, tickets, or rooms, and 快递 (kuàidì) for parcel delivery.",
+          "pattern_hanzi": "在网上订 + <Item> + ，发 + 快递",
+          "pattern_pinyin": "zài wǎngshàng dìng + <Item> + , fā + kuàidì",
+          "pattern_pseudo_translation": "online order + <Item> + , send + courier",
+          "examples": [
+            {
+              "hanzi": "我在网上订的书，今天下午快递就送来了。",
+              "pinyin": "Wǒ zài wǎngshàng dìng de shū, jīntiān xiàwǔ kuàidì jiù sòng lái le.",
+              "english": "The books I ordered online were delivered by courier this afternoon."
+            },
+            {
+              "hanzi": "购买前先看看其他顾客对商品质量的评价。",
+              "pinyin": "Gòumǎi qián xiān kànkan qítā gùkè duì shāngpǐn zhìliàng de píngjià.",
+              "english": "Before purchasing, check other customers’ reviews of the product’s quality."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Talk about markets, renting, and business.",
+        "model": {
+          "hanzi": "这个早市上的蔬菜不仅新鲜，而且质量很好。",
+          "pinyin": "Zhège zǎoshì shàng de shūcài bùjǐn xīnxiān, érqiě zhìliàng hěn hǎo.",
+          "english": "The vegetables at this morning market are not only fresh, but also good quality."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say the landlord has a room to rent out.",
+            "model_answer": {
+              "hanzi": "房东有一间屋子准备出租。",
+              "pinyin": "Fángdōng yǒu yì jiān wūzi zhǔnbèi chūzū.",
+              "english": "The landlord has a room ready to rent out."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say you prefer shopping in a physical market.",
+            "model_answer": {
+              "hanzi": "我更喜欢去热闹的市场购物。",
+              "pinyin": "Wǒ gèng xǐhuan qù rènào de shìchǎng gòuwù.",
+              "english": "I prefer going to a lively market to shop."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say business at this new shop is very good.",
+            "model_answer": {
+              "hanzi": "这家新店的生意非常好。",
+              "pinyin": "Zhè jiā xīn diàn de shēngyi fēicháng hǎo.",
+              "english": "Business at this new shop is very good."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Smart Online Shopping",
+        "paragraphs": [
+          {
+            "hanzi": "现在网购已经成为很多人生活的一部分。打开手机就能看到各种各样的商品，而且不少网店经常打折，买起来很方便。",
+            "pinyin": "Xiànzài wǎnggòu yǐjīng chéngwéi hěn duō rén shēnghuó de yí bùfen. Dǎkāi shǒujī jiù néng kàndào gè zhǒng gè yàng de shāngpǐn, érqiě bùshǎo wǎngdiàn jīngcháng dǎzhé, mǎi qǐlái hěn fāngbiàn.",
+            "english": "Nowadays online shopping has become part of many people’s lives. Opening your phone lets you see all kinds of products, and many online shops often have discounts, making buying very convenient."
+          },
+          {
+            "hanzi": "不过在购买以前，大家还是会仔细比较商品的质量和快递速度，免得买到不合适的货。",
+            "pinyin": "Búguò zài gòumǎi yǐqián, dàjiā háishi huì zǐxì bǐjiào shāngpǐn de zhìliàng hé kuàidì sùdù, miǎnde mǎidào bù héshì de huò.",
+            "english": "However, before purchasing, people still carefully compare product quality and delivery speed to avoid buying unsuitable goods."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "Why do people find online shopping convenient?",
+            "answer_en": "You can see all kinds of products on your phone and many online shops often have discounts."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What two things do people compare carefully before buying?",
+            "answer_en": "Product quality and delivery speed."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Say whether you prefer 网购 or going to a 市场, and why.",
+          "model_answer": {
+            "hanzi": "平时我喜欢网购，因为快递送到家，而且经常打折。",
+            "pinyin": "Píngshí wǒ xǐhuan wǎnggòu, yīnwèi kuàidì sòng dào jiā, érqiě jīngcháng dǎzhé.",
+            "english": "Usually I like online shopping because delivery comes to my home and there are often discounts."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Explain what you look for when buying something using 质量 and 商品.",
+          "model_answer": {
+            "hanzi": "买电子产品时，我最关心商品的质量。",
+            "pinyin": "Mǎi diànzǐ chǎnpǐn shí, wǒ zuì guānxīn shāngpǐn de zhìliàng.",
+            "english": "When buying electronic products, I care most about the product’s quality."
+          }
+        }
+      ],
+      "common_pitfall": "打八折 means \"20% off\" (you pay 80%), NOT \"80% off\"! Always think of the number as the tenths of the price you pay.",
+      "pronunciation_focus": "生意 (shēngyi) ends in neutral-tone yi; 质量 (zhìliàng) has two fourth tones.",
+      "review": {
+        "can_do": [
+          "Talk about online shopping, markets, and discounts.",
+          "Discuss courier delivery and product quality.",
+          "Use 出租, 订, and 生意 naturally."
+        ],
+        "entry_ids": [
+          1092,
+          1121,
+          1163,
+          1260,
+          1261,
+          1315,
+          1443,
+          1631,
+          1649,
+          1670,
+          1765,
+          1956
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-shopping-and-commerce--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-shopping-and-commerce--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-shopping-and-commerce--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-shopping-and-commerce--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Expressing discounts with 打……折",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-shopping-and-commerce--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Ordering and receiving delivery with 订 / 快递",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-shopping-and-commerce--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-shopping-and-commerce--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say the landlord has a room to rent out.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-shopping-and-commerce--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say you prefer shopping in a physical market.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-shopping-and-commerce--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say business at this new shop is very good.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-shopping-and-commerce--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-shopping-and-commerce--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: Why do people find online shopping convenient?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-shopping-and-commerce--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What two things do people compare carefully before buying?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-shopping-and-commerce--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-shopping-and-commerce--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Say whether you prefer 网购 or going to a 市场, and why.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-shopping-and-commerce--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Explain what you look for when buying something using 质量 and 商品.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-shopping-and-commerce--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-shopping-and-commerce--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-shopping-and-commerce--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-shopping-and-commerce--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-shopping-and-commerce--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-shopping-and-commerce--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which word means \"product / merchandise\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-shopping-and-commerce--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which word means \"delivery / courier\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-shopping-and-commerce--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which word means \"quality\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-shopping-and-commerce--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-shopping-and-commerce--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 18
+}

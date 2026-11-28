@@ -350,7 +350,19 @@ export function syllabusEntryFor<T extends SyllabusEntry>(item: Pick<TopicVocabI
 /* ---------- Project data ---------- */
 type PrecompiledSummaryEntry = RawLesson & { catalog_character_refs?: unknown };
 const precompiled = (lessonSummariesData as { lessons: Record<string, PrecompiledSummaryEntry> }).lessons;
-const loaders = import.meta.glob<Record<string, unknown>>(['/src/data/study_lessons/lessons/**/*_LESSON_*/*.json', '!/src/data/study_lessons/lessons/legacy/**'], { import: 'default' });
+
+const LESSON_PATH_PREFIX = '/src/data/study_lessons/lessons/';
+async function loadLessonRaw(path: string): Promise<Record<string, unknown>> {
+  const rel = path.startsWith(LESSON_PATH_PREFIX) ? path.slice(LESSON_PATH_PREFIX.length) : path;
+  if (import.meta.env?.['VITEST']) {
+    const { readFile } = await import('node:fs/promises');
+    const { resolve } = await import('node:path');
+    return JSON.parse(await readFile(resolve(process.cwd(), 'src/data/study_lessons/lessons', rel), 'utf8')) as Record<string, unknown>;
+  }
+  const res = await fetch(`/data/study_lessons/lessons/${rel}`);
+  if (!res.ok) throw new Error(`Failed to load lesson ${rel} (${res.status})`);
+  return res.json() as Promise<Record<string, unknown>>;
+}
 
 const index = buildLessonIndex(precompiled);
 /** Every lesson, in stable file order. */
@@ -384,23 +396,21 @@ export const lessonCharacterRefs: Record<string, Record<string, string>> = Objec
   }),
 );
 
-/** Loads one whole lesson (its own lazy chunk); null when no lesson has this ID. */
+/** Loads one whole lesson (fetched from public/data/study_lessons/lessons/); null when no lesson has this ID. */
 export async function loadLesson(id: string): Promise<LessonDocument | null> {
   const summary = lessonSummary(id);
   const path = index.pathById.get(id);
-  const load = path ? loaders[path] : undefined;
-  if (!summary || !load) return null;
-  return toLessonDocument(await load(), summary);
+  if (!summary || !path) return null;
+  return toLessonDocument(await loadLessonRaw(path), summary);
 }
 
-/** Every lesson's whole raw JSON (each its own lazy chunk), loaded once and only for search
- *  (src/lib/lesson-search.ts). Lessons that fail to load are left out, never guessed. */
+/** Every lesson's whole raw JSON, loaded once and only for search (src/lib/lesson-search.ts).
+ *  Lessons that fail to load are left out, never guessed. */
 let allRaw: Promise<{ summary: LessonSummary; raw: unknown }[]> | null = null;
 export function loadAllLessonsForSearch(): Promise<{ summary: LessonSummary; raw: unknown }[]> {
   allRaw ??= Promise.all(lessonSummaries.map(async summary => {
     const path = index.pathById.get(summary.id);
-    const load = path ? loaders[path] : undefined;
-    try { return load ? [{ summary, raw: await load() as unknown }] : []; } catch { return []; }
+    try { return path ? [{ summary, raw: await loadLessonRaw(path) as unknown }] : []; } catch { return []; }
   })).then(list => list.flat());
   return allRaw;
 }

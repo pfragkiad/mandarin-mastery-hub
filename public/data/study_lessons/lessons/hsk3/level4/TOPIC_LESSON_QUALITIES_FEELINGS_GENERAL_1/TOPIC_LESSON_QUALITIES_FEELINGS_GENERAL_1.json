@@ -1,0 +1,1871 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-character-traits-and-manners",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Character Traits & Manners",
+    "subtitle": "Apologizing, carelessness, daring, and positive qualities",
+    "description": "Express apologies, dissatisfaction, surprise, carelessness, briskness, and positive or active traits.",
+    "slug": "hsk4-character-traits-and-manners"
+  },
+  "classification": {
+    "primary_topic_id": "qualities-feelings",
+    "topic_ids": [
+      "qualities-feelings"
+    ],
+    "tags": [
+      "qualities",
+      "attitudes",
+      "adjectives"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Express apologies, dissatisfaction, and surprise: 抱歉, 不便, 不满, 差点儿, and 吃惊.",
+    "Describe habits and effort: 笨, 粗心, 好好, 积极, 困, and 懒.",
+    "Use versatile descriptive words: 本来, 迟, 多样, 敢, 共同, 寒冷, 活泼, 基本, 假, and 快速."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "业": "Characters:业",
+    "个": "Characters:个",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "任": "Characters:任",
+    "休": "Characters:休",
+    "会": "Characters:会",
+    "伞": "Characters:伞",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "便": "Characters:便",
+    "信": "Characters:信",
+    "倒": "Characters:倒",
+    "假": "Characters:假",
+    "做": "Characters:做",
+    "儿": "Characters:儿",
+    "共": "Characters:共",
+    "关": "Characters:关",
+    "兴": "Characters:兴",
+    "内": "Characters:内",
+    "写": "Characters:写",
+    "冬": "Characters:冬",
+    "决": "Characters:决",
+    "冷": "Characters:冷",
+    "准": "Characters:准",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "划": "Characters:划",
+    "列": "Characters:列",
+    "刚": "Characters:刚",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "劝": "Characters:劝",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "努": "Characters:努",
+    "化": "Characters:化",
+    "十": "Characters:十",
+    "卡": "Characters:卡",
+    "原": "Characters:原",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "又": "Characters:又",
+    "及": "Characters:及",
+    "友": "Characters:友",
+    "发": "Characters:发",
+    "变": "Characters:变",
+    "只": "Characters:只",
+    "吃": "Characters:吃",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吓": "Characters:吓",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "呢": "Characters:呢",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "哈": "Characters:哈",
+    "哪": "Characters:哪",
+    "啊": "Characters:啊",
+    "喝": "Characters:喝",
+    "回": "Characters:回",
+    "因": "Characters:因",
+    "团": "Characters:团",
+    "困": "Characters:困",
+    "在": "Characters:在",
+    "城": "Characters:城",
+    "基": "Characters:基",
+    "堵": "Characters:堵",
+    "备": "Characters:备",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "子": "Characters:子",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "寒": "Characters:寒",
+    "对": "Characters:对",
+    "就": "Characters:就",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "己": "Characters:己",
+    "已": "Characters:已",
+    "市": "Characters:市",
+    "师": "Characters:师",
+    "带": "Characters:带",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "并": "Characters:并",
+    "幸": "Characters:幸",
+    "床": "Characters:床",
+    "应": "Characters:应",
+    "张": "Characters:张",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "忘": "Characters:忘",
+    "快": "Characters:快",
+    "怎": "Characters:怎",
+    "性": "Characters:性",
+    "怪": "Characters:怪",
+    "总": "Characters:总",
+    "息": "Characters:息",
+    "您": "Characters:您",
+    "情": "Characters:情",
+    "惊": "Characters:惊",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "慰": "Characters:慰",
+    "懂": "Characters:懂",
+    "懒": "Characters:懒",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "所": "Characters:所",
+    "才": "Characters:才",
+    "把": "Characters:把",
+    "抱": "Characters:抱",
+    "担": "Characters:担",
+    "排": "Characters:排",
+    "提": "Characters:提",
+    "摔": "Characters:摔",
+    "改": "Characters:改",
+    "放": "Characters:放",
+    "敢": "Characters:敢",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "旅": "Characters:旅",
+    "日": "Characters:日",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "易": "Characters:易",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "暖": "Characters:暖",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "服": "Characters:服",
+    "期": "Characters:期",
+    "本": "Characters:本",
+    "来": "Characters:来",
+    "极": "Characters:极",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "格": "Characters:格",
+    "桌": "Characters:桌",
+    "欣": "Characters:欣",
+    "歉": "Characters:歉",
+    "步": "Characters:步",
+    "母": "Characters:母",
+    "气": "Characters:气",
+    "求": "Characters:求",
+    "汉": "Characters:汉",
+    "汤": "Characters:汤",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "泼": "Characters:泼",
+    "活": "Characters:活",
+    "消": "Characters:消",
+    "滑": "Characters:滑",
+    "满": "Characters:满",
+    "火": "Characters:火",
+    "点": "Characters:点",
+    "热": "Characters:热",
+    "照": "Characters:照",
+    "父": "Characters:父",
+    "片": "Characters:片",
+    "特": "Characters:特",
+    "犯": "Characters:犯",
+    "现": "Characters:现",
+    "班": "Characters:班",
+    "生": "Characters:生",
+    "男": "Characters:男",
+    "的": "Characters:的",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "睡": "Characters:睡",
+    "碗": "Characters:碗",
+    "社": "Characters:社",
+    "积": "Characters:积",
+    "笑": "Characters:笑",
+    "笨": "Characters:笨",
+    "答": "Characters:答",
+    "管": "Characters:管",
+    "粗": "Characters:粗",
+    "系": "Characters:系",
+    "级": "Characters:级",
+    "纸": "Characters:纸",
+    "练": "Characters:练",
+    "经": "Characters:经",
+    "给": "Characters:给",
+    "老": "Characters:老",
+    "考": "Characters:考",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "行": "Characters:行",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "解": "Characters:解",
+    "言": "Characters:言",
+    "计": "Characters:计",
+    "让": "Characters:让",
+    "试": "Characters:试",
+    "话": "Characters:话",
+    "该": "Characters:该",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "课": "Characters:课",
+    "责": "Characters:责",
+    "货": "Characters:货",
+    "起": "Characters:起",
+    "趟": "Characters:趟",
+    "趣": "Characters:趣",
+    "跑": "Characters:跑",
+    "路": "Characters:路",
+    "车": "Characters:车",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "连": "Characters:连",
+    "迟": "Characters:迟",
+    "退": "Characters:退",
+    "速": "Characters:速",
+    "遇": "Characters:遇",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "错": "Characters:错",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "露": "Characters:露",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "顾": "Characters:顾",
+    "题": "Characters:题"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "First general qualities lesson covering 21 HSK 4 adjectives, adverbs, and stative verbs.",
+      "focus": "Note 差点儿 (\"almost/nearly\", e.g., 差点儿迟到) and 假 (jiǎ, fake/false) vs. 假期 (jiàqī, holiday)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1019",
+          "hanzi": "抱歉",
+          "pinyin": "bàoqiàn",
+          "meaning_en": "sorry; apologetic",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1019-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "抱歉，我迟到了。",
+              "pinyin": "Bàoqiàn, wǒ chídào le.",
+              "english": "Sorry, I'm late.",
+              "teaching_note": "Short Anki-focused spoken use of 抱歉; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1019-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他为自己的错误感到抱歉。",
+              "pinyin": "Tā wèi zìjǐ de cuòwù gǎndào bàoqiàn.",
+              "english": "He feels sorry about his mistake.",
+              "teaching_note": "Plain descriptive or narrative use of 抱歉; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1019
+            }
+          ]
+        },
+        {
+          "id": "w-1025",
+          "hanzi": "本来",
+          "pinyin": "běnlái",
+          "meaning_en": "originally; at first",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "adverb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1025-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你本来想去哪儿？",
+              "pinyin": "Nǐ běnlái xiǎng qù nǎr?",
+              "english": "Where did you originally want to go?",
+              "teaching_note": "Short Anki-focused spoken use of 本来; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1025-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他本来计划今天出发。",
+              "pinyin": "Tā běnlái jìhuà jīntiān chūfā.",
+              "english": "He originally planned to leave today.",
+              "teaching_note": "Plain descriptive or narrative use of 本来; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1025
+            }
+          ]
+        },
+        {
+          "id": "w-1026",
+          "hanzi": "笨",
+          "pinyin": "bèn",
+          "meaning_en": "stupid; clumsy",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1026-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我真笨！",
+              "pinyin": "Wǒ zhēn bèn!",
+              "english": "I'm so silly!",
+              "teaching_note": "Short Anki-focused spoken use of 笨; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1026-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个办法并不笨。",
+              "pinyin": "Zhège bànfǎ bìng bú bèn.",
+              "english": "This method isn't stupid at all.",
+              "teaching_note": "Plain descriptive or narrative use of 笨; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1026
+            }
+          ]
+        },
+        {
+          "id": "w-1044",
+          "hanzi": "不便",
+          "pinyin": "búbiàn",
+          "meaning_en": "inconvenient",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1044-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "现在不便说话。",
+              "pinyin": "Xiànzài búbiàn shuōhuà.",
+              "english": "It's inconvenient to talk now.",
+              "teaching_note": "Short Anki-focused spoken use of 不便; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1044-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "今天外出不便。",
+              "pinyin": "Jīntiān wàichū búbiàn.",
+              "english": "It's inconvenient to go out today.",
+              "teaching_note": "Plain descriptive or narrative use of 不便; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1044
+            }
+          ]
+        },
+        {
+          "id": "w-1053",
+          "hanzi": "不满",
+          "pinyin": "bùmǎn",
+          "meaning_en": "dissatisfied",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1053-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你对什么不满？",
+              "pinyin": "Nǐ duì shénme bùmǎn?",
+              "english": "What are you dissatisfied with?",
+              "teaching_note": "Short Anki-focused spoken use of 不满; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1053-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "顾客对服务感到不满。",
+              "pinyin": "Gùkè duì fúwù gǎndào bùmǎn.",
+              "english": "The customer is dissatisfied with the service.",
+              "teaching_note": "Plain descriptive or narrative use of 不满; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1053
+            }
+          ]
+        },
+        {
+          "id": "w-1070",
+          "hanzi": "差点儿",
+          "pinyin": "chàdiǎnr",
+          "meaning_en": "nearly; almost",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "adverb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1070-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "差点儿迟到了！",
+              "pinyin": "Chàdiǎnr chídào le!",
+              "english": "I was almost late!",
+              "teaching_note": "Short Anki-focused spoken use of 差点儿; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1070-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他差点儿错过火车。",
+              "pinyin": "Tā chàdiǎnr cuòguò huǒchē.",
+              "english": "He almost missed the train.",
+              "teaching_note": "Plain descriptive or narrative use of 差点儿; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1070
+            }
+          ]
+        },
+        {
+          "id": "w-1084",
+          "hanzi": "吃惊",
+          "pinyin": "chījīng",
+          "meaning_en": "be surprised",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1084-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你吃惊吗？",
+              "pinyin": "Nǐ chījīng ma?",
+              "english": "Are you surprised?",
+              "teaching_note": "Short Anki-focused spoken use of 吃惊; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1084-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "听到这个消息，他很吃惊。",
+              "pinyin": "Tīng dào zhège xiāoxi, tā hěn chījīng.",
+              "english": "He was surprised to hear the news.",
+              "teaching_note": "Plain descriptive or narrative use of 吃惊; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1084
+            }
+          ]
+        },
+        {
+          "id": "w-1085",
+          "hanzi": "迟",
+          "pinyin": "chí",
+          "meaning_en": "late; slow",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1085-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "太迟了！",
+              "pinyin": "Tài chí le!",
+              "english": "It is too late!",
+              "teaching_note": "Short Anki-focused spoken use of 迟; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1085-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他起床太迟，所以错过了火车。",
+              "pinyin": "Tā qǐchuáng tài chí, suǒyǐ cuòguò le huǒchē.",
+              "english": "He got up too late, so he missed the train.",
+              "teaching_note": "Plain descriptive or narrative use of 迟; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1085
+            }
+          ]
+        },
+        {
+          "id": "w-1106",
+          "hanzi": "粗心",
+          "pinyin": "cūxīn",
+          "meaning_en": "careless",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1106-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别这么粗心！",
+              "pinyin": "Bié zhème cūxīn!",
+              "english": "Don't be so careless!",
+              "teaching_note": "Short Anki-focused spoken use of 粗心; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1106-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他因为粗心做错了题。",
+              "pinyin": "Tā yīnwèi cūxīn zuò cuò le tí.",
+              "english": "He got the question wrong due to carelessness.",
+              "teaching_note": "Plain descriptive or narrative use of 粗心; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1106
+            }
+          ]
+        },
+        {
+          "id": "w-1182",
+          "hanzi": "多样",
+          "pinyin": "duōyàng",
+          "meaning_en": "various; diverse",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1182-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "办法很多样。",
+              "pinyin": "Bànfǎ hěn duōyàng.",
+              "english": "There are many kinds of solutions.",
+              "teaching_note": "Short Anki-focused spoken use of 多样; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1182-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个城市的文化十分多样。",
+              "pinyin": "Zhège chéngshì de wénhuà shífēn duōyàng.",
+              "english": "This city's culture is very diverse.",
+              "teaching_note": "Plain descriptive or narrative use of 多样; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1182
+            }
+          ]
+        },
+        {
+          "id": "w-1226",
+          "hanzi": "敢",
+          "pinyin": "gǎn",
+          "meaning_en": "dare",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1226-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你敢试吗？",
+              "pinyin": "Nǐ gǎn shì ma?",
+              "english": "Do you dare try?",
+              "teaching_note": "Short Anki-focused spoken use of 敢; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1226-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她敢一个人去旅行。",
+              "pinyin": "Tā gǎn yí ge rén qù lǚxíng.",
+              "english": "She dares to travel alone.",
+              "teaching_note": "Plain descriptive or narrative use of 敢; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1226
+            }
+          ]
+        },
+        {
+          "id": "w-1259",
+          "hanzi": "共同",
+          "pinyin": "gòngtóng",
+          "meaning_en": "common; shared",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1259-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是我们共同的家。",
+              "pinyin": "Zhè shì wǒmen gòngtóng de jiā.",
+              "english": "This is our shared home.",
+              "teaching_note": "Short Anki-focused spoken use of 共同; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1259-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们有共同的兴趣。",
+              "pinyin": "Tāmen yǒu gòngtóng de xìngqù.",
+              "english": "They share an interest.",
+              "teaching_note": "Plain descriptive or narrative use of 共同; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1259
+            }
+          ]
+        },
+        {
+          "id": "w-1286",
+          "hanzi": "寒冷",
+          "pinyin": "hánlěng",
+          "meaning_en": "cold; chilly",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1286-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "外面很寒冷。",
+              "pinyin": "Wàimiàn hěn hánlěng.",
+              "english": "It's freezing outside.",
+              "teaching_note": "Short Anki-focused spoken use of 寒冷; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1286-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这里冬天的天气十分寒冷。",
+              "pinyin": "Zhèlǐ dōngtiān de tiānqì shífēn hánlěng.",
+              "english": "Winters are very cold here.",
+              "teaching_note": "Plain descriptive or narrative use of 寒冷; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1286
+            }
+          ]
+        },
+        {
+          "id": "w-1291",
+          "hanzi": "好好",
+          "pinyin": "hǎohǎo",
+          "meaning_en": "well; properly",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "adverb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1291-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "好好休息吧！",
+              "pinyin": "Hǎohǎo xiūxi ba!",
+              "english": "Get some proper rest!",
+              "teaching_note": "Short Anki-focused spoken use of 好好; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1291-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "你应该好好准备考试。",
+              "pinyin": "Nǐ yīnggāi hǎohǎo zhǔnbèi kǎoshì.",
+              "english": "You should prepare well for the exam.",
+              "teaching_note": "Plain descriptive or narrative use of 好好; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1291
+            }
+          ]
+        },
+        {
+          "id": "w-1313",
+          "hanzi": "活泼",
+          "pinyin": "huópō",
+          "meaning_en": "lively; vivacious",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1313-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "孩子真活泼！",
+              "pinyin": "Háizi zhēn huópō!",
+              "english": "The child is so lively!",
+              "teaching_note": "Short Anki-focused spoken use of 活泼; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1313-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她的性格十分活泼。",
+              "pinyin": "Tā de xìnggé shífēn huópō.",
+              "english": "She has a very lively personality.",
+              "teaching_note": "Plain descriptive or narrative use of 活泼; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1313
+            }
+          ]
+        },
+        {
+          "id": "w-1319",
+          "hanzi": "积极",
+          "pinyin": "jījí",
+          "meaning_en": "active; positive",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1319-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你很积极啊！",
+              "pinyin": "Nǐ hěn jījí a!",
+              "english": "You're very proactive!",
+              "teaching_note": "Short Anki-focused spoken use of 积极; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1319-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她积极参加学校活动。",
+              "pinyin": "Tā jījí cānjiā xuéxiào huódòng.",
+              "english": "She actively takes part in school activities.",
+              "teaching_note": "Plain descriptive or narrative use of 积极; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1319
+            }
+          ]
+        },
+        {
+          "id": "w-1321",
+          "hanzi": "基本",
+          "pinyin": "jīběn",
+          "meaning_en": "basic; fundamental",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "adverb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1321-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是基本要求。",
+              "pinyin": "Zhè shì jīběn yāoqiú.",
+              "english": "That's a basic requirement.",
+              "teaching_note": "Short Anki-focused spoken use of 基本; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1321-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他已经了解基本的汉语语法。",
+              "pinyin": "Tā yǐjīng liǎojiě jīběn de Hànyǔ yǔfǎ.",
+              "english": "He already understands basic Chinese grammar.",
+              "teaching_note": "Plain written/descriptive use of 基本; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1321
+            }
+          ]
+        },
+        {
+          "id": "w-1345",
+          "hanzi": "假",
+          "pinyin": "jiǎ",
+          "meaning_en": "fake; false",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1345-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是假的吗？",
+              "pinyin": "Zhè shì jiǎ de ma?",
+              "english": "Is this fake?",
+              "teaching_note": "Short Anki-focused spoken use of 假; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1345-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请不要相信假的消息。",
+              "pinyin": "Qǐng búyào xiāngxìn jiǎ de xiāoxi.",
+              "english": "Please don't believe false news.",
+              "teaching_note": "Plain descriptive or narrative use of 假; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1345
+            }
+          ]
+        },
+        {
+          "id": "w-1444",
+          "hanzi": "快速",
+          "pinyin": "kuàisù",
+          "meaning_en": "fast; rapid",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1444-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "请快速回答。",
+              "pinyin": "Qǐng kuàisù huídá.",
+              "english": "Please answer quickly.",
+              "teaching_note": "Short Anki-focused spoken use of 快速; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1444-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个办法能快速解决问题。",
+              "pinyin": "Zhège bànfǎ néng kuàisù jiějué wèntí.",
+              "english": "This method can solve the problem quickly.",
+              "teaching_note": "Plain descriptive or narrative use of 快速; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1444
+            }
+          ]
+        },
+        {
+          "id": "w-1445",
+          "hanzi": "困",
+          "pinyin": "kùn",
+          "meaning_en": "sleepy; tired",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1445-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我太困了。",
+              "pinyin": "Wǒ tài kùn le.",
+              "english": "I'm so sleepy.",
+              "teaching_note": "Short Anki-focused spoken use of 困; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1445-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他昨天晚上睡得不好，今天很困。",
+              "pinyin": "Tā zuótiān wǎnshang shuì de bù hǎo, jīntiān hěn kùn.",
+              "english": "He slept badly last night and feels sleepy today.",
+              "teaching_note": "Plain descriptive or narrative use of 困; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1445
+            }
+          ]
+        },
+        {
+          "id": "w-1452",
+          "hanzi": "懒",
+          "pinyin": "lǎn",
+          "meaning_en": "lazy",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1452-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今天有点儿懒。",
+              "pinyin": "Jīntiān yǒudiǎnr lǎn.",
+              "english": "I feel a little lazy today.",
+              "teaching_note": "Short Anki-focused spoken use of 懒; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1452-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他不想工作，是因为他懒。",
+              "pinyin": "Tā bù xiǎng gōngzuò, shì yīnwèi tā lǎn.",
+              "english": "He does not want to work because he is lazy.",
+              "teaching_note": "Plain descriptive or narrative use of 懒; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1452
+            }
+          ]
+        },
+        {
+          "id": "w-0506",
+          "hanzi": "把",
+          "pinyin": "bǎ",
+          "meaning_en": "classifier for handled objects; disposal marker",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier",
+            "preposition"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0506-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "给我一把伞吧。",
+              "pinyin": "gěi wǒ yì bǎ sǎn ba.",
+              "english": "Give me an umbrella, please.",
+              "teaching_note": "把 as a classifier (a handled object) and 把 in disposal constructions are different functions."
+            },
+            {
+              "id": "ex-0506-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请把书放在桌子上。",
+              "pinyin": "qǐng bǎ shū fàng zài zhuōzi shàng.",
+              "english": "Please put the book on the table.",
+              "teaching_note": "把 as a classifier (a handled object) and 把 in disposal constructions are different functions."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 506
+            }
+          ]
+        },
+        {
+          "id": "w-0654",
+          "hanzi": "关系",
+          "pinyin": "guānxì",
+          "meaning_en": "relationship; connection",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts",
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0654-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你们是什么关系？",
+              "pinyin": "nǐmen shì shénme guānxì?",
+              "english": "What is your relationship?",
+              "teaching_note": "Short everyday spoken use of 关系."
+            },
+            {
+              "id": "ex-0654-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们的关系很好。",
+              "pinyin": "tāmen de guānxì hěn hǎo.",
+              "english": "They have a good relationship.",
+              "teaching_note": "Simple descriptive or narrative use of 关系."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 654
+            }
+          ]
+        },
+        {
+          "id": "w-0967",
+          "hanzi": "张",
+          "pinyin": "zhāng",
+          "meaning_en": "sheet; piece; classifier for flat objects",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "verb",
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0967-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "给我一张纸。",
+              "pinyin": "gěi wǒ yì zhāng zhǐ.",
+              "english": "Give me a sheet of paper.",
+              "teaching_note": "Short everyday spoken use of 张."
+            },
+            {
+              "id": "ex-0967-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "桌子上有三张照片。",
+              "pinyin": "zhuōzi shàng yǒu sān zhāng zhàopiàn.",
+              "english": "There are three photos on the table.",
+              "teaching_note": "Simple descriptive or narrative use of 张."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 967
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 抱歉 (bàoqiàn)",
+        "explanation": "抱歉 (bàoqiàn) means “sorry; apologetic” (adjective).",
+        "example_id": "ex-1019-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 本来 (běnlái)",
+        "explanation": "本来 (běnlái) means “originally; at first” (adjective).",
+        "example_id": "ex-1025-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1019-1",
+      "ex-1025-1",
+      "ex-1026-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "According to Daming’s friend, why was Daming struggling before?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Because he was too sleepy and didn’t arrange his time properly, not because he was clumsy.",
+          "explanation": "Paragraph 1 quotes his friend: 你并不笨，只是平时太困，没好好安排时间."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 抱歉, 粗心, and 差点儿.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "非常抱歉，刚才因为太粗心，我差点儿把您的文件发错了。",
+          "explanation": "Combine apology, cause, and near-miss."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which word means \"sorry / apologetic\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "抱歉",
+              "pinyin": "bàoqiàn",
+              "meaning_en": "sorry"
+            },
+            {
+              "id": "b",
+              "hanzi": "不满",
+              "pinyin": "bùmǎn",
+              "meaning_en": "dissatisfied"
+            },
+            {
+              "id": "c",
+              "hanzi": "吃惊",
+              "pinyin": "chījīng",
+              "meaning_en": "surprised"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "抱歉 means sorry or apologetic."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which adjective means \"careless\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "积极",
+              "pinyin": "jījí",
+              "meaning_en": "active"
+            },
+            {
+              "id": "b",
+              "hanzi": "粗心",
+              "pinyin": "cūxīn",
+              "meaning_en": "careless"
+            },
+            {
+              "id": "c",
+              "hanzi": "活泼",
+              "pinyin": "huópō",
+              "meaning_en": "lively"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "粗心 means careless."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which adverb means \"nearly / almost\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "本来",
+              "pinyin": "běnlái",
+              "meaning_en": "originally"
+            },
+            {
+              "id": "b",
+              "hanzi": "差点儿",
+              "pinyin": "chàdiǎnr",
+              "meaning_en": "nearly"
+            },
+            {
+              "id": "c",
+              "hanzi": "快速",
+              "pinyin": "kuàisù",
+              "meaning_en": "rapid"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "差点儿 means nearly or almost."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Apologizing for Being Almost Late",
+        "context_en": "Two classmates meet in cold weather after one nearly arrives late due to carelessness.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "真抱歉！外面天气寒冷又堵车，我差点儿就迟到了！",
+            "pinyin": "Zhēn bàoqiàn! Wàimiàn tiānqì hánlěng yòu dǔchē, wǒ chàdiǎnr jiù chídào le!",
+            "english": "So sorry! The weather outside is freezing and traffic was jammed—I nearly arrived late!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "没事，你来了就好。我还以为你昨晚睡太晚，今天犯困懒得出门呢！",
+            "pinyin": "Méishì, nǐ lái le jiù hǎo. Wǒ hái yǐwéi nǐ zuówǎn shuì tài wǎn, jīntiān fànkùn lǎn de chūmén ne!",
+            "english": "No worries, glad you made it. I thought you slept too late last night and were too sleepy and lazy to come out today!"
+          },
+          {
+            "speaker": "A",
+            "hanzi": "怎么会！本来我想早点儿出发，都怪自己太粗心，忘带门卡了，来回跑了一趟，真是不便。",
+            "pinyin": "Zěnme huì! Běnlái wǒ xiǎng zǎodiǎnr chūfā, dōu guài zìjǐ tài cūxīn, wàng dài ménkǎ le, láihuí pǎo le yí tàng, zhēn shì búbiàn.",
+            "english": "No way! Originally I wanted to leave early, it’s my own fault for being careless and forgetting my keycard, so I had to run back—such an inconvenience."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "哈哈，别自责了。咱们今天要共同准备那个多样化活动，大家都很积极，快进去吧！",
+            "pinyin": "Hāhā, bié zìzé le. Zánmen jīntiān yào gòngtóng zhǔnbèi nàge duōyànghuà huódòng, dàjiā dōu hěn jījí, kuài jìnqù ba!",
+            "english": "Haha, don’t blame yourself. Today we’re preparing that diverse event together and everyone is super enthusiastic—let’s head in!"
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Expressing \"almost\" with 差点儿 + (就) + Verb",
+          "explanation_en": "Use 差点儿 + (就) + undesirable event for something that nearly happened (\"almost missed/fell/was late\").",
+          "pattern_hanzi": "差点儿 + (就) + <Undesirable Event> + 了",
+          "pattern_pinyin": "chàdiǎnr + (jiù) + <Undesirable Event> + le",
+          "pattern_pseudo_translation": "almost + (just) + <Undesirable Event> + 了",
+          "examples": [
+            {
+              "hanzi": "刚才路太滑，他差点儿摔倒，吓得我十分吃惊。",
+              "pinyin": "Gāngcái lù tài huá, tā chàdiǎnr shuāidǎo, xià de wǒ shífēn chījīng.",
+              "english": "Just now the road was so slippery he almost fell, startling me greatly."
+            },
+            {
+              "hanzi": "因为粗心看错了时间，我差点儿错过那班快速列车。",
+              "pinyin": "Yīnwèi cūxīn kàncuò le shíjiān, wǒ chàdiǎnr cuòguò nà bān kuàisù lièchē.",
+              "english": "Because I carelessly misread the time, I almost missed that express train."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Describing positive attitudes with 积极 / 活泼 / 共同",
+          "explanation_en": "Use 积极 (\"active/proactive\"), 活泼 (\"lively\"), and 共同 (\"shared/together\") to describe people and teamwork.",
+          "pattern_hanzi": "积极 + <Verb> ； 共同 + <Action> ； 性格 + 活泼",
+          "pattern_pinyin": "jījí + <Verb> ; gòngtóng + <Action> ; xìnggé + huópō",
+          "pattern_pseudo_translation": "actively + <Verb> ; jointly + <Action> ; personality + lively",
+          "examples": [
+            {
+              "hanzi": "新来的同学性格活泼，总是积极参加班级活动。",
+              "pinyin": "Xīn lái de tóngxué xìnggé huópō, zǒngshì jījí cānjiā bānjí huódòng.",
+              "english": "The new classmate has a lively personality and always actively joins class activities."
+            },
+            {
+              "hanzi": "只要大家共同努力，基本任务很快就能完成。",
+              "pinyin": "Zhǐyào dàjiā gòngtóng nǔlì, jīběn rènwu hěn kuài jiù néng wánchéng.",
+              "english": "As long as everyone works together, the basic tasks can be finished quickly."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 敢, 假, 不满, 笨, and 好好.",
+        "model": {
+          "hanzi": "遇到不懂的问题，要敢于向老师提问。",
+          "pinyin": "Yùdào bù dǒng de wèntí, yào gǎn yú xiàng lǎoshī tíwèn.",
+          "english": "When meeting questions you don’t understand, dare to ask the teacher."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say shoppers were dissatisfied with the fake goods and returned them.",
+            "model_answer": {
+              "hanzi": "顾客对这些假货非常不满，要求退货。",
+              "pinyin": "Gùkè duì zhèxiē jiǎhuò fēicháng bùmǎn, yāoqiú tuìhuò.",
+              "english": "Customers were very dissatisfied with these fake goods and demanded refunds."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say nobody is born clumsy; as long as you practice properly, you’ll improve.",
+            "model_answer": {
+              "hanzi": "没有人生来就笨，只要好好练习就能进步。",
+              "pinyin": "Méiyǒu rén shēnglái jiù bèn, zhǐyào hǎohǎo liànxí jiù néng jìnbù.",
+              "english": "Nobody is born clumsy; as long as you practice properly, you can improve."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say in freezing weather, a bowl of hot soup warms you up fast.",
+            "model_answer": {
+              "hanzi": "寒冷的天气里，喝一碗热汤能让人快速暖和起来。",
+              "pinyin": "Hánlěng de tiānqì lǐ, hē yì wǎn rè tāng néng ràng rén kuàisù nuǎnhuo qǐlái.",
+              "english": "In cold weather, drinking a bowl of hot soup warms you up quickly."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Changing From Careless to Proactive",
+        "paragraphs": [
+          {
+            "hanzi": "大明本来是个有点儿懒、做事情又容易粗心的男生，以前经常因为迟交作业让老师不满。朋友劝他：“你并不笨，只是平时太困，没好好安排时间。”",
+            "pinyin": "Dàmíng běnlái shì ge yǒudiǎnr lǎn, zuò shìqing yòu róngyì cūxīn de nánshēng, yǐqián jīngcháng yīnwèi chí jiāo zuòyè ràng lǎoshī bùmǎn. Péngyou quàn tā: \"Nǐ bìng bú bèn, zhǐshì píngshí tài kùn, méi hǎohǎo ānpái shíjiān.\"",
+            "english": "Daming was originally a guy who was a bit lazy and prone to carelessness, and used to make teachers dissatisfied by turning in homework late. His friend advised him: \"You’re not clumsy at all—you’re just too sleepy usually and haven’t arranged your time properly.\""
+          },
+          {
+            "hanzi": "大明听后十分吃惊，于是下定决心改变。这个学期他不仅上课积极发言，还敢参加内容多样的社团活动。看到他快速进步，连原本担心他的父母也露出了欣慰的笑容。",
+            "pinyin": "Dàmíng tīng hòu shífēn chījīng, yúshì xiàdìng juéxīn gǎibiàn. Zhège xuéqī tā bùjǐn shàngkè jījí fāyán, hái gǎn cānjiā nèiróng duōyàng de shètuán huódòng. Kàndào tā kuàisù jìnbù, lián yuánběn dānxīn tā de fùmǔ yě lùchū le xīnwèi de xiàoróng.",
+            "english": "Hearing this, Daming was quite surprised and resolved to change. This semester he not only spoke up actively in class, he also dared to join diverse club activities. Seeing his rapid progress, even his once-worried parents smiled with relief."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "Why did Daming used to make his teachers dissatisfied?",
+            "answer_en": "Because he often turned in his homework late (经常迟交作业)."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What two changes did Daming make this semester?",
+            "answer_en": "He spoke up actively in class and dared to join diverse club activities."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Apologize for a small mistake or delay using 抱歉, 粗心, 不便, or 差点儿.",
+          "model_answer": {
+            "hanzi": "真抱歉，因为我一时粗心写错了日期，给您带来了不便，幸好及时发现，差点儿误事！",
+            "pinyin": "Zhēn bàoqiàn, yīnwèi wǒ yìshí cūxīn xiěcuò le rìqī, gěi nín dàilái le búbiàn, xìnghǎo jíshí fāxiàn, chàdiǎnr wùshì!",
+            "english": "So sorry—because I carelessly wrote the wrong date, I caused you inconvenience; luckily we caught it in time, nearly causing trouble!"
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Describe a friend’s personality using 活泼, 积极, 敢, or 好好.",
+          "model_answer": {
+            "hanzi": "我同桌性格特别活泼，不管什么活动都积极参加，也敢在大家面前表达意见。",
+            "pinyin": "Wǒ tóngzhuō xìnggé tèbié huópō, bùguǎn shénme huódòng dōu jījí cānjiā, yě gǎn zài dàjiā miànqián biǎodá yìjiàn.",
+            "english": "My deskmate has a super lively personality, actively joins every activity, and dares to express opinions in front of everyone."
+          }
+        }
+      ],
+      "common_pitfall": "好好 (hǎohǎo) as an adverb means \"properly / thoroughly / earnestly\" (好好休息, 好好学习), not simply \"very good\".",
+      "pronunciation_focus": "抱歉 (bàoqiàn) uses two fourth tones; 假 is jiǎ (3rd tone) for \"fake/false\" and jià (4th tone) for \"leave/holiday\".",
+      "review": {
+        "can_do": [
+          "Apologize politely with 抱歉 and 不便.",
+          "Use 差点儿 and 吃惊 in storytelling.",
+          "Describe habits and traits with 粗心, 积极, 活泼, and 共同."
+        ],
+        "entry_ids": [
+          1019,
+          1025,
+          1026,
+          1044,
+          1053,
+          1070,
+          1084,
+          1085,
+          1106,
+          1182,
+          1226,
+          1259,
+          1286,
+          1291,
+          1313,
+          1319,
+          1321,
+          1345,
+          1444,
+          1445,
+          1452
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-character-traits-and-manners--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-character-traits-and-manners--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-character-traits-and-manners--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-character-traits-and-manners--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Expressing \"almost\" with 差点儿 + (就) + Verb",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-character-traits-and-manners--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Describing positive attitudes with 积极 / 活泼 / 共同",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-character-traits-and-manners--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-character-traits-and-manners--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say shoppers were dissatisfied with the fake goods and returned them.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-character-traits-and-manners--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say nobody is born clumsy; as long as you practice properly, you’ll improve.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-character-traits-and-manners--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say in freezing weather, a bowl of hot soup warms you up fast.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-character-traits-and-manners--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-character-traits-and-manners--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: Why did Daming used to make his teachers dissatisfied?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-character-traits-and-manners--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What two changes did Daming make this semester?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-character-traits-and-manners--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-character-traits-and-manners--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Apologize for a small mistake or delay using 抱歉, 粗心, 不便, or 差点儿.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-character-traits-and-manners--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Describe a friend’s personality using 活泼, 积极, 敢, or 好好.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-character-traits-and-manners--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-character-traits-and-manners--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-character-traits-and-manners--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-character-traits-and-manners--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-character-traits-and-manners--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-character-traits-and-manners--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which word means \"sorry / apologetic\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-character-traits-and-manners--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which adjective means \"careless\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-character-traits-and-manners--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which adverb means \"nearly / almost\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-character-traits-and-manners--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-character-traits-and-manners--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 24
+}

@@ -1,0 +1,1892 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-finance-budgets-and-value",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Finance, Budgets, Loans & Value",
+    "subtitle": "Costs, profits, bank accounts, deposits, taxes, and rent",
+    "description": "Talk about production costs, profits, prices, exchange rates, taxes, insurance, bank accounts, deposits, shipping fees, and rent.",
+    "slug": "hsk5-finance-budgets-and-value"
+  },
+  "classification": {
+    "primary_topic_id": "shopping-money",
+    "topic_ids": [
+      "shopping-money"
+    ],
+    "tags": [
+      "finance",
+      "money",
+      "banking"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "money-finance",
+    "subtopic_ids": [
+      "money-finance"
+    ]
+  },
+  "learning_objectives": [
+    "Discuss business and personal finance: 成本, 利润, 售价, 税, 物价, and 资金.",
+    "Handle banking and payments: 保险, 存款, 花费, 汇率, 押金, 运费, 账号, 账户, and 租金.",
+    "Talk about spending habits and traditions: 消费, 消费者, 信用, and 压岁钱."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "专": "Characters:专",
+    "业": "Characters:业",
+    "东": "Characters:东",
+    "个": "Characters:个",
+    "为": "Characters:为",
+    "久": "Characters:久",
+    "么": "Characters:么",
+    "九": "Characters:九",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "产": "Characters:产",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "付": "Characters:付",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "价": "Characters:价",
+    "份": "Characters:份",
+    "企": "Characters:企",
+    "会": "Characters:会",
+    "低": "Characters:低",
+    "住": "Characters:住",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "供": "Characters:供",
+    "依": "Characters:依",
+    "保": "Characters:保",
+    "信": "Characters:信",
+    "候": "Characters:候",
+    "值": "Characters:值",
+    "健": "Characters:健",
+    "儿": "Characters:儿",
+    "元": "Characters:元",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "入": "Characters:入",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "共": "Characters:共",
+    "其": "Characters:其",
+    "养": "Characters:养",
+    "再": "Characters:再",
+    "减": "Characters:减",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "刚": "Characters:刚",
+    "创": "Characters:创",
+    "初": "Characters:初",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "制": "Characters:制",
+    "前": "Characters:前",
+    "剩": "Characters:剩",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "包": "Characters:包",
+    "化": "Characters:化",
+    "医": "Characters:医",
+    "十": "Characters:十",
+    "升": "Characters:升",
+    "单": "Characters:单",
+    "压": "Characters:压",
+    "原": "Characters:原",
+    "去": "Characters:去",
+    "发": "Characters:发",
+    "受": "Characters:受",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "另": "Characters:另",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "台": "Characters:台",
+    "号": "Characters:号",
+    "司": "Characters:司",
+    "各": "Characters:各",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "含": "Characters:含",
+    "告": "Characters:告",
+    "员": "Characters:员",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "响": "Characters:响",
+    "售": "Characters:售",
+    "商": "Characters:商",
+    "善": "Characters:善",
+    "固": "Characters:固",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "基": "Characters:基",
+    "增": "Characters:增",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "头": "Characters:头",
+    "奖": "Characters:奖",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妥": "Characters:妥",
+    "始": "Characters:始",
+    "子": "Characters:子",
+    "存": "Characters:存",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "尤": "Characters:尤",
+    "就": "Characters:就",
+    "居": "Characters:居",
+    "屋": "Characters:屋",
+    "岁": "Characters:岁",
+    "工": "Characters:工",
+    "己": "Characters:己",
+    "已": "Characters:已",
+    "布": "Characters:布",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "并": "Characters:并",
+    "幸": "Characters:幸",
+    "应": "Characters:应",
+    "底": "Characters:底",
+    "店": "Characters:店",
+    "府": "Characters:府",
+    "建": "Characters:建",
+    "开": "Characters:开",
+    "当": "Characters:当",
+    "录": "Characters:录",
+    "影": "Characters:影",
+    "很": "Characters:很",
+    "律": "Characters:律",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "快": "Characters:快",
+    "急": "Characters:急",
+    "性": "Characters:性",
+    "总": "Characters:总",
+    "息": "Characters:息",
+    "惑": "Characters:惑",
+    "惯": "Characters:惯",
+    "意": "Characters:意",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "户": "Characters:户",
+    "房": "Characters:房",
+    "所": "Characters:所",
+    "才": "Characters:才",
+    "打": "Characters:打",
+    "把": "Characters:把",
+    "护": "Characters:护",
+    "报": "Characters:报",
+    "押": "Characters:押",
+    "括": "Characters:括",
+    "拿": "Characters:拿",
+    "持": "Characters:持",
+    "按": "Characters:按",
+    "据": "Characters:据",
+    "接": "Characters:接",
+    "控": "Characters:控",
+    "提": "Characters:提",
+    "支": "Characters:支",
+    "收": "Characters:收",
+    "放": "Characters:放",
+    "政": "Characters:政",
+    "教": "Characters:教",
+    "数": "Characters:数",
+    "整": "Characters:整",
+    "料": "Characters:料",
+    "新": "Characters:新",
+    "施": "Characters:施",
+    "旅": "Characters:旅",
+    "无": "Characters:无",
+    "日": "Characters:日",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "春": "Characters:春",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "期": "Characters:期",
+    "未": "Characters:未",
+    "本": "Characters:本",
+    "权": "Characters:权",
+    "材": "Characters:材",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "查": "Characters:查",
+    "标": "Characters:标",
+    "校": "Characters:校",
+    "核": "Characters:核",
+    "格": "Characters:格",
+    "楚": "Characters:楚",
+    "次": "Characters:次",
+    "款": "Characters:款",
+    "步": "Characters:步",
+    "母": "Characters:母",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "民": "Characters:民",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "法": "Characters:法",
+    "海": "Characters:海",
+    "消": "Characters:消",
+    "润": "Characters:润",
+    "涨": "Characters:涨",
+    "淘": "Characters:淘",
+    "清": "Characters:清",
+    "满": "Characters:满",
+    "点": "Characters:点",
+    "照": "Characters:照",
+    "父": "Characters:父",
+    "物": "Characters:物",
+    "独": "Characters:独",
+    "率": "Characters:率",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "留": "Characters:留",
+    "疗": "Characters:疗",
+    "登": "Characters:登",
+    "的": "Characters:的",
+    "益": "Characters:益",
+    "目": "Characters:目",
+    "直": "Characters:直",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "础": "Characters:础",
+    "确": "Characters:确",
+    "种": "Characters:种",
+    "租": "Characters:租",
+    "税": "Characters:税",
+    "稳": "Characters:稳",
+    "立": "Characters:立",
+    "站": "Characters:站",
+    "笔": "Characters:笔",
+    "算": "Characters:算",
+    "管": "Characters:管",
+    "精": "Characters:精",
+    "累": "Characters:累",
+    "纳": "Characters:纳",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "给": "Characters:给",
+    "统": "Characters:统",
+    "维": "Characters:维",
+    "网": "Characters:网",
+    "考": "Characters:考",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "良": "Characters:良",
+    "节": "Characters:节",
+    "花": "Characters:花",
+    "获": "Characters:获",
+    "虑": "Characters:虑",
+    "行": "Characters:行",
+    "西": "Characters:西",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "规": "Characters:规",
+    "视": "Characters:视",
+    "计": "Characters:计",
+    "订": "Characters:订",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "证": "Characters:证",
+    "评": "Characters:评",
+    "详": "Characters:详",
+    "诱": "Characters:诱",
+    "请": "Characters:请",
+    "调": "Characters:调",
+    "财": "Characters:财",
+    "账": "Characters:账",
+    "购": "Characters:购",
+    "贷": "Characters:贷",
+    "费": "Characters:费",
+    "资": "Characters:资",
+    "起": "Characters:起",
+    "足": "Characters:足",
+    "踏": "Characters:踏",
+    "转": "Characters:转",
+    "轻": "Characters:轻",
+    "辈": "Characters:辈",
+    "输": "Characters:输",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "退": "Characters:退",
+    "通": "Characters:通",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "酒": "Characters:酒",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "金": "Characters:金",
+    "钱": "Characters:钱",
+    "银": "Characters:银",
+    "错": "Characters:错",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "降": "Characters:降",
+    "限": "Characters:限",
+    "险": "Characters:险",
+    "难": "Characters:难",
+    "需": "Characters:需",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "项": "Characters:项",
+    "须": "Characters:须",
+    "题": "Characters:题",
+    "首": "Characters:首",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "19 HSK 5 vocabulary items for banking, pricing, personal finance, and consumer economics.",
+      "focus": "Contrast 账号 (account number/username) with 账户 (bank/financial account), and 押金 (refundable security deposit) with 租金 (rent) and 存款 (bank savings/deposit)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2028",
+          "hanzi": "保险",
+          "pinyin": "bǎoxiǎn",
+          "meaning_en": "insurance; safe",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adjective"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-2028-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你买保险了吗？",
+              "pinyin": "Nǐ mǎi bǎoxiǎn le ma?",
+              "english": "Have you bought insurance?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2028-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这份保险包括医疗费用。",
+              "pinyin": "Zhè fèn bǎoxiǎn bāokuò yīliáo fèiyong.",
+              "english": "This insurance covers medical expenses.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2028
+            }
+          ]
+        },
+        {
+          "id": "w-2136",
+          "hanzi": "成本",
+          "pinyin": "chéngběn",
+          "meaning_en": "(manufacturing, production etc) costs",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-2136-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个成本太高了。",
+              "pinyin": "Zhège chéngběn tài gāo le.",
+              "english": "This cost is too high.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2136-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "生产成本今年有所下降。",
+              "pinyin": "Shēngchǎn chéngběn jīnnián yǒu suǒ xiàjiàng.",
+              "english": "Production costs have decreased somewhat this year.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2136
+            }
+          ]
+        },
+        {
+          "id": "w-2209",
+          "hanzi": "存款",
+          "pinyin": "cúnkuǎn",
+          "meaning_en": "to deposit money; bank deposit; savings",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-2209-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你现在有多少存款？",
+              "pinyin": "Nǐ xiànzài yǒu duōshao cúnkuǎn?",
+              "english": "How much do you have in savings right now?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2209-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她每个月都会拿出一部分工资作为存款。",
+              "pinyin": "Tā měi gè yuè dōu huì ná chū yī bùfen gōngzī zuòwéi cúnkuǎn.",
+              "english": "She sets aside part of her salary each month as savings.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2209
+            }
+          ]
+        },
+        {
+          "id": "w-2494",
+          "hanzi": "花费",
+          "pinyin": "huāfèi",
+          "meaning_en": "expense",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-2494-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这次旅行花费多少？",
+              "pinyin": "Zhè cì lǚxíng huāfèi duōshao?",
+              "english": "How much did this trip cost?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2494-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公司的日常花费需要详细记录。",
+              "pinyin": "Gōngsī de rìcháng huāfèi xūyào xiángxì jìlù.",
+              "english": "The company's daily expenses need to be recorded in detail.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2494
+            }
+          ]
+        },
+        {
+          "id": "w-2512",
+          "hanzi": "汇率",
+          "pinyin": "huìlǜ",
+          "meaning_en": "exchange rate",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-2512-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今天汇率是多少？",
+              "pinyin": "Jīntiān huìlǜ shì duōshao?",
+              "english": "What's today's exchange rate?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2512-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "汇率变化可能影响进出口商品的价格。",
+              "pinyin": "Huìlǜ biànhuà kěnéng yǐngxiǎng jìn chūkǒu shāngpǐn de jiàgé.",
+              "english": "Exchange rate changes may affect prices of imported and exported goods.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2512
+            }
+          ]
+        },
+        {
+          "id": "w-2708",
+          "hanzi": "利润",
+          "pinyin": "lìrùn",
+          "meaning_en": "profits",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-2708-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这笔生意利润高吗？",
+              "pinyin": "Zhè bǐ shēngyi lìrùn gāo ma?",
+              "english": "Is this business highly profitable?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2708-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "企业去年实现了稳定的利润增长。",
+              "pinyin": "Qǐyè qùnián shíxiàn le wěndìng de lìrùn zēngzhǎng.",
+              "english": "The business achieved steady profit growth last year.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2708
+            }
+          ]
+        },
+        {
+          "id": "w-3054",
+          "hanzi": "售价",
+          "pinyin": "shòujià",
+          "meaning_en": "selling price",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-3054-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这台电视的售价是多少？",
+              "pinyin": "Zhè tái diànshì de shòujià shì duōshao?",
+              "english": "What's the selling price of this television?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3054-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "商品售价已在网站上明确标出。",
+              "pinyin": "Shāngpǐn shòujià yǐ zài wǎngzhàn shàng míngquè biāo chū.",
+              "english": "The selling prices of the goods are clearly listed on the website.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3054
+            }
+          ]
+        },
+        {
+          "id": "w-3072",
+          "hanzi": "税",
+          "pinyin": "shuì",
+          "meaning_en": "taxes",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-3072-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "买东西还要交税吗？",
+              "pinyin": "Mǎi dōngxi hái yào jiāo shuì ma?",
+              "english": "Do you need to pay tax on this purchase?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3072-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "企业必须按照法律规定交税。",
+              "pinyin": "Qǐyè bìxū ànzhào fǎlǜ guīdìng jiāo shuì.",
+              "english": "Businesses must pay taxes as required by law.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3072
+            }
+          ]
+        },
+        {
+          "id": "w-3215",
+          "hanzi": "物价",
+          "pinyin": "wùjià",
+          "meaning_en": "(commodity) prices",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-3215-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "最近物价涨得快。",
+              "pinyin": "Zuìjìn wùjià zhǎng de kuài.",
+              "english": "Prices have been rising quickly lately.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3215-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "政府公布了近期物价变化的统计数据。",
+              "pinyin": "Zhèngfǔ gōngbù le jìnqī wùjià biànhuà de tǒngjì shùjù.",
+              "english": "The government released statistics on recent price changes.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3215
+            }
+          ]
+        },
+        {
+          "id": "w-3262",
+          "hanzi": "消费",
+          "pinyin": "xiāofèi",
+          "meaning_en": "to consume",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-3262-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你一个月消费多少？",
+              "pinyin": "Nǐ yí ge yuè xiāofèi duōshao?",
+              "english": "How much do you spend in a month?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3262-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "报告分析了居民的消费习惯。",
+              "pinyin": "Bàogào fēnxī le jūmín de xiāofèi xíguàn.",
+              "english": "The report analyzed residents' spending habits.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3262
+            }
+          ]
+        },
+        {
+          "id": "w-3263",
+          "hanzi": "消费者",
+          "pinyin": "xiāofèizhě",
+          "meaning_en": "consumer",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-3263-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "要保护消费者权益。",
+              "pinyin": "Yào bǎohù xiāofèizhě quán yì.",
+              "english": "Consumers' rights need protection.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3263-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "消费者可以通过平台评价购买的商品。",
+              "pinyin": "Xiāofèizhě kěyǐ tōngguò píngtái píngjià gòumǎi de shāngpǐn.",
+              "english": "Consumers can review purchased products through the platform.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3263
+            }
+          ]
+        },
+        {
+          "id": "w-3285",
+          "hanzi": "信用",
+          "pinyin": "xìnyòng",
+          "meaning_en": "trustworthiness",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-3285-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这家店有信用吗？",
+              "pinyin": "Zhè jiā diàn yǒu xìnyòng ma?",
+              "english": "Is this shop trustworthy?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3285-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "建立良好信用需要时间。",
+              "pinyin": "Jiànlì liánghǎo xìnyòng xūyào shíjiān.",
+              "english": "Building good credit takes time.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3285
+            }
+          ]
+        },
+        {
+          "id": "w-3320",
+          "hanzi": "压岁钱",
+          "pinyin": "yāsuìqián",
+          "meaning_en": "money given to children as a gift on Chinese New Year's Eve",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-3320-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "过年你收到压岁钱了吗？",
+              "pinyin": "Guònián nǐ shōudào yāsuìqián le ma?",
+              "english": "Did you receive lucky money at New Year?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3320-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "春节时，长辈常给孩子们压岁钱。",
+              "pinyin": "Chūn jié shí, cháng bèi cháng gěi háizi men yāsuìqián.",
+              "english": "At Spring Festival, elders often give children lucky money.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3320
+            }
+          ]
+        },
+        {
+          "id": "w-3322",
+          "hanzi": "押金",
+          "pinyin": "yājīn",
+          "meaning_en": "deposit",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-3322-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "住酒店要交押金吗？",
+              "pinyin": "Zhù jiǔdiàn yào jiāo yājīn ma?",
+              "english": "Do you need to pay a deposit at the hotel?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3322-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "租房合同规定需要支付一定押金。",
+              "pinyin": "Zū fáng hétóng guīdìng xūyào zhīfù yídìng yājīn.",
+              "english": "The rental contract requires a deposit.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3322
+            }
+          ]
+        },
+        {
+          "id": "w-3438",
+          "hanzi": "运费",
+          "pinyin": "yùnfèi",
+          "meaning_en": "shipping fee; transportation charge",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-3438-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "运费要多少钱？",
+              "pinyin": "Yùnfèi yào duōshao qián?",
+              "english": "How much is the shipping fee?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3438-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "订单总价已包含运费，无须另外支付。",
+              "pinyin": "Dìng dān zǒng jià yǐ bāohán yùnfèi, wú xū lìngwài zhīfù.",
+              "english": "The total order price includes shipping, with no additional payment required.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3438
+            }
+          ]
+        },
+        {
+          "id": "w-3475",
+          "hanzi": "账号",
+          "pinyin": "zhànghào",
+          "meaning_en": "account",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-3475-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我的账号登不上去。",
+              "pinyin": "Wǒ de zhànghào dēng bù shàngqù.",
+              "english": "I can't log in to my account.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3475-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "用户应妥善保护自己的账号信息。",
+              "pinyin": "Yònghù yīng tuǒ shàn bǎohù zìjǐ de zhànghào xìnxī.",
+              "english": "Users should keep their account information secure.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3475
+            }
+          ]
+        },
+        {
+          "id": "w-3476",
+          "hanzi": "账户",
+          "pinyin": "zhànghù",
+          "meaning_en": "bank account",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-3476-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你有银行账户吗？",
+              "pinyin": "Nǐ yǒu yínháng zhànghù ma?",
+              "english": "Do you have a bank account?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3476-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公司将工资直接支付到员工账户。",
+              "pinyin": "Gōngsī jiāng gōngzī zhíjiē zhīfù dào yuángōng zhànghù.",
+              "english": "The company pays salaries directly into employees' accounts.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3476
+            }
+          ]
+        },
+        {
+          "id": "w-3570",
+          "hanzi": "资金",
+          "pinyin": "zījīn",
+          "meaning_en": "funds; capital",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-3570-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "项目还有足够资金吗？",
+              "pinyin": "Xiàngmù hái yǒu zúgòu zījīn ma?",
+              "english": "Does the project have enough funding?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3570-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "政府为新学校建设提供了资金支持。",
+              "pinyin": "Zhèngfǔ wèi xīn xuéxiào jiànshè tígōng le zījīn zhīchí.",
+              "english": "The government provided financial support for building the new school.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3570
+            }
+          ]
+        },
+        {
+          "id": "w-3587",
+          "hanzi": "租金",
+          "pinyin": "zūjīn",
+          "meaning_en": "rent",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-3587-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "每个月租金多少钱？",
+              "pinyin": "Měi gè yuè zūjīn duōshao qián?",
+              "english": "How much is the monthly rent?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3587-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "房屋租金今年有所上涨。",
+              "pinyin": "Fángwū zūjīn jīnnián yǒu suǒ shàngzhǎng.",
+              "english": "Housing rents have increased somewhat this year.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3587
+            }
+          ]
+        },
+        {
+          "id": "w-1258",
+          "hanzi": "共",
+          "pinyin": "gòng",
+          "meaning_en": "in total; altogether",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1258-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "一共多少钱？",
+              "pinyin": "Yí gòng duōshao qián?",
+              "english": "How much altogether?",
+              "teaching_note": "Short Anki-focused spoken use of 共; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1258-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我们共买了十本书。",
+              "pinyin": "Wǒmen gòng mǎi le shí běn shū.",
+              "english": "We bought ten books in total.",
+              "teaching_note": "Plain descriptive or narrative use of 共; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1258
+            }
+          ]
+        },
+        {
+          "id": "w-1684",
+          "hanzi": "受不了",
+          "pinyin": "shòubuliǎo",
+          "meaning_en": "can't stand; can't bear",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-1684-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我受不了了！",
+              "pinyin": "Wǒ shòubuliǎo le!",
+              "english": "I can't take it anymore!",
+              "teaching_note": "Short Anki-focused spoken use of 受不了; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1684-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他太累了，已经受不了了。",
+              "pinyin": "Tā tài lèi le, yǐjīng shòubuliǎo le.",
+              "english": "He’s so tired he can’t take it anymore.",
+              "teaching_note": "Written use of 受不了; editorial revision, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1684
+            }
+          ]
+        },
+        {
+          "id": "w-1870",
+          "hanzi": "意见",
+          "pinyin": "yìjiàn",
+          "meaning_en": "opinion; suggestion",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1870-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你有什么意见？",
+              "pinyin": "Nǐ yǒu shénme yìjiàn?",
+              "english": "Do you have any suggestions?",
+              "teaching_note": "Short Anki-focused spoken use of 意见; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1870-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "每个人对这个问题都有自己的意见。",
+              "pinyin": "Měi ge rén duì zhège wèntí dōu yǒu zìjǐ de yìjiàn.",
+              "english": "Everyone has their own opinion about this issue.",
+              "teaching_note": "Plain descriptive or narrative use of 意见; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1870
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 保险 (bǎoxiǎn)",
+        "explanation": "保险 (bǎoxiǎn) means “insurance; safe” (noun).",
+        "example_id": "ex-2028-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 成本 (chéngběn)",
+        "explanation": "成本 (chéngběn) means “(manufacturing, production etc) costs” (noun).",
+        "example_id": "ex-2136-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2028-1",
+      "ex-2136-1",
+      "ex-2209-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What childhood habit is mentioned in paragraph 2 as the start of financial sense?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Safely keeping New Year gift money (妥善保管压岁钱).",
+          "explanation": "Paragraph 2 mentions 从小时候父母教我们妥善保管压岁钱开始."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 租金, 押金, and 存款 or 账户.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "租房时我用银行账户里的存款付了押金和首月租金，心里很踏实。",
+          "explanation": "Use rental and banking nouns accurately."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"profit\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "成本",
+              "pinyin": "chéngběn",
+              "meaning_en": "cost"
+            },
+            {
+              "id": "b",
+              "hanzi": "利润",
+              "pinyin": "lìrùn",
+              "meaning_en": "profit"
+            },
+            {
+              "id": "c",
+              "hanzi": "物价",
+              "pinyin": "wùjià",
+              "meaning_en": "prices"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "利润 means profit."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which noun means \"exchange rate\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "汇率",
+              "pinyin": "huìlǜ",
+              "meaning_en": "exchange rate"
+            },
+            {
+              "id": "b",
+              "hanzi": "运费",
+              "pinyin": "yùnfèi",
+              "meaning_en": "shipping fee"
+            },
+            {
+              "id": "c",
+              "hanzi": "押金",
+              "pinyin": "yājīn",
+              "meaning_en": "security deposit"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "汇率 means exchange rate."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which noun means \"bank/financial account\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "账号",
+              "pinyin": "zhànghào",
+              "meaning_en": "account ID"
+            },
+            {
+              "id": "b",
+              "hanzi": "账户",
+              "pinyin": "zhànghù",
+              "meaning_en": "financial account"
+            },
+            {
+              "id": "c",
+              "hanzi": "资金",
+              "pinyin": "zījīn",
+              "meaning_en": "funds"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "账户 means bank or financial account."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Setting a Budget for Renting and Online Shopping",
+        "context_en": "Two friends discuss apartment rent and deposit, bank accounts, and keeping living expenses reasonable.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近物价涨了一点儿，我打算算一算每月的花费，控制一下不必要的消费。",
+            "pinyin": "Zuìjìn wùjià zhǎng le yìdiǎnr, wǒ dǎsuàn suàn yi suàn měiyuè de huāfèi, kòngzhì yíxià bú bìyào de xiāofèi.",
+            "english": "Prices rose a bit lately, so I plan to calculate my monthly expenses and rein in unnecessary spending."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "我也是！尤其是房子的租金和押金是大头，幸好我平时在银行账户里留了一笔存款。",
+            "pinyin": "Wǒ yě shì! Yóuqí shì fángzi de zūjīn hé yājīn shì dàtóu, xìnghǎo wǒ píngshí zài yínháng zhànghù lǐ liú le yì bǐ cúnkuǎn.",
+            "english": "Me too! Especially apartment rent and deposit are the biggest items; luckily I usually keep some savings in my bank account."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "对了，前几天我海淘买书，还得看汇率、算运费和税，加起来比原来售价高了不少。",
+            "pinyin": "Duìle, qián jǐ tiān wǒ hǎitáo mǎishū, hái děi kàn huìlǜ, suàn yùnfèi hé shuì, jiā qǐlái bǐ yuánlái shòujià gāo le bùshǎo.",
+            "english": "By the way, a few days ago I bought books from abroad and had to check the exchange rate and calculate shipping and tax—altogether it was quite a bit higher than the original selling price."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "真的！不过只要保持良好的个人信用，年底还可以把压岁钱和奖金存起来当应急资金，买份基础保险也很安心。",
+            "pinyin": "Zhēn de! Búguò zhǐyào bǎochí liánghǎo de gèrén xìnyòng, niándǐ hái kěyǐ bǎ yāsuìqián hé jiǎngjīn cún qǐlái dāng yìngjí zījīn, mǎi fèn jīchǔ bǎoxiǎn yě hěn ānxīn.",
+            "english": "True! Still, as long as you keep good personal credit, at year-end you can save New Year money and bonuses as emergency funds—and buying basic insurance gives peace of mind too."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Calculating business math: 成本 / 售价 / 利润",
+          "explanation_en": "Use 降低成本 (\"lower costs\"), 提高/调整售价 (\"set selling price\"), and 获得利润 (\"earn profit\").",
+          "pattern_hanzi": "控制 + 成本 / 合理 + 售价 / 保证 + 利润",
+          "pattern_pinyin": "kòngzhì + chéngběn / hélǐ + shòujià / bǎozhèng + lìrùn",
+          "pattern_pseudo_translation": "control + costs / reasonable + selling price / ensure + profit",
+          "examples": [
+            {
+              "hanzi": "如果原材料成本上升而售价不变，利润就会减少。",
+              "pinyin": "Rúguǒ yuáncáiliào chéngběn shàngshēng ér shòujià bú biàn, lìrùn jiù huì jiǎnshǎo.",
+              "english": "If raw material costs rise while the selling price stays the same, profits will shrink."
+            },
+            {
+              "hanzi": "创业初期资金有限，每一笔花费都要精打细算。",
+              "pinyin": "Chuàngyè chūqī zījīn yǒuxiàn, měi yì bǐ huāfèi dōu yào jīngdǎ-xìsuàn.",
+              "english": "In the early stage of a startup, funds are limited, so every expense must be carefully budgeted."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Distinguishing 账号 vs. 账户 and 押金 vs. 租金",
+          "explanation_en": "账号 is the account ID/number you type in (输入账号); 账户 is the financial account holding money (银行账户); 押金 is refundable deposit; 租金 is ongoing rent.",
+          "pattern_hanzi": "登录 + 账号 / 银行 + 账户 / 退还 + 押金",
+          "pattern_pinyin": "dēnglù + zhànghào / yínháng + zhànghù / tuìhuán + yājīn",
+          "pattern_pseudo_translation": "login + account ID / bank + account / refund + deposit",
+          "examples": [
+            {
+              "hanzi": "请核对收款账户和账号，别转错钱了。",
+              "pinyin": "Qǐng héduì shōukuǎn zhànghù hé zhànghào, bié zhuǎncuò qián le.",
+              "english": "Please verify the receiving account and account number so you don’t transfer money to the wrong place."
+            },
+            {
+              "hanzi": "退房时只要设施完好，房东就会退还全部押金。",
+              "pinyin": "Tuìfáng shí zhǐyào shèshī wánhǎo, fángdōng jiù huì tuìhuán quánbù yājīn.",
+              "english": "When moving out, as long as the facilities are intact, the landlord refunds the full security deposit."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 保险, 汇率, 消费, 消费者, and 信用.",
+        "model": {
+          "hanzi": "作为消费者，我们要学会看清价格和售后服务。",
+          "pinyin": "Zuòwéi xiāofèizhě, wǒmen yào xuéhuì kànqīng jiàgé hé shòuhòu fúwù.",
+          "english": "As consumers, we need to learn to look clearly at prices and after-sales service."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say before traveling abroad, check the exchange rate and buy travel insurance.",
+            "model_answer": {
+              "hanzi": "出国旅行前，最好先查一下汇率，再买一份旅行保险。",
+              "pinyin": "Chūguó lǚxíng qián, zuìhǎo xiān chá yíxià huìlǜ, zài mǎi yí fèn lǚxíng bǎoxiǎn.",
+              "english": "Before traveling abroad, it’s best to check the exchange rate and buy travel insurance."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say personal credit is very important when applying for loans or renting.",
+            "model_answer": {
+              "hanzi": "无论租房还是贷款，良好的个人信用都非常重要。",
+              "pinyin": "Wúlùn zūfáng háishi dàikuǎn, liánghǎo de gèrén xìnyòng dōu fēicháng zhòngyào.",
+              "english": "Whether renting an apartment or taking a loan, good personal credit is very important."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say if the order reaches ninety-nine yuan, shipping is free.",
+            "model_answer": {
+              "hanzi": "订单满九十九元就可以免运费。",
+              "pinyin": "Dìngdān mǎn jiǔshíjiǔ yuán jiù kěyǐ miǎn yùnfèi.",
+              "english": "Orders over 99 yuan qualify for free shipping."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Smart Habits for Young Earners",
+        "paragraphs": [
+          {
+            "hanzi": "很多年轻人刚工作不久，面对房租租金、日常物价和各种消费诱惑，常常到月底才发现存款所剩无几。其实，养成记账习惯并不难：先把每月固定花费如水电、运费和保险算清楚，再把剩下的资金存进专门账户。",
+            "pinyin": "Hěn duō niánqīngrén gāng gōngzuò bùjiǔ, miànduì fángzū zūjīn, rìcháng wùjià hé gèzhǒng xiāofèi yòuhuò, chángcháng dào yuèdǐ cái fāxiàn cúnkuǎn suǒshèng wújǐ. Qíshí, yǎngchéng jìzhàng xíguàn bìng bù nán: xiān bǎ měiyuè gùdìng huāfèi rú shuǐdiàn, yùnfèi hé bǎoxiǎn suàn qīngchu, zài bǎ shèngxià de zījīn cúnjìn zhuānmén zhànghù.",
+            "english": "Many young people who just started working face rent, daily prices, and all kinds of spending temptations, often realizing at month’s end that little savings remain. Actually, forming a budgeting habit isn’t hard: first tally fixed monthly costs like utilities, shipping, and insurance, then put remaining funds into a dedicated account."
+          },
+          {
+            "hanzi": "理性的消费者不仅看商品的售价，还会考虑长期价值，并重视维护个人信用。从小时候父母教我们妥善保管压岁钱开始，到成年后依法纳税、合理理财，每一步都在帮自己建立更稳健的未来。",
+            "pinyin": "Lǐxìng de xiāofèizhě bùjǐn kàn shāngpǐn de shòujià, hái huì kǎolǜ chángqī jiàzhí, bìng zhòngshì wéihù gèrén xìnyòng. Cóng xiǎoshíhou fùmǔ jiāo wǒmen tuǒshàn bǎoguǎn yāsuìqián kāishǐ, dào chéngnián hòu yīfǎ nàshuì, hélǐ lǐcái, měi yí bù dōu zài bāng zìjǐ jiànlì gèng wěnjiàn de wèilái.",
+            "english": "Rational consumers look not only at selling price, but also consider long-term value and prioritize protecting personal credit. From childhood when parents taught us to safeguard New Year gift money, to paying taxes lawfully and managing finances sensibly as adults, every step builds a steadier future."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What two steps make budgeting easy according to paragraph 1?",
+            "answer_en": "First calculate fixed monthly expenses (utilities, shipping, insurance), then deposit remaining funds into a dedicated account."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What do rational consumers look at besides selling price?",
+            "answer_en": "Long-term value and maintaining personal credit."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Share a tip for managing monthly expenses using 租金, 存款, 消费, and 账户.",
+          "model_answer": {
+            "hanzi": "我每月发工资后，会先付清租金，再留出一部分存款放进单独的银行账户，剩下的才用来日常消费。",
+            "pinyin": "Wǒ měiyuè fā gōngzī hòu, huì xiān fùqīng zūjīn, zài liúchū yí bùfen cúnkuǎn fàngjìn dāndú de yínháng zhànghù, shèngxià de cái yònglái rìcháng xiāofèi.",
+            "english": "After getting paid each month, I first pay rent, set aside savings into a separate bank account, and use only the rest for daily spending."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Talk about online shopping fees or business pricing using 售价, 运费, 税, or 成本.",
+          "model_answer": {
+            "hanzi": "买国外商品时不能只看标出的售价，还要算上运费和税费，有时候加上这些总花费就高多了。",
+            "pinyin": "Mǎi guówài shāngpǐn shí bù néng zhǐ kàn biāochū de shòujià, hái yào suànshàng yùnfèi hé shuìfèi, yǒu shíhou jiāshàng zhèxiē zǒng huāfèi jiù gāo duō le.",
+            "english": "When buying foreign goods you can’t just look at the listed price—you also have to add shipping and taxes, which can make total spending much higher."
+          }
+        }
+      ],
+      "common_pitfall": "压岁钱 (yāsuìqián) specifically refers to lucky money given to children/unmarried youth by elders during Chinese New Year, not general pocket money.",
+      "pronunciation_focus": "汇率 (huìlǜ) ends in ü (lǜ); 账户 (zhànghù) and 账号 (zhànghào) share fourth-tone 账.",
+      "review": {
+        "can_do": [
+          "Discuss costs, prices, profits, and taxes.",
+          "Distinguish 账号, 账户, 存款, 押金, and 租金.",
+          "Talk about consumer habits and personal credit."
+        ],
+        "entry_ids": [
+          2028,
+          2136,
+          2209,
+          2494,
+          2512,
+          2708,
+          3054,
+          3072,
+          3215,
+          3262,
+          3263,
+          3285,
+          3320,
+          3322,
+          3438,
+          3475,
+          3476,
+          3570,
+          3587
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-finance-budgets-and-value--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-finance-budgets-and-value--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-finance-budgets-and-value--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-finance-budgets-and-value--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Calculating business math: 成本 / 售价 / 利润",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-finance-budgets-and-value--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Distinguishing 账号 vs. 账户 and 押金 vs. 租金",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-finance-budgets-and-value--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-finance-budgets-and-value--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say before traveling abroad, check the exchange rate and buy travel insurance.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-finance-budgets-and-value--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say personal credit is very important when applying for loans or renting.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-finance-budgets-and-value--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say if the order reaches ninety-nine yuan, shipping is free.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-finance-budgets-and-value--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-finance-budgets-and-value--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What two steps make budgeting easy according to paragraph 1?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-finance-budgets-and-value--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What do rational consumers look at besides selling price?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-finance-budgets-and-value--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-finance-budgets-and-value--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Share a tip for managing monthly expenses using 租金, 存款, 消费, and 账户.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-finance-budgets-and-value--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Talk about online shopping fees or business pricing using 售价, 运费, 税, or 成本.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-finance-budgets-and-value--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-finance-budgets-and-value--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-finance-budgets-and-value--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-finance-budgets-and-value--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-finance-budgets-and-value--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-finance-budgets-and-value--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"profit\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-finance-budgets-and-value--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"exchange rate\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-finance-budgets-and-value--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"bank/financial account\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-finance-budgets-and-value--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-finance-budgets-and-value--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 24
+}

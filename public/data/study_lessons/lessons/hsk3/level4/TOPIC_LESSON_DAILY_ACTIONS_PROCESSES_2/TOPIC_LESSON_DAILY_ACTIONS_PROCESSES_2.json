@@ -1,0 +1,1520 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-progress-reduction-and-repair",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Progress, Reduction & Repair",
+    "subtitle": "Causing, adapting, pausing, growing, and planting",
+    "description": "Talk about achieving results, adapting to new environments, stopping or pausing actions, and growth or decline.",
+    "slug": "hsk4-progress-reduction-and-repair"
+  },
+  "classification": {
+    "primary_topic_id": "daily-actions",
+    "topic_ids": [
+      "daily-actions"
+    ],
+    "tags": [
+      "change",
+      "growth",
+      "adaptation"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "processes-change",
+    "subtopic_ids": [
+      "processes-change"
+    ]
+  },
+  "learning_objectives": [
+    "Express achievement and causation: 取得, 生, 使, and 引起.",
+    "Talk about adapting, filling forms, and planting: 适应, 填写, and 种.",
+    "Describe stopping, pausing, declining, and growing: 停, 停止, 暂停, 下降, 增加, and 增长."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "七": "Characters:七",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "业": "Characters:业",
+    "个": "Characters:个",
+    "为": "Characters:为",
+    "久": "Characters:久",
+    "么": "Characters:么",
+    "之": "Characters:之",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "二": "Characters:二",
+    "于": "Characters:于",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "休": "Characters:休",
+    "会": "Characters:会",
+    "但": "Characters:但",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "修": "Characters:修",
+    "停": "Characters:停",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "入": "Characters:入",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "内": "Characters:内",
+    "再": "Characters:再",
+    "冒": "Characters:冒",
+    "写": "Characters:写",
+    "决": "Characters:决",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "划": "Characters:划",
+    "刚": "Characters:刚",
+    "刻": "Characters:刻",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "化": "Characters:化",
+    "区": "Characters:区",
+    "十": "Characters:十",
+    "半": "Characters:半",
+    "单": "Characters:单",
+    "原": "Characters:原",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "取": "Characters:取",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "台": "Characters:台",
+    "司": "Characters:司",
+    "吃": "Characters:吃",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "听": "Characters:听",
+    "员": "Characters:员",
+    "呢": "Characters:呢",
+    "周": "Characters:周",
+    "啊": "Characters:啊",
+    "因": "Characters:因",
+    "团": "Characters:团",
+    "园": "Characters:园",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "块": "Characters:块",
+    "填": "Characters:填",
+    "增": "Characters:增",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "女": "Characters:女",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "始": "Characters:始",
+    "姓": "Characters:姓",
+    "姨": "Characters:姨",
+    "子": "Characters:子",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "定": "Characters:定",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "居": "Characters:居",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "已": "Characters:已",
+    "年": "Characters:年",
+    "床": "Characters:床",
+    "应": "Characters:应",
+    "度": "Characters:度",
+    "开": "Characters:开",
+    "引": "Characters:引",
+    "张": "Characters:张",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "快": "Characters:快",
+    "怪": "Characters:怪",
+    "息": "Characters:息",
+    "情": "Characters:情",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "户": "Characters:户",
+    "把": "Characters:把",
+    "报": "Characters:报",
+    "提": "Characters:提",
+    "搬": "Characters:搬",
+    "收": "Characters:收",
+    "改": "Characters:改",
+    "效": "Characters:效",
+    "数": "Characters:数",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "日": "Characters:日",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "春": "Characters:春",
+    "是": "Characters:是",
+    "显": "Characters:显",
+    "晚": "Characters:晚",
+    "晰": "Characters:晰",
+    "暂": "Characters:暂",
+    "月": "Characters:月",
+    "服": "Characters:服",
+    "期": "Characters:期",
+    "末": "Characters:末",
+    "本": "Characters:本",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "果": "Characters:果",
+    "树": "Characters:树",
+    "校": "Characters:校",
+    "格": "Characters:格",
+    "止": "Characters:止",
+    "比": "Characters:比",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "注": "Characters:注",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "清": "Characters:清",
+    "温": "Characters:温",
+    "点": "Characters:点",
+    "热": "Characters:热",
+    "爱": "Characters:爱",
+    "爷": "Characters:爷",
+    "狗": "Characters:狗",
+    "率": "Characters:率",
+    "现": "Characters:现",
+    "甚": "Characters:甚",
+    "生": "Characters:生",
+    "申": "Characters:申",
+    "百": "Characters:百",
+    "的": "Characters:的",
+    "盆": "Characters:盆",
+    "目": "Characters:目",
+    "直": "Characters:直",
+    "社": "Characters:社",
+    "种": "Characters:种",
+    "积": "Characters:积",
+    "稍": "Characters:稍",
+    "空": "Characters:空",
+    "立": "Characters:立",
+    "第": "Characters:第",
+    "等": "Characters:等",
+    "简": "Characters:简",
+    "糕": "Characters:糕",
+    "练": "Characters:练",
+    "终": "Characters:终",
+    "经": "Characters:经",
+    "给": "Characters:给",
+    "继": "Characters:继",
+    "绩": "Characters:绩",
+    "续": "Characters:续",
+    "维": "Characters:维",
+    "绿": "Characters:绿",
+    "老": "Characters:老",
+    "至": "Characters:至",
+    "般": "Characters:般",
+    "色": "Characters:色",
+    "花": "Characters:花",
+    "菜": "Characters:菜",
+    "蛋": "Characters:蛋",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "计": "Characters:计",
+    "话": "Characters:话",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "资": "Characters:资",
+    "赛": "Characters:赛",
+    "起": "Characters:起",
+    "车": "Characters:车",
+    "较": "Characters:较",
+    "辆": "Characters:辆",
+    "边": "Characters:边",
+    "过": "Characters:过",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "连": "Characters:连",
+    "适": "Characters:适",
+    "造": "Characters:造",
+    "那": "Characters:那",
+    "邻": "Characters:邻",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "铁": "Characters:铁",
+    "错": "Characters:错",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "间": "Characters:间",
+    "闻": "Characters:闻",
+    "队": "Characters:队",
+    "阳": "Characters:阳",
+    "阿": "Characters:阿",
+    "降": "Characters:降",
+    "院": "Characters:院",
+    "难": "Characters:难",
+    "雨": "Characters:雨",
+    "青": "Characters:青",
+    "面": "Characters:面",
+    "项": "Characters:项",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Action and change verbs covering results, causation, stopping, and growth trends.",
+      "focus": "Compare 停 / 停止 (stop) with 暂停 (pause temporarily), and 增加 (increase in amount) with 增长 (grow over time)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1596",
+          "hanzi": "取得",
+          "pinyin": "qǔdé",
+          "meaning_en": "obtain; achieve",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-1596-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "取得好成绩了吗？",
+              "pinyin": "Qǔdé hǎo chéngjì le ma?",
+              "english": "Did you get good grades?",
+              "teaching_note": "Short Anki-focused spoken use of 取得; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1596-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她终于取得了第一名。",
+              "pinyin": "Tā zhōngyú qǔdé le dì yī míng.",
+              "english": "She finally took first place.",
+              "teaching_note": "Plain descriptive or narrative use of 取得; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1596
+            }
+          ]
+        },
+        {
+          "id": "w-1646",
+          "hanzi": "生",
+          "pinyin": "shēng",
+          "meaning_en": "give birth to; produce",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-1646-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "她快要生孩子了。",
+              "pinyin": "Tā kuàiyào shēng háizi le.",
+              "english": "She's about to have a baby.",
+              "teaching_note": "Short Anki-focused spoken use of 生; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1646-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她去年生了一个女儿。",
+              "pinyin": "Tā qùnián shēng le yí ge nǚ'ér.",
+              "english": "She gave birth to a daughter last year.",
+              "teaching_note": "Plain descriptive or narrative use of 生; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1646
+            }
+          ]
+        },
+        {
+          "id": "w-1666",
+          "hanzi": "使",
+          "pinyin": "shǐ",
+          "meaning_en": "make; cause; enable",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-1666-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这使我很开心。",
+              "pinyin": "Zhè shǐ wǒ hěn kāixīn.",
+              "english": "This makes me happy.",
+              "teaching_note": "Short Anki-focused spoken use of 使; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1666-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这件事使他改变了想法。",
+              "pinyin": "Zhè jiàn shì shǐ tā gǎibiàn le xiǎngfǎ.",
+              "english": "This event made him change his mind.",
+              "teaching_note": "Plain descriptive or narrative use of 使; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1666
+            }
+          ]
+        },
+        {
+          "id": "w-1676",
+          "hanzi": "适应",
+          "pinyin": "shìyìng",
+          "meaning_en": "adapt to; get used to",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-1676-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你适应了吗？",
+              "pinyin": "Nǐ shìyìng le ma?",
+              "english": "Have you adjusted?",
+              "teaching_note": "Short Anki-focused spoken use of 适应; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1676-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他已经适应了这里的生活。",
+              "pinyin": "Tā yǐjīng shìyìng le zhèlǐ de shēnghuó.",
+              "english": "He has already adjusted to life here.",
+              "teaching_note": "Plain descriptive or narrative use of 适应; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1676
+            }
+          ]
+        },
+        {
+          "id": "w-1735",
+          "hanzi": "填写",
+          "pinyin": "tiánxiě",
+          "meaning_en": "fill out; complete a form",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-1735-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "请填写姓名。",
+              "pinyin": "Qǐng tiánxiě xìngmíng.",
+              "english": "Please fill in your name.",
+              "teaching_note": "Short Anki-focused spoken use of 填写; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1735-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生要先填写这张表格。",
+              "pinyin": "Xuéshēng yào xiān tiánxiě zhè zhāng biǎogé.",
+              "english": "Students must first fill out this form.",
+              "teaching_note": "Plain descriptive or narrative use of 填写; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1735
+            }
+          ]
+        },
+        {
+          "id": "w-1739",
+          "hanzi": "停",
+          "pinyin": "tíng",
+          "meaning_en": "stop; halt",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-1739-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "停一下！",
+              "pinyin": "Tíng yíxià!",
+              "english": "Stop for a moment!",
+              "teaching_note": "Short Anki-focused spoken use of 停; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1739-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这辆车在门口停了。",
+              "pinyin": "Zhè liàng chē zài ménkǒu tíng le.",
+              "english": "The car stopped at the entrance.",
+              "teaching_note": "Plain descriptive or narrative use of 停; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1739
+            }
+          ]
+        },
+        {
+          "id": "w-1742",
+          "hanzi": "停止",
+          "pinyin": "tíngzhǐ",
+          "meaning_en": "stop; cease",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-1742-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "请停止说话。",
+              "pinyin": "Qǐng tíngzhǐ shuōhuà.",
+              "english": "Please stop talking.",
+              "teaching_note": "Short Anki-focused spoken use of 停止; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1742-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "比赛因为下雨停止了。",
+              "pinyin": "Bǐsài yīnwèi xià yǔ tíngzhǐ le.",
+              "english": "The match stopped because of rain.",
+              "teaching_note": "Plain descriptive or narrative use of 停止; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1742
+            }
+          ]
+        },
+        {
+          "id": "w-1793",
+          "hanzi": "下降",
+          "pinyin": "xiàjiàng",
+          "meaning_en": "decline; decrease",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-1793-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "温度下降了吗？",
+              "pinyin": "Wēndù xiàjiàng le ma?",
+              "english": "Has the temperature fallen?",
+              "teaching_note": "Short Anki-focused spoken use of 下降; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1793-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "晚上气温会继续下降。",
+              "pinyin": "Wǎnshang qìwēn huì jìxù xiàjiàng.",
+              "english": "The temperature will keep dropping tonight.",
+              "teaching_note": "Plain descriptive or narrative use of 下降; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1793
+            }
+          ]
+        },
+        {
+          "id": "w-1872",
+          "hanzi": "引起",
+          "pinyin": "yǐnqǐ",
+          "meaning_en": "cause; lead to",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-1872-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "是什么引起的？",
+              "pinyin": "Shì shénme yǐnqǐ de?",
+              "english": "What caused it?",
+              "teaching_note": "Short Anki-focused spoken use of 引起; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1872-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这件事引起了大家的注意。",
+              "pinyin": "Zhè jiàn shì yǐnqǐ le dàjiā de zhùyì.",
+              "english": "This incident attracted everyone's attention.",
+              "teaching_note": "Plain descriptive or narrative use of 引起; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1872
+            }
+          ]
+        },
+        {
+          "id": "w-1917",
+          "hanzi": "暂停",
+          "pinyin": "zàntíng",
+          "meaning_en": "pause; suspend",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-1917-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "可以暂停吗？",
+              "pinyin": "Kěyǐ zàntíng ma?",
+              "english": "Can we pause?",
+              "teaching_note": "Short Anki-focused spoken use of 暂停; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1917-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "因为天气不好，比赛暂停了。",
+              "pinyin": "Yīnwèi tiānqì bù hǎo, bǐsài zàntíng le.",
+              "english": "The match was suspended because of bad weather.",
+              "teaching_note": "Plain descriptive or narrative use of 暂停; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1917
+            }
+          ]
+        },
+        {
+          "id": "w-1921",
+          "hanzi": "增加",
+          "pinyin": "zēngjiā",
+          "meaning_en": "increase; add",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-1921-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "人数增加了吗？",
+              "pinyin": "Rénshù zēngjiā le ma?",
+              "english": "Has the number increased?",
+              "teaching_note": "Short Anki-focused spoken use of 增加; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1921-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "今年学校的学生人数增加了。",
+              "pinyin": "Jīnnián xuéxiào de xuéshēng rénshù zēngjiā le.",
+              "english": "The number of students at the school increased this year.",
+              "teaching_note": "Plain descriptive or narrative use of 增加; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1921
+            }
+          ]
+        },
+        {
+          "id": "w-1922",
+          "hanzi": "增长",
+          "pinyin": "zēngzhǎng",
+          "meaning_en": "grow; increase",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-1922-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "工资增长了吗？",
+              "pinyin": "Gōngzī zēngzhǎng le ma?",
+              "english": "Have salaries risen?",
+              "teaching_note": "Short Anki-focused spoken use of 增长; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1922-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家公司的收入一直增长。",
+              "pinyin": "Zhè jiā gōngsī de shōurù yìzhí zēngzhǎng.",
+              "english": "This company's income keeps growing.",
+              "teaching_note": "Plain descriptive or narrative use of 增长; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1922
+            }
+          ]
+        },
+        {
+          "id": "w-1959",
+          "hanzi": "种",
+          "pinyin": "zhòng",
+          "meaning_en": "plant; grow",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-1959-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你种什么？",
+              "pinyin": "Nǐ zhòng shénme?",
+              "english": "What are you growing?",
+              "teaching_note": "Short Anki-focused spoken use of 种; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1959-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "爷爷在院子里种了很多花。",
+              "pinyin": "Yéye zài yuànzi lǐ zhòng le hěn duō huā.",
+              "english": "Grandpa grew many flowers in the yard.",
+              "teaching_note": "Plain descriptive or narrative use of 种; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1959
+            }
+          ]
+        },
+        {
+          "id": "w-0580",
+          "hanzi": "蛋糕",
+          "pinyin": "dàngāo",
+          "meaning_en": "cake",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0580-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "蛋糕好吃吗？",
+              "pinyin": "dàngāo hǎochī ma?",
+              "english": "Is the cake tasty?",
+              "teaching_note": "Short everyday spoken use of 蛋糕."
+            },
+            {
+              "id": "ex-0580-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我们买了一个生日蛋糕。",
+              "pinyin": "wǒmen mǎi le yí ge shēngrì dàngāo.",
+              "english": "We bought a birthday cake.",
+              "teaching_note": "Simple descriptive or narrative use of 蛋糕."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 580
+            }
+          ]
+        },
+        {
+          "id": "w-0745",
+          "hanzi": "老",
+          "pinyin": "lǎo",
+          "meaning_en": "old; aged; longstanding",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "prefix",
+            "adverb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-0745-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这只狗老了吗？",
+              "pinyin": "zhè zhǐ gǒu lǎo le ma?",
+              "english": "Has this dog gotten old?",
+              "teaching_note": "Short everyday spoken use of 老."
+            },
+            {
+              "id": "ex-0745-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "那边的树已经很老了。",
+              "pinyin": "nàbiān de shù yǐjīng hěn lǎo le.",
+              "english": "The tree over there is already very old.",
+              "teaching_note": "Editorially revised for a cumulative HSK 1–3 vocabulary ceiling while preserving the intended headword sense."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 745
+            }
+          ]
+        },
+        {
+          "id": "w-0922",
+          "hanzi": "一般",
+          "pinyin": "yìbān",
+          "meaning_en": "generally; ordinary",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0922-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我一般七点起床。",
+              "pinyin": "wǒ yìbān qī diǎn qǐchuáng.",
+              "english": "I usually get up at seven.",
+              "teaching_note": "Short everyday spoken use of 一般."
+            },
+            {
+              "id": "ex-0922-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "一般来说，春天的天气比较好。",
+              "pinyin": "yìbān lái shuō, chūntiān de tiānqì bǐjiào hǎo.",
+              "english": "Generally speaking, the weather is nicer in spring.",
+              "teaching_note": "Simple descriptive or narrative use of 一般."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 922
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 取得 (qǔdé)",
+        "explanation": "取得 (qǔdé) means “obtain; achieve” (verb).",
+        "example_id": "ex-1596-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 生 (shēng)",
+        "explanation": "生 (shēng) means “give birth to; produce” (verb).",
+        "example_id": "ex-1646-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1596-1",
+      "ex-1646-1",
+      "ex-1666-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "Why did the community ask residents to fill out a form?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "To apply for a small plot of land in the garden to plant flowers or vegetables.",
+          "explanation": "Paragraph 1 states 只要填写一张简单的表格，就可以申请一小块地来种花或种菜."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 适应 and 取得 or 暂停.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "他很快适应了新团队，半年内就取得了出色成绩，连原本暂停的项目也重新开始了。",
+          "explanation": "Use the process verbs with natural objects."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which verb means \"to fill out (a form)\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "填写",
+              "pinyin": "tiánxiě",
+              "meaning_en": "fill out"
+            },
+            {
+              "id": "b",
+              "hanzi": "适应",
+              "pinyin": "shìyìng",
+              "meaning_en": "adapt"
+            },
+            {
+              "id": "c",
+              "hanzi": "暂停",
+              "pinyin": "zàntíng",
+              "meaning_en": "pause"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "填写 means to fill out a form."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb means \"to pause / suspend\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "增长",
+              "pinyin": "zēngzhǎng",
+              "meaning_en": "grow"
+            },
+            {
+              "id": "b",
+              "hanzi": "暂停",
+              "pinyin": "zàntíng",
+              "meaning_en": "pause"
+            },
+            {
+              "id": "c",
+              "hanzi": "取得",
+              "pinyin": "qǔdé",
+              "meaning_en": "obtain"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "暂停 means to pause or suspend temporarily."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which verb means \"to decline / drop\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "下降",
+              "pinyin": "xiàjiàng",
+              "meaning_en": "decline"
+            },
+            {
+              "id": "b",
+              "hanzi": "引起",
+              "pinyin": "yǐnqǐ",
+              "meaning_en": "cause"
+            },
+            {
+              "id": "c",
+              "hanzi": "增加",
+              "pinyin": "zēngjiā",
+              "meaning_en": "increase"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "下降 means to decline or decrease."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Settling Into a New City",
+        "context_en": "Two friends talk about adapting to a new job, pausing a project briefly, and planting flowers on a balcony.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "你刚搬过来不久，现在适应这儿的生活了吗？",
+            "pinyin": "Nǐ gāng bān guòlái bùjiǔ, xiànzài shìyìng zhèr de shēnghuó le ma?",
+            "english": "You just moved here not long ago—have you adapted to life here yet?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "已经适应得差不多了！不过前几天天气变化太快，引起了不少人感冒。",
+            "pinyin": "Yǐjīng shìyìng de chàbuduō le! Búguò qián jǐ tiān tiānqì biànhuà tài kuài, yǐnqǐ le bùshǎo rén gǎnmào.",
+            "english": "I’ve mostly adapted! Though a few days ago the weather changed so fast it caused quite a few people to catch colds."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "难怪户外活动都暂停了。对了，听说你们部门这个月业绩增长很快？",
+            "pinyin": "Nánguài hùwài huódòng dōu zàntíng le. Duìle, tīngshuō nǐmen bùmén zhège yuè yèjì zēngzhǎng hěn kuài?",
+            "english": "No wonder outdoor activities were paused. By the way, I heard your department’s performance grew fast this month?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是啊，新方法使工作效率提高了，大家取得了不错的成绩。周末我还想在阳台种几盆花呢！",
+            "pinyin": "Shì a, xīn fāngfǎ shǐ gōngzuò xiàolǜ tígāo le, dàjiā qǔdé le búcuò de chéngjì. Zhōumò wǒ hái xiǎng zài yángtái zhòng jǐ pén huā ne!",
+            "english": "Yes, the new method made work efficiency rise, and everyone achieved great results. This weekend I also want to plant a few pots of flowers on the balcony!"
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Causing a result with 使 or 引起",
+          "explanation_en": "Use 使 + person/thing + verb/adjective (\"make someone do/feel\") and 引起 + noun (\"cause/arouse interest, illness, attention\").",
+          "pattern_hanzi": "<Cause> + 使 + <Target> + <Result> / 引起 + <Reaction>",
+          "pattern_pinyin": "<Cause> + shǐ + <Target> + <Result> / yǐnqǐ + <Reaction>",
+          "pattern_pseudo_translation": "<Cause> + makes + <Target> + <Result> / causes + <Reaction>",
+          "examples": [
+            {
+              "hanzi": "清晰的计划使新成员很快适应了工作。",
+              "pinyin": "Qīngxī de jìhuà shǐ xīn chéngyuán hěn kuài shìyìng le gōngzuò.",
+              "english": "A clear plan made the new members adapt to the job quickly."
+            },
+            {
+              "hanzi": "这条新闻立刻引起了大家的关注。",
+              "pinyin": "Zhè tiáo xīnwén lìkè yǐnqǐ le dàjiā de guānzhù.",
+              "english": "This piece of news immediately attracted everyone’s attention."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Describing trends with 增加 / 增长 / 下降",
+          "explanation_en": "Use 增加 for adding numbers/items, 增长 for steady growth, and 下降 for dropping levels or quality.",
+          "pattern_hanzi": "<Metric> + 增长 / 增加 / 下降 + (了 + <Amount>)",
+          "pattern_pinyin": "<Metric> + zēngzhǎng / zēngjiā / xiàjiàng + (le + <Amount>)",
+          "pattern_pseudo_translation": "<Metric> + grows / increases / declines + (by <Amount>)",
+          "examples": [
+            {
+              "hanzi": "报名参加比赛的人数今年增加了百分之二十。",
+              "pinyin": "Bàomíng cānjiā bǐsài de rénshù jīnnián zēngjiā le bǎifēnzhī èrshí.",
+              "english": "The number of people signing up for the contest increased by twenty percent this year."
+            },
+            {
+              "hanzi": "如果休息不够，注意力就会明显下降。",
+              "pinyin": "Rúguǒ xiūxi bú gòu, zhùyìlì jiù huì míngxiǎn xiàjiàng.",
+              "english": "If you don’t rest enough, concentration will noticeably decline."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 填写, 停/停止/暂停, and 种.",
+        "model": {
+          "hanzi": "请先填写这张报名表，再交给工作人员。",
+          "pinyin": "Qǐng xiān tiánxiě zhè zhāng bàomíngbiǎo, zài jiāogěi gōngzuò rényuán.",
+          "english": "Please fill out this registration form first, then hand it to the staff."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say the rain stopped and the bus stopped at the gate.",
+            "model_answer": {
+              "hanzi": "雨停了，校车也停在大门口。",
+              "pinyin": "Yǔ tíng le, xiàochē yě tíng zài dàménkǒu.",
+              "english": "The rain stopped, and the school bus also stopped at the main gate."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say because of repairs, subway service is temporarily paused.",
+            "model_answer": {
+              "hanzi": "因为维修，地铁服务暂时停止，请稍等。",
+              "pinyin": "Yīnwèi wéixiū, dìtiě fúwù zànshí tíngzhǐ, qǐng shāoděng.",
+              "english": "Because of maintenance, subway service has stopped temporarily; please wait a moment."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say her aunt planted many green vegetables in the yard.",
+            "model_answer": {
+              "hanzi": "她阿姨在院子里种了不少青菜。",
+              "pinyin": "Tā āyí zài yuànzi lǐ zhòng le bùshǎo qīngcài.",
+              "english": "Her aunt planted quite a lot of green vegetables in the yard."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Community Garden Results",
+        "paragraphs": [
+          {
+            "hanzi": "去年春天，社区决定把一块空地改造成小花园。居民们只要填写一张简单的表格，就可以申请一小块地来种花或种菜。",
+            "pinyin": "Qùnián chūntiān, shèqū juédìng bǎ yí kuài kòngdì gǎizào chéng xiǎo huāyuán. Jūmínmen zhǐyào tiánxiě yì zhāng jiǎndān de biǎogé, jiù kěyǐ shēnqǐng yì xiǎo kuài dì lái zhòng huā huò zhòng cài.",
+            "english": "Last spring, the community decided to turn an empty lot into a small garden. Residents only had to fill out a simple form to apply for a small plot to plant flowers or vegetables."
+          },
+          {
+            "hanzi": "半年以后，花园取得了很好的效果：不仅绿化面积增加了，邻里之间的交流也明显增长，甚至使原本爱生气的老人心情也变好了。",
+            "pinyin": "Bànnián yǐhòu, huāyuán qǔdé le hěn hǎo de xiàoguǒ: bùjǐn lǜhuà miànjī zēngjiā le, línlǐ zhījiān de jiāoliú yě míngxiǎn zēngzhǎng, shènzhì shǐ yuánběn ài shēngqì de lǎorén xīnqíng yě biàn hǎo le.",
+            "english": "Half a year later, the garden achieved great results: not only did the green area increase, but neighborly interaction also grew noticeably, even putting grumpy seniors in a better mood."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What did residents have to do to apply for a small plot?",
+            "answer_en": "Fill out a simple form (填写一张简单的表格)."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What two things increased after half a year?",
+            "answer_en": "The green area and communication between neighbors."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe something new you adapted to using 适应 and 取得.",
+          "model_answer": {
+            "hanzi": "刚开始上大学时我不太适应，但一个学期后不仅习惯了，还取得了好成绩。",
+            "pinyin": "Gāng kāishǐ shàng dàxué shí wǒ bú tài shìyìng, dàn yí ge xuéqī hòu bùjǐn xíguàn le, hái qǔdé le hǎo chéngjì.",
+            "english": "When I first started college I wasn’t used to it, but after one semester I not only adapted, I also achieved good grades."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Mention something that paused or changed recently using 暂停, 下降, or 增加.",
+          "model_answer": {
+            "hanzi": "上个月因为下大雨，户外比赛暂停了一周，但大家的练习热情一点儿没下降。",
+            "pinyin": "Shàng ge yuè yīnwèi xià dàyǔ, hùwài bǐsài zàntíng le yì zhōu, dàn dàjiā de liànxí rèqíng yìdiǎnr méi xiàjiàng.",
+            "english": "Last month because of heavy rain, the outdoor match was paused for a week, but everyone’s enthusiasm didn’t drop at all."
+          }
+        }
+      ],
+      "common_pitfall": "种 is pronounced zhòng (4th tone) as a verb (\"to plant/grow\", e.g., 种花), whereas zhǒng (3rd tone) means \"kind/type/seed\" (这种人).",
+      "pronunciation_focus": "生 (shēng) can mean \"to give birth / produce / raw\", as in 生孩子 or 生气.",
+      "review": {
+        "can_do": [
+          "Express causation with 使 and 引起.",
+          "Talk about forms and planting with 填写 and 种.",
+          "Contrast 停, 停止, 暂停, 增加, 增长, and 下降."
+        ],
+        "entry_ids": [
+          1596,
+          1646,
+          1666,
+          1676,
+          1735,
+          1739,
+          1742,
+          1793,
+          1872,
+          1917,
+          1921,
+          1922,
+          1959
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-progress-reduction-and-repair--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-progress-reduction-and-repair--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-progress-reduction-and-repair--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-progress-reduction-and-repair--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Causing a result with 使 or 引起",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-progress-reduction-and-repair--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Describing trends with 增加 / 增长 / 下降",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-progress-reduction-and-repair--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-progress-reduction-and-repair--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say the rain stopped and the bus stopped at the gate.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-progress-reduction-and-repair--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say because of repairs, subway service is temporarily paused.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-progress-reduction-and-repair--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say her aunt planted many green vegetables in the yard.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-progress-reduction-and-repair--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-progress-reduction-and-repair--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What did residents have to do to apply for a small plot?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-progress-reduction-and-repair--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What two things increased after half a year?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-progress-reduction-and-repair--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-progress-reduction-and-repair--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe something new you adapted to using 适应 and 取得.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-progress-reduction-and-repair--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Mention something that paused or changed recently using 暂停, 下降, or 增加.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-progress-reduction-and-repair--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-progress-reduction-and-repair--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-progress-reduction-and-repair--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-progress-reduction-and-repair--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-progress-reduction-and-repair--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-progress-reduction-and-repair--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to fill out (a form)\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-progress-reduction-and-repair--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to pause / suspend\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-progress-reduction-and-repair--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to decline / drop\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-progress-reduction-and-repair--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-progress-reduction-and-repair--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

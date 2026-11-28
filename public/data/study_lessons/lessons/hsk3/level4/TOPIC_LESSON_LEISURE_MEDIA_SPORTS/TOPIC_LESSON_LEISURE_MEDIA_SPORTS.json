@@ -1,0 +1,1489 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-sports-and-recreation",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Sports, Fitness & Recreation",
+    "subtitle": "Competitions, ball sports, teams, fans, and winning",
+    "description": "Talk about entering competitions, defeating opponents, volleyball and table tennis, sports teams, fans, and winning.",
+    "slug": "hsk4-sports-and-recreation"
+  },
+  "classification": {
+    "primary_topic_id": "leisure-media",
+    "topic_ids": [
+      "leisure-media"
+    ],
+    "tags": [
+      "sports",
+      "competition",
+      "games"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "sports-recreation",
+    "subtopic_ids": [
+      "sports-recreation"
+    ]
+  },
+  "learning_objectives": [
+    "Talk about tournaments and competition: 参赛, 大赛, 打败, 竞争, 赢, and 赢得.",
+    "Name sports, teams, and venues: 操场, 队, 排球, 乒乓球, 球队, and 球迷.",
+    "Use 功夫 to talk about skill, effort, or martial arts."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "世": "Characters:世",
+    "业": "Characters:业",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "举": "Characters:举",
+    "么": "Characters:么",
+    "乒": "Characters:乒",
+    "乓": "Characters:乓",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "争": "Characters:争",
+    "事": "Characters:事",
+    "互": "Characters:互",
+    "些": "Characters:些",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "他": "Characters:他",
+    "们": "Characters:们",
+    "伍": "Characters:伍",
+    "众": "Characters:众",
+    "会": "Characters:会",
+    "位": "Characters:位",
+    "体": "Characters:体",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "促": "Characters:促",
+    "信": "Characters:信",
+    "傍": "Characters:傍",
+    "儿": "Characters:儿",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "共": "Characters:共",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "军": "Characters:军",
+    "冠": "Characters:冠",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "办": "Characters:办",
+    "功": "Characters:功",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "努": "Characters:努",
+    "十": "Characters:十",
+    "午": "Characters:午",
+    "即": "Characters:即",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "友": "Characters:友",
+    "发": "Characters:发",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "司": "Characters:司",
+    "各": "Characters:各",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "员": "Characters:员",
+    "周": "Characters:周",
+    "呼": "Characters:呼",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "哪": "Characters:哪",
+    "喜": "Characters:喜",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "基": "Characters:基",
+    "声": "Characters:声",
+    "备": "Characters:备",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "夫": "Characters:夫",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "始": "Characters:始",
+    "学": "Characters:学",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "对": "Characters:对",
+    "尊": "Characters:尊",
+    "就": "Characters:就",
+    "局": "Characters:局",
+    "己": "Characters:己",
+    "市": "Characters:市",
+    "希": "Characters:希",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "并": "Characters:并",
+    "度": "Characters:度",
+    "开": "Characters:开",
+    "强": "Characters:强",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忠": "Characters:忠",
+    "态": "Characters:态",
+    "性": "Characters:性",
+    "总": "Characters:总",
+    "情": "Characters:情",
+    "想": "Characters:想",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "所": "Characters:所",
+    "手": "Characters:手",
+    "打": "Characters:打",
+    "拼": "Characters:拼",
+    "挥": "Characters:挥",
+    "掉": "Characters:掉",
+    "掌": "Characters:掌",
+    "排": "Characters:排",
+    "搏": "Characters:搏",
+    "操": "Characters:操",
+    "支": "Characters:支",
+    "断": "Characters:断",
+    "时": "Characters:时",
+    "易": "Characters:易",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "望": "Characters:望",
+    "末": "Characters:末",
+    "本": "Characters:本",
+    "机": "Characters:机",
+    "来": "Characters:来",
+    "校": "Characters:校",
+    "棒": "Characters:棒",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "歌": "Characters:歌",
+    "正": "Characters:正",
+    "步": "Characters:步",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "水": "Characters:水",
+    "没": "Characters:没",
+    "油": "Characters:油",
+    "泉": "Characters:泉",
+    "满": "Characters:满",
+    "激": "Characters:激",
+    "点": "Characters:点",
+    "烈": "Characters:烈",
+    "热": "Characters:热",
+    "然": "Characters:然",
+    "爱": "Characters:爱",
+    "特": "Characters:特",
+    "班": "Characters:班",
+    "球": "Characters:球",
+    "生": "Characters:生",
+    "界": "Characters:界",
+    "瘾": "Characters:瘾",
+    "的": "Characters:的",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "矿": "Characters:矿",
+    "站": "Characters:站",
+    "竞": "Characters:竞",
+    "第": "Characters:第",
+    "算": "Characters:算",
+    "系": "Characters:系",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "终": "Characters:终",
+    "绩": "Characters:绩",
+    "者": "Characters:者",
+    "职": "Characters:职",
+    "育": "Characters:育",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "良": "Characters:良",
+    "花": "Characters:花",
+    "苦": "Characters:苦",
+    "虽": "Characters:虽",
+    "行": "Characters:行",
+    "要": "Characters:要",
+    "观": "Characters:观",
+    "认": "Characters:认",
+    "训": "Characters:训",
+    "识": "Characters:识",
+    "谁": "Characters:谁",
+    "败": "Characters:败",
+    "赛": "Characters:赛",
+    "赢": "Characters:赢",
+    "起": "Characters:起",
+    "足": "Characters:足",
+    "跑": "Characters:跑",
+    "路": "Characters:路",
+    "踢": "Characters:踢",
+    "轻": "Characters:轻",
+    "输": "Characters:输",
+    "边": "Characters:边",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "迷": "Characters:迷",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "队": "Characters:队",
+    "须": "Characters:须",
+    "馆": "Characters:馆"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "HSK 4 sports, competition, and teamwork vocabulary.",
+      "focus": "Contrast 赢 (win a match/game) with 赢得 (win/gain respect, trust, applause, or a championship)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1063",
+          "hanzi": "参赛",
+          "pinyin": "cānsài",
+          "meaning_en": "compete; enter a contest",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "examples": [
+            {
+              "id": "ex-1063-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你要参赛吗？",
+              "pinyin": "Nǐ yào cānsài ma?",
+              "english": "Are you competing?",
+              "teaching_note": "Short Anki-focused spoken use of 参赛; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1063-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他准备参赛并努力练习。",
+              "pinyin": "Tā zhǔnbèi cānsài bìng nǔlì liànxí.",
+              "english": "He is preparing to compete and practicing hard.",
+              "teaching_note": "Plain descriptive or narrative use of 参赛; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1063
+            }
+          ]
+        },
+        {
+          "id": "w-1065",
+          "hanzi": "操场",
+          "pinyin": "cāochǎng",
+          "meaning_en": "sports ground; playground",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "examples": [
+            {
+              "id": "ex-1065-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "去操场跑步吧！",
+              "pinyin": "Qù cāochǎng pǎobù ba!",
+              "english": "Let's run on the sports ground!",
+              "teaching_note": "Short Anki-focused spoken use of 操场; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1065-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生们在操场上踢足球。",
+              "pinyin": "Xuéshēng men zài cāochǎng shàng tī zúqiú.",
+              "english": "The students play soccer on the sports field.",
+              "teaching_note": "Plain descriptive or narrative use of 操场; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1065
+            }
+          ]
+        },
+        {
+          "id": "w-1115",
+          "hanzi": "打败",
+          "pinyin": "dǎbài",
+          "meaning_en": "defeat; beat",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "examples": [
+            {
+              "id": "ex-1115-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们打败他们了！",
+              "pinyin": "Wǒmen dǎbài tāmen le!",
+              "english": "We beat them!",
+              "teaching_note": "Short Anki-focused spoken use of 打败; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1115-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我们的球队打败了他们。",
+              "pinyin": "Wǒmen de qiúduì dǎbài le tāmen.",
+              "english": "Our team defeated them.",
+              "teaching_note": "Plain written/descriptive use of 打败; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1115
+            }
+          ]
+        },
+        {
+          "id": "w-1126",
+          "hanzi": "大赛",
+          "pinyin": "dàsài",
+          "meaning_en": "major contest",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "examples": [
+            {
+              "id": "ex-1126-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "大赛开始了吗？",
+              "pinyin": "Dàsài kāishǐ le ma?",
+              "english": "Has the big competition started?",
+              "teaching_note": "Short Anki-focused spoken use of 大赛; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1126-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校每年举办一次大赛。",
+              "pinyin": "Xuéxiào měi nián jǔbàn yí cì dàsài.",
+              "english": "The school holds a major competition each year.",
+              "teaching_note": "Plain descriptive or narrative use of 大赛; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1126
+            }
+          ]
+        },
+        {
+          "id": "w-1173",
+          "hanzi": "队",
+          "pinyin": "duì",
+          "meaning_en": "team; group",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "classifier"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "examples": [
+            {
+              "id": "ex-1173-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们是一队。",
+              "pinyin": "Wǒmen shì yí duì.",
+              "english": "We're one team.",
+              "teaching_note": "Short Anki-focused spoken use of 队; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1173-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "两队学生正在比赛。",
+              "pinyin": "Liǎng duì xuéshēng zhèngzài bǐsài.",
+              "english": "Two student teams are competing.",
+              "teaching_note": "Plain descriptive or narrative use of 队; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1173
+            }
+          ]
+        },
+        {
+          "id": "w-1256",
+          "hanzi": "功夫",
+          "pinyin": "gōngfu",
+          "meaning_en": "skill; effort",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "examples": [
+            {
+              "id": "ex-1256-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你会中国功夫吗？",
+              "pinyin": "Nǐ huì Zhōngguó gōngfu ma?",
+              "english": "Do you know Chinese kung fu?",
+              "teaching_note": "Short Anki-focused spoken use of 功夫; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1256-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他练了三年功夫。",
+              "pinyin": "Tā liàn le sān nián gōngfu.",
+              "english": "He has trained in martial arts for three years.",
+              "teaching_note": "Plain descriptive or narrative use of 功夫; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1256
+            }
+          ]
+        },
+        {
+          "id": "w-1404",
+          "hanzi": "竞争",
+          "pinyin": "jìngzhēng",
+          "meaning_en": "compete; competition",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "examples": [
+            {
+              "id": "ex-1404-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "谁在竞争？",
+              "pinyin": "Shéi zài jìngzhēng?",
+              "english": "Who is competing?",
+              "teaching_note": "Short Anki-focused spoken use of 竞争; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1404-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "几家公司正在竞争这个机会。",
+              "pinyin": "Jǐ jiā gōngsī zhèngzài jìngzhēng zhège jīhuì.",
+              "english": "Several companies are competing for this opportunity.",
+              "teaching_note": "Plain descriptive or narrative use of 竞争; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1404
+            }
+          ]
+        },
+        {
+          "id": "w-1545",
+          "hanzi": "排球",
+          "pinyin": "páiqiú",
+          "meaning_en": "volleyball",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "examples": [
+            {
+              "id": "ex-1545-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "一起打排球吧！",
+              "pinyin": "Yìqǐ dǎ páiqiú ba!",
+              "english": "Let's play volleyball!",
+              "teaching_note": "Short Anki-focused spoken use of 排球; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1545-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生们下午在操场打排球。",
+              "pinyin": "Xuéshēng men xiàwǔ zài cāochǎng dǎ páiqiú.",
+              "english": "The students play volleyball on the sports field in the afternoon.",
+              "teaching_note": "Plain descriptive or narrative use of 排球; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1545
+            }
+          ]
+        },
+        {
+          "id": "w-1556",
+          "hanzi": "乒乓球",
+          "pinyin": "pīngpāngqiú",
+          "meaning_en": "table tennis",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "examples": [
+            {
+              "id": "ex-1556-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "会打乒乓球吗？",
+              "pinyin": "Huì dǎ pīngpāngqiú ma?",
+              "english": "Can you play table tennis?",
+              "teaching_note": "Short Anki-focused spoken use of 乒乓球; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1556-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们周末一起打乒乓球。",
+              "pinyin": "Tāmen zhōumò yìqǐ dǎ pīngpāngqiú.",
+              "english": "They play table tennis together on weekends.",
+              "teaching_note": "Plain descriptive or narrative use of 乒乓球; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1556
+            }
+          ]
+        },
+        {
+          "id": "w-1591",
+          "hanzi": "球队",
+          "pinyin": "qiúduì",
+          "meaning_en": "sports team",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "examples": [
+            {
+              "id": "ex-1591-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喜欢哪个球队？",
+              "pinyin": "Nǐ xǐhuan nǎge qiúduì?",
+              "english": "Which team do you like?",
+              "teaching_note": "Short Anki-focused spoken use of 球队; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1591-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个球队今年参加了比赛。",
+              "pinyin": "Zhège qiúduì jīnnián cānjiā le bǐsài.",
+              "english": "This team entered the competition this year.",
+              "teaching_note": "Plain descriptive or narrative use of 球队; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1591
+            }
+          ]
+        },
+        {
+          "id": "w-1592",
+          "hanzi": "球迷",
+          "pinyin": "qiúmí",
+          "meaning_en": "sports fan",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "examples": [
+            {
+              "id": "ex-1592-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你是球迷吗？",
+              "pinyin": "Nǐ shì qiúmí ma?",
+              "english": "Are you a sports fan?",
+              "teaching_note": "Short Anki-focused spoken use of 球迷; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1592-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "球迷们都来观看比赛。",
+              "pinyin": "Qiúmí men dōu lái guānkàn bǐsài.",
+              "english": "Fans came to watch the match.",
+              "teaching_note": "Plain descriptive or narrative use of 球迷; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1592
+            }
+          ]
+        },
+        {
+          "id": "w-1874",
+          "hanzi": "赢",
+          "pinyin": "yíng",
+          "meaning_en": "win; succeed",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "examples": [
+            {
+              "id": "ex-1874-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们赢了！",
+              "pinyin": "Wǒmen yíng le!",
+              "english": "We won!",
+              "teaching_note": "Short Anki-focused spoken use of 赢; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1874-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们在比赛中赢了。",
+              "pinyin": "Tāmen zài bǐsài zhōng yíng le.",
+              "english": "They won the competition.",
+              "teaching_note": "Plain descriptive or narrative use of 赢; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1874
+            }
+          ]
+        },
+        {
+          "id": "w-1875",
+          "hanzi": "赢得",
+          "pinyin": "yíngdé",
+          "meaning_en": "win; gain",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "examples": [
+            {
+              "id": "ex-1875-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他赢得了什么？",
+              "pinyin": "Tā yíngdé le shénme?",
+              "english": "What did he win?",
+              "teaching_note": "Short Anki-focused spoken use of 赢得; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1875-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她赢得了大家的尊重。",
+              "pinyin": "Tā yíngdé le dàjiā de zūnzhòng.",
+              "english": "She earned everyone's respect.",
+              "teaching_note": "Plain descriptive or narrative use of 赢得; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1875
+            }
+          ]
+        },
+        {
+          "id": "w-0507",
+          "hanzi": "班级",
+          "pinyin": "bānjí",
+          "meaning_en": "class; class group",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0507-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你在哪个班级？",
+              "pinyin": "nǐ zài nǎge bānjí?",
+              "english": "Which class are you in?",
+              "teaching_note": "Short everyday spoken use of 班级."
+            },
+            {
+              "id": "ex-0507-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我们班级有三十名学生。",
+              "pinyin": "wǒmen bānjí yǒu sān shí míng xuéshēng.",
+              "english": "Our class has thirty students.",
+              "teaching_note": "Simple descriptive or narrative use of 班级."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 507
+            }
+          ]
+        },
+        {
+          "id": "w-0742",
+          "hanzi": "矿泉水",
+          "pinyin": "kuàngquánshuǐ",
+          "meaning_en": "bottled mineral water",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0742-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "来点儿矿泉水吧。",
+              "pinyin": "lái diǎnr kuàngquánshuǐ ba.",
+              "english": "Let's have some mineral water.",
+              "teaching_note": "Editorially revised for a cumulative HSK 1–3 vocabulary ceiling while preserving the intended headword sense."
+            },
+            {
+              "id": "ex-0742-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他买了一些矿泉水。",
+              "pinyin": "tā mǎi le yìxiē kuàngquánshuǐ.",
+              "english": "He bought some mineral water.",
+              "teaching_note": "Editorially revised for a cumulative HSK 1–3 vocabulary ceiling while preserving the intended headword sense."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 742
+            }
+          ]
+        },
+        {
+          "id": "w-0859",
+          "hanzi": "同事",
+          "pinyin": "tóngshì",
+          "meaning_en": "colleague; coworker",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0859-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你认识我的同事吗？",
+              "pinyin": "nǐ rènshi wǒ de tóngshì ma?",
+              "english": "Do you know my colleague?",
+              "teaching_note": "Short everyday spoken use of 同事."
+            },
+            {
+              "id": "ex-0859-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他的同事都很热情。",
+              "pinyin": "tā de tóngshì dōu hěn rèqíng.",
+              "english": "His coworkers are all friendly.",
+              "teaching_note": "Simple descriptive or narrative use of 同事."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 859
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 参赛 (cānsài)",
+        "explanation": "参赛 (cānsài) means “compete; enter a contest” (verb).",
+        "example_id": "ex-1063-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 操场 (cāochǎng)",
+        "explanation": "操场 (cāochǎng) means “sports ground; playground” (noun).",
+        "example_id": "ex-1065-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1063-1",
+      "ex-1065-1",
+      "ex-1115-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "According to paragraph 2, when is real skill (功夫) built?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "In daily practice (在平时).",
+          "explanation": "Paragraph 2 opens with 其实，真正的功夫都下在平时."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 参赛, 打败, and 赢得.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "这是他第一次参赛，没想到一路打败了强手，最终赢得了冠军。",
+          "explanation": "Use the competition verbs in sequence."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"table tennis\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "排球",
+              "pinyin": "páiqiú",
+              "meaning_en": "volleyball"
+            },
+            {
+              "id": "b",
+              "hanzi": "乒乓球",
+              "pinyin": "pīngpāngqiú",
+              "meaning_en": "table tennis"
+            },
+            {
+              "id": "c",
+              "hanzi": "球队",
+              "pinyin": "qiúduì",
+              "meaning_en": "sports team"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "乒乓球 means table tennis."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb means \"to defeat / beat\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "打败",
+              "pinyin": "dǎbài",
+              "meaning_en": "defeat"
+            },
+            {
+              "id": "b",
+              "hanzi": "参赛",
+              "pinyin": "cānsài",
+              "meaning_en": "compete"
+            },
+            {
+              "id": "c",
+              "hanzi": "竞争",
+              "pinyin": "jìngzhēng",
+              "meaning_en": "compete"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "打败 means to defeat or beat an opponent."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which noun means \"sports fan\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "操场",
+              "pinyin": "cāochǎng",
+              "meaning_en": "sports ground"
+            },
+            {
+              "id": "b",
+              "hanzi": "球迷",
+              "pinyin": "qiúmí",
+              "meaning_en": "sports fan"
+            },
+            {
+              "id": "c",
+              "hanzi": "大赛",
+              "pinyin": "dàsài",
+              "meaning_en": "major contest"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "球迷 means sports fan."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Cheering for the School Volleyball Team",
+        "context_en": "Two students talk on the sports ground about an upcoming volleyball match and table tennis practice.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "下周市里举行大学生排球大赛，咱们学校的球队也要参赛了！",
+            "pinyin": "Xiàzhōu shìlǐ jǔxíng dàxuéshēng páiqiú dàsài, zánmen xuéxiào de qiúduì yě yào cānsài le!",
+            "english": "Next week the city is holding a university volleyball tournament, and our school team is competing too!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "太棒了！我可是咱们队的忠实球迷，每天都看他们在操场上苦练功夫。",
+            "pinyin": "Tài bàng le! Wǒ kěshì zánmen duì de zhōngshí qiúmí, měitiān dōu kàn tāmen zài cāochǎng shàng kǔliàn gōngfu.",
+            "english": "Awesome! I’m a loyal fan of our team—every day I watch them train hard on the sports ground."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "今年各队实力都很强，竞争特别激烈，想打败对手可不容易。",
+            "pinyin": "Jīnniān gè duì shílì dōu hěn qiáng, jìngzhēng tèbié jīliè, xiǎng dǎbài duìshǒu kě bù róngyì.",
+            "english": "This year every team is strong and the competition is fierce; beating the opponents won’t be easy."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "没关系，只要发挥出水平，就算没赢下全部比赛，也能赢得观众的掌声！对了，一会儿咱们打会儿乒乓球吧？",
+            "pinyin": "Méiguānxi, zhǐyào fāhuī chū shuǐpíng, jiùsuàn méi yíngxià quánbù bǐsài, yě néng yíngdé guānzhòng de zhǎngshēng! Duìle, yíhuìr zánmen dǎ huìr pīngpāngqiú ba?",
+            "english": "No worries—as long as they play to their level, even if they don’t win every match, they’ll win the audience’s applause! By the way, shall we play table tennis in a bit?"
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Competing and winning with 参赛 / 打败 / 赢 / 赢得",
+          "explanation_en": "Use 参赛 for entering a contest, 打败 + opponent for defeating someone, 赢 for winning a match, and 赢得 + abstract noun (掌声, 尊重, 冠军) for winning/gaining.",
+          "pattern_hanzi": "<Team> + 打败了 + <Opponent>，赢得了 + <Prize / Praise>",
+          "pattern_pinyin": "<Team> + dǎbài le + <Opponent>, yíngdé le + <Prize / Praise>",
+          "pattern_pseudo_translation": "<Team> + defeated + <Opponent>, won + <Prize / Praise>",
+          "examples": [
+            {
+              "hanzi": "这支年轻的球队打败了去年的冠军，赢得了全场的欢呼。",
+              "pinyin": "Zhè zhī niánqīng de qiúduì dǎbài le qùnián de guànjūn, yíngdé le quánchǎng de huānhū.",
+              "english": "This young team defeated last year’s champions and won cheers from the whole stadium."
+            },
+            {
+              "hanzi": "虽然这次乒乓球比赛竞争很大，他还是有信心赢。",
+              "pinyin": "Suīrán zhè cì pīngpāngqiú bǐsài jìngzhēng hěn dà, tā háishi yǒu xìnxīn yíng.",
+              "english": "Although competition in this table tennis tournament is fierce, he is still confident of winning."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Talking about effort and skill with 功夫",
+          "explanation_en": "功夫 (gōngfu) means both martial arts (\"kung fu\") and time/effort/skill put into something (下功夫, 花功夫).",
+          "pattern_hanzi": "在 + <Skill> + 上 + 下 / 花 + 功夫",
+          "pattern_pinyin": "zài + <Skill> + shàng + xià / huā + gōngfu",
+          "pattern_pseudo_translation": "in + <Skill> + put in + effort",
+          "examples": [
+            {
+              "hanzi": "要想排球打得好，平时必须在基本动作上下功夫。",
+              "pinyin": "Yàoxiǎng páiqiú dǎ de hǎo, píngshí bìxū zài jīběn dòngzuò shàng xià gōngfu.",
+              "english": "To play volleyball well, you must put effort into basic movements."
+            },
+            {
+              "hanzi": "中国功夫在世界各地都有很多爱好者。",
+              "pinyin": "Zhōngguó gōngfu zài shìjiè gèdì dōu yǒu hěn duō àihàozhě.",
+              "english": "Chinese kung fu has many enthusiasts all over the world."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 操场, 队, 球迷, and 大赛.",
+        "model": {
+          "hanzi": "每天傍晚，操场上都有很多学生在跑步或踢球。",
+          "pinyin": "Měitiān bàngwǎn, cāochǎng shàng dōu yǒu hěn duō xuéshēng zài pǎobù huò tīqiú.",
+          "english": "Every evening, many students are running or playing ball on the sports ground."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say thirty teams entered this year’s national contest.",
+            "model_answer": {
+              "hanzi": "今年共有三十支队伍参加了这次全国大赛。",
+              "pinyin": "Jīnniān gòng yǒu sānshí zhī duìwu cānjiā le zhè cì quánguó dàsài.",
+              "english": "A total of thirty teams entered this year’s national tournament."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say excited fans cheered loudly for their favorite team.",
+            "model_answer": {
+              "hanzi": "激动的球迷们大声为自己喜欢的球队加油。",
+              "pinyin": "Jīdòng de qiúmímen dàshēng wèi zìjǐ xǐhuan de qiúduì jiāyóu.",
+              "english": "Excited fans cheered loudly for their favorite team."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say healthy competition pushes every athlete to improve.",
+            "model_answer": {
+              "hanzi": "良性的竞争能促使每位运动员不断进步。",
+              "pinyin": "Liángxìng de jìngzhēng néng cùshǐ měi wèi yùndòngyuán búduàn jìnbù.",
+              "english": "Healthy competition encourages every athlete to keep improving."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Behind Every Victory on the Court",
+        "paragraphs": [
+          {
+            "hanzi": "每次学校举行排球或乒乓球大赛，操场边总是站满了热情的球迷。大家欢呼着为自己的球队加油，希望队员们能打败对手，赢下比赛。",
+            "pinyin": "Měicì xuéxiào jǔxíng páiqiú huò pīngpāngqiú dàsài, cāochǎng biān zǒngshì zhànmǎn le rèqíng de qiúmí. Dàjiā huānhūzhe wèi zìjǐ de qiúduì jiāyóu, xīwàng duìyuánmen néng dǎbài duìshǒu, yíngxià bǐsài.",
+            "english": "Whenever the school holds a volleyball or table tennis tournament, the edge of the sports ground is always packed with enthusiastic fans. Everyone cheers for their team, hoping the players can beat their opponents and win the match."
+          },
+          {
+            "hanzi": "其实，真正的功夫都下在平时。参赛的队员们在竞争中互相学习，即使有时会输掉一两局，他们认真拼搏的态度也赢得了所有人的尊重。",
+            "pinyin": "Qíshí, zhēnzhèng de gōngfu dōu xià zài píngshí. Cānsài de duìyuánmen zài jìngzhēng zhōng hùxiāng xuéxí, jíshǐ yǒu shíhou huì shūdiào yì liǎng jú, tāmen rènzhēn pīnbó de tàidù yě yíngdé le suǒyǒu rén de zūnzhòng.",
+            "english": "Actually, real skill is built in daily practice. Competing players learn from one another amid rivalry; even if they sometimes lose a set or two, their earnest fighting spirit wins everyone’s respect."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "Where do enthusiastic fans stand during school volleyball or table tennis tournaments?",
+            "answer_en": "At the edge of the sports ground (操场边)."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What wins everyone’s respect even when players lose a set or two?",
+            "answer_en": "Their earnest fighting attitude (认真拼搏的态度)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Talk about a sport you enjoy watching or playing using 排球, 乒乓球, 球队, or 球迷.",
+          "model_answer": {
+            "hanzi": "我是个乒乓球球迷，周末常和朋友去体育馆打几局，看职业大赛也特别过瘾。",
+            "pinyin": "Wǒ shì ge pīngpāngqiú qiúmí, zhōumò cháng hé péngyou qù tǐyùguǎn dǎ jǐ jú, kàn zhíyè dàsài yě tèbié guòyǐn.",
+            "english": "I’m a table tennis fan; on weekends I often go to the gym with friends for a few games, and watching pro tournaments is thrilling too."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Describe what it takes to succeed in a competition using 参赛, 竞争, 功夫, and 赢得.",
+          "model_answer": {
+            "hanzi": "想在竞争激烈的大赛中赢得好成绩，参赛前必须下足功夫认真训练。",
+            "pinyin": "Xiǎng zài jìngzhēng jīliè de dàsài zhōng yíngdé hǎo chéngjì, cānsài qián bìxū xiàzú gōngfu rènzhēn xùnliàn.",
+            "english": "To win good results in a fiercely competitive tournament, you must put in solid effort and train seriously before competing."
+          }
+        }
+      ],
+      "common_pitfall": "乒乓球 is pīngpāngqiú (1st + 1st + 2nd), and 球迷 means a fan of ball sports (not just soccer); for fans of a singer, use 歌迷.",
+      "pronunciation_focus": "功夫 is pronounced gōngfu (neutral fu); 参赛 (cānsài) moves from flat 1st tone to falling 4th tone.",
+      "review": {
+        "can_do": [
+          "Talk about entering and winning contests with 参赛, 打败, 赢, and 赢得.",
+          "Name 排球, 乒乓球, 操场, 球队, and 球迷.",
+          "Use 功夫 for skill and effort."
+        ],
+        "entry_ids": [
+          1063,
+          1065,
+          1115,
+          1126,
+          1173,
+          1256,
+          1404,
+          1545,
+          1556,
+          1591,
+          1592,
+          1874,
+          1875
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-sports-and-recreation--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-sports-and-recreation--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-sports-and-recreation--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-sports-and-recreation--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Competing and winning with 参赛 / 打败 / 赢 / 赢得",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-sports-and-recreation--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Talking about effort and skill with 功夫",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-sports-and-recreation--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-sports-and-recreation--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say thirty teams entered this year’s national contest.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-sports-and-recreation--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say excited fans cheered loudly for their favorite team.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-sports-and-recreation--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say healthy competition pushes every athlete to improve.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-sports-and-recreation--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-sports-and-recreation--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: Where do enthusiastic fans stand during school volleyball or table tennis tournaments?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-sports-and-recreation--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What wins everyone’s respect even when players lose a set or two?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-sports-and-recreation--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-sports-and-recreation--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Talk about a sport you enjoy watching or playing using 排球, 乒乓球, 球队, or 球迷.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-sports-and-recreation--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Describe what it takes to succeed in a competition using 参赛, 竞争, 功夫, and 赢得.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-sports-and-recreation--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-sports-and-recreation--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-sports-and-recreation--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-sports-and-recreation--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-sports-and-recreation--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-sports-and-recreation--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"table tennis\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-sports-and-recreation--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to defeat / beat\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-sports-and-recreation--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"sports fan\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-sports-and-recreation--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-sports-and-recreation--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

@@ -1,0 +1,1939 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-body-illness-and-treatment",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Body, Symptoms & Medical Treatment",
+    "subtitle": "Emergency care, hospital visits, flu, allergies, and insomnia",
+    "description": "Talk about staying up late, insomnia, hospital registration, emergency rooms, ambulances, surgery, flu, allergies, muscles, and injuries.",
+    "slug": "hsk5-body-illness-and-treatment"
+  },
+  "classification": {
+    "primary_topic_id": "health-wellbeing",
+    "topic_ids": [
+      "health-wellbeing"
+    ],
+    "tags": [
+      "health",
+      "medical",
+      "hospital"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Navigate hospital care: 病房, 病情, 挂号, 急诊, 救护车, and 手术.",
+    "Discuss symptoms and health habits: 熬夜, 过敏, 呼吸, 肌肉, 疾病, 减肥, 流感, 人体, 伤, 伤害, and 失眠.",
+    "Express treatment and care: 待遇, 当作, 对待, and 泪水."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "二": "Characters:二",
+    "于": "Characters:于",
+    "亏": "Characters:亏",
+    "些": "Characters:些",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "份": "Characters:份",
+    "休": "Characters:休",
+    "会": "Characters:会",
+    "伤": "Characters:伤",
+    "低": "Characters:低",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "供": "Characters:供",
+    "保": "Characters:保",
+    "信": "Characters:信",
+    "做": "Characters:做",
+    "健": "Characters:健",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "入": "Characters:入",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "再": "Characters:再",
+    "冷": "Characters:冷",
+    "减": "Characters:减",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "刚": "Characters:刚",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "刻": "Characters:刻",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "功": "Characters:功",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "劳": "Characters:劳",
+    "医": "Characters:医",
+    "十": "Characters:十",
+    "厨": "Characters:厨",
+    "去": "Characters:去",
+    "又": "Characters:又",
+    "及": "Characters:及",
+    "友": "Characters:友",
+    "反": "Characters:反",
+    "发": "Characters:发",
+    "受": "Characters:受",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "叫": "Characters:叫",
+    "可": "Characters:可",
+    "台": "Characters:台",
+    "号": "Characters:号",
+    "司": "Characters:司",
+    "各": "Characters:各",
+    "合": "Characters:合",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "听": "Characters:听",
+    "吸": "Characters:吸",
+    "员": "Characters:员",
+    "周": "Characters:周",
+    "呼": "Characters:呼",
+    "和": "Characters:和",
+    "咖": "Characters:咖",
+    "响": "Characters:响",
+    "哪": "Characters:哪",
+    "啊": "Characters:啊",
+    "啡": "Characters:啡",
+    "善": "Characters:善",
+    "喝": "Characters:喝",
+    "回": "Characters:回",
+    "因": "Characters:因",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "士": "Characters:士",
+    "备": "Characters:备",
+    "多": "Characters:多",
+    "夜": "Characters:夜",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "夫": "Characters:夫",
+    "失": "Characters:失",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "子": "Characters:子",
+    "季": "Characters:季",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "害": "Characters:害",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "对": "Characters:对",
+    "导": "Characters:导",
+    "就": "Characters:就",
+    "层": "Characters:层",
+    "居": "Characters:居",
+    "工": "Characters:工",
+    "己": "Characters:己",
+    "师": "Characters:师",
+    "带": "Characters:带",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "并": "Characters:并",
+    "幸": "Characters:幸",
+    "应": "Characters:应",
+    "度": "Characters:度",
+    "康": "Characters:康",
+    "建": "Characters:建",
+    "开": "Characters:开",
+    "引": "Characters:引",
+    "张": "Characters:张",
+    "当": "Characters:当",
+    "影": "Characters:影",
+    "往": "Characters:往",
+    "待": "Characters:待",
+    "很": "Characters:很",
+    "律": "Characters:律",
+    "得": "Characters:得",
+    "快": "Characters:快",
+    "怎": "Characters:怎",
+    "急": "Characters:急",
+    "性": "Characters:性",
+    "息": "Characters:息",
+    "患": "Characters:患",
+    "情": "Characters:情",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "懂": "Characters:懂",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "戴": "Characters:戴",
+    "房": "Characters:房",
+    "所": "Characters:所",
+    "手": "Characters:手",
+    "才": "Characters:才",
+    "打": "Characters:打",
+    "把": "Characters:把",
+    "护": "Characters:护",
+    "拉": "Characters:拉",
+    "拨": "Characters:拨",
+    "持": "Characters:持",
+    "挂": "Characters:挂",
+    "排": "Characters:排",
+    "提": "Characters:提",
+    "搬": "Characters:搬",
+    "支": "Characters:支",
+    "改": "Characters:改",
+    "放": "Characters:放",
+    "故": "Characters:故",
+    "效": "Characters:效",
+    "敏": "Characters:敏",
+    "救": "Characters:救",
+    "新": "Characters:新",
+    "族": "Characters:族",
+    "无": "Characters:无",
+    "旦": "Characters:旦",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "易": "Characters:易",
+    "春": "Characters:春",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "普": "Characters:普",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "期": "Characters:期",
+    "术": "Characters:术",
+    "机": "Characters:机",
+    "来": "Characters:来",
+    "果": "Characters:果",
+    "查": "Characters:查",
+    "样": "Characters:样",
+    "检": "Characters:检",
+    "次": "Characters:次",
+    "正": "Characters:正",
+    "段": "Characters:段",
+    "每": "Characters:每",
+    "民": "Characters:民",
+    "水": "Characters:水",
+    "没": "Characters:没",
+    "治": "Characters:治",
+    "注": "Characters:注",
+    "泪": "Characters:泪",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "海": "Characters:海",
+    "深": "Characters:深",
+    "渐": "Characters:渐",
+    "源": "Characters:源",
+    "点": "Characters:点",
+    "炼": "Characters:炼",
+    "热": "Characters:热",
+    "熬": "Characters:熬",
+    "猛": "Characters:猛",
+    "率": "Characters:率",
+    "玩": "Characters:玩",
+    "现": "Characters:现",
+    "班": "Characters:班",
+    "理": "Characters:理",
+    "甚": "Characters:甚",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "畅": "Characters:畅",
+    "留": "Characters:留",
+    "疗": "Characters:疗",
+    "疫": "Characters:疫",
+    "疲": "Characters:疲",
+    "疾": "Characters:疾",
+    "病": "Characters:病",
+    "痛": "Characters:痛",
+    "的": "Characters:的",
+    "直": "Characters:直",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "眠": "Characters:眠",
+    "着": "Characters:着",
+    "睡": "Characters:睡",
+    "福": "Characters:福",
+    "离": "Characters:离",
+    "种": "Characters:种",
+    "科": "Characters:科",
+    "稳": "Characters:稳",
+    "突": "Characters:突",
+    "立": "Characters:立",
+    "站": "Characters:站",
+    "笑": "Characters:笑",
+    "第": "Characters:第",
+    "等": "Characters:等",
+    "粉": "Characters:粉",
+    "紧": "Characters:紧",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "续": "Characters:续",
+    "网": "Characters:网",
+    "罩": "Characters:罩",
+    "老": "Characters:老",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "肉": "Characters:肉",
+    "肌": "Characters:肌",
+    "肥": "Characters:肥",
+    "肯": "Characters:肯",
+    "能": "Characters:能",
+    "脸": "Characters:脸",
+    "腿": "Characters:腿",
+    "自": "Characters:自",
+    "至": "Characters:至",
+    "致": "Characters:致",
+    "良": "Characters:良",
+    "节": "Characters:节",
+    "花": "Characters:花",
+    "药": "Characters:药",
+    "菜": "Characters:菜",
+    "行": "Characters:行",
+    "被": "Characters:被",
+    "要": "Characters:要",
+    "规": "Characters:规",
+    "认": "Characters:认",
+    "让": "Characters:让",
+    "议": "Characters:议",
+    "许": "Characters:许",
+    "设": "Characters:设",
+    "诊": "Characters:诊",
+    "话": "Characters:话",
+    "该": "Characters:该",
+    "说": "Characters:说",
+    "资": "Characters:资",
+    "赶": "Characters:赶",
+    "起": "Characters:起",
+    "跑": "Characters:跑",
+    "身": "Characters:身",
+    "车": "Characters:车",
+    "转": "Characters:转",
+    "边": "Characters:边",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "送": "Characters:送",
+    "适": "Characters:适",
+    "透": "Characters:透",
+    "逐": "Characters:逐",
+    "通": "Characters:通",
+    "遇": "Characters:遇",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "酸": "Characters:酸",
+    "醒": "Characters:醒",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "针": "Characters:针",
+    "错": "Characters:错",
+    "锻": "Characters:锻",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "队": "Characters:队",
+    "防": "Characters:防",
+    "附": "Characters:附",
+    "降": "Characters:降",
+    "院": "Characters:院",
+    "险": "Characters:险",
+    "需": "Characters:需",
+    "非": "Characters:非",
+    "顺": "Characters:顺",
+    "预": "Characters:预",
+    "风": "Characters:风",
+    "食": "Characters:食",
+    "饮": "Characters:饮",
+    "鲜": "Characters:鲜"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "First HSK 5 health lesson covering 21 medical, hospital, and symptom terms.",
+      "focus": "Note 挂号 (\"register at a hospital clinic\"), 急诊 (\"emergency treatment/ER\"), and contrast 对待 (\"treat/handle\" people/matters) with 当作 (\"treat/regard as\") and 待遇 (\"pay/benefits/treatment\")."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2010",
+          "hanzi": "熬夜",
+          "pinyin": "áoyè",
+          "meaning_en": "to stay up late or all night",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2010-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今晚别熬夜了。",
+              "pinyin": "Jīn wǎn bié áoyè le.",
+              "english": "Do not stay up late tonight.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2010-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "经常熬夜会影响健康。",
+              "pinyin": "Jīngcháng áoyè huì yǐngxiǎng jiànkāng.",
+              "english": "Regularly staying up late can affect your health.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2010
+            }
+          ]
+        },
+        {
+          "id": "w-2068",
+          "hanzi": "病房",
+          "pinyin": "bìngfáng",
+          "meaning_en": "ward (of a hospital)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2068-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "病房在哪层？",
+              "pinyin": "Bìngfáng zài nǎ céng?",
+              "english": "Which floor is the hospital ward on?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2068-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "护士带病人进入了新的病房。",
+              "pinyin": "Hùshi dài bìngrén jìnrù le xīn de bìngfáng.",
+              "english": "The nurse took the patient into the new ward.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2068
+            }
+          ]
+        },
+        {
+          "id": "w-2069",
+          "hanzi": "病情",
+          "pinyin": "bìngqíng",
+          "meaning_en": "state of an illness",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2069-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他的病情怎么样？",
+              "pinyin": "Tā de bìngqíng zěnmeyàng?",
+              "english": "How is his condition?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2069-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "经过治疗，病人的病情逐渐好转。",
+              "pinyin": "Jīngguò zhìliáo, bìngrén de bìngqíng zhújiàn hǎozhuǎn.",
+              "english": "After treatment, the patient's condition gradually improved.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2069
+            }
+          ]
+        },
+        {
+          "id": "w-2237",
+          "hanzi": "待遇",
+          "pinyin": "dàiyù",
+          "meaning_en": "pay; treatment; benefits",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2237-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这份工作的待遇怎么样？",
+              "pinyin": "Zhè fèn gōngzuò de dàiyù zěnmeyàng?",
+              "english": "What are the pay and benefits like for this job?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2237-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公司为员工提供良好的工作待遇。",
+              "pinyin": "Gōngsī wèi yuángōng tígōng liánghǎo de gōngzuò dàiyù.",
+              "english": "The company offers employees good compensation and benefits.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2237
+            }
+          ]
+        },
+        {
+          "id": "w-2252",
+          "hanzi": "当作",
+          "pinyin": "dàngzuò",
+          "meaning_en": "to treat as",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2252-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别把玩笑当作真的。",
+              "pinyin": "Bié bǎ wán xiào dàngzuò zhēn de.",
+              "english": "Don't take the joke as the truth.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2252-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "很多人把运动当作生活的一部分。",
+              "pinyin": "Hěn duō rén bǎ yùndòng dàngzuò shēnghuó de yī bùfen.",
+              "english": "Many people regard exercise as part of their lives.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2252
+            }
+          ]
+        },
+        {
+          "id": "w-2307",
+          "hanzi": "对待",
+          "pinyin": "duìdài",
+          "meaning_en": "to treat",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2307-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你为什么这样对待他？",
+              "pinyin": "Nǐ wèi shénme zhèyàng duìdài tā?",
+              "english": "Why are you treating him this way?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2307-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我们应该公平地对待每个人。",
+              "pinyin": "Wǒmen yīnggāi gōngpíng de duìdài měi gèrén.",
+              "english": "We should treat everyone fairly.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2307
+            }
+          ]
+        },
+        {
+          "id": "w-2429",
+          "hanzi": "挂号",
+          "pinyin": "guàhào",
+          "meaning_en": "to register (at a hospital etc)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2429-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "看病要先挂号吗？",
+              "pinyin": "Kànbìng yào xiān guàhào ma?",
+              "english": "Do I need to register before seeing the doctor?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2429-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "患者可通过医院网站提前挂号。",
+              "pinyin": "Huàn zhě kě tōngguò yīyuàn wǎngzhàn tíqián guàhào.",
+              "english": "Patients can register for appointments through the hospital website.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2429
+            }
+          ]
+        },
+        {
+          "id": "w-2456",
+          "hanzi": "过敏",
+          "pinyin": "guòmǐn",
+          "meaning_en": "oversensitive",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2456-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我对花生过敏。",
+              "pinyin": "Wǒ duì huā shēng guòmǐn.",
+              "english": "I'm allergic to peanuts.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2456-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "有过敏反应的人应及时就医。",
+              "pinyin": "Yǒu guòmǐn fǎnyìng de rén yīng jíshí jiù yī.",
+              "english": "People experiencing an allergic reaction should seek medical care promptly.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2456
+            }
+          ]
+        },
+        {
+          "id": "w-2487",
+          "hanzi": "呼吸",
+          "pinyin": "hūxī",
+          "meaning_en": "to breathe",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2487-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "深呼吸，别紧张。",
+              "pinyin": "Shēn hūxī, bié jǐnzhāng.",
+              "english": "Take a deep breath; don't be nervous.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2487-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "适当运动有助于改善呼吸功能。",
+              "pinyin": "Shìdàng yùndòng yǒuzhùyú gǎishàn hūxī gōngnéng.",
+              "english": "Moderate exercise can help improve breathing function.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2487
+            }
+          ]
+        },
+        {
+          "id": "w-2523",
+          "hanzi": "肌肉",
+          "pinyin": "jīròu",
+          "meaning_en": "muscle",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2523-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "运动后肌肉很酸。",
+              "pinyin": "Yùndòng hòu jīròu hěn suān.",
+              "english": "My muscles ache after exercise.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2523-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "长时间不活动可能使肌肉变得无力。",
+              "pinyin": "Cháng shíjiān bù huódòng kěnéng shǐ jīròu biàn de wú lì.",
+              "english": "Long periods of inactivity can weaken muscles.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2523
+            }
+          ]
+        },
+        {
+          "id": "w-2532",
+          "hanzi": "急诊",
+          "pinyin": "jízhěn",
+          "meaning_en": "to give or receive urgent medical treatment",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2532-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我想挂急诊。",
+              "pinyin": "Wǒ xiǎng guà jízhěn.",
+              "english": "I need emergency medical care.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2532-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家医院的急诊全天开放。",
+              "pinyin": "Zhè jiā yīyuàn de jízhěn quán tiān kāifàng.",
+              "english": "The hospital’s emergency department is open around the clock.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2532
+            }
+          ]
+        },
+        {
+          "id": "w-2533",
+          "hanzi": "疾病",
+          "pinyin": "jíbìng",
+          "meaning_en": "disease; sickness; ailment",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2533-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这种疾病严重吗？",
+              "pinyin": "Zhè zhǒng jíbìng yánzhòng ma?",
+              "english": "Is this disease serious?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2533-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "及时预防可以降低一些疾病的发生风险。",
+              "pinyin": "Jíshí yùfáng kěyǐ jiàngdī yìxiē jíbìng de fāshēng fēngxiǎn.",
+              "english": "Timely prevention can reduce the risk of certain diseases.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2533
+            }
+          ]
+        },
+        {
+          "id": "w-2567",
+          "hanzi": "减肥",
+          "pinyin": "jiǎnféi",
+          "meaning_en": "to lose weight",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2567-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你正在减肥吗？",
+              "pinyin": "Nǐ zhèngzài jiǎnféi ma?",
+              "english": "Are you trying to lose weight?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2567-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "合理饮食和运动有助于健康减肥。",
+              "pinyin": "Hélǐ yǐnshí hé yùndòng yǒuzhùyú jiànkāng jiǎnféi.",
+              "english": "A balanced diet and exercise support healthy weight loss.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2567
+            }
+          ]
+        },
+        {
+          "id": "w-2630",
+          "hanzi": "救护车",
+          "pinyin": "jiùhùchē",
+          "meaning_en": "ambulance",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2630-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "救护车来了！",
+              "pinyin": "Jiùhùchē lái le!",
+              "english": "The ambulance has arrived!",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2630-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "受伤人员被救护车送往附近医院。",
+              "pinyin": "Shòushāng rényuán bèi jiùhùchē sòng wǎng fùjìn yīyuàn.",
+              "english": "The injured were taken by ambulance to a nearby hospital.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2630
+            }
+          ]
+        },
+        {
+          "id": "w-2693",
+          "hanzi": "泪水",
+          "pinyin": "lèishuǐ",
+          "meaning_en": "teardrop",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2693-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "她脸上都是泪水。",
+              "pinyin": "Tā liǎn shàng dōu shì lèishuǐ.",
+              "english": "Her face is covered in tears.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2693-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "感动的泪水顺着他的脸流下来。",
+              "pinyin": "Gǎndòng de lèishuǐ shùn zhe tā de liǎn liú xiàlái.",
+              "english": "Tears of emotion ran down his cheeks.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2693
+            }
+          ]
+        },
+        {
+          "id": "w-2735",
+          "hanzi": "流感",
+          "pinyin": "liúgǎn",
+          "meaning_en": "flu; influenza",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2735-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "最近流感多吗？",
+              "pinyin": "Zuìjìn liúgǎn duō ma?",
+              "english": "Has there been much flu recently?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2735-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医生提醒居民注意预防季节性流感。",
+              "pinyin": "Yīshēng tíxǐng jūmín zhùyì yùfáng jìjié xìng liúgǎn.",
+              "english": "Doctors remind residents to prevent seasonal influenza.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2735
+            }
+          ]
+        },
+        {
+          "id": "w-2926",
+          "hanzi": "人体",
+          "pinyin": "réntǐ",
+          "meaning_en": "human body",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2926-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "人体需要水分。",
+              "pinyin": "Réntǐ xūyào shuǐfèn.",
+              "english": "The human body needs water.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2926-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "适当运动有助于保持人体健康。",
+              "pinyin": "Shìdàng yùndòng yǒuzhùyú bǎochí réntǐ jiànkāng.",
+              "english": "Moderate exercise helps maintain human health.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2926
+            }
+          ]
+        },
+        {
+          "id": "w-2956",
+          "hanzi": "伤",
+          "pinyin": "shāng",
+          "meaning_en": "to injure",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2956-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别伤着自己。",
+              "pinyin": "Bié shāng zhe zìjǐ.",
+              "english": "Don't hurt yourself.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2956-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "事故中没有人受重伤。",
+              "pinyin": "Shìgù zhōng méiyǒu rén shòu chóng shāng.",
+              "english": "Nobody was seriously injured in the accident.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2956
+            }
+          ]
+        },
+        {
+          "id": "w-2957",
+          "hanzi": "伤害",
+          "pinyin": "shānghài",
+          "meaning_en": "to injure",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2957-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这样说会伤害她。",
+              "pinyin": "Zhèyàng shuō huì shānghài tā.",
+              "english": "Saying that will hurt her.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2957-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "不当使用设备可能伤害身体健康。",
+              "pinyin": "Bù dāng shǐyòng shèbèi kěnéng shānghài shēntǐ jiànkāng.",
+              "english": "Improper use of equipment may harm one's health.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2957
+            }
+          ]
+        },
+        {
+          "id": "w-3004",
+          "hanzi": "失眠",
+          "pinyin": "shīmián",
+          "meaning_en": "to suffer from insomnia; sleeplessness",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3004-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我昨晚失眠了。",
+              "pinyin": "Wǒ zuó wǎn shīmián le.",
+              "english": "I couldn't sleep last night.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3004-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "长期失眠可能影响人的工作效率和健康。",
+              "pinyin": "Chángqī shīmián kěnéng yǐngxiǎng rén de gōngzuò xiàolǜ hé jiànkāng.",
+              "english": "Long-term insomnia can affect work performance and health.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3004
+            }
+          ]
+        },
+        {
+          "id": "w-3048",
+          "hanzi": "手术",
+          "pinyin": "shǒushù",
+          "meaning_en": "(surgical) operation",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3048-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他的手术顺利吗？",
+              "pinyin": "Tā de shǒushù shùnlì ma?",
+              "english": "Did his surgery go well?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3048-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医生在早上完成了这台手术。",
+              "pinyin": "Yīshēng zài zǎoshang wánchéng le zhè tái shǒushù.",
+              "english": "The doctor completed the operation in the morning.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3048
+            }
+          ]
+        },
+        {
+          "id": "w-1122",
+          "hanzi": "打针",
+          "pinyin": "dǎzhēn",
+          "meaning_en": "get an injection",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1122-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "要打针吗？",
+              "pinyin": "Yào dǎzhēn ma?",
+              "english": "Do I need an injection?",
+              "teaching_note": "Short Anki-focused spoken use of 打针; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1122-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医生给生病的孩子打针。",
+              "pinyin": "Yīshēng gěi shēngbìng de háizi dǎzhēn.",
+              "english": "The doctor gave the sick child an injection.",
+              "teaching_note": "Plain descriptive or narrative use of 打针; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1122
+            }
+          ]
+        },
+        {
+          "id": "w-1131",
+          "hanzi": "大夫",
+          "pinyin": "dàifu",
+          "meaning_en": "doctor (colloquial)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1131-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "大夫在吗？",
+              "pinyin": "Dàifu zài ma?",
+              "english": "Is the doctor here?",
+              "teaching_note": "Short Anki-focused spoken use of 大夫; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1131-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "大夫让病人多休息。",
+              "pinyin": "Dàifu ràng bìngrén duō xiūxi.",
+              "english": "The doctor told the patient to rest more.",
+              "teaching_note": "Plain descriptive or narrative use of 大夫; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1131
+            }
+          ]
+        },
+        {
+          "id": "w-1732",
+          "hanzi": "体检",
+          "pinyin": "tǐjiǎn",
+          "meaning_en": "medical checkup",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1732-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你体检了吗？",
+              "pinyin": "Nǐ tǐjiǎn le ma?",
+              "english": "Have you had a checkup?",
+              "teaching_note": "Short Anki-focused spoken use of 体检; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1732-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公司每年安排大家体检。",
+              "pinyin": "Gōngsī měi nián ānpái dàjiā tǐjiǎn.",
+              "english": "The company arranges annual checkups for everyone.",
+              "teaching_note": "Plain written/descriptive use of 体检; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1732
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 熬夜 (áoyè)",
+        "explanation": "熬夜 (áoyè) means “to stay up late or all night” (verb).",
+        "example_id": "ex-2010-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 病房 (bìngfáng)",
+        "explanation": "病房 (bìngfáng) means “ward (of a hospital)” (noun).",
+        "example_id": "ex-2068-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2010-1",
+      "ex-2068-1",
+      "ex-2069-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do doctors advise NOT treating health as?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "A resource that can be overdrawn (可以透支的资源).",
+          "explanation": "Paragraph 2 says 不要把健康当作可以透支的资源."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 熬夜, 失眠, and 挂号 or 伤害.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "长期熬夜会伤害身体并引起失眠，如果一直不好转就应该及时去医院挂号。",
+          "explanation": "Use health and clinic terms accurately."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which verb means \"to register at a hospital\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "急诊",
+              "pinyin": "jízhěn",
+              "meaning_en": "emergency care"
+            },
+            {
+              "id": "b",
+              "hanzi": "挂号",
+              "pinyin": "guàhào",
+              "meaning_en": "register at hospital"
+            },
+            {
+              "id": "c",
+              "hanzi": "手术",
+              "pinyin": "shǒushù",
+              "meaning_en": "surgery"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "挂号 means to register at a hospital."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb/noun means \"insomnia / sleeplessness\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "失眠",
+              "pinyin": "shīmián",
+              "meaning_en": "insomnia"
+            },
+            {
+              "id": "b",
+              "hanzi": "过敏",
+              "pinyin": "guòmǐn",
+              "meaning_en": "allergy"
+            },
+            {
+              "id": "c",
+              "hanzi": "流感",
+              "pinyin": "liúgǎn",
+              "meaning_en": "flu"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "失眠 means insomnia."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which verb means \"to stay up late\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "减肥",
+              "pinyin": "jiǎnféi",
+              "meaning_en": "lose weight"
+            },
+            {
+              "id": "b",
+              "hanzi": "熬夜",
+              "pinyin": "áoyè",
+              "meaning_en": "stay up late"
+            },
+            {
+              "id": "c",
+              "hanzi": "呼吸",
+              "pinyin": "hūxī",
+              "meaning_en": "breathe"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "熬夜 means to stay up late."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Recovering After a Flu and Hospital Visit",
+        "context_en": "Two friends talk about visiting the hospital for flu, avoiding staying up late, and recovering from insomnia.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "听说你上周因为流感去医院了？现在病情好些了吗？",
+            "pinyin": "Tīngshuō nǐ shàngzhōu yīnwèi liúgǎn qù yīyuàn le? Xiànzài bìngqíng hǎo xiē le ma?",
+            "english": "I heard you went to the hospital last week for the flu—is your condition better now?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好多了！幸亏我在手机上提前挂号，不用去急诊排队。大夫问我是不是对花粉过敏，又检查了呼吸。",
+            "pinyin": "Hǎo duō le! Xìngkuī wǒ zài shǒujī shàng tíqián guàhào, bú yòng qù jízhěn páiduì. Dàifu wèn wǒ shì bu shì duì huāfěn guòmǐn, yòu jiǎnchá le hūxī.",
+            "english": "Much better! Luckily I registered online in advance and didn’t have to wait in the ER. The doctor asked if I’m allergic to pollen and checked my breathing."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "前段时间你老熬夜加班，又经常失眠，人体免疫力肯定受影响！",
+            "pinyin": "Qián duàn shíjiān nǐ lǎo áoyè jiābān, yòu jīngcháng shīmián, réntǐ miǎnyìlì kěndìng shòu yǐngxiǎng!",
+            "english": "Lately you kept staying up late working overtime and often had insomnia—your body’s immunity was definitely affected!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是啊，真的不能再把休息不当回事了！这次住院部那边救护车进进出出，看到病房里刚做完手术的病人，我才更懂得善待自己、别伤害身体。",
+            "pinyin": "Shì a, zhēn de bù néng zài bǎ xiūxi bú dàng huíshì le! Zhè cì zhùyuànbù nàbiān jiùhùchē jìnjìn-chūchū, kàndào bìngfáng lǐ gāng zuòwán shǒushù de bìngrén, wǒ cái gèng dǒngde shàndài zìjǐ, bié shānghài shēntǐ.",
+            "english": "Yes, I really can’t take rest lightly anymore! Seeing ambulances coming and going by the inpatient building and patients recovering from surgery in wards made me understand taking better care of myself and not harming my body."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Hospital steps and conditions: 挂号 / 急诊 / 病情 / 手术",
+          "explanation_en": "Use 挂号 (\"register for an appointment\"), 看急诊 (\"go to ER\"), 病情好转 (\"condition improves\"), and 做手术 (\"have surgery\").",
+          "pattern_hanzi": "网上 + 挂号 / 叫 + 救护车 / 送进 + 病房 / 做 + 手术",
+          "pattern_pinyin": "wǎngshàng + guàhào / jiào + jiùhùchē / sòngjìn + bìngfáng / zuò + shǒushù",
+          "pattern_pseudo_translation": "online + register / call + ambulance / send to + ward / do + surgery",
+          "examples": [
+            {
+              "hanzi": "老人突发疾病时，家人立刻拨打急救电话叫来了救护车。",
+              "pinyin": "Lǎorén tūfā jíbìng shí, jiārén lìkè bōdǎ jíjiù diànhuà jiàolái le jiùhùchē.",
+              "english": "When the senior suddenly fell ill, the family immediately dialed emergency services for an ambulance."
+            },
+            {
+              "hanzi": "手术非常成功，病人的病情很快稳定下来，搬进了普通病房。",
+              "pinyin": "Shǒushù fēicháng chénggōng, bìngrén de bìngqíng hěn kuài wěndìng xiàlái, bānjìn le pǔtōng bìngfáng.",
+              "english": "The surgery was very successful; the patient’s condition stabilized quickly and they moved to a regular ward."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Distinguishing 对待 / 当作 / 待遇 and talking about allergies/habits",
+          "explanation_en": "对待 = treat/approach (认真对待), 当作 = treat A as B (把健康当作第一), 待遇 = salary/benefits/treatment, 对 + X + 过敏 = allergic to X.",
+          "pattern_hanzi": "认真 + 对待 + <Health> / 对 + <Food> + 过敏 / 不要 + 熬夜",
+          "pattern_pinyin": "rènzhēn + duìdài + <Health> / duì + <Food> + guòmǐn / bú yào + áoyè",
+          "pattern_pseudo_translation": "seriously + treat + <Health> / to + <Food> + allergic / don’t + stay up late",
+          "examples": [
+            {
+              "hanzi": "他对海鲜过敏，点菜时一定要提醒厨师。",
+              "pinyin": "Tā duì hǎixiān guòmǐn, diǎncài shí yídìng yào tíxǐng chúshī.",
+              "english": "He is allergic to seafood—when ordering, be sure to remind the chef."
+            },
+            {
+              "hanzi": "我们应该把锻炼当作每天的习惯，认真对待人体发出的信号。",
+              "pinyin": "Wǒmen yīnggāi bǎ duànliàn dàngzuò měitiān de xíguàn, rènzhēn duìdài réntǐ fāchū de xìnhào.",
+              "english": "We should treat exercise as a daily habit and take signals sent by the body seriously."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 肌肉, 减肥, 伤, 伤害, and 泪水.",
+        "model": {
+          "hanzi": "科学减肥要配合适度运动，才能留住肌肉不伤身体。",
+          "pinyin": "Kēxué jiǎnféi yào pèihé shìdù yùndòng, cái néng liúzhù jīròu bù shāng shēntǐ.",
+          "english": "Healthy weight loss needs moderate exercise so you keep muscle without harming your body."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say cold weather and sudden sprinting easily injure leg muscles.",
+            "model_answer": {
+              "hanzi": "天冷没热身就猛跑，很容易拉伤腿部肌肉。",
+              "pinyin": "Tiānlěng méi rèshēn jiù měngpǎo, hěn róngyì lāshāng tuǐbù jīròu.",
+              "english": "Sprinting in cold weather without warming up easily pulls leg muscles."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say careless words can hurt a friend’s feelings and bring tears.",
+            "model_answer": {
+              "hanzi": "说话太重容易伤害朋友感情，让人流下泪水。",
+              "pinyin": "Shuōhuà tài zhòng róngyì shānghài péngyou gǎnqíng, ràng rén liúxia lèishuǐ.",
+              "english": "Speaking too harshly easily hurts a friend’s feelings and brings tears."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say this company offers great benefits and annual checkups.",
+            "model_answer": {
+              "hanzi": "这家公司福利待遇不错，每年还安排体检。",
+              "pinyin": "Zhè jiā gōngsī fúlì dàiyù búcuò, měinián hái ānpái tǐjiǎn.",
+              "english": "This company offers good benefits and arranges annual checkups."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Why Sleep Matters More Than Staying Up to Catch Up",
+        "paragraphs": [
+          {
+            "hanzi": "许多上班族和学生习惯晚上熬夜赶工作，以为第二天多喝咖啡就行，结果时间一长，反而出现失眠、呼吸不畅、肌肉酸痛等不适，甚至在流感季节更容易生病。",
+            "pinyin": "Hěn duō shàngbānzú hé xuéshēng xíguàn wǎnshang áoyè gǎn gōngzuò, yǐwéi dì-èr tiān duō hē kāfēi jiù xíng, jiéguǒ shíjiān yì cháng, fǎn’ér chūxiàn shīmián, hūxī búchàng, jīròu suāntòng děng búshì, shènzhì zài liúgǎn jìjié gèng róngyì shēngbìng.",
+            "english": "Many office workers and students habitually stay up late rushing work, thinking extra coffee the next day is fine; over time they develop insomnia, tight breathing, and sore muscles, and get sick more easily during flu season."
+          },
+          {
+            "hanzi": "医生建议，不要把健康当作可以透支的资源。一旦人体出现持续疲劳或病情加重，就该及时挂号检查，平时更要认真对待作息与饮食，用规律生活来远离各种疾病。",
+            "pinyin": "Yīshēng jiànyì, bú yào bǎ jiànkāng dàngzuò kěyǐ tòuzhī de zīyuán. Yídàn réntǐ chūxiàn chíxù píláo huò bìngqíng jiāzhòng, jiù gāi jíshí guàhào jiǎnchá, píngshí gèng yào rènzhēn duìdài zuòxī yǔ yǐnshí, yòng guīlǜ shēnghuó lái yuǎnlí gèzhǒng jíbìng.",
+            "english": "Doctors advise not treating health as a resource you can overdraw. Once the body shows lasting fatigue or worsening symptoms, register for a checkup promptly, and take daily rest and diet seriously to stay away from illness."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What three discomforts can develop from staying up late over time?",
+            "answer_en": "Insomnia, tight breathing, and sore muscles (失眠、呼吸不畅、肌肉酸痛)."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What should you do if the body shows lasting fatigue or worsening symptoms?",
+            "answer_en": "Register for a medical checkup promptly (及时挂号检查)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Talk about avoiding bad habits or improving sleep using 熬夜, 失眠, and 对待.",
+          "model_answer": {
+            "hanzi": "以前我经常熬夜看手机，结果导致失眠；现在我认真对待睡眠，十一点前一定放下手机。",
+            "pinyin": "Yǐqián wǒ jīngcháng áoyè kàn shǒujī, jiéguǒ dǎozhì shīmián; xiànzài wǒ rènzhēn duìdài shuìmián, shíyī diǎn qián yídìng fàngxià shǒujī.",
+            "english": "Before I often stayed up late on my phone, causing insomnia; now I take sleep seriously and put my phone down before eleven."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Describe a clinic visit or allergy awareness using 挂号, 过敏, or 流感.",
+          "model_answer": {
+            "hanzi": "春天花粉多，我对花粉有点儿过敏，所以提前在医院挂号配了药，出门也会戴口罩防流感。",
+            "pinyin": "Chūntiān huāfěn duō, wǒ duì huāfěn yǒudiǎnr guòmǐn, suǒyǐ tíqián zài yīyuàn guàhào pèi le yào, chūmén yě huì dài kǒuzhào fáng liúgǎn.",
+            "english": "In spring there’s lots of pollen and I’m mildly allergic, so I registered at the hospital ahead for medicine and wear a mask outside to prevent flu."
+          }
+        }
+      ],
+      "common_pitfall": "挂号 means \"register for an outpatient appointment at a hospital\" (去医院挂号) AND \"send registered mail\" (挂号信).",
+      "pronunciation_focus": "熬夜 (áoyè) moves from 2nd to 4th tone; 呼吸 (hūxī) uses two flat first tones.",
+      "review": {
+        "can_do": [
+          "Talk about hospital visits with 挂号, 急诊, 病房, 病情, 救护车, and 手术.",
+          "Discuss symptoms and habits with 熬夜, 失眠, 过敏, 呼吸, 肌肉, and 流感.",
+          "Contrast 对待, 当作, and 待遇."
+        ],
+        "entry_ids": [
+          2010,
+          2068,
+          2069,
+          2237,
+          2252,
+          2307,
+          2429,
+          2456,
+          2487,
+          2523,
+          2532,
+          2533,
+          2567,
+          2630,
+          2693,
+          2735,
+          2926,
+          2956,
+          2957,
+          3004,
+          3048
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-body-illness-and-treatment--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-body-illness-and-treatment--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-body-illness-and-treatment--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-body-illness-and-treatment--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Hospital steps and conditions: 挂号 / 急诊 / 病情 / 手术",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-body-illness-and-treatment--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Distinguishing 对待 / 当作 / 待遇 and talking about allergies/habits",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-body-illness-and-treatment--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-body-illness-and-treatment--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say cold weather and sudden sprinting easily injure leg muscles.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-body-illness-and-treatment--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say careless words can hurt a friend’s feelings and bring tears.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-body-illness-and-treatment--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say this company offers great benefits and annual checkups.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-body-illness-and-treatment--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-body-illness-and-treatment--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What three discomforts can develop from staying up late over time?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-body-illness-and-treatment--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What should you do if the body shows lasting fatigue or worsening symptoms?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-body-illness-and-treatment--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-body-illness-and-treatment--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Talk about avoiding bad habits or improving sleep using 熬夜, 失眠, and 对待.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-body-illness-and-treatment--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Describe a clinic visit or allergy awareness using 挂号, 过敏, or 流感.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-body-illness-and-treatment--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-body-illness-and-treatment--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-body-illness-and-treatment--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-body-illness-and-treatment--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-body-illness-and-treatment--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-body-illness-and-treatment--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to register at a hospital\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-body-illness-and-treatment--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb/noun means \"insomnia / sleeplessness\"",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-body-illness-and-treatment--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to stay up late\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-body-illness-and-treatment--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-body-illness-and-treatment--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 24
+}

@@ -1,0 +1,1580 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-hand-and-body-actions",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Hand & Body Actions",
+    "subtitle": "Holding, carrying, pouring, dropping, raising, and lining up",
+    "description": "Use everyday physical action verbs for holding, carrying, wiping, pouring, nodding, dropping, hurrying, pulling, and queuing.",
+    "slug": "hsk4-hand-and-body-actions"
+  },
+  "classification": {
+    "primary_topic_id": "daily-actions",
+    "topic_ids": [
+      "daily-actions"
+    ],
+    "tags": [
+      "physical-actions",
+      "movement",
+      "events"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "physical-actions",
+    "subtopic_ids": [
+      "physical-actions"
+    ]
+  },
+  "learning_objectives": [
+    "Describe physical handling: 抱, 背, 擦, 倒, 拉, 举, and 拍.",
+    "Describe movement and falling: 掉, 落, 点头, 赶, 赶上, and 排队.",
+    "Talk about holding events with 举办 and 举行."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "个": "Characters:个",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "举": "Characters:举",
+    "么": "Characters:么",
+    "乐": "Characters:乐",
+    "也": "Characters:也",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "于": "Characters:于",
+    "亏": "Characters:亏",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "会": "Characters:会",
+    "位": "Characters:位",
+    "你": "Characters:你",
+    "倒": "Characters:倒",
+    "候": "Characters:候",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "入": "Characters:入",
+    "八": "Characters:八",
+    "公": "Characters:公",
+    "兴": "Characters:兴",
+    "再": "Characters:再",
+    "净": "Characters:净",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "刚": "Characters:刚",
+    "到": "Characters:到",
+    "力": "Characters:力",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "努": "Characters:努",
+    "包": "Characters:包",
+    "十": "Characters:十",
+    "半": "Characters:半",
+    "单": "Characters:单",
+    "卧": "Characters:卧",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "发": "Characters:发",
+    "口": "Characters:口",
+    "只": "Characters:只",
+    "叶": "Characters:叶",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "呀": "Characters:呀",
+    "周": "Characters:周",
+    "咱": "Characters:咱",
+    "哎": "Characters:哎",
+    "嗯": "Characters:嗯",
+    "回": "Characters:回",
+    "园": "Characters:园",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坐": "Characters:坐",
+    "城": "Characters:城",
+    "堂": "Characters:堂",
+    "备": "Characters:备",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "奶": "Characters:奶",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "妈": "Characters:妈",
+    "子": "Characters:子",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "宝": "Characters:宝",
+    "室": "Characters:室",
+    "家": "Characters:家",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "已": "Characters:已",
+    "巾": "Characters:巾",
+    "市": "Characters:市",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "干": "Characters:干",
+    "年": "Characters:年",
+    "幸": "Characters:幸",
+    "序": "Characters:序",
+    "度": "Characters:度",
+    "开": "Characters:开",
+    "张": "Characters:张",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "快": "Characters:快",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "我": "Characters:我",
+    "手": "Characters:手",
+    "找": "Characters:找",
+    "把": "Characters:把",
+    "抱": "Characters:抱",
+    "拉": "Characters:拉",
+    "拍": "Characters:拍",
+    "拿": "Characters:拿",
+    "持": "Characters:持",
+    "捡": "Characters:捡",
+    "掉": "Characters:掉",
+    "排": "Characters:排",
+    "搬": "Characters:搬",
+    "擦": "Characters:擦",
+    "放": "Characters:放",
+    "教": "Characters:教",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "最": "Characters:最",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "末": "Characters:末",
+    "机": "Characters:机",
+    "李": "Characters:李",
+    "来": "Characters:来",
+    "杯": "Characters:杯",
+    "松": "Characters:松",
+    "树": "Characters:树",
+    "校": "Characters:校",
+    "桌": "Characters:桌",
+    "正": "Characters:正",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "活": "Characters:活",
+    "火": "Characters:火",
+    "点": "Characters:点",
+    "照": "Characters:照",
+    "熟": "Characters:熟",
+    "片": "Characters:片",
+    "牛": "Characters:牛",
+    "班": "Characters:班",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "看": "Characters:看",
+    "眼": "Characters:眼",
+    "着": "Characters:着",
+    "睡": "Characters:睡",
+    "示": "Characters:示",
+    "礼": "Characters:礼",
+    "票": "Characters:票",
+    "秋": "Characters:秋",
+    "秩": "Characters:秩",
+    "空": "Characters:空",
+    "站": "Characters:站",
+    "箱": "Characters:箱",
+    "紧": "Characters:紧",
+    "纸": "Characters:纸",
+    "终": "Characters:终",
+    "经": "Characters:经",
+    "老": "Characters:老",
+    "背": "Characters:背",
+    "能": "Characters:能",
+    "节": "Characters:节",
+    "茶": "Characters:茶",
+    "落": "Characters:落",
+    "行": "Characters:行",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "言": "Characters:言",
+    "议": "Characters:议",
+    "请": "Characters:请",
+    "课": "Characters:课",
+    "赛": "Characters:赛",
+    "走": "Characters:走",
+    "赶": "Characters:赶",
+    "起": "Characters:起",
+    "跑": "Characters:跑",
+    "路": "Characters:路",
+    "车": "Characters:车",
+    "轻": "Characters:轻",
+    "迎": "Characters:迎",
+    "运": "Characters:运",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "里": "Characters:里",
+    "钟": "Characters:钟",
+    "钱": "Characters:钱",
+    "铁": "Characters:铁",
+    "镜": "Characters:镜",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "队": "Characters:队",
+    "际": "Characters:际",
+    "雨": "Characters:雨",
+    "音": "Characters:音",
+    "题": "Characters:题",
+    "飘": "Characters:飘",
+    "飞": "Characters:飞",
+    "马": "Characters:马",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Physical-action verbs for hands, body posture, movement, and organizing events.",
+      "focus": "Use 举办 (\"host/organize\" with an organizer) and 举行 (\"be held / take place\" for events/ceremonies)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1018",
+          "hanzi": "抱",
+          "pinyin": "bào",
+          "meaning_en": "hug; hold in arms",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-1018-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "抱抱我吧！",
+              "pinyin": "Bào bào wǒ ba!",
+              "english": "Give me a hug!",
+              "teaching_note": "Short Anki-focused spoken use of 抱; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1018-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "妈妈抱着孩子回家。",
+              "pinyin": "Māma bào zhe háizi huí jiā.",
+              "english": "Mom carried her child home in her arms.",
+              "teaching_note": "Plain descriptive or narrative use of 抱; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1018
+            }
+          ]
+        },
+        {
+          "id": "w-1020",
+          "hanzi": "背",
+          "pinyin": "bēi",
+          "meaning_en": "carry on one's back",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-1020-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我来背吧！",
+              "pinyin": "Wǒ lái bēi ba!",
+              "english": "I'll carry it on my back!",
+              "teaching_note": "Short Anki-focused spoken use of 背; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1020-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他背着书包去学校。",
+              "pinyin": "Tā bēi zhe shūbāo qù xuéxiào.",
+              "english": "He carried his schoolbag to school.",
+              "teaching_note": "Plain descriptive or narrative use of 背; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1020
+            }
+          ]
+        },
+        {
+          "id": "w-1059",
+          "hanzi": "擦",
+          "pinyin": "cā",
+          "meaning_en": "wipe; rub",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-1059-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "擦一下桌子吧。",
+              "pinyin": "Cā yíxià zhuōzi ba.",
+              "english": "Wipe the table, please.",
+              "teaching_note": "Short Anki-focused spoken use of 擦; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1059-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他用纸巾擦了擦手。",
+              "pinyin": "Tā yòng zhǐjīn cā le cā shǒu.",
+              "english": "He wiped his hands with a tissue.",
+              "teaching_note": "Plain descriptive or narrative use of 擦; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1059
+            }
+          ]
+        },
+        {
+          "id": "w-1141",
+          "hanzi": "倒",
+          "pinyin": "dào",
+          "meaning_en": "pour; turn upside down",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adverb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-1141-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "倒点儿水吧。",
+              "pinyin": "Dào diǎn r shuǐ ba.",
+              "english": "Pour a little water.",
+              "teaching_note": "Short Anki-focused spoken use of 倒; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1141-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请把牛奶倒进杯子里。",
+              "pinyin": "Qǐng bǎ niúnǎi dào jìn bēizi lǐ.",
+              "english": "Please pour the milk into the cup.",
+              "teaching_note": "Plain descriptive or narrative use of 倒; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1141
+            }
+          ]
+        },
+        {
+          "id": "w-1158",
+          "hanzi": "点头",
+          "pinyin": "diǎntóu",
+          "meaning_en": "nod",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-1158-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "点头就行。",
+              "pinyin": "Diǎntóu jiù xíng.",
+              "english": "Just nod.",
+              "teaching_note": "Short Anki-focused spoken use of 点头; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1158-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他点头表示同意。",
+              "pinyin": "Tā diǎntóu biǎoshì tóngyì.",
+              "english": "He nodded to show his agreement.",
+              "teaching_note": "Plain descriptive or narrative use of 点头; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1158
+            }
+          ]
+        },
+        {
+          "id": "w-1162",
+          "hanzi": "掉",
+          "pinyin": "diào",
+          "meaning_en": "fall; drop",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-1162-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "手机掉了！",
+              "pinyin": "Shǒujī diào le!",
+              "english": "My phone fell!",
+              "teaching_note": "Short Anki-focused spoken use of 掉; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1162-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他的钱包掉在地上了。",
+              "pinyin": "Tā de qián bāo diào zài de shàng le.",
+              "english": "His wallet fell on the ground.",
+              "teaching_note": "Plain descriptive or narrative use of 掉; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1162
+            }
+          ]
+        },
+        {
+          "id": "w-1222",
+          "hanzi": "赶",
+          "pinyin": "gǎn",
+          "meaning_en": "hurry; catch up",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-1222-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "赶火车吗？",
+              "pinyin": "Gǎn huǒchē ma?",
+              "english": "Are you rushing for the train?",
+              "teaching_note": "Short Anki-focused spoken use of 赶; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1222-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他早起是为了赶上火车。",
+              "pinyin": "Tā zǎo qǐ shì wèile gǎn shàng huǒchē.",
+              "english": "He got up early to catch the train.",
+              "teaching_note": "Plain descriptive or narrative use of 赶; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1222
+            }
+          ]
+        },
+        {
+          "id": "w-1225",
+          "hanzi": "赶上",
+          "pinyin": "gǎnshàng",
+          "meaning_en": "catch up with",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-1225-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "赶上车了吗？",
+              "pinyin": "Gǎnshàng chē le ma?",
+              "english": "Did you catch the bus?",
+              "teaching_note": "Short Anki-focused spoken use of 赶上; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1225-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他跑得很快，终于赶上了大家。",
+              "pinyin": "Tā pǎo de hěn kuài, zhōngyú gǎnshàng le dàjiā.",
+              "english": "He ran fast and finally caught up with the others.",
+              "teaching_note": "Plain descriptive or narrative use of 赶上; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1225
+            }
+          ]
+        },
+        {
+          "id": "w-1409",
+          "hanzi": "举",
+          "pinyin": "jǔ",
+          "meaning_en": "raise; lift",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-1409-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "举起手吧！",
+              "pinyin": "Jǔ qǐ shǒu ba!",
+              "english": "Raise your hand!",
+              "teaching_note": "Short Anki-focused spoken use of 举; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1409-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "听到问题后她举起了手。",
+              "pinyin": "Tīng dào wèntí hòu tā jǔ qǐ le shǒu.",
+              "english": "She raised her hand after hearing the question.",
+              "teaching_note": "Plain descriptive or narrative use of 举; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1409
+            }
+          ]
+        },
+        {
+          "id": "w-1410",
+          "hanzi": "举办",
+          "pinyin": "jǔbàn",
+          "meaning_en": "organize; hold",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-1410-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你们要举办活动吗？",
+              "pinyin": "Nǐmen yào jǔbàn huódòng ma?",
+              "english": "Are you organizing an event?",
+              "teaching_note": "Short Anki-focused spoken use of 举办; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1410-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校每年举办音乐会。",
+              "pinyin": "Xuéxiào měi nián jǔbàn yīnyuè huì.",
+              "english": "The school holds a concert every year.",
+              "teaching_note": "Plain descriptive or narrative use of 举办; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1410
+            }
+          ]
+        },
+        {
+          "id": "w-1412",
+          "hanzi": "举行",
+          "pinyin": "jǔxíng",
+          "meaning_en": "hold; take place",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-1412-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "什么时候举行？",
+              "pinyin": "Shénme shíhou jǔxíng?",
+              "english": "When will it be held?",
+              "teaching_note": "Short Anki-focused spoken use of 举行; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1412-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "比赛将在周末举行。",
+              "pinyin": "Bǐsài jiāng zài zhōumò jǔxíng.",
+              "english": "The competition will be held over the weekend.",
+              "teaching_note": "Plain descriptive or narrative use of 举行; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1412
+            }
+          ]
+        },
+        {
+          "id": "w-1448",
+          "hanzi": "拉",
+          "pinyin": "lā",
+          "meaning_en": "pull; drag",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-1448-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "帮我拉一下。",
+              "pinyin": "Bāng wǒ lā yíxià.",
+              "english": "Help me pull it.",
+              "teaching_note": "Short Anki-focused spoken use of 拉; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1448-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他拉开门走了进去。",
+              "pinyin": "Tā lā kāi mén zǒu le jìnqù.",
+              "english": "He pulled the door open and walked inside.",
+              "teaching_note": "Plain descriptive or narrative use of 拉; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1448
+            }
+          ]
+        },
+        {
+          "id": "w-1493",
+          "hanzi": "落",
+          "pinyin": "luò",
+          "meaning_en": "fall; drop",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-1493-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "树上的叶子落了。",
+              "pinyin": "Shù shàng de yèzi luò le.",
+              "english": "The leaves on the tree have fallen.",
+              "teaching_note": "Short Anki-focused spoken use of 落; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1493-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "秋天树上的叶子落下来。",
+              "pinyin": "Qiūtiān shù shàng de yèzi luò xiàlái.",
+              "english": "Leaves fall from the trees in autumn.",
+              "teaching_note": "Plain descriptive or narrative use of 落; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1493
+            }
+          ]
+        },
+        {
+          "id": "w-1542",
+          "hanzi": "拍",
+          "pinyin": "pāi",
+          "meaning_en": "photograph; pat",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-1542-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "帮我拍一张吧！",
+              "pinyin": "Bāng wǒ pāi yì zhāng ba!",
+              "english": "Take one photo for me!",
+              "teaching_note": "Short Anki-focused spoken use of 拍; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1542-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她用手机拍了照片。",
+              "pinyin": "Tā yòng shǒujī pāi le zhàopiàn.",
+              "english": "She took photos with her phone.",
+              "teaching_note": "Plain descriptive or narrative use of 拍; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1542
+            }
+          ]
+        },
+        {
+          "id": "w-1544",
+          "hanzi": "排队",
+          "pinyin": "páiduì",
+          "meaning_en": "stand in line",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-1544-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "要排队吗？",
+              "pinyin": "Yào páiduì ma?",
+              "english": "Do we need to queue?",
+              "teaching_note": "Short Anki-focused spoken use of 排队; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1544-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "很多人在门口排队买票。",
+              "pinyin": "Hěn duō rén zài ménkǒu páiduì mǎi piào.",
+              "english": "Many people are lining up to buy tickets at the entrance.",
+              "teaching_note": "Plain descriptive or narrative use of 排队; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1544
+            }
+          ]
+        },
+        {
+          "id": "w-0508",
+          "hanzi": "搬",
+          "pinyin": "bān",
+          "meaning_en": "move; carry",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-0508-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "帮我搬一下桌子。",
+              "pinyin": "bāng wǒ bān yíxià zhuōzi.",
+              "english": "Help me move the table.",
+              "teaching_note": "Short everyday spoken use of 搬."
+            },
+            {
+              "id": "ex-0508-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们正在搬桌子。",
+              "pinyin": "tāmen zhèngzài bān zhuōzi.",
+              "english": "They are moving the table.",
+              "teaching_note": "Simple descriptive or narrative use of 搬."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 508
+            }
+          ]
+        },
+        {
+          "id": "w-0624",
+          "hanzi": "放",
+          "pinyin": "fàng",
+          "meaning_en": "put; place",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-0624-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把书放这里吧。",
+              "pinyin": "bǎ shū fàng zhèlǐ ba.",
+              "english": "Put the book here.",
+              "teaching_note": "Short everyday spoken use of 放."
+            },
+            {
+              "id": "ex-0624-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她把杯子放在桌子上。",
+              "pinyin": "tā bǎ bēizi fàng zài zhuōzi shàng.",
+              "english": "She put the cup on the table.",
+              "teaching_note": "Simple descriptive or narrative use of 放."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 624
+            }
+          ]
+        },
+        {
+          "id": "w-0966",
+          "hanzi": "站",
+          "pinyin": "zhàn",
+          "meaning_en": "stand; stand up",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-0966-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你站这儿吧。",
+              "pinyin": "nǐ zhàn zhèr ba.",
+              "english": "Stand here!",
+              "teaching_note": "站 means stand here; Level 2 站 (ID 486) refers to a station."
+            },
+            {
+              "id": "ex-0966-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生们站在教室门口。",
+              "pinyin": "xuéshēngmen zhàn zài jiàoshì ménkǒu.",
+              "english": "The students are standing at the classroom entrance.",
+              "teaching_note": "站 means stand here; Level 2 站 (ID 486) refers to a station."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 966
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 抱 (bào)",
+        "explanation": "抱 (bào) means “hug; hold in arms” (verb).",
+        "example_id": "ex-1018-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 背 (bēi)",
+        "explanation": "背 (bēi) means “carry on one's back” (verb).",
+        "example_id": "ex-1020-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1018-1",
+      "ex-1020-1",
+      "ex-1059-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "How were passengers boarding at the bus stop in the reading?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They were queuing in an orderly way to board.",
+          "explanation": "The passage says 大家正有秩序地排队上车."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 排队 or 赶上 and 举行 or 擦.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "我赶紧擦干桌子背起包出门，排队半天后终于赶上了车，准时参加举行的会议。",
+          "explanation": "Use physical action verbs naturally."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which verb means \"to carry on one’s back\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "抱",
+              "pinyin": "bào",
+              "meaning_en": "hold in arms"
+            },
+            {
+              "id": "b",
+              "hanzi": "背",
+              "pinyin": "bēi",
+              "meaning_en": "carry on back"
+            },
+            {
+              "id": "c",
+              "hanzi": "拉",
+              "pinyin": "lā",
+              "meaning_en": "pull"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "背 (bēi) means to carry on the back."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb means \"to stand in line / queue\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "排队",
+              "pinyin": "páiduì",
+              "meaning_en": "queue"
+            },
+            {
+              "id": "b",
+              "hanzi": "点头",
+              "pinyin": "diǎntóu",
+              "meaning_en": "nod"
+            },
+            {
+              "id": "c",
+              "hanzi": "举",
+              "pinyin": "jǔ",
+              "meaning_en": "raise"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "排队 means to line up."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which verb means \"to pour (tea/water)\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "擦",
+              "pinyin": "cā",
+              "meaning_en": "wipe"
+            },
+            {
+              "id": "b",
+              "hanzi": "掉",
+              "pinyin": "diào",
+              "meaning_en": "drop"
+            },
+            {
+              "id": "c",
+              "hanzi": "倒",
+              "pinyin": "dào",
+              "meaning_en": "pour"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "倒 (dào) means to pour."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Helping Out Before the Event",
+        "context_en": "Two volunteers set up for a campus festival and hurry to catch the shuttle.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "今天礼堂要举办迎新晚会，咱们先把桌子擦干净，再倒几杯茶吧。",
+            "pinyin": "Jīntiān lǐtáng yào jǔbàn yíngxīn wǎnhuì, zánmen xiān bǎ zhuōzi cā gānjìng, zài dào jǐ bēi chá ba.",
+            "english": "Today the auditorium is hosting the welcome party—let’s wipe the tables clean first and pour a few cups of tea."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，我背着包去拿节目单。哎呀，小心，一张纸掉在地上了！",
+            "pinyin": "Hǎo, wǒ bēi zhe bāo qù ná jiémùdān. Āiyā, xiǎoxīn, yì zhāng zhǐ diào zài dì shàng le!",
+            "english": "Okay, I’ll wear my backpack and go get the program sheets. Oops, careful—a sheet of paper fell on the floor!"
+          },
+          {
+            "speaker": "A",
+            "hanzi": "我捡起来了。你看门口已经有同学在排队入场了，咱们得赶快！",
+            "pinyin": "Wǒ jiǎn qǐlái le. Nǐ kàn ménkǒu yǐjīng yǒu tóngxué zài páiduì rùchǎng le, zánmen děi gǎnkuài!",
+            "english": "I picked it up. Look, students are already lining up at the door to enter—we have to hurry!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "嗯！主持人点头示意咱们准备好了，活动马上就要举行了！",
+            "pinyin": "Ng! Zhǔchírén diǎntóu shìyì zánmen zhǔnbèi hǎo le, huódòng mǎshàng jiù yào jǔxíng le!",
+            "english": "Yeah! The host nodded to signal we’re ready—the event is about to take place!"
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Carrying on the back vs. hugging in arms: 背 / 抱",
+          "explanation_en": "背 (bēi, first tone!) means carry on the back or shoulders; 抱 (bào) means hold in one’s arms or hug.",
+          "pattern_hanzi": "背 + 着 + 书包  /  抱 + 着 + 孩子 / 箱子",
+          "pattern_pinyin": "bēi + zhe + shūbāo  /  bào + zhe + háizi / xiāngzi",
+          "pattern_pseudo_translation": "carry-on-back + (state) + bag  /  hold-in-arms + (state) + child / box",
+          "examples": [
+            {
+              "hanzi": "小学生背着书包高高兴兴地去上学。",
+              "pinyin": "Xiǎoxuéshēng bēi zhe shūbāo gāogāoxìngxìng de qù shàngxué.",
+              "english": "Elementary school students happily go to school carrying their backpacks."
+            },
+            {
+              "hanzi": "妈妈抱着熟睡的宝宝走进了卧室。",
+              "pinyin": "Māma bào zhe shúshuì de bǎobǎo zǒu jìn le wòshì.",
+              "english": "Mom carried the sleeping baby in her arms into the bedroom."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Catching up with 赶上",
+          "explanation_en": "赶上 (gǎnshàng) means to catch a bus/train/deadline or catch up with someone.",
+          "pattern_hanzi": "赶上 + 火车 / 飞机 / 活动",
+          "pattern_pinyin": "gǎnshàng + huǒchē / fēijī / huódòng",
+          "pattern_pseudo_translation": "catch up to + train / plane / event",
+          "examples": [
+            {
+              "hanzi": "幸亏他跑得快，终于赶上了最后一班地铁。",
+              "pinyin": "Xìngkuī tā pǎo de kuài, zhōngyú gǎnshàng le zuìhòu yì bān dìtiě.",
+              "english": "Fortunately he ran fast and finally caught the last subway train."
+            },
+            {
+              "hanzi": "只要再努力一点儿，你就能赶上大家的进度。",
+              "pinyin": "Zhǐyào zài nǔlì yìdiǎnr, nǐ jiù néng gǎnshàng dàjiā de jìndù.",
+              "english": "As long as you try a bit harder, you can catch up with everyone’s pace."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Describe physical actions like raising hands, pulling, and holding events.",
+        "model": {
+          "hanzi": "有问题请先举手，老师点头以后再发言。",
+          "pinyin": "Yǒu wèntí qǐng xiān jǔshǒu, lǎoshī diǎntóu yǐhòu zài fāyán.",
+          "english": "If you have a question please raise your hand first, and speak after the teacher nods."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say autumn leaves are falling one after another.",
+            "model_answer": {
+              "hanzi": "秋天树叶一片片落了下来。",
+              "pinyin": "Qiūtiān shùyè yí piànpiàn luò le xiàlái.",
+              "english": "In autumn the leaves fell down one by one."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say please pull the door open gently.",
+            "model_answer": {
+              "hanzi": "请轻轻地把门拉开。",
+              "pinyin": "Qǐng qīngqīng de bǎ mén lākāi.",
+              "english": "Please gently pull the door open."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say next month our school will hold a sports meet.",
+            "model_answer": {
+              "hanzi": "下个月我们学校将举办运动会。",
+              "pinyin": "Xià ge yuè wǒmen xuéxiào jiāng jǔbàn yùndònghuì.",
+              "english": "Next month our school will hold a sports meet."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "A Rainy Commute",
+        "paragraphs": [
+          {
+            "hanzi": "早上刚出门，天空就飘起了雨点，树叶也落了不少。小李背着包一路小跑，想赶上八点十分的公交车。",
+            "pinyin": "Zǎoshang gāng chūmén, tiānkōng jiù piāoqǐ le yǔdiǎn, shùyè yě luò le bùshǎo. Xiǎo Lǐ bēi zhe bāo yílù xiǎopǎo, xiǎng gǎnshàng bā diǎn shí fēn de gōngjiāochē.",
+            "english": "Right after heading out in the morning, raindrops began falling and quite a few leaves fell too. Carrying his bag on his back, Xiao Li jogged all the way, hoping to catch the 8:10 bus."
+          },
+          {
+            "hanzi": "到了车站，大家正有秩序地排队上车。他上车后擦了擦眼镜上的雨水，找个空位坐下，松了一口气。",
+            "pinyin": "Dào le chēzhàn, dàjiā zhèng yǒu zhìxù de páiduì shàngchē. Tā shàngchē hòu cā le ca yǎnjìng shàng de yǔshuǐ, zhǎo ge kòngwèi zuòxià, sōng le yì kǒu qì.",
+            "english": "At the bus stop, everyone was queuing orderly to board. After getting on, he wiped the raindrops off his glasses, found an empty seat, and breathed a sigh of relief."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "Which bus was Xiao Li trying to catch?",
+            "answer_en": "The 8:10 bus."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What did he wipe after getting on the bus?",
+            "answer_en": "The raindrops on his glasses."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe a time you queued or caught a bus/train using 排队 and 赶上.",
+          "model_answer": {
+            "hanzi": "昨天买票的人很多，大家排队排了十分钟，幸好还是赶上了高铁。",
+            "pinyin": "Zuótiān mǎipiào de rén hěn duō, dàjiā páiduì pái le shí fēnzhōng, xìnghǎo háishi gǎnshàng le gāotiě.",
+            "english": "There were lots of people buying tickets yesterday; we queued for ten minutes, and luckily still caught the high-speed train."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Talk about an event held at your school or city using 举办 or 举行.",
+          "model_answer": {
+            "hanzi": "今年秋天我们城市举办了一场国际音乐节，活动在公园举行。",
+            "pinyin": "Jīnnián qiūtiān wǒmen chéngshì jǔbàn le yì chǎng guójì yīnyuèjié, huódòng zài gōngyuán jǔxíng.",
+            "english": "This autumn our city hosted an international music festival, held in the park."
+          }
+        }
+      ],
+      "common_pitfall": "背 has two readings: bēi (first tone, \"carry on back\", e.g. 背书包) and bèi (fourth tone, \"back\" or \"memorize\", e.g. 背课文).",
+      "pronunciation_focus": "倒 (dào) means \"pour\" (倒茶) or \"invert\"; 举行 (jǔxíng) moves from third tone to second tone.",
+      "review": {
+        "can_do": [
+          "Contrast 背 and 抱, 举办 and 举行.",
+          "Use 擦, 倒, 掉, 落, 拉, 举, and 排队.",
+          "Use 赶上 for catching transit or deadlines."
+        ],
+        "entry_ids": [
+          1018,
+          1020,
+          1059,
+          1141,
+          1158,
+          1162,
+          1222,
+          1225,
+          1409,
+          1410,
+          1412,
+          1448,
+          1493,
+          1542,
+          1544
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-hand-and-body-actions--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-hand-and-body-actions--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-hand-and-body-actions--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-hand-and-body-actions--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Carrying on the back vs. hugging in arms: 背 / 抱",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-hand-and-body-actions--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Catching up with 赶上",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-hand-and-body-actions--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-hand-and-body-actions--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say autumn leaves are falling one after another.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-hand-and-body-actions--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say please pull the door open gently.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-hand-and-body-actions--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say next month our school will hold a sports meet.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-hand-and-body-actions--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-hand-and-body-actions--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: Which bus was Xiao Li trying to catch?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-hand-and-body-actions--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What did he wipe after getting on the bus?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-hand-and-body-actions--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-hand-and-body-actions--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe a time you queued or caught a bus/train using 排队 and 赶上.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-hand-and-body-actions--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Talk about an event held at your school or city using 举办 or 举行.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-hand-and-body-actions--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-hand-and-body-actions--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-hand-and-body-actions--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-hand-and-body-actions--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-hand-and-body-actions--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-hand-and-body-actions--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to carry on one’s back\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-hand-and-body-actions--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to stand in line / queue\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-hand-and-body-actions--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to pour (tea/water)\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-hand-and-body-actions--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-hand-and-body-actions--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

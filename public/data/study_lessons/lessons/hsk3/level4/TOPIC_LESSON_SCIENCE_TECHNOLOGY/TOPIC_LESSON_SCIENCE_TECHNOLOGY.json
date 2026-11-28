@@ -1,0 +1,1442 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-science-and-technology",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Science, Research & Digital Tech",
+    "subtitle": "Printing, scanning, internet, webpages, and research",
+    "description": "Talk about printing and photocopying documents, using the internet, webpages, URLs, science, technology, and research.",
+    "slug": "hsk4-science-and-technology"
+  },
+  "classification": {
+    "primary_topic_id": "science-technology",
+    "topic_ids": [
+      "science-technology"
+    ],
+    "tags": [
+      "internet",
+      "research",
+      "printing"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "digital-technology",
+    "subtopic_ids": [
+      "digital-technology",
+      "science-research",
+      "engineering-devices"
+    ]
+  },
+  "learning_objectives": [
+    "Use office tech terms: 打印, 打印机, and 复印.",
+    "Navigate online spaces: 互联网, 网页, 网址, 线上, and 信息.",
+    "Discuss science and research: 科学, 科技, 技术, and 研究."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "么": "Characters:么",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "互": "Characters:互",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "介": "Characters:介",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "份": "Characters:份",
+    "会": "Characters:会",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "便": "Characters:便",
+    "保": "Characters:保",
+    "信": "Characters:信",
+    "修": "Characters:修",
+    "入": "Characters:入",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "再": "Characters:再",
+    "写": "Characters:写",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "击": "Characters:击",
+    "分": "Characters:分",
+    "到": "Characters:到",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "区": "Characters:区",
+    "十": "Characters:十",
+    "印": "Characters:印",
+    "历": "Characters:历",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "发": "Characters:发",
+    "变": "Characters:变",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "台": "Characters:台",
+    "史": "Characters:史",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "告": "Characters:告",
+    "和": "Characters:和",
+    "喜": "Characters:喜",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "址": "Characters:址",
+    "坏": "Characters:坏",
+    "填": "Characters:填",
+    "复": "Characters:复",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "子": "Characters:子",
+    "学": "Characters:学",
+    "室": "Characters:室",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "对": "Characters:对",
+    "就": "Characters:就",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "已": "Characters:已",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "张": "Characters:张",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "快": "Characters:快",
+    "息": "Characters:息",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "手": "Characters:手",
+    "打": "Characters:打",
+    "找": "Characters:找",
+    "技": "Characters:技",
+    "把": "Characters:把",
+    "报": "Characters:报",
+    "授": "Characters:授",
+    "接": "Characters:接",
+    "改": "Characters:改",
+    "教": "Characters:教",
+    "文": "Characters:文",
+    "料": "Characters:料",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "易": "Characters:易",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "术": "Characters:术",
+    "机": "Characters:机",
+    "材": "Characters:材",
+    "来": "Characters:来",
+    "板": "Characters:板",
+    "果": "Characters:果",
+    "查": "Characters:查",
+    "校": "Characters:校",
+    "格": "Characters:格",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "正": "Characters:正",
+    "每": "Characters:每",
+    "汉": "Characters:汉",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "点": "Characters:点",
+    "烦": "Characters:烦",
+    "然": "Characters:然",
+    "环": "Characters:环",
+    "现": "Characters:现",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "的": "Characters:的",
+    "直": "Characters:直",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "知": "Characters:知",
+    "研": "Characters:研",
+    "社": "Characters:社",
+    "科": "Characters:科",
+    "程": "Characters:程",
+    "究": "Characters:究",
+    "站": "Characters:站",
+    "章": "Characters:章",
+    "篇": "Characters:篇",
+    "纸": "Characters:纸",
+    "线": "Characters:线",
+    "细": "Characters:细",
+    "绍": "Characters:绍",
+    "经": "Characters:经",
+    "给": "Characters:给",
+    "网": "Characters:网",
+    "老": "Characters:老",
+    "考": "Characters:考",
+    "者": "Characters:者",
+    "联": "Characters:联",
+    "育": "Characters:育",
+    "能": "Characters:能",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "视": "Characters:视",
+    "讨": "Characters:讨",
+    "让": "Characters:让",
+    "议": "Characters:议",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "证": "Characters:证",
+    "试": "Characters:试",
+    "详": "Characters:详",
+    "语": "Characters:语",
+    "请": "Characters:请",
+    "课": "Characters:课",
+    "质": "Characters:质",
+    "资": "Characters:资",
+    "越": "Characters:越",
+    "身": "Characters:身",
+    "输": "Characters:输",
+    "过": "Characters:过",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "通": "Characters:通",
+    "道": "Characters:道",
+    "部": "Characters:部",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "随": "Characters:随",
+    "需": "Characters:需",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "页": "Characters:页",
+    "项": "Characters:项",
+    "须": "Characters:须",
+    "频": "Characters:频",
+    "麻": "Characters:麻",
+    "黑": "Characters:黑"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "HSK 4 science, research, office hardware, and internet vocabulary.",
+      "focus": "Use 打印 for printing from a computer and 复印 for making photocopies."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1118",
+          "hanzi": "打印",
+          "pinyin": "dǎyìn",
+          "meaning_en": "print",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "examples": [
+            {
+              "id": "ex-1118-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "可以打印吗？",
+              "pinyin": "Kěyǐ dǎyìn ma?",
+              "english": "Can you print it?",
+              "teaching_note": "Short Anki-focused spoken use of 打印; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1118-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师打印了考试资料。",
+              "pinyin": "Lǎoshī dǎyìn le kǎoshì zīliào.",
+              "english": "The teacher printed the exam materials.",
+              "teaching_note": "Plain descriptive or narrative use of 打印; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1118
+            }
+          ]
+        },
+        {
+          "id": "w-1119",
+          "hanzi": "打印机",
+          "pinyin": "dǎyìnjī",
+          "meaning_en": "printer",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "examples": [
+            {
+              "id": "ex-1119-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "打印机坏了吗？",
+              "pinyin": "Dǎyìnjī huài le ma?",
+              "english": "Is the printer broken?",
+              "teaching_note": "Short Anki-focused spoken use of 打印机; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1119-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "办公室里有一台打印机。",
+              "pinyin": "Bàngōngshì lǐ yǒu yì tái dǎyìnjī.",
+              "english": "There is a printer in the office.",
+              "teaching_note": "Plain descriptive or narrative use of 打印机; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1119
+            }
+          ]
+        },
+        {
+          "id": "w-1216",
+          "hanzi": "复印",
+          "pinyin": "fùyìn",
+          "meaning_en": "photocopy",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "examples": [
+            {
+              "id": "ex-1216-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "可以复印吗？",
+              "pinyin": "Kěyǐ fùyìn ma?",
+              "english": "Can you make a photocopy?",
+              "teaching_note": "Short Anki-focused spoken use of 复印; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1216-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请复印这张表格。",
+              "pinyin": "Qǐng fùyìn zhè zhāng biǎogé.",
+              "english": "Please photocopy this form.",
+              "teaching_note": "Plain descriptive or narrative use of 复印; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1216
+            }
+          ]
+        },
+        {
+          "id": "w-1299",
+          "hanzi": "互联网",
+          "pinyin": "hùliánwǎng",
+          "meaning_en": "internet",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology",
+            "communication-social"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "examples": [
+            {
+              "id": "ex-1299-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "互联网能用吗？",
+              "pinyin": "Hùliánwǎng néng yòng ma?",
+              "english": "Is the internet working?",
+              "teaching_note": "Short Anki-focused spoken use of 互联网; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1299-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "大家可以通过互联网学习。",
+              "pinyin": "Dàjiā kěyǐ tōngguò hùliánwǎng xuéxí.",
+              "english": "Everyone can learn online.",
+              "teaching_note": "Plain descriptive or narrative use of 互联网; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1299
+            }
+          ]
+        },
+        {
+          "id": "w-1329",
+          "hanzi": "技术",
+          "pinyin": "jìshù",
+          "meaning_en": "technology; skill",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology",
+            "work-jobs"
+          ],
+          "primary_subtopic_id": "engineering-devices",
+          "subtopic_ids": [
+            "engineering-devices"
+          ],
+          "examples": [
+            {
+              "id": "ex-1329-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你会这门技术吗？",
+              "pinyin": "Nǐ huì zhè mén jìshù ma?",
+              "english": "Do you know this technology?",
+              "teaching_note": "Short Anki-focused spoken use of 技术; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1329-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新技术让工作更方便。",
+              "pinyin": "Xīn jìshù ràng gōngzuò gèng fāngbiàn.",
+              "english": "New technology makes work easier.",
+              "teaching_note": "Plain descriptive or narrative use of 技术; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1329
+            }
+          ]
+        },
+        {
+          "id": "w-1424",
+          "hanzi": "科技",
+          "pinyin": "kējì",
+          "meaning_en": "technology; science",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology",
+            "school-language"
+          ],
+          "primary_subtopic_id": "science-research",
+          "subtopic_ids": [
+            "science-research"
+          ],
+          "examples": [
+            {
+              "id": "ex-1424-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "科技发展真快！",
+              "pinyin": "Kējì fāzhǎn zhēn kuài!",
+              "english": "Technology is advancing fast!",
+              "teaching_note": "Short Anki-focused spoken use of 科技; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1424-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新科技改变了我们的生活。",
+              "pinyin": "Xīn kējì gǎibiàn le wǒmen de shēnghuó.",
+              "english": "New technology has changed our lives.",
+              "teaching_note": "Plain descriptive or narrative use of 科技; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1424
+            }
+          ]
+        },
+        {
+          "id": "w-1425",
+          "hanzi": "科学",
+          "pinyin": "kēxué",
+          "meaning_en": "science; scientific",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adjective"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology",
+            "school-language"
+          ],
+          "primary_subtopic_id": "science-research",
+          "subtopic_ids": [
+            "science-research"
+          ],
+          "examples": [
+            {
+              "id": "ex-1425-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喜欢科学吗？",
+              "pinyin": "Nǐ xǐhuan kēxué ma?",
+              "english": "Do you like science?",
+              "teaching_note": "Short Anki-focused spoken use of 科学; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1425-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个学校很重视科学教育。",
+              "pinyin": "Zhège xuéxiào hěn zhòngshì kēxué jiàoyù.",
+              "english": "This school values science education.",
+              "teaching_note": "Plain descriptive or narrative use of 科学; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1425
+            }
+          ]
+        },
+        {
+          "id": "w-1766",
+          "hanzi": "网页",
+          "pinyin": "wǎngyè",
+          "meaning_en": "webpage",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology",
+            "communication-social"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "examples": [
+            {
+              "id": "ex-1766-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个网页打不开。",
+              "pinyin": "Zhège wǎngyè dǎ bù kāi.",
+              "english": "This page won't open.",
+              "teaching_note": "Short Anki-focused spoken use of 网页; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1766-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "网页上有详细的介绍。",
+              "pinyin": "Wǎngyè shàng yǒu xiángxì de jièshào.",
+              "english": "There is a detailed introduction on the webpage.",
+              "teaching_note": "Plain descriptive or narrative use of 网页; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1766
+            }
+          ]
+        },
+        {
+          "id": "w-1768",
+          "hanzi": "网址",
+          "pinyin": "wǎngzhǐ",
+          "meaning_en": "website address; URL",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology",
+            "communication-social"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "examples": [
+            {
+              "id": "ex-1768-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "网址发给我吧。",
+              "pinyin": "Wǎngzhǐ fā gěi wǒ ba.",
+              "english": "Send me the website address.",
+              "teaching_note": "Short Anki-focused spoken use of 网址; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1768-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师把学校的网址写在黑板上。",
+              "pinyin": "Lǎoshī bǎ xuéxiào de wǎngzhǐ xiě zài hēibǎn shàng.",
+              "english": "The teacher wrote the school's website address on the board.",
+              "teaching_note": "Plain descriptive or narrative use of 网址; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1768
+            }
+          ]
+        },
+        {
+          "id": "w-1799",
+          "hanzi": "线上",
+          "pinyin": "xiànshàng",
+          "meaning_en": "online; virtual",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology",
+            "communication-social"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "examples": [
+            {
+              "id": "ex-1799-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "可以线上报名吗？",
+              "pinyin": "Kěyǐ xiànshàng bàomíng ma?",
+              "english": "Can I register online?",
+              "teaching_note": "Short Anki-focused spoken use of 线上; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1799-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们明天在线上开会。",
+              "pinyin": "Tāmen míngtiān zài xiànshàng kāihuì.",
+              "english": "They'll hold an online meeting tomorrow.",
+              "teaching_note": "Plain descriptive or narrative use of 线上; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1799
+            }
+          ]
+        },
+        {
+          "id": "w-1823",
+          "hanzi": "信息",
+          "pinyin": "xìnxī",
+          "meaning_en": "information; details",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology",
+            "communication-social"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "examples": [
+            {
+              "id": "ex-1823-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把信息发给我。",
+              "pinyin": "Bǎ xìnxī fā gěi wǒ.",
+              "english": "Send me the information.",
+              "teaching_note": "Short Anki-focused spoken use of 信息; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1823-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请在表格里填写个人信息。",
+              "pinyin": "Qǐng zài biǎogé lǐ tiánxiě ge rén xìnxī.",
+              "english": "Please fill in your personal information on the form.",
+              "teaching_note": "Plain descriptive or narrative use of 信息; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1823
+            }
+          ]
+        },
+        {
+          "id": "w-1846",
+          "hanzi": "研究",
+          "pinyin": "yánjiū",
+          "meaning_en": "research; study",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology",
+            "school-language"
+          ],
+          "primary_subtopic_id": "science-research",
+          "subtopic_ids": [
+            "science-research"
+          ],
+          "examples": [
+            {
+              "id": "ex-1846-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你在研究什么？",
+              "pinyin": "Nǐ zài yánjiū shénme?",
+              "english": "What are you researching?",
+              "teaching_note": "Short Anki-focused spoken use of 研究; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1846-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他正在研究中国历史。",
+              "pinyin": "Tā zhèngzài yánjiū Zhōngguó lìshǐ.",
+              "english": "He is researching Chinese history.",
+              "teaching_note": "Plain descriptive or narrative use of 研究; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1846
+            }
+          ]
+        },
+        {
+          "id": "w-0595",
+          "hanzi": "电子书",
+          "pinyin": "diànzǐshū",
+          "meaning_en": "e-book",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology",
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "examples": [
+            {
+              "id": "ex-0595-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你看电子书吗？",
+              "pinyin": "nǐ kàn diànzǐshū ma?",
+              "english": "Do you read e-books?",
+              "teaching_note": "Short everyday spoken use of 电子书."
+            },
+            {
+              "id": "ex-0595-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她喜欢在手机上看电子书。",
+              "pinyin": "tā xǐhuan zài shǒujī shàng kàn diànzǐshū.",
+              "english": "She likes reading e-books on her phone.",
+              "teaching_note": "Simple descriptive or narrative use of 电子书."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 595
+            }
+          ]
+        },
+        {
+          "id": "w-0653",
+          "hanzi": "关机",
+          "pinyin": "guānjī",
+          "meaning_en": "turn off a device",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "examples": [
+            {
+              "id": "ex-0653-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "手机关机了。",
+              "pinyin": "shǒujī guānjī le.",
+              "english": "The phone is switched off.",
+              "teaching_note": "Short everyday spoken use of 关机."
+            },
+            {
+              "id": "ex-0653-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "考试时手机必须关机。",
+              "pinyin": "kǎoshì shí shǒujī bìxū guānjī.",
+              "english": "Mobile phones must be turned off during exams.",
+              "teaching_note": "Simple descriptive or narrative use of 关机."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 653
+            }
+          ]
+        },
+        {
+          "id": "w-0873",
+          "hanzi": "网站",
+          "pinyin": "wǎngzhàn",
+          "meaning_en": "website",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology",
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "examples": [
+            {
+              "id": "ex-0873-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你知道这个网站吗？",
+              "pinyin": "nǐ zhīdào zhège wǎngzhàn ma?",
+              "english": "Do you know this website?",
+              "teaching_note": "Short everyday spoken use of 网站."
+            },
+            {
+              "id": "ex-0873-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生在网站上学习汉语。",
+              "pinyin": "xuéshēng zài wǎngzhàn shàng xuéxí Hànyǔ.",
+              "english": "The students study Chinese on a website.",
+              "teaching_note": "Simple descriptive or narrative use of 网站."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 873
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 打印 (dǎyìn)",
+        "explanation": "打印 (dǎyìn) means “print” (verb).",
+        "example_id": "ex-1118-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 打印机 (dǎyìnjī)",
+        "explanation": "打印机 (dǎyìnjī) means “printer” (noun).",
+        "example_id": "ex-1119-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1118-1",
+      "ex-1119-1",
+      "ex-1216-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do students do when they need paper materials according to the reading?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They use a printer to print or photocopy a copy.",
+          "explanation": "The second paragraph says 用打印机打印或者复印一份也很快."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 互联网 or 网页 and 打印 or 研究.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "我在互联网上找到了这篇研究报告，然后用打印机打印了出来。",
+          "explanation": "Use tech and research terms naturally."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which verb means \"to photocopy\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "打印",
+              "pinyin": "dǎyìn",
+              "meaning_en": "print"
+            },
+            {
+              "id": "b",
+              "hanzi": "复印",
+              "pinyin": "fùyìn",
+              "meaning_en": "photocopy"
+            },
+            {
+              "id": "c",
+              "hanzi": "研究",
+              "pinyin": "yánjiū",
+              "meaning_en": "research"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "复印 means to photocopy."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which noun means \"URL / website address\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "网页",
+              "pinyin": "wǎngyè",
+              "meaning_en": "webpage"
+            },
+            {
+              "id": "b",
+              "hanzi": "网址",
+              "pinyin": "wǎngzhǐ",
+              "meaning_en": "website address"
+            },
+            {
+              "id": "c",
+              "hanzi": "线上",
+              "pinyin": "xiànshàng",
+              "meaning_en": "online"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "网址 means URL."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which noun means \"information / details\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "信息",
+              "pinyin": "xìnxī",
+              "meaning_en": "information"
+            },
+            {
+              "id": "b",
+              "hanzi": "技术",
+              "pinyin": "jìshù",
+              "meaning_en": "technology"
+            },
+            {
+              "id": "c",
+              "hanzi": "科学",
+              "pinyin": "kēxué",
+              "meaning_en": "science"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "信息 means information."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Printing Materials and Checking a Webpage",
+        "context_en": "Two colleagues prepare handouts for a research meeting.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "请问，办公室的打印机修好了吗？我需要打印几份资料。",
+            "pinyin": "Qǐngwèn, bàngōngshì de dǎyìnjī xiūhǎo le ma? Wǒ xūyào dǎyìn jǐ fèn zīliào.",
+            "english": "Excuse me, is the office printer fixed? I need to print a few copies of the materials."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "修好了，不过如果只要多几份，直接复印更快。",
+            "pinyin": "Xiūhǎo le, búguò rúguǒ zhǐ yào duō jǐ fèn, zhíjiē fùyìn gèng kuài.",
+            "english": "It’s fixed, though if you just need extra copies, photocopying directly is faster."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "好！对了，这次线上会议的网址和最新信息发在网页上了吗？",
+            "pinyin": "Hǎo! Duìle, zhè cì xiànshàng huìyì de wǎngzhǐ hé zuìxīn xìnxī fā zài wǎngyè shàng le ma?",
+            "english": "Okay! By the way, have the URL and latest info for this online meeting been posted on the webpage?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "已经发了，上面还有我们科学技术和研究部门的新报告。",
+            "pinyin": "Yǐjīng fā le, shàngmiàn hái yǒu wǒmen kēxué jìshù hé yánjiū bùmén de xīn bàogào.",
+            "english": "Already posted—there’s also a new report from our science, technology, and research department."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Doing research on a topic with 研究",
+          "explanation_en": "Use 研究 (yánjiū) as a verb (\"study / research\") or noun (\"research\").",
+          "pattern_hanzi": "<Person> + 正在 + 研究 + <Topic>",
+          "pattern_pinyin": "<Person> + zhèngzài + yánjiū + <Topic>",
+          "pattern_pseudo_translation": "<Person> + currently + researches + <Topic>",
+          "examples": [
+            {
+              "hanzi": "教授和学生们正在研究新的环保技术。",
+              "pinyin": "Jiàoshòu hé xuéshēngmen zhèngzài yánjiū xīn de huánbǎo jìshù.",
+              "english": "The professor and students are researching new environmental-protection technology."
+            },
+            {
+              "hanzi": "这项科学研究对社会发展很有帮助。",
+              "pinyin": "Zhè xiàng kēxué yánjiū duì shèhuì fāzhǎn hěn yǒu bāngzhù.",
+              "english": "This scientific research is very helpful for social development."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Online vs. offline with 线上",
+          "explanation_en": "Place 线上 (xiànshàng) before nouns like 课程, 会议, or 活动 to mean \"online / virtual\".",
+          "pattern_hanzi": "线上 + 课程 / 会议 / 活动",
+          "pattern_pinyin": "xiànshàng + kèchéng / huìyì / huódòng",
+          "pattern_pseudo_translation": "online + course / meeting / event",
+          "examples": [
+            {
+              "hanzi": "现在通过互联网参加线上课程非常方便。",
+              "pinyin": "Xiànzài tōngguò hùliánwǎng cānjiā xiànshàng kèchéng fēicháng fāngbiàn.",
+              "english": "Now taking online courses via the internet is very convenient."
+            },
+            {
+              "hanzi": "请点击这个网址打开报名网页。",
+              "pinyin": "Qǐng diǎnjī zhège wǎngzhǐ dǎkāi bàomíng wǎngyè.",
+              "english": "Please click this URL to open the registration webpage."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Talk about printing, copying, and technology.",
+        "model": {
+          "hanzi": "科技的发展让人们查信息越来越快。",
+          "pinyin": "Kējì de fāzhǎn ràng rénmen chá xìnxī yuèláiyuè kuài.",
+          "english": "The development of technology lets people look up information faster and faster."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say please print two copies of this contract.",
+            "model_answer": {
+              "hanzi": "请把这份合同打印两份。",
+              "pinyin": "Qǐng bǎ zhè fèn hétong dǎyìn liǎng fèn.",
+              "english": "Please print two copies of this contract."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say I need to photocopy my ID card.",
+            "model_answer": {
+              "hanzi": "我需要去复印一下身份证。",
+              "pinyin": "Wǒ xūyào qù fùyìn yíxià shēnfènzhèng.",
+              "english": "I need to go photocopy my ID card."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say the internet has changed how we learn.",
+            "model_answer": {
+              "hanzi": "互联网改变了我们的学习方式。",
+              "pinyin": "Hùliánwǎng gǎibiàn le wǒmen de xuéxí fāngshì.",
+              "english": "The internet has changed our way of learning."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "How Technology Helps Study",
+        "paragraphs": [
+          {
+            "hanzi": "随着现代科技和互联网的发展，学生查找学习信息变得十分容易。只要输入网址，打开相关网页，就能看到最新的科学文章。",
+            "pinyin": "Suízhe xiàndài kējì hé hùliánwǎng de fāzhǎn, xuéshēng cházhǎo xuéxí xìnxī biàn de shífēn róngyì. Zhǐyào shūrù wǎngzhǐ, dǎkāi xiāngguān wǎngyè, jiù néng kàndào zuìxīn de kēxué wénzhāng.",
+            "english": "With the development of modern technology and the internet, looking up study information has become very easy for students. Just enter a URL and open the relevant webpage to read the latest science articles."
+          },
+          {
+            "hanzi": "需要纸质材料时，用打印机打印或者复印一份也很快。很多大学还开设了线上讨论区，方便大家交流研究心得。",
+            "pinyin": "Xūyào zhǐzhì cáiliào shí, yòng dǎyìnjī dǎyìn huòzhě fùyìn yí fèn yě hěn kuài. Hěn duō dàxué hái kāishè le xiànshàng tǎolùnqū, fāngbiàn dàjiā jiāoliú yánjiū xīndé.",
+            "english": "When paper materials are needed, printing with a printer or photocopying a copy is also quick. Many universities have also set up online discussion forums so everyone can share research insights."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "How can students read the latest science articles?",
+            "answer_en": "By entering a URL and opening the relevant webpage."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "Why did many universities set up online discussion forums?",
+            "answer_en": "To make it convenient for everyone to share research insights."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Say how you use the internet for learning using 互联网, 网页, or 信息.",
+          "model_answer": {
+            "hanzi": "我每天通过互联网查学习信息，有时也会在网页上看科学视频。",
+            "pinyin": "Wǒ měitiān tōngguò hùliánwǎng chá xuéxí xìnxī, yǒu shí yě huì zài wǎngyè shàng kàn kēxué shìpín.",
+            "english": "Every day I look up study info via the internet, and sometimes watch science videos on webpages."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Ask a colleague to print or photocopy a document.",
+          "model_answer": {
+            "hanzi": "麻烦你帮我把这份文件打印一份，再复印两份。",
+            "pinyin": "Máfan nǐ bāng wǒ bǎ zhè fèn wénjiàn dǎyìn yí fèn, zài fùyìn liǎng fèn.",
+            "english": "Could you please print one copy of this document for me and photocopy two more?"
+          }
+        }
+      ],
+      "common_pitfall": "网站 is an entire website (一个网站), 网页 is a single webpage (一个网页), and 网址 is the URL/web address.",
+      "pronunciation_focus": "打印机 (dǎyìnjī) moves from third to fourth to first tone; 复印 (fùyìn) has two fourth tones.",
+      "review": {
+        "can_do": [
+          "Use 打印, 打印机, and 复印.",
+          "Distinguish 网站, 网页, and 网址.",
+          "Talk about science, technology, and research."
+        ],
+        "entry_ids": [
+          1118,
+          1119,
+          1216,
+          1299,
+          1329,
+          1424,
+          1425,
+          1766,
+          1768,
+          1799,
+          1823,
+          1846
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-science-and-technology--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-science-and-technology--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-science-and-technology--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-science-and-technology--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Doing research on a topic with 研究",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-science-and-technology--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Online vs. offline with 线上",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-science-and-technology--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-science-and-technology--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say please print two copies of this contract.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-science-and-technology--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say I need to photocopy my ID card.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-science-and-technology--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say the internet has changed how we learn.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-science-and-technology--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-science-and-technology--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: How can students read the latest science articles?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-science-and-technology--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: Why did many universities set up online discussion forums?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-science-and-technology--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-science-and-technology--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Say how you use the internet for learning using 互联网, 网页, or 信息.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-science-and-technology--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Ask a colleague to print or photocopy a document.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-science-and-technology--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-science-and-technology--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-science-and-technology--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-science-and-technology--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-science-and-technology--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-science-and-technology--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to photocopy\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-science-and-technology--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"URL / website address\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-science-and-technology--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"information / details\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-science-and-technology--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-science-and-technology--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 18
+}

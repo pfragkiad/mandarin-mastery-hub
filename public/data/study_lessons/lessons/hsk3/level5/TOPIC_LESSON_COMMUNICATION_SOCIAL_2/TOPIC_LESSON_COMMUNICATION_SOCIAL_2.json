@@ -1,0 +1,2018 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-inquiry-replies-and-interaction",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Inquiries, Replies & Social Interaction",
+    "subtitle": "Signing, persuading, advising, asking, and welcoming",
+    "description": "Talk about signing documents, persuading and advising, asking questions, submitting work, getting along, and welcoming guests.",
+    "slug": "hsk5-inquiry-replies-and-interaction"
+  },
+  "classification": {
+    "primary_topic_id": "communication-social",
+    "topic_ids": [
+      "communication-social"
+    ],
+    "tags": [
+      "social",
+      "persuasion",
+      "documents"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Discuss agreements and submissions: 评, 签, 签订, 签名, 签字, and 提交.",
+    "Handle persuasion, advice, and questions: 劝, 说服, 谈话, 提起, 提问, 询问, and 赞成.",
+    "Use everyday social phrases: 哦, 生肖, 说不定, 相处, 呀, 迎, 迎接, and 应对."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "业": "Characters:业",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "举": "Characters:举",
+    "么": "Characters:么",
+    "之": "Characters:之",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "乡": "Characters:乡",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "争": "Characters:争",
+    "事": "Characters:事",
+    "二": "Characters:二",
+    "于": "Characters:于",
+    "五": "Characters:五",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "价": "Characters:价",
+    "企": "Characters:企",
+    "众": "Characters:众",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "供": "Characters:供",
+    "便": "Characters:便",
+    "候": "Characters:候",
+    "做": "Characters:做",
+    "停": "Characters:停",
+    "儿": "Characters:儿",
+    "充": "Characters:充",
+    "先": "Characters:先",
+    "入": "Characters:入",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "再": "Characters:再",
+    "决": "Characters:决",
+    "准": "Characters:准",
+    "减": "Characters:减",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "划": "Characters:划",
+    "刚": "Characters:刚",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "制": "Characters:制",
+    "刻": "Characters:刻",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "劝": "Characters:劝",
+    "办": "Characters:办",
+    "功": "Characters:功",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "化": "Characters:化",
+    "区": "Characters:区",
+    "医": "Characters:医",
+    "十": "Characters:十",
+    "午": "Characters:午",
+    "协": "Characters:协",
+    "南": "Characters:南",
+    "压": "Characters:压",
+    "原": "Characters:原",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "友": "Characters:友",
+    "双": "Characters:双",
+    "发": "Characters:发",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "吃": "Characters:吃",
+    "各": "Characters:各",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "吵": "Characters:吵",
+    "呀": "Characters:呀",
+    "告": "Characters:告",
+    "员": "Characters:员",
+    "呢": "Characters:呢",
+    "周": "Characters:周",
+    "呼": "Characters:呼",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "哈": "Characters:哈",
+    "哦": "Characters:哦",
+    "哪": "Characters:哪",
+    "商": "Characters:商",
+    "善": "Characters:善",
+    "回": "Characters:回",
+    "团": "Characters:团",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "块": "Characters:块",
+    "城": "Characters:城",
+    "境": "Characters:境",
+    "处": "Characters:处",
+    "备": "Characters:备",
+    "复": "Characters:复",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "夜": "Characters:夜",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "头": "Characters:头",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妈": "Characters:妈",
+    "妨": "Characters:妨",
+    "始": "Characters:始",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "安": "Characters:安",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "审": "Characters:审",
+    "客": "Characters:客",
+    "室": "Characters:室",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "宾": "Characters:宾",
+    "对": "Characters:对",
+    "导": "Characters:导",
+    "尊": "Characters:尊",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "尚": "Characters:尚",
+    "就": "Characters:就",
+    "尾": "Characters:尾",
+    "居": "Characters:居",
+    "展": "Characters:展",
+    "属": "Characters:属",
+    "山": "Characters:山",
+    "己": "Characters:己",
+    "已": "Characters:已",
+    "市": "Characters:市",
+    "师": "Characters:师",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "应": "Characters:应",
+    "府": "Characters:府",
+    "度": "Characters:度",
+    "座": "Characters:座",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "张": "Characters:张",
+    "当": "Characters:当",
+    "影": "Characters:影",
+    "彼": "Characters:彼",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "志": "Characters:志",
+    "快": "Characters:快",
+    "念": "Characters:念",
+    "怎": "Characters:怎",
+    "怕": "Characters:怕",
+    "思": "Characters:思",
+    "急": "Characters:急",
+    "总": "Characters:总",
+    "情": "Characters:情",
+    "想": "Characters:想",
+    "愉": "Characters:愉",
+    "意": "Characters:意",
+    "愿": "Characters:愿",
+    "懂": "Characters:懂",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "手": "Characters:手",
+    "才": "Characters:才",
+    "打": "Characters:打",
+    "把": "Characters:把",
+    "报": "Characters:报",
+    "拉": "Characters:拉",
+    "招": "Characters:招",
+    "拿": "Characters:拿",
+    "换": "Characters:换",
+    "接": "Characters:接",
+    "措": "Characters:措",
+    "提": "Characters:提",
+    "改": "Characters:改",
+    "放": "Characters:放",
+    "政": "Characters:政",
+    "故": "Characters:故",
+    "教": "Characters:教",
+    "数": "Characters:数",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "施": "Characters:施",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "暖": "Characters:暖",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "服": "Characters:服",
+    "未": "Characters:未",
+    "末": "Characters:末",
+    "本": "Characters:本",
+    "机": "Characters:机",
+    "束": "Characters:束",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "果": "Characters:果",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "核": "Characters:核",
+    "格": "Characters:格",
+    "案": "Characters:案",
+    "次": "Characters:次",
+    "款": "Characters:款",
+    "止": "Characters:止",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "步": "Characters:步",
+    "每": "Characters:每",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "求": "Characters:求",
+    "沟": "Characters:沟",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "海": "Characters:海",
+    "满": "Characters:满",
+    "演": "Characters:演",
+    "点": "Characters:点",
+    "热": "Characters:热",
+    "熬": "Characters:熬",
+    "爸": "Characters:爸",
+    "独": "Characters:独",
+    "环": "Characters:环",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "由": "Characters:由",
+    "申": "Characters:申",
+    "电": "Characters:电",
+    "留": "Characters:留",
+    "番": "Characters:番",
+    "病": "Characters:病",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "直": "Characters:直",
+    "相": "Characters:相",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "睡": "Characters:睡",
+    "确": "Characters:确",
+    "礼": "Characters:礼",
+    "社": "Characters:社",
+    "禁": "Characters:禁",
+    "离": "Characters:离",
+    "秀": "Characters:秀",
+    "种": "Characters:种",
+    "突": "Characters:突",
+    "立": "Characters:立",
+    "章": "Characters:章",
+    "笑": "Characters:笑",
+    "第": "Characters:第",
+    "答": "Characters:答",
+    "签": "Characters:签",
+    "管": "Characters:管",
+    "篇": "Characters:篇",
+    "紧": "Characters:紧",
+    "细": "Characters:细",
+    "终": "Characters:终",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "老": "Characters:老",
+    "考": "Characters:考",
+    "者": "Characters:者",
+    "耐": "Characters:耐",
+    "聊": "Characters:聊",
+    "肖": "Characters:肖",
+    "肯": "Characters:肯",
+    "能": "Characters:能",
+    "脸": "Characters:脸",
+    "自": "Characters:自",
+    "行": "Characters:行",
+    "表": "Characters:表",
+    "被": "Characters:被",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "计": "Characters:计",
+    "订": "Characters:订",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "让": "Characters:让",
+    "议": "Characters:议",
+    "记": "Characters:记",
+    "讲": "Characters:讲",
+    "论": "Characters:论",
+    "访": "Characters:访",
+    "评": "Characters:评",
+    "诚": "Characters:诚",
+    "话": "Characters:话",
+    "询": "Characters:询",
+    "该": "Characters:该",
+    "详": "Characters:详",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "读": "Characters:读",
+    "课": "Characters:课",
+    "谁": "Characters:谁",
+    "谈": "Characters:谈",
+    "貌": "Characters:貌",
+    "负": "Characters:负",
+    "责": "Characters:责",
+    "赞": "Characters:赞",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "距": "Characters:距",
+    "车": "Characters:车",
+    "边": "Characters:边",
+    "过": "Characters:过",
+    "迎": "Characters:迎",
+    "近": "Characters:近",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "选": "Characters:选",
+    "通": "Characters:通",
+    "遇": "Characters:遇",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "队": "Characters:队",
+    "险": "Characters:险",
+    "随": "Characters:随",
+    "雨": "Characters:雨",
+    "需": "Characters:需",
+    "静": "Characters:静",
+    "顶": "Characters:顶",
+    "项": "Characters:项",
+    "须": "Characters:须",
+    "领": "Characters:领",
+    "题": "Characters:题",
+    "风": "Characters:风",
+    "饭": "Characters:饭"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Second HSK 5 communication lesson covering 22 verbs and social expressions.",
+      "focus": "Contrast 签字 (\"sign one’s name on a document/form\") with 签名 (\"signature/autograph\") and 签订 (\"sign a formal treaty/contract\"), and 劝 (\"advise/urge\") with 说服 (\"successfully persuade\")."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2807",
+          "hanzi": "哦",
+          "pinyin": "ò",
+          "meaning_en": "oh (interjection indicating that one has just learned something)",
+          "primary_pos_id": "interjection",
+          "pos_ids": [
+            "interjection"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2807-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "哦，原来是你！",
+              "pinyin": "Ò, yuánlái shì nǐ!",
+              "english": "Oh, so it's you!",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2807-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "“哦，事情原来是这样。”她点点头说。",
+              "pinyin": "“Ò, shìqing yuánlái shì zhèyàng,” tā diǎndiǎntóu shuō.",
+              "english": "“Oh, so that’s what happened,” she said with a nod.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2807
+            }
+          ]
+        },
+        {
+          "id": "w-2843",
+          "hanzi": "评",
+          "pinyin": "píng",
+          "meaning_en": "to assess, review, or critique; to select through evaluation",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2843-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今年优秀学生怎么评？",
+              "pinyin": "Jīnnián yōuxiù xuésheng zěnme píng?",
+              "english": "How are the outstanding students being selected this year?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2843-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这篇文章评的是导演的第一部电影。",
+              "pinyin": "Zhè piān wénzhāng píng de shì dǎoyǎn de dì-yī bù diànyǐng.",
+              "english": "This article reviews the director’s first film.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2843
+            }
+          ]
+        },
+        {
+          "id": "w-2859",
+          "hanzi": "签",
+          "pinyin": "qiān",
+          "meaning_en": "to sign one's name",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2859-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "请在这里签一下。",
+              "pinyin": "Qǐng zài zhèlǐ qiān yíxià.",
+              "english": "Please sign here.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2859-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "双方代表已经签好了合同。",
+              "pinyin": "Shuāngfāng dàibiǎo yǐjīng qiānhǎo le hétong.",
+              "english": "Representatives of both sides have signed the contract.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2859
+            }
+          ]
+        },
+        {
+          "id": "w-2860",
+          "hanzi": "签订",
+          "pinyin": "qiāndìng",
+          "meaning_en": "to agree to and sign (a treaty etc)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2860-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "双方什么时候签订合同？",
+              "pinyin": "Shuāngfāng shénme shíhou qiāndìng hétóng?",
+              "english": "When will the two sides sign the contract?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2860-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "企业与供应商正式签订了合作协议。",
+              "pinyin": "Qǐyè yǔ gōng yīng shāng zhèngshì qiāndìng le hézuò xiéyì.",
+              "english": "The company and supplier formally signed a cooperation agreement.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2860
+            }
+          ]
+        },
+        {
+          "id": "w-2861",
+          "hanzi": "签名",
+          "pinyin": "qiānmíng",
+          "meaning_en": "to sign (one's name with a pen etc)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2861-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里需要你的签名。",
+              "pinyin": "Zhèlǐ xūyào nǐ de qiānmíng.",
+              "english": "Your signature is needed here.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2861-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "申请表末尾必须留下本人签名。",
+              "pinyin": "Shēnqǐng biǎo mò wěi bìxū liúxia běnrén qiānmíng.",
+              "english": "The applicant must sign at the end of the form.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2861
+            }
+          ]
+        },
+        {
+          "id": "w-2862",
+          "hanzi": "签字",
+          "pinyin": "qiānzì",
+          "meaning_en": "to sign (one's name)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2862-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "请先签字。",
+              "pinyin": "Qǐng xiān qiānzì.",
+              "english": "Please sign first.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2862-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "双方代表在合同上签字确认。",
+              "pinyin": "Shuāngfāng dàibiǎo zài hétóng shàng qiānzì quèrèn.",
+              "english": "The representatives of both parties signed the contract to confirm it.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2862
+            }
+          ]
+        },
+        {
+          "id": "w-2893",
+          "hanzi": "请求",
+          "pinyin": "qǐngqiú",
+          "meaning_en": "to request; to ask",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2893-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我有个小请求。",
+              "pinyin": "Wǒ yǒu gè xiǎo qǐngqiú.",
+              "english": "I have a small request.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2893-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "居民向政府提出了改善交通的请求。",
+              "pinyin": "Jūmín xiàng zhèngfǔ tíchū le gǎishàn jiāotōng de qǐngqiú.",
+              "english": "Residents submitted a request to improve transportation to the government.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2893
+            }
+          ]
+        },
+        {
+          "id": "w-2904",
+          "hanzi": "劝",
+          "pinyin": "quàn",
+          "meaning_en": "to advise",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2904-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我劝你早点睡。",
+              "pinyin": "Wǒ quàn nǐ zǎo diǎn shuì.",
+              "english": "I advise you to go to bed early.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2904-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医生劝病人减少不必要的压力。",
+              "pinyin": "Yīshēng quàn bìngrén jiǎnshǎo búbì yào de yālì.",
+              "english": "The doctor advised the patient to reduce unnecessary stress.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2904
+            }
+          ]
+        },
+        {
+          "id": "w-2996",
+          "hanzi": "生肖",
+          "pinyin": "shēngxiào",
+          "meaning_en": "Chinese zodiac sign",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2996-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你属什么生肖？",
+              "pinyin": "Nǐ shǔ shénme shēngxiào?",
+              "english": "What is your Chinese zodiac sign?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2996-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "十二生肖在中国文化中很常见。",
+              "pinyin": "Shí èr shēngxiào zài Zhōngguó wénhuà zhōng hěn cháng jiàn.",
+              "english": "The twelve zodiac animals are prominent in Chinese culture.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2996
+            }
+          ]
+        },
+        {
+          "id": "w-3075",
+          "hanzi": "说不定",
+          "pinyin": "shuōbudìng",
+          "meaning_en": "can't say for sure",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adverb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3075-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "说不定他已经走了。",
+              "pinyin": "Shuōbudìng tā yǐjīng zǒu le.",
+              "english": "Maybe he's already left.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3075-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "天气变化很快，说不定下午会下雨。",
+              "pinyin": "Tiānqì biànhuà hěn kuài, shuōbudìng xiàwǔ huì xià yǔ.",
+              "english": "The weather changes quickly; it might rain this afternoon.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3075
+            }
+          ]
+        },
+        {
+          "id": "w-3076",
+          "hanzi": "说服",
+          "pinyin": "shuōfú",
+          "meaning_en": "to persuade",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3076-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你能说服他吗？",
+              "pinyin": "Nǐ néng shuōfú tā ma?",
+              "english": "Can you persuade him?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3076-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她用充分的事实说服了其他成员。",
+              "pinyin": "Tā yòng chōngfèn de shìshí shuōfú le qítā chéngyuán.",
+              "english": "She persuaded the other members with substantial evidence.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3076
+            }
+          ]
+        },
+        {
+          "id": "w-3104",
+          "hanzi": "谈话",
+          "pinyin": "tánhuà",
+          "meaning_en": "to talk (with someone)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3104-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们谈话需要安静的地方。",
+              "pinyin": "Wǒmen tánhuà xūyào ānjìng de dìfang.",
+              "english": "We need a quiet place to talk.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3104-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师与学生进行了一次认真的谈话。",
+              "pinyin": "Lǎoshī yǔ xuésheng jìnxíng le yī cì rènzhēn de tánhuà.",
+              "english": "The teacher had a serious talk with the student.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3104
+            }
+          ]
+        },
+        {
+          "id": "w-3114",
+          "hanzi": "提交",
+          "pinyin": "tíjiāo",
+          "meaning_en": "to submit (a report etc)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3114-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "报告什么时候提交？",
+              "pinyin": "Bàogào shénme shíhou tíjiāo?",
+              "english": "When is the report due?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3114-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "项目负责人已向有关部门提交申请。",
+              "pinyin": "Xiàngmù fùzérén yǐ xiàng yǒuguān bùmén tíjiāo shēnqǐng.",
+              "english": "The project leader has submitted an application to the relevant authority.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3114
+            }
+          ]
+        },
+        {
+          "id": "w-3115",
+          "hanzi": "提起",
+          "pinyin": "tíqǐ",
+          "meaning_en": "to mention",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3115-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别再提起那件事了。",
+              "pinyin": "Bié zài tíqǐ nà jiàn shì le.",
+              "english": "Don't bring that up again.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3115-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "会议上他提起了此前尚未解决的问题。",
+              "pinyin": "Huìyì shàng tā tíqǐ le cǐqián shàng wèi jiějué de wèntí.",
+              "english": "At the meeting, he raised an issue that had not yet been resolved.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3115
+            }
+          ]
+        },
+        {
+          "id": "w-3117",
+          "hanzi": "提问",
+          "pinyin": "tíwèn",
+          "meaning_en": "to ask a question; to raise a question",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3117-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "有问题可以随时提问。",
+              "pinyin": "Yǒu wèntí kěyǐ suíshí tíwèn.",
+              "english": "You can ask questions at any time.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3117-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "讲座结束后，听众向专家提问。",
+              "pinyin": "Jiǎngzuò jiéshù hòu, tīngzhòng xiàng zhuānjiā tíwèn.",
+              "english": "After the lecture, audience members asked the expert questions.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3117
+            }
+          ]
+        },
+        {
+          "id": "w-3248",
+          "hanzi": "相处",
+          "pinyin": "xiāngchǔ",
+          "meaning_en": "to be in contact (with someone)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3248-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你们相处得好吗？",
+              "pinyin": "Nǐmen xiāngchǔ de hǎo ma?",
+              "english": "Do you get along well?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3248-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "同事之间应当学会相处与合作。",
+              "pinyin": "Tóngshì zhījiān yīngdāng xué huì xiāngchǔ yǔ hézuò.",
+              "english": "Colleagues should learn to get along and cooperate.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3248
+            }
+          ]
+        },
+        {
+          "id": "w-3317",
+          "hanzi": "询问",
+          "pinyin": "xúnwèn",
+          "meaning_en": "to inquire",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3317-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我想询问一下价格。",
+              "pinyin": "Wǒ xiǎng xúnwèn yíxià jiàgé.",
+              "english": "I'd like to ask about the price.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3317-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "记者向负责人询问了项目进展。",
+              "pinyin": "Jìzhě xiàng fùzérén xúnwèn le xiàngmù jìn zhǎn.",
+              "english": "The journalist asked the project leader about its progress.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3317
+            }
+          ]
+        },
+        {
+          "id": "w-3321",
+          "hanzi": "呀",
+          "pinyin": "yā",
+          "meaning_en": "ah; oh (particle)",
+          "primary_pos_id": "interjection",
+          "pos_ids": [
+            "interjection"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3321-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "呀，这么多人！",
+              "pinyin": "Yā, zhème duō rén!",
+              "english": "Wow, so many people!",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3321-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "“呀，原来你也在这里！”她笑着说。",
+              "pinyin": "“Yā, yuánlái nǐ yě zài zhèlǐ!” tā xiàozhe shuō.",
+              "english": "“Oh, you’re here too!” she said with a smile.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3321
+            }
+          ]
+        },
+        {
+          "id": "w-3378",
+          "hanzi": "迎",
+          "pinyin": "yíng",
+          "meaning_en": "to welcome or go to meet; to face or go against",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3378-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们去迎一下客人。",
+              "pinyin": "Wǒmen qù yíng yíxià kèrén.",
+              "english": "Let's go meet the guests.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3378-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他迎着风，一步步向山顶走去。",
+              "pinyin": "Tā yíngzhe fēng, yī bù bù xiàng shāndǐng zǒu qù.",
+              "english": "He walked into the wind, taking one step at a time toward the summit.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3378
+            }
+          ]
+        },
+        {
+          "id": "w-3379",
+          "hanzi": "迎接",
+          "pinyin": "yíngjiē",
+          "meaning_en": "to welcome; to greet",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3379-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们去机场迎接他吧。",
+              "pinyin": "Wǒmen qù jīchǎng yíngjiē tā ba.",
+              "english": "Let's go to the airport to meet him.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3379-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生们在校门口迎接来访的代表团。",
+              "pinyin": "Xuéshēng men zài xiào ménkǒu yíngjiē lái fǎng de dàibiǎo tuán.",
+              "english": "The students welcomed the visiting delegation at the school gate.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3379
+            }
+          ]
+        },
+        {
+          "id": "w-3384",
+          "hanzi": "应对",
+          "pinyin": "yìngduì",
+          "meaning_en": "to answer; to reply",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3384-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们该怎么应对变化？",
+              "pinyin": "Wǒmen gāi zěnme yìngduì biànhuà?",
+              "english": "How should we respond to the changes?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3384-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "企业需要制定措施应对市场风险。",
+              "pinyin": "Qǐyè xūyào zhìdìng cuòshī yìngduì shìchǎng fēngxiǎn.",
+              "english": "Businesses need measures to address market risks.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3384
+            }
+          ]
+        },
+        {
+          "id": "w-3447",
+          "hanzi": "赞成",
+          "pinyin": "zànchéng",
+          "meaning_en": "to approve",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3447-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你赞成这个决定吗？",
+              "pinyin": "Nǐ zànchéng zhège juédìng ma?",
+              "english": "Do you support this decision?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3447-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "多数参加者赞成新的管理方案。",
+              "pinyin": "Duōshù cānjiā zhě zànchéng xīn de guǎnlǐ fāng'àn.",
+              "english": "Most participants supported the new management plan.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3447
+            }
+          ]
+        },
+        {
+          "id": "w-1394",
+          "hanzi": "禁止",
+          "pinyin": "jìnzhǐ",
+          "meaning_en": "prohibit; forbid",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "examples": [
+            {
+              "id": "ex-1394-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里禁止停车。",
+              "pinyin": "Zhèlǐ jìnzhǐ tíngchē.",
+              "english": "Parking is prohibited here.",
+              "teaching_note": "Short Anki-focused spoken use of 禁止; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1394-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校禁止学生在教室里吃饭。",
+              "pinyin": "Xuéxiào jìnzhǐ xuéshēng zài jiàoshì lǐ chī fàn.",
+              "english": "The school forbids students from eating in classrooms.",
+              "teaching_note": "Plain descriptive or narrative use of 禁止; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1394
+            }
+          ]
+        },
+        {
+          "id": "w-1524",
+          "hanzi": "南部",
+          "pinyin": "nánbù",
+          "meaning_en": "southern part",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-1524-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "南部暖和吗？",
+              "pinyin": "Nánbù nuǎnhuo ma?",
+              "english": "Is the south warm?",
+              "teaching_note": "Short Anki-focused spoken use of 南部; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1524-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个国家南部有很多海边城市。",
+              "pinyin": "Zhège guójiā nánbù yǒu hěn duō hǎi biān chéngshì.",
+              "english": "The southern part of this country has many coastal cities.",
+              "teaching_note": "Plain descriptive or narrative use of 南部; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1524
+            }
+          ]
+        },
+        {
+          "id": "w-1989",
+          "hanzi": "尊重",
+          "pinyin": "zūnzhòng",
+          "meaning_en": "respect; esteem",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adjective"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1989-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我很尊重你。",
+              "pinyin": "Wǒ hěn zūnzhòng nǐ.",
+              "english": "I respect you a lot.",
+              "teaching_note": "Short Anki-focused spoken use of 尊重; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1989-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生应该尊重老师。",
+              "pinyin": "Xuéshēng yīnggāi zūnzhòng lǎoshī.",
+              "english": "Students should respect their teachers.",
+              "teaching_note": "Plain descriptive or narrative use of 尊重; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1989
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 哦 (ò)",
+        "explanation": "哦 (ò) means “oh (interjection indicating that one has just learned something)” (interjection).",
+        "example_id": "ex-2807-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 评 (píng)",
+        "explanation": "评 (píng) means “to assess, review, or critique; to select through evaluation” (verb).",
+        "example_id": "ex-2843-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2807-1",
+      "ex-2843-1",
+      "ex-2859-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "How should colleagues communicate if opinions differ during a discussion?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Through a calm conversation (心平气和的谈话), rather than arguing.",
+          "explanation": "Paragraph 2 says 不要急着争吵，可以通过心平气和的谈话来沟通."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 签订 or 提交, 劝 or 说服, and 赞成.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "他用充分的理由说服了团队赞成新方案，大家签字后立刻提交给了领导。",
+          "explanation": "Combine persuasion, approval, and document verbs."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which verb means \"to persuade / convince\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "劝",
+              "pinyin": "quàn",
+              "meaning_en": "advise"
+            },
+            {
+              "id": "b",
+              "hanzi": "说服",
+              "pinyin": "shuōfú",
+              "meaning_en": "persuade"
+            },
+            {
+              "id": "c",
+              "hanzi": "询问",
+              "pinyin": "xúnwèn",
+              "meaning_en": "inquire"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "说服 means to persuade."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb means \"to welcome / greet\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "迎接",
+              "pinyin": "yíngjiē",
+              "meaning_en": "welcome"
+            },
+            {
+              "id": "b",
+              "hanzi": "提交",
+              "pinyin": "tíjiāo",
+              "meaning_en": "submit"
+            },
+            {
+              "id": "c",
+              "hanzi": "相处",
+              "pinyin": "xiāngchǔ",
+              "meaning_en": "get along"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "迎接 means to welcome or greet."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which verb means \"to approve / agree with\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "赞成",
+              "pinyin": "zànchéng",
+              "meaning_en": "approve"
+            },
+            {
+              "id": "b",
+              "hanzi": "请求",
+              "pinyin": "qǐngqiú",
+              "meaning_en": "request"
+            },
+            {
+              "id": "c",
+              "hanzi": "提起",
+              "pinyin": "tíqǐ",
+              "meaning_en": "mention"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "赞成 means to approve or agree with."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Preparing for a Visiting Delegation",
+        "context_en": "Two colleagues talk about signing an agreement, welcoming guests, and persuading a friend.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "合作协议明天就要正式签订了，你把文件提交给法务部审核了吗？",
+            "pinyin": "Hézuò xiéyì míngtiān jiù yào zhèngshì qiāndìng le, nǐ bǎ wénjiàn tíjiāo gěi fǎwùbù shěnhé le ma?",
+            "english": "The cooperation agreement is going to be formally signed tomorrow—did you submit the document to the legal department for review?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "哦，已经提交了！他们刚回复说条款没问题，明天双方代表直接签字就行。",
+            "pinyin": "Ò, yǐjīng tíjiāo le! Tāmen gāng huífù shuō tiáokuǎn méiwèntí, míngtiān shuāngfāng dàibiǎo zhíjiē qiānzì jiù xíng.",
+            "english": "Oh, already submitted! They just replied the terms are fine, so tomorrow both representatives just need to sign."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "太好了！对了，下午去机场迎接外宾时，要是他们询问咱们的生肖文化，咱们怎么应对呀？",
+            "pinyin": "Tài hǎo le! Duìle, xiàwǔ qù jīchǎng yíngjiē wàibīn shí, yàoshi tāmen xúnwèn zánmen de shēngxiào wénhuà, zánmen zěnme yìngduì ya?",
+            "english": "Great! By the way, when we go to the airport this afternoon to welcome the foreign guests, if they ask about our Chinese zodiac culture, how should we respond?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "哈哈，别紧张！说不定他们只是随便聊聊，大家平时相处得很愉快，肯定能聊到一块儿去！",
+            "pinyin": "Hāhā, bié jǐnzhāng! Shuōbudìng tāmen zhǐshì suíbiàn liáoliao, dàjiā píngshí xiāngchǔ de hěn yúkuài, kěndìng néng liáo dào yíkuàir qù!",
+            "english": "Haha, don’t be nervous! Maybe they’ll just chat casually; everyone gets along so pleasantly, we’re sure to hit it off!"
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Advising vs. persuading: 劝 + Person + Verb vs. 说服 + Person",
+          "explanation_en": "劝 means \"try to advise/urge someone\" (attempt); 说服 means \"convince/persuade someone\" (success).",
+          "pattern_hanzi": "劝 + <Person> + <Action> / 成功 + 说服 + <Person>",
+          "pattern_pinyin": "quàn + <Person> + <Action> / chénggōng + shuōfú + <Person>",
+          "pattern_pseudo_translation": "advise + <Person> + <Action> / successfully + persuade + <Person>",
+          "examples": [
+            {
+              "hanzi": "大家都劝他别熬夜了，可谁也没能说服他。",
+              "pinyin": "Dàjiā dōu quàn tā bié áoyè le, kě shéi yě méi néng shuōfú tā.",
+              "english": "Everyone advised him not to stay up late, yet nobody managed to persuade him."
+            },
+            {
+              "hanzi": "经过一番真诚的谈话，她终于赞成了我们的方案。",
+              "pinyin": "Jīngguò yì fān zhēnchéng de tánhuà, tā zhōngyú zànchéng le wǒmen de fāng’àn.",
+              "english": "After a sincere talk, she finally approved of our plan."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Signing and submitting: 签字 / 签名 / 签订 / 提交",
+          "explanation_en": "Use 签字 on forms/contracts, 签名 for autographs or signatures, 签订 for formal treaties/agreements, and 提交 for submitting reports/applications.",
+          "pattern_hanzi": "在 + <Document> + 上 + 签字 / 提交 + <Application>",
+          "pattern_pinyin": "zài + <Document> + shàng + qiānzì / tíjiāo + <Application>",
+          "pattern_pseudo_translation": "on + <Document> + sign / submit + <Application>",
+          "examples": [
+            {
+              "hanzi": "作家在书展上为读者一一签名留念。",
+              "pinyin": "Zuòjiā zài shūzhǎn shàng wèi dúzhě yīyī qiānmíng liúniàn.",
+              "english": "At the book fair, the author signed autographs for readers one by one."
+            },
+            {
+              "hanzi": "请在本周五前把签好字的表格提交到办公室。",
+              "pinyin": "Qǐng zài běn zhōuwǔ qián bǎ qiānhǎo zì de biǎogé tíjiāo dào bàngōngshì.",
+              "english": "Please submit the signed form to the office before this Friday."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 评, 请求, 提起, 提问, and 应对.",
+        "model": {
+          "hanzi": "有同学在讲座上主动举手提问，老师耐心作了解答。",
+          "pinyin": "Yǒu tóngxué zài jiǎngzuò shàng zhǔdòng jǔshǒu tíwèn, lǎoshī nàixīn zuò le jiědá.",
+          "english": "A student raised a hand to ask a question at the lecture, and the teacher answered patiently."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say whenever someone mentions his hometown, his face lights up.",
+            "model_answer": {
+              "hanzi": "每当提起自己的故乡，他的脸上总是充满笑容。",
+              "pinyin": "Měidāng tíqǐ zìjǐ de gùxiāng, tā de liǎnshang zǒngshì chōngmǎn xiàoróng.",
+              "english": "Whenever he mentions his hometown, his face is always full of smiles."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say she was rated as this year’s outstanding volunteer.",
+            "model_answer": {
+              "hanzi": "她今年被评为社区优秀志愿者。",
+              "pinyin": "Tā jīnnián bèi píngwéi shèqū yōuxiù zhìyuànzhě.",
+              "english": "She was rated as an outstanding community volunteer this year."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say calm preparation helps us respond to unexpected questions.",
+            "model_answer": {
+              "hanzi": "提前做好准备，就能从容应对各种突发提问。",
+              "pinyin": "Tíqián zuòhǎo zhǔnbèi, jiù néng cóngróng yìngduì gèzhǒng tūfā tíwèn.",
+              "english": "Preparing in advance lets us calmly handle all kinds of unexpected questions."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "How to Get Along Well at Work",
+        "paragraphs": [
+          {
+            "hanzi": "刚进入新环境，大家最关心的问题往往是如何与同事相处。其实，平时多主动打招呼、热情迎接新朋友，遇到不懂的地方礼貌地询问或提问，就能很快拉近彼此的距离。",
+            "pinyin": "Gāng jìnrù xīn huánjìng, dàjiā zuì guānxīn de wèntí wǎngwǎng shì rúhé yǔ tóngshì xiāngchǔ. Qíshí, píngshí duō zhǔdòng dǎ zhāohu, rèqíng yíngjiē xīn péngyou, yùdào bù dǒng de dìfang lǐmào de xúnwèn huò tíwèn, jiù néng hěn kuài lājìn bǐcǐ de jùlí.",
+            "english": "Upon entering a new environment, what people care about most is often how to get along with colleagues. Actually, greeting others proactively, warmly welcoming new friends, and politely inquiring when you don’t understand something quickly brings people closer."
+          },
+          {
+            "hanzi": "如果大家在讨论方案时意见不同，不要急着争吵，可以通过心平气和的谈话来沟通。哪怕一时没法立刻说服对方，也不妨先听听对方的请求和理由。说不定换个角度思考后，你会赞成对方的主意呢！",
+            "pinyin": "Rúguǒ dàjiā zài tǎolùn fāng’àn shí yìjiàn bùtóng, bú yào jízhe zhēngchǎo, kěyǐ tōngguò xīnpíng-qìhé de tánhuà lái gōutōng. Nǎpà yìshí méifǎ lìkè shuōfú duìfāng, yě bùfáng xiān tīngting duìfāng de qǐngqiú hé lǐyóu. Shuōbudìng huàn ge jiǎodù sīkǎo hòu, nǐ huì zànchéng duìfāng de zhǔyi ne!",
+            "english": "If opinions differ when discussing a plan, don’t rush to argue—communicate through a calm conversation. Even if you can’t immediately persuade the other person, listen to their requests and reasons first. Who knows, after thinking from another angle you might end up agreeing with their idea!"
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What three habits help bring people closer in a new environment?",
+            "answer_en": "Greeting proactively, warmly welcoming new friends, and politely asking when unsure."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What might happen if you listen to the other person’s reasons and think from another angle?",
+            "answer_en": "You might agree with their idea (赞成对方的主意)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Tell about a time you persuaded someone or took someone’s advice using 劝, 说服, and 赞成.",
+          "model_answer": {
+            "hanzi": "一开始爸妈不太赞成我独自去外地实习，后来我拿出详细计划说服了他们，他们才放心让我去。",
+            "pinyin": "Yì kāishǐ bàmā bú tài zànchéng wǒ dúzì qù wàidì shíxí, hòulái wǒ náchū xiángxì jìhuà shuōfú le tāmen, tāmen cái fàngxīn ràng wǒ qù.",
+            "english": "At first my parents didn’t quite approve of me interning alone out of town; later I showed a detailed plan and persuaded them, so they felt reassured."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Describe welcoming a guest or handling an interview using 迎接, 询问, and 应对.",
+          "model_answer": {
+            "hanzi": "昨天我代表社团迎接新同学，大家询问了不少选课问题，我都一一从容应对了。",
+            "pinyin": "Zuótiān wǒ dàibiǎo shètuán yíngjiē xīn tóngxué, dàjiā xúnwèn le bùshǎo xuǎnkè wèntí, wǒ dōu yīyī cóngróng yìngduì le.",
+            "english": "Yesterday I welcomed new students on behalf of the club; everyone asked many course-selection questions and I handled them all calmly."
+          }
+        }
+      ],
+      "common_pitfall": "说服 is pronounced shuōfú (1st + 2nd tone) in standard Mandarin (some speakers say shuìfú, though shuōfú is the HSK standard).",
+      "pronunciation_focus": "相处 (xiāngchǔ) ends in third-tone chǔ; 询问 (xúnwèn) moves from 2nd to 4th tone.",
+      "review": {
+        "can_do": [
+          "Distinguish 签字, 签名, and 签订.",
+          "Contrast 劝 (advise) and 说服 (persuade).",
+          "Use 询问, 提问, 迎接, 应对, 相处, and 赞成."
+        ],
+        "entry_ids": [
+          2807,
+          2843,
+          2859,
+          2860,
+          2861,
+          2862,
+          2893,
+          2904,
+          2996,
+          3075,
+          3076,
+          3104,
+          3114,
+          3115,
+          3117,
+          3248,
+          3317,
+          3321,
+          3378,
+          3379,
+          3384,
+          3447
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-inquiry-replies-and-interaction--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-inquiry-replies-and-interaction--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-inquiry-replies-and-interaction--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-inquiry-replies-and-interaction--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Advising vs. persuading: 劝 + Person + Verb vs. 说服 + Person",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-inquiry-replies-and-interaction--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Signing and submitting: 签字 / 签名 / 签订 / 提交",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-inquiry-replies-and-interaction--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-inquiry-replies-and-interaction--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say whenever someone mentions his hometown, his face lights up.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-inquiry-replies-and-interaction--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say she was rated as this year’s outstanding volunteer.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-inquiry-replies-and-interaction--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say calm preparation helps us respond to unexpected questions.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-inquiry-replies-and-interaction--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-inquiry-replies-and-interaction--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What three habits help bring people closer in a new environment?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-inquiry-replies-and-interaction--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What might happen if you listen to the other person’s reasons and think from another angle?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-inquiry-replies-and-interaction--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-inquiry-replies-and-interaction--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Tell about a time you persuaded someone or took someone’s advice using 劝, 说服, and 赞成.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-inquiry-replies-and-interaction--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Describe welcoming a guest or handling an interview using 迎接, 询问, and 应对.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-inquiry-replies-and-interaction--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-inquiry-replies-and-interaction--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-inquiry-replies-and-interaction--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-inquiry-replies-and-interaction--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-inquiry-replies-and-interaction--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-inquiry-replies-and-interaction--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to persuade / convince\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-inquiry-replies-and-interaction--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to welcome / greet\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-inquiry-replies-and-interaction--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to approve / agree with\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-inquiry-replies-and-interaction--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-inquiry-replies-and-interaction--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 25
+}

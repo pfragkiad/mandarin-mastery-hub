@@ -1,0 +1,1811 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-conjunctions-and-contrast",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Conjunctions & Contrast",
+    "subtitle": "Conjunctions, necessity, repetition, and \"not only / regardless\"",
+    "description": "Master high-frequency HSK 4 connectors and adverbs for necessity, continuation, concession, and restarting.",
+    "slug": "hsk4-conjunctions-and-contrast"
+  },
+  "classification": {
+    "primary_topic_id": "grammar-functions",
+    "topic_ids": [
+      "grammar-functions"
+    ],
+    "tags": [
+      "grammar",
+      "connectors",
+      "adverbs"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Use prepositions and formal connectors: 按, 按照, 便于, 并, 并且, 此, and 此外.",
+    "Express necessity and repetition: 不必, 不得不, 不断, 重, and 重新.",
+    "Build complex sentences: 不管, 不光, 不过, 不仅, 不论, 不如, and interjection 啊."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "且": "Characters:且",
+    "东": "Characters:东",
+    "个": "Characters:个",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "乐": "Characters:乐",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "亮": "Characters:亮",
+    "人": "Characters:人",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "任": "Characters:任",
+    "份": "Characters:份",
+    "会": "Characters:会",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "便": "Characters:便",
+    "做": "Characters:做",
+    "先": "Characters:先",
+    "光": "Characters:光",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "典": "Characters:典",
+    "写": "Characters:写",
+    "决": "Characters:决",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "划": "Characters:划",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "力": "Characters:力",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "努": "Characters:努",
+    "医": "Characters:医",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "及": "Characters:及",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "变": "Characters:变",
+    "可": "Characters:可",
+    "台": "Characters:台",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "唱": "Characters:唱",
+    "啊": "Characters:啊",
+    "喜": "Characters:喜",
+    "因": "Characters:因",
+    "园": "Characters:园",
+    "图": "Characters:图",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "坏": "Characters:坏",
+    "坐": "Characters:坐",
+    "坚": "Characters:坚",
+    "填": "Characters:填",
+    "处": "Characters:处",
+    "复": "Characters:复",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "头": "Characters:头",
+    "奏": "Characters:奏",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "始": "Characters:始",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "害": "Characters:害",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "尝": "Characters:尝",
+    "就": "Characters:就",
+    "工": "Characters:工",
+    "左": "Characters:左",
+    "己": "Characters:己",
+    "带": "Characters:带",
+    "平": "Characters:平",
+    "并": "Characters:并",
+    "序": "Characters:序",
+    "店": "Characters:店",
+    "度": "Characters:度",
+    "开": "Characters:开",
+    "弃": "Characters:弃",
+    "录": "Characters:录",
+    "影": "Characters:影",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忙": "Characters:忙",
+    "快": "Characters:快",
+    "怎": "Characters:怎",
+    "怕": "Characters:怕",
+    "总": "Characters:总",
+    "情": "Characters:情",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "慢": "Characters:慢",
+    "我": "Characters:我",
+    "手": "Characters:手",
+    "技": "Characters:技",
+    "把": "Characters:把",
+    "报": "Characters:报",
+    "持": "Characters:持",
+    "按": "Characters:按",
+    "据": "Characters:据",
+    "排": "Characters:排",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "收": "Characters:收",
+    "改": "Characters:改",
+    "放": "Characters:放",
+    "效": "Characters:效",
+    "敢": "Characters:敢",
+    "数": "Characters:数",
+    "整": "Characters:整",
+    "断": "Characters:断",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "既": "Characters:既",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "晨": "Characters:晨",
+    "更": "Characters:更",
+    "有": "Characters:有",
+    "未": "Characters:未",
+    "末": "Characters:末",
+    "本": "Characters:本",
+    "李": "Characters:李",
+    "来": "Characters:来",
+    "果": "Characters:果",
+    "查": "Characters:查",
+    "标": "Characters:标",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "案": "Characters:案",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "歌": "Characters:歌",
+    "此": "Characters:此",
+    "步": "Characters:步",
+    "段": "Characters:段",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "求": "Characters:求",
+    "汉": "Characters:汉",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "洗": "Characters:洗",
+    "浪": "Characters:浪",
+    "消": "Characters:消",
+    "游": "Characters:游",
+    "漂": "Characters:漂",
+    "澡": "Characters:澡",
+    "炼": "Characters:炼",
+    "照": "Characters:照",
+    "爷": "Characters:爷",
+    "猜": "Characters:猜",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "白": "Characters:白",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "直": "Characters:直",
+    "看": "Characters:看",
+    "着": "Characters:着",
+    "知": "Characters:知",
+    "短": "Characters:短",
+    "种": "Characters:种",
+    "笔": "Characters:笔",
+    "等": "Characters:等",
+    "简": "Characters:简",
+    "管": "Characters:管",
+    "累": "Characters:累",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "继": "Characters:继",
+    "续": "Characters:续",
+    "绿": "Characters:绿",
+    "美": "Characters:美",
+    "而": "Characters:而",
+    "育": "Characters:育",
+    "能": "Characters:能",
+    "脑": "Characters:脑",
+    "自": "Characters:自",
+    "舞": "Characters:舞",
+    "色": "Characters:色",
+    "节": "Characters:节",
+    "药": "Characters:药",
+    "获": "Characters:获",
+    "行": "Characters:行",
+    "表": "Characters:表",
+    "装": "Characters:装",
+    "西": "Characters:西",
+    "要": "Characters:要",
+    "规": "Characters:规",
+    "觉": "Characters:觉",
+    "计": "Characters:计",
+    "讨": "Characters:讨",
+    "让": "Characters:让",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "词": "Characters:词",
+    "试": "Characters:试",
+    "语": "Characters:语",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "读": "Characters:读",
+    "谁": "Characters:谁",
+    "调": "Characters:调",
+    "费": "Characters:费",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "路": "Characters:路",
+    "跳": "Characters:跳",
+    "身": "Characters:身",
+    "车": "Characters:车",
+    "边": "Characters:边",
+    "过": "Characters:过",
+    "迎": "Characters:迎",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "迟": "Characters:迟",
+    "追": "Characters:追",
+    "遍": "Characters:遍",
+    "道": "Characters:道",
+    "那": "Characters:那",
+    "郊": "Characters:郊",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "钮": "Characters:钮",
+    "错": "Characters:错",
+    "键": "Characters:键",
+    "锻": "Characters:锻",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "闷": "Characters:闷",
+    "阶": "Characters:阶",
+    "附": "Characters:附",
+    "院": "Characters:院",
+    "雨": "Characters:雨",
+    "静": "Characters:静",
+    "靠": "Characters:靠",
+    "面": "Characters:面",
+    "音": "Characters:音",
+    "页": "Characters:页",
+    "项": "Characters:项",
+    "顺": "Characters:顺",
+    "题": "Characters:题",
+    "饿": "Characters:饿",
+    "验": "Characters:验",
+    "骤": "Characters:骤",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "First grammar-functions lesson covering 19 essential HSK 4 connectors, adverbs, and prepositions.",
+      "focus": "Compare 不必 (need not) with 不得不 (have no choice but to), and 不管 / 不论 (\"regardless of\") with 不仅 / 不光 (\"not only\")."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1001",
+          "hanzi": "啊",
+          "pinyin": "ā",
+          "meaning_en": "ah; oh (interjection)",
+          "primary_pos_id": "interjection",
+          "pos_ids": [
+            "interjection"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1001-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "啊，你也来了！",
+              "pinyin": "Ā, nǐ yě lái le!",
+              "english": "Oh, you came too!",
+              "teaching_note": "Short Anki-focused spoken use of 啊; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1001-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "“啊，外面下雨了。”她说。",
+              "pinyin": "“Ā, wàimiàn xià yǔ le,” tā shuō.",
+              "english": "“Oh, it’s raining outside,” she said.",
+              "teaching_note": "Quoted dialogue in written narrative of 啊; editorial revision, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1001
+            }
+          ]
+        },
+        {
+          "id": "w-1006",
+          "hanzi": "按",
+          "pinyin": "àn",
+          "meaning_en": "press; according to",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "preposition"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1006-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "按这个吧！",
+              "pinyin": "Àn zhège ba!",
+              "english": "Press this one!",
+              "teaching_note": "Short Anki-focused spoken use of 按; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1006-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请按这里的要求做。",
+              "pinyin": "Qǐng àn zhèlǐ de yāoqiú zuò.",
+              "english": "Please follow the requirements here.",
+              "teaching_note": "Plain descriptive or narrative use of 按; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1006
+            }
+          ]
+        },
+        {
+          "id": "w-1008",
+          "hanzi": "按照",
+          "pinyin": "ànzhào",
+          "meaning_en": "according to",
+          "primary_pos_id": "preposition",
+          "pos_ids": [
+            "preposition"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1008-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "按照这个做吧。",
+              "pinyin": "Ànzhào zhège zuò ba.",
+              "english": "Do it according to this.",
+              "teaching_note": "Short Anki-focused spoken use of 按照; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1008-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请按照说明使用。",
+              "pinyin": "Qǐng ànzhào shuōmíng shǐyòng.",
+              "english": "Please use it according to the instructions.",
+              "teaching_note": "Plain descriptive or narrative use of 按照; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1008
+            }
+          ]
+        },
+        {
+          "id": "w-1031",
+          "hanzi": "便于",
+          "pinyin": "biànyú",
+          "meaning_en": "be convenient for",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1031-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里便于学习。",
+              "pinyin": "Zhèlǐ biànyú xuéxí.",
+              "english": "It's convenient to study here.",
+              "teaching_note": "Short Anki-focused spoken use of 便于; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1031-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这台电脑便于学生使用。",
+              "pinyin": "Zhè tái diànnǎo biànyú xuéshēng shǐyòng.",
+              "english": "This computer is convenient for students to use.",
+              "teaching_note": "Plain descriptive or narrative use of 便于; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1031
+            }
+          ]
+        },
+        {
+          "id": "w-1039",
+          "hanzi": "并",
+          "pinyin": "bìng",
+          "meaning_en": "and; moreover; not (in negative)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adverb",
+            "conjunction"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1039-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我并不累。",
+              "pinyin": "Wǒ bìng bú lèi.",
+              "english": "I'm not tired at all.",
+              "teaching_note": "Short Anki-focused spoken use of 并; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1039-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他并不知道这件事。",
+              "pinyin": "Tā bìng bù zhīdào zhè jiàn shì.",
+              "english": "He actually doesn't know about this matter.",
+              "teaching_note": "Plain descriptive or narrative use of 并; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1039
+            }
+          ]
+        },
+        {
+          "id": "w-1040",
+          "hanzi": "并且",
+          "pinyin": "bìngqiě",
+          "meaning_en": "and; in addition",
+          "primary_pos_id": "conjunction",
+          "pos_ids": [
+            "conjunction"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1040-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他会唱歌，并且会跳舞。",
+              "pinyin": "Tā huì chàng gē, bìngqiě huì tiàowǔ.",
+              "english": "He can sing and also dance.",
+              "teaching_note": "Short Anki-focused spoken use of 并且; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1040-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她努力学习，并且每天练习。",
+              "pinyin": "Tā nǔlì xuéxí, bìngqiě měi tiān liànxí.",
+              "english": "She studies hard and practices every day.",
+              "teaching_note": "Plain descriptive or narrative use of 并且; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1040
+            }
+          ]
+        },
+        {
+          "id": "w-1043",
+          "hanzi": "不必",
+          "pinyin": "búbì",
+          "meaning_en": "not necessary",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1043-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你不必来了。",
+              "pinyin": "Nǐ búbì lái le.",
+              "english": "You don't need to come.",
+              "teaching_note": "Short Anki-focused spoken use of 不必; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1043-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "如果累了，你不必继续。",
+              "pinyin": "Rúguǒ lèi le, nǐ búbì jìxù.",
+              "english": "If you are tired, you don't need to continue.",
+              "teaching_note": "Plain descriptive or narrative use of 不必; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1043
+            }
+          ]
+        },
+        {
+          "id": "w-1045",
+          "hanzi": "不得不",
+          "pinyin": "bùdébù",
+          "meaning_en": "have no choice but to",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1045-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我不得不走了。",
+              "pinyin": "Wǒ bùdébù zǒu le.",
+              "english": "I have to go now.",
+              "teaching_note": "Short Anki-focused spoken use of 不得不; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1045-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他不得不改变计划。",
+              "pinyin": "Tā bùdébù gǎibiàn jìhuà.",
+              "english": "He had to change his plan.",
+              "teaching_note": "Plain descriptive or narrative use of 不得不; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1045
+            }
+          ]
+        },
+        {
+          "id": "w-1046",
+          "hanzi": "不断",
+          "pinyin": "búduàn",
+          "meaning_en": "continuously; without stopping",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adverb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1046-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "雨不断地下。",
+              "pinyin": "Yǔ búduàn de xià.",
+              "english": "The rain keeps falling.",
+              "teaching_note": "Short Anki-focused spoken use of 不断; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1046-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他不断提高自己的汉语水平。",
+              "pinyin": "Tā búduàn tígāo zìjǐ de Hànyǔ shuǐpíng.",
+              "english": "He keeps improving his Chinese proficiency.",
+              "teaching_note": "Plain descriptive or narrative use of 不断; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1046
+            }
+          ]
+        },
+        {
+          "id": "w-1048",
+          "hanzi": "不管",
+          "pinyin": "bùguǎn",
+          "meaning_en": "regardless of; whether",
+          "primary_pos_id": "conjunction",
+          "pos_ids": [
+            "conjunction"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1048-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "不管多晚，我都等你。",
+              "pinyin": "Bùguǎn duō wǎn, wǒ dōu děng nǐ.",
+              "english": "No matter how late it is, I'll wait for you.",
+              "teaching_note": "Short Anki-focused spoken use of 不管; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1048-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "不管谁来，都要先报名。",
+              "pinyin": "Bùguǎn shéi lái, dōu yào xiān bàomíng.",
+              "english": "Whoever comes must register first.",
+              "teaching_note": "Plain descriptive or narrative use of 不管; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1048
+            }
+          ]
+        },
+        {
+          "id": "w-1049",
+          "hanzi": "不光",
+          "pinyin": "bùguāng",
+          "meaning_en": "not only",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb",
+            "conjunction"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1049-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他不光会说，还会写。",
+              "pinyin": "Tā bùguāng huì shuō, hái huì xiě.",
+              "english": "He can not only speak but also write.",
+              "teaching_note": "Short Anki-focused spoken use of 不光; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1049-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她不光喜欢音乐，还喜欢体育。",
+              "pinyin": "Tā bùguāng xǐhuan yīnyuè, huán xǐhuan tǐyù.",
+              "english": "She likes not only music but also sports.",
+              "teaching_note": "Plain descriptive or narrative use of 不光; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1049
+            }
+          ]
+        },
+        {
+          "id": "w-1050",
+          "hanzi": "不过",
+          "pinyin": "búguò",
+          "meaning_en": "however; only",
+          "primary_pos_id": "conjunction",
+          "pos_ids": [
+            "conjunction",
+            "adverb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1050-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "不过，我不同意。",
+              "pinyin": "Búguò, wǒ bù tóngyì.",
+              "english": "However, I disagree.",
+              "teaching_note": "Short Anki-focused spoken use of 不过; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1050-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他想参加，不过今天没有时间。",
+              "pinyin": "Tā xiǎng cānjiā, búguò jīntiān méiyǒu shíjiān.",
+              "english": "He wants to take part, but he has no time today.",
+              "teaching_note": "Plain descriptive or narrative use of 不过; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1050
+            }
+          ]
+        },
+        {
+          "id": "w-1051",
+          "hanzi": "不仅",
+          "pinyin": "bùjǐn",
+          "meaning_en": "not only",
+          "primary_pos_id": "conjunction",
+          "pos_ids": [
+            "conjunction"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1051-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他不仅会唱歌，还会跳舞。",
+              "pinyin": "Tā bùjǐn huì chàng gē, hái huì tiàowǔ.",
+              "english": "He can not only sing but also dance.",
+              "teaching_note": "Short Anki-focused spoken use of 不仅; editorial revision, not independently native-certified."
+            },
+            {
+              "id": "ex-1051-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个地方不仅漂亮，而且安静。",
+              "pinyin": "Zhège dìfang bùjǐn piàoliang, érqiě ānjìng.",
+              "english": "This place is not only beautiful but also quiet.",
+              "teaching_note": "Plain descriptive or narrative use of 不仅; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1051
+            }
+          ]
+        },
+        {
+          "id": "w-1052",
+          "hanzi": "不论",
+          "pinyin": "búlùn",
+          "meaning_en": "regardless of; no matter",
+          "primary_pos_id": "conjunction",
+          "pos_ids": [
+            "conjunction"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1052-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "不论谁来，我都欢迎。",
+              "pinyin": "Búlùn shéi lái, wǒ dōu huānyíng.",
+              "english": "No matter who comes, I'll welcome them.",
+              "teaching_note": "Short Anki-focused spoken use of 不论; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1052-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "不论天气怎样，我们都会去。",
+              "pinyin": "Búlùn tiānqì zěnyàng, wǒmen dōu huì qù.",
+              "english": "No matter the weather, we'll go.",
+              "teaching_note": "Plain descriptive or narrative use of 不论; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1052
+            }
+          ]
+        },
+        {
+          "id": "w-1054",
+          "hanzi": "不如",
+          "pinyin": "bùrú",
+          "meaning_en": "not as good as; rather than",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1054-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "坐车不如走路。",
+              "pinyin": "Zuò chē bùrú zǒulù.",
+              "english": "Walking is better than taking a car.",
+              "teaching_note": "Short Anki-focused spoken use of 不如; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1054-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我觉得这个办法不如那个好。",
+              "pinyin": "Wǒ juéde zhège bànfǎ bùrú nàge hǎo.",
+              "english": "I think this solution isn't as good as that one.",
+              "teaching_note": "Plain descriptive or narrative use of 不如; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1054
+            }
+          ]
+        },
+        {
+          "id": "w-1086",
+          "hanzi": "重",
+          "pinyin": "chóng",
+          "meaning_en": "again; repeated",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb",
+            "verb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1086-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "不对，重做一遍吧。",
+              "pinyin": "Bú duì, chóng zuò yí biàn ba.",
+              "english": "That is not right; do it again.",
+              "teaching_note": "Short Anki-focused spoken use of 重; editorial revision, not independently native-certified."
+            },
+            {
+              "id": "ex-1086-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他把这本书重读了一遍。",
+              "pinyin": "Tā bǎ zhè běn shū chóng dú le yí biàn.",
+              "english": "He reread this book once.",
+              "teaching_note": "Plain written/descriptive use of 重; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1086
+            }
+          ]
+        },
+        {
+          "id": "w-1087",
+          "hanzi": "重新",
+          "pinyin": "chóngxīn",
+          "meaning_en": "again; anew",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1087-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "重新来吧！",
+              "pinyin": "Chóngxīn lái ba!",
+              "english": "Let's start over!",
+              "teaching_note": "Short Anki-focused spoken use of 重新; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1087-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他决定重新学习汉语。",
+              "pinyin": "Tā juédìng chóngxīn xuéxí Hànyǔ.",
+              "english": "He decided to study Chinese again.",
+              "teaching_note": "Plain descriptive or narrative use of 重新; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1087
+            }
+          ]
+        },
+        {
+          "id": "w-1099",
+          "hanzi": "此",
+          "pinyin": "cǐ",
+          "meaning_en": "this; these",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1099-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "此处可以坐吗？",
+              "pinyin": "Cǐ chù kěyǐ zuò ma?",
+              "english": "May I sit here?",
+              "teaching_note": "Short Anki-focused spoken use of 此; editorial revision, not independently native-certified."
+            },
+            {
+              "id": "ex-1099-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请在此处填写名字。",
+              "pinyin": "Qǐng zài cǐ chù tiánxiě míngzi.",
+              "english": "Please write your name here.",
+              "teaching_note": "Written use of 此; editorial revision, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1099
+            }
+          ]
+        },
+        {
+          "id": "w-1101",
+          "hanzi": "此外",
+          "pinyin": "cǐwài",
+          "meaning_en": "besides; moreover",
+          "primary_pos_id": "conjunction",
+          "pos_ids": [
+            "conjunction"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1101-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "此外，还有一个问题。",
+              "pinyin": "Cǐwài, hái yǒu yí ge wèntí.",
+              "english": "Besides that, there is another problem.",
+              "teaching_note": "Short Anki-focused spoken use of 此外; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1101-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他会汉语，此外还会别的外语。",
+              "pinyin": "Tā huì Hànyǔ, cǐwài hái huì biéde wàiyǔ.",
+              "english": "He speaks Chinese and other foreign languages as well.",
+              "teaching_note": "Plain descriptive or narrative use of 此外; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1101
+            }
+          ]
+        },
+        {
+          "id": "w-0500",
+          "hanzi": "左边",
+          "pinyin": "zuǒbian",
+          "meaning_en": "left side; to the left",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "position-direction",
+          "subtopic_ids": [
+            "position-direction"
+          ],
+          "examples": [
+            {
+              "id": "ex-0500-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "学校在左边吗？",
+              "pinyin": "xuéxiào zài zuǒbian ma?",
+              "english": "Is the school on the left?",
+              "teaching_note": "A short spoken example using 左边."
+            },
+            {
+              "id": "ex-0500-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医院左边有一家药店。",
+              "pinyin": "yīyuàn zuǒbian yǒu yì jiā yàodiàn.",
+              "english": "There is a pharmacy to the left of the hospital.",
+              "teaching_note": "A simple written example using 左边."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 500
+            }
+          ]
+        },
+        {
+          "id": "w-0610",
+          "hanzi": "饿",
+          "pinyin": "è",
+          "meaning_en": "hungry",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0610-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我饿了！",
+              "pinyin": "wǒ è le!",
+              "english": "I'm hungry!",
+              "teaching_note": "Short everyday spoken use of 饿."
+            },
+            {
+              "id": "ex-0610-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "孩子放学后很饿。",
+              "pinyin": "háizi fàngxué hòu hěn è.",
+              "english": "The child is hungry after school.",
+              "teaching_note": "Simple descriptive or narrative use of 饿."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 610
+            }
+          ]
+        },
+        {
+          "id": "w-0887",
+          "hanzi": "洗澡",
+          "pinyin": "xǐzǎo",
+          "meaning_en": "take a shower; bathe",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-0887-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我先去洗澡。",
+              "pinyin": "wǒ xiān qù xǐzǎo.",
+              "english": "I'm going to take a shower first.",
+              "teaching_note": "Short everyday spoken use of 洗澡."
+            },
+            {
+              "id": "ex-0887-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他每天晚上洗澡。",
+              "pinyin": "tā měi tiān wǎnshang xǐzǎo.",
+              "english": "He showers every evening.",
+              "teaching_note": "Simple descriptive or narrative use of 洗澡."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 887
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 啊 (ā)",
+        "explanation": "啊 (ā) means “ah; oh (interjection)” (interjection).",
+        "example_id": "ex-1001-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 按 (àn)",
+        "explanation": "按 (àn) means “press; according to” (verb).",
+        "example_id": "ex-1006-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1001-1",
+      "ex-1006-1",
+      "ex-1008-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What is more useful than just thinking without acting?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Trying continuously at your own pace (按自己的节奏不断尝试).",
+          "explanation": "Paragraph 1 says 按自己的节奏不断尝试，比光想不做更有用."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 不管 or 不论 and 不必 or 不得不.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "不管明天天气怎么样，我们都不得不按计划出发，不过你不必带太多行李。",
+          "explanation": "Combine concession and necessity connectors."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which phrase means \"have no choice but to\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "不必",
+              "pinyin": "búbì",
+              "meaning_en": "need not"
+            },
+            {
+              "id": "b",
+              "hanzi": "不得不",
+              "pinyin": "bùdébù",
+              "meaning_en": "have no choice but to"
+            },
+            {
+              "id": "c",
+              "hanzi": "不如",
+              "pinyin": "bùrú",
+              "meaning_en": "not as good as"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "不得不 means have no choice but to."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which connector means \"besides / moreover\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "此外",
+              "pinyin": "cǐwài",
+              "meaning_en": "besides"
+            },
+            {
+              "id": "b",
+              "hanzi": "不过",
+              "pinyin": "búguò",
+              "meaning_en": "however"
+            },
+            {
+              "id": "c",
+              "hanzi": "便于",
+              "pinyin": "biànyú",
+              "meaning_en": "convenient for"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "此外 means besides or in addition."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which adverb means \"again / anew\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "不断",
+              "pinyin": "búduàn",
+              "meaning_en": "continuously"
+            },
+            {
+              "id": "b",
+              "hanzi": "重新",
+              "pinyin": "chóngxīn",
+              "meaning_en": "anew"
+            },
+            {
+              "id": "c",
+              "hanzi": "按照",
+              "pinyin": "ànzhào",
+              "meaning_en": "according to"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "重新 means again or anew."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Revising a Presentation Smoothly",
+        "context_en": "Two colleagues talk about following guidelines, restarting a draft, and why cooperating is better than working alone.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "啊，这份方案按照新要求还得重新写一遍吗？那可太费时间了！",
+            "pinyin": "Ā, zhè fèn fāng’àn ànzhào xīn yāoqiú hái děi chóngxīn xiě yí biàn ma? Nà kě tài fèi shíjiān le!",
+            "english": "Ah, does this plan really have to be rewritten according to the new requirements? That takes so much time!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "不必全部重写，不过关键数据不得不更新一下，便于明天开会讨论。",
+            "pinyin": "Búbì quánbù chóngxiě, búguò guānjiàn shùjù bùdébù gēngxīn yíxià, biànyú míngtiān kāihuì tǎolùn.",
+            "english": "You don’t need to rewrite everything, though the key data has to be updated so it’s convenient for tomorrow’s meeting discussion."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "明白了！不仅如此，我还可以按顺序把图表重排一下，并且加上简短说明。",
+            "pinyin": "Míngbai le! Bùjǐn rúcǐ, wǒ hái kěyǐ àn shùnxù bǎ túbiǎo chóngpái yíxià, bìngqiě jiāshàng jiǎnduǎn shuōmíng.",
+            "english": "Got it! Not only that, I can also reorder the charts in sequence and add brief explanations."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好主意！不管任务多忙，一个人闷头做不如大家分工合作；此外，不断改进细节效果会更好。",
+            "pinyin": "Hǎo zhǔyi! Bùguǎn rènwu duō máng, yí ge rén mēntóu zuò bùrú dàjiā fēngōng hézuò; cǐwài, búduàn gǎijìn xìjié xiàoguǒ huì gèng hǎo.",
+            "english": "Great idea! No matter how busy the task is, working alone isn’t as good as dividing the work; besides, continuously improving details brings better results."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Expressing \"not only... but also\" and \"regardless of\" with 不仅 / 不光 / 不管 / 不论",
+          "explanation_en": "Pair 不仅 or 不光 with 而且/还 (\"not only... also\"), and pair 不管 or 不论 with question words or A还是B + 都 (\"no matter...\").",
+          "pattern_hanzi": "不仅 + <A>，而且 + <B> ； 不管 / 不论 + <Condition>，都 + <Result>",
+          "pattern_pinyin": "bùjǐn + <A>, érqiě + <B> ; bùguǎn / búlùn + <Condition>, dōu + <Result>",
+          "pattern_pseudo_translation": "not only + <A>, but also + <B> ; regardless of + <Condition>, all + <Result>",
+          "examples": [
+            {
+              "hanzi": "他不光会说汉语，并且写得一手好字。",
+              "pinyin": "Tā bùguāng huì shuō Hànyǔ, bìngqiě xiě de yì shǒu hǎo zì.",
+              "english": "Not only can he speak Chinese, he also writes beautiful calligraphy."
+            },
+            {
+              "hanzi": "不论天气好坏，爷爷每天早晨都坚持出门锻炼。",
+              "pinyin": "Búlùn tiānqì hǎohuài, yéye měitiān zǎochen dōu jiānchí chūmén duànliàn.",
+              "english": "Regardless of whether the weather is good or bad, Grandpa insists on going out to exercise every morning."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Contrasting necessity and preference with 不必 / 不得不 / 不如",
+          "explanation_en": "不必 = \"don’t have to\", 不得不 = \"have no choice but to\", and A不如B = \"A is not as good as B / might as well B\".",
+          "pattern_hanzi": "不必 + <Verb> / 不得不 + <Verb> / <A> + 不如 + <B>",
+          "pattern_pinyin": "búbì + <Verb> / bùdébù + <Verb> / <A> + bùrú + <B>",
+          "pattern_pseudo_translation": "need not + <Verb> / have no choice but to + <Verb> / <A> + not as good as + <B>",
+          "examples": [
+            {
+              "hanzi": "外面下着大雨，我们不得不取消郊游，不过在家看电影也不错。",
+              "pinyin": "Wàimiàn xiàzhe dàyǔ, wǒmen bùdébù qǔxiāo jiāoyóu, búguò zài jiā kàn diànyǐng yě búcuò.",
+              "english": "It’s pouring outside, so we have no choice but to cancel the outing, though watching a movie at home is nice too."
+            },
+            {
+              "hanzi": "光靠猜不如直接查词典，这样不必浪费时间。",
+              "pinyin": "Guāng kào cāi bùrú zhíjiē chá cídiǎn, zhèyàng búbì làngfèi shíjiān.",
+              "english": "Just guessing isn’t as good as looking it up in a dictionary directly; that way you don’t have to waste time."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 按, 按照, 便于, 此, 此外, and 重新.",
+        "model": {
+          "hanzi": "请按照说明书上的步骤重新安装一次。",
+          "pinyin": "Qǐng ànzhào shuōmíngshū shàng de bùzhòu chóngxīn ānzhuāng yí cì.",
+          "english": "Please reinstall it once again according to the steps in the manual."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say please press the green button, and furthermore keep this rule in mind.",
+            "model_answer": {
+              "hanzi": "请按一下绿色按钮，此外要记住此项规定。",
+              "pinyin": "Qǐng àn yíxià lǜsè ànniǔ, cǐwài yào jìzhù cǐ xiàng guīdìng.",
+              "english": "Please press the green button, and besides, remember this rule."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say sorting notes by topic makes them easier to review.",
+            "model_answer": {
+              "hanzi": "按主题整理笔记，便于以后复习。",
+              "pinyin": "Àn zhǔtí zhěnglǐ bǐjì, biànyú yǐhòu fùxí.",
+              "english": "Organizing notes by topic makes it convenient to review later."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say she kept practicing and didn’t give up.",
+            "model_answer": {
+              "hanzi": "她不断练习发音，并从未想过放弃。",
+              "pinyin": "Tā búduàn liànxí fāyīn, bìng cóngwèi xiǎngguo fàngqì.",
+              "english": "She kept practicing pronunciation and never thought of giving up."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "How to Keep Improving Step by Step",
+        "paragraphs": [
+          {
+            "hanzi": "学习新技能时，很多人因为害怕出错而迟迟不敢开始。其实，一开始不必追求完美，按自己的节奏不断尝试，比光想不做更有用。",
+            "pinyin": "Xuéxí xīn jìnéng shí, hěn duō rén yīnwèi hàipà chūcuò ér chíchí bù gǎn kāishǐ. Qíshí, yì kāishǐ búbì zhuīqiú wánměi, àn zìjǐ de jiézòu búduàn chángshì, bǐ guāng xiǎng bú zuò gèng yǒuyòng.",
+            "english": "When learning a new skill, many people hesitate to start out of fear of making mistakes. Actually, at first you don’t need to chase perfection—trying continuously at your own pace is more useful than just thinking without acting."
+          },
+          {
+            "hanzi": "如果发现方法不对，我们不得不及时调整，重新规划步骤。不仅如此，按照阶段目标记录进度，还能便于总结经验。此外，不论结果快慢，坚持本身就是一种收获。",
+            "pinyin": "Rúguǒ fāxiàn fāngfǎ bú duì, wǒmen bùdébù jíshí tiáozhěng, chóngxīn guīhuà bùzhòu. Bùjǐn rúcǐ, ànzhào jiēduàn mùbiāo jìlù jìndù, hái néng biànyú zǒngjié jīngyàn. Cǐwài, búlùn jiéguǒ kuàimàn, jiānchí běnshēn jiùshì yì zhǒng shōuhuò.",
+            "english": "If we find the method is wrong, we have no choice but to adjust promptly and replan the steps. Not only that, recording progress according to stage goals also makes it easier to summarize experience. Moreover, regardless of fast or slow results, persistence itself is a reward."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "Why do many people hesitate to start learning a new skill?",
+            "answer_en": "Because they are afraid of making mistakes (害怕出错)."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What makes it easier to summarize experience according to paragraph 2?",
+            "answer_en": "Recording progress according to stage goals (按照阶段目标记录进度)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Compare two choices and give advice using 不必, 不如, and 不过.",
+          "model_answer": {
+            "hanzi": "周末去远的地方太累，不如在附近公园走走，既不必早起，不过记得带水就行。",
+            "pinyin": "Zhōumò qù yuǎn de dìfang tài lèi, bùrú zài fùjìn gōngyuán zǒuzou, jì búbì zǎoqǐ, búguò jìde dài shuǐ jiù xíng.",
+            "english": "Going somewhere far on the weekend is too tiring—might as well stroll in a nearby park; no need to wake up early, just remember to bring water."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Talk about persistence using 不管 or 不论, 不仅, and 不断.",
+          "model_answer": {
+            "hanzi": "不管工作多忙，我每天都坚持读几页书，这不仅让我不断学到新东西，还让心情更平静。",
+            "pinyin": "Bùguǎn gōngzuò duō máng, wǒ měitiān dōu jiānchí dú jǐ yè shū, zhè bùjǐn ràng wǒ búduàn xuédào xīn dōngxi, hái ràng xīnqíng gèng píngjìng.",
+            "english": "No matter how busy work is, I read a few pages every day; this not only lets me keep learning new things, it also calms my mind."
+          }
+        }
+      ],
+      "common_pitfall": "并 cannot connect two nouns like 和 (you cannot say *我并他); it connects verb phrases or clauses, often meaning \"and moreover\" or intensifying negation (并不, 并没).",
+      "pronunciation_focus": "不得 (bùdé) changes 不 to 2nd tone bú before 4th-tone syllables (不必 búbì, 不过 búguò, 不断 búduàn, 不论 búlùn), while 不得不 is bùdébù.",
+      "review": {
+        "can_do": [
+          "Use 按照, 便于, 并且, and 此外 for structured explanations.",
+          "Contrast 不必, 不得不, and 不如.",
+          "Build multi-clause sentences with 不管, 不论, 不仅, and 不光."
+        ],
+        "entry_ids": [
+          1001,
+          1006,
+          1008,
+          1031,
+          1039,
+          1040,
+          1043,
+          1045,
+          1046,
+          1048,
+          1049,
+          1050,
+          1051,
+          1052,
+          1054,
+          1086,
+          1087,
+          1099,
+          1101
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-conjunctions-and-contrast--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-conjunctions-and-contrast--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-conjunctions-and-contrast--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-conjunctions-and-contrast--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Expressing \"not only... but also\" and \"regardless of\" with 不仅 / 不光 / 不管 / 不论",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-conjunctions-and-contrast--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Contrasting necessity and preference with 不必 / 不得不 / 不如",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-conjunctions-and-contrast--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-conjunctions-and-contrast--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say please press the green button, and furthermore keep this rule in mind.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-conjunctions-and-contrast--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say sorting notes by topic makes them easier to review.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-conjunctions-and-contrast--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say she kept practicing and didn’t give up.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-conjunctions-and-contrast--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-conjunctions-and-contrast--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: Why do many people hesitate to start learning a new skill?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-conjunctions-and-contrast--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What makes it easier to summarize experience according to paragraph 2?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-conjunctions-and-contrast--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-conjunctions-and-contrast--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Compare two choices and give advice using 不必, 不如, and 不过.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-conjunctions-and-contrast--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Talk about persistence using 不管 or 不论, 不仅, and 不断.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-conjunctions-and-contrast--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-conjunctions-and-contrast--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-conjunctions-and-contrast--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-conjunctions-and-contrast--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-conjunctions-and-contrast--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-conjunctions-and-contrast--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which phrase means \"have no choice but to\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-conjunctions-and-contrast--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which connector means \"besides / moreover\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-conjunctions-and-contrast--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which adverb means \"again / anew\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-conjunctions-and-contrast--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-conjunctions-and-contrast--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 25
+}

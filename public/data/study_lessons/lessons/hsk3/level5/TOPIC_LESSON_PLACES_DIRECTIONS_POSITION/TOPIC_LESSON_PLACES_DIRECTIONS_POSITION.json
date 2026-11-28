@@ -1,0 +1,1259 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-spatial-positions-and-angles",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Positions, Boundaries & Spatial Scope",
+    "subtitle": "Underground, overseas, inside, outside, and heading to",
+    "description": "Describe spatial positions and directions using 地下, 海外, 里头, 前往, 四周, 外部, and 位置.",
+    "slug": "hsk5-spatial-positions-and-angles"
+  },
+  "classification": {
+    "primary_topic_id": "places-directions",
+    "topic_ids": [
+      "places-directions"
+    ],
+    "tags": [
+      "position",
+      "directions",
+      "space"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "position-direction",
+    "subtopic_ids": [
+      "position-direction"
+    ]
+  },
+  "learning_objectives": [
+    "Locate things precisely: 地下, 海外, 里头, 四周, 外部, and 位置.",
+    "Express formal movement toward a destination: 前往."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "业": "Characters:业",
+    "东": "Characters:东",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "乌": "Characters:乌",
+    "乘": "Characters:乘",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "二": "Characters:二",
+    "于": "Characters:于",
+    "云": "Characters:云",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "京": "Characters:京",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "企": "Characters:企",
+    "会": "Characters:会",
+    "位": "Characters:位",
+    "体": "Characters:体",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "侧": "Characters:侧",
+    "便": "Characters:便",
+    "修": "Characters:修",
+    "候": "Characters:候",
+    "停": "Characters:停",
+    "儿": "Characters:儿",
+    "充": "Characters:充",
+    "先": "Characters:先",
+    "光": "Characters:光",
+    "入": "Characters:入",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "内": "Characters:内",
+    "再": "Characters:再",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "利": "Characters:利",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "加": "Characters:加",
+    "包": "Characters:包",
+    "北": "Characters:北",
+    "区": "Characters:区",
+    "十": "Characters:十",
+    "博": "Characters:博",
+    "厅": "Characters:厅",
+    "原": "Characters:原",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "发": "Characters:发",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "古": "Characters:古",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "台": "Characters:台",
+    "号": "Characters:号",
+    "吃": "Characters:吃",
+    "各": "Characters:各",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "品": "Characters:品",
+    "商": "Characters:商",
+    "四": "Characters:四",
+    "回": "Characters:回",
+    "团": "Characters:团",
+    "国": "Characters:国",
+    "图": "Characters:图",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坐": "Characters:坐",
+    "城": "Characters:城",
+    "壁": "Characters:壁",
+    "备": "Characters:备",
+    "夏": "Characters:夏",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "始": "Characters:始",
+    "子": "Characters:子",
+    "存": "Characters:存",
+    "学": "Characters:学",
+    "安": "Characters:安",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "宽": "Characters:宽",
+    "密": "Characters:密",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "层": "Characters:层",
+    "居": "Characters:居",
+    "屋": "Characters:屋",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "已": "Characters:已",
+    "市": "Characters:市",
+    "布": "Characters:布",
+    "年": "Characters:年",
+    "广": "Characters:广",
+    "店": "Characters:店",
+    "座": "Characters:座",
+    "建": "Characters:建",
+    "开": "Characters:开",
+    "张": "Characters:张",
+    "彩": "Characters:彩",
+    "影": "Characters:影",
+    "往": "Characters:往",
+    "待": "Characters:待",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "怪": "Characters:怪",
+    "想": "Characters:想",
+    "慢": "Characters:慢",
+    "我": "Characters:我",
+    "房": "Characters:房",
+    "所": "Characters:所",
+    "手": "Characters:手",
+    "找": "Characters:找",
+    "把": "Characters:把",
+    "挂": "Characters:挂",
+    "指": "Characters:指",
+    "提": "Characters:提",
+    "摄": "Characters:摄",
+    "摆": "Characters:摆",
+    "敞": "Characters:敞",
+    "新": "Characters:新",
+    "旅": "Characters:旅",
+    "日": "Characters:日",
+    "明": "Characters:明",
+    "春": "Characters:春",
+    "是": "Characters:是",
+    "景": "Characters:景",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "木": "Characters:木",
+    "术": "Characters:术",
+    "机": "Characters:机",
+    "来": "Characters:来",
+    "架": "Characters:架",
+    "柔": "Characters:柔",
+    "查": "Characters:查",
+    "柳": "Characters:柳",
+    "标": "Characters:标",
+    "树": "Characters:树",
+    "校": "Characters:校",
+    "梯": "Characters:梯",
+    "楚": "Characters:楚",
+    "正": "Characters:正",
+    "比": "Characters:比",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "泊": "Characters:泊",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "海": "Characters:海",
+    "清": "Characters:清",
+    "湖": "Characters:湖",
+    "满": "Characters:满",
+    "滨": "Characters:滨",
+    "灯": "Characters:灯",
+    "牌": "Characters:牌",
+    "物": "Characters:物",
+    "现": "Characters:现",
+    "玻": "Characters:玻",
+    "理": "Characters:理",
+    "璃": "Characters:璃",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "画": "Characters:画",
+    "留": "Characters:留",
+    "的": "Characters:的",
+    "看": "Characters:看",
+    "着": "Characters:着",
+    "确": "Characters:确",
+    "示": "Characters:示",
+    "离": "Characters:离",
+    "种": "Characters:种",
+    "空": "Characters:空",
+    "站": "Characters:站",
+    "筑": "Characters:筑",
+    "签": "Characters:签",
+    "箱": "Characters:箱",
+    "精": "Characters:精",
+    "紧": "Characters:紧",
+    "经": "Characters:经",
+    "给": "Characters:给",
+    "维": "Characters:维",
+    "置": "Characters:置",
+    "老": "Characters:老",
+    "聚": "Characters:聚",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "艺": "Characters:艺",
+    "节": "Characters:节",
+    "藏": "Characters:藏",
+    "行": "Characters:行",
+    "街": "Characters:街",
+    "表": "Characters:表",
+    "装": "Characters:装",
+    "要": "Characters:要",
+    "观": "Characters:观",
+    "认": "Characters:认",
+    "许": "Characters:许",
+    "设": "Characters:设",
+    "访": "Characters:访",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "购": "Characters:购",
+    "贴": "Characters:贴",
+    "赛": "Characters:赛",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "越": "Characters:越",
+    "车": "Characters:车",
+    "过": "Characters:过",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "逛": "Characters:逛",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "铁": "Characters:铁",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "队": "Characters:队",
+    "附": "Characters:附",
+    "随": "Characters:随",
+    "难": "Characters:难",
+    "雨": "Characters:雨",
+    "需": "Characters:需",
+    "静": "Characters:静",
+    "面": "Characters:面",
+    "顺": "Characters:顺",
+    "题": "Characters:题",
+    "风": "Characters:风",
+    "餐": "Characters:餐",
+    "饭": "Characters:饭",
+    "馆": "Characters:馆",
+    "马": "Characters:马"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Seven core HSK 5 spatial position and movement expressions.",
+      "focus": "Contrast 外部 (\"outside / external\") with 内部 (\"interior\", Lesson 28), and note 前往 (\"head toward / depart for\", formal)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2273",
+          "hanzi": "地下",
+          "pinyin": "dìxià",
+          "meaning_en": "underground; beneath the ground",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adjective"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "position-direction",
+          "subtopic_ids": [
+            "position-direction"
+          ],
+          "examples": [
+            {
+              "id": "ex-2273-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "商店在地下吗？",
+              "pinyin": "Shāngdiàn zài dìxià ma?",
+              "english": "Is the shop underground?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2273-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "部分城市把停车场建在地下。",
+              "pinyin": "Bùfen chéngshì bǎ tíngchēchǎng jiàn zài dìxià.",
+              "english": "Some cities build parking garages underground.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2273
+            }
+          ]
+        },
+        {
+          "id": "w-2461",
+          "hanzi": "海外",
+          "pinyin": "hǎiwài",
+          "meaning_en": "overseas",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "position-direction",
+          "subtopic_ids": [
+            "position-direction"
+          ],
+          "examples": [
+            {
+              "id": "ex-2461-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他在海外工作。",
+              "pinyin": "Tā zài hǎiwài gōngzuò.",
+              "english": "He works overseas.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2461-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "越来越多的企业开始进入海外市场。",
+              "pinyin": "Yuè lái yuè duō de qǐyè kāishǐ jìnrù hǎiwài shìchǎng.",
+              "english": "More companies are entering overseas markets.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2461
+            }
+          ]
+        },
+        {
+          "id": "w-2701",
+          "hanzi": "里头",
+          "pinyin": "lǐtou",
+          "meaning_en": "inside",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "position-direction",
+          "subtopic_ids": [
+            "position-direction"
+          ],
+          "examples": [
+            {
+              "id": "ex-2701-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "箱子里头有什么？",
+              "pinyin": "Xiāngzi lǐtou yǒu shénme?",
+              "english": "What's inside the box?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2701-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "“房间里头已经坐满了人。”他说。",
+              "pinyin": "“Fángjiān lǐtou yǐjīng zuòmǎn le rén,” tā shuō.",
+              "english": "“The room is already full,” he said.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2701
+            }
+          ]
+        },
+        {
+          "id": "w-2866",
+          "hanzi": "前往",
+          "pinyin": "qiánwǎng",
+          "meaning_en": "to leave for; to proceed towards; to go to",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "position-direction",
+          "subtopic_ids": [
+            "position-direction"
+          ],
+          "examples": [
+            {
+              "id": "ex-2866-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "各位旅客，我们现在前往机场。",
+              "pinyin": "Gèwèi lǚkè, wǒmen xiànzài qiánwǎng jīchǎng.",
+              "english": "Ladies and gentlemen, we’re now heading to the airport.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2866-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "代表团将于明日前往北京访问。",
+              "pinyin": "Dàibiǎo tuán jiāng yú míng rì qiánwǎng běi jīng fǎngwèn.",
+              "english": "The delegation will travel to Beijing tomorrow for a visit.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2866
+            }
+          ]
+        },
+        {
+          "id": "w-3082",
+          "hanzi": "四周",
+          "pinyin": "sìzhōu",
+          "meaning_en": "all around",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "position-direction",
+          "subtopic_ids": [
+            "position-direction"
+          ],
+          "examples": [
+            {
+              "id": "ex-3082-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "房子四周都是树。",
+              "pinyin": "Fángzi sìzhōu dōu shì shù.",
+              "english": "There are trees all around the house.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3082-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校四周建起了新的居民区。",
+              "pinyin": "Xuéxiào sìzhōu jiàn qǐ le xīn de jūmín qū.",
+              "english": "New residential neighborhoods were built around the school.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3082
+            }
+          ]
+        },
+        {
+          "id": "w-3167",
+          "hanzi": "外部",
+          "pinyin": "wàibù",
+          "meaning_en": "the outside; (attributive) external",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "position-direction",
+          "subtopic_ids": [
+            "position-direction"
+          ],
+          "examples": [
+            {
+              "id": "ex-3167-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "问题来自外部。",
+              "pinyin": "Wèntí láizì wàibù.",
+              "english": "The problem originates outside.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3167-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "建筑外部正在进行维修工作。",
+              "pinyin": "Jiànzhù wàibù zhèngzài jìnxíng wéixiū gōngzuò.",
+              "english": "Repair work is underway on the building's exterior.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3167
+            }
+          ]
+        },
+        {
+          "id": "w-3196",
+          "hanzi": "位置",
+          "pinyin": "wèizhì",
+          "meaning_en": "position",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "position-direction",
+          "subtopic_ids": [
+            "position-direction"
+          ],
+          "examples": [
+            {
+              "id": "ex-3196-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个位置有人坐吗？",
+              "pinyin": "Zhège wèizhì yǒu rén zuò ma?",
+              "english": "Is this seat taken?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3196-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "设备的安装位置需要提前确定。",
+              "pinyin": "Shèbèi de ānzhuāng wèizhì xūyào tíqián quèdìng.",
+              "english": "The equipment's installation location must be decided in advance.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3196
+            }
+          ]
+        },
+        {
+          "id": "w-1082",
+          "hanzi": "乘客",
+          "pinyin": "chéngkè",
+          "meaning_en": "passenger",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport",
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1082-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "乘客都上车了吗？",
+              "pinyin": "Chéngkè dōu shàng chē le ma?",
+              "english": "Have all passengers boarded?",
+              "teaching_note": "Short Anki-focused spoken use of 乘客; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1082-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "车上的乘客很多。",
+              "pinyin": "Chē shàng de chéngkè hěn duō.",
+              "english": "There are many passengers on the vehicle.",
+              "teaching_note": "Plain descriptive or narrative use of 乘客; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1082
+            }
+          ]
+        },
+        {
+          "id": "w-1173",
+          "hanzi": "队",
+          "pinyin": "duì",
+          "meaning_en": "team; group",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "classifier"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "examples": [
+            {
+              "id": "ex-1173-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们是一队。",
+              "pinyin": "Wǒmen shì yí duì.",
+              "english": "We're one team.",
+              "teaching_note": "Short Anki-focused spoken use of 队; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1173-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "两队学生正在比赛。",
+              "pinyin": "Liǎng duì xuéshēng zhèngzài bǐsài.",
+              "english": "Two student teams are competing.",
+              "teaching_note": "Plain descriptive or narrative use of 队; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1173
+            }
+          ]
+        },
+        {
+          "id": "w-1488",
+          "hanzi": "旅馆",
+          "pinyin": "lǚguǎn",
+          "meaning_en": "inn; guesthouse",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1488-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "附近有旅馆吗？",
+              "pinyin": "Fùjìn yǒu lǚguǎn ma?",
+              "english": "Is there a guesthouse nearby?",
+              "teaching_note": "Short Anki-focused spoken use of 旅馆; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1488-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家旅馆有很多空房间。",
+              "pinyin": "Zhè jiā lǚguǎn yǒu hěn duō kōng fángjiān.",
+              "english": "This guesthouse has many vacant rooms.",
+              "teaching_note": "Plain descriptive or narrative use of 旅馆; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1488
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 地下 (dìxià)",
+        "explanation": "地下 (dìxià) means “underground; beneath the ground” (noun).",
+        "example_id": "ex-2273-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 海外 (hǎiwài)",
+        "explanation": "海外 (hǎiwài) means “overseas” (noun).",
+        "example_id": "ex-2461-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2273-1",
+      "ex-2461-1",
+      "ex-2701-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What hides beneath a plaza that looks quiet from the outside?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "A vibrant underground mini-city (一座充满活力的地下小城).",
+          "explanation": "Paragraph 2 ends with 藏着一座充满活力的地下小城."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 前往, 位置, and 四周 or 地下.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "我们前往地下博物馆参观，展厅位置就在大厅中心，四周都是古老的壁画。",
+          "explanation": "Use spatial and directional vocabulary."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which verb means \"to proceed toward / head to\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "前往",
+              "pinyin": "qiánwǎng",
+              "meaning_en": "head to"
+            },
+            {
+              "id": "b",
+              "hanzi": "位置",
+              "pinyin": "wèizhì",
+              "meaning_en": "location"
+            },
+            {
+              "id": "c",
+              "hanzi": "四周",
+              "pinyin": "sìzhōu",
+              "meaning_en": "all around"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "前往 means to proceed toward or head to."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which noun means \"underground / basement\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "海外",
+              "pinyin": "hǎiwài",
+              "meaning_en": "overseas"
+            },
+            {
+              "id": "b",
+              "hanzi": "地下",
+              "pinyin": "dìxià",
+              "meaning_en": "underground"
+            },
+            {
+              "id": "c",
+              "hanzi": "外部",
+              "pinyin": "wàibù",
+              "meaning_en": "exterior"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "地下 means underground."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which noun means \"all around / surroundings\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "里头",
+              "pinyin": "lǐtou",
+              "meaning_en": "inside"
+            },
+            {
+              "id": "b",
+              "hanzi": "四周",
+              "pinyin": "sìzhōu",
+              "meaning_en": "all around"
+            },
+            {
+              "id": "c",
+              "hanzi": "位置",
+              "pinyin": "wèizhì",
+              "meaning_en": "position"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "四周 means all around."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Finding the Underground Exhibition Hall",
+        "context_en": "Two friends navigate a museum complex, locating an underground gallery and talking about overseas branches.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "咱们现在前往艺术中心吧？我查了一下地图，主展厅的位置就在广场地下一层。",
+            "pinyin": "Zánmen xiànzài qiánwǎng yìshù zhōngxīn ba? Wǒ chá le yíxià dìtú, zhǔ zhǎntīng de wèizhì jiù zài guǎngchǎng dìxià yì céng.",
+            "english": "Shall we head to the art center now? I checked the map—the main gallery’s location is right on the first underground level of the plaza."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "难怪外部看过去只有一座玻璃小屋，原来精彩的内容都在里头！",
+            "pinyin": "Nánguài wàibù kàn guòqù zhǐ yǒu yí zuò bōli xiǎowū, yuánlái jīngcǎi de nèiróng dōu zài lǐtou!",
+            "english": "No wonder from the outside it only looks like a small glass pavilion—turns out the exciting part is all inside!"
+          },
+          {
+            "speaker": "A",
+            "hanzi": "听说大厅四周挂满了来自海外多国的摄影作品，待会儿进去好好看看。",
+            "pinyin": "Tīngshuō dàtīng sìzhōu guàmǎn le láizì hǎiwài duō guó de shèyǐng zuòpǐn, dàihuìr jìnqù hǎohāo kànkan.",
+            "english": "I heard the hall’s four walls/surroundings are hung with photography works from many overseas countries—let’s take a good look once inside."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "走，咱们先找个离出口近的存包位置，再慢慢逛。",
+            "pinyin": "Zǒu, zánmen xiān zhǎo ge lí chūkǒu jìn de cúnbāo wèizhì, zài mànmàn guàng.",
+            "english": "Let’s go—first let’s find a bag-storage spot near the exit, then stroll around unhurriedly."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Heading to a place formally with 前往 + Destination",
+          "explanation_en": "Use 前往 (\"proceed to / leave for\") in announcements, itineraries, and polite speech.",
+          "pattern_hanzi": "<Person / Group> + 前往 + <Destination> + <Action>",
+          "pattern_pinyin": "<Person / Group> + qiánwǎng + <Destination> + <Action>",
+          "pattern_pseudo_translation": "<Person / Group> + head to + <Destination> + <Action>",
+          "examples": [
+            {
+              "hanzi": "下个月他将前往海外大学参加学术交流。",
+              "pinyin": "Xià ge yuè tā jiāng qiánwǎng hǎiwài dàxué cānjiā xuéshù jiāoliú.",
+              "english": "Next month he will head to an overseas university for academic exchange."
+            },
+            {
+              "hanzi": "请乘客前往二号地下站台候车。",
+              "pinyin": "Qǐng chéngkè qiánwǎng èr hào dìxià zhàntái hòuchē.",
+              "english": "Passengers please proceed to underground platform No. 2 to wait for the train."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Describing surroundings and placement: 四周 / 外部 / 里头 / 位置",
+          "explanation_en": "Use 四周 (\"all around\"), 外部 (\"exterior\"), 里头 (\"inside\", colloquial), and 位置 (\"location/seat/position\").",
+          "pattern_hanzi": "<Place> + 四周 + <Scene> / 确认 + <Object> + 的 + 位置",
+          "pattern_pinyin": "<Place> + sìzhōu + <Scene> / quèrèn + <Object> + de + wèizhì",
+          "pattern_pseudo_translation": "<Place> + all around + <Scene> / confirm + <Object> + position",
+          "examples": [
+            {
+              "hanzi": "湖泊四周种满了柳树，风景十分安静。",
+              "pinyin": "Húpō sìzhōu zhòngmǎn le liǔshù, fēngjǐng shífēn ānjìng.",
+              "english": "All around the lake willow trees are planted, making the scenery very peaceful."
+            },
+            {
+              "hanzi": "这个箱子外部贴着标签，里头装着玻璃物品。",
+              "pinyin": "Zhège xiāngzi wàibù tiēzhe biāoqiān, lǐtou zhuāngzhe bōli wùpǐn.",
+              "english": "A label is stuck on the outside of this box, and glass items are packed inside."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using all seven position and direction words.",
+        "model": {
+          "hanzi": "地下停车场的位置就在商场东侧。",
+          "pinyin": "Dìxià tíngchēchǎng de wèizhì jiù zài shāngchǎng dōngcè.",
+          "english": "The underground parking lot’s location is right on the east side of the mall."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say she sent me the restaurant’s exact location on my phone.",
+            "model_answer": {
+              "hanzi": "她在手机上把餐厅的具体位置发给了我。",
+              "pinyin": "Tā zài shǒujī shàng bǎ cāntīng de jùtǐ wèizhì fāgěi le wǒ.",
+              "english": "She sent me the restaurant’s exact location on my phone."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say look at the dark clouds all around—it’s about to rain.",
+            "model_answer": {
+              "hanzi": "你看四周乌云密布，马上就要下雨了。",
+              "pinyin": "Nǐ kàn sìzhōu wūyún mìbù, mǎshàng jiù yào xiàyǔ le.",
+              "english": "Look at the dark clouds all around—it’s about to rain."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say many overseas Chinese students come home for the New Year.",
+            "model_answer": {
+              "hanzi": "很多海外留学生春节都会回国团聚。",
+              "pinyin": "Hěn duō hǎiwài liúxuéshēng Chūnjié dōu huì huíguó tuánjù.",
+              "english": "Many overseas students return home to reunite during Spring Festival."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Underground Spaces in Modern Cities",
+        "paragraphs": [
+          {
+            "hanzi": "随着城市人口越来越多，地面空间变得越来越紧张，许多大城市开始合理利用地下空间。现在，人们不仅可以坐地铁前往各个城区，还能在宽敞的地下商业街购物、吃饭。",
+            "pinyin": "Suízhe chéngshì rénkǒu yuèláiyuè duō, dìmiàn kōngjiān biànde yuèláiyuè jǐnzhāng, xǔduō dà chéngshì kāishǐ hélǐ lìyòng dìxià kōngjiān. Xiànzài, rénmen bùjǐn kěyǐ zuò dìtiě qiánwǎng gè ge chéngqū, hái néng zài kuānchang de dìxià shāngyèjiē gòuwù, chīfàn.",
+            "english": "As city populations grow, surface space becomes tighter, and many big cities have begun making smart use of underground space. Now people can not only ride the subway to every district, but also shop and dine in spacious underground malls."
+          },
+          {
+            "hanzi": "走进这些地下场所，你会发现里头灯光柔和、空气清新，四周指示牌清楚地标出了出口和电梯位置。外部看去安静的广场下面，其实藏着一座充满活力的地下小城。",
+            "pinyin": "Zǒujìn zhèxiē dìxià chǎngsuǒ, nǐ huì fāxiàn lǐtou dēngguāng róuhé, kōngqì qīngxīn, sìzhōu zhǐshìpái qīngchu de biāochū le chūkǒu hé diàntī wèizhì. Wàibù kànqù ānjìng de guǎngchǎng xiàmiàn, qíshí cángzhe yí zuò chōngmǎn huólì de dìxià xiǎochéng.",
+            "english": "Stepping into these underground venues, you find soft lighting and fresh air inside, with signs all around clearly marking exits and elevator locations. Beneath a plaza that looks quiet from the outside hides a vibrant underground mini-city."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "Why have many big cities started utilizing underground space?",
+            "answer_en": "Because surface space is becoming tighter as city populations grow."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What do signs all around clearly mark inside underground venues?",
+            "answer_en": "Exit and elevator locations (出口和电梯位置)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe a place you visited using 地下, 里头, 四周, and 位置.",
+          "model_answer": {
+            "hanzi": "那家书店在商场地下一层，里头很安静，四周摆满了木头书架，位置也很好找。",
+            "pinyin": "Nà jiā shūdiàn zài shāngchǎng dìxià yì céng, lǐtou hěn ānjìng, sìzhōu bǎimǎn le mùtou shūjià, wèizhì yě hěn hǎo zhǎo.",
+            "english": "That bookstore is on the first basement floor of the mall; inside it’s quiet, wooden bookshelves line all sides, and the location is easy to find."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Talk about a future trip using 前往 and 海外.",
+          "model_answer": {
+            "hanzi": "明年夏天我想前往海外一座海滨城市实习，顺便看看不同国家的建筑。",
+            "pinyin": "Míngnián xiàtiān wǒ xiǎng qiánwǎng hǎiwài yí zuò hǎibīn chéngshì shíxí, shùnbiàn kànkan bùtóng guójiā de jiànzhù.",
+            "english": "Next summer I want to head to an overseas coastal city for an internship and see architecture from different countries."
+          }
+        }
+      ],
+      "common_pitfall": "里头 is colloquial (\"inside\", interchangeable with 里面), whereas 内部 and 外部 are more formal/technical (\"interior / exterior\").",
+      "pronunciation_focus": "里头 (lǐtou) ends in a neutral tone; 位置 (wèizhì) uses two fourth tones.",
+      "review": {
+        "can_do": [
+          "Locate spaces with 地下, 外部, 里头, 四周, and 位置.",
+          "Use 前往 for formal travel toward a destination.",
+          "Talk about 海外 travel and study."
+        ],
+        "entry_ids": [
+          2273,
+          2461,
+          2701,
+          2866,
+          3082,
+          3167,
+          3196
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-spatial-positions-and-angles--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-spatial-positions-and-angles--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-spatial-positions-and-angles--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-spatial-positions-and-angles--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Heading to a place formally with 前往 + Destination",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-spatial-positions-and-angles--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Describing surroundings and placement: 四周 / 外部 / 里头 / 位置",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-spatial-positions-and-angles--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-spatial-positions-and-angles--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say she sent me the restaurant’s exact location on my phone.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-spatial-positions-and-angles--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say look at the dark clouds all around—it’s about to rain.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-spatial-positions-and-angles--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say many overseas Chinese students come home for the New Year.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-spatial-positions-and-angles--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-spatial-positions-and-angles--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: Why have many big cities started utilizing underground space?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-spatial-positions-and-angles--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What do signs all around clearly mark inside underground venues?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-spatial-positions-and-angles--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-spatial-positions-and-angles--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe a place you visited using 地下, 里头, 四周, and 位置.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-spatial-positions-and-angles--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Talk about a future trip using 前往 and 海外.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-spatial-positions-and-angles--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-spatial-positions-and-angles--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-spatial-positions-and-angles--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-spatial-positions-and-angles--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-spatial-positions-and-angles--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-spatial-positions-and-angles--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to proceed toward / head to\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-spatial-positions-and-angles--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"underground / basement\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-spatial-positions-and-angles--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"all around / surroundings\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-spatial-positions-and-angles--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-spatial-positions-and-angles--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 18
+}

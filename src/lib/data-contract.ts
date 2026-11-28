@@ -51,15 +51,20 @@ export const categoryName = (name: string) => name.replace(/^\d+\s+/, '');
 const index: { categories: Category[]; parts: string[]; entryOrder?: string[] } = vocabularyIndex;
 export const vocabularyData = { categories: index.categories, entries: [] as Entry[] };
 
-/** The vocabulary is stored split by HSK level (src/data/vocabulary/level-N.json, written by
- *  scripts/vocabulary_store.py / vocabulary-store.mjs). Loaded lazily so Cloudflare Workers /
- *  SSR bundles never parse 45+ MB of vocabulary JSON at startup. Missing or invalid data fails loudly. */
-const partLoaders = import.meta.glob<Entry[]>('../data/vocabulary/*.json', { import: 'default' });
+/** The vocabulary is stored split by HSK level (public/data/vocabulary/level-N.json, synced
+ *  from src/data/vocabulary/ by scripts/sync-public-data.py). Loaded via static CDN fetch()
+ *  so Vite/Nitro never bundles 45+ MB of vocabulary JSONs into the Cloudflare Worker. */
 export async function loadVocabularyData(): Promise<{ categories: Category[]; entries: Entry[] }> {
+  const isVitest = Boolean(import.meta.env?.['VITEST']);
   const loaded = await Promise.all(index.parts.map(async name => {
-    const load = partLoaders[`../data/vocabulary/${name}`];
-    if (!load) throw new Error(`Vocabulary part missing: ${name}`);
-    return load();
+    if (isVitest) {
+      const { readFile } = await import('node:fs/promises');
+      const { resolve } = await import('node:path');
+      return JSON.parse(await readFile(resolve(process.cwd(), 'src/data/vocabulary', name), 'utf8')) as Entry[];
+    }
+    const res = await fetch(`/data/vocabulary/${name}`);
+    if (!res.ok) throw new Error(`Vocabulary part missing: ${name} (${res.status})`);
+    return res.json() as Promise<Entry[]>;
   }));
   const ordered = orderVocabularyEntries(loaded.flat(), index.entryOrder);
   vocabularyData.entries.splice(0, vocabularyData.entries.length, ...ordered);

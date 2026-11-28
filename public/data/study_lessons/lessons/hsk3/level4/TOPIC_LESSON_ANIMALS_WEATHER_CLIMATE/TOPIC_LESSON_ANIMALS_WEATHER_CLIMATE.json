@@ -1,0 +1,1606 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-weather-climate-and-wildlife",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Weather, Climate & Wildlife",
+    "subtitle": "Climate, temperature changes, wind, clouds, and wildlife",
+    "description": "Talk about high and low temperatures, wind and clouds, fire and smoke, rubbish sorting, and wild animals like tigers and bears.",
+    "slug": "hsk4-weather-climate-and-wildlife"
+  },
+  "classification": {
+    "primary_topic_id": "animals-weather",
+    "topic_ids": [
+      "animals-weather"
+    ],
+    "tags": [
+      "weather",
+      "climate",
+      "animals"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "weather-climate",
+    "subtopic_ids": [
+      "weather-climate",
+      "animals-wildlife"
+    ]
+  },
+  "learning_objectives": [
+    "Discuss weather and temperature: 吹, 低温, 高温, 降温, 气候, 气温, 温度, and 云.",
+    "Name elemental and environmental nouns: 光, 火, 垃圾, 气, and 烟.",
+    "Name wild animals: 老虎 and 熊."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "且": "Characters:且",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "也": "Characters:也",
+    "乱": "Characters:乱",
+    "了": "Characters:了",
+    "二": "Characters:二",
+    "云": "Characters:云",
+    "些": "Characters:些",
+    "亮": "Characters:亮",
+    "人": "Characters:人",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "们": "Characters:们",
+    "会": "Characters:会",
+    "但": "Characters:但",
+    "低": "Characters:低",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "保": "Characters:保",
+    "候": "Characters:候",
+    "偶": "Characters:偶",
+    "儿": "Characters:儿",
+    "光": "Characters:光",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "六": "Characters:六",
+    "共": "Characters:共",
+    "冒": "Characters:冒",
+    "冬": "Characters:冬",
+    "冷": "Characters:冷",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "刻": "Characters:刻",
+    "动": "Characters:动",
+    "化": "Characters:化",
+    "北": "Characters:北",
+    "区": "Characters:区",
+    "十": "Characters:十",
+    "南": "Characters:南",
+    "危": "Characters:危",
+    "厚": "Characters:厚",
+    "去": "Characters:去",
+    "又": "Characters:又",
+    "变": "Characters:变",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "同": "Characters:同",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "吹": "Characters:吹",
+    "员": "Characters:员",
+    "周": "Characters:周",
+    "味": "Characters:味",
+    "和": "Characters:和",
+    "咖": "Characters:咖",
+    "品": "Characters:品",
+    "哪": "Characters:哪",
+    "啡": "Characters:啡",
+    "喜": "Characters:喜",
+    "喝": "Characters:喝",
+    "四": "Characters:四",
+    "园": "Characters:园",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "圾": "Characters:圾",
+    "坏": "Characters:坏",
+    "垃": "Characters:垃",
+    "处": "Characters:处",
+    "夏": "Characters:夏",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "套": "Characters:套",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "子": "Characters:子",
+    "季": "Characters:季",
+    "守": "Characters:守",
+    "安": "Characters:安",
+    "宜": "Characters:宜",
+    "客": "Characters:客",
+    "室": "Characters:室",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "少": "Characters:少",
+    "尔": "Characters:尔",
+    "就": "Characters:就",
+    "工": "Characters:工",
+    "带": "Characters:带",
+    "常": "Characters:常",
+    "幅": "Characters:幅",
+    "干": "Characters:干",
+    "年": "Characters:年",
+    "度": "Characters:度",
+    "开": "Characters:开",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "怎": "Characters:怎",
+    "怪": "Characters:怪",
+    "息": "Characters:息",
+    "情": "Characters:情",
+    "意": "Characters:意",
+    "我": "Characters:我",
+    "房": "Characters:房",
+    "才": "Characters:才",
+    "打": "Characters:打",
+    "扔": "Characters:扔",
+    "把": "Characters:把",
+    "护": "Characters:护",
+    "报": "Characters:报",
+    "抽": "Characters:抽",
+    "持": "Characters:持",
+    "按": "Characters:按",
+    "掉": "Characters:掉",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "放": "Characters:放",
+    "方": "Characters:方",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "昆": "Characters:昆",
+    "明": "Characters:明",
+    "春": "Characters:春",
+    "是": "Characters:是",
+    "显": "Characters:显",
+    "晚": "Characters:晚",
+    "晨": "Characters:晨",
+    "暖": "Characters:暖",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "末": "Characters:末",
+    "来": "Characters:来",
+    "极": "Characters:极",
+    "林": "Characters:林",
+    "查": "Characters:查",
+    "树": "Characters:树",
+    "栖": "Characters:栖",
+    "样": "Characters:样",
+    "桌": "Characters:桌",
+    "梯": "Characters:梯",
+    "检": "Characters:检",
+    "棕": "Characters:棕",
+    "森": "Characters:森",
+    "楼": "Characters:楼",
+    "欢": "Characters:欢",
+    "正": "Characters:正",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "没": "Characters:没",
+    "注": "Characters:注",
+    "清": "Characters:清",
+    "温": "Characters:温",
+    "游": "Characters:游",
+    "火": "Characters:火",
+    "灯": "Characters:灯",
+    "点": "Characters:点",
+    "烟": "Characters:烟",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "熊": "Characters:熊",
+    "燥": "Characters:燥",
+    "爽": "Characters:爽",
+    "物": "Characters:物",
+    "猫": "Characters:猫",
+    "玩": "Characters:玩",
+    "现": "Characters:现",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "留": "Characters:留",
+    "的": "Characters:的",
+    "盐": "Characters:盐",
+    "直": "Characters:直",
+    "省": "Characters:省",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "睡": "Characters:睡",
+    "神": "Characters:神",
+    "种": "Characters:种",
+    "空": "Characters:空",
+    "穿": "Characters:穿",
+    "突": "Characters:突",
+    "立": "Characters:立",
+    "端": "Characters:端",
+    "等": "Characters:等",
+    "箱": "Characters:箱",
+    "类": "Characters:类",
+    "续": "Characters:续",
+    "老": "Characters:老",
+    "考": "Characters:考",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "脸": "Characters:脸",
+    "自": "Characters:自",
+    "虎": "Characters:虎",
+    "袋": "Characters:袋",
+    "西": "Characters:西",
+    "要": "Characters:要",
+    "觉": "Characters:觉",
+    "让": "Characters:让",
+    "许": "Characters:许",
+    "话": "Characters:话",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "调": "Characters:调",
+    "走": "Characters:走",
+    "越": "Characters:越",
+    "较": "Characters:较",
+    "过": "Characters:过",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "遇": "Characters:遇",
+    "道": "Characters:道",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "醒": "Characters:醒",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "野": "Characters:野",
+    "门": "Characters:门",
+    "间": "Characters:间",
+    "防": "Characters:防",
+    "阳": "Characters:阳",
+    "降": "Characters:降",
+    "险": "Characters:险",
+    "难": "Characters:难",
+    "雨": "Characters:雨",
+    "需": "Characters:需",
+    "非": "Characters:非",
+    "预": "Characters:预",
+    "风": "Characters:风",
+    "食": "Characters:食",
+    "马": "Characters:马",
+    "验": "Characters:验",
+    "高": "Characters:高",
+    "黑": "Characters:黑"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "HSK 4 weather, climate, temperature, and animal vocabulary.",
+      "focus": "Contrast 气候 (long-term climate of a region) with 气温 (air temperature at a given time) and 温度 (temperature in general)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1097",
+          "hanzi": "吹",
+          "pinyin": "chuī",
+          "meaning_en": "blow (wind)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "weather-climate",
+          "subtopic_ids": [
+            "weather-climate"
+          ],
+          "examples": [
+            {
+              "id": "ex-1097-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "风吹得真大！",
+              "pinyin": "Fēng chuī de zhēn dà!",
+              "english": "The wind is blowing hard!",
+              "teaching_note": "Short Anki-focused spoken use of 吹; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1097-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "风从早上一直吹到晚上。",
+              "pinyin": "Fēng cóng zǎoshang yìzhí chuī dào wǎnshang.",
+              "english": "The wind blew from morning until evening.",
+              "teaching_note": "Plain written/descriptive use of 吹; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1097
+            }
+          ]
+        },
+        {
+          "id": "w-1151",
+          "hanzi": "低温",
+          "pinyin": "dīwēn",
+          "meaning_en": "low temperature",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "weather-climate",
+          "subtopic_ids": [
+            "weather-climate"
+          ],
+          "examples": [
+            {
+              "id": "ex-1151-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "低温危险吗？",
+              "pinyin": "Dīwēn wēixiǎn ma?",
+              "english": "Is a low temperature dangerous?",
+              "teaching_note": "Short Anki-focused spoken use of 低温; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1151-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这些食品要放在低温的地方。",
+              "pinyin": "Zhèxiē shípǐn yào fàng zài dīwēn de dìfang.",
+              "english": "These food products must be kept in a cool place.",
+              "teaching_note": "Plain descriptive or narrative use of 低温; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1151
+            }
+          ]
+        },
+        {
+          "id": "w-1239",
+          "hanzi": "高温",
+          "pinyin": "gāowēn",
+          "meaning_en": "high temperature",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "weather-climate",
+          "subtopic_ids": [
+            "weather-climate"
+          ],
+          "examples": [
+            {
+              "id": "ex-1239-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "高温危险吗？",
+              "pinyin": "Gāowēn wēixiǎn ma?",
+              "english": "Is high heat dangerous?",
+              "teaching_note": "Short Anki-focused spoken use of 高温; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1239-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "高温天气要多喝水。",
+              "pinyin": "Gāowēn tiānqì yào duō hē shuǐ.",
+              "english": "Drink plenty of water in hot weather.",
+              "teaching_note": "Plain descriptive or narrative use of 高温; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1239
+            }
+          ]
+        },
+        {
+          "id": "w-1274",
+          "hanzi": "光",
+          "pinyin": "guāng",
+          "meaning_en": "light; bare; only",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adjective",
+            "verb",
+            "adverb"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1274-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "灯光太亮了！",
+              "pinyin": "Dēng guāng tài liàng le!",
+              "english": "The light is too bright!",
+              "teaching_note": "Short Anki-focused spoken use of 光; editorial revision, not independently native-certified."
+            },
+            {
+              "id": "ex-1274-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "一道光照在桌子上。",
+              "pinyin": "Yí dào guāng zhào zài zhuōzi shàng.",
+              "english": "A beam of light shines on the table.",
+              "teaching_note": "Shows 光 (guāng) as an independent noun meaning light, with the Level 4 classifier 道 (dào); editorial example, not independently native-speaker certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1274
+            }
+          ]
+        },
+        {
+          "id": "w-1314",
+          "hanzi": "火",
+          "pinyin": "huǒ",
+          "meaning_en": "fire",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adjective"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1314-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里有火吗？",
+              "pinyin": "Zhèlǐ yǒu huǒ ma?",
+              "english": "Is there a fire here?",
+              "teaching_note": "Short Anki-focused spoken use of 火; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1314-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请不要在这里玩火。",
+              "pinyin": "Qǐng búyào zài zhèlǐ wán huǒ.",
+              "english": "Please don't play with fire here.",
+              "teaching_note": "Plain descriptive or narrative use of 火; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1314
+            }
+          ]
+        },
+        {
+          "id": "w-1366",
+          "hanzi": "降温",
+          "pinyin": "jiàngwēn",
+          "meaning_en": "fall in temperature",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "weather-climate",
+          "subtopic_ids": [
+            "weather-climate"
+          ],
+          "examples": [
+            {
+              "id": "ex-1366-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "要降温了吗？",
+              "pinyin": "Yào jiàngwēn le ma?",
+              "english": "Is it going to get colder?",
+              "teaching_note": "Short Anki-focused spoken use of 降温; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1366-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "听说明天会降温。",
+              "pinyin": "Tīngshuō míngtiān huì jiàngwēn.",
+              "english": "I heard it will get colder tomorrow.",
+              "teaching_note": "Plain written/descriptive use of 降温; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1366
+            }
+          ]
+        },
+        {
+          "id": "w-1447",
+          "hanzi": "垃圾",
+          "pinyin": "lājī",
+          "meaning_en": "rubbish; garbage",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1447-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "垃圾放哪儿？",
+              "pinyin": "Lājī fàng nǎr?",
+              "english": "Where does the trash go?",
+              "teaching_note": "Short Anki-focused spoken use of 垃圾; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1447-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请把垃圾放进这个袋子。",
+              "pinyin": "Qǐng bǎ lājī fàng jìn zhège dàizi.",
+              "english": "Please put the trash in this bag.",
+              "teaching_note": "Plain descriptive or narrative use of 垃圾; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1447
+            }
+          ]
+        },
+        {
+          "id": "w-1455",
+          "hanzi": "老虎",
+          "pinyin": "lǎohǔ",
+          "meaning_en": "tiger",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "animals-wildlife",
+          "subtopic_ids": [
+            "animals-wildlife"
+          ],
+          "examples": [
+            {
+              "id": "ex-1455-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "动物园有老虎吗？",
+              "pinyin": "Dòngwùyuán yǒu lǎohǔ ma?",
+              "english": "Are there tigers at the zoo?",
+              "teaching_note": "Short Anki-focused spoken use of 老虎; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1455-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这只老虎正在睡觉。",
+              "pinyin": "Zhè zhī lǎohǔ zhèngzài shuìjiào.",
+              "english": "This tiger is sleeping.",
+              "teaching_note": "Plain descriptive or narrative use of 老虎; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1455
+            }
+          ]
+        },
+        {
+          "id": "w-1570",
+          "hanzi": "气",
+          "pinyin": "qì",
+          "meaning_en": "air; anger; gas",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1570-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别生气！",
+              "pinyin": "Bié shēng qì!",
+              "english": "Don't get angry!",
+              "teaching_note": "Short Anki-focused spoken use of 气; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1570-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他一生气就不说话。",
+              "pinyin": "Tā yìshēng qì jiù bù shuōhuà.",
+              "english": "He stops speaking when he gets angry.",
+              "teaching_note": "Plain descriptive or narrative use of 气; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1570
+            }
+          ]
+        },
+        {
+          "id": "w-1571",
+          "hanzi": "气候",
+          "pinyin": "qìhòu",
+          "meaning_en": "climate",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "weather-climate",
+          "subtopic_ids": [
+            "weather-climate"
+          ],
+          "examples": [
+            {
+              "id": "ex-1571-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里气候怎么样？",
+              "pinyin": "Zhèlǐ qìhòu zěnmeyàng?",
+              "english": "What's the climate like here?",
+              "teaching_note": "Short Anki-focused spoken use of 气候; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1571-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "南方的气候比较暖和。",
+              "pinyin": "Nánfāng de qìhòu bǐjiào nuǎnhuo.",
+              "english": "The climate in the south is comparatively warm.",
+              "teaching_note": "Plain descriptive or narrative use of 气候; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1571
+            }
+          ]
+        },
+        {
+          "id": "w-1572",
+          "hanzi": "气温",
+          "pinyin": "qìwēn",
+          "meaning_en": "air temperature",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "weather-climate",
+          "subtopic_ids": [
+            "weather-climate"
+          ],
+          "examples": [
+            {
+              "id": "ex-1572-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今天气温多少？",
+              "pinyin": "Jīntiān qìwēn duōshao?",
+              "english": "What's today's temperature?",
+              "teaching_note": "Short Anki-focused spoken use of 气温; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1572-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "明天的气温会降低。",
+              "pinyin": "Míngtiān de qìwēn huì jiàngdī.",
+              "english": "Tomorrow's temperature will drop.",
+              "teaching_note": "Plain descriptive or narrative use of 气温; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1572
+            }
+          ]
+        },
+        {
+          "id": "w-1775",
+          "hanzi": "温度",
+          "pinyin": "wēndù",
+          "meaning_en": "temperature",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "weather-climate",
+          "subtopic_ids": [
+            "weather-climate"
+          ],
+          "examples": [
+            {
+              "id": "ex-1775-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "温度多少？",
+              "pinyin": "Wēndù duōshao?",
+              "english": "What's the temperature?",
+              "teaching_note": "Short Anki-focused spoken use of 温度; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1775-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "今天早上的温度很低。",
+              "pinyin": "Jīntiān zǎoshang de wēndù hěn dī.",
+              "english": "The temperature was very low this morning.",
+              "teaching_note": "Plain descriptive or narrative use of 温度; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1775
+            }
+          ]
+        },
+        {
+          "id": "w-1833",
+          "hanzi": "熊",
+          "pinyin": "xióng",
+          "meaning_en": "bear",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "animals-wildlife",
+          "subtopic_ids": [
+            "animals-wildlife"
+          ],
+          "examples": [
+            {
+              "id": "ex-1833-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那是熊吗？",
+              "pinyin": "Nà shì xióng ma?",
+              "english": "Is that a bear?",
+              "teaching_note": "Short Anki-focused spoken use of 熊; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1833-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "动物园里有一只大熊。",
+              "pinyin": "Dòngwùyuán lǐ yǒu yì zhī dà xióng.",
+              "english": "There is a large bear in the zoo.",
+              "teaching_note": "Plain descriptive or narrative use of 熊; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1833
+            }
+          ]
+        },
+        {
+          "id": "w-1843",
+          "hanzi": "烟",
+          "pinyin": "yān",
+          "meaning_en": "cigarette; smoke",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1843-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里有烟！",
+              "pinyin": "Zhèlǐ yǒu yān!",
+              "english": "There is smoke here!",
+              "teaching_note": "Short Anki-focused spoken use of 烟; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1843-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个房间里有很重的烟味。",
+              "pinyin": "Zhège fángjiān lǐ yǒu hěn zhòng de yān wèi.",
+              "english": "There is a strong smell of smoke in this room.",
+              "teaching_note": "Plain descriptive or narrative use of 烟; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1843
+            }
+          ]
+        },
+        {
+          "id": "w-1911",
+          "hanzi": "云",
+          "pinyin": "yún",
+          "meaning_en": "cloud",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "weather-climate",
+          "subtopic_ids": [
+            "weather-climate"
+          ],
+          "examples": [
+            {
+              "id": "ex-1911-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "天空有很多云。",
+              "pinyin": "Tiān kōng yǒu hěn duō yún.",
+              "english": "There are lots of clouds.",
+              "teaching_note": "Short Anki-focused spoken use of 云; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1911-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "今天的云很多，可能下雨。",
+              "pinyin": "Jīntiān de yún hěn duō, kěnéng xià yǔ.",
+              "english": "There are many clouds today; it may rain.",
+              "teaching_note": "Plain descriptive or narrative use of 云; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1911
+            }
+          ]
+        },
+        {
+          "id": "w-0588",
+          "hanzi": "灯",
+          "pinyin": "dēng",
+          "meaning_en": "lamp; light",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "examples": [
+            {
+              "id": "ex-0588-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把灯打开吧。",
+              "pinyin": "bǎ dēng dǎkāi ba.",
+              "english": "Turn on the light.",
+              "teaching_note": "Short everyday spoken use of 灯."
+            },
+            {
+              "id": "ex-0588-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "房间里有两个灯。",
+              "pinyin": "fángjiān lǐ yǒu liǎng ge dēng.",
+              "english": "There are two lights in the room.",
+              "teaching_note": "Editorially revised for a cumulative HSK 1–3 vocabulary ceiling while preserving the intended headword sense."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 588
+            }
+          ]
+        },
+        {
+          "id": "w-0761",
+          "hanzi": "楼梯",
+          "pinyin": "lóutī",
+          "meaning_en": "stairs; staircase",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0761-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "走楼梯吧。",
+              "pinyin": "zǒu lóutī ba.",
+              "english": "Let's take the stairs.",
+              "teaching_note": "Short everyday spoken use of 楼梯."
+            },
+            {
+              "id": "ex-0761-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "电梯坏了，只能走楼梯。",
+              "pinyin": "diàntī huài le, zhǐ néng zǒu lóutī.",
+              "english": "The elevator is broken, so we must use the stairs.",
+              "teaching_note": "Simple descriptive or narrative use of 楼梯."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 761
+            }
+          ]
+        },
+        {
+          "id": "w-0882",
+          "hanzi": "西方",
+          "pinyin": "xīfāng",
+          "meaning_en": "the West; western countries",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "position-direction",
+          "subtopic_ids": [
+            "position-direction"
+          ],
+          "examples": [
+            {
+              "id": "ex-0882-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你去过西方国家吗？",
+              "pinyin": "nǐ qù guo xīfāng guójiā ma?",
+              "english": "Have you been to Western countries?",
+              "teaching_note": "Short everyday spoken use of 西方."
+            },
+            {
+              "id": "ex-0882-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "有些西方人喜欢喝咖啡。",
+              "pinyin": "yǒuxiē xīfāng rén xǐhuan hē kāfēi.",
+              "english": "Some people in the West like drinking coffee.",
+              "teaching_note": "Simple descriptive or narrative use of 西方."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 882
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 吹 (chuī)",
+        "explanation": "吹 (chuī) means “blow (wind)” (verb).",
+        "example_id": "ex-1097-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 低温 (dīwēn)",
+        "explanation": "低温 (dīwēn) means “low temperature” (noun).",
+        "example_id": "ex-1151-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1097-1",
+      "ex-1151-1",
+      "ex-1239-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What weather extremes are mentioned in paragraph 1?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Sustained high temperatures in summer and sudden sharp drops in winter.",
+          "explanation": "Paragraph 1 mentions 夏天常出现持续高温，冬天又会突然大幅降温."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 降温, 气温, and 云 or 吹.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "今天天上有很多黑云，北风一吹，气温马上下降，明天的降温会更明显。",
+          "explanation": "Use weather nouns and verbs together."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"climate\" (long-term regional weather)?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "气候",
+              "pinyin": "qìhòu",
+              "meaning_en": "climate"
+            },
+            {
+              "id": "b",
+              "hanzi": "气温",
+              "pinyin": "qìwēn",
+              "meaning_en": "air temperature"
+            },
+            {
+              "id": "c",
+              "hanzi": "云",
+              "pinyin": "yún",
+              "meaning_en": "cloud"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "气候 means regional climate."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which noun means \"rubbish / garbage\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "烟",
+              "pinyin": "yān",
+              "meaning_en": "smoke"
+            },
+            {
+              "id": "b",
+              "hanzi": "垃圾",
+              "pinyin": "lājī",
+              "meaning_en": "rubbish"
+            },
+            {
+              "id": "c",
+              "hanzi": "火",
+              "pinyin": "huǒ",
+              "meaning_en": "fire"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "垃圾 means rubbish or garbage."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which animal is 熊?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "tiger",
+              "pinyin": "lǎohǔ",
+              "meaning_en": "老虎"
+            },
+            {
+              "id": "b",
+              "hanzi": "bear",
+              "pinyin": "xióng",
+              "meaning_en": "熊"
+            },
+            {
+              "id": "c",
+              "hanzi": "panda",
+              "pinyin": "xióngmāo",
+              "meaning_en": "熊猫"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "熊 means bear."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Sudden Cooling and Zoo Visit",
+        "context_en": "Two friends check the weather forecast before visiting the zoo and talk about temperature changes.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "你看天气预报了吗？明天要大降温，而且还会吹北风！",
+            "pinyin": "Nǐ kàn tiānqì yùbào le ma? Míngtiān yào dà jiàngwēn, érqiě hái huì chuī běifēng!",
+            "english": "Did you check the weather forecast? Tomorrow there’s going to be a big temperature drop, and north wind will blow!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "难怪今天天上那么多云。这几天气温从高温直接降到低温，真得穿厚点儿。",
+            "pinyin": "Nánguài jīntiān tiānshàng nàme duō yún. Zhè jǐ tiān qìwēn cóng gāowēn zhíjiē jiàng dào dīwēn, zhēn děi chuān hòu diǎnr.",
+            "english": "No wonder there are so many clouds in the sky today. These days the air temperature dropped straight from high to low—we really need thicker clothes."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "不过周末动物园里人少，正好去看老虎和棕熊！",
+            "pinyin": "Búguò zhōumò dòngwùyuán lǐ rén shǎo, zhènghǎo qù kàn lǎohǔ hé zōngxióng!",
+            "english": "Still, there are fewer people at the zoo on the weekend—a great chance to see tigers and brown bears!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好主意！在园区里我们也要把垃圾扔进分类箱，不能抽烟用火，注意安全。",
+            "pinyin": "Hǎo zhǔyi! Zài yuánqū lǐ wǒmen yě yào bǎ lājī rēng jìn fēnlèixiāng, bù néng chōuyān yònghuǒ, zhùyì ānquán.",
+            "english": "Good idea! Inside the park we should also throw trash into sorting bins and must not smoke or use fire—stay safe."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Comparing 气候, 气温, and 温度",
+          "explanation_en": "Use 气候 for regional climate across seasons, 气温 for outdoor air temperature, and 温度 for any temperature (water, room, air).",
+          "pattern_hanzi": "<Region> + 的 + 气候 + 很 + <Adj> ； 今天 + 气温 + 下降了",
+          "pattern_pinyin": "<Region> + de + qìhòu + hěn + <Adj> ; jīntiān + qìwēn + xiàjiàng le",
+          "pattern_pseudo_translation": "<Region> + climate + very + <Adj> ; today + air temperature + dropped",
+          "examples": [
+            {
+              "hanzi": "昆明四季如春，气候非常宜人。",
+              "pinyin": "Kūnmíng sìjì rú chūn, qìhòu fēicháng yírén.",
+              "english": "Kunming is like spring all year round; its climate is very pleasant."
+            },
+            {
+              "hanzi": "空调的温度调到二十六度最省电。",
+              "pinyin": "Kōngtiáo de wēndù tiáo dào èrshíliù dù zuì shěngdiàn.",
+              "english": "Setting the air conditioner temperature to 26 degrees saves the most electricity."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Describing wind, light, and fire with 吹 / 光 / 火 / 烟",
+          "explanation_en": "Use 风吹 (\"wind blows\"), 阳光 / 灯光 (\"light\"), and 火 / 烟 (\"fire / smoke\") to describe outdoor scenes.",
+          "pattern_hanzi": "<Wind> + 吹 + <Verb> ； 注意 + 防火 / 别 + 抽烟",
+          "pattern_pinyin": "<Wind> + chuī + <Verb> ; zhùyì + fánghuǒ / bié + chōuyān",
+          "pattern_pseudo_translation": "<Wind> + blows + <Verb> ; pay attention to + fire prevention / don’t + smoke",
+          "examples": [
+            {
+              "hanzi": "早晨的风吹在脸上，让人觉得神清气爽。",
+              "pinyin": "Zǎochen de fēng chuī zài liǎnshang, ràng rén juéde shénqīng qìshuǎng.",
+              "english": "The morning breeze blowing on your face makes you feel refreshed."
+            },
+            {
+              "hanzi": "森林里干燥的时候，一点儿火和烟都很危险。",
+              "pinyin": "Sēnlín lǐ gānzào de shíhou, yìdiǎnr huǒ hé yān dōu hěn wēixiǎn.",
+              "english": "When a forest is dry, even a little fire and smoke are very dangerous."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 低温, 高温, 垃圾, 老虎, and 熊.",
+        "model": {
+          "hanzi": "夏天遇到高温天气，室外工作要多喝水。",
+          "pinyin": "Xiàtiān yùdào gāowēn tiānqì, shìwài gōngzuò yào duō hēshuǐ.",
+          "english": "When encountering high-temperature weather in summer, drink more water when working outdoors."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say winter low temperatures in the north require warm coats.",
+            "model_answer": {
+              "hanzi": "北方冬天低温天气很冷，出门要穿厚外套。",
+              "pinyin": "Běifāng dōngtiān dīwēn tiānqì hěn lěng, chūmén yào chuān hòu wàitào.",
+              "english": "Northern winter low-temperature weather is very cold; wear a thick coat when going out."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say please sort household rubbish and throw it out on time.",
+            "model_answer": {
+              "hanzi": "请把家里的垃圾分好类，按时扔掉。",
+              "pinyin": "Qǐng bǎ jiālǐ de lājī fēnhǎo lèi, ànshí rēngdiào.",
+              "english": "Please sort household rubbish and throw it out on time."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say tigers and bears in nature reserves need protection.",
+            "model_answer": {
+              "hanzi": "自然保护区里的老虎和黑熊都需要好好保护。",
+              "pinyin": "Zìrán bǎohùqū lǐ de lǎohǔ hé hēixióng dōu xūyào hǎohāo bǎohù.",
+              "english": "Tigers and black bears in nature reserves both need proper protection."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Changing Weather and Wildlife Protection",
+        "paragraphs": [
+          {
+            "hanzi": "近年来，许多地方的气候变化越来越明显：夏天常出现持续高温，冬天又会突然大幅降温。这样的极端温度对人类和动物都是考验。",
+            "pinyin": "Jìnnián lái, xǔduō dìfang de qìhòu biànhuà yuèláiyuè míngxiǎn: xiàtiān cháng chūxiàn chíxù gāowēn, dōngtiān yòu huì tūrán dàfú jiàngwēn. Zhèyàng de jíduān wēndù duì rénlèi hé dòngwù dōu shì kǎoyàn.",
+            "english": "In recent years, climate change in many places has become more noticeable: summers often see sustained high temperatures, while winters can drop sharply all of a sudden. Such extreme temperatures test both humans and animals."
+          },
+          {
+            "hanzi": "在野生动物保护区，工作人员每天都会留意气温和风向。要是看到远处的树林冒烟，他们就得立刻检查有没有火情，同时提醒游客别乱扔垃圾，共同守护老虎、熊等野生动物的家园。",
+            "pinyin": "Zài yěshēng dòngwù bǎohùqū, gōngzuò rényuán měitiān dōu huì liúyì qìwēn hé fēngxiàng. Yàoshi kàndào yuǎnchù de shùlín màoyān, tāmen jiù děi lìkè jiǎnchá yǒu méiyǒu huǒqíng, tóngshí tíxǐng yóukè bié luàn rēng lājī, gòngtóng shǒuhù lǎohǔ, xióng děng yěshēng dòngwù de jiāyuán.",
+            "english": "In wildlife reserves, staff monitor air temperature and wind direction every day. If they see smoke rising from distant woods, they must immediately check for fire while reminding visitors not to litter, protecting the homes of tigers, bears, and other wild animals together."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What do reserve staff do if they see smoke rising from distant woods?",
+            "answer_en": "They immediately check whether there is a fire."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What two wild animals are named in paragraph 2?",
+            "answer_en": "Tigers (老虎) and bears (熊)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe the climate in your hometown using 气候, 高温, 低温, or 吹.",
+          "model_answer": {
+            "hanzi": "我老家气候四季分明，夏天偶尔有高温，冬天会吹冷风，但很少有极端低温。",
+            "pinyin": "Wǒ lǎojiā qìhòu sìjì fēnmíng, xiàtiān ǒu’ěr yǒu gāowēn, dōngtiān huì chuī lěngfēng, dàn hěnshǎo yǒu jíduān dīwēn.",
+            "english": "My hometown has four distinct seasons: summers occasionally see high heat, winters blow cold winds, but there are rarely extreme low temperatures."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Talk about protecting wildlife and keeping parks clean using 老虎, 熊, 垃圾, and 火.",
+          "model_answer": {
+            "hanzi": "去森林公园玩时不要带火种，也别乱扔垃圾，这样才能保护老虎和熊的栖息地。",
+            "pinyin": "Qù sēnlín gōngyuán wán shí bú yào dài huǒzhǒng, yě bié luàn rēng lājī, zhèyàng cái néng bǎohù lǎohǔ hé xióng de qīxīdì.",
+            "english": "When visiting a forest park, don’t bring fire sources and don’t litter, so we can protect the habitats of tigers and bears."
+          }
+        }
+      ],
+      "common_pitfall": "垃圾 is pronounced lājī (1st + 1st tone) in standard Mandarin, not lèsè.",
+      "pronunciation_focus": "气温 (qìwēn) and 气候 (qìhòu) both start with fourth-tone qì; 烟 (yān) is 1st tone while 盐 (salt) is 2nd tone (yán).",
+      "review": {
+        "can_do": [
+          "Distinguish 气候, 气温, and 温度.",
+          "Describe temperature drops and rises with 降温, 高温, and 低温.",
+          "Talk about fire safety, rubbish, and wild animals."
+        ],
+        "entry_ids": [
+          1097,
+          1151,
+          1239,
+          1274,
+          1314,
+          1366,
+          1447,
+          1455,
+          1570,
+          1571,
+          1572,
+          1775,
+          1833,
+          1843,
+          1911
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-weather-climate-and-wildlife--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-weather-climate-and-wildlife--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-weather-climate-and-wildlife--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-weather-climate-and-wildlife--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Comparing 气候, 气温, and 温度",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-weather-climate-and-wildlife--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Describing wind, light, and fire with 吹 / 光 / 火 / 烟",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-weather-climate-and-wildlife--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-weather-climate-and-wildlife--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say winter low temperatures in the north require warm coats.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-weather-climate-and-wildlife--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say please sort household rubbish and throw it out on time.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-weather-climate-and-wildlife--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say tigers and bears in nature reserves need protection.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-weather-climate-and-wildlife--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-weather-climate-and-wildlife--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What do reserve staff do if they see smoke rising from distant woods?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-weather-climate-and-wildlife--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What two wild animals are named in paragraph 2?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-weather-climate-and-wildlife--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-weather-climate-and-wildlife--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe the climate in your hometown using 气候, 高温, 低温, or 吹.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-weather-climate-and-wildlife--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Talk about protecting wildlife and keeping parks clean using 老虎, 熊, 垃圾, and 火.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-weather-climate-and-wildlife--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-weather-climate-and-wildlife--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-weather-climate-and-wildlife--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-weather-climate-and-wildlife--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-weather-climate-and-wildlife--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-weather-climate-and-wildlife--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"climate\" (long-term regional w",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-weather-climate-and-wildlife--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"rubbish / garbage\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-weather-climate-and-wildlife--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which animal is 熊?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-weather-climate-and-wildlife--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-weather-climate-and-wildlife--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

@@ -1,0 +1,1977 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-everyday-tools-and-items",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Everyday Objects, Tools & Supplies",
+    "subtitle": "Tools, lamps, bookshelves, pots, glass, wood, and items",
+    "description": "Talk about everyday household objects, tools, kitchenware, materials like glass and wood, apartment buildings, and hometowns.",
+    "slug": "hsk5-everyday-tools-and-items"
+  },
+  "classification": {
+    "primary_topic_id": "home-objects",
+    "topic_ids": [
+      "home-objects"
+    ],
+    "tags": [
+      "objects",
+      "home",
+      "materials"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "everyday-objects",
+    "subtopic_ids": [
+      "everyday-objects"
+    ]
+  },
+  "learning_objectives": [
+    "Name everyday objects and furnishings: 叉子, 尺子, 锅, 架, 口袋, 盆, 书架, 台灯, 玩具, 物品, and 橡皮.",
+    "Describe materials, spaces, and actions: 包装, 玻璃, 灯光, 服装, 公寓, 故乡, 关闭, 木头, 墙, and 台阶."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "东": "Characters:东",
+    "丢": "Characters:丢",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "临": "Characters:临",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "九": "Characters:九",
+    "也": "Characters:也",
+    "乡": "Characters:乡",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "于": "Characters:于",
+    "些": "Characters:些",
+    "产": "Characters:产",
+    "亮": "Characters:亮",
+    "亲": "Characters:亲",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "休": "Characters:休",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "但": "Characters:但",
+    "住": "Characters:住",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "保": "Characters:保",
+    "修": "Characters:修",
+    "候": "Characters:候",
+    "借": "Characters:借",
+    "做": "Characters:做",
+    "像": "Characters:像",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "光": "Characters:光",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "共": "Characters:共",
+    "关": "Characters:关",
+    "具": "Characters:具",
+    "典": "Characters:典",
+    "再": "Characters:再",
+    "写": "Characters:写",
+    "净": "Characters:净",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "刀": "Characters:刀",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "刷": "Characters:刷",
+    "前": "Characters:前",
+    "副": "Characters:副",
+    "办": "Characters:办",
+    "功": "Characters:功",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "包": "Characters:包",
+    "匙": "Characters:匙",
+    "区": "Characters:区",
+    "十": "Characters:十",
+    "卖": "Characters:卖",
+    "厅": "Characters:厅",
+    "厨": "Characters:厨",
+    "去": "Characters:去",
+    "又": "Characters:又",
+    "叉": "Characters:叉",
+    "取": "Characters:取",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "可": "Characters:可",
+    "台": "Characters:台",
+    "合": "Characters:合",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "员": "Characters:员",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "品": "Characters:品",
+    "哪": "Characters:哪",
+    "售": "Characters:售",
+    "商": "Characters:商",
+    "啦": "Characters:啦",
+    "喜": "Characters:喜",
+    "回": "Characters:回",
+    "团": "Characters:团",
+    "图": "Characters:图",
+    "在": "Characters:在",
+    "城": "Characters:城",
+    "域": "Characters:域",
+    "塑": "Characters:塑",
+    "墙": "Characters:墙",
+    "备": "Characters:备",
+    "夏": "Characters:夏",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "夜": "Characters:夜",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "失": "Characters:失",
+    "头": "Characters:头",
+    "奖": "Characters:奖",
+    "套": "Characters:套",
+    "奶": "Characters:奶",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "妹": "Characters:妹",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "季": "Characters:季",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "安": "Characters:安",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "室": "Characters:室",
+    "家": "Characters:家",
+    "宽": "Characters:宽",
+    "寓": "Characters:寓",
+    "对": "Characters:对",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "尺": "Characters:尺",
+    "工": "Characters:工",
+    "市": "Characters:市",
+    "带": "Characters:带",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "幅": "Characters:幅",
+    "干": "Characters:干",
+    "年": "Characters:年",
+    "店": "Characters:店",
+    "度": "Characters:度",
+    "座": "Characters:座",
+    "建": "Characters:建",
+    "开": "Characters:开",
+    "弄": "Characters:弄",
+    "张": "Characters:张",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "怎": "Characters:怎",
+    "总": "Characters:总",
+    "息": "Characters:息",
+    "悉": "Characters:悉",
+    "想": "Characters:想",
+    "慢": "Characters:慢",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "户": "Characters:户",
+    "房": "Characters:房",
+    "所": "Characters:所",
+    "打": "Characters:打",
+    "扶": "Characters:扶",
+    "把": "Characters:把",
+    "拆": "Characters:拆",
+    "拿": "Characters:拿",
+    "挂": "Characters:挂",
+    "按": "Characters:按",
+    "换": "Characters:换",
+    "掉": "Characters:掉",
+    "搬": "Characters:搬",
+    "摆": "Characters:摆",
+    "擦": "Characters:擦",
+    "收": "Characters:收",
+    "放": "Characters:放",
+    "故": "Characters:故",
+    "教": "Characters:教",
+    "敞": "Characters:敞",
+    "整": "Characters:整",
+    "文": "Characters:文",
+    "料": "Characters:料",
+    "新": "Characters:新",
+    "旁": "Characters:旁",
+    "日": "Characters:日",
+    "旧": "Characters:旧",
+    "时": "Characters:时",
+    "春": "Characters:春",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "景": "Characters:景",
+    "暗": "Characters:暗",
+    "更": "Characters:更",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "木": "Characters:木",
+    "机": "Characters:机",
+    "材": "Characters:材",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "杯": "Characters:杯",
+    "林": "Characters:林",
+    "架": "Characters:架",
+    "柔": "Characters:柔",
+    "标": "Characters:标",
+    "栋": "Characters:栋",
+    "样": "Characters:样",
+    "桌": "Characters:桌",
+    "梯": "Characters:梯",
+    "楼": "Characters:楼",
+    "横": "Characters:横",
+    "橡": "Characters:橡",
+    "欢": "Characters:欢",
+    "每": "Characters:每",
+    "水": "Characters:水",
+    "汤": "Characters:汤",
+    "没": "Characters:没",
+    "洗": "Characters:洗",
+    "清": "Characters:清",
+    "源": "Characters:源",
+    "满": "Characters:满",
+    "灯": "Characters:灯",
+    "炒": "Characters:炒",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "煮": "Characters:煮",
+    "熟": "Characters:熟",
+    "牌": "Characters:牌",
+    "物": "Characters:物",
+    "玩": "Characters:玩",
+    "现": "Characters:现",
+    "玻": "Characters:玻",
+    "珍": "Characters:珍",
+    "理": "Characters:理",
+    "琴": "Characters:琴",
+    "璃": "Characters:璃",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "申": "Characters:申",
+    "电": "Characters:电",
+    "画": "Characters:画",
+    "白": "Characters:白",
+    "的": "Characters:的",
+    "皮": "Characters:皮",
+    "盆": "Characters:盆",
+    "盏": "Characters:盏",
+    "盐": "Characters:盐",
+    "盒": "Characters:盒",
+    "盘": "Characters:盘",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "睡": "Characters:睡",
+    "石": "Characters:石",
+    "碎": "Characters:碎",
+    "礼": "Characters:礼",
+    "祝": "Characters:祝",
+    "离": "Characters:离",
+    "秀": "Characters:秀",
+    "稳": "Characters:稳",
+    "窗": "Characters:窗",
+    "立": "Characters:立",
+    "筷": "Characters:筷",
+    "管": "Characters:管",
+    "精": "Characters:精",
+    "级": "Characters:级",
+    "纵": "Characters:纵",
+    "纸": "Characters:纸",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "绩": "Characters:绩",
+    "置": "Characters:置",
+    "老": "Characters:老",
+    "聚": "Characters:聚",
+    "能": "Characters:能",
+    "致": "Characters:致",
+    "舍": "Characters:舍",
+    "舞": "Characters:舞",
+    "节": "Characters:节",
+    "茶": "Characters:茶",
+    "获": "Characters:获",
+    "菜": "Characters:菜",
+    "蔬": "Characters:蔬",
+    "虽": "Characters:虽",
+    "行": "Characters:行",
+    "衣": "Characters:衣",
+    "衫": "Characters:衫",
+    "衬": "Characters:衬",
+    "袋": "Characters:袋",
+    "装": "Characters:装",
+    "西": "Characters:西",
+    "要": "Characters:要",
+    "让": "Characters:让",
+    "记": "Characters:记",
+    "设": "Characters:设",
+    "该": "Characters:该",
+    "请": "Characters:请",
+    "贵": "Characters:贵",
+    "贺": "Characters:贺",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "软": "Characters:软",
+    "边": "Characters:边",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "送": "Characters:送",
+    "适": "Characters:适",
+    "造": "Characters:造",
+    "道": "Characters:道",
+    "遗": "Characters:遗",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "采": "Characters:采",
+    "里": "Characters:里",
+    "量": "Characters:量",
+    "金": "Characters:金",
+    "钢": "Characters:钢",
+    "钥": "Characters:钥",
+    "铁": "Characters:铁",
+    "锅": "Characters:锅",
+    "错": "Characters:错",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "闭": "Characters:闭",
+    "闲": "Characters:闲",
+    "间": "Characters:间",
+    "阳": "Characters:阳",
+    "阶": "Characters:阶",
+    "院": "Characters:院",
+    "除": "Characters:除",
+    "雪": "Characters:雪",
+    "需": "Characters:需",
+    "非": "Characters:非",
+    "靠": "Characters:靠",
+    "面": "Characters:面",
+    "题": "Characters:题",
+    "风": "Characters:风",
+    "飞": "Characters:飞",
+    "餐": "Characters:餐",
+    "高": "Characters:高",
+    "龄": "Characters:龄"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "21 HSK 5 vocabulary items for household objects, materials, and living spaces.",
+      "focus": "Note 架 (rack/shelf/frame, also classifier for airplanes/pianos/cameras: 一架飞机/钢琴) and 口袋 (pocket) vs. 包."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2018",
+          "hanzi": "包装",
+          "pinyin": "bāozhuāng",
+          "meaning_en": "to pack",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "examples": [
+            {
+              "id": "ex-2018-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个礼物要怎么包装？",
+              "pinyin": "Zhège lǐwù yào zěnme bāozhuāng?",
+              "english": "How should this gift be wrapped?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2018-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "产品的外包装采用了可回收材料。",
+              "pinyin": "Chǎnpǐn de wài bāozhuāng cǎiyòng le kě huíshōu cáiliào.",
+              "english": "The product's outer packaging uses recyclable materials.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2018
+            }
+          ]
+        },
+        {
+          "id": "w-2071",
+          "hanzi": "玻璃",
+          "pinyin": "bōli",
+          "meaning_en": "glass",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "examples": [
+            {
+              "id": "ex-2071-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "小心，玻璃碎了！",
+              "pinyin": "Xiǎoxīn, bōli suì le!",
+              "english": "Careful, the glass has broken!",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2071-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "窗户上的玻璃需要更换。",
+              "pinyin": "Chuānghu shàng de bōli xūyào gēnghuàn.",
+              "english": "The glass in the window needs replacing.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2071
+            }
+          ]
+        },
+        {
+          "id": "w-2099",
+          "hanzi": "叉子",
+          "pinyin": "chāzi",
+          "meaning_en": "fork",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "examples": [
+            {
+              "id": "ex-2099-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "给我一把叉子吧。",
+              "pinyin": "Gěi wǒ yī bǎ chāzi ba.",
+              "english": "Please give me a fork.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2099-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "餐桌上摆好了刀、叉子和盘子。",
+              "pinyin": "Cān zhuō shàng bǎi hǎo le dāo, chāzi hé pánzi.",
+              "english": "The table was laid with knives, forks and plates.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2099
+            }
+          ]
+        },
+        {
+          "id": "w-2156",
+          "hanzi": "尺子",
+          "pinyin": "chǐzi",
+          "meaning_en": "ruler (measuring instrument)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "examples": [
+            {
+              "id": "ex-2156-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "借我一下尺子。",
+              "pinyin": "Jiè wǒ yíxià chǐzi.",
+              "english": "Lend me a ruler for a moment.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2156-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生用尺子量了纸的长度。",
+              "pinyin": "Xuéshēng yòng chǐzi liáng le zhǐ de chángdù.",
+              "english": "The student used a ruler to measure the length of the paper.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2156
+            }
+          ]
+        },
+        {
+          "id": "w-2259",
+          "hanzi": "灯光",
+          "pinyin": "dēngguāng",
+          "meaning_en": "lamplight; lighting",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "examples": [
+            {
+              "id": "ex-2259-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "灯光太亮了！",
+              "pinyin": "Dēngguāng tài liàng le!",
+              "english": "The lighting is too bright!",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2259-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "舞台上的灯光慢慢变暗了。",
+              "pinyin": "Wǔtái shàng de dēngguāng màn màn biàn àn le.",
+              "english": "The stage lights gradually grew dim.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2259
+            }
+          ]
+        },
+        {
+          "id": "w-2367",
+          "hanzi": "服装",
+          "pinyin": "fúzhuāng",
+          "meaning_en": "clothing",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "examples": [
+            {
+              "id": "ex-2367-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这家店卖服装吗？",
+              "pinyin": "Zhè jiā diàn mài fúzhuāng ma?",
+              "english": "Does this store sell clothing?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2367-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "该品牌主要生产运动服装。",
+              "pinyin": "Gāi pǐnpái zhǔyào shēngchǎn yùndòng fúzhuāng.",
+              "english": "The brand mainly produces sportswear.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2367
+            }
+          ]
+        },
+        {
+          "id": "w-2415",
+          "hanzi": "公寓",
+          "pinyin": "gōngyù",
+          "meaning_en": "apartment building",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "examples": [
+            {
+              "id": "ex-2415-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你住的公寓大吗？",
+              "pinyin": "Nǐ zhù de gōngyù dà ma?",
+              "english": "Is your apartment big?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2415-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新建公寓配有公共休息区域。",
+              "pinyin": "Xīn jiàn gōngyù pèi yǒu gōnggòng xiūxi qūyù.",
+              "english": "The newly built apartments have shared recreation areas.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2415
+            }
+          ]
+        },
+        {
+          "id": "w-2428",
+          "hanzi": "故乡",
+          "pinyin": "gùxiāng",
+          "meaning_en": "home",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "examples": [
+            {
+              "id": "ex-2428-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我想回故乡看看。",
+              "pinyin": "Wǒ xiǎng huí gùxiāng kàn kàn.",
+              "english": "I want to visit my hometown.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2428-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "每到春节，他都会回故乡与亲人团聚。",
+              "pinyin": "Měi dào chūn jié, tā dōu huì huí gùxiāng yǔ qīnrén tuán jù.",
+              "english": "Every Spring Festival, he returns to his hometown to reunite with family.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2428
+            }
+          ]
+        },
+        {
+          "id": "w-2431",
+          "hanzi": "关闭",
+          "pinyin": "guānbì",
+          "meaning_en": "to close; to shut (a window etc)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "examples": [
+            {
+              "id": "ex-2431-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你能帮我关闭这个功能吗？",
+              "pinyin": "Nǐ néng bāng wǒ guānbì zhège gōngnéng ma?",
+              "english": "Can you help me turn this feature off?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2431-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "商店将于今晚九点关闭。",
+              "pinyin": "Shāngdiàn jiāng yú jīn wǎn jiǔ diǎn guānbì.",
+              "english": "The shop will close at nine tonight.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2431
+            }
+          ]
+        },
+        {
+          "id": "w-2449",
+          "hanzi": "锅",
+          "pinyin": "guō",
+          "meaning_en": "pot; pan; wok; cauldron",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "examples": [
+            {
+              "id": "ex-2449-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "锅里还有汤吗？",
+              "pinyin": "Guō lǐ hái yǒu tāng ma?",
+              "english": "Is there any soup left in the pot?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2449-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她把蔬菜放进锅里慢慢煮熟。",
+              "pinyin": "Tā bǎ shūcài fàng jìn guō lǐ màn màn zhǔ shú/shóu.",
+              "english": "She put the vegetables in the pot and cooked them slowly.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2449
+            }
+          ]
+        },
+        {
+          "id": "w-2563",
+          "hanzi": "架",
+          "pinyin": "jià",
+          "meaning_en": "rack or frame; to set up or support; classifier for aircraft and certain machines",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb",
+            "classifier"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "examples": [
+            {
+              "id": "ex-2563-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你看，天上飞过一架飞机！",
+              "pinyin": "Nǐ kàn, tiān shàng fēiguò yī jià fēijī!",
+              "english": "Look, a plane just flew overhead!",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2563-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员在墙边架起了临时设备。",
+              "pinyin": "Gōngzuò rényuán zài qiáng biān jià qǐ le línshí shèbèi.",
+              "english": "The staff set up temporary equipment by the wall.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2563
+            }
+          ]
+        },
+        {
+          "id": "w-2674",
+          "hanzi": "口袋",
+          "pinyin": "kǒudai",
+          "meaning_en": "pocket",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "examples": [
+            {
+              "id": "ex-2674-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "钥匙在我口袋里。",
+              "pinyin": "Yàoshi zài wǒ kǒudai lǐ.",
+              "english": "The key is in my pocket.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2674-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他从外套口袋里拿出了一张纸条。",
+              "pinyin": "Tā cóng wàitào kǒudai lǐ ná chū le yī zhāng zhǐ tiáo.",
+              "english": "He took a note out of his coat pocket.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2674
+            }
+          ]
+        },
+        {
+          "id": "w-2786",
+          "hanzi": "木头",
+          "pinyin": "mùtou",
+          "meaning_en": "wood; timber",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "examples": [
+            {
+              "id": "ex-2786-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这张桌子是木头做的。",
+              "pinyin": "Zhè zhāng zhuōzi shì mùtou zuò de.",
+              "english": "This table is made of wood.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2786-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这座老房子主要是用木头建造的。",
+              "pinyin": "Zhè zuò lǎo fángzi zhǔyào shì yòng mùtou jiànzào de.",
+              "english": "This old house was built mainly of wood.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2786
+            }
+          ]
+        },
+        {
+          "id": "w-2822",
+          "hanzi": "盆",
+          "pinyin": "pén",
+          "meaning_en": "basin",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "examples": [
+            {
+              "id": "ex-2822-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "给我拿个盆来。",
+              "pinyin": "Gěi wǒ ná gè pén lái.",
+              "english": "Bring me a basin.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2822-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她在盆里放了些水，用来清洗蔬菜。",
+              "pinyin": "Tā zài pén lǐ fàng le xiē shuǐ, yònglái qīng xǐ shūcài.",
+              "english": "She put water in a basin to wash vegetables.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2822
+            }
+          ]
+        },
+        {
+          "id": "w-2873",
+          "hanzi": "墙",
+          "pinyin": "qiáng",
+          "meaning_en": "wall",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "examples": [
+            {
+              "id": "ex-2873-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "墙上挂着什么画？",
+              "pinyin": "Qiáng shàng guà zhe shénme huà?",
+              "english": "What picture is hanging on the wall?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2873-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工人修好了院子里的一面旧墙。",
+              "pinyin": "Gōngrén xiū hǎo le yuànzi lǐ de yī miàn jiù qiáng.",
+              "english": "Workers repaired an old wall in the courtyard.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2873
+            }
+          ]
+        },
+        {
+          "id": "w-3057",
+          "hanzi": "书架",
+          "pinyin": "shūjià",
+          "meaning_en": "bookshelf",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "examples": [
+            {
+              "id": "ex-3057-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "书架上的书是你的？",
+              "pinyin": "Shūjià shàng de shū shì nǐ de?",
+              "english": "Are the books on the shelf yours?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3057-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她按照主题整理了书架上的图书。",
+              "pinyin": "Tā ànzhào zhǔtí zhěnglǐ le shūjià shàng de túshū.",
+              "english": "She organized the books on the shelf by subject.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3057
+            }
+          ]
+        },
+        {
+          "id": "w-3101",
+          "hanzi": "台灯",
+          "pinyin": "táidēng",
+          "meaning_en": "desk lamp",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "examples": [
+            {
+              "id": "ex-3101-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把台灯打开吧。",
+              "pinyin": "Bǎ táidēng dǎkāi ba.",
+              "english": "Turn on the desk lamp.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3101-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他在台灯下看了一晚上书。",
+              "pinyin": "Tā zài táidēng xià kàn le yī wǎnshang shū.",
+              "english": "He read under a desk lamp all evening.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3101
+            }
+          ]
+        },
+        {
+          "id": "w-3102",
+          "hanzi": "台阶",
+          "pinyin": "táijiē",
+          "meaning_en": "steps",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "examples": [
+            {
+              "id": "ex-3102-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "门前有几个台阶。",
+              "pinyin": "Mén qián yǒu jǐ gè táijiē.",
+              "english": "There are several steps at the entrance.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3102-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他扶着老人慢慢走下台阶。",
+              "pinyin": "Tā fú zhe lǎorén màn màn zǒu xià táijiē.",
+              "english": "He supported the elderly person as they walked down the steps.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3102
+            }
+          ]
+        },
+        {
+          "id": "w-3176",
+          "hanzi": "玩具",
+          "pinyin": "wánjù",
+          "meaning_en": "plaything",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "examples": [
+            {
+              "id": "ex-3176-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个玩具适合孩子吗？",
+              "pinyin": "Zhège wánjù shìhé háizi ma?",
+              "english": "Is this toy suitable for children?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3176-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "商家在包装上标出了玩具的适用年龄。",
+              "pinyin": "Shāngjiā zài bāozhuāng shàng biāo chū le wánjù de shìyòng niánlíng.",
+              "english": "The manufacturer listed the suitable age range on the toy packaging.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3176
+            }
+          ]
+        },
+        {
+          "id": "w-3217",
+          "hanzi": "物品",
+          "pinyin": "wùpǐn",
+          "meaning_en": "articles; goods",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "examples": [
+            {
+              "id": "ex-3217-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "请保管好个人物品。",
+              "pinyin": "Qǐng bǎo guǎn hǎo gèrén wùpǐn.",
+              "english": "Please take care of your personal belongings.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3217-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员将遗失的物品送到了服务台。",
+              "pinyin": "Gōngzuò rényuán jiāng yí shī de wùpǐn sòng dào le fúwù tái.",
+              "english": "Staff took lost items to the service desk.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3217
+            }
+          ]
+        },
+        {
+          "id": "w-3261",
+          "hanzi": "橡皮",
+          "pinyin": "xiàngpí",
+          "meaning_en": "rubber",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "examples": [
+            {
+              "id": "ex-3261-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "橡皮在哪儿？",
+              "pinyin": "Xiàngpí zài nǎr?",
+              "english": "Where's the eraser?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3261-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生用橡皮擦掉了写错的字。",
+              "pinyin": "Xuéshēng yòng xiàngpí cā diào le xiě cuò de zì.",
+              "english": "The student used an eraser to remove an incorrect character.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3261
+            }
+          ]
+        },
+        {
+          "id": "w-1361",
+          "hanzi": "奖学金",
+          "pinyin": "jiǎngxuéjīn",
+          "meaning_en": "scholarship",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1361-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你申请奖学金了吗？",
+              "pinyin": "Nǐ shēnqǐng jiǎngxuéjīn le ma?",
+              "english": "Did you apply for a scholarship?",
+              "teaching_note": "Short Anki-focused spoken use of 奖学金; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1361-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "优秀学生可以获得奖学金。",
+              "pinyin": "Yōuxiù xuéshēng kěyǐ huòdé jiǎngxuéjīn.",
+              "english": "Excellent students may receive scholarships.",
+              "teaching_note": "Plain descriptive or narrative use of 奖学金; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1361
+            }
+          ]
+        },
+        {
+          "id": "w-1848",
+          "hanzi": "盐",
+          "pinyin": "yán",
+          "meaning_en": "salt",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1848-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "盐放多了！",
+              "pinyin": "Yán fàng duō le!",
+              "english": "You added too much salt!",
+              "teaching_note": "Short Anki-focused spoken use of 盐; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1848-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这道菜里没有放盐。",
+              "pinyin": "Zhè dào cài lǐ méiyǒu fàng yán.",
+              "english": "No salt was added to this dish.",
+              "teaching_note": "Plain descriptive or narrative use of 盐; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1848
+            }
+          ]
+        },
+        {
+          "id": "w-1966",
+          "hanzi": "祝贺",
+          "pinyin": "zhùhè",
+          "meaning_en": "congratulate",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1966-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "祝贺你！",
+              "pinyin": "Zhùhè nǐ!",
+              "english": "Congratulations!",
+              "teaching_note": "Short Anki-focused spoken use of 祝贺; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1966-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "大家祝贺他取得了好成绩。",
+              "pinyin": "Dàjiā zhùhè tā qǔdé le hǎo chéngjì.",
+              "english": "Everyone congratulated him on his good results.",
+              "teaching_note": "Plain descriptive or narrative use of 祝贺; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1966
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 包装 (bāozhuāng)",
+        "explanation": "包装 (bāozhuāng) means “to pack” (verb).",
+        "example_id": "ex-2018-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 玻璃 (bōli)",
+        "explanation": "玻璃 (bōli) means “glass” (noun).",
+        "example_id": "ex-2071-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2018-1",
+      "ex-2071-1",
+      "ex-2099-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What illuminates the room when returning home at night according to paragraph 2?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "The soft light from the desk lamp (台灯柔和的灯光).",
+          "explanation": "Paragraph 2 says 打开桌上的台灯，柔和的灯光照亮房间."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 台灯, 灯光, and 书架 or 关闭.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "晚上我在柔和的台灯灯光下整理书架，睡前再把窗户关闭。",
+          "explanation": "Use home-object vocabulary accurately."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"bookshelf\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "书房",
+              "pinyin": "shūfáng",
+              "meaning_en": "study room"
+            },
+            {
+              "id": "b",
+              "hanzi": "书架",
+              "pinyin": "shūjià",
+              "meaning_en": "bookshelf"
+            },
+            {
+              "id": "c",
+              "hanzi": "台阶",
+              "pinyin": "táijiē",
+              "meaning_en": "steps"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "书架 means bookshelf."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which noun means \"eraser\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "橡皮",
+              "pinyin": "xiàngpí",
+              "meaning_en": "eraser"
+            },
+            {
+              "id": "b",
+              "hanzi": "尺子",
+              "pinyin": "chǐzi",
+              "meaning_en": "ruler"
+            },
+            {
+              "id": "c",
+              "hanzi": "叉子",
+              "pinyin": "chāzi",
+              "meaning_en": "fork"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "橡皮 means eraser or rubber."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which verb means \"to close / shut\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "包装",
+              "pinyin": "bāozhuāng",
+              "meaning_en": "pack/wrap"
+            },
+            {
+              "id": "b",
+              "hanzi": "关闭",
+              "pinyin": "guānbì",
+              "meaning_en": "close/shut"
+            },
+            {
+              "id": "c",
+              "hanzi": "灯光",
+              "pinyin": "dēngguāng",
+              "meaning_en": "lighting"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "关闭 means to close or shut."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Moving Into a New Apartment",
+        "context_en": "Two friends unpack boxes in a new apartment, arrange a bookshelf, and talk about items brought from their hometown.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "这栋公寓真不错，楼梯台阶宽敞，墙面也刷得雪白！咱们先把这些物品拆开包装吧。",
+            "pinyin": "Zhè dòng gōngyù zhēn búcuò, lóutī táijiē kuānchang, qiángmiàn yě shuā de xuěbái! Zánmen xiān bǎ zhèxiē wùpǐn chāikāi bāozhuāng ba.",
+            "english": "This apartment building is really nice—the stairs are wide and the walls are painted snow-white! Let’s unpack these items first."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好！这个木头书架靠墙放着，那盏台灯摆在书桌上，晚上灯光一定很柔和。",
+            "pinyin": "Hǎo! Zhège mùtou shūjià kàoqiáng fàngzhe, nà zhǎn táidēng bǎi zài shūzhuō shàng, wǎnshang dēngguāng yídìng hěn róuhé.",
+            "english": "Okay! Let’s put this wooden bookshelf against the wall and that desk lamp on the desk—the lighting at night will surely be soft."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "你看，这是我从故乡带来的老铁锅、塑料盆和玻璃杯，还有妹妹小时候的玩具和画画用的尺子、橡皮。",
+            "pinyin": "Nǐ kàn, zhè shì wǒ cóng gùxiāng dàilái de lǎo tiěguō, sùliào pén hé bōlibēi, hái yǒu mèimei xiǎoshíhou de wánjù hé huàhuà yòng de chǐzi, xiàngpí.",
+            "english": "Look, here are the old iron pot, plastic basin, and glass cups I brought from my hometown, plus my sister’s childhood toys and the ruler and eraser she used for drawing."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "太全啦！厨房架子上再放几副叉子和筷子就行。对了，风大了，先去把阳台的玻璃窗关闭一下，衣服口袋里的钥匙别弄丢了。",
+            "pinyin": "Tài quán la! Chúfáng jiàzi shàng zài fàng jǐ fù chāzi hé kuàizi jiù xíng. Duìle, fēng dà le, xiān qù bǎ yángtái de bōlichuāng guānbì yíxià, yīfu kǒudai lǐ de yàoshi bié nòngdiū le.",
+            "english": "So complete! Just put a few forks and chopsticks on the kitchen rack. By the way, the wind picked up—go close the balcony glass window first, and don’t lose the keys in your jacket pocket."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Describing materials: 木头 / 玻璃 + Object",
+          "explanation_en": "Place material nouns like 木头 (\"wood\") and 玻璃 (\"glass\") directly before object nouns (木头桌子, 玻璃杯, 玻璃门).",
+          "pattern_hanzi": "木头 / 玻璃 + <Object> / 靠 + 墙 + 放着",
+          "pattern_pinyin": "mùtou / bōli + <Object> / kào + qiáng + fàngzhe",
+          "pattern_pseudo_translation": "wooden / glass + <Object> / against + wall + placed",
+          "examples": [
+            {
+              "hanzi": "客厅里摆着一张结实的木头茶几，上面放着几个玻璃杯。",
+              "pinyin": "Kètīng lǐ bǎizhe yì zhāng jiēshi de mùtou chájī, shàngmiàn fàngzhe jǐ ge bōlibēi.",
+              "english": "A sturdy wooden coffee table sits in the living room, with several glass cups on it."
+            },
+            {
+              "hanzi": "那面墙上挂着一幅从故乡带回来的风景画。",
+              "pinyin": "Nà miàn qiáng shàng guàzhe yì fú cóng gùxiāng dài huílái de fēngjǐnghuà.",
+              "english": "On that wall hangs a landscape painting brought back from my hometown."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Closing, lighting, and storing: 关闭 / 灯光 / 书架 / 口袋",
+          "explanation_en": "Use 关闭 (\"close/shut\" windows, doors, apps, shops), 灯光 (\"lighting/lamplight\"), and 装进口袋 (\"put in one’s pocket\").",
+          "pattern_hanzi": "关闭 + <Window / System> / 放进 + 口袋 / 摆在 + 书架上",
+          "pattern_pinyin": "guānbì + <Window / System> / fàngjìn + kǒudai / bǎi zài + shūjià shàng",
+          "pattern_pseudo_translation": "close + <Window / System> / put in + pocket / place on + bookshelf",
+          "examples": [
+            {
+              "hanzi": "离开教室时记得关闭所有灯光和窗户。",
+              "pinyin": "Líkāi jiàoshì shí jìde guānbì suǒyǒu dēngguāng hé chuānghu.",
+              "english": "When leaving the classroom, remember to turn off all lights and close the windows."
+            },
+            {
+              "hanzi": "他把尺子和橡皮放进外套口袋，又把字典放回书架。",
+              "pinyin": "Tā bǎ chǐzi hé xiàngpí fàngjìn wàitào kǒudai, yòu bǎ zìdiǎn fànghuí shūjià.",
+              "english": "He put the ruler and eraser into his coat pocket and put the dictionary back on the bookshelf."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 包装, 服装, 公寓, 台阶, and 锅 / 盆.",
+        "model": {
+          "hanzi": "这件礼物包装得非常精致，让人舍不得拆开。",
+          "pinyin": "Zhè jiàn lǐwù bāozhuāng de fēicháng jīngzhì, ràng rén shěbude chāikāi.",
+          "english": "This gift is wrapped so delicately that you hate to open it."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say this clothing shop sells casual coats and summer shirts.",
+            "model_answer": {
+              "hanzi": "这家服装店专门出售休闲外套和夏季衬衫。",
+              "pinyin": "Zhè jiā fúzhuāngdiàn zhuānmén chūshòu xiūxián wàitào hé xiàjì chènshān.",
+              "english": "This clothing store specializes in selling casual coats and summer shirts."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say after climbing ten stone steps, we reached the apartment entrance.",
+            "model_answer": {
+              "hanzi": "走上十级石台阶，就到了那栋公寓的门口。",
+              "pinyin": "Zǒushàng shí jí shí táijiē, jiù dào le nà dòng gōngyù de ménkǒu.",
+              "english": "After walking up ten stone steps, we reached the entrance of that apartment building."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say wash the vegetables in a basin before putting them into the wok.",
+            "model_answer": {
+              "hanzi": "先把蔬菜放在盆里洗干净，再下锅炒。",
+              "pinyin": "Xiān bǎ shūcài fàng zài pén lǐ xǐ gānjìng, zài xiàguō chǎo.",
+              "english": "First wash the vegetables in the basin, then put them in the wok to stir-fry."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Objects That Carry Memories of Home",
+        "paragraphs": [
+          {
+            "hanzi": "很多人搬进城市里的新公寓时，除了置办新服装和日常物品，总喜欢从故乡带一两件旧东西。有的带来一口用了多年的老锅，有的带来小时候玩过的木头玩具，还有人书架上摆着上学时用过的尺子和橡皮。",
+            "pinyin": "Hěn duō rén bānjìn chéngshì lǐ de xīn gōngyù shí, chúle zhìbàn xīn fúzhuāng hé rìcháng wùpǐn, zǒng xǐhuan cóng gùxiāng dài yì liǎng jiàn jiù dōngxi. Yǒude dàilái yì kǒu yòng le duō nián de lǎo guō, yǒude dàilái xiǎoshíhou wánguo de mùtou wánjù, hái yǒu rén shūjià shàng bǎizhe shàngxué shí yòngguo de chǐzi hé xiàngpí.",
+            "english": "When many people move into a new apartment in the city, besides buying new clothes and daily items, they always like bringing one or two old things from their hometown. Some bring an old pot used for years, some bring wooden toys from childhood, and others keep school rulers and erasers on their bookshelves."
+          },
+          {
+            "hanzi": "夜晚回到家，打开桌上的台灯，柔和的灯光照亮房间。虽然外面高楼林立、台阶纵横，但看着墙边那架熟悉的旧物件，心里就像回到故乡一样安稳。",
+            "pinyin": "Yèwǎn huídào jiā, dǎkāi zhuōshang de táidēng, róuhé de dēngguāng zhàoliàng fángjiān. Suīrán wàimiàn gāolóu línlì, táijiē zònghéng, dàn kànzhe qiángbiān nà jià shúxi de jiù wùjiàn, xīnli jiù xiàng huídào gùxiāng yíyàng ānwěn.",
+            "english": "Returning home at night, turning on the desk lamp, soft light illuminates the room. Though outside skyscrapers stand tall and steps crisscross, looking at that familiar shelf of old objects by the wall feels as peaceful as returning to your hometown."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What old items from their hometown do people often bring to a new apartment?",
+            "answer_en": "An old pot, childhood wooden toys, or school rulers and erasers."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "How does looking at familiar old objects by the wall make people feel at night?",
+            "answer_en": "As peaceful as returning to their hometown (像回到故乡一样安稳)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe items on your desk or in your room using 台灯, 书架, 玻璃, or 尺子 / 橡皮.",
+          "model_answer": {
+            "hanzi": "我书桌上有台灯、玻璃水杯，还有尺子和橡皮；旁边的木头书架上摆满了中文书。",
+            "pinyin": "Wǒ shūzhuō shàng yǒu táidēng, bōli shuǐbēi, hái yǒu chǐzi hé xiàngpí; pángbiān de mùtou shūjià shàng bǎimǎn le Zhōngwén shū.",
+            "english": "On my desk are a desk lamp, a glass water cup, plus a ruler and eraser; the wooden bookshelf beside it is full of Chinese books."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Talk about an object that reminds you of your hometown using 故乡, 物品, and 公寓.",
+          "model_answer": {
+            "hanzi": "搬进现在的公寓时，我从故乡带来了奶奶送的小木盒，里面装着很多珍贵的小物品。",
+            "pinyin": "Bānjìn xiànzài de gōngyù shí, wǒ cóng gùxiāng dàilái le nǎinai sòng de xiǎo mùhé, lǐmiàn zhuāngzhe hěn duō zhēnguì de xiǎo wùpǐn.",
+            "english": "When moving into my current apartment, I brought a small wooden box from my hometown given by Grandma, filled with precious little items."
+          }
+        }
+      ],
+      "common_pitfall": "关闭 means \"close/shut\" in a slightly more formal or technical way (关闭门窗, 关闭电源, 关闭软件), whereas 关 is used in casual speech (关门, 关灯).",
+      "pronunciation_focus": "玻璃 (bōli), 叉子 (chāzi), 尺子 (chǐzi), 木头 (mùtou), and 口袋 (kǒudai) all end in neutral syllables.",
+      "review": {
+        "can_do": [
+          "Name household items like 书架, 台灯, 锅, 盆, 叉子, 尺子, and 橡皮.",
+          "Describe materials with 木头 and 玻璃.",
+          "Use 包装, 关闭, 灯光, 台阶, 公寓, and 故乡."
+        ],
+        "entry_ids": [
+          2018,
+          2071,
+          2099,
+          2156,
+          2259,
+          2367,
+          2415,
+          2428,
+          2431,
+          2449,
+          2563,
+          2674,
+          2786,
+          2822,
+          2873,
+          3057,
+          3101,
+          3102,
+          3176,
+          3217,
+          3261
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-everyday-tools-and-items--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-everyday-tools-and-items--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-everyday-tools-and-items--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-everyday-tools-and-items--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Describing materials: 木头 / 玻璃 + Object",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-everyday-tools-and-items--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Closing, lighting, and storing: 关闭 / 灯光 / 书架 / 口袋",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-everyday-tools-and-items--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-everyday-tools-and-items--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say this clothing shop sells casual coats and summer shirts.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-everyday-tools-and-items--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say after climbing ten stone steps, we reached the apartment entrance.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-everyday-tools-and-items--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say wash the vegetables in a basin before putting them into the wok.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-everyday-tools-and-items--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-everyday-tools-and-items--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What old items from their hometown do people often bring to a new apartment?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-everyday-tools-and-items--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: How does looking at familiar old objects by the wall make people feel at night?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-everyday-tools-and-items--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-everyday-tools-and-items--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe items on your desk or in your room using 台灯, 书架, 玻璃, or 尺子 / 橡皮.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-everyday-tools-and-items--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Talk about an object that reminds you of your hometown using 故乡, 物品, and 公寓.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-everyday-tools-and-items--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-everyday-tools-and-items--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-everyday-tools-and-items--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-everyday-tools-and-items--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-everyday-tools-and-items--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-everyday-tools-and-items--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"bookshelf\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-everyday-tools-and-items--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"eraser\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-everyday-tools-and-items--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to close / shut\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-everyday-tools-and-items--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-everyday-tools-and-items--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 24
+}

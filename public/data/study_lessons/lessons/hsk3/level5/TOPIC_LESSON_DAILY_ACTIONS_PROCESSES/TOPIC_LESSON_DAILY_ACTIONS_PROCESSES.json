@@ -1,0 +1,1533 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-change-growth-and-transformation",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Change, Growth & Transformation",
+    "subtitle": "Improving, expanding, shortening, promoting, and transforming",
+    "description": "Express change and development using 促进, 改善, 更新, 进步, 扩大, 缩短, 缩小, 推动, 形成, 造成, 增强, and 转变.",
+    "slug": "hsk5-change-growth-and-transformation"
+  },
+  "classification": {
+    "primary_topic_id": "daily-actions",
+    "topic_ids": [
+      "daily-actions"
+    ],
+    "tags": [
+      "process",
+      "change",
+      "growth"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "processes-change",
+    "subtopic_ids": [
+      "processes-change"
+    ]
+  },
+  "learning_objectives": [
+    "Express positive improvement and growth: 促进, 改善, 更新, 进步, 扩大, 推动, and 增强.",
+    "Express reduction, formation, and shifts: 缩短, 缩小, 形成, 造成, and 转变."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "业": "Characters:业",
+    "个": "Characters:个",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "之": "Characters:之",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "乡": "Characters:乡",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "于": "Characters:于",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "产": "Characters:产",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "会": "Characters:会",
+    "传": "Characters:传",
+    "体": "Characters:体",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "促": "Characters:促",
+    "保": "Characters:保",
+    "信": "Characters:信",
+    "修": "Characters:修",
+    "候": "Characters:候",
+    "借": "Characters:借",
+    "健": "Characters:健",
+    "入": "Characters:入",
+    "公": "Characters:公",
+    "共": "Characters:共",
+    "具": "Characters:具",
+    "决": "Characters:决",
+    "减": "Characters:减",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "划": "Characters:划",
+    "到": "Characters:到",
+    "力": "Characters:力",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "勤": "Characters:勤",
+    "化": "Characters:化",
+    "区": "Characters:区",
+    "去": "Characters:去",
+    "又": "Characters:又",
+    "双": "Characters:双",
+    "反": "Characters:反",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "变": "Characters:变",
+    "可": "Characters:可",
+    "司": "Characters:司",
+    "各": "Characters:各",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "员": "Characters:员",
+    "周": "Characters:周",
+    "咱": "Characters:咱",
+    "品": "Characters:品",
+    "响": "Characters:响",
+    "商": "Characters:商",
+    "啊": "Characters:啊",
+    "善": "Characters:善",
+    "团": "Characters:团",
+    "园": "Characters:园",
+    "围": "Characters:围",
+    "国": "Characters:国",
+    "图": "Characters:图",
+    "圈": "Characters:圈",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "坚": "Characters:坚",
+    "坦": "Characters:坦",
+    "城": "Characters:城",
+    "培": "Characters:培",
+    "基": "Characters:基",
+    "堵": "Characters:堵",
+    "境": "Characters:境",
+    "增": "Characters:增",
+    "处": "Characters:处",
+    "多": "Characters:多",
+    "夜": "Characters:夜",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "失": "Characters:失",
+    "学": "Characters:学",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "害": "Characters:害",
+    "家": "Characters:家",
+    "宽": "Characters:宽",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "尚": "Characters:尚",
+    "就": "Characters:就",
+    "居": "Characters:居",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "市": "Characters:市",
+    "师": "Characters:师",
+    "幅": "Characters:幅",
+    "年": "Characters:年",
+    "并": "Characters:并",
+    "应": "Characters:应",
+    "府": "Characters:府",
+    "度": "Characters:度",
+    "康": "Characters:康",
+    "建": "Characters:建",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "强": "Characters:强",
+    "形": "Characters:形",
+    "影": "Characters:影",
+    "很": "Characters:很",
+    "律": "Characters:律",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "快": "Characters:快",
+    "念": "Characters:念",
+    "态": "Characters:态",
+    "思": "Characters:思",
+    "息": "Characters:息",
+    "惯": "Characters:惯",
+    "意": "Characters:意",
+    "慢": "Characters:慢",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "扩": "Characters:扩",
+    "技": "Characters:技",
+    "把": "Characters:把",
+    "拓": "Characters:拓",
+    "拥": "Characters:拥",
+    "择": "Characters:择",
+    "持": "Characters:持",
+    "损": "Characters:损",
+    "据": "Characters:据",
+    "推": "Characters:推",
+    "收": "Characters:收",
+    "改": "Characters:改",
+    "政": "Characters:政",
+    "效": "Characters:效",
+    "数": "Characters:数",
+    "整": "Characters:整",
+    "文": "Characters:文",
+    "断": "Characters:断",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "施": "Characters:施",
+    "既": "Characters:既",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "显": "Characters:显",
+    "晚": "Characters:晚",
+    "暴": "Characters:暴",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "期": "Characters:期",
+    "本": "Characters:本",
+    "术": "Characters:术",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "果": "Characters:果",
+    "染": "Characters:染",
+    "校": "Characters:校",
+    "模": "Characters:模",
+    "正": "Characters:正",
+    "步": "Characters:步",
+    "段": "Characters:段",
+    "每": "Characters:每",
+    "民": "Characters:民",
+    "水": "Characters:水",
+    "求": "Characters:求",
+    "汉": "Characters:汉",
+    "污": "Characters:污",
+    "沟": "Characters:沟",
+    "法": "Characters:法",
+    "注": "Characters:注",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "济": "Characters:济",
+    "渐": "Characters:渐",
+    "游": "Characters:游",
+    "源": "Characters:源",
+    "烦": "Characters:烦",
+    "熬": "Characters:熬",
+    "片": "Characters:片",
+    "版": "Characters:版",
+    "环": "Characters:环",
+    "现": "Characters:现",
+    "班": "Characters:班",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "的": "Characters:的",
+    "盖": "Characters:盖",
+    "眠": "Characters:眠",
+    "着": "Characters:着",
+    "睡": "Characters:睡",
+    "知": "Characters:知",
+    "短": "Characters:短",
+    "础": "Characters:础",
+    "确": "Characters:确",
+    "离": "Characters:离",
+    "积": "Characters:积",
+    "程": "Characters:程",
+    "站": "Characters:站",
+    "策": "Characters:策",
+    "精": "Characters:精",
+    "系": "Characters:系",
+    "素": "Characters:素",
+    "线": "Characters:线",
+    "练": "Characters:练",
+    "终": "Characters:终",
+    "经": "Characters:经",
+    "绕": "Characters:绕",
+    "统": "Characters:统",
+    "续": "Characters:续",
+    "绿": "Characters:绿",
+    "缩": "Characters:缩",
+    "老": "Characters:老",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "色": "Characters:色",
+    "范": "Characters:范",
+    "行": "Characters:行",
+    "街": "Characters:街",
+    "要": "Characters:要",
+    "覆": "Characters:覆",
+    "观": "Characters:观",
+    "规": "Characters:规",
+    "解": "Characters:解",
+    "计": "Characters:计",
+    "训": "Characters:训",
+    "许": "Characters:许",
+    "设": "Characters:设",
+    "识": "Characters:识",
+    "诚": "Characters:诚",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "请": "Characters:请",
+    "读": "Characters:读",
+    "课": "Characters:课",
+    "质": "Characters:质",
+    "资": "Characters:资",
+    "起": "Characters:起",
+    "越": "Characters:越",
+    "跑": "Characters:跑",
+    "距": "Characters:距",
+    "路": "Characters:路",
+    "身": "Characters:身",
+    "车": "Characters:车",
+    "转": "Characters:转",
+    "软": "Characters:软",
+    "边": "Characters:边",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "退": "Characters:退",
+    "选": "Characters:选",
+    "逐": "Characters:逐",
+    "通": "Characters:通",
+    "速": "Characters:速",
+    "造": "Characters:造",
+    "道": "Characters:道",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "量": "Characters:量",
+    "铁": "Characters:铁",
+    "长": "Characters:长",
+    "闪": "Characters:闪",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "队": "Characters:队",
+    "险": "Characters:险",
+    "随": "Characters:随",
+    "雨": "Characters:雨",
+    "需": "Characters:需",
+    "青": "Characters:青",
+    "面": "Characters:面",
+    "题": "Characters:题",
+    "风": "Characters:风",
+    "馆": "Characters:馆",
+    "骑": "Characters:骑",
+    "高": "Characters:高",
+    "麻": "Characters:麻"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "12 high-utility HSK 5 verbs for describing development, causes, and transformations.",
+      "focus": "Contrast 缩短 (\"shorten\" time/distance/length) with 缩小 (\"shrink/narrow\" size/gap/scale), and 造成 (\"bring about / cause\", often negative/neutral outcomes)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2204",
+          "hanzi": "促进",
+          "pinyin": "cùjìn",
+          "meaning_en": "to promote (an idea or cause)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-2204-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "运动能促进健康。",
+              "pinyin": "Yùndòng néng cùjìn jiànkāng.",
+              "english": "Exercise can improve health.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2204-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "交流有助于促进双方的理解。",
+              "pinyin": "Jiāoliú yǒuzhùyú cùjìn shuāngfāng de lǐjiě.",
+              "english": "Communication helps promote mutual understanding.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2204
+            }
+          ]
+        },
+        {
+          "id": "w-2378",
+          "hanzi": "改善",
+          "pinyin": "gǎishàn",
+          "meaning_en": "to make better; to improve",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-2378-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "最近你的睡眠改善了吗？",
+              "pinyin": "Zuìjìn nǐ de shuìmián gǎishàn le ma?",
+              "english": "Has your sleep improved lately?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2378-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新设施明显改善了居民的生活条件。",
+              "pinyin": "Xīn shèshī míngxiǎn gǎishàn le jūmín de shēnghuó tiáojiàn.",
+              "english": "The new facilities noticeably improved residents' living conditions.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2378
+            }
+          ]
+        },
+        {
+          "id": "w-2406",
+          "hanzi": "更新",
+          "pinyin": "gēngxīn",
+          "meaning_en": "to replace the old with new",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-2406-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你更新软件了吗？",
+              "pinyin": "Nǐ gēngxīn ruǎnjiàn le ma?",
+              "english": "Have you updated the software?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2406-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公司定期更新产品信息。",
+              "pinyin": "Gōngsī dìngqī gēngxīn chǎnpǐn xìnxī.",
+              "english": "The company regularly updates its product information.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2406
+            }
+          ]
+        },
+        {
+          "id": "w-2614",
+          "hanzi": "进步",
+          "pinyin": "jìnbù",
+          "meaning_en": "progress; improvement",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adjective"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-2614-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的汉语进步很大！",
+              "pinyin": "Nǐ de Hànyǔ jìnbù hěn dà!",
+              "english": "Your Chinese has improved a lot!",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2614-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "经过长期训练，运动员取得了明显进步。",
+              "pinyin": "Jīngguò chángqī xùnliàn, yùndòngyuán qǔdé le míngxiǎn jìnbù.",
+              "english": "After sustained training, the athlete made clear progress.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2614
+            }
+          ]
+        },
+        {
+          "id": "w-2681",
+          "hanzi": "扩大",
+          "pinyin": "kuòdà",
+          "meaning_en": "to expand",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-2681-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们需要扩大规模。",
+              "pinyin": "Wǒmen xūyào kuòdà guīmó.",
+              "english": "We need to expand our operations.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2681-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "政府计划扩大公共交通的覆盖范围。",
+              "pinyin": "Zhèngfǔ jìhuà kuòdà gōnggòng jiāotōng de fù gài fànwéi.",
+              "english": "The government plans to extend the coverage of public transportation.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2681
+            }
+          ]
+        },
+        {
+          "id": "w-3096",
+          "hanzi": "缩短",
+          "pinyin": "suōduǎn",
+          "meaning_en": "to curtail",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-3096-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们得缩短时间。",
+              "pinyin": "Wǒmen de suōduǎn shíjiān.",
+              "english": "We need to shorten the time.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3096-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新的工具大幅缩短了数据处理时间。",
+              "pinyin": "Xīn de gōngjù dà fú suōduǎn le shùjù chǔlǐ shíjiān.",
+              "english": "The new tool significantly reduced data-processing time.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3096
+            }
+          ]
+        },
+        {
+          "id": "w-3097",
+          "hanzi": "缩小",
+          "pinyin": "suōxiǎo",
+          "meaning_en": "to reduce",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-3097-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "请把图片缩小。",
+              "pinyin": "Qǐng bǎ túpiàn suōxiǎo.",
+              "english": "Please make the picture smaller.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3097-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新政策有助于缩小城乡收入差距。",
+              "pinyin": "Xīn zhèng cè yǒuzhùyú suōxiǎo chéng xiāng shōurù chājù.",
+              "english": "The new policy helps narrow the urban-rural income gap.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3097
+            }
+          ]
+        },
+        {
+          "id": "w-3158",
+          "hanzi": "推动",
+          "pinyin": "tuīdòng",
+          "meaning_en": "to push (e.g. for acceptance of a plan); to promote; to give impe",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-3158-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个计划需要大家推动。",
+              "pinyin": "Zhège jìhuà xūyào dàjiā tuīdòng.",
+              "english": "Everyone needs to help advance this plan.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3158-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新的技术推动了行业的快速发展。",
+              "pinyin": "Xīn de jìshù tuīdòng le hángyè de kuàisù fāzhǎn.",
+              "english": "New technology has driven rapid growth in the industry.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3158
+            }
+          ]
+        },
+        {
+          "id": "w-3292",
+          "hanzi": "形成",
+          "pinyin": "xíngchéng",
+          "meaning_en": "to form",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-3292-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个习惯是什么时候形成的？",
+              "pinyin": "Zhège xíguàn shì shénme shíhou xíngchéng de?",
+              "english": "When did this habit develop?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3292-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "长期交流使双方逐渐形成了共识。",
+              "pinyin": "Chángqī jiāoliú shǐ shuāngfāng zhújiàn xíngchéng le gòng shí.",
+              "english": "Sustained exchanges gradually led the two parties to a consensus.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3292
+            }
+          ]
+        },
+        {
+          "id": "w-3454",
+          "hanzi": "造成",
+          "pinyin": "zàochéng",
+          "meaning_en": "to bring about",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-3454-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这会造成什么后果？",
+              "pinyin": "Zhè huì zàochéng shénme hòuguǒ?",
+              "english": "What consequences will this cause?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3454-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "长期污染可能造成生态环境损害。",
+              "pinyin": "Chángqī wūrǎn kěnéng zàochéng shēng tài huánjìng sǔnhài.",
+              "english": "Prolonged pollution may cause ecological damage.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3454
+            }
+          ]
+        },
+        {
+          "id": "w-3457",
+          "hanzi": "增强",
+          "pinyin": "zēngqiáng",
+          "meaning_en": "to increase",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-3457-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "运动能增强体力。",
+              "pinyin": "Yùndòng néng zēngqiáng tǐlì.",
+              "english": "Exercise can increase physical strength.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3457-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "团队通过培训增强了应对风险的能力。",
+              "pinyin": "Tuánduì tōngguò péixùn zēngqiáng le yìngduì fēngxiǎn de nénglì.",
+              "english": "Training improved the team's ability to respond to risks.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3457
+            }
+          ]
+        },
+        {
+          "id": "w-3558",
+          "hanzi": "转变",
+          "pinyin": "zhuǎnbiàn",
+          "meaning_en": "to change",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-3558-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他的态度转变很大。",
+              "pinyin": "Tā de tàidù zhuǎnbiàn hěn dà.",
+              "english": "His attitude has changed a lot.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3558-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新技术推动了传统生产方式的转变。",
+              "pinyin": "Xīn jìshù tuīdòng le chuántǒng shēngchǎn fāngshì de zhuǎnbiàn.",
+              "english": "New technology drove changes in traditional production methods.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3558
+            }
+          ]
+        },
+        {
+          "id": "w-1335",
+          "hanzi": "加快",
+          "pinyin": "jiākuài",
+          "meaning_en": "speed up",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-1335-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "加快速度吧！",
+              "pinyin": "Jiākuài sùdù ba!",
+              "english": "Pick up the pace!",
+              "teaching_note": "Short Anki-focused spoken use of 加快; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1335-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我们要加快学习的速度。",
+              "pinyin": "Wǒmen yào jiākuài xuéxí de sùdù.",
+              "english": "We need to increase the pace of our studies.",
+              "teaching_note": "Plain written/descriptive use of 加快; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1335
+            }
+          ]
+        },
+        {
+          "id": "w-1336",
+          "hanzi": "加强",
+          "pinyin": "jiāqiáng",
+          "meaning_en": "strengthen; reinforce",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-1336-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "加强练习吧！",
+              "pinyin": "Jiāqiáng liànxí ba!",
+              "english": "Let's practice more intensively!",
+              "teaching_note": "Short Anki-focused spoken use of 加强; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1336-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师要求大家加强听力练习。",
+              "pinyin": "Lǎoshī yāoqiú dàjiā jiāqiáng tīnglì liànxí.",
+              "english": "The teacher asked everyone to strengthen listening practice.",
+              "teaching_note": "Plain descriptive or narrative use of 加强; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1336
+            }
+          ]
+        },
+        {
+          "id": "w-1351",
+          "hanzi": "减少",
+          "pinyin": "jiǎnshǎo",
+          "meaning_en": "decrease; reduce",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-1351-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "游客减少了吗？",
+              "pinyin": "Yóukè jiǎnshǎo le ma?",
+              "english": "Has the number of tourists decreased?",
+              "teaching_note": "Short Anki-focused spoken use of 减少; editorial revision, not independently native-certified."
+            },
+            {
+              "id": "ex-1351-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "今年的游客人数减少了。",
+              "pinyin": "Jīnnián de yóukè rénshù jiǎnshǎo le.",
+              "english": "The number of visitors decreased this year.",
+              "teaching_note": "Plain descriptive or narrative use of 减少; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1351
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 促进 (cùjìn)",
+        "explanation": "促进 (cùjìn) means “to promote (an idea or cause)” (verb).",
+        "example_id": "ex-2204-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 改善 (gǎishàn)",
+        "explanation": "改善 (gǎishàn) means “to make better; to improve” (verb).",
+        "example_id": "ex-2378-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2204-1",
+      "ex-2378-1",
+      "ex-2406-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What two benefits do citizens get from choosing cycling or walking?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Reducing trouble caused by congestion and strengthening physical fitness.",
+          "explanation": "Paragraph 2 states 既减少了拥堵造成的麻烦，又增强了身体素质."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 改善, 缩短 or 缩小, and 促进.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "高铁的开通大大缩短了城市间的距离，改善了交通条件，也促进了经济交流。",
+          "explanation": "Use process and change verbs accurately."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which verb means \"to narrow / shrink (a gap/size)\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "缩短",
+              "pinyin": "suōduǎn",
+              "meaning_en": "shorten"
+            },
+            {
+              "id": "b",
+              "hanzi": "缩小",
+              "pinyin": "suōxiǎo",
+              "meaning_en": "narrow/shrink"
+            },
+            {
+              "id": "c",
+              "hanzi": "扩大",
+              "pinyin": "kuòdà",
+              "meaning_en": "expand"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "缩小 means to narrow or shrink."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb means \"to improve / make better\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "改善",
+              "pinyin": "gǎishàn",
+              "meaning_en": "improve"
+            },
+            {
+              "id": "b",
+              "hanzi": "造成",
+              "pinyin": "zàochéng",
+              "meaning_en": "cause"
+            },
+            {
+              "id": "c",
+              "hanzi": "形成",
+              "pinyin": "xíngchéng",
+              "meaning_en": "form"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "改善 means to improve."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which verb means \"to shift / transform\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "增强",
+              "pinyin": "zēngqiáng",
+              "meaning_en": "strengthen"
+            },
+            {
+              "id": "b",
+              "hanzi": "促进",
+              "pinyin": "cùjìn",
+              "meaning_en": "promote"
+            },
+            {
+              "id": "c",
+              "hanzi": "转变",
+              "pinyin": "zhuǎnbiàn",
+              "meaning_en": "shift/transform"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "转变 means to shift or transform."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "How the New Metro Line Changed the District",
+        "context_en": "Two residents talk about how new transit shortened commutes, improved life, and shifted habits.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "自从那条新地铁线开通，咱们上下班的通勤时间大大缩短了！",
+            "pinyin": "Zìcóng nà tiáo xīn dìtiěxiàn kāitōng, zánmen shàngxiàbān de tōngqín shíjiān dàdà suōduǎn le!",
+            "english": "Ever since that new subway line opened, our commute time has shortened greatly!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是啊，不仅出行条件明显改善，还促进了周边商圈的发展，大家的环保意识也渐渐增强了。",
+            "pinyin": "Shì a, bùjǐn chūxíng tiáojiān míngxiǎn gǎishàn, hái cùjìn le zhōubiān shāngquān de fāzhǎn, dàjiā de huánbǎo yìshí yě jiànjiàn zēngqiáng le.",
+            "english": "Yes! Not only did travel conditions visibly improve, it also promoted nearby business growth, and everyone’s eco-awareness gradually strengthened."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "我发现老街区也在不断更新，过去城乡之间的差距正在一步步缩小，服务覆盖面反而扩大了。",
+            "pinyin": "Wǒ fāxiàn lǎo jiēqū yě zài búduàn gēngxīn, guòqù chéng-xiāng zhījiān de chājù zhèngzài yíbùbù suōxiǎo, fúwù fùgàimiàn fǎn’ér kuòdà le.",
+            "english": "I noticed the old neighborhood is also constantly updating—the past urban-rural gap is narrowing step by step, while service coverage has expanded."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实！技术进步推动了人们观念的转变，慢慢就形成了更绿色、更高效的生活方式。",
+            "pinyin": "Quèshí! Jìshù jìnbù tuīdòng le rénmen guānniàn de zhuǎnbiàn, mànmàn jiù xíngchéng le gèng lǜsè, gèng gāoxiào de shēnghuó fāngshì.",
+            "english": "Indeed! Technological progress pushed forward a shift in mindset, gradually forming a greener, more efficient lifestyle."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Expanding vs. narrowing: 扩大 / 增强 vs. 缩短 / 缩小",
+          "explanation_en": "扩大 + 范围/规模 (\"expand scope/scale\"), 增强 + 信心/体质 (\"strengthen confidence/health\"), 缩短 + 时间/距离 (\"shorten time/distance\"), 缩小 + 差距/范围 (\"narrow gap/size\").",
+          "pattern_hanzi": "扩大 + 规模 / 增强 + 信心 / 缩短 + 时间 / 缩小 + 差距",
+          "pattern_pinyin": "kuòdà + guīmó / zēngqiáng + xìnxīn / suōduǎn + shíjiān / suōxiǎo + chājù",
+          "pattern_pseudo_translation": "expand + scale / strengthen + confidence / shorten + time / narrow + gap",
+          "examples": [
+            {
+              "hanzi": "在线课程缩小了不同地区学生之间的学习资源差距。",
+              "pinyin": "Zàixiàn kèchéng suōxiǎo le bùtóng dìqū xuéshēng zhījiān de xuéxí zīyuán chājù.",
+              "english": "Online courses narrowed the study-resource gap between students in different regions."
+            },
+            {
+              "hanzi": "每天坚持跑步能增强体质，改善睡眠质量。",
+              "pinyin": "Měitiān jiānchí pǎobù néng zēngqiáng tǐzhì, gǎishàn shuìmián zhìliàng.",
+              "english": "Sticking to daily running can strengthen physical fitness and improve sleep quality."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Driving change and outcomes: 促进 / 推动 / 形成 / 造成",
+          "explanation_en": "Use 促进 (\"promote/facilitate\"), 推动 (\"push forward\"), 形成 (\"form a habit/pattern\"), and 造成 (\"cause/bring about\", often problems or damage).",
+          "pattern_hanzi": "促进 + 交流 / 形成 + 习惯 / 造成 + 影响 / 损失",
+          "pattern_pinyin": "cùjìn + jiāoliú / xíngchéng + xíguàn / zàochéng + yǐngxiǎng / sǔnshī",
+          "pattern_pseudo_translation": "promote + exchange / form + habit / cause + impact / loss",
+          "examples": [
+            {
+              "hanzi": "文化交流活动促进了各国青年之间的理解。",
+              "pinyin": "Wénhuà jiāoliú huódòng cùjìn le gèguó qīngnián zhījiān de lǐjiě.",
+              "english": "Cultural exchange events promoted understanding among youth from different countries."
+            },
+            {
+              "hanzi": "昨晚的暴雨造成了部分路段积水，请大家注意绕行。",
+              "pinyin": "Zuówǎn de bàoyǔ zàochéng le bùfen lùduàn jīshuǐ, qǐng dàjiā zhùyì ràoxíng.",
+              "english": "Last night’s torrential rain caused waterlogging on some road sections; please take detours."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 更新, 进步, and 转变.",
+        "model": {
+          "hanzi": "随着知识不断更新，我们也要主动学习新方法。",
+          "pinyin": "Suízhe zhīshi búduàn gēngxīn, wǒmen yě yào zhǔdòng xuéxí xīn fāngfǎ.",
+          "english": "As knowledge constantly updates, we should also proactively learn new methods."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say after changing his study approach, his reading speed improved fast.",
+            "model_answer": {
+              "hanzi": "转变学习思路以后，他的阅读能力进步得很快。",
+              "pinyin": "Zhuǎnbiàn xuéxí sīlù yǐhòu, tā de yuèdú nénglì jìnbù de hěn kuài.",
+              "english": "After shifting his study mindset, his reading ability improved rapidly."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say please update the app to the latest version to fix the bug.",
+            "model_answer": {
+              "hanzi": "请把软件更新到最新版本，解决闪退问题。",
+              "pinyin": "Qǐng bǎ ruǎnjiàn gēngxīn dào zuìxīn bǎnběn, jiějué shǎntuì wèntí.",
+              "english": "Please update the software to the latest version to fix the crash issue."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say good communication pushes the whole team forward.",
+            "model_answer": {
+              "hanzi": "坦诚沟通能推动整个团队不断进步。",
+              "pinyin": "Tǎnchéng gōutōng néng tuīdòng zhěnggè tuánduì búduàn jìnbù.",
+              "english": "Frank communication pushes the whole team forward."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Small Shifts That Improve Daily Life",
+        "paragraphs": [
+          {
+            "hanzi": "城市发展离不开基础设施的持续更新。近年来，许多城市通过修建公园、拓宽人行道，不仅改善了居民的生活环境，还缩短了大家步行去车站的时间。",
+            "pinyin": "Chéngshì fāzhǎn líbukāi jīchǔ shèshī de chíxù gēngxīn. Jìnnián lái, xǔduō chéngshì tōngguò xiūjiàn gōngyuán, tuòkuān rénxíngdào, bùjǐn gǎishàn le jūmín de shēnghuó huánjìng, hái suōduǎn le dàjiā bùxíng qù chēzhàn de shíjiān.",
+            "english": "Urban development relies on continuous updating of infrastructure. In recent years, by building parks and widening sidewalks, many cities have both improved residents’ living environment and shortened walking times to stations."
+          },
+          {
+            "hanzi": "这些变化也推动了市民出行习惯的转变：越来越多人选择骑车或步行，既减少了拥堵造成的麻烦，又增强了身体素质，最终形成了健康、环保的城市新风尚。",
+            "pinyin": "Zhèxiē biànhuà yě tuīdòng le shìmín chūxíng xíguàn de zhuǎnbiàn: yuèláiyuè duō rén xuǎnzé qíchē huò bùxíng, jì jiǎnshǎo le yōngdǔ zàochéng de máfan, yòu zēngqiáng le shēntǐ sùzhì, zuìzhōng xíngchéng le jiànkāng, huánbǎo de chéngshì xīn fēngshàng.",
+            "english": "These changes also drove a shift in citizens’ travel habits: more and more people choose cycling or walking, reducing trouble caused by traffic jams and strengthening physical fitness, ultimately forming a healthy, eco-friendly new urban trend."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What two benefits did building parks and widening sidewalks bring?",
+            "answer_en": "Improved residents’ living environment and shortened walking times to stations."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What new urban trend was ultimately formed?",
+            "answer_en": "A healthy, eco-friendly lifestyle trend (健康、环保的城市新风尚)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe a positive change in your city or school using 改善, 更新, and 缩短 or 扩大.",
+          "model_answer": {
+            "hanzi": "学校图书馆更新了系统并扩大了自习区后，同学们的学习环境改善了很多，借书时间也缩短了。",
+            "pinyin": "Xuéxiào túshūguǎn gēngxīn le xìtǒng bìng kuòdà le zìxíqū hòu, tóngxuémen de xuéxí huánjìng gǎishàn le hěn duō, jièshū shíjiān yě suōduǎn le.",
+            "english": "After the school library updated its system and expanded the study area, students’ study environment improved a lot and borrowing time shortened."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Talk about a shift in your own habits using 转变, 增强, and 形成.",
+          "model_answer": {
+            "hanzi": "从每天熬夜转变为早睡早起后，我的精力明显增强，也慢慢形成了规律作息。",
+            "pinyin": "Cóng měitiān áoyè zhuǎnbiàn wéi zǎoshuì zǎoqǐ hòu, wǒ de jīnglì míngxiǎn zēngqiáng, yě mànmàn xíngchéng le guīlǜ zuòxī.",
+            "english": "After shifting from staying up late to sleeping and waking early, my energy strengthened noticeably and I gradually formed a regular routine."
+          }
+        }
+      ],
+      "common_pitfall": "造成 is used mainly for bringing about negative or serious consequences (造成损失, 造成误会, 造成堵车), whereas 促进 and 推动 are used for positive promotion.",
+      "pronunciation_focus": "缩短 (suōduǎn) moves from 1st to 3rd tone; 促进 (cùjìn) uses two fourth tones.",
+      "review": {
+        "can_do": [
+          "Use 改善, 更新, 扩大, and 增强 for positive development.",
+          "Contrast 缩短 (shorten) and 缩小 (narrow/shrink).",
+          "Use 促进, 推动, 形成, 转变, and 造成 accurately."
+        ],
+        "entry_ids": [
+          2204,
+          2378,
+          2406,
+          2614,
+          2681,
+          3096,
+          3097,
+          3158,
+          3292,
+          3454,
+          3457,
+          3558
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-change-growth-and-transformation--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-change-growth-and-transformation--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-change-growth-and-transformation--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-change-growth-and-transformation--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Expanding vs. narrowing: 扩大 / 增强 vs. 缩短 / 缩小",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-change-growth-and-transformation--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Driving change and outcomes: 促进 / 推动 / 形成 / 造成",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-change-growth-and-transformation--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-change-growth-and-transformation--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say after changing his study approach, his reading speed improved fast.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-change-growth-and-transformation--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say please update the app to the latest version to fix the bug.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-change-growth-and-transformation--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say good communication pushes the whole team forward.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-change-growth-and-transformation--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-change-growth-and-transformation--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What two benefits did building parks and widening sidewalks bring?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-change-growth-and-transformation--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What new urban trend was ultimately formed?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-change-growth-and-transformation--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-change-growth-and-transformation--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe a positive change in your city or school using 改善, 更新, and 缩短 or 扩大.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-change-growth-and-transformation--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Talk about a shift in your own habits using 转变, 增强, and 形成.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-change-growth-and-transformation--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-change-growth-and-transformation--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-change-growth-and-transformation--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-change-growth-and-transformation--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-change-growth-and-transformation--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-change-growth-and-transformation--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to narrow / shrink (a gap/size",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-change-growth-and-transformation--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to improve / make better\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-change-growth-and-transformation--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to shift / transform\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-change-growth-and-transformation--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-change-growth-and-transformation--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

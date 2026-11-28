@@ -1,0 +1,1918 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-money-income-and-saving",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Income, Costs, Wages & Saving",
+    "subtitle": "Prices, rent, salaries, fees, and paying bills",
+    "description": "Talk about prices, discounts, rent, fees, free services, salaries, bonuses, income, cash, and paying bills.",
+    "slug": "hsk4-money-income-and-saving"
+  },
+  "classification": {
+    "primary_topic_id": "shopping-money",
+    "topic_ids": [
+      "shopping-money"
+    ],
+    "tags": [
+      "finance",
+      "prices",
+      "salary"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "money-finance",
+    "subtopic_ids": [
+      "money-finance"
+    ]
+  },
+  "learning_objectives": [
+    "Discuss prices and fees: 价格, 价钱, 低价, 高价, 降价, 费, 费用, 房租, 收费, and 免费.",
+    "Talk about income and personal money: 工资, 奖金, 收入, 赚, 红包, 零花钱, and 零钱.",
+    "Pay and rent with 付, 支付, 结账, 现金, and 租."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "且": "Characters:且",
+    "业": "Characters:业",
+    "东": "Characters:东",
+    "个": "Characters:个",
+    "么": "Characters:么",
+    "乎": "Characters:乎",
+    "九": "Characters:九",
+    "也": "Characters:也",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "二": "Characters:二",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "今": "Characters:今",
+    "他": "Characters:他",
+    "付": "Characters:付",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "价": "Characters:价",
+    "会": "Characters:会",
+    "但": "Characters:但",
+    "低": "Characters:低",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "供": "Characters:供",
+    "便": "Characters:便",
+    "借": "Characters:借",
+    "停": "Characters:停",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "光": "Characters:光",
+    "免": "Characters:免",
+    "入": "Characters:入",
+    "公": "Characters:公",
+    "再": "Characters:再",
+    "决": "Characters:决",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "刚": "Characters:刚",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "包": "Characters:包",
+    "区": "Characters:区",
+    "十": "Characters:十",
+    "午": "Characters:午",
+    "半": "Characters:半",
+    "卖": "Characters:卖",
+    "博": "Characters:博",
+    "去": "Characters:去",
+    "友": "Characters:友",
+    "发": "Characters:发",
+    "口": "Characters:口",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "台": "Characters:台",
+    "司": "Characters:司",
+    "吃": "Characters:吃",
+    "合": "Characters:合",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "员": "Characters:员",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "品": "Characters:品",
+    "哪": "Characters:哪",
+    "商": "Characters:商",
+    "啊": "Characters:啊",
+    "因": "Characters:因",
+    "园": "Characters:园",
+    "图": "Characters:图",
+    "在": "Characters:在",
+    "场": "Characters:场",
+    "块": "Characters:块",
+    "境": "Characters:境",
+    "增": "Characters:增",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "奖": "Characters:奖",
+    "好": "Characters:好",
+    "始": "Characters:始",
+    "子": "Characters:子",
+    "存": "Characters:存",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "宜": "Characters:宜",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "工": "Characters:工",
+    "己": "Characters:己",
+    "已": "Characters:已",
+    "市": "Characters:市",
+    "带": "Characters:带",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "底": "Characters:底",
+    "店": "Characters:店",
+    "开": "Characters:开",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "怎": "Characters:怎",
+    "总": "Characters:总",
+    "慕": "Characters:慕",
+    "慢": "Characters:慢",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "房": "Characters:房",
+    "所": "Characters:所",
+    "手": "Characters:手",
+    "打": "Characters:打",
+    "把": "Characters:把",
+    "拿": "Characters:拿",
+    "持": "Characters:持",
+    "按": "Characters:按",
+    "掉": "Characters:掉",
+    "提": "Characters:提",
+    "攒": "Characters:攒",
+    "支": "Characters:支",
+    "收": "Characters:收",
+    "放": "Characters:放",
+    "料": "Characters:料",
+    "旅": "Characters:旅",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "春": "Characters:春",
+    "是": "Characters:是",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "服": "Characters:服",
+    "末": "Characters:末",
+    "机": "Characters:机",
+    "来": "Characters:来",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "格": "Characters:格",
+    "桌": "Characters:桌",
+    "次": "Characters:次",
+    "此": "Characters:此",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "毕": "Characters:毕",
+    "水": "Characters:水",
+    "没": "Characters:没",
+    "活": "Characters:活",
+    "点": "Characters:点",
+    "物": "Characters:物",
+    "环": "Characters:环",
+    "现": "Characters:现",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "留": "Characters:留",
+    "的": "Characters:的",
+    "真": "Characters:真",
+    "票": "Characters:票",
+    "离": "Characters:离",
+    "租": "Characters:租",
+    "童": "Characters:童",
+    "等": "Characters:等",
+    "算": "Characters:算",
+    "红": "Characters:红",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "羡": "Characters:羡",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "节": "Characters:节",
+    "花": "Characters:花",
+    "获": "Characters:获",
+    "行": "Characters:行",
+    "衣": "Characters:衣",
+    "西": "Characters:西",
+    "要": "Characters:要",
+    "请": "Characters:请",
+    "账": "Characters:账",
+    "货": "Characters:货",
+    "贵": "Characters:贵",
+    "费": "Characters:费",
+    "资": "Characters:资",
+    "赚": "Characters:赚",
+    "起": "Characters:起",
+    "超": "Characters:超",
+    "车": "Characters:车",
+    "较": "Characters:较",
+    "辈": "Characters:辈",
+    "过": "Characters:过",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "适": "Characters:适",
+    "通": "Characters:通",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "金": "Characters:金",
+    "钱": "Characters:钱",
+    "银": "Characters:银",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "间": "Characters:间",
+    "附": "Characters:附",
+    "陈": "Characters:陈",
+    "降": "Characters:降",
+    "除": "Characters:除",
+    "零": "Characters:零",
+    "需": "Characters:需",
+    "静": "Characters:静",
+    "项": "Characters:项",
+    "饭": "Characters:饭",
+    "饮": "Characters:饮",
+    "馆": "Characters:馆",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Financial vocabulary for budgeting, renting, earning, and paying.",
+      "focus": "Contrast 租 (\"to rent\" as a tenant) with 出租 (\"to rent out\" as a landlord), and 免费 (\"free\") with 收费 (\"charge a fee\")."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1150",
+          "hanzi": "低价",
+          "pinyin": "dījià",
+          "meaning_en": "low price",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-1150-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "有低价的吗？",
+              "pinyin": "Yǒu dījià de ma?",
+              "english": "Do you have a low-priced one?",
+              "teaching_note": "Short Anki-focused spoken use of 低价; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1150-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "商店提供低价商品。",
+              "pinyin": "Shāngdiàn tígōng dījià shāngpǐn.",
+              "english": "The store offers low-priced products.",
+              "teaching_note": "Plain descriptive or narrative use of 低价; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1150
+            }
+          ]
+        },
+        {
+          "id": "w-1196",
+          "hanzi": "房租",
+          "pinyin": "fángzū",
+          "meaning_en": "rent",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-1196-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "房租是多少？",
+              "pinyin": "Fángzū shì duōshao?",
+              "english": "How much is the rent?",
+              "teaching_note": "Short Anki-focused spoken use of 房租; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1196-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个房间的房租不便宜。",
+              "pinyin": "Zhège fángjiān de fángzū bù piányi.",
+              "english": "The rent for this room isn’t cheap.",
+              "teaching_note": "Plain descriptive or narrative use of 房租; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1196
+            }
+          ]
+        },
+        {
+          "id": "w-1199",
+          "hanzi": "费",
+          "pinyin": "fèi",
+          "meaning_en": "fee; cost",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-1199-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "要收费吗？",
+              "pinyin": "Yào shōu fèi ma?",
+              "english": "Is there a charge?",
+              "teaching_note": "Short Anki-focused spoken use of 费; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1199-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这项服务需要付费。",
+              "pinyin": "Zhè xiàng fúwù xūyào fù fèi.",
+              "english": "This service requires payment.",
+              "teaching_note": "Plain descriptive or narrative use of 费; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1199
+            }
+          ]
+        },
+        {
+          "id": "w-1200",
+          "hanzi": "费用",
+          "pinyin": "fèiyong",
+          "meaning_en": "fee; expense",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-1200-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "费用多少？",
+              "pinyin": "Fèiyong duōshao?",
+              "english": "What's the cost?",
+              "teaching_note": "Short Anki-focused spoken use of 费用; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1200-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这次旅行的费用很高。",
+              "pinyin": "Zhè cì lǚxíng de fèiyong hěn gāo.",
+              "english": "The cost of this trip is high.",
+              "teaching_note": "Plain descriptive or narrative use of 费用; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1200
+            }
+          ]
+        },
+        {
+          "id": "w-1213",
+          "hanzi": "付",
+          "pinyin": "fù",
+          "meaning_en": "pay",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-1213-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我来付吧！",
+              "pinyin": "Wǒ lái fù ba!",
+              "english": "I'll pay!",
+              "teaching_note": "Short Anki-focused spoken use of 付; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1213-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "吃完饭后他付了钱。",
+              "pinyin": "Chī wán fàn hòu tā fù le qián.",
+              "english": "He paid after the meal.",
+              "teaching_note": "Plain descriptive or narrative use of 付; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1213
+            }
+          ]
+        },
+        {
+          "id": "w-1236",
+          "hanzi": "高价",
+          "pinyin": "gāojià",
+          "meaning_en": "high price",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-1236-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别高价买这个！",
+              "pinyin": "Bié gāojià mǎi zhège!",
+              "english": "Do not buy this at a high price!",
+              "teaching_note": "Short Anki-focused spoken use of 高价; editorial revision, not independently native-certified."
+            },
+            {
+              "id": "ex-1236-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个商品卖出了高价。",
+              "pinyin": "Zhège shāngpǐn mài chū le gāojià.",
+              "english": "This product sold for a high price.",
+              "teaching_note": "Plain descriptive or narrative use of 高价; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1236
+            }
+          ]
+        },
+        {
+          "id": "w-1252",
+          "hanzi": "工资",
+          "pinyin": "gōngzī",
+          "meaning_en": "salary; wages",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-1252-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "工资发了吗？",
+              "pinyin": "Gōngzī fā le ma?",
+              "english": "Have you received your salary?",
+              "teaching_note": "Short Anki-focused spoken use of 工资; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1252-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个月的工资已经到了。",
+              "pinyin": "Zhège yuè de gōngzī yǐjīng dào le.",
+              "english": "This month's salary has already arrived.",
+              "teaching_note": "Plain descriptive or narrative use of 工资; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1252
+            }
+          ]
+        },
+        {
+          "id": "w-1295",
+          "hanzi": "红包",
+          "pinyin": "hóngbāo",
+          "meaning_en": "red envelope gift",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-1295-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "收到红包了吗？",
+              "pinyin": "Shōudào hóngbāo le ma?",
+              "english": "Did you get a red envelope?",
+              "teaching_note": "Short Anki-focused spoken use of 红包; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1295-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "过年时孩子们收到红包。",
+              "pinyin": "Guònián shí háizi men shōudào hóngbāo.",
+              "english": "Children receive red envelopes at New Year.",
+              "teaching_note": "Plain descriptive or narrative use of 红包; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1295
+            }
+          ]
+        },
+        {
+          "id": "w-1346",
+          "hanzi": "价格",
+          "pinyin": "jiàgé",
+          "meaning_en": "price",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-1346-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "价格多少？",
+              "pinyin": "Jiàgé duōshao?",
+              "english": "What's the price?",
+              "teaching_note": "Short Anki-focused spoken use of 价格; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1346-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "商品的价格比去年高。",
+              "pinyin": "Shāngpǐn de jiàgé bǐ qùnián gāo.",
+              "english": "Product prices are higher than last year.",
+              "teaching_note": "Plain descriptive or narrative use of 价格; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1346
+            }
+          ]
+        },
+        {
+          "id": "w-1347",
+          "hanzi": "价钱",
+          "pinyin": "jiàqián",
+          "meaning_en": "price; cost",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-1347-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "价钱贵吗？",
+              "pinyin": "Jiàqián guì ma?",
+              "english": "Is it expensive?",
+              "teaching_note": "Short Anki-focused spoken use of 价钱; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1347-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这件衣服的价钱很合适。",
+              "pinyin": "Zhè jiàn yīfu de jiàqián hěn héshì.",
+              "english": "The price of this clothing item is reasonable.",
+              "teaching_note": "Plain descriptive or narrative use of 价钱; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1347
+            }
+          ]
+        },
+        {
+          "id": "w-1360",
+          "hanzi": "奖金",
+          "pinyin": "jiǎngjīn",
+          "meaning_en": "bonus; award money",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-1360-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "奖金有多少？",
+              "pinyin": "Jiǎngjīn yǒu duōshao?",
+              "english": "How much is the prize money?",
+              "teaching_note": "Short Anki-focused spoken use of 奖金; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1360-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "获奖的人可以得到奖金。",
+              "pinyin": "Huòjiǎng de rén kěyǐ dédào jiǎngjīn.",
+              "english": "The winners can receive a cash prize.",
+              "teaching_note": "Plain descriptive or narrative use of 奖金; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1360
+            }
+          ]
+        },
+        {
+          "id": "w-1364",
+          "hanzi": "降价",
+          "pinyin": "jiàngjià",
+          "meaning_en": "reduce the price",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-1364-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里降价了吗？",
+              "pinyin": "Zhèlǐ jiàngjià le ma?",
+              "english": "Have prices dropped here?",
+              "teaching_note": "Short Anki-focused spoken use of 降价; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1364-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "商店决定明天开始降价。",
+              "pinyin": "Shāngdiàn juédìng míngtiān kāishǐ jiàngjià.",
+              "english": "The store decided to cut prices from tomorrow.",
+              "teaching_note": "Plain descriptive or narrative use of 降价; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1364
+            }
+          ]
+        },
+        {
+          "id": "w-1385",
+          "hanzi": "结账",
+          "pinyin": "jiézhàng",
+          "meaning_en": "pay the bill",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-1385-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "服务员，结账！",
+              "pinyin": "Fúwù yuán, jiézhàng!",
+              "english": "Waiter, the bill please!",
+              "teaching_note": "Short Anki-focused spoken use of 结账; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1385-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "吃完饭以后，他们一起结账。",
+              "pinyin": "Chī wán fàn yǐhòu, tāmen yìqǐ jiézhàng.",
+              "english": "They paid the bill after eating.",
+              "teaching_note": "Plain descriptive or narrative use of 结账; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1385
+            }
+          ]
+        },
+        {
+          "id": "w-1476",
+          "hanzi": "零花钱",
+          "pinyin": "línghuāqián",
+          "meaning_en": "pocket money",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-1476-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "有零花钱吗？",
+              "pinyin": "Yǒu línghuāqián ma?",
+              "english": "Do you have pocket money?",
+              "teaching_note": "Short Anki-focused spoken use of 零花钱; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1476-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "孩子把零花钱存了起来。",
+              "pinyin": "Háizi bǎ línghuāqián cún le qǐlái.",
+              "english": "The child saved their pocket money.",
+              "teaching_note": "Plain descriptive or narrative use of 零花钱; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1476
+            }
+          ]
+        },
+        {
+          "id": "w-1477",
+          "hanzi": "零钱",
+          "pinyin": "língqián",
+          "meaning_en": "small change",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-1477-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "有零钱吗？",
+              "pinyin": "Yǒu língqián ma?",
+              "english": "Do you have change?",
+              "teaching_note": "Short Anki-focused spoken use of 零钱; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1477-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他买票时拿出了零钱。",
+              "pinyin": "Tā mǎi piào shí ná chū le língqián.",
+              "english": "He took out small change when buying tickets.",
+              "teaching_note": "Plain descriptive or narrative use of 零钱; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1477
+            }
+          ]
+        },
+        {
+          "id": "w-1508",
+          "hanzi": "免费",
+          "pinyin": "miǎnfèi",
+          "meaning_en": "free of charge",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-1508-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里免费吗？",
+              "pinyin": "Zhèlǐ miǎnfèi ma?",
+              "english": "Is it free here?",
+              "teaching_note": "Short Anki-focused spoken use of 免费; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1508-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "儿童可以免费进入公园。",
+              "pinyin": "Értóng kěyǐ miǎnfèi jìnrù gōngyuán.",
+              "english": "Children can enter the park for free.",
+              "teaching_note": "Plain descriptive or narrative use of 免费; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1508
+            }
+          ]
+        },
+        {
+          "id": "w-1677",
+          "hanzi": "收费",
+          "pinyin": "shōufèi",
+          "meaning_en": "charge a fee",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-1677-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里收费吗？",
+              "pinyin": "Zhèlǐ shōufèi ma?",
+              "english": "Do they charge here?",
+              "teaching_note": "Short Anki-focused spoken use of 收费; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1677-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个公园不收费。",
+              "pinyin": "Zhège gōngyuán bù shōufèi.",
+              "english": "Entry to this park is free.",
+              "teaching_note": "Plain descriptive or narrative use of 收费; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1677
+            }
+          ]
+        },
+        {
+          "id": "w-1678",
+          "hanzi": "收入",
+          "pinyin": "shōurù",
+          "meaning_en": "income; earnings",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-1678-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的收入怎么样？",
+              "pinyin": "Nǐ de shōurù zěnmeyàng?",
+              "english": "How is your income?",
+              "teaching_note": "Short Anki-focused spoken use of 收入; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1678-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他的工作收入不太高。",
+              "pinyin": "Tā de gōngzuò shōurù bú tài gāo.",
+              "english": "His income from work isn't very high.",
+              "teaching_note": "Plain descriptive or narrative use of 收入; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1678
+            }
+          ]
+        },
+        {
+          "id": "w-1797",
+          "hanzi": "现金",
+          "pinyin": "xiànjīn",
+          "meaning_en": "cash",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-1797-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "能付现金吗？",
+              "pinyin": "Néng fù xiànjīn ma?",
+              "english": "Can I pay cash?",
+              "teaching_note": "Short Anki-focused spoken use of 现金; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1797-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家商店只收现金。",
+              "pinyin": "Zhè jiā shāngdiàn zhī shōu xiànjīn.",
+              "english": "This shop only accepts cash.",
+              "teaching_note": "Plain descriptive or narrative use of 现金; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1797
+            }
+          ]
+        },
+        {
+          "id": "w-1944",
+          "hanzi": "支付",
+          "pinyin": "zhīfù",
+          "meaning_en": "pay; payment",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-1944-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "可以手机支付吗？",
+              "pinyin": "Kěyǐ shǒujī zhīfù ma?",
+              "english": "Can I pay by phone?",
+              "teaching_note": "Short Anki-focused spoken use of 支付; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1944-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "很多商店都支持手机支付。",
+              "pinyin": "Hěn duō shāngdiàn dōu zhīchí shǒujī zhīfù.",
+              "english": "Many shops accept mobile payments.",
+              "teaching_note": "Plain descriptive or narrative use of 支付; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1944
+            }
+          ]
+        },
+        {
+          "id": "w-1973",
+          "hanzi": "赚",
+          "pinyin": "zhuàn",
+          "meaning_en": "earn money",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-1973-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你每月赚多少？",
+              "pinyin": "Nǐ měi yuè zhuàn duōshao?",
+              "english": "How much do you earn each month?",
+              "teaching_note": "Short Anki-focused spoken use of 赚; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1973-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他通过工作赚了很多钱。",
+              "pinyin": "Tā tōngguò gōngzuò zhuàn le hěn duō qián.",
+              "english": "He earned a lot of money by working.",
+              "teaching_note": "Plain descriptive or narrative use of 赚; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1973
+            }
+          ]
+        },
+        {
+          "id": "w-1986",
+          "hanzi": "租",
+          "pinyin": "zū",
+          "meaning_en": "rent; lease",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-1986-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这房子能租吗？",
+              "pinyin": "Zhè fángzi néng zū ma?",
+              "english": "Can I rent this house?",
+              "teaching_note": "Short Anki-focused spoken use of 租; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1986-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们在学校附近租了房间。",
+              "pinyin": "Tāmen zài xuéxiào fùjìn zū le fángjiān.",
+              "english": "They rented a room near the school.",
+              "teaching_note": "Plain descriptive or narrative use of 租; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1986
+            }
+          ]
+        },
+        {
+          "id": "w-0164",
+          "hanzi": "钱",
+          "pinyin": "qián",
+          "meaning_en": "money",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-0164-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我没有钱。",
+              "pinyin": "wǒ méiyǒu qián.",
+              "english": "I don't have money.",
+              "teaching_note": "没有钱 expresses the absence of money; 不有 is not grammatical here."
+            },
+            {
+              "id": "ex-0164-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "桌子上有二十块钱。",
+              "pinyin": "zhuōzi shàng yǒu èr shí kuài qián.",
+              "english": "There are twenty yuan on the table.",
+              "teaching_note": "Straightforward statement of where an amount of money is located."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 164
+            }
+          ]
+        },
+        {
+          "id": "w-0174",
+          "hanzi": "商店",
+          "pinyin": "shāngdiàn",
+          "meaning_en": "store",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money",
+            "places-directions"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "examples": [
+            {
+              "id": "ex-0174-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我们去商店买水。",
+              "pinyin": "wǒmen qù shāngdiàn mǎi shuǐ.",
+              "english": "We go to the store to buy water.",
+              "teaching_note": "去商店买水 expresses purpose: go to the shop to buy water."
+            },
+            {
+              "id": "ex-0174-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "商店上午九点开门。",
+              "pinyin": "shāngdiàn shàngwǔ jiǔ diǎn kāimén.",
+              "english": "The shop opens at nine in the morning.",
+              "teaching_note": "Daily time or schedule context illustrating 商店 in a straightforward sentence."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 174
+            }
+          ]
+        },
+        {
+          "id": "w-0936",
+          "hanzi": "银行",
+          "pinyin": "yínháng",
+          "meaning_en": "bank",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "examples": [
+            {
+              "id": "ex-0936-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "银行在哪儿？",
+              "pinyin": "yínháng zài nǎr?",
+              "english": "Where is the bank?",
+              "teaching_note": "Short everyday spoken use of 银行."
+            },
+            {
+              "id": "ex-0936-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家银行周末不开门。",
+              "pinyin": "zhè jiā yínháng zhōumò bù kāi mén.",
+              "english": "This bank is closed on weekends.",
+              "teaching_note": "Simple descriptive or narrative use of 银行."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 936
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 低价 (dījià)",
+        "explanation": "低价 (dījià) means “low price” (noun).",
+        "example_id": "ex-1150-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 房租 (fángzū)",
+        "explanation": "房租 (fángzū) means “rent” (noun).",
+        "example_id": "ex-1196-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1150-1",
+      "ex-1196-1",
+      "ex-1199-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "Why didn’t Xiao Chen buy high-priced items when he started working?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Because his salary wasn’t high yet and he needed to budget for rent, utilities, transit, and food.",
+          "explanation": "The passage explains his monthly expenses and careful budgeting."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 房租 or 工资 and 免费 or 结账.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "发工资以后我去饭馆请朋友吃饭，结账时发现饮料是免费的。",
+          "explanation": "Use finance terms naturally."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which word means \"salary / wages\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "奖金",
+              "pinyin": "jiǎngjīn",
+              "meaning_en": "bonus"
+            },
+            {
+              "id": "b",
+              "hanzi": "工资",
+              "pinyin": "gōngzī",
+              "meaning_en": "salary"
+            },
+            {
+              "id": "c",
+              "hanzi": "房租",
+              "pinyin": "fángzū",
+              "meaning_en": "rent"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "工资 means salary or wages."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb means \"free of charge\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "收费",
+              "pinyin": "shōufèi",
+              "meaning_en": "charge a fee"
+            },
+            {
+              "id": "b",
+              "hanzi": "免费",
+              "pinyin": "miǎnfèi",
+              "meaning_en": "free of charge"
+            },
+            {
+              "id": "c",
+              "hanzi": "降价",
+              "pinyin": "jiàngjià",
+              "meaning_en": "reduce price"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "免费 means free of charge."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which word means \"cash\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "现金",
+              "pinyin": "xiànjīn",
+              "meaning_en": "cash"
+            },
+            {
+              "id": "b",
+              "hanzi": "零钱",
+              "pinyin": "língqián",
+              "meaning_en": "small change"
+            },
+            {
+              "id": "c",
+              "hanzi": "红包",
+              "pinyin": "hóngbāo",
+              "meaning_en": "red envelope"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "现金 means cash."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Rent, Salary, and Settling the Bill",
+        "context_en": "Two colleagues talk about apartment rent, bonuses, and paying for dinner.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "发了年底奖金以后，我的收入增加了不少！",
+            "pinyin": "Fā le niándǐ jiǎngjīn yǐhòu, wǒ de shōurù zēngjiā le bùshǎo!",
+            "english": "After getting the year-end bonus, my income increased quite a bit!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "真羡慕你！我每个月光付房租就要花掉工资的一半。",
+            "pinyin": "Zhēn xiànmù nǐ! Wǒ měi ge yuè guāng fù fángzū jiù yào huā diào gōngzī de yíbàn.",
+            "english": "I envy you! Every month just paying rent uses up half my salary."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "你租的房子离公司太近了，所以价格比较高。咱们去结账吧，今天我请！",
+            "pinyin": "Nǐ zū de fángzi lí gōngsī tài jìn le, suǒyǐ jiàgé bǐjiào gāo. Zánmen qù jiézhàng ba, jīntiān wǒ qǐng!",
+            "english": "The apartment you rent is right by the company, so the price is relatively high. Let’s go pay the bill—today is my treat!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好啊，这里可以用手机支付，不用带现金和零钱。",
+            "pinyin": "Hǎo a, zhèlǐ kěyǐ yòng shǒujī zhīfù, búyòng dài xiànjīn hé língqián.",
+            "english": "Sure, you can pay by phone here—no need to bring cash and small change."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Free vs. fee-charging with 免费 / 收费",
+          "explanation_en": "免费 (miǎnfèi) means free of charge; 收费 (shōufèi) means to charge a fee.",
+          "pattern_hanzi": "<Place / Service> + 免费 / 收费 + (<Action>)",
+          "pattern_pinyin": "<Place / Service> + miǎnfèi / shōufèi + (<Action>)",
+          "pattern_pseudo_translation": "<Place / Service> + free / charges fee + (<Action>)",
+          "examples": [
+            {
+              "hanzi": "这家博物馆对学生免费开放。",
+              "pinyin": "Zhè jiā bówùguǎn duì xuéshēng miǎnfèi kāifàng.",
+              "english": "This museum is open free of charge to students."
+            },
+            {
+              "hanzi": "小区门口的停车场按小时收费。",
+              "pinyin": "Xiǎoqū ménkǒu de tíngchēchǎng àn xiǎoshí shōufèi.",
+              "english": "The parking lot at the neighborhood gate charges by the hour."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Paying for costs and bills with 付 / 支付 / 结账",
+          "explanation_en": "付 (fù) and 支付 (zhīfù) take an amount or fee as object; 结账 (jiézhàng) means settling the bill at a restaurant or shop.",
+          "pattern_hanzi": "付 / 支付 + <Fee / Cost>  /  去 + 结账",
+          "pattern_pinyin": "fù / zhīfù + <Fee / Cost>  /  qù + jiézhàng",
+          "pattern_pseudo_translation": "pay + <Fee / Cost>  /  go + settle the bill",
+          "examples": [
+            {
+              "hanzi": "这次旅行的所有费用都是我们自己付的。",
+              "pinyin": "Zhè cì lǚxíng de suǒyǒu fèiyong dōu shì wǒmen zìjǐ fù de.",
+              "english": "All expenses for this trip were paid by ourselves."
+            },
+            {
+              "hanzi": "吃完饭以后，服务员请我们先去前台结账。",
+              "pinyin": "Chī wán fàn yǐhòu, fúwùyuán qǐng wǒmen xiān qù qiántái jiézhàng.",
+              "english": "After finishing the meal, the server asked us to pay the bill at the front desk."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Talk about prices, saving money, and earnings.",
+        "model": {
+          "hanzi": "这件衣服降价以后，价钱比以前便宜多了。",
+          "pinyin": "Zhè jiàn yīfu jiàngjià yǐhòu, jiàqián bǐ yǐqián piányi duō le.",
+          "english": "After this piece of clothing went down in price, the price is much cheaper than before."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say kids received red-envelope money during Spring Festival.",
+            "model_answer": {
+              "hanzi": "春节时孩子们收到了长辈给的红包。",
+              "pinyin": "Chūnjié shí háizimen shōudào le zhǎngbèi gěi de hóngbāo.",
+              "english": "During Spring Festival, the children received red envelopes from their elders."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say he saves part of his pocket money every week.",
+            "model_answer": {
+              "hanzi": "他每周都会存下一部分零花钱。",
+              "pinyin": "Tā měi zhōu dōu huì cún xià yí bùfen línghuāqián.",
+              "english": "He saves part of his pocket money every week."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say he earns money by working part-time on weekends.",
+            "model_answer": {
+              "hanzi": "他周末去打工赚一些生活费。",
+              "pinyin": "Tā zhōumò qù dǎgōng zhuàn yìxiē shēnghuófèi.",
+              "english": "He works part-time on weekends to earn some living expenses."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Learning to Budget",
+        "paragraphs": [
+          {
+            "hanzi": "刚毕业工作时，小陈每个月的工资不算太高。除了付房租和水电费以外，他还得留出交通和吃饭的费用。",
+            "pinyin": "Gāng bìyè gōngzuò shí, Xiǎo Chén měi ge yuè de gōngzī bú suàn tài gāo. Chúle fù fángzū hé shuǐdiànfèi yǐwài, tā hái děi liúchū jiāotōng hé chīfàn de fèiyong.",
+            "english": "When he first started working after graduation, Xiao Chen’s monthly salary wasn’t very high. Besides paying rent and utility bills, he also had to set aside expenses for transit and meals."
+          },
+          {
+            "hanzi": "因此，他买东西总是货比三家，不买高价的物品，常等超市降价或有低价活动时再买，慢慢攒下了不少钱。",
+            "pinyin": "Yīncǐ, tā mǎi dōngxi zǒngshì huò bǐ sān jiā, bù mǎi gāojià de wùpǐn, cháng děng chāoshì jiàngjià huò yǒu dījià huódòng shí zài mǎi, mànmàn zǎn xià le bùshǎo qián.",
+            "english": "Therefore, when shopping he always compares three stores, doesn’t buy high-priced items, and often waits until supermarkets cut prices or have low-price promotions—gradually saving quite a bit of money."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What expenses did Xiao Chen have to pay each month?",
+            "answer_en": "Rent, utility bills, transit, and meals."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "How did he manage to save money?",
+            "answer_en": "By comparing stores, avoiding high-priced items, and waiting for price drops or low-price promotions."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Talk about how you usually pay (手机支付, 现金, or 零钱).",
+          "model_answer": {
+            "hanzi": "我平时几乎都用手机支付，包里只带一点儿现金和零钱。",
+            "pinyin": "Wǒ píngshí jīhū dōu yòng shǒujī zhīfù, bāo lǐ zhǐ dài yìdiǎnr xiànjīn hé língqián.",
+            "english": "Normally I almost always pay by phone, and only carry a little cash and small change in my bag."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Describe a free service or a good deal using 免费 or 降价.",
+          "model_answer": {
+            "hanzi": "这家图书馆不但免费借书，而且环境也很安静。",
+            "pinyin": "Zhè jiā túshūguǎn búdàn miǎnfèi jiè shū, érqiě huánjìng yě hěn ānjìng.",
+            "english": "This library not only lends books for free, but the environment is also very quiet."
+          }
+        }
+      ],
+      "common_pitfall": "零钱 means \"small change / loose cash\", whereas 零花钱 means \"pocket money / allowance\". Don’t drop 花 when you mean allowance.",
+      "pronunciation_focus": "免费 (miǎnfèi) moves from third tone to fourth tone; 房租 (fángzū) moves from second tone to first tone.",
+      "review": {
+        "can_do": [
+          "Discuss prices, discounts, rent, and fees.",
+          "Talk about salaries, bonuses, and income.",
+          "Pay bills with 付, 支付, 结账, and 现金."
+        ],
+        "entry_ids": [
+          1150,
+          1196,
+          1199,
+          1200,
+          1213,
+          1236,
+          1252,
+          1295,
+          1346,
+          1347,
+          1360,
+          1364,
+          1385,
+          1476,
+          1477,
+          1508,
+          1677,
+          1678,
+          1797,
+          1944,
+          1973,
+          1986
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-money-income-and-saving--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-money-income-and-saving--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-money-income-and-saving--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-money-income-and-saving--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Free vs. fee-charging with 免费 / 收费",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-money-income-and-saving--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Paying for costs and bills with 付 / 支付 / 结账",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-money-income-and-saving--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-money-income-and-saving--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say kids received red-envelope money during Spring Festival.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-money-income-and-saving--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say he saves part of his pocket money every week.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-money-income-and-saving--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say he earns money by working part-time on weekends.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-money-income-and-saving--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-money-income-and-saving--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What expenses did Xiao Chen have to pay each month?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-money-income-and-saving--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: How did he manage to save money?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-money-income-and-saving--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-money-income-and-saving--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Talk about how you usually pay (手机支付, 现金, or 零钱).",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-money-income-and-saving--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Describe a free service or a good deal using 免费 or 降价.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-money-income-and-saving--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-money-income-and-saving--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-money-income-and-saving--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-money-income-and-saving--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-money-income-and-saving--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-money-income-and-saving--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which word means \"salary / wages\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-money-income-and-saving--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"free of charge\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-money-income-and-saving--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which word means \"cash\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-money-income-and-saving--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-money-income-and-saving--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

@@ -1,0 +1,1002 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-animals-and-weather",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Animals and Weather",
+    "subtitle": "Pets, Temperature, Rain and Snow",
+    "description": "Name common pets and describe basic weather conditions.",
+    "slug": "animals-and-weather"
+  },
+  "classification": {
+    "primary_topic_id": "animals-weather",
+    "topic_ids": [
+      "animals-weather"
+    ],
+    "tags": [
+      "pets",
+      "weather"
+    ],
+    "course_topic_refs": [],
+    "subtopic_ids": [
+      "animals-wildlife",
+      "weather-climate"
+    ],
+    "primary_subtopic_id": null
+  },
+  "learning_objectives": [
+    "Name a few familiar animals.",
+    "Describe hot and cold weather.",
+    "Talk about rain and snow."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "Beginner Mandarin learners",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "两": "Characters:两",
+    "么": "Characters:么",
+    "了": "Characters:了",
+    "今": "Characters:今",
+    "但": "Characters:但",
+    "候": "Characters:候",
+    "冷": "Characters:冷",
+    "出": "Characters:出",
+    "午": "Characters:午",
+    "去": "Characters:去",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "吗": "Characters:吗",
+    "喜": "Characters:喜",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "好": "Characters:好",
+    "妹": "Characters:妹",
+    "子": "Characters:子",
+    "它": "Characters:它",
+    "家": "Characters:家",
+    "小": "Characters:小",
+    "很": "Characters:很",
+    "怎": "Characters:怎",
+    "想": "Characters:想",
+    "我": "Characters:我",
+    "房": "Characters:房",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "有": "Characters:有",
+    "样": "Characters:样",
+    "桌": "Characters:桌",
+    "欢": "Characters:欢",
+    "比": "Characters:比",
+    "气": "Characters:气",
+    "热": "Characters:热",
+    "狗": "Characters:狗",
+    "猫": "Characters:猫",
+    "玩": "Characters:玩",
+    "的": "Characters:的",
+    "睡": "Characters:睡",
+    "能": "Characters:能",
+    "要": "Characters:要",
+    "觉": "Characters:觉",
+    "边": "Characters:边",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "那": "Characters:那",
+    "里": "Characters:里",
+    "间": "Characters:间",
+    "雨": "Characters:雨",
+    "雪": "Characters:雪",
+    "动": "Characters:动",
+    "容": "Characters:容",
+    "形": "Characters:形",
+    "点": "Characters:点",
+    "物": "Characters:物",
+    "词": "Characters:词"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Name common pets and describe basic weather conditions.",
+      "focus": "Name a few familiar animals."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-064",
+          "hanzi": "狗",
+          "pinyin": "gǒu",
+          "meaning_en": "dog",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "examples": [
+            {
+              "id": "ex-064-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "这只狗很小。",
+              "pinyin": "zhè zhī gǒu hěn xiǎo.",
+              "english": "This dog is very small.",
+              "teaching_note": ""
+            },
+            {
+              "id": "ex-064-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "这里有两只狗。",
+              "pinyin": "zhèlǐ yǒu liǎng zhī gǒu.",
+              "english": "There are two dogs here.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 64
+            }
+          ],
+          "primary_subtopic_id": "animals-wildlife",
+          "subtopic_ids": [
+            "animals-wildlife"
+          ],
+          "primary_topic_id": "animals-weather"
+        },
+        {
+          "id": "w-109",
+          "hanzi": "冷",
+          "pinyin": "lěng",
+          "meaning_en": "cold",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "topic_ids": [
+            "animals-weather",
+            "qualities-feelings"
+          ],
+          "examples": [
+            {
+              "id": "ex-109-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "今天很冷。",
+              "pinyin": "jīntiān hěn lěng.",
+              "english": "It is cold today.",
+              "teaching_note": "很 + 冷 describes cold weather; context supplies how cold it feels."
+            },
+            {
+              "id": "ex-109-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "今天晚上比上午冷。",
+              "pinyin": "jīntiān wǎnshang bǐ shàngwǔ lěng.",
+              "english": "It is colder tonight than it was this morning.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 109
+            }
+          ],
+          "primary_subtopic_id": "weather-climate",
+          "subtopic_ids": [
+            "weather-climate"
+          ],
+          "primary_topic_id": "animals-weather"
+        },
+        {
+          "id": "w-119",
+          "hanzi": "猫",
+          "pinyin": "māo",
+          "meaning_en": "cat",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "examples": [
+            {
+              "id": "ex-119-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我有一只猫。",
+              "pinyin": "wǒ yǒu yì zhī māo.",
+              "english": "I have a cat.",
+              "teaching_note": "只 is the common animal classifier when counting cats."
+            },
+            {
+              "id": "ex-119-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "这只猫喜欢睡觉。",
+              "pinyin": "zhè zhī māo xǐhuan shuìjiào.",
+              "english": "This cat likes sleeping.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 119
+            }
+          ],
+          "primary_subtopic_id": "animals-wildlife",
+          "subtopic_ids": [
+            "animals-wildlife"
+          ],
+          "primary_topic_id": "animals-weather"
+        },
+        {
+          "id": "w-169",
+          "hanzi": "热",
+          "pinyin": "rè",
+          "meaning_en": "hot",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "topic_ids": [
+            "animals-weather",
+            "qualities-feelings"
+          ],
+          "examples": [
+            {
+              "id": "ex-169-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "今天太热了。",
+              "pinyin": "jīntiān tài rè le.",
+              "english": "It is too hot today.",
+              "teaching_note": "太热了 expresses more heat than desired or expected."
+            },
+            {
+              "id": "ex-169-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "下午的天气很热。",
+              "pinyin": "xiàwǔ de tiānqì hěn rè.",
+              "english": "The weather is very hot in the afternoon.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 169
+            }
+          ],
+          "primary_subtopic_id": "weather-climate",
+          "subtopic_ids": [
+            "weather-climate"
+          ],
+          "primary_topic_id": "animals-weather"
+        },
+        {
+          "id": "w-208",
+          "hanzi": "天气",
+          "pinyin": "tiānqì",
+          "meaning_en": "weather",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "examples": [
+            {
+              "id": "ex-208-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "今天天气很好。",
+              "pinyin": "jīntiān tiānqì hěn hǎo.",
+              "english": "The weather is very good today.",
+              "teaching_note": "今天天气 is a common weather-topic phrase in everyday Chinese."
+            },
+            {
+              "id": "ex-208-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "今天的天气比昨天好。",
+              "pinyin": "jīntiān de tiānqì bǐ zuótiān hǎo.",
+              "english": "The weather today is better than yesterday's.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 208
+            }
+          ],
+          "primary_subtopic_id": "weather-climate",
+          "subtopic_ids": [
+            "weather-climate"
+          ],
+          "primary_topic_id": "animals-weather"
+        },
+        {
+          "id": "w-227",
+          "hanzi": "下雨",
+          "pinyin": "xià yǔ",
+          "meaning_en": "rain",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "examples": [
+            {
+              "id": "ex-227-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "今天下雨了。",
+              "pinyin": "jīntiān xià yǔ le.",
+              "english": "It rained today.",
+              "teaching_note": "下雨 is the verb expression for rain; 了 can mark a new or completed event."
+            },
+            {
+              "id": "ex-227-2",
+              "style": "written",
+              "register": "polite_instruction",
+              "hanzi": "下雨的时候不要出去。",
+              "pinyin": "xià yǔ de shíhou búyào chūqu.",
+              "english": "Don't go outside when it rains.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 230
+            }
+          ],
+          "primary_subtopic_id": "weather-climate",
+          "subtopic_ids": [
+            "weather-climate"
+          ],
+          "primary_topic_id": "animals-weather"
+        },
+        {
+          "id": "w-251",
+          "hanzi": "雪",
+          "pinyin": "xuě",
+          "meaning_en": "snow",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "examples": [
+            {
+              "id": "ex-251-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "地上有雪。",
+              "pinyin": "dìshang yǒu xuě.",
+              "english": "There's snow on the ground.",
+              "teaching_note": "地上有雪 states that there is snow on the ground, not merely that it is winter."
+            },
+            {
+              "id": "ex-251-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "今天的雪很大。",
+              "pinyin": "jīntiān de xuě hěn dà.",
+              "english": "There's a lot of snow today.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 251
+            }
+          ],
+          "primary_subtopic_id": "weather-climate",
+          "subtopic_ids": [
+            "weather-climate"
+          ],
+          "primary_topic_id": "animals-weather"
+        },
+        {
+          "id": "w-267",
+          "hanzi": "雨",
+          "pinyin": "yǔ",
+          "meaning_en": "rain",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "examples": [
+            {
+              "id": "ex-267-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "今天雨很大。",
+              "pinyin": "jīntiān yǔ hěn dà.",
+              "english": "It's raining heavily today.",
+              "teaching_note": "雨很大 describes heavy rain; 大 can describe rain intensity."
+            },
+            {
+              "id": "ex-267-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "昨天下午下了很大的雨。",
+              "pinyin": "zuótiān xiàwǔ xià le hěn dà de yǔ.",
+              "english": "It rained heavily yesterday afternoon.",
+              "teaching_note": "The adjective describes the intensity of the rain."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 267
+            }
+          ],
+          "primary_subtopic_id": "weather-climate",
+          "subtopic_ids": [
+            "weather-climate"
+          ],
+          "primary_topic_id": "animals-weather"
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "g-208",
+        "title": "Discussing weather",
+        "explanation": "Use a weather noun as the topic of a simple description.",
+        "example_id": "ex-208-1"
+      },
+      {
+        "id": "g-227",
+        "title": "Rain",
+        "explanation": "The verb-object weather expression describes rainfall.",
+        "example_id": "ex-227-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-064-1",
+      "ex-064-2",
+      "ex-109-1",
+      "ex-109-2"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "q-20-1",
+          "kind": "selection",
+          "prompt": "Which expression means “dog”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "雨",
+              "pinyin": "yǔ"
+            },
+            {
+              "id": "b",
+              "hanzi": "狗",
+              "pinyin": "gǒu"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "The correct vocabulary entry means “dog”."
+        },
+        {
+          "id": "q-20-2",
+          "kind": "selection",
+          "prompt": "Which expression means “weather”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "天气",
+              "pinyin": "tiānqì"
+            },
+            {
+              "id": "b",
+              "hanzi": "狗",
+              "pinyin": "gǒu"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "The correct vocabulary entry means “weather”."
+        },
+        {
+          "id": "q-20-3",
+          "kind": "selection",
+          "prompt": "Which expression means “rain”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "冷",
+              "pinyin": "lěng"
+            },
+            {
+              "id": "b",
+              "hanzi": "雨",
+              "pinyin": "yǔ"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "The correct vocabulary entry means “rain”."
+        },
+        {
+          "id": "q-20-4",
+          "kind": "comprehension",
+          "prompt": "In the example “这只狗很小。” (zhè zhī gǒu hěn xiǎo.), what is happening?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "This dog is very small.",
+          "explanation": "Use the complete sentence meaning as your guide."
+        },
+        {
+          "id": "q-20-5",
+          "kind": "production",
+          "prompt": "Write this in Mandarin: “There are two dogs here.”",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "这里有两只狗。 (zhèlǐ yǒu liǎng zhī gǒu.)",
+          "explanation": "Compare your answer with the example and its tone-marked pinyin."
+        },
+        {
+          "id": "applied-reading-1",
+          "kind": "comprehension",
+          "prompt": "Reading comprehension: When is the weather good?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "In the afternoon.",
+          "explanation": "Check against the connected reading passage, not the vocabulary cards."
+        },
+        {
+          "id": "applied-reading-2",
+          "kind": "comprehension",
+          "prompt": "Reading comprehension: What is the cat doing?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Sleeping.",
+          "explanation": "Check against the connected reading passage, not the vocabulary cards."
+        },
+        {
+          "id": "applied-speaking-1",
+          "kind": "production",
+          "prompt": "Say this aloud: Describe today’s weather to a friend.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "今天下午天气很好。 (Jīntiān xiàwǔ tiānqì hěn hǎo.) — The weather is good this afternoon.",
+          "explanation": "Illustrative answer. Other natural responses may be correct."
+        },
+        {
+          "id": "applied-speaking-2",
+          "kind": "production",
+          "prompt": "Say this aloud: Say where a pet is.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "我的猫在家里。 (Wǒ de māo zài jiā lǐ.) — My cat is at home.",
+          "explanation": "Illustrative answer. Other natural responses may be correct."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "vocabulary_display": "reference_only",
+      "dialogue": {
+        "title": "Animals and Weather",
+        "context_en": "Two friends decide whether to go outside and talk about the weather and a pet.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "今天天气怎么样？",
+            "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+            "english": "How is the weather today?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "很冷，还下雨。",
+            "pinyin": "Hěn lěng, hái xià yǔ.",
+            "english": "It is cold, and it is raining too."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "那只猫在外边吗？",
+            "pinyin": "Nà zhī māo zài wàibian ma?",
+            "english": "Is that cat outside?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "不在，它在家里。",
+            "pinyin": "Bú zài, tā zài jiā lǐ.",
+            "english": "No, it is at home."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Describing weather",
+          "explanation_en": "Use 天气 (tiānqì) for the weather, then an adjective or weather event. 下雨 (xià yǔ) functions as “to rain”; do not translate it word-for-word as “down rain”.",
+          "examples": [
+            {
+              "hanzi": "今天天气很热。",
+              "pinyin": "Jīntiān tiānqì hěn rè.",
+              "english": "The weather is hot today."
+            },
+            {
+              "hanzi": "明天可能下雨。",
+              "pinyin": "Míngtiān kěnéng xià yǔ.",
+              "english": "It may rain tomorrow."
+            }
+          ],
+          "pattern_hanzi": "今天 + 天气 + 很 + 形容词 / 今天 + 下雨",
+          "pattern_pinyin": "jīntiān + tiānqì + hěn + xíngróngcí / jīntiān + xiàyǔ",
+          "pattern_pseudo_translation": "今天 + 天气 + 很 + <adjective> / 今天 + 下雨"
+        },
+        {
+          "id": "pattern-2",
+          "title": "Talking about animal location",
+          "explanation_en": "在 (zài) locates the subject. The animal classifier 只 (zhī) introduces an individual cat or dog.",
+          "examples": [
+            {
+              "hanzi": "这只狗在房间里。",
+              "pinyin": "Zhè zhī gǒu zài fángjiān lǐ.",
+              "english": "This dog is in the room."
+            },
+            {
+              "hanzi": "猫在桌子下边。",
+              "pinyin": "Māo zài zhuōzi xiàbian.",
+              "english": "The cat is under the table."
+            }
+          ],
+          "pattern_hanzi": "[那/这] + 只 + 动物 + 在 + 地点",
+          "pattern_pinyin": "[nà/zhè] + zhī + dòngwù + zài + dìdiǎn",
+          "pattern_pseudo_translation": "[那/这] + 只 + <animal> + 在 + <place>"
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Change the weather description, not the sentence structure.",
+        "model": {
+          "hanzi": "今天天气很冷。",
+          "pinyin": "Jīntiān tiānqì hěn lěng.",
+          "english": "It is cold today."
+        },
+        "substitutions": [
+          {
+            "cue_en": "hot",
+            "model_answer": {
+              "hanzi": "今天天气很热。",
+              "pinyin": "Jīntiān tiānqì hěn rè.",
+              "english": "It is hot today."
+            },
+            "id": "build-sub-01"
+          },
+          {
+            "cue_en": "good",
+            "model_answer": {
+              "hanzi": "今天下午天气很好。",
+              "pinyin": "Jīntiān xiàwǔ tiānqì hěn hǎo.",
+              "english": "The weather is good this afternoon."
+            },
+            "id": "build-sub-02"
+          }
+        ]
+      },
+      "reading": {
+        "title": "A short connected story",
+        "paragraphs": [
+          {
+            "hanzi": "早上很冷，下午天气很好。妹妹想出去玩，但是家里的猫还在睡觉。",
+            "pinyin": "Zǎoshang hěn lěng, xiàwǔ tiānqì hěn hǎo. Mèimei xiǎng chūqù wán, dànshì jiā lǐ de māo hái zài shuìjiào.",
+            "english": "It is cold in the morning, but the weather is good in the afternoon. The younger sister wants to go out and play, but the family cat is still sleeping."
+          }
+        ],
+        "questions": [
+          {
+            "prompt_en": "When is the weather good?",
+            "answer_en": "In the afternoon.",
+            "id": "reading-q-01"
+          },
+          {
+            "prompt_en": "What is the cat doing?",
+            "answer_en": "Sleeping.",
+            "id": "reading-q-02"
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe today’s weather to a friend.",
+          "model_answer": {
+            "hanzi": "今天下午天气很好。",
+            "pinyin": "Jīntiān xiàwǔ tiānqì hěn hǎo.",
+            "english": "The weather is good this afternoon."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Say where a pet is.",
+          "model_answer": {
+            "hanzi": "我的猫在家里。",
+            "pinyin": "Wǒ de māo zài jiā lǐ.",
+            "english": "My cat is at home."
+          }
+        }
+      ],
+      "common_pitfall": "A weather event such as 下雨 (xià yǔ) is not an adjective. Prefer 今天下雨 (Jīntiān xià yǔ) rather than 今天很下雨.",
+      "pronunciation_focus": "Use a clear pause between 天气 (tiānqì) and the following description.",
+      "review": {
+        "can_do": [
+          "Name a few familiar animals.",
+          "Describe hot and cold weather.",
+          "Talk about rain and snow."
+        ],
+        "entry_ids": [
+          64,
+          109,
+          119,
+          169,
+          208,
+          230,
+          267
+        ]
+      }
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-animals-and-weather--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-animals-and-weather--dialogue",
+            "kind": "section",
+            "label": "Understand the conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-animals-and-weather--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-animals-and-weather--pattern--pattern-1",
+            "kind": "section",
+            "label": "Apply: Describing weather",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-animals-and-weather--pattern--pattern-2",
+            "kind": "section",
+            "label": "Apply: Talking about animal location",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-animals-and-weather--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-animals-and-weather--build--build-sub-01",
+            "kind": "reveal",
+            "label": "Build a sentence: hot",
+            "optional": false,
+            "target_id": "build-sub-01"
+          },
+          {
+            "id": "topic-animals-and-weather--build--build-sub-02",
+            "kind": "reveal",
+            "label": "Build a sentence: good",
+            "optional": false,
+            "target_id": "build-sub-02"
+          }
+        ]
+      },
+      {
+        "id": "topic-animals-and-weather--section--reading",
+        "section_key": "reading",
+        "title": "Reading comprehension",
+        "checkpoints": [
+          {
+            "id": "topic-animals-and-weather--read--reading-q-01",
+            "kind": "question",
+            "label": "When is the weather good?",
+            "optional": false,
+            "target_id": "reading-q-01"
+          },
+          {
+            "id": "topic-animals-and-weather--read--reading-q-02",
+            "kind": "question",
+            "label": "What is the cat doing?",
+            "optional": false,
+            "target_id": "reading-q-02"
+          }
+        ]
+      },
+      {
+        "id": "topic-animals-and-weather--section--speaking",
+        "section_key": "speaking",
+        "title": "Speaking practice",
+        "checkpoints": [
+          {
+            "id": "topic-animals-and-weather--speak--speaking-1",
+            "kind": "speaking",
+            "label": "Describe today’s weather to a friend.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-animals-and-weather--speak--speaking-2",
+            "kind": "speaking",
+            "label": "Say where a pet is.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-animals-and-weather--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Common pitfalls",
+        "checkpoints": [
+          {
+            "id": "topic-animals-and-weather--pitfall",
+            "kind": "section",
+            "label": "Recognize the common pitfall",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-animals-and-weather--section--pronunciation",
+        "section_key": "pronunciation",
+        "title": "Pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-animals-and-weather--pronunciation",
+            "kind": "section",
+            "label": "Practice the pronunciation focus",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-animals-and-weather--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-animals-and-weather--review",
+            "kind": "review",
+            "label": "Complete the review checklist",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-animals-and-weather--section--practice",
+        "section_key": "practice",
+        "title": "Practice & optional recall quizzes",
+        "checkpoints": [
+          {
+            "id": "topic-animals-and-weather--quiz--q-20-1",
+            "kind": "practice",
+            "label": "Which expression means “dog”?",
+            "optional": true,
+            "target_id": "q-20-1"
+          },
+          {
+            "id": "topic-animals-and-weather--quiz--q-20-2",
+            "kind": "practice",
+            "label": "Which expression means “weather”?",
+            "optional": true,
+            "target_id": "q-20-2"
+          },
+          {
+            "id": "topic-animals-and-weather--quiz--q-20-3",
+            "kind": "practice",
+            "label": "Which expression means “rain”?",
+            "optional": true,
+            "target_id": "q-20-3"
+          },
+          {
+            "id": "topic-animals-and-weather--quiz--q-20-4",
+            "kind": "practice",
+            "label": "In the example “这只狗很小。” (zhè zhī gǒu hěn xiǎo.), what is happening?",
+            "optional": false,
+            "target_id": "q-20-4"
+          },
+          {
+            "id": "topic-animals-and-weather--quiz--q-20-5",
+            "kind": "practice",
+            "label": "Write this in Mandarin: “There are two dogs here.”",
+            "optional": false,
+            "target_id": "q-20-5"
+          },
+          {
+            "id": "topic-animals-and-weather--quiz--applied-reading-1",
+            "kind": "practice",
+            "label": "Reading comprehension: When is the weather good?",
+            "optional": false,
+            "target_id": "applied-reading-1"
+          },
+          {
+            "id": "topic-animals-and-weather--quiz--applied-reading-2",
+            "kind": "practice",
+            "label": "Reading comprehension: What is the cat doing?",
+            "optional": false,
+            "target_id": "applied-reading-2"
+          },
+          {
+            "id": "topic-animals-and-weather--quiz--applied-speaking-1",
+            "kind": "practice",
+            "label": "Say this aloud: Describe today’s weather to a friend.",
+            "optional": false,
+            "target_id": "applied-speaking-1"
+          },
+          {
+            "id": "topic-animals-and-weather--quiz--applied-speaking-2",
+            "kind": "practice",
+            "label": "Say this aloud: Say where a pet is.",
+            "optional": false,
+            "target_id": "applied-speaking-2"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 25
+}

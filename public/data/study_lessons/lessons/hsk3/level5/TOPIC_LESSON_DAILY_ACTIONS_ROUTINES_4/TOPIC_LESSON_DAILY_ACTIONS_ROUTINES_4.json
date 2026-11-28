@@ -1,0 +1,2028 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-daily-actions-part-4",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Actions, Decisions & Conduct (Part 4)",
+    "subtitle": "Reaching agreements, dressing up, replacing, blocking, and waiting",
+    "description": "Talk about reaching agreements, packing up, interrupting, breaking records, asking around, replacing, blocking, leading to, and waiting.",
+    "slug": "hsk5-daily-actions-part-4"
+  },
+  "classification": {
+    "primary_topic_id": "daily-actions",
+    "topic_ids": [
+      "daily-actions"
+    ],
+    "tags": [
+      "actions",
+      "routines",
+      "verbs"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "everyday-routines",
+    "subtopic_ids": [
+      "everyday-routines"
+    ]
+  },
+  "learning_objectives": [
+    "Express agreements and changes: 达成, 打破, 代, 代替, 带动, 当, 当成, 导致, and 等于.",
+    "Handle daily physical/social actions: 打扮, 打包, 打断, 打听, 挡, 导演, 倒, 登, 等待, 等候, 低头, and 递."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "业": "Characters:业",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "丸": "Characters:丸",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "之": "Characters:之",
+    "乘": "Characters:乘",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "争": "Characters:争",
+    "事": "Characters:事",
+    "二": "Characters:二",
+    "于": "Characters:于",
+    "五": "Characters:五",
+    "亮": "Characters:亮",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "价": "Characters:价",
+    "会": "Characters:会",
+    "但": "Characters:但",
+    "位": "Characters:位",
+    "低": "Characters:低",
+    "住": "Characters:住",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "保": "Characters:保",
+    "倍": "Characters:倍",
+    "倒": "Characters:倒",
+    "候": "Characters:候",
+    "借": "Characters:借",
+    "像": "Characters:像",
+    "僵": "Characters:僵",
+    "儿": "Characters:儿",
+    "允": "Characters:允",
+    "先": "Characters:先",
+    "其": "Characters:其",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "列": "Characters:列",
+    "刚": "Characters:刚",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "刷": "Characters:刷",
+    "前": "Characters:前",
+    "剩": "Characters:剩",
+    "功": "Characters:功",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "勇": "Characters:勇",
+    "包": "Characters:包",
+    "区": "Characters:区",
+    "医": "Characters:医",
+    "十": "Characters:十",
+    "升": "Characters:升",
+    "协": "Characters:协",
+    "厅": "Characters:厅",
+    "原": "Characters:原",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "及": "Characters:及",
+    "友": "Characters:友",
+    "双": "Characters:双",
+    "反": "Characters:反",
+    "发": "Characters:发",
+    "口": "Characters:口",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "台": "Characters:台",
+    "吃": "Characters:吃",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "吸": "Characters:吸",
+    "吹": "Characters:吹",
+    "呀": "Characters:呀",
+    "员": "Characters:员",
+    "呢": "Characters:呢",
+    "周": "Characters:周",
+    "呼": "Characters:呼",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "哈": "Characters:哈",
+    "哪": "Characters:哪",
+    "商": "Characters:商",
+    "啊": "Characters:啊",
+    "啦": "Characters:啦",
+    "器": "Characters:器",
+    "四": "Characters:四",
+    "回": "Characters:回",
+    "因": "Characters:因",
+    "团": "Characters:团",
+    "图": "Characters:图",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "士": "Characters:士",
+    "处": "Characters:处",
+    "备": "Characters:备",
+    "复": "Characters:复",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "失": "Characters:失",
+    "头": "Characters:头",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "婚": "Characters:婚",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "宝": "Characters:宝",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "对": "Characters:对",
+    "导": "Characters:导",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "尝": "Characters:尝",
+    "就": "Characters:就",
+    "局": "Characters:局",
+    "居": "Characters:居",
+    "屋": "Characters:屋",
+    "展": "Characters:展",
+    "山": "Characters:山",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "己": "Characters:己",
+    "市": "Characters:市",
+    "师": "Characters:师",
+    "带": "Characters:带",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "年": "Characters:年",
+    "并": "Characters:并",
+    "序": "Characters:序",
+    "店": "Characters:店",
+    "延": "Characters:延",
+    "开": "Characters:开",
+    "张": "Characters:张",
+    "当": "Characters:当",
+    "录": "Characters:录",
+    "影": "Characters:影",
+    "往": "Characters:往",
+    "待": "Characters:待",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "快": "Characters:快",
+    "念": "Characters:念",
+    "怎": "Characters:怎",
+    "思": "Characters:思",
+    "息": "Characters:息",
+    "悄": "Characters:悄",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "手": "Characters:手",
+    "才": "Characters:才",
+    "打": "Characters:打",
+    "扮": "Characters:扮",
+    "批": "Characters:批",
+    "把": "Characters:把",
+    "护": "Characters:护",
+    "拖": "Characters:拖",
+    "拢": "Characters:拢",
+    "持": "Characters:持",
+    "按": "Characters:按",
+    "挡": "Characters:挡",
+    "推": "Characters:推",
+    "提": "Characters:提",
+    "搬": "Characters:搬",
+    "摔": "Characters:摔",
+    "故": "Characters:故",
+    "敢": "Characters:敢",
+    "数": "Characters:数",
+    "断": "Characters:断",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "旁": "Characters:旁",
+    "旅": "Characters:旅",
+    "旧": "Characters:旧",
+    "时": "Characters:时",
+    "易": "Characters:易",
+    "是": "Characters:是",
+    "晨": "Characters:晨",
+    "更": "Characters:更",
+    "替": "Characters:替",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "服": "Characters:服",
+    "望": "Characters:望",
+    "末": "Characters:末",
+    "机": "Characters:机",
+    "来": "Characters:来",
+    "杯": "Characters:杯",
+    "果": "Characters:果",
+    "查": "Characters:查",
+    "树": "Characters:树",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "格": "Characters:格",
+    "桶": "Characters:桶",
+    "检": "Characters:检",
+    "棵": "Characters:棵",
+    "次": "Characters:次",
+    "步": "Characters:步",
+    "母": "Characters:母",
+    "每": "Characters:每",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "求": "Characters:求",
+    "沉": "Characters:沉",
+    "沟": "Characters:沟",
+    "没": "Characters:没",
+    "河": "Characters:河",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "济": "Characters:济",
+    "浪": "Characters:浪",
+    "消": "Characters:消",
+    "清": "Characters:清",
+    "渐": "Characters:渐",
+    "游": "Characters:游",
+    "溜": "Characters:溜",
+    "滑": "Characters:滑",
+    "漂": "Characters:漂",
+    "演": "Characters:演",
+    "点": "Characters:点",
+    "父": "Characters:父",
+    "片": "Characters:片",
+    "物": "Characters:物",
+    "犹": "Characters:犹",
+    "班": "Characters:班",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "番": "Characters:番",
+    "登": "Characters:登",
+    "百": "Characters:百",
+    "的": "Characters:的",
+    "盒": "Characters:盒",
+    "目": "Characters:目",
+    "直": "Characters:直",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "眼": "Characters:眼",
+    "着": "Characters:着",
+    "研": "Characters:研",
+    "破": "Characters:破",
+    "礼": "Characters:礼",
+    "社": "Characters:社",
+    "神": "Characters:神",
+    "离": "Characters:离",
+    "究": "Characters:究",
+    "空": "Characters:空",
+    "站": "Characters:站",
+    "笑": "Characters:笑",
+    "第": "Characters:第",
+    "等": "Characters:等",
+    "算": "Characters:算",
+    "精": "Characters:精",
+    "纪": "Characters:纪",
+    "纸": "Characters:纸",
+    "线": "Characters:线",
+    "练": "Characters:练",
+    "终": "Characters:终",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "续": "Characters:续",
+    "老": "Characters:老",
+    "考": "Characters:考",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "船": "Characters:船",
+    "节": "Characters:节",
+    "茶": "Characters:茶",
+    "获": "Characters:获",
+    "菜": "Characters:菜",
+    "行": "Characters:行",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "观": "Characters:观",
+    "视": "Characters:视",
+    "言": "Characters:言",
+    "计": "Characters:计",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "议": "Characters:议",
+    "记": "Characters:记",
+    "许": "Characters:许",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "评": "Characters:评",
+    "试": "Characters:试",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "谁": "Characters:谁",
+    "谈": "Characters:谈",
+    "豫": "Characters:豫",
+    "败": "Characters:败",
+    "贵": "Characters:贵",
+    "费": "Characters:费",
+    "走": "Characters:走",
+    "路": "Characters:路",
+    "跳": "Characters:跳",
+    "车": "Characters:车",
+    "轻": "Characters:轻",
+    "辆": "Characters:辆",
+    "边": "Characters:边",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "迈": "Characters:迈",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "选": "Characters:选",
+    "逐": "Characters:逐",
+    "递": "Characters:递",
+    "通": "Characters:通",
+    "道": "Characters:道",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "钟": "Characters:钟",
+    "错": "Characters:错",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "闭": "Characters:闭",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "队": "Characters:队",
+    "际": "Characters:际",
+    "降": "Characters:降",
+    "院": "Characters:院",
+    "雨": "Characters:雨",
+    "零": "Characters:零",
+    "面": "Characters:面",
+    "顶": "Characters:顶",
+    "项": "Characters:项",
+    "顺": "Characters:顺",
+    "顾": "Characters:顾",
+    "频": "Characters:频",
+    "颗": "Characters:颗",
+    "风": "Characters:风",
+    "食": "Characters:食",
+    "餐": "Characters:餐",
+    "饭": "Characters:饭",
+    "馆": "Characters:馆",
+    "首": "Characters:首",
+    "高": "Characters:高",
+    "鲜": "Characters:鲜",
+    "默": "Characters:默"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "21 HSK 5 verbs for agreements, substitutions, causation, and daily actions.",
+      "focus": "Contrast 等待 (\"wait for\", general/abstract: 等待机会) with 等候 (\"wait in line/at a spot\", formal/polite: 在门口等候), and 当 (dàng, \"treat/regard as\", e.g. 当成) with 当 (dāng, \"serve as\")."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2212",
+          "hanzi": "达成",
+          "pinyin": "dáchéng",
+          "meaning_en": "to reach (an agreement)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2212-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "双方达成协议了吗？",
+              "pinyin": "Shuāngfāng dáchéng xiéyì le ma?",
+              "english": "Have the two sides reached an agreement?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2212-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "经过讨论，双方最终达成一致意见。",
+              "pinyin": "Jīngguò tǎolùn, shuāngfāng zuìzhōng dáchéng yízhì yìjiàn.",
+              "english": "After discussion, both parties finally reached a consensus.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2212
+            }
+          ]
+        },
+        {
+          "id": "w-2213",
+          "hanzi": "打扮",
+          "pinyin": "dǎban",
+          "meaning_en": "to decorate",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2213-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你今天打扮得真漂亮。",
+              "pinyin": "Nǐ jīntiān dǎban de zhēn piàoliang.",
+              "english": "You look beautifully dressed today.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2213-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她精心打扮了一番后出门参加婚礼。",
+              "pinyin": "Tā jīng xīn dǎban le yī fān hòu chūmén cānjiā hūnlǐ.",
+              "english": "She dressed up carefully before leaving for the wedding.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2213
+            }
+          ]
+        },
+        {
+          "id": "w-2214",
+          "hanzi": "打包",
+          "pinyin": "dǎbāo",
+          "meaning_en": "to wrap; to pack",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2214-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "剩下的饭打包吧。",
+              "pinyin": "Shèng xià de fàn dǎbāo ba.",
+              "english": "Let's pack the leftover food to go.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2214-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "餐厅允许顾客把没吃完的食物打包带走。",
+              "pinyin": "Cāntīng yǔnxǔ gùkè bǎ méi chī wán de shíwù dǎbāo dài zǒu.",
+              "english": "The restaurant lets customers take home leftover food.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2214
+            }
+          ]
+        },
+        {
+          "id": "w-2215",
+          "hanzi": "打断",
+          "pinyin": "dǎduàn",
+          "meaning_en": "to interrupt",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2215-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别打断我说话。",
+              "pinyin": "Bié dǎduàn wǒ shuōhuà.",
+              "english": "Don't interrupt me.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2215-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他没有打断发言者，而是认真听完了意见。",
+              "pinyin": "Tā méiyǒu dǎduàn fāyán zhě, ér shì rènzhēn tīng wán le yìjiàn.",
+              "english": "He did not interrupt the speaker but listened carefully to the end.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2215
+            }
+          ]
+        },
+        {
+          "id": "w-2216",
+          "hanzi": "打破",
+          "pinyin": "dǎpò",
+          "meaning_en": "to break; to smash",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2216-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "谁打破了杯子？",
+              "pinyin": "Shéi / shuí dǎpò le bēizi?",
+              "english": "Who broke the cup?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2216-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这项研究打破了过去的错误观念。",
+              "pinyin": "Zhè xiàng yánjiū dǎpò le guòqù de cuòwù guānniàn.",
+              "english": "This study challenged an old misconception.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2216
+            }
+          ]
+        },
+        {
+          "id": "w-2217",
+          "hanzi": "打听",
+          "pinyin": "dǎting",
+          "meaning_en": "to ask about",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2217-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我想打听一下价格。",
+              "pinyin": "Wǒ xiǎng dǎting yíxià jiàgé.",
+              "english": "I'd like to ask about the price.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2217-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他向当地居民打听了去车站的路线。",
+              "pinyin": "Tā xiàng dāngdì jūmín dǎting le qù chēzhàn de lùxiàn.",
+              "english": "He asked local residents for directions to the station.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2217
+            }
+          ]
+        },
+        {
+          "id": "w-2233",
+          "hanzi": "代",
+          "pinyin": "dài",
+          "meaning_en": "generation; age; to substitute; on behalf of",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2233-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你是哪一代人？",
+              "pinyin": "Nǐ shì nǎ yī dài rén?",
+              "english": "Which generation do you belong to?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2233-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新一代设备更加节能。",
+              "pinyin": "Xīn yī dài shèbèi gèngjiā jié néng.",
+              "english": "The new generation of equipment is more energy efficient.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2233
+            }
+          ]
+        },
+        {
+          "id": "w-2235",
+          "hanzi": "代替",
+          "pinyin": "dàitì",
+          "meaning_en": "to replace",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2235-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个零件可以代替那个吗？",
+              "pinyin": "Zhège líng jiàn kěyǐ dàitì nàge ma?",
+              "english": "Can this part replace that one?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2235-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新的设备逐渐代替了旧机器。",
+              "pinyin": "Xīn de shèbèi zhújiàn dàitì le jiù jīqì.",
+              "english": "New equipment gradually replaced the old machinery.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2235
+            }
+          ]
+        },
+        {
+          "id": "w-2236",
+          "hanzi": "带动",
+          "pinyin": "dàidòng",
+          "meaning_en": "to spur; to provide impetus; to drive",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2236-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个新项目带动了当地经济。",
+              "pinyin": "Zhège xīn xiàngmù dàidòng le dāngdì jīngjì.",
+              "english": "This new project boosted the local economy.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2236-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "旅游业发展带动了周边商业活动。",
+              "pinyin": "Lǚyóu yè fāzhǎn dàidòng le zhōu biān shāngyè huódòng.",
+              "english": "Tourism development has driven business in surrounding areas.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2236
+            }
+          ]
+        },
+        {
+          "id": "w-2249",
+          "hanzi": "挡",
+          "pinyin": "dǎng",
+          "meaning_en": "to resist",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2249-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别挡着门。",
+              "pinyin": "Bié dǎng zhe mén.",
+              "english": "Don't block the doorway.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2249-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "一辆车挡住了通往医院的道路。",
+              "pinyin": "Yī liàng chē dǎng zhù le tōng wǎng yīyuàn de dàolù.",
+              "english": "A car blocked the road leading to the hospital.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2249
+            }
+          ]
+        },
+        {
+          "id": "w-2250",
+          "hanzi": "当",
+          "pinyin": "dàng",
+          "meaning_en": "to regard as; to take for; to treat as",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2250-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你别把我当小孩子！",
+              "pinyin": "Nǐ bié bǎ wǒ dàng xiǎoháizi!",
+              "english": "Don't treat me like a child!",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2250-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他一直把这里当自己的家。",
+              "pinyin": "Tā yīzhí bǎ zhèlǐ dàng zìjǐ de jiā.",
+              "english": "He has always regarded this place as his home.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2250
+            }
+          ]
+        },
+        {
+          "id": "w-2251",
+          "hanzi": "当成",
+          "pinyin": "dàngchéng",
+          "meaning_en": "to consider as; to take to be",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2251-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你把我当成小孩了？",
+              "pinyin": "Nǐ bǎ wǒ dàngchéng xiǎo hái le?",
+              "english": "Are you treating me like a child?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2251-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他把失败当成一次学习的机会。",
+              "pinyin": "Tā bǎ shībài dàngchéng yí cì xuéxí de jīhuì.",
+              "english": "He regarded failure as an opportunity to learn.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2251
+            }
+          ]
+        },
+        {
+          "id": "w-2253",
+          "hanzi": "导演",
+          "pinyin": "dǎoyǎn",
+          "meaning_en": "to direct",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2253-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这部电影是谁导演的？",
+              "pinyin": "Zhè bù diànyǐng shì shéi / shuí dǎoyǎn de?",
+              "english": "Who directed this movie?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2253-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她首次导演的影片获得了好评。",
+              "pinyin": "Tā shǒucì dǎoyǎn de yǐngpiàn huòdé le hǎopíng.",
+              "english": "The first film she directed received positive reviews.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2253
+            }
+          ]
+        },
+        {
+          "id": "w-2254",
+          "hanzi": "导致",
+          "pinyin": "dǎozhì",
+          "meaning_en": "to lead to",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2254-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "是什么导致了事故？",
+              "pinyin": "Shì shénme dǎozhì le shìgù?",
+              "english": "What caused the accident?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2254-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "持续降雨导致河水水位上升。",
+              "pinyin": "Chíxù jiàng yǔ dǎozhì hé shuǐ shuǐ wèi shàngshēng.",
+              "english": "Persistent rainfall caused the river level to rise.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2254
+            }
+          ]
+        },
+        {
+          "id": "w-2255",
+          "hanzi": "倒",
+          "pinyin": "dǎo",
+          "meaning_en": "to fall; to collapse",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2255-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "小心，树要倒了！",
+              "pinyin": "Xiǎoxīn, shù yào dǎo le!",
+              "english": "Careful, the tree is about to fall!",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2255-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "大风把路边的一棵树吹倒了。",
+              "pinyin": "Dà fēng bǎ lùbiān de yī kē shù chuī dǎo le.",
+              "english": "Strong winds knocked down a tree by the roadside.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2255
+            }
+          ]
+        },
+        {
+          "id": "w-2260",
+          "hanzi": "登",
+          "pinyin": "dēng",
+          "meaning_en": "to climb; to board",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2260-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们从这里登船。",
+              "pinyin": "Wǒmen cóng zhèlǐ dēng chuán.",
+              "english": "We board the ship here.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2260-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "登山者在清晨成功登上了山顶。",
+              "pinyin": "Dēngshānzhě zài qīngchén chénggōng dēngshàng le shāndǐng.",
+              "english": "The climbers successfully reached the summit in the early morning.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2260
+            }
+          ]
+        },
+        {
+          "id": "w-2263",
+          "hanzi": "等待",
+          "pinyin": "děngdài",
+          "meaning_en": "to wait; to wait for",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2263-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我还在等待回复。",
+              "pinyin": "Wǒ hái zài děngdài huífù.",
+              "english": "I'm still waiting for a reply.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2263-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "数百名乘客在车站等待列车到达。",
+              "pinyin": "Shù bǎi míng chéngkè zài chēzhàn děngdài lièchē dàodá.",
+              "english": "Hundreds of passengers waited at the station for their train.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2263
+            }
+          ]
+        },
+        {
+          "id": "w-2264",
+          "hanzi": "等候",
+          "pinyin": "děnghòu",
+          "meaning_en": "to wait",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2264-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "请在门口等候。",
+              "pinyin": "Qǐng zài ménkǒu děnghòu.",
+              "english": "Please wait at the entrance.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2264-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员要求大家按顺序等候。",
+              "pinyin": "Gōngzuò rényuán yāoqiú dàjiā àn shùnxù děnghòu.",
+              "english": "Staff asked everyone to wait in line.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2264
+            }
+          ]
+        },
+        {
+          "id": "w-2265",
+          "hanzi": "等于",
+          "pinyin": "děngyú",
+          "meaning_en": "to equal",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2265-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "三加二等于五。",
+              "pinyin": "Sān jiā èr děngyú wǔ.",
+              "english": "Three plus two equals five.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2265-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "计算结果等于原来数字的两倍。",
+              "pinyin": "Jìsuàn jiéguǒ děngyú yuánlái shùzì de liǎng bèi.",
+              "english": "The result equals twice the original number.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2265
+            }
+          ]
+        },
+        {
+          "id": "w-2266",
+          "hanzi": "低头",
+          "pinyin": "dītóu",
+          "meaning_en": "to bow the head",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2266-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你怎么一直低头？",
+              "pinyin": "Nǐ zěnme yìzhí dītóu?",
+              "english": "Why do you keep looking down?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2266-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他听完批评后低头不语。",
+              "pinyin": "Tā tīng wán pīpíng hòu dītóu bù yǔ.",
+              "english": "He lowered his head and said nothing after hearing the criticism.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2266
+            }
+          ]
+        },
+        {
+          "id": "w-2275",
+          "hanzi": "递",
+          "pinyin": "dì",
+          "meaning_en": "to hand over; to pass on; to deliver",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-2275-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把这张纸递给他。",
+              "pinyin": "Bǎ zhè zhāng zhǐ dì gěi tā.",
+              "english": "Hand this sheet of paper to him.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2275-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "护士将检查结果递给了医生。",
+              "pinyin": "Hùshi jiāng jiǎnchá jiéguǒ dì gěi le yīshēng.",
+              "english": "The nurse handed the test results to the doctor.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2275
+            }
+          ]
+        },
+        {
+          "id": "w-1135",
+          "hanzi": "当",
+          "pinyin": "dāng",
+          "meaning_en": "serve as; when",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "preposition"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1135-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你想当老师吗？",
+              "pinyin": "Nǐ xiǎng dāng lǎoshī ma?",
+              "english": "Do you want to be a teacher?",
+              "teaching_note": "Short Anki-focused spoken use of 当; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1135-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他长大后想当医生。",
+              "pinyin": "Tā cháng dà hòu xiǎng dāng yīshēng.",
+              "english": "He wants to be a doctor when he grows up.",
+              "teaching_note": "Plain descriptive or narrative use of 当; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1135
+            }
+          ]
+        },
+        {
+          "id": "w-1177",
+          "hanzi": "对面",
+          "pinyin": "duìmiàn",
+          "meaning_en": "opposite side",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "position-direction",
+          "subtopic_ids": [
+            "position-direction"
+          ],
+          "examples": [
+            {
+              "id": "ex-1177-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我在你对面。",
+              "pinyin": "Wǒ zài nǐ duìmiàn.",
+              "english": "I'm opposite you.",
+              "teaching_note": "Short Anki-focused spoken use of 对面; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1177-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校对面有一家书店。",
+              "pinyin": "Xuéxiào duìmiàn yǒu yì jiā shūdiàn.",
+              "english": "There is a bookshop opposite the school.",
+              "teaching_note": "Plain descriptive or narrative use of 对面; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1177
+            }
+          ]
+        },
+        {
+          "id": "w-1749",
+          "hanzi": "桶",
+          "pinyin": "tǒng",
+          "meaning_en": "bucket; pail",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1749-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这桶水重吗？",
+              "pinyin": "Zhè tǒng shuǐ zhòng ma?",
+              "english": "Is this bucket of water heavy?",
+              "teaching_note": "Short Anki-focused spoken use of 桶; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1749-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他提着一桶水进了屋子。",
+              "pinyin": "Tā tí zhe yì tǒng shuǐ jìn le wūzi.",
+              "english": "He carried a bucket of water into the house.",
+              "teaching_note": "Plain descriptive or narrative use of 桶; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1749
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 达成 (dáchéng)",
+        "explanation": "达成 (dáchéng) means “to reach (an agreement)” (verb).",
+        "example_id": "ex-2212-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 打扮 (dǎban)",
+        "explanation": "打扮 (dǎban) means “to decorate” (verb).",
+        "example_id": "ex-2213-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2212-1",
+      "ex-2213-1",
+      "ex-2214-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What does keeping your head down and waiting lead to according to paragraph 1?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Precious time quietly slipping away.",
+          "explanation": "Paragraph 1 says 反而容易导致宝贵时间悄悄溜走."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 达成, 打破, and 代替 or 导致.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "双方终于打破僵局达成了协议，用合作代替了之前的争论。",
+          "explanation": "Use agreement and contrast verbs."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which verb means \"to pack up (food/luggage)\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "打扮",
+              "pinyin": "dǎban",
+              "meaning_en": "dress up"
+            },
+            {
+              "id": "b",
+              "hanzi": "打包",
+              "pinyin": "dǎbāo",
+              "meaning_en": "pack up"
+            },
+            {
+              "id": "c",
+              "hanzi": "打断",
+              "pinyin": "dǎduàn",
+              "meaning_en": "interrupt"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "打包 means to pack up."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb means \"to replace\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "代替",
+              "pinyin": "dàitì",
+              "meaning_en": "replace"
+            },
+            {
+              "id": "b",
+              "hanzi": "带动",
+              "pinyin": "dàidòng",
+              "meaning_en": "drive/spur"
+            },
+            {
+              "id": "c",
+              "hanzi": "导致",
+              "pinyin": "dǎozhì",
+              "meaning_en": "lead to"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "代替 means to replace."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which verb means \"to hand over / pass\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "挡",
+              "pinyin": "dǎng",
+              "meaning_en": "block"
+            },
+            {
+              "id": "b",
+              "hanzi": "登",
+              "pinyin": "dēng",
+              "meaning_en": "climb/board"
+            },
+            {
+              "id": "c",
+              "hanzi": "递",
+              "pinyin": "dì",
+              "meaning_en": "hand over"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "递 means to hand over or pass."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Wrapping Up Dinner and Waiting for a Friend",
+        "context_en": "Two friends finish a meal, pack leftovers, dress up for a movie, and wait for a friend.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "菜没吃完别浪费，咱们打包带回去吧！对了，你今天打扮得这么精神，一会儿要去看新导演的电影吗？",
+            "pinyin": "Cài méi chīwán bié làngfèi, zánmen dǎbāo dài huíqù ba! Duìle, nǐ jīntiān dǎban de zhème jīngshen, yíhuìr yào qù kàn xīn dǎoyǎn de diànyǐng ma?",
+            "english": "Don’t waste the leftover food—let’s pack it up to take back! By the way, you’re dressed so sharply today—are you going to see the new director’s movie in a bit?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "对呀！不过我先去前台打听一下朋友到了没有，刚才在门口等候了十分钟，他还低头回消息呢。",
+            "pinyin": "Duì ya! Búguò wǒ xiān qù qiántái dǎting yíxià péngyou dào le méiyǒu, gāngcái zài ménkǒu děnghòu le shí fēnzhōng, tā hái dītóu huí xiāoxi ne.",
+            "english": "Yes! First let me ask at the front desk whether my friend arrived—I waited at the entrance for ten minutes just now while he had his head down replying to messages."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "哈哈，别打断他工作啦！对了，听说你们部门和合作方终于达成协议了？",
+            "pinyin": "Hāhā, bié dǎduàn tā gōngzuò la! Duìle, tīngshuō nǐmen bùmén hé hézuòfāng zhōngyú dáchéng xiéyì le?",
+            "english": "Haha, don’t interrupt his work! By the way, I heard your department and the partner finally reached an agreement?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是啊，打破了以前谈不拢的僵局，不仅带动了新业务，也等于给团队吃了一颗定心丸！服务员刚好把打包盒递过来了，咱们走吧。",
+            "pinyin": "Shì a, dǎpò le yǐqián tánbulǒng de jiāngjú, bùjǐn dàidòng le xīn yèwù, yě děngyú gěi tuánduì chī le yì kē dìngxīnwán! Fúwùyuán gānghǎo bǎ dǎbāohé dì guòlái le, zánmen zǒu ba.",
+            "english": "Yes, we broke the earlier deadlock; it not only drove new business, it’s equal to giving the team peace of mind! The server just handed over the takeout box—let’s go."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Reaching agreements and breaking records: 达成 + 协议 / 打破 + 记录",
+          "explanation_en": "Use 达成 + 协议/一致 (\"reach an agreement/consensus\"), 打破 + 记录/沉默 (\"break a record/silence\"), and 导致 + consequence (\"lead to\").",
+          "pattern_hanzi": "达成 + 协议 / 打破 + 记录 / 导致 + <Result>",
+          "pattern_pinyin": "dáchéng + xiéyì / dǎpò + jìlù / dǎozhì + <Result>",
+          "pattern_pseudo_translation": "reach + agreement / break + record / lead to + <Result>",
+          "examples": [
+            {
+              "hanzi": "因为沟通不及时，结果导致双方差点儿没能达成一致。",
+              "pinyin": "Yīnwèi gōutōng bù jíshí, jiéguǒ dǎozhì shuāngfāng chàdiǎnr méi néng dáchéng yízhì.",
+              "english": "Because communication wasn’t timely, it nearly led to both sides failing to reach consensus."
+            },
+            {
+              "hanzi": "这位年轻选手今年打破了保持十年的跳高纪录。",
+              "pinyin": "Zhè wèi niánqīng xuǎnshǒu jīnnián dǎpò le bǎochí shí nián de tiàogāo jìlù.",
+              "english": "This young athlete broke the ten-year high-jump record this year."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Replacing, treating as, and equaling: 代替 / 当成 / 等于",
+          "explanation_en": "Use A 代替 B (\"A replaces B\"), 把 A 当成 B (\"regard A as B\"), and A 等于 B (\"A equals / is equivalent to B\").",
+          "pattern_hanzi": "<A> + 代替 + <B> / 把 + <A> + 当成 + <B> / <A> + 等于 + <B>",
+          "pattern_pinyin": "<A> + dàitì + <B> / bǎ + <A> + dàngchéng + <B> / <A> + děngyú + <B>",
+          "pattern_pseudo_translation": "<A> + replaces + <B> / treat + <A> + as + <B> / <A> + equals + <B>",
+          "examples": [
+            {
+              "hanzi": "机器可以代替人工完成重复工作，但不能代替人的思考。",
+              "pinyin": "Jīqì kěyǐ dàitì réngōng wánchéng chóngfù gōngzuò, dàn bù néng dàitì rén de sīkǎo.",
+              "english": "Machines can replace manual labor for repetitive tasks, but cannot replace human thinking."
+            },
+            {
+              "hanzi": "他把图书馆当成第二个家，每天都在那儿学习。",
+              "pinyin": "Tā bǎ túshūguǎn dàngchéng dì-èr ge jiā, měitiān dōu zài nàr xuéxí.",
+              "english": "He treats the library as a second home and studies there every day."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 挡, 倒, 登, 代, and 带动.",
+        "model": {
+          "hanzi": "前面有棵大树挡住了视线，往旁边走两步就看清了。",
+          "pinyin": "Qiánmiàn yǒu kē dàshù dǎngzhù le shìxiàn, wǎng pángbiān zǒu liǎng bù jiù kànqīng le.",
+          "english": "A big tree ahead blocks the view—take two steps to the side and you’ll see clearly."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say be careful—the slippery floor nearly made the bike fall over.",
+            "model_answer": {
+              "hanzi": "地面太滑了，自行车差点儿倒在地上。",
+              "pinyin": "Dìmiàn tài huá le, zìxíngchē chàdiǎnr dǎo zài dìshang.",
+              "english": "The ground was too slippery—the bicycle nearly fell to the ground."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say on weekends many people climb the mountain to enjoy fresh air.",
+            "model_answer": {
+              "hanzi": "周末很多市民去登山呼吸新鲜空气。",
+              "pinyin": "Zhōumò hěn duō shìmín qù dēngshān hūxī xīnxiān kōngqì.",
+              "english": "On weekends many citizens go mountain-climbing to breathe fresh air."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say please pass my regards to your parents on my behalf.",
+            "model_answer": {
+              "hanzi": "请代我向你父母问好！",
+              "pinyin": "Qǐng dài wǒ xiàng nǐ fùmǔ wènhǎo!",
+              "english": "Please give my regards to your parents on my behalf!"
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Breaking Old Habits to Move Forward",
+        "paragraphs": [
+          {
+            "hanzi": "人们在学习或工作中，常常把“等待好时机”当成拖延的借口。实际上，一直低头观望并不会自动带来机会，反而容易导致宝贵时间悄悄溜走。",
+            "pinyin": "Rénmen zài xuéxí huò gōngzuò zhōng, chángcháng bǎ \"děngdài hǎo shíjī\" dàngchéng tuōyán de jièkǒu. Shíjìshàng, yìzhí dītóu guānwàng bìng bú huì zìdòng dàilái jīhuì, fǎn’ér róngyì dǎozhì bǎoguì shíjiān qiāoqiāo liūzǒu.",
+            "english": "In study or work, people often treat \"waiting for the right moment\" as an excuse for procrastination. Actually, keeping your head down and waiting won’t automatically bring opportunities—instead it easily causes precious time to slip away."
+          },
+          {
+            "hanzi": "有时候，主动迈出第一步，就像有人在前头带动一样，能帮你打破眼前的僵局。与其站在门外犹豫等候，不如勇敢推开门去打听、去尝试，用行动代替空想，往往就等于离成功更近了一步。",
+            "pinyin": "Yǒu shíhou, zhǔdòng màichū dì-yī bù, jiù xiàng yǒu rén zài qiántou dàidòng yíyàng, néng bāng nǐ dǎpò yǎnqián de jiāngjú. Yǔqí zhàn zài ménwài yóuyù děnghòu, bùrú yǒnggǎn tuīkāi mén qù dǎting, qù chángshì, yòng xíngdòng dàitì kōngxiǎng, wǎngwǎng jiù děngyú lí chénggōng gèng jìn le yí bù.",
+            "english": "Sometimes taking the first step proactively, like someone leading from ahead, helps you break the deadlock before you. Rather than standing outside hesitating and waiting, open the door to inquire and try—replacing empty daydreaming with action often equals taking a step closer to success."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What do people often use as an excuse for procrastination?",
+            "answer_en": "\"Waiting for the right moment\" (等待好时机)."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What does replacing empty daydreaming with action often equal?",
+            "answer_en": "Getting one step closer to success (离成功更近了一步)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe a time you asked around or broke a habit using 打听, 打破, and 代替.",
+          "model_answer": {
+            "hanzi": "搬到新社区后我四处打听哪儿能学书法，终于打破了下班只看手机的习惯，用练字代替刷视频。",
+            "pinyin": "Bāndào xīn shèqū hòu wǒ sìchù dǎting nǎr néng xué shūfǎ, zhōngyú dǎpò le xiàbān zhǐ kàn shǒujī de xíguàn, yòng liànzì dàitì shuā shìpín.",
+            "english": "After moving to a new neighborhood I asked around where to learn calligraphy, finally broke my habit of staring at my phone after work, and replaced scrolling videos with calligraphy."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Talk about reaching an agreement or waiting for someone using 达成, 等候, and 递.",
+          "model_answer": {
+            "hanzi": "我们在大厅等候了一会儿，双方很快达成合作，经理笑着把合同递了过来。",
+            "pinyin": "Wǒmen zài dàtīng děnghòu le yíhuìr, shuāngfāng hěn kuài dáchéng hézuò, jīnglǐ xiàozhe bǎ hétóng dì le guòlái.",
+            "english": "We waited in the lobby for a moment; both sides quickly reached cooperation, and the manager smiled and handed over the contract."
+          }
+        }
+      ],
+      "common_pitfall": "倒 is dǎo (3rd tone) for \"fall over / collapse\" (摔倒, 倒闭), and dào (4th tone) for \"pour / invert / actually\" (倒茶, 倒车).",
+      "pronunciation_focus": "打扮 (dǎban) and 打听 (dǎting) end in neutral tones; 当成 is dàngchéng (4th + 2nd).",
+      "review": {
+        "can_do": [
+          "Use 达成, 打破, 导致, and 等于 in reasoning.",
+          "Contrast 代替 and 当成.",
+          "Use everyday verbs 打扮, 打包, 打断, 打听, 挡, 登, 等待, 等候, 低头, and 递."
+        ],
+        "entry_ids": [
+          2212,
+          2213,
+          2214,
+          2215,
+          2216,
+          2217,
+          2233,
+          2235,
+          2236,
+          2249,
+          2250,
+          2251,
+          2253,
+          2254,
+          2255,
+          2260,
+          2263,
+          2264,
+          2265,
+          2266,
+          2275
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-daily-actions-part-4--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-daily-actions-part-4--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-daily-actions-part-4--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-daily-actions-part-4--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Reaching agreements and breaking records: 达成 + 协议 / 打破 + 记录",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-4--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Replacing, treating as, and equaling: 代替 / 当成 / 等于",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-daily-actions-part-4--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-daily-actions-part-4--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say be careful—the slippery floor nearly made the bike fall over.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-4--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say on weekends many people climb the mountain to enjoy fresh air.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-4--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say please pass my regards to your parents on my behalf.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-daily-actions-part-4--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-daily-actions-part-4--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What do people often use as an excuse for procrastination?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-4--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What does replacing empty daydreaming with action often equal?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-daily-actions-part-4--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-daily-actions-part-4--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe a time you asked around or broke a habit using 打听, 打破, and 代替.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-4--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Talk about reaching an agreement or waiting for someone using 达成, 等候, and 递.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-daily-actions-part-4--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-daily-actions-part-4--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-daily-actions-part-4--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-daily-actions-part-4--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-4--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-4--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to pack up (food/luggage)\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-4--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to replace\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-daily-actions-part-4--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to hand over / pass\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-daily-actions-part-4--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-daily-actions-part-4--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 24
+}

@@ -1,0 +1,1951 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-health-nutrition-and-recovery",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Health Care, Habits & Recovery",
+    "subtitle": "Diagnosis, treatment, traditional medicine, nutrition, and prevention",
+    "description": "Talk about sleep, pain, physical strength, stomach and digestion, teeth, eyes, psychology, medicine, diagnosis, treatment, and traditional Chinese medicine.",
+    "slug": "hsk5-health-nutrition-and-recovery"
+  },
+  "classification": {
+    "primary_topic_id": "health-wellbeing",
+    "topic_ids": [
+      "health-wellbeing"
+    ],
+    "tags": [
+      "health",
+      "medicine",
+      "prevention"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Name body parts and states: 睡眠, 疼痛, 体力, 痛苦, 胃, 消化, 心理, 牙齿, 眼, 眼泪, and 嘴巴.",
+    "Discuss medicine, prevention, and TCM: 药品, 药物, 医疗, 医学, 营养, 预防, 诊断, 治疗, 中药, and 中医."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "东": "Characters:东",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "丰": "Characters:丰",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "久": "Characters:久",
+    "么": "Characters:么",
+    "之": "Characters:之",
+    "乐": "Characters:乐",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "了": "Characters:了",
+    "于": "Characters:于",
+    "五": "Characters:五",
+    "些": "Characters:些",
+    "亲": "Characters:亲",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "休": "Characters:休",
+    "传": "Characters:传",
+    "但": "Characters:但",
+    "体": "Characters:体",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "供": "Characters:供",
+    "促": "Characters:促",
+    "保": "Characters:保",
+    "健": "Characters:健",
+    "儿": "Characters:儿",
+    "充": "Characters:充",
+    "先": "Characters:先",
+    "八": "Characters:八",
+    "公": "Characters:公",
+    "共": "Characters:共",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "养": "Characters:养",
+    "农": "Characters:农",
+    "冷": "Characters:冷",
+    "准": "Characters:准",
+    "减": "Characters:减",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "初": "Characters:初",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "制": "Characters:制",
+    "刷": "Characters:刷",
+    "刺": "Characters:刺",
+    "前": "Characters:前",
+    "副": "Characters:副",
+    "力": "Characters:力",
+    "办": "Characters:办",
+    "功": "Characters:功",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "化": "Characters:化",
+    "医": "Characters:医",
+    "十": "Characters:十",
+    "单": "Characters:单",
+    "卫": "Characters:卫",
+    "历": "Characters:历",
+    "压": "Characters:压",
+    "去": "Characters:去",
+    "又": "Characters:又",
+    "及": "Characters:及",
+    "双": "Characters:双",
+    "受": "Characters:受",
+    "另": "Characters:另",
+    "可": "Characters:可",
+    "史": "Characters:史",
+    "吃": "Characters:吃",
+    "各": "Characters:各",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "含": "Characters:含",
+    "听": "Characters:听",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "响": "Characters:响",
+    "善": "Characters:善",
+    "嘴": "Characters:嘴",
+    "嚼": "Characters:嚼",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "均": "Characters:均",
+    "基": "Characters:基",
+    "处": "Characters:处",
+    "备": "Characters:备",
+    "复": "Characters:复",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "夫": "Characters:夫",
+    "失": "Characters:失",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "妥": "Characters:妥",
+    "子": "Characters:子",
+    "存": "Characters:存",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "富": "Characters:富",
+    "对": "Characters:对",
+    "导": "Characters:导",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "屏": "Characters:屏",
+    "巴": "Characters:巴",
+    "巾": "Characters:巾",
+    "带": "Characters:带",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "幕": "Characters:幕",
+    "干": "Characters:干",
+    "平": "Characters:平",
+    "并": "Characters:并",
+    "应": "Characters:应",
+    "康": "Characters:康",
+    "开": "Characters:开",
+    "张": "Characters:张",
+    "强": "Characters:强",
+    "当": "Characters:当",
+    "影": "Characters:影",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "律": "Characters:律",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忙": "Characters:忙",
+    "快": "Characters:快",
+    "忽": "Characters:忽",
+    "怎": "Characters:怎",
+    "急": "Characters:急",
+    "息": "Characters:息",
+    "悠": "Characters:悠",
+    "患": "Characters:患",
+    "情": "Characters:情",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "慢": "Characters:慢",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "手": "Characters:手",
+    "才": "Characters:才",
+    "打": "Characters:打",
+    "护": "Characters:护",
+    "持": "Characters:持",
+    "指": "Characters:指",
+    "据": "Characters:据",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "擦": "Characters:擦",
+    "改": "Characters:改",
+    "效": "Characters:效",
+    "散": "Characters:散",
+    "断": "Characters:断",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "旅": "Characters:旅",
+    "无": "Characters:无",
+    "日": "Characters:日",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "易": "Characters:易",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "显": "Characters:显",
+    "晚": "Characters:晚",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "期": "Characters:期",
+    "杂": "Characters:杂",
+    "村": "Characters:村",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "果": "Characters:果",
+    "查": "Characters:查",
+    "样": "Characters:样",
+    "根": "Characters:根",
+    "案": "Characters:案",
+    "检": "Characters:检",
+    "次": "Characters:次",
+    "步": "Characters:步",
+    "段": "Characters:段",
+    "母": "Characters:母",
+    "每": "Characters:每",
+    "沙": "Characters:沙",
+    "沛": "Characters:沛",
+    "没": "Characters:没",
+    "治": "Characters:治",
+    "法": "Characters:法",
+    "注": "Characters:注",
+    "泪": "Characters:泪",
+    "洗": "Characters:洗",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "消": "Characters:消",
+    "清": "Characters:清",
+    "温": "Characters:温",
+    "满": "Characters:满",
+    "激": "Characters:激",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "牙": "Characters:牙",
+    "物": "Characters:物",
+    "特": "Characters:特",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "甚": "Characters:甚",
+    "甜": "Characters:甜",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "疗": "Characters:疗",
+    "疼": "Characters:疼",
+    "疾": "Characters:疾",
+    "病": "Characters:病",
+    "痛": "Characters:痛",
+    "的": "Characters:的",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "眠": "Characters:眠",
+    "眼": "Characters:眼",
+    "着": "Characters:着",
+    "睛": "Characters:睛",
+    "睡": "Characters:睡",
+    "研": "Characters:研",
+    "础": "Characters:础",
+    "确": "Characters:确",
+    "神": "Characters:神",
+    "种": "Characters:种",
+    "究": "Characters:究",
+    "童": "Characters:童",
+    "等": "Characters:等",
+    "简": "Characters:简",
+    "算": "Characters:算",
+    "管": "Characters:管",
+    "类": "Characters:类",
+    "精": "Characters:精",
+    "纸": "Characters:纸",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "统": "Characters:统",
+    "绪": "Characters:绪",
+    "维": "Characters:维",
+    "缓": "Characters:缓",
+    "老": "Characters:老",
+    "者": "Characters:者",
+    "肠": "Characters:肠",
+    "胃": "Characters:胃",
+    "能": "Characters:能",
+    "脸": "Characters:脸",
+    "腿": "Characters:腿",
+    "自": "Characters:自",
+    "至": "Characters:至",
+    "舒": "Characters:舒",
+    "良": "Characters:良",
+    "色": "Characters:色",
+    "节": "Characters:节",
+    "苦": "Characters:苦",
+    "药": "Characters:药",
+    "营": "Characters:营",
+    "藏": "Characters:藏",
+    "行": "Characters:行",
+    "衡": "Characters:衡",
+    "西": "Characters:西",
+    "要": "Characters:要",
+    "规": "Characters:规",
+    "视": "Characters:视",
+    "觉": "Characters:觉",
+    "解": "Characters:解",
+    "订": "Characters:订",
+    "认": "Characters:认",
+    "让": "Characters:让",
+    "论": "Characters:论",
+    "证": "Characters:证",
+    "诊": "Characters:诊",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "调": "Characters:调",
+    "走": "Characters:走",
+    "越": "Characters:越",
+    "足": "Characters:足",
+    "路": "Characters:路",
+    "身": "Characters:身",
+    "轻": "Characters:轻",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "适": "Characters:适",
+    "途": "Characters:途",
+    "通": "Characters:通",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "酸": "Characters:酸",
+    "醒": "Characters:醒",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "钟": "Characters:钟",
+    "错": "Characters:错",
+    "长": "Characters:长",
+    "闭": "Characters:闭",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "防": "Characters:防",
+    "阵": "Characters:阵",
+    "院": "Characters:院",
+    "零": "Characters:零",
+    "需": "Characters:需",
+    "静": "Characters:静",
+    "非": "Characters:非",
+    "音": "Characters:音",
+    "须": "Characters:须",
+    "顾": "Characters:顾",
+    "预": "Characters:预",
+    "题": "Characters:题",
+    "食": "Characters:食",
+    "餐": "Characters:餐",
+    "饭": "Characters:饭",
+    "饮": "Characters:饮",
+    "饱": "Characters:饱",
+    "馆": "Characters:馆",
+    "首": "Characters:首",
+    "齿": "Characters:齿"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Second HSK 5 health lesson covering 21 medical, anatomical, and wellness terms.",
+      "focus": "Contrast 预防 (\"prevent\" disease) with 治疗 (\"treat/cure\" illness) and 诊断 (\"diagnose\"), plus 疼痛 (\"physical pain/ache\") vs. 痛苦 (\"suffering/agony\")."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-3073",
+          "hanzi": "睡眠",
+          "pinyin": "shuìmián",
+          "meaning_en": "sleep",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3073-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我昨晚睡眠不好。",
+              "pinyin": "Wǒ zuó wǎn shuìmián bù hǎo.",
+              "english": "I didn't sleep well last night.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3073-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "良好的睡眠有助于保持身体健康。",
+              "pinyin": "Liánghǎo de shuìmián yǒuzhùyú bǎochí shēntǐ jiànkāng.",
+              "english": "Good sleep helps maintain physical health.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3073
+            }
+          ]
+        },
+        {
+          "id": "w-3112",
+          "hanzi": "疼痛",
+          "pinyin": "téngtòng",
+          "meaning_en": "pain",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3112-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "疼痛减轻了吗？",
+              "pinyin": "Téngtòng jiǎnqīng le ma?",
+              "english": "Has the pain eased?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3112-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医生通过治疗缓解了患者的疼痛。",
+              "pinyin": "Yīshēng tōngguò zhìliáo huǎnjiě le huàn zhě de téngtòng.",
+              "english": "The doctor relieved the patient's pain through treatment.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3112
+            }
+          ]
+        },
+        {
+          "id": "w-3120",
+          "hanzi": "体力",
+          "pinyin": "tǐlì",
+          "meaning_en": "physical strength",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3120-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我今天没什么体力。",
+              "pinyin": "Wǒ jīntiān méi shénme tǐlì.",
+              "english": "I have little physical energy today.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3120-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "长途旅行需要一定的体力。",
+              "pinyin": "Chángtú lǚxíng xūyào yídìng de tǐlì.",
+              "english": "Long journeys require a certain level of stamina.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3120
+            }
+          ]
+        },
+        {
+          "id": "w-3146",
+          "hanzi": "痛苦",
+          "pinyin": "tòngkǔ",
+          "meaning_en": "pain",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3146-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他现在很痛苦。",
+              "pinyin": "Tā xiànzài hěn tòngkǔ.",
+              "english": "He is suffering a lot right now.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3146-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "长期失眠给患者带来了很大痛苦。",
+              "pinyin": "Chángqī shīmián gěi huàn zhě dài lái le hěn dà tòngkǔ.",
+              "english": "Long-term insomnia caused the patient considerable suffering.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3146
+            }
+          ]
+        },
+        {
+          "id": "w-3197",
+          "hanzi": "胃",
+          "pinyin": "wèi",
+          "meaning_en": "stomach",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3197-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我胃有点儿疼。",
+              "pinyin": "Wǒ wèi yǒudiǎnr téng.",
+              "english": "My stomach hurts a little.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3197-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "长期饮食不规律可能影响胃的健康。",
+              "pinyin": "Chángqī yǐnshí bù guīlǜ kěnéng yǐngxiǎng wèi de jiànkāng.",
+              "english": "Irregular eating habits over time may harm stomach health.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3197
+            }
+          ]
+        },
+        {
+          "id": "w-3264",
+          "hanzi": "消化",
+          "pinyin": "xiāohuà",
+          "meaning_en": "to digest (food)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3264-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "饭后散步帮助消化。",
+              "pinyin": "Fàn hòu sànbù bāngzhù xiāohuà.",
+              "english": "A walk after eating helps digestion.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3264-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "胃里的食物需要一段时间才能消化。",
+              "pinyin": "Wèi lǐ de shíwù xūyào yī duàn shíjiān cái néng xiāohuà.",
+              "english": "Food in the stomach takes time to digest.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3264
+            }
+          ]
+        },
+        {
+          "id": "w-3276",
+          "hanzi": "心理",
+          "pinyin": "xīnlǐ",
+          "meaning_en": "psychology",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3276-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "最近心理压力大吗？",
+              "pinyin": "Zuìjìn xīnlǐ yālì dà ma?",
+              "english": "Have you been under much psychological stress lately?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3276-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "良好的休息习惯有助于心理健康。",
+              "pinyin": "Liánghǎo de xiūxi xíguàn yǒuzhùyú xīnlǐ jiànkāng.",
+              "english": "Good rest habits support psychological well-being.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3276
+            }
+          ]
+        },
+        {
+          "id": "w-3324",
+          "hanzi": "牙齿",
+          "pinyin": "yáchǐ",
+          "meaning_en": "tooth",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3324-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我的牙齿有点疼。",
+              "pinyin": "Wǒ de yáchǐ yǒu diǎn téng.",
+              "english": "My tooth hurts a little.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3324-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医生提醒孩子注意保护牙齿。",
+              "pinyin": "Yīshēng tíxǐng háizi zhùyì bǎohù yáchǐ.",
+              "english": "Doctors remind children to take care of their teeth.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3324
+            }
+          ]
+        },
+        {
+          "id": "w-3330",
+          "hanzi": "眼",
+          "pinyin": "yǎn",
+          "meaning_en": "eye",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "classifier"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3330-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你眼里进沙子了？",
+              "pinyin": "Nǐ yǎn lǐ jìn shāzi le?",
+              "english": "Did sand get into your eye?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3330-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他闭上双眼，安静地听着音乐。",
+              "pinyin": "Tā bì shàng shuāng yǎn, ānjìng de tīngzhe yīnyuè.",
+              "english": "He closed both eyes and listened quietly to music.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3330
+            }
+          ]
+        },
+        {
+          "id": "w-3331",
+          "hanzi": "眼泪",
+          "pinyin": "yǎnlèi",
+          "meaning_en": "tears",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3331-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "她眼泪都出来了。",
+              "pinyin": "Tā yǎnlèi dōu chūlái le.",
+              "english": "Tears welled up in her eyes.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3331-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "听到好消息，母亲激动得流下了眼泪。",
+              "pinyin": "Tīng dào hǎo xiāoxi, mǔqīn jīdòng de liú xià le yǎnlèi.",
+              "english": "The mother shed tears of emotion after hearing the good news.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3331
+            }
+          ]
+        },
+        {
+          "id": "w-3338",
+          "hanzi": "药品",
+          "pinyin": "yàopǐn",
+          "meaning_en": "medicaments",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3338-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这些药品需要冷藏吗？",
+              "pinyin": "Zhèxiē yàopǐn xūyào lěng cáng ma?",
+              "english": "Do these medicines need refrigeration?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3338-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医院必须妥善保存各类药品。",
+              "pinyin": "Yīyuàn bìxū tuǒ shàn bǎocún gè lèi yàopǐn.",
+              "english": "Hospitals must store medicines properly.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3338
+            }
+          ]
+        },
+        {
+          "id": "w-3339",
+          "hanzi": "药物",
+          "pinyin": "yàowù",
+          "meaning_en": "medicaments",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3339-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这种药物有什么作用？",
+              "pinyin": "Zhè zhǒng yàowù yǒu shénme zuòyòng?",
+              "english": "What does this medication do?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3339-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "使用药物之前，应认真阅读相关说明。",
+              "pinyin": "Shǐyòng yàowù zhīqián, yīng rènzhēn yuèdú xiāngguān shuōmíng.",
+              "english": "Read the instructions carefully before taking medication.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3339
+            }
+          ]
+        },
+        {
+          "id": "w-3352",
+          "hanzi": "医疗",
+          "pinyin": "yīliáo",
+          "meaning_en": "medical treatment",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3352-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里的医疗条件好吗？",
+              "pinyin": "Zhèlǐ de yīliáo tiáojiàn hǎo ma?",
+              "english": "Are healthcare services good here?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3352-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "改善农村医疗服务有助于促进公共健康。",
+              "pinyin": "Gǎishàn nóngcūn yīliáo fúwù yǒuzhùyú cùjìn gōnggòng jiànkāng.",
+              "english": "Improving rural healthcare services helps promote public health.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3352
+            }
+          ]
+        },
+        {
+          "id": "w-3353",
+          "hanzi": "医学",
+          "pinyin": "yīxué",
+          "meaning_en": "medicine",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3353-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你打算学医学吗？",
+              "pinyin": "Nǐ dǎsuàn xué yīxué ma?",
+              "english": "Are you planning to study medicine?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3353-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医学研究为疾病治疗提供了新的方法。",
+              "pinyin": "Yīxué yánjiū wèi jíbìng zhìliáo tígōng le xīn de fāngfǎ.",
+              "english": "Medical research has offered new ways to treat diseases.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3353
+            }
+          ]
+        },
+        {
+          "id": "w-3380",
+          "hanzi": "营养",
+          "pinyin": "yíngyǎng",
+          "meaning_en": "nutrition",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3380-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这种食品营养丰富吗？",
+              "pinyin": "Zhè zhǒng shípǐn yíngyǎng fēngfù ma?",
+              "english": "Is this food nutritious?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3380-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "均衡的营养对儿童成长十分重要。",
+              "pinyin": "Jūn héng de yíngyǎng duì értóng chéngzhǎng shífēn zhòngyào.",
+              "english": "Balanced nutrition is very important for children's growth.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3380
+            }
+          ]
+        },
+        {
+          "id": "w-3425",
+          "hanzi": "预防",
+          "pinyin": "yùfáng",
+          "meaning_en": "to prevent",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3425-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "怎么预防流感？",
+              "pinyin": "Zěnme yùfáng liúgǎn?",
+              "english": "How can we prevent flu?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3425-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "保持良好卫生习惯有助于预防疾病。",
+              "pinyin": "Bǎochí liánghǎo wèishēng xíguàn yǒuzhùyú yùfáng jíbìng.",
+              "english": "Good hygiene practices help prevent illness.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3425
+            }
+          ]
+        },
+        {
+          "id": "w-3486",
+          "hanzi": "诊断",
+          "pinyin": "zhěnduàn",
+          "meaning_en": "to diagnose",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3486-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "医生诊断出什么问题了？",
+              "pinyin": "Yīshēng zhěnduàn chū shénme wèntí le?",
+              "english": "What did the doctor diagnose?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3486-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医生根据检查结果作出了初步诊断。",
+              "pinyin": "Yīshēng gēnjù jiǎnchá jiéguǒ zuòchū le chū bù zhěnduàn.",
+              "english": "The doctor made a preliminary diagnosis based on the test results.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3486
+            }
+          ]
+        },
+        {
+          "id": "w-3517",
+          "hanzi": "治疗",
+          "pinyin": "zhìliáo",
+          "meaning_en": "to treat (an illness)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3517-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这病可以治疗吗？",
+              "pinyin": "Zhè bìng kěyǐ zhìliáo ma?",
+              "english": "Can this illness be treated?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3517-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医生为患者制订了适当的治疗方案。",
+              "pinyin": "Yīshēng wèi huàn zhě zhìdìng le shìdàng de zhìliáo fāng'àn.",
+              "english": "The doctor developed a suitable treatment plan for the patient.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3517
+            }
+          ]
+        },
+        {
+          "id": "w-3527",
+          "hanzi": "中药",
+          "pinyin": "zhōngyào",
+          "meaning_en": "traditional Chinese medicine",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3527-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你吃过中药吗？",
+              "pinyin": "Nǐ chī guo zhōngyào ma?",
+              "english": "Have you taken traditional Chinese medicine?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3527-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "部分患者在医生指导下使用中药。",
+              "pinyin": "Bùfen huàn zhě zài yīshēng zhǐdǎo xià shǐyòng zhōngyào.",
+              "english": "Some patients use traditional Chinese medicine under medical supervision.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3527
+            }
+          ]
+        },
+        {
+          "id": "w-3528",
+          "hanzi": "中医",
+          "pinyin": "zhōngyī",
+          "meaning_en": "traditional Chinese medical science",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3528-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你想学中医吗？",
+              "pinyin": "Nǐ xiǎng xué zhōngyī ma?",
+              "english": "Do you want to study traditional Chinese medicine?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3528-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "中医在中国有悠久的历史。",
+              "pinyin": "Zhōngyī zài Zhōngguó yǒu yōujiǔ de lìshǐ.",
+              "english": "Traditional Chinese medicine has a long history in China.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3528
+            }
+          ]
+        },
+        {
+          "id": "w-3594",
+          "hanzi": "嘴巴",
+          "pinyin": "zuǐba",
+          "meaning_en": "mouth",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3594-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "张开嘴巴。",
+              "pinyin": "Zhāng kāi zuǐba.",
+              "english": "Open your mouth.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3594-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "孩子吃饱后，用纸巾擦了擦嘴巴。",
+              "pinyin": "Háizi chībǎo hòu, yòng zhǐjīn cā le cā zuǐba.",
+              "english": "After eating his fill, the child wiped his mouth with a tissue.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3594
+            }
+          ]
+        },
+        {
+          "id": "w-1131",
+          "hanzi": "大夫",
+          "pinyin": "dàifu",
+          "meaning_en": "doctor (colloquial)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1131-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "大夫在吗？",
+              "pinyin": "Dàifu zài ma?",
+              "english": "Is the doctor here?",
+              "teaching_note": "Short Anki-focused spoken use of 大夫; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1131-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "大夫让病人多休息。",
+              "pinyin": "Dàifu ràng bìngrén duō xiūxi.",
+              "english": "The doctor told the patient to rest more.",
+              "teaching_note": "Plain descriptive or narrative use of 大夫; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1131
+            }
+          ]
+        },
+        {
+          "id": "w-1750",
+          "hanzi": "痛",
+          "pinyin": "tòng",
+          "meaning_en": "painful; sore",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "adverb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1750-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里很痛。",
+              "pinyin": "Zhèlǐ hěn tòng.",
+              "english": "It hurts here.",
+              "teaching_note": "Short Anki-focused spoken use of 痛; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1750-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他的腿很痛，不能走路。",
+              "pinyin": "Tā de tuǐ hěn tòng, bù néng zǒulù.",
+              "english": "His leg hurts and he can't walk.",
+              "teaching_note": "Plain descriptive or narrative use of 痛; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1750
+            }
+          ]
+        },
+        {
+          "id": "w-1772",
+          "hanzi": "卫生",
+          "pinyin": "wèishēng",
+          "meaning_en": "hygiene; health; sanitary",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1772-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个饭馆卫生吗？",
+              "pinyin": "Zhège fànguǎn wèishēng ma?",
+              "english": "Is this restaurant hygienic?",
+              "teaching_note": "Short Anki-focused spoken use of 卫生; editorial revision, not independently native-certified."
+            },
+            {
+              "id": "ex-1772-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "吃饭前洗手是好习惯，也很卫生。",
+              "pinyin": "Chī fàn qián xǐ shǒu shì hǎo xíguàn, yě hěn wèishēng.",
+              "english": "Washing hands before meals is a good, hygienic habit.",
+              "teaching_note": "Plain descriptive or narrative use of 卫生; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1772
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 睡眠 (shuìmián)",
+        "explanation": "睡眠 (shuìmián) means “sleep” (noun).",
+        "example_id": "ex-3073-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 疼痛 (téngtòng)",
+        "explanation": "疼痛 (téngtòng) means “pain” (adjective).",
+        "example_id": "ex-3112-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-3073-1",
+      "ex-3112-1",
+      "ex-3120-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What benefit comes from following the daily prevention habits in paragraph 2?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Naturally needing fewer medications and filling every day with vitality.",
+          "explanation": "Paragraph 2 ends with 自然能少吃药物，让每一天都充满活力."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 预防, 睡眠, and 营养 or 消化.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "保证充足睡眠、注意饮食营养和肠胃消化，是预防疾病最简单的办法。",
+          "explanation": "Use wellness and prevention terms."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which verb means \"to prevent\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "诊断",
+              "pinyin": "zhěnduàn",
+              "meaning_en": "diagnose"
+            },
+            {
+              "id": "b",
+              "hanzi": "预防",
+              "pinyin": "yùfáng",
+              "meaning_en": "prevent"
+            },
+            {
+              "id": "c",
+              "hanzi": "治疗",
+              "pinyin": "zhìliáo",
+              "meaning_en": "treat"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "预防 means to prevent."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb means \"to digest (food)\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "消化",
+              "pinyin": "xiāohuà",
+              "meaning_en": "digest"
+            },
+            {
+              "id": "b",
+              "hanzi": "营养",
+              "pinyin": "yíngyǎng",
+              "meaning_en": "nutrition"
+            },
+            {
+              "id": "c",
+              "hanzi": "睡眠",
+              "pinyin": "shuìmián",
+              "meaning_en": "sleep"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "消化 means to digest."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which noun means \"tooth / teeth\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "嘴巴",
+              "pinyin": "zuǐba",
+              "meaning_en": "mouth"
+            },
+            {
+              "id": "b",
+              "hanzi": "牙齿",
+              "pinyin": "yáchǐ",
+              "meaning_en": "tooth"
+            },
+            {
+              "id": "c",
+              "hanzi": "胃",
+              "pinyin": "wèi",
+              "meaning_en": "stomach"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "牙齿 means tooth or teeth."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Visiting a Traditional Chinese Medicine Clinic",
+        "context_en": "Two friends talk about stomach digestion, seeing a TCM doctor, and preventive wellness.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "你最近脸色好多了！前阵子老说胃不舒服、吃东西不好消化，后来怎么治疗的？",
+            "pinyin": "Nǐ zuìjìn liǎnsè hǎo duō le! Qiánzhènzi lǎo shuō wèi bù shūfu, chī dōngxi bù hǎo xiāohuà, hòulái zěnme zhìliáo de?",
+            "english": "Your complexion looks much better lately! A while ago you kept saying your stomach was upset and digestion was poor—how did you treat it?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "我去看了中医！老中医诊断说主要是压力大加上三餐不规律，给我开了几副温和的中药，疼痛很快就减轻了。",
+            "pinyin": "Wǒ qù kàn le Zhōngyī! Lǎo Zhōngyī zhěnduàn shuō zhǔyào shì yālì dà jiāshàng sāncān bù guīlǜ, gěi wǒ kāi le jǐ fù wēnhé de zhōngyào, téngtòng hěn kuài jiù jiǎnqīng le.",
+            "english": "I saw a traditional Chinese medicine doctor! The doctor diagnosed that it was mainly high stress plus irregular meals, and prescribed gentle herbal medicine—the pain eased quickly."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "真管用！听说现代医学和中医都特别强调“预防为主”，平时注意营养和睡眠，能少受很多痛苦。",
+            "pinyin": "Zhēn guǎnyòng! Tīngshuō xiàndài yīxué hé Zhōngyī dōu tèbié qiángdiào \"yùfáng wéizhǔ\", píngshí zhùyì yíngyǎng hé shuìmián, néng shǎo shòu hěn duō tòngkǔ.",
+            "english": "Really effective! I heard both modern medicine and TCM emphasize \"prevention first\"—paying attention to nutrition and sleep spares you a lot of suffering."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "没错！另外心理健康也别忽视，每天保持好心情、早晚刷牙保护牙齿，体力自然天天充沛！",
+            "pinyin": "Méicuò! Lìngwài xīnlǐ jiànkāng yě bié hūshì, měitiān bǎochí hǎo xīnqíng, zǎowǎn shuāyá bǎohù yáchǐ, tǐlì zìrán tiāntiān chōngpèi!",
+            "english": "Right! Also don’t neglect mental health—keeping a good mood daily and brushing morning and night to protect your teeth naturally keeps your energy full every day!"
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Medical stages: 预防 -> 诊断 -> 治疗",
+          "explanation_en": "Use 预防 + 疾病 (\"prevent illness\"), 诊断 + 病情 (\"diagnose\"), and 接受 + 治疗 / 用 + 药物 + 治疗 (\"receive treatment / treat with medicine\").",
+          "pattern_hanzi": "预防 + 疾病 / 医生 + 诊断 / 接受 + 治疗",
+          "pattern_pinyin": "yùfáng + jíbìng / yīshēng + zhěnduàn / jiēshòu + zhìliáo",
+          "pattern_pseudo_translation": "prevent + illness / doctor + diagnose / receive + treatment",
+          "examples": [
+            {
+              "hanzi": "定期体检有助于早期诊断和及时治疗。",
+              "pinyin": "Dìngqī tǐjiǎn yǒuzhùyú zǎoqī zhěnduàn hé jíshí zhìliáo.",
+              "english": "Regular checkups help early diagnosis and timely treatment."
+            },
+            {
+              "hanzi": "家里常备一些基础药品，但服用药物前要看清说明。",
+              "pinyin": "Jiālǐ chángbèi yìxiē jīchǔ yàopǐn, dàn fúyòng yàowù qián yào kànqīng shuōmíng.",
+              "english": "Keep some basic medicines at home, but read instructions clearly before taking medication."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Talking about body, digestion, and mental health: 胃 / 消化 / 心理 / 营养",
+          "explanation_en": "Pair 胃 with 消化 (\"stomach digestion\"), 营养 with 均衡 (\"balanced nutrition\"), and 心理 with 健康/压力 (\"mental health/stress\").",
+          "pattern_hanzi": "有助于 + 胃 + 消化 / 均衡 + 营养 / 关注 + 心理健康",
+          "pattern_pinyin": "yǒuzhùyú + wèi + xiāohuà / jūnhéng + yíngyǎng / guānzhù + xīnlǐ jiànkāng",
+          "pattern_pseudo_translation": "help + stomach + digest / balanced + nutrition / care for + mental health",
+          "examples": [
+            {
+              "hanzi": "饭后散步十五分钟，非常有助于肠胃消化。",
+              "pinyin": "Fànhòu sànbù shíwǔ fēnzhōng, fēicháng yǒuzhùyú chángwèi xiāohuà.",
+              "english": "Walking fifteen minutes after meals greatly helps stomach digestion."
+            },
+            {
+              "hanzi": "现代医疗越来越重视身体健康与心理健康的平衡。",
+              "pinyin": "Xiàndài yīliáo yuèláiyuè zhòngshì shēntǐ jiànkāng yǔ xīnlǐ jiànkāng de pínghéng.",
+              "english": "Modern healthcare increasingly values balancing physical and mental health."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 疼痛, 痛苦, 牙齿, 眼 / 眼泪, and 嘴巴.",
+        "model": {
+          "hanzi": "少吃太甜的零食，对保护牙齿很有好处。",
+          "pinyin": "Shǎo chī tài tián de língshí, duì bǎohù yáchǐ hěn yǒu hǎochù.",
+          "english": "Eating fewer overly sweet snacks is very good for protecting your teeth."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say watching screens too long makes your eyes dry and tired.",
+            "model_answer": {
+              "hanzi": "看屏幕时间太长，眼睛容易又干又酸。",
+              "pinyin": "Kàn píngmù shíjiān tài cháng, yǎnjing róngyì yòu gān yòu suān.",
+              "english": "Looking at screens too long easily makes your eyes dry and sore."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say after listening to the touching movie, tears welled up in her eyes.",
+            "model_answer": {
+              "hanzi": "看完那部感人的电影，她眼里含着眼泪。",
+              "pinyin": "Kànwán nà bù gǎnrén de diànyǐng, tā yǎnlǐ hánzhe yǎnlèi.",
+              "english": "After watching that touching movie, tears welled in her eyes."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say close your mouth while chewing and don’t rush.",
+            "model_answer": {
+              "hanzi": "吃饭时闭着嘴巴慢慢嚼，有利于消化。",
+              "pinyin": "Chīfàn shí bìzhe zuǐba mànmàn jiáo, yǒulì yú xiāohuà.",
+              "english": "Chew slowly with your mouth closed while eating—it helps digestion."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Prevention First in Modern Wellness",
+        "paragraphs": [
+          {
+            "hanzi": "过去，人们往往等到身体出现明显疼痛，甚至感到十分痛苦时，才急急忙忙去医院接受诊断和治疗。其实，无论是现代医学还是传统中医，都认为最好的医疗办法是提前预防。",
+            "pinyin": "Guòqù, rénmen wǎngwǎng děngdào shēntǐ chūxiàn míngxiǎn téngtòng, shènzhì gǎndào shífēn tòngkǔ shí, cái jíjímángmáng qù yīyuàn jiēshòu zhěnduàn hé zhìliáo. Qíshí, wúlùn shì xiàndài yīxué háishi chuántǒng Zhōngyī, dōu rènwéi zuì hǎo de yīliáo bànfǎ shì tíqián yùfáng.",
+            "english": "In the past, people often waited until clear pain or even intense suffering appeared before rushing to the hospital for diagnosis and treatment. Actually, both modern medicine and traditional Chinese medicine agree the best healthcare approach is early prevention."
+          },
+          {
+            "hanzi": "日常预防并不复杂：首先保证充足睡眠和均衡营养，保护好肠胃消化功能；其次保持适当运动来维持体力，同时照顾好心理情绪。这样一来，自然能少吃药物，让每一天都充满活力。",
+            "pinyin": "Rìcháng yùfáng bìng bù fùzá: shǒuxiān bǎozhèng chōngzú shuìmián hé jūnhéng yíngyǎng, bǎohù hǎo chángwèi xiāohuà gōngnéng; qícì bǎochí shìdàng yùndòng lái wéichí tǐlì, tóngshí zhàogù hǎo xīnlǐ qíngxù. Zhèyàng yì lái, zìrán néng shǎo chī yàowù, ràng měi yì tiān dōu chōngmǎn huólì.",
+            "english": "Daily prevention isn’t complicated: first ensure sufficient sleep and balanced nutrition to protect stomach digestion; second keep moderate exercise to maintain stamina while caring for mental mood. That way you naturally need fewer medications and fill every day with vitality."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What do both modern medicine and TCM agree is the best healthcare approach?",
+            "answer_en": "Early prevention (提前预防)."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What should you ensure first for daily prevention according to paragraph 2?",
+            "answer_en": "Sufficient sleep and balanced nutrition (充足睡眠和均衡营养)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Talk about how you stay healthy using 睡眠, 营养, 消化, and 预防.",
+          "model_answer": {
+            "hanzi": "为了预防生病，我平时保证八小时睡眠，注意三餐营养和消化，很少吃刺激胃的食物。",
+            "pinyin": "Wèile yùfáng shēngbìng, wǒ píngshí bǎozhèng bā xiǎoshí shuìmián, zhùyì sāncān yíngyǎng hé xiāohuà, hěnshǎo chī cìjī wèi de shíwù.",
+            "english": "To prevent illness, I ensure eight hours of sleep, pay attention to meal nutrition and digestion, and rarely eat foods that irritate the stomach."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Discuss Western medicine vs. TCM using 医学, 中医, 中药, or 治疗.",
+          "model_answer": {
+            "hanzi": "我觉得现代医学检查准确，中医和中药调理慢病也很有效，两者结合治疗更好。",
+            "pinyin": "Wǒ juéde xiàndài yīxué jiǎnchá zhǔnquè, Zhōngyī hé zhōngyào tiáolǐ mànbìng yě hěn yǒuxiào, liǎngzhě jiéhé zhìliáo gèng hǎo.",
+            "english": "I think modern medicine has accurate diagnostics, while TCM and herbal medicine are great for chronic regulation—combining both is even better."
+          }
+        }
+      ],
+      "common_pitfall": "疼痛 describes physical pain/ache (关节疼痛, 减轻疼痛), whereas 痛苦 describes intense physical agony OR emotional/mental suffering (精神痛苦).",
+      "pronunciation_focus": "嘴巴 (zuǐba) ends in a neutral syllable; 诊断 (zhěnduàn) moves from 3rd to 4th tone.",
+      "review": {
+        "can_do": [
+          "Discuss medical stages with 预防, 诊断, 治疗, 药品, and 药物.",
+          "Name body parts and functions: 胃, 消化, 牙齿, 眼, 嘴巴, 睡眠, 体力.",
+          "Talk about 中医, 中药, 营养, and 心理健康."
+        ],
+        "entry_ids": [
+          3073,
+          3112,
+          3120,
+          3146,
+          3197,
+          3264,
+          3276,
+          3324,
+          3330,
+          3331,
+          3338,
+          3339,
+          3352,
+          3353,
+          3380,
+          3425,
+          3486,
+          3517,
+          3527,
+          3528,
+          3594
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-health-nutrition-and-recovery--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-health-nutrition-and-recovery--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-health-nutrition-and-recovery--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-health-nutrition-and-recovery--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Medical stages: 预防 -> 诊断 -> 治疗",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-health-nutrition-and-recovery--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Talking about body, digestion, and mental health: 胃 / 消化 / 心理 / 营养",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-health-nutrition-and-recovery--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-health-nutrition-and-recovery--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say watching screens too long makes your eyes dry and tired.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-health-nutrition-and-recovery--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say after listening to the touching movie, tears welled up in her eyes.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-health-nutrition-and-recovery--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say close your mouth while chewing and don’t rush.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-health-nutrition-and-recovery--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-health-nutrition-and-recovery--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What do both modern medicine and TCM agree is the best healthcare approach?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-health-nutrition-and-recovery--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What should you ensure first for daily prevention according to paragraph 2?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-health-nutrition-and-recovery--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-health-nutrition-and-recovery--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Talk about how you stay healthy using 睡眠, 营养, 消化, and 预防.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-health-nutrition-and-recovery--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Discuss Western medicine vs. TCM using 医学, 中医, 中药, or 治疗.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-health-nutrition-and-recovery--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-health-nutrition-and-recovery--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-health-nutrition-and-recovery--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-health-nutrition-and-recovery--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-health-nutrition-and-recovery--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-health-nutrition-and-recovery--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to prevent\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-health-nutrition-and-recovery--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to digest (food)\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-health-nutrition-and-recovery--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"tooth / teeth\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-health-nutrition-and-recovery--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-health-nutrition-and-recovery--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 24
+}

@@ -1,0 +1,2037 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-travel-routes-and-transit",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Travel, Routes, Vehicles & Transit",
+    "subtitle": "Trains, routes, driving, safety belts, and sightseeing",
+    "description": "Talk about train stations and carriages, itineraries, travel agencies, driving licenses, seat belts, traffic, round trips, and lodging.",
+    "slug": "hsk5-travel-routes-and-transit"
+  },
+  "classification": {
+    "primary_topic_id": "travel-transport",
+    "topic_ids": [
+      "travel-transport"
+    ],
+    "tags": [
+      "travel",
+      "transport",
+      "driving"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Discuss rail and road travel: 安全带, 车祸, 车库, 车厢, 车主, 堵, 驾驶, 驾照, 列车, 站台, and 运输.",
+    "Plan trips and itineraries: 到达, 返回, 开通, 路线, 旅行社, 往返, 行程, 行驶, 训练, 一路, 游览, and 住宿."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "万": "Characters:万",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "且": "Characters:且",
+    "东": "Characters:东",
+    "两": "Characters:两",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "临": "Characters:临",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "乘": "Characters:乘",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "乡": "Characters:乡",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "二": "Characters:二",
+    "于": "Characters:于",
+    "五": "Characters:五",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "众": "Characters:众",
+    "会": "Characters:会",
+    "伤": "Characters:伤",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "你": "Characters:你",
+    "供": "Characters:供",
+    "便": "Characters:便",
+    "保": "Characters:保",
+    "候": "Characters:候",
+    "假": "Characters:假",
+    "停": "Characters:停",
+    "儿": "Characters:儿",
+    "充": "Characters:充",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "入": "Characters:入",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "再": "Characters:再",
+    "况": "Characters:况",
+    "冷": "Characters:冷",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "划": "Characters:划",
+    "列": "Characters:列",
+    "则": "Characters:则",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "办": "Characters:办",
+    "动": "Characters:动",
+    "劳": "Characters:劳",
+    "包": "Characters:包",
+    "区": "Characters:区",
+    "医": "Characters:医",
+    "十": "Characters:十",
+    "千": "Characters:千",
+    "午": "Characters:午",
+    "博": "Characters:博",
+    "即": "Characters:即",
+    "原": "Characters:原",
+    "厢": "Characters:厢",
+    "去": "Characters:去",
+    "又": "Characters:又",
+    "友": "Characters:友",
+    "反": "Characters:反",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "受": "Characters:受",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "古": "Characters:古",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "台": "Characters:台",
+    "号": "Characters:号",
+    "司": "Characters:司",
+    "各": "Characters:各",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "员": "Characters:员",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "响": "Characters:响",
+    "哥": "Characters:哥",
+    "哪": "Characters:哪",
+    "啊": "Characters:啊",
+    "喜": "Characters:喜",
+    "回": "Characters:回",
+    "因": "Characters:因",
+    "团": "Characters:团",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坐": "Characters:坐",
+    "城": "Characters:城",
+    "堵": "Characters:堵",
+    "塞": "Characters:塞",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "学": "Characters:学",
+    "守": "Characters:守",
+    "安": "Characters:安",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "害": "Characters:害",
+    "家": "Characters:家",
+    "宿": "Characters:宿",
+    "对": "Characters:对",
+    "将": "Characters:将",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "峰": "Characters:峰",
+    "州": "Characters:州",
+    "工": "Characters:工",
+    "己": "Characters:己",
+    "已": "Characters:已",
+    "带": "Characters:带",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "库": "Characters:库",
+    "应": "Characters:应",
+    "度": "Characters:度",
+    "座": "Characters:座",
+    "延": "Characters:延",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "当": "Characters:当",
+    "影": "Characters:影",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "快": "Characters:快",
+    "怎": "Characters:怎",
+    "急": "Characters:急",
+    "慢": "Characters:慢",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "所": "Characters:所",
+    "才": "Characters:才",
+    "找": "Characters:找",
+    "把": "Characters:把",
+    "抢": "Characters:抢",
+    "报": "Characters:报",
+    "担": "Characters:担",
+    "择": "Characters:择",
+    "括": "Characters:括",
+    "拿": "Characters:拿",
+    "按": "Characters:按",
+    "排": "Characters:排",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "效": "Characters:效",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "施": "Characters:施",
+    "旅": "Characters:旅",
+    "日": "Characters:日",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "景": "Characters:景",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "期": "Characters:期",
+    "机": "Characters:机",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "杭": "Characters:杭",
+    "松": "Characters:松",
+    "果": "Characters:果",
+    "查": "Characters:查",
+    "样": "Characters:样",
+    "核": "Characters:核",
+    "格": "Characters:格",
+    "检": "Characters:检",
+    "棒": "Characters:棒",
+    "楼": "Characters:楼",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "欣": "Characters:欣",
+    "止": "Characters:止",
+    "正": "Characters:正",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汽": "Characters:汽",
+    "没": "Characters:没",
+    "沿": "Characters:沿",
+    "海": "Characters:海",
+    "清": "Characters:清",
+    "游": "Characters:游",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "物": "Characters:物",
+    "特": "Characters:特",
+    "状": "Characters:状",
+    "率": "Characters:率",
+    "班": "Characters:班",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "申": "Characters:申",
+    "疲": "Characters:疲",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "直": "Characters:直",
+    "相": "Characters:相",
+    "省": "Characters:省",
+    "着": "Characters:着",
+    "知": "Characters:知",
+    "确": "Characters:确",
+    "社": "Characters:社",
+    "票": "Characters:票",
+    "祸": "Characters:祸",
+    "离": "Characters:离",
+    "租": "Characters:租",
+    "程": "Characters:程",
+    "稳": "Characters:稳",
+    "站": "Characters:站",
+    "等": "Characters:等",
+    "管": "Characters:管",
+    "系": "Characters:系",
+    "线": "Characters:线",
+    "练": "Characters:练",
+    "终": "Characters:终",
+    "经": "Characters:经",
+    "统": "Characters:统",
+    "美": "Characters:美",
+    "考": "Characters:考",
+    "而": "Characters:而",
+    "耽": "Characters:耽",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "航": "Characters:航",
+    "节": "Characters:节",
+    "花": "Characters:花",
+    "苦": "Characters:苦",
+    "行": "Characters:行",
+    "西": "Characters:西",
+    "要": "Characters:要",
+    "规": "Characters:规",
+    "览": "Characters:览",
+    "警": "Characters:警",
+    "计": "Characters:计",
+    "订": "Characters:订",
+    "训": "Characters:训",
+    "记": "Characters:记",
+    "设": "Characters:设",
+    "证": "Characters:证",
+    "试": "Characters:试",
+    "该": "Characters:该",
+    "误": "Characters:误",
+    "请": "Characters:请",
+    "调": "Characters:调",
+    "货": "Characters:货",
+    "质": "Characters:质",
+    "购": "Characters:购",
+    "赏": "Characters:赏",
+    "起": "Characters:起",
+    "超": "Characters:超",
+    "跟": "Characters:跟",
+    "路": "Characters:路",
+    "身": "Characters:身",
+    "车": "Characters:车",
+    "轻": "Characters:轻",
+    "辆": "Characters:辆",
+    "输": "Characters:输",
+    "辛": "Characters:辛",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "返": "Characters:返",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "连": "Characters:连",
+    "迟": "Characters:迟",
+    "选": "Characters:选",
+    "途": "Characters:途",
+    "通": "Characters:通",
+    "速": "Characters:速",
+    "造": "Characters:造",
+    "道": "Characters:道",
+    "遵": "Characters:遵",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "郊": "Characters:郊",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "醒": "Characters:醒",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "钟": "Characters:钟",
+    "钱": "Characters:钱",
+    "铁": "Characters:铁",
+    "链": "Characters:链",
+    "镇": "Characters:镇",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "间": "Characters:间",
+    "防": "Characters:防",
+    "附": "Characters:附",
+    "院": "Characters:院",
+    "险": "Characters:险",
+    "雪": "Characters:雪",
+    "需": "Characters:需",
+    "非": "Characters:非",
+    "靠": "Characters:靠",
+    "面": "Characters:面",
+    "鞋": "Characters:鞋",
+    "顺": "Characters:顺",
+    "须": "Characters:须",
+    "预": "Characters:预",
+    "风": "Characters:风",
+    "馆": "Characters:馆",
+    "驶": "Characters:驶",
+    "驾": "Characters:驾",
+    "高": "Characters:高",
+    "鲜": "Characters:鲜"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "23 HSK 5 vocabulary items for rail/road transit, driving safety, and trip planning.",
+      "focus": "Contrast 往返 (\"round-trip / go back and forth\") with 返回 (\"return to a starting point\"), and 行程 (\"itinerary/journey\") with 路线 (\"route\")."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2006",
+          "hanzi": "安全带",
+          "pinyin": "ānquándài",
+          "meaning_en": "seat belt",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2006-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "坐车要系安全带。",
+              "pinyin": "Zuò chē yào jì ānquándài.",
+              "english": "Wear a seat belt in the car.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2006-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "司机提醒大家系好安全带。",
+              "pinyin": "Sījī tíxǐng dàjiā jì hǎo ānquándài.",
+              "english": "The driver reminded everyone to fasten their seat belts.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2006
+            }
+          ]
+        },
+        {
+          "id": "w-2124",
+          "hanzi": "车祸",
+          "pinyin": "chēhuò",
+          "meaning_en": "traffic accident",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2124-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "前面发生车祸了。",
+              "pinyin": "Qiánmiàn fāshēng chēhuò le.",
+              "english": "There's been a traffic accident ahead.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2124-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "警方正在调查昨晚发生的车祸。",
+              "pinyin": "Jǐng fāng zhèngzài diàochá zuó wǎn fāshēng de chēhuò.",
+              "english": "Police are investigating last night's traffic accident.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2124
+            }
+          ]
+        },
+        {
+          "id": "w-2125",
+          "hanzi": "车库",
+          "pinyin": "chēkù",
+          "meaning_en": "garage",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2125-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把车停进车库吧。",
+              "pinyin": "Bǎ chē tíng jìn chēkù ba.",
+              "english": "Park the car in the garage.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2125-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "地下车库的入口位于大楼后方。",
+              "pinyin": "Dìxià chēkù de rùkǒu wèiyú dà lóu hòu fāng.",
+              "english": "The entrance to the underground garage is behind the building.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2125
+            }
+          ]
+        },
+        {
+          "id": "w-2127",
+          "hanzi": "车厢",
+          "pinyin": "chēxiāng",
+          "meaning_en": "carriage",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2127-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们在几号车厢？",
+              "pinyin": "Wǒmen zài jǐ hào chēxiāng?",
+              "english": "Which carriage are we in?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2127-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "列车最后一节车厢里没有乘客。",
+              "pinyin": "Lièchē zuìhòu yī jié chēxiāng lǐ méiyǒu chéngkè.",
+              "english": "There were no passengers in the last carriage of the train.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2127
+            }
+          ]
+        },
+        {
+          "id": "w-2128",
+          "hanzi": "车主",
+          "pinyin": "chēzhǔ",
+          "meaning_en": "vehicle owner",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2128-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "车主回来了吗？",
+              "pinyin": "Chēzhǔ huílái le ma?",
+              "english": "Has the car owner returned?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2128-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "警方已通知车主前来取车。",
+              "pinyin": "Jǐng fāng yǐ tōngzhī chēzhǔ qiánlái qǔ chē.",
+              "english": "Police have notified the vehicle owner to collect the car.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2128
+            }
+          ]
+        },
+        {
+          "id": "w-2256",
+          "hanzi": "到达",
+          "pinyin": "dàodá",
+          "meaning_en": "to reach; to arrive",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2256-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你几点到达机场？",
+              "pinyin": "Nǐ jǐ diǎn dàodá jīchǎng?",
+              "english": "What time do you arrive at the airport?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2256-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "列车将于下午三点到达终点站。",
+              "pinyin": "Lièchē jiāng yú xiàwǔ sān diǎn dàodá zhōng diǎn zhàn.",
+              "english": "The train will reach its final station at three in the afternoon.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2256
+            }
+          ]
+        },
+        {
+          "id": "w-2299",
+          "hanzi": "堵",
+          "pinyin": "dǔ",
+          "meaning_en": "to block up (a road, pipe etc)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adjective",
+            "classifier"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2299-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这条路堵了。",
+              "pinyin": "Zhè tiáo lù dǔ le.",
+              "english": "This road is blocked.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2299-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "施工车辆堵住了医院的大门。",
+              "pinyin": "Shī gōng chēliàng dǔ zhù le yīyuàn de dà mén.",
+              "english": "Construction vehicles blocked the hospital entrance.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2299
+            }
+          ]
+        },
+        {
+          "id": "w-2336",
+          "hanzi": "返回",
+          "pinyin": "fǎnhuí",
+          "meaning_en": "to return to",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2336-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你什么时候返回？",
+              "pinyin": "Nǐ shénme shíhou fǎnhuí?",
+              "english": "When are you coming back?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2336-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "列车因天气原因提前返回出发站。",
+              "pinyin": "Lièchē yīn tiānqì yuányīn tíqián fǎnhuí chūfā zhàn.",
+              "english": "The train returned early to its departure station because of the weather.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2336
+            }
+          ]
+        },
+        {
+          "id": "w-2561",
+          "hanzi": "驾驶",
+          "pinyin": "jiàshǐ",
+          "meaning_en": "to pilot (ship, airplane etc)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2561-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你会驾驶这辆车吗？",
+              "pinyin": "Nǐ huì jiàshǐ zhè liàng chē ma?",
+              "english": "Can you drive this car?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2561-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "驾驶员必须遵守道路交通规则。",
+              "pinyin": "Jiàshǐ yuán bìxū zūnshǒu dàolù jiāotōng guīzé.",
+              "english": "Drivers must follow road traffic rules.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2561
+            }
+          ]
+        },
+        {
+          "id": "w-2562",
+          "hanzi": "驾照",
+          "pinyin": "jiàzhào",
+          "meaning_en": "driver's license",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2562-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的驾照带了吗？",
+              "pinyin": "Nǐ de jiàzhào dài le ma?",
+              "english": "Did you bring your driving license?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2562-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "申请驾照需要通过相关考试。",
+              "pinyin": "Shēnqǐng jiàzhào xūyào tōngguò xiāngguān kǎoshì.",
+              "english": "Applying for a driving license requires passing the relevant exams.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2562
+            }
+          ]
+        },
+        {
+          "id": "w-2654",
+          "hanzi": "开通",
+          "pinyin": "kāitōng",
+          "meaning_en": "to open (a new road or railway line); to set up (a hotline); to l",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2654-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这条地铁线开通了吗？",
+              "pinyin": "Zhè tiáo dìtiě xiàn kāitōng le ma?",
+              "english": "Has this subway line opened?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2654-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新铁路预计明年正式开通。",
+              "pinyin": "Xīn tiělù yùjì míngnián zhèngshì kāitōng.",
+              "english": "The new railway is expected to open officially next year.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2654
+            }
+          ]
+        },
+        {
+          "id": "w-2721",
+          "hanzi": "列车",
+          "pinyin": "lièchē",
+          "meaning_en": "(railway) train",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2721-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "列车什么时候出发？",
+              "pinyin": "Lièchē shénme shíhou chūfā?",
+              "english": "When does the train depart?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2721-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "受大雪影响，部分列车延迟到站。",
+              "pinyin": "Shòu dà xuě yǐngxiǎng, bùfen lièchē yán chídào zhàn.",
+              "english": "Some trains arrived late because of heavy snow.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2721
+            }
+          ]
+        },
+        {
+          "id": "w-2744",
+          "hanzi": "路线",
+          "pinyin": "lùxiàn",
+          "meaning_en": "itinerary",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2744-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你知道去机场的路线吗？",
+              "pinyin": "Nǐ zhīdào qù jīchǎng de lùxiàn ma?",
+              "english": "Do you know the route to the airport?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2744-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新的公交路线将连接更多社区。",
+              "pinyin": "Xīn de gōng jiāo lùxiàn jiāng liánjiē gèng duō shèqū.",
+              "english": "The new bus route will connect more neighborhoods.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2744
+            }
+          ]
+        },
+        {
+          "id": "w-2745",
+          "hanzi": "旅行社",
+          "pinyin": "lǚxíngshè",
+          "meaning_en": "travel agency",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-2745-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这家旅行社可靠吗？",
+              "pinyin": "Zhè jiā lǚxíngshè kěkào ma?",
+              "english": "Is this travel agency reliable?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2745-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "旅行社为游客安排了五天的行程。",
+              "pinyin": "Lǚxíngshè wèi yóukè ānpái le wǔ tiān de xíngchéng.",
+              "english": "The travel agency planned a five-day itinerary for tourists.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2745
+            }
+          ]
+        },
+        {
+          "id": "w-3179",
+          "hanzi": "往返",
+          "pinyin": "wǎngfǎn",
+          "meaning_en": "to go back and forth; to go to and fro; to do a round trip",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3179-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "往返车票多少钱？",
+              "pinyin": "Wǎngfǎn chē piào duōshao qián?",
+              "english": "How much is a round-trip ticket?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3179-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "该航线每天提供两班往返航班。",
+              "pinyin": "Gāi háng xiàn měi tiān tígōng liǎng bān wǎngfǎn hángbān.",
+              "english": "The route offers two round-trip flights every day.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3179
+            }
+          ]
+        },
+        {
+          "id": "w-3286",
+          "hanzi": "行程",
+          "pinyin": "xíngchéng",
+          "meaning_en": "journey",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3286-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你明天的行程是什么？",
+              "pinyin": "Nǐ míngtiān de xíngchéng shì shénme?",
+              "english": "What's your itinerary tomorrow?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3286-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "旅行社提前通知了所有游客的行程安排。",
+              "pinyin": "Lǚxíngshè tíqián tōngzhī le suǒyǒu yóukè de xíngchéng ānpái.",
+              "english": "The travel agency informed all tourists of their itinerary in advance.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3286
+            }
+          ]
+        },
+        {
+          "id": "w-3289",
+          "hanzi": "行驶",
+          "pinyin": "xíngshǐ",
+          "meaning_en": "to travel along a route (of vehicles etc)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3289-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "前面堵车了，车只能慢慢行驶。",
+              "pinyin": "Qiánmiàn dǔchē le, chē zhǐ néng mànmàn xíngshǐ.",
+              "english": "There’s a traffic jam ahead, so the cars can only move slowly.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3289-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "车辆应按规定速度在道路上行驶。",
+              "pinyin": "Chēliàng yīng àn guīdìng sùdù zài dàolù shàng xíngshǐ.",
+              "english": "Vehicles should travel at the prescribed speed on the road.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3289
+            }
+          ]
+        },
+        {
+          "id": "w-3318",
+          "hanzi": "训练",
+          "pinyin": "xùnliàn",
+          "meaning_en": "to train",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3318-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你今天训练了吗？",
+              "pinyin": "Nǐ jīntiān xùnliàn le ma?",
+              "english": "Did you train today?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3318-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "运动员每天都进行系统的身体训练。",
+              "pinyin": "Yùndòngyuán měi tiān dōu jìnxíng xìtǒng de shēntǐ xùnliàn.",
+              "english": "Athletes undergo systematic physical training every day.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3318
+            }
+          ]
+        },
+        {
+          "id": "w-3349",
+          "hanzi": "一路",
+          "pinyin": "yílù",
+          "meaning_en": "the whole journey",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adverb"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3349-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这一路辛苦了。",
+              "pinyin": "Zhè yílù xīnkǔ le.",
+              "english": "You must be tired after the whole journey.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3349-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "游客一路欣赏沿途的自然风景。",
+              "pinyin": "Yóukè yílù xīnshǎng yán tú de zìrán fēngjǐng.",
+              "english": "The tourists enjoyed the scenery all along the journey.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3349
+            }
+          ]
+        },
+        {
+          "id": "w-3408",
+          "hanzi": "游览",
+          "pinyin": "yóulǎn",
+          "meaning_en": "to go sightseeing",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3408-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "明天我们去游览古城吧。",
+              "pinyin": "Míngtiān wǒmen qù yóulǎn gǔ chéng ba.",
+              "english": "Let us tour the old city tomorrow.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3408-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "很多游客选择游览当地的博物馆。",
+              "pinyin": "Hěn duō yóukè xuǎnzé yóulǎn dāngdì de bówùguǎn.",
+              "english": "Many tourists choose to visit the local museum.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3408
+            }
+          ]
+        },
+        {
+          "id": "w-3440",
+          "hanzi": "运输",
+          "pinyin": "yùnshū",
+          "meaning_en": "to transport",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3440-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这些东西怎么运输？",
+              "pinyin": "Zhèxiē dōngxi zěnme yùnshū?",
+              "english": "How will these items be transported?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3440-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新的铁路提高了货物运输效率。",
+              "pinyin": "Xīn de tiělù tígāo le huòwù yùnshū xiàolǜ.",
+              "english": "The new railway improved the efficiency of freight transportation.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3440
+            }
+          ]
+        },
+        {
+          "id": "w-3470",
+          "hanzi": "站台",
+          "pinyin": "zhàntái",
+          "meaning_en": "platform (at a railway station)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3470-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "去二号站台等车。",
+              "pinyin": "Qù èr hào zhàntái děng chē.",
+              "english": "Wait for the train at platform two.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3470-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "列车即将到达三号站台。",
+              "pinyin": "Lièchē jíjiāng dàodá sān hào zhàntái.",
+              "english": "The train is about to arrive at platform three.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3470
+            }
+          ]
+        },
+        {
+          "id": "w-3550",
+          "hanzi": "住宿",
+          "pinyin": "zhùsù",
+          "meaning_en": "to stay at",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-3550-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这附近能住宿吗？",
+              "pinyin": "Zhè fùjìn néng zhùsù ma?",
+              "english": "Is there somewhere to stay nearby?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3550-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "旅行社为游客安排了交通和住宿。",
+              "pinyin": "Lǚxíngshè wèi yóukè ānpái le jiāotōng hé zhùsù.",
+              "english": "The travel agency arranged transport and accommodation for tourists.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3550
+            }
+          ]
+        },
+        {
+          "id": "w-1245",
+          "hanzi": "各地",
+          "pinyin": "gèdì",
+          "meaning_en": "various places",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1245-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "各地天气怎么样？",
+              "pinyin": "Gèdì tiānqì zěnmeyàng?",
+              "english": "How is the weather in different places?",
+              "teaching_note": "Short Anki-focused spoken use of 各地; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1245-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "各地的学生来到这里学习。",
+              "pinyin": "Gèdì de xuéshēng lái dào zhèlǐ xuéxí.",
+              "english": "Students from many places come here to study.",
+              "teaching_note": "Plain descriptive or narrative use of 各地; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1245
+            }
+          ]
+        },
+        {
+          "id": "w-1343",
+          "hanzi": "家乡",
+          "pinyin": "jiāxiāng",
+          "meaning_en": "hometown",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions",
+            "family-relationships"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-1343-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的家乡在哪儿？",
+              "pinyin": "Nǐ de jiāxiāng zài nǎr?",
+              "english": "Where is your hometown?",
+              "teaching_note": "Short Anki-focused spoken use of 家乡; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1343-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "每年假期他都会回家乡。",
+              "pinyin": "Měi nián jiàqī tā dōu huì huí jiāxiāng.",
+              "english": "He returns to his hometown each holiday.",
+              "teaching_note": "Plain descriptive or narrative use of 家乡; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1343
+            }
+          ]
+        },
+        {
+          "id": "w-1738",
+          "hanzi": "听众",
+          "pinyin": "tīngzhòng",
+          "meaning_en": "audience; listeners",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1738-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "听众都来了吗？",
+              "pinyin": "Tīngzhòng dōu lái le ma?",
+              "english": "Have all the listeners arrived?",
+              "teaching_note": "Short Anki-focused spoken use of 听众; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1738-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "所有听众都很喜欢这个节目。",
+              "pinyin": "Suǒyǒu tīngzhòng dōu hěn xǐhuan zhège jiémù.",
+              "english": "All the listeners enjoyed this program.",
+              "teaching_note": "Plain descriptive or narrative use of 听众; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1738
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 安全带 (ānquándài)",
+        "explanation": "安全带 (ānquándài) means “seat belt” (noun).",
+        "example_id": "ex-2006-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 车祸 (chēhuò)",
+        "explanation": "车祸 (chēhuò) means “traffic accident” (noun).",
+        "example_id": "ex-2124-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2006-1",
+      "ex-2124-1",
+      "ex-2125-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What two behaviors must drivers avoid on the highway according to paragraph 2?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Speeding and drowsy/fatigued driving (超速或疲劳驾驶).",
+          "explanation": "Paragraph 2 warns 高速行驶时千万不能超速或疲劳驾驶."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 往返, 到达, and 住宿 or 安全带.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "我们买好了往返列车票，到达后先去办理住宿，再乘车系好安全带去郊外游览。",
+          "explanation": "Use travel and safety vocabulary naturally."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"seat belt\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "驾照",
+              "pinyin": "jiàzhào",
+              "meaning_en": "driver’s license"
+            },
+            {
+              "id": "b",
+              "hanzi": "安全带",
+              "pinyin": "ānquándài",
+              "meaning_en": "seat belt"
+            },
+            {
+              "id": "c",
+              "hanzi": "站台",
+              "pinyin": "zhàntái",
+              "meaning_en": "platform"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "安全带 means seat belt."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb means \"to go back and forth / round-trip\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "往返",
+              "pinyin": "wǎngfǎn",
+              "meaning_en": "round-trip"
+            },
+            {
+              "id": "b",
+              "hanzi": "到达",
+              "pinyin": "dàodá",
+              "meaning_en": "arrive"
+            },
+            {
+              "id": "c",
+              "hanzi": "堵塞",
+              "pinyin": "dǔsè",
+              "meaning_en": "block"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "往返 means round-trip or go back and forth."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which verb means \"to go sightseeing / tour\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "运输",
+              "pinyin": "yùnshū",
+              "meaning_en": "transport"
+            },
+            {
+              "id": "b",
+              "hanzi": "游览",
+              "pinyin": "yóulǎn",
+              "meaning_en": "tour/sightsee"
+            },
+            {
+              "id": "c",
+              "hanzi": "驾驶",
+              "pinyin": "jiàshǐ",
+              "meaning_en": "drive/pilot"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "游览 means to go sightseeing."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Catching the Train and Planning a Round Trip",
+        "context_en": "Two friends talk at a railway platform about their itinerary, driving safety, and hotel stay.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "咱们这条新开通的高铁太方便了！从站台进车厢只要几分钟，而且一路风景都很美。",
+            "pinyin": "Zánmen zhè tiáo xīn kāitōng de gāotiě tài fāngbiàn le! Cóng zhàntái jìn chēxiāng zhǐ yào jǐ fēnzhōng, érqiě yílù fēngjǐng dōu hěn měi.",
+            "english": "This newly opened high-speed rail line is so convenient! It only takes a few minutes from the platform into the carriage, and the scenery along the whole way is lovely."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是啊，比自己驾驶汽车省心多了，不用担心路上堵车，也不用找车库停车！",
+            "pinyin": "Shì a, bǐ zìjǐ jiàshǐ qìchē shěngxīn duō le, bú yòng dānxīn lùshang dǔchē, yě bú yòng zhǎo chēkù tíngchē!",
+            "english": "Yes, much less stressful than driving yourself—no need to worry about traffic jams or finding a garage to park!"
+          },
+          {
+            "speaker": "A",
+            "hanzi": "旅行社帮咱们订好了往返车票和当地住宿，路线安排得很轻松，明天上午到达后就能直接游览古城。",
+            "pinyin": "Lǚxíngshè bāng zánmen dìnghǎo le wǎngfǎn chēpiào hé dāngdì zhùsù, lùxiàn ānpái de hěn qīngsōng, míngtiān shàngwǔ dàodá hòu jiù néng zhíjiē yóulǎn gǔchéng.",
+            "english": "The travel agency booked our round-trip tickets and local lodging; the route is relaxed, and after arriving tomorrow morning we can tour the old town right away."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "太棒了！到了那儿如果租车去郊外，大家上车记得系好安全带，安全行驶最重要，周日再一起返回。",
+            "pinyin": "Tài bàng le! Dào le nàr rúguǒ zūchē qù jiāowài, dàjiā shàngchē jìde jìhǎo ānquándài, ānquán xíngshǐ zuì zhòngyào, zhōurì zài yìqǐ fǎnhuí.",
+            "english": "Awesome! Once we get there, if we rent a car to the suburbs, everyone remember to fasten your seat belts—safe driving matters most, and we’ll return together on Sunday."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Describing routes and trips: 开通 / 往返 / 到达 / 返回",
+          "explanation_en": "Use 开通 (\"open a new transit line/service\"), 往返 (\"round-trip\"), 到达 (\"arrive at\"), and 返回 (\"return to\").",
+          "pattern_hanzi": "新开通 + 的 + <Line> / 购买 + 往返 + 车票 / 准时 + 到达",
+          "pattern_pinyin": "xīn kāitōng + de + <Line> / gòumǎi + wǎngfǎn + chēpiào / zhǔnshí + dàodá",
+          "pattern_pseudo_translation": "newly opened + <Line> / buy + round-trip + ticket / on time + arrive",
+          "examples": [
+            {
+              "hanzi": "列车沿着新开通的路线平稳行驶，准时到达了终点站。",
+              "pinyin": "Lièchē yánzhe xīn kāitōng de lùxiàn píngwěn xíngshǐ, zhǔnshí dàodá le zhōngdiǎnzhàn.",
+              "english": "The train ran smoothly along the newly opened route and arrived at the terminal on time."
+            },
+            {
+              "hanzi": "因为临时有急事，他提前一天从外地返回了家。",
+              "pinyin": "Yīnwèi línshí yǒu jíshì, tā tíqián yì tiān cóng wàidì fǎnhuí le jiā.",
+              "english": "Due to an urgent matter, he returned home from out of town one day early."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Road safety and driving: 驾照 / 驾驶 / 安全带 / 车祸",
+          "explanation_en": "Use 考驾照 (\"get a driver’s license\"), 驾驶 (\"drive/pilot\"), 系安全带 (\"fasten seat belt\"), and 避免车祸 (\"avoid traffic accidents\").",
+          "pattern_hanzi": "系好 + 安全带 / 考取 + 驾照 / 安全 + 驾驶",
+          "pattern_pinyin": "jìhǎo + ānquándài / kǎoqǔ + jiàzhào / ānquán + jiàshǐ",
+          "pattern_pseudo_translation": "fasten + seat belt / obtain + driver’s license / safely + drive",
+          "examples": [
+            {
+              "hanzi": "经过两个月的严格训练，哥哥终于拿到了驾照。",
+              "pinyin": "Jīngguò liǎng ge yuè de yángé xùnliàn, gēge zhōngyú nádào le jiàzhào.",
+              "english": "After two months of strict training, my older brother finally got his driver’s license."
+            },
+            {
+              "hanzi": "每位车主都应该提醒乘客系好安全带，防止车祸造成伤害。",
+              "pinyin": "Měi wèi chēzhǔ dōu yīnggāi tíxǐng chéngkè jìhǎo ānquándài, fángzhǐ chēhuò zàochéng shānghài.",
+              "english": "Every vehicle owner should remind passengers to fasten seat belts to prevent injuries from traffic accidents."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 堵, 行程, 游览, 运输, and 住宿.",
+        "model": {
+          "hanzi": "早高峰路上经常堵车，坐地铁反而更快。",
+          "pinyin": "Zǎo gāofēng lùshang jīngcháng dǔchē, zuò dìtiě fǎn’ér gèng kuài.",
+          "english": "Roads are often jammed during morning rush hour; taking the subway is actually faster."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say our five-day itinerary includes sightseeing at two ancient towns and lodging.",
+            "model_answer": {
+              "hanzi": "五天的行程包括游览两座古镇，住宿也已提前安排好。",
+              "pinyin": "Wǔ tiān de xíngchéng bāokuò yóulǎn liǎng zuò gǔzhèn, zhùsù yě yǐ tíqián ānpái hǎo.",
+              "english": "The five-day itinerary includes touring two old towns, and lodging is arranged in advance."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say cold-chain transport keeps fresh fruit and seafood from spoiling.",
+            "model_answer": {
+              "hanzi": "冷链运输能保证鲜花、水果和海鲜在路上不变质。",
+              "pinyin": "Lěngliàn yùnshū néng bǎozhèng xiānhuā, shuǐguǒ hé hǎixiān zài lùshang bú biànzhì.",
+              "english": "Cold-chain transport ensures fresh flowers, fruit, and seafood don’t spoil on the way."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say the whole journey went smoothly, and we arrived safely.",
+            "model_answer": {
+              "hanzi": "这一路都非常顺利，我们平安到达了目的地。",
+              "pinyin": "Zhè yílù dōu fēicháng shùnlì, wǒmen píng’ān dàodá le mùdìdì.",
+              "english": "The whole journey went smoothly, and we arrived safely at our destination."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Planning a Safe and Smooth Holiday Trip",
+        "paragraphs": [
+          {
+            "hanzi": "每到长假，不管是跟旅行社报团，还是自己设计路线出游，提前规划行程都很重要。如果选择乘坐列车，记得提前二十分钟到达站台，核对好车厢号；如果买的是往返车票，也要记清返程时间，免得耽误返回。",
+            "pinyin": "Měi dào chángjià, bùguǎn shì gēn lǚxíngshè bàotuán, háishi zìjǐ shèjì lùxiàn chūyóu, tíqián guīhuà xíngchéng dōu hěn zhòngyào. Rúguǒ xuǎnzé chéngzuò lièchē, jìde tíqián èrshí fēnzhōng dàodá zhàntái, héduì hǎo chēxiānghào; rúguǒ mǎi de shì wǎngfǎn chēpiào, yě yào jìqīng fǎnchéng shíjiān, miǎnde dānwù fǎnhuí.",
+            "english": "Whenever a long holiday arrives, whether joining a travel agency tour or planning your own route, planning your itinerary ahead is important. If taking a train, remember to reach the platform twenty minutes early and check your carriage number; if you bought round-trip tickets, also note your return time so you don’t delay coming back."
+          },
+          {
+            "hanzi": "要是几位朋友一起开车自驾游览，车主出发前一定要检查车辆状况，确保每位乘车人都系好安全带。高速行驶时千万不能超速或疲劳驾驶，这样才能远离车祸风险，一路平平安安到达住宿地点。",
+            "pinyin": "Yàoshi jǐ wèi péngyou yìqǐ kāichē zìjià yóulǎn, chēzhǔ chūfā qián yídìng yào jiǎnchá chēliàng zhuàngkuàng, quèbǎo měi wèi chéngchērén dōu jìhǎo ānquándài. Gāosù xíngshǐ shí qiānwàn bù néng chāosù huò píláo jiàshǐ, zhèyàng cái néng yuǎnlí chēhuò fēngxiǎn, yílù píngpíng’ān’ān dàodá zhùsù dìdiǎn.",
+            "english": "If friends go on a self-driving tour together, the car owner must check vehicle condition before leaving and ensure every passenger fastens their seat belt. When driving on the highway, never speed or drive drowsy, so you stay far from accident risks and arrive safely at your lodging."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "How early should train travelers arrive at the platform?",
+            "answer_en": "Twenty minutes early (提前二十分钟)."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What must the car owner check and ensure before a self-driving trip?",
+            "answer_en": "Check the vehicle’s condition and ensure every passenger fastens their seat belt."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe a train or road trip you took using 列车, 站台, 行程, or 路线.",
+          "model_answer": {
+            "hanzi": "上个月我坐高铁去杭州游览，列车从站台出发后行驶得特别稳，三天行程安排得轻松又充实。",
+            "pinyin": "Shàng ge yuè wǒ zuò gāotiě qù Hángzhōu yóulǎn, lièchē cóng zhàntái chūfā hòu xíngshǐ de tèbié wěn, sān tiān xíngchéng ānpái de qīngsōng yòu chōngshí.",
+            "english": "Last month I took the high-speed train to tour Hangzhou; after leaving the platform the train ran super smoothly, and the three-day itinerary was relaxed and fulfilling."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Give road-safety advice using 驾照, 安全带, 驾驶, and 车祸.",
+          "model_answer": {
+            "hanzi": "拿到驾照以后，每次驾驶前都要提醒大家系好安全带，不抢道不超速，这样才能避免车祸。",
+            "pinyin": "Nádào jiàzhào yǐhòu, měicì jiàshǐ qián dōu yào tíxǐng dàjiā jìhǎo ānquándài, bù qiǎngdào bù chāosù, zhèyàng cái néng bìmiǎn chēhuò.",
+            "english": "After getting a license, before every drive remind everyone to fasten seat belts and not cut in or speed, so we can avoid accidents."
+          }
+        }
+      ],
+      "common_pitfall": "系安全带 uses jì (4th tone, \"fasten/tie\": 系鞋带, 系安全带), whereas 关系 uses xì (4th tone).",
+      "pronunciation_focus": "车厢 (chēxiāng) uses two flat first tones; 旅行社 (lǚxíngshè) moves 3rd → 2nd → 4th.",
+      "review": {
+        "can_do": [
+          "Talk about trains and trips with 列车, 站台, 车厢, 往返, 行程, and 住宿.",
+          "Discuss driving safety with 驾照, 驾驶, 安全带, 车祸, and 行驶.",
+          "Use 开通, 到达, 返回, 游览, and 运输."
+        ],
+        "entry_ids": [
+          2006,
+          2124,
+          2125,
+          2127,
+          2128,
+          2256,
+          2299,
+          2336,
+          2561,
+          2562,
+          2654,
+          2721,
+          2744,
+          2745,
+          3179,
+          3286,
+          3289,
+          3318,
+          3349,
+          3408,
+          3440,
+          3470,
+          3550
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-travel-routes-and-transit--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-travel-routes-and-transit--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-travel-routes-and-transit--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-travel-routes-and-transit--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Describing routes and trips: 开通 / 往返 / 到达 / 返回",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-travel-routes-and-transit--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Road safety and driving: 驾照 / 驾驶 / 安全带 / 车祸",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-travel-routes-and-transit--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-travel-routes-and-transit--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say our five-day itinerary includes sightseeing at two ancient towns and lodging.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-travel-routes-and-transit--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say cold-chain transport keeps fresh fruit and seafood from spoiling.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-travel-routes-and-transit--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say the whole journey went smoothly, and we arrived safely.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-travel-routes-and-transit--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-travel-routes-and-transit--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: How early should train travelers arrive at the platform?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-travel-routes-and-transit--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What must the car owner check and ensure before a self-driving trip?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-travel-routes-and-transit--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-travel-routes-and-transit--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe a train or road trip you took using 列车, 站台, 行程, or 路线.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-travel-routes-and-transit--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Give road-safety advice using 驾照, 安全带, 驾驶, and 车祸.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-travel-routes-and-transit--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-travel-routes-and-transit--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-travel-routes-and-transit--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-travel-routes-and-transit--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-travel-routes-and-transit--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-travel-routes-and-transit--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"seat belt\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-travel-routes-and-transit--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to go back and forth / round-t",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-travel-routes-and-transit--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to go sightseeing / tour\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-travel-routes-and-transit--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-travel-routes-and-transit--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 25
+}

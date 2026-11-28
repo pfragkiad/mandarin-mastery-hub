@@ -1,0 +1,1091 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-people-and-work",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Introducing People and Work",
+    "subtitle": "Names, Occupations and the Workday",
+    "description": "Describe who someone is and talk about workplaces and daily work.",
+    "slug": "people-and-work"
+  },
+  "classification": {
+    "primary_topic_id": "people-identity",
+    "topic_ids": [
+      "people-identity",
+      "work-jobs"
+    ],
+    "tags": [
+      "identity",
+      "jobs",
+      "work"
+    ],
+    "course_topic_refs": [],
+    "subtopic_ids": [],
+    "primary_subtopic_id": null
+  },
+  "learning_objectives": [
+    "Introduce people by name or title.",
+    "Talk about work and companies.",
+    "Understand when someone goes to work or finishes."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "Beginner Mandarin learners",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "个": "Characters:个",
+    "么": "Characters:么",
+    "书": "Characters:书",
+    "五": "Characters:五",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "他": "Characters:他",
+    "们": "Characters:们",
+    "会": "Characters:会",
+    "位": "Characters:位",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "八": "Characters:八",
+    "公": "Characters:公",
+    "六": "Characters:六",
+    "写": "Characters:写",
+    "医": "Characters:医",
+    "十": "Characters:十",
+    "午": "Characters:午",
+    "华": "Characters:华",
+    "去": "Characters:去",
+    "友": "Characters:友",
+    "叫": "Characters:叫",
+    "司": "Characters:司",
+    "吃": "Characters:吃",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "呢": "Characters:呢",
+    "哥": "Characters:哥",
+    "哪": "Characters:哪",
+    "在": "Characters:在",
+    "士": "Characters:士",
+    "多": "Characters:多",
+    "天": "Characters:天",
+    "女": "Characters:女",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "妈": "Characters:妈",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "家": "Characters:家",
+    "小": "Characters:小",
+    "工": "Characters:工",
+    "师": "Characters:师",
+    "店": "Characters:店",
+    "很": "Characters:很",
+    "性": "Characters:性",
+    "您": "Characters:您",
+    "我": "Characters:我",
+    "早": "Characters:早",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "李": "Characters:李",
+    "校": "Characters:校",
+    "每": "Characters:每",
+    "汉": "Characters:汉",
+    "点": "Characters:点",
+    "爸": "Characters:爸",
+    "王": "Characters:王",
+    "班": "Characters:班",
+    "生": "Characters:生",
+    "男": "Characters:男",
+    "的": "Characters:的",
+    "看": "Characters:看",
+    "老": "Characters:老",
+    "要": "Characters:要",
+    "语": "Characters:语",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "这": "Characters:这",
+    "那": "Characters:那",
+    "里": "Characters:里",
+    "问": "Characters:问",
+    "院": "Characters:院",
+    "饭": "Characters:饭",
+    "主": "Characters:主",
+    "地": "Characters:地"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Describe who someone is and talk about workplaces and daily work.",
+      "focus": "Introduce people by name or title."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-130",
+          "hanzi": "名字",
+          "pinyin": "míngzi",
+          "meaning_en": "name",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "people-identity",
+            "communication-social"
+          ],
+          "examples": [
+            {
+              "id": "ex-130-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "你的名字是什么？",
+              "pinyin": "nǐ de míngzi shì shénme?",
+              "english": "What is your name?",
+              "teaching_note": "你的名字是什么 is a direct question about someone’s name; 叫什么名字 is another common wording."
+            },
+            {
+              "id": "ex-130-2",
+              "style": "written",
+              "register": "polite_instruction",
+              "hanzi": "请在这里写名字。",
+              "pinyin": "qǐng zài zhèlǐ xiě míngzi.",
+              "english": "Please write your name here.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 128
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "people-identity"
+        },
+        {
+          "id": "w-142",
+          "hanzi": "男",
+          "pinyin": "nán",
+          "meaning_en": "male",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "noun"
+          ],
+          "topic_ids": [
+            "people-identity"
+          ],
+          "examples": [
+            {
+              "id": "ex-142-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "那个男学生是我的朋友。",
+              "pinyin": "nàge nán xuéshēng shì wǒ de péngyou.",
+              "english": "That male student is my friend.",
+              "teaching_note": "男 is an adjective specifying a male student; more formal contexts may use 男性."
+            },
+            {
+              "id": "ex-142-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "这个班有十个男学生。",
+              "pinyin": "zhège bān yǒu shí gè nán xuéshēng.",
+              "english": "There are ten male students in this class.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 142
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "people-identity"
+        },
+        {
+          "id": "w-152",
+          "hanzi": "女",
+          "pinyin": "nǚ",
+          "meaning_en": "female",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "noun"
+          ],
+          "topic_ids": [
+            "people-identity"
+          ],
+          "examples": [
+            {
+              "id": "ex-152-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "那个女学生在看书。",
+              "pinyin": "nàge nǚ xuéshēng zài kàn shū.",
+              "english": "That female student is reading a book.",
+              "teaching_note": "女 modifies 学生 to specify a female student."
+            },
+            {
+              "id": "ex-152-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "这个班有八个女学生。",
+              "pinyin": "zhège bān yǒu bā gè nǚ xuéshēng.",
+              "english": "There are eight female students in this class.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 152
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "people-identity"
+        },
+        {
+          "id": "w-155",
+          "hanzi": "女士",
+          "pinyin": "nǚshì",
+          "meaning_en": "Ms.; lady",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "people-identity"
+          ],
+          "examples": [
+            {
+              "id": "ex-155-1",
+              "style": "conversational",
+              "register": "formal",
+              "hanzi": "这位女士是老师。",
+              "pinyin": "zhè wèi nǚshì shì lǎoshī.",
+              "english": "This lady is a teacher.",
+              "teaching_note": "女士 is a respectful label for an adult woman, more formal than 女人."
+            },
+            {
+              "id": "ex-155-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "那位女士会说汉语。",
+              "pinyin": "nà wèi nǚshì huì shuō Hànyǔ.",
+              "english": "That lady can speak Chinese.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 155
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "people-identity"
+        },
+        {
+          "id": "w-170",
+          "hanzi": "人",
+          "pinyin": "rén",
+          "meaning_en": "person",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "people-identity"
+          ],
+          "examples": [
+            {
+              "id": "ex-170-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "他是一个好人。",
+              "pinyin": "tā shì yí ge hǎo rén.",
+              "english": "He is a good person.",
+              "teaching_note": "人 means a person; 一个好人 is one good person, with 个 as the classifier."
+            },
+            {
+              "id": "ex-170-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "这家饭店里有很多人。",
+              "pinyin": "zhè jiā fàndiàn lǐ yǒu hěn duō rén.",
+              "english": "There are many people in this restaurant.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 170
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "people-identity"
+        },
+        {
+          "id": "w-231",
+          "hanzi": "先生",
+          "pinyin": "xiānsheng",
+          "meaning_en": "Mr.; sir",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "people-identity"
+          ],
+          "examples": [
+            {
+              "id": "ex-231-1",
+              "style": "conversational",
+              "register": "polite",
+              "hanzi": "这位先生是医生。",
+              "pinyin": "zhè wèi xiānsheng shì yīshēng.",
+              "english": "This gentleman is a doctor.",
+              "teaching_note": ""
+            },
+            {
+              "id": "ex-231-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "那位先生在学校工作。",
+              "pinyin": "nà wèi xiānsheng zài xuéxiào gōngzuò.",
+              "english": "That gentleman works at the school.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 231
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "people-identity"
+        },
+        {
+          "id": "w-062",
+          "hanzi": "公司",
+          "pinyin": "gōngsī",
+          "meaning_en": "company",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "work-jobs",
+            "places-directions"
+          ],
+          "examples": [
+            {
+              "id": "ex-062-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "她在一家公司上班。",
+              "pinyin": "tā zài yì jiā gōngsī shàngbān.",
+              "english": "She works for a company.",
+              "teaching_note": "家 classifies companies; 一 is pronounced yì before first-tone 家."
+            },
+            {
+              "id": "ex-062-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "公司里有很多人。",
+              "pinyin": "gōngsī lǐ yǒu hěn duō rén.",
+              "english": "There are many people at the company.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 63
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "work-jobs"
+        },
+        {
+          "id": "w-063",
+          "hanzi": "工作",
+          "pinyin": "gōngzuò",
+          "meaning_en": "work; job",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "examples": [
+            {
+              "id": "ex-063-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我今天要工作。",
+              "pinyin": "wǒ jīntiān yào gōngzuò.",
+              "english": "I have to work today.",
+              "teaching_note": "要 can express necessity or a planned action; context determines how strong “have to” is."
+            },
+            {
+              "id": "ex-063-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "妈妈在医院工作。",
+              "pinyin": "māma zài yīyuàn gōngzuò.",
+              "english": "Mom works at a hospital.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 62
+            }
+          ],
+          "pos_note": "Can be the verb work or the noun work/job.",
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "work-jobs"
+        },
+        {
+          "id": "w-176",
+          "hanzi": "上班",
+          "pinyin": "shàngbān",
+          "meaning_en": "go to work",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "examples": [
+            {
+              "id": "ex-176-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我爸爸每天八点上班。",
+              "pinyin": "wǒ bàba měitiān bā diǎn shàngbān.",
+              "english": "My dad goes to work at eight every day.",
+              "teaching_note": "上班 means go to work or start work, not simply enter a building."
+            },
+            {
+              "id": "ex-176-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "很多人每天早上八点上班。",
+              "pinyin": "hěn duō rén měitiān zǎoshang bā diǎn shàngbān.",
+              "english": "Many people start work at eight every morning.",
+              "teaching_note": "The time phrase states when the workday starts."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 176
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "work-jobs"
+        },
+        {
+          "id": "w-228",
+          "hanzi": "下班",
+          "pinyin": "xiàbān",
+          "meaning_en": "finish work",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "topic_ids": [
+            "work-jobs",
+            "daily-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-228-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我爸爸六点下班。",
+              "pinyin": "wǒ bàba liù diǎn xiàbān.",
+              "english": "My father finishes work at six.",
+              "teaching_note": "下班 means finish the workday or leave work, here at six."
+            },
+            {
+              "id": "ex-228-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "下班后，我们去饭店吃饭。",
+              "pinyin": "xiàbān hòu, wǒmen qù fàndiàn chī fàn.",
+              "english": "After work, we go to a restaurant to eat.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 227
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "work-jobs"
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "g-63",
+        "title": "Talking about work",
+        "explanation": "Use the common work verb or noun with a person or workplace.",
+        "example_id": "ex-063-1"
+      },
+      {
+        "id": "g-130",
+        "title": "Names and identity",
+        "explanation": "Ask for or give a name using a familiar introductory expression.",
+        "example_id": "ex-130-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-130-1",
+      "ex-130-2",
+      "ex-142-1",
+      "ex-142-2"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "q-10-1",
+          "kind": "selection",
+          "prompt": "Which expression means “name”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "上班",
+              "pinyin": "shàngbān"
+            },
+            {
+              "id": "b",
+              "hanzi": "名字",
+              "pinyin": "míngzi"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "The correct vocabulary entry means “name”."
+        },
+        {
+          "id": "q-10-2",
+          "kind": "selection",
+          "prompt": "Which expression means “Mr.”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "先生",
+              "pinyin": "xiānsheng"
+            },
+            {
+              "id": "b",
+              "hanzi": "下班",
+              "pinyin": "xiàbān"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "The correct vocabulary entry means “Mr.; sir”."
+        },
+        {
+          "id": "q-10-3",
+          "kind": "selection",
+          "prompt": "Which expression means “finish work”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "名字",
+              "pinyin": "míngzi"
+            },
+            {
+              "id": "b",
+              "hanzi": "下班",
+              "pinyin": "xiàbān"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "The correct vocabulary entry means “finish work”."
+        },
+        {
+          "id": "q-10-4",
+          "kind": "comprehension",
+          "prompt": "In the example “你的名字是什么？” (nǐ de míngzi shì shénme?), what is happening?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "What is your name?",
+          "explanation": "Use the complete sentence meaning as your guide."
+        },
+        {
+          "id": "q-10-5",
+          "kind": "production",
+          "prompt": "Write this in Mandarin: “Please write your name here.”",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "请在这里写名字。 (qǐng zài zhèlǐ xiě míngzi.)",
+          "explanation": "Compare your answer with the example and its tone-marked pinyin."
+        },
+        {
+          "id": "applied-reading-1",
+          "kind": "comprehension",
+          "prompt": "Reading comprehension: Where does Mr. Wang work?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "At a company.",
+          "explanation": "Check against the connected reading passage, not the vocabulary cards."
+        },
+        {
+          "id": "applied-reading-2",
+          "kind": "comprehension",
+          "prompt": "Reading comprehension: When does Mr. Wang finish work?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "At 5 p.m.",
+          "explanation": "Check against the connected reading passage, not the vocabulary cards."
+        },
+        {
+          "id": "applied-speaking-1",
+          "kind": "production",
+          "prompt": "Say this aloud: Introduce your name.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "我叫李华。 (Wǒ jiào Lǐ Huá.) — My name is Li Hua.",
+          "explanation": "Illustrative answer. Other natural responses may be correct."
+        },
+        {
+          "id": "applied-speaking-2",
+          "kind": "production",
+          "prompt": "Say this aloud: Ask politely where someone works.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "请问，您在哪儿工作？ (Qǐngwèn, nín zài nǎr gōngzuò?) — Excuse me, where do you work?",
+          "explanation": "Illustrative answer. Other natural responses may be correct."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "vocabulary_display": "reference_only",
+      "dialogue": {
+        "title": "Introducing People and Work",
+        "context_en": "Two people introduce themselves at a workplace, including names, jobs, and simple schedules.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "您好！您叫什么名字？",
+            "pinyin": "Nín hǎo! Nín jiào shénme míngzi?",
+            "english": "Hello! What is your name?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "我叫王明。您呢？",
+            "pinyin": "Wǒ jiào Wáng Míng. Nín ne?",
+            "english": "My name is Wang Ming. And yours?"
+          },
+          {
+            "speaker": "A",
+            "hanzi": "我叫李华。你在哪儿工作？",
+            "pinyin": "Wǒ jiào Lǐ Huá. Nǐ zài nǎr gōngzuò?",
+            "english": "My name is Li Hua. Where do you work?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "我在这家公司工作。",
+            "pinyin": "Wǒ zài zhè jiā gōngsī gōngzuò.",
+            "english": "I work at this company."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Asking and giving names",
+          "explanation_en": "叫 (jiào) introduces a name in 我叫… (wǒ jiào …). With 您 (nín), the question becomes more formal and respectful.",
+          "examples": [
+            {
+              "hanzi": "我叫小李。",
+              "pinyin": "Wǒ jiào Xiǎo Lǐ.",
+              "english": "My name is Xiao Li."
+            },
+            {
+              "hanzi": "请问，您叫什么名字？",
+              "pinyin": "Qǐngwèn, nín jiào shénme míngzi?",
+              "english": "Excuse me, what is your name?"
+            }
+          ],
+          "pattern_hanzi": "我叫 + 名字; 您叫什么名字？",
+          "pattern_pinyin": "wǒ jiào + míngzi; nín jiào shénme míngzi?",
+          "pattern_pseudo_translation": "我叫 + <name>; 您叫什么名字？"
+        },
+        {
+          "id": "pattern-2",
+          "title": "Where someone works and when",
+          "explanation_en": "在 (zài) introduces a workplace; 上班 (shàngbān) can mean going to work or being on duty; 下班 (xiàbān) means finishing work.",
+          "examples": [
+            {
+              "hanzi": "我在学校工作。",
+              "pinyin": "Wǒ zài xuéxiào gōngzuò.",
+              "english": "I work at a school."
+            },
+            {
+              "hanzi": "她下午六点下班。",
+              "pinyin": "Tā xiàwǔ liù diǎn xiàbān.",
+              "english": "She finishes work at six in the afternoon."
+            }
+          ],
+          "pattern_hanzi": "主语 + 在 + 地点 + 工作",
+          "pattern_pinyin": "zhǔyǔ + zài + dìdiǎn + gōngzuò",
+          "pattern_pseudo_translation": "<subject> + 在 + <place> + 工作"
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Keep the workplace statement but change the place.",
+        "model": {
+          "hanzi": "我在公司工作。",
+          "pinyin": "Wǒ zài gōngsī gōngzuò.",
+          "english": "I work at a company."
+        },
+        "substitutions": [
+          {
+            "cue_en": "school",
+            "model_answer": {
+              "hanzi": "我在学校工作。",
+              "pinyin": "Wǒ zài xuéxiào gōngzuò.",
+              "english": "I work at a school."
+            },
+            "id": "build-sub-01"
+          },
+          {
+            "cue_en": "hospital",
+            "model_answer": {
+              "hanzi": "我在医院工作。",
+              "pinyin": "Wǒ zài yīyuàn gōngzuò.",
+              "english": "I work at a hospital."
+            },
+            "id": "build-sub-02"
+          }
+        ]
+      },
+      "reading": {
+        "title": "A short connected story",
+        "paragraphs": [
+          {
+            "hanzi": "王先生在公司上班。他每天早上八点去公司，下午五点下班。李女士在学校工作。",
+            "pinyin": "Wáng xiānsheng zài gōngsī shàngbān. Tā měi tiān zǎoshang bā diǎn qù gōngsī, xiàwǔ wǔ diǎn xiàbān. Lǐ nǚshì zài xuéxiào gōngzuò.",
+            "english": "Mr. Wang works at a company. He goes to the office every morning at eight and finishes at five. Ms. Li works at a school."
+          }
+        ],
+        "questions": [
+          {
+            "prompt_en": "Where does Mr. Wang work?",
+            "answer_en": "At a company.",
+            "id": "reading-q-01"
+          },
+          {
+            "prompt_en": "When does Mr. Wang finish work?",
+            "answer_en": "At 5 p.m.",
+            "id": "reading-q-02"
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Introduce your name.",
+          "model_answer": {
+            "hanzi": "我叫李华。",
+            "pinyin": "Wǒ jiào Lǐ Huá.",
+            "english": "My name is Li Hua."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Ask politely where someone works.",
+          "model_answer": {
+            "hanzi": "请问，您在哪儿工作？",
+            "pinyin": "Qǐngwèn, nín zài nǎr gōngzuò?",
+            "english": "Excuse me, where do you work?"
+          }
+        }
+      ],
+      "common_pitfall": "In an introduction, 我是 (wǒ shì) identifies a person or role; 我叫 (wǒ jiào) gives a name. Do not replace every 我叫 with 我是.",
+      "pronunciation_focus": "您 (nín) is a respectful alternative to 你 (nǐ), especially with someone unfamiliar or senior.",
+      "review": {
+        "can_do": [
+          "Introduce people by name or title.",
+          "Talk about work and companies.",
+          "Understand when someone goes to work or finishes."
+        ],
+        "entry_ids": [
+          128,
+          152,
+          155,
+          231,
+          63,
+          62,
+          176,
+          227
+        ]
+      }
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-people-and-work--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-people-and-work--dialogue",
+            "kind": "section",
+            "label": "Understand the conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-people-and-work--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-people-and-work--pattern--pattern-1",
+            "kind": "section",
+            "label": "Apply: Asking and giving names",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-people-and-work--pattern--pattern-2",
+            "kind": "section",
+            "label": "Apply: Where someone works and when",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-people-and-work--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-people-and-work--build--build-sub-01",
+            "kind": "reveal",
+            "label": "Build a sentence: school",
+            "optional": false,
+            "target_id": "build-sub-01"
+          },
+          {
+            "id": "topic-people-and-work--build--build-sub-02",
+            "kind": "reveal",
+            "label": "Build a sentence: hospital",
+            "optional": false,
+            "target_id": "build-sub-02"
+          }
+        ]
+      },
+      {
+        "id": "topic-people-and-work--section--reading",
+        "section_key": "reading",
+        "title": "Reading comprehension",
+        "checkpoints": [
+          {
+            "id": "topic-people-and-work--read--reading-q-01",
+            "kind": "question",
+            "label": "Where does Mr. Wang work?",
+            "optional": false,
+            "target_id": "reading-q-01"
+          },
+          {
+            "id": "topic-people-and-work--read--reading-q-02",
+            "kind": "question",
+            "label": "When does Mr. Wang finish work?",
+            "optional": false,
+            "target_id": "reading-q-02"
+          }
+        ]
+      },
+      {
+        "id": "topic-people-and-work--section--speaking",
+        "section_key": "speaking",
+        "title": "Speaking practice",
+        "checkpoints": [
+          {
+            "id": "topic-people-and-work--speak--speaking-1",
+            "kind": "speaking",
+            "label": "Introduce your name.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-people-and-work--speak--speaking-2",
+            "kind": "speaking",
+            "label": "Ask politely where someone works.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-people-and-work--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Common pitfalls",
+        "checkpoints": [
+          {
+            "id": "topic-people-and-work--pitfall",
+            "kind": "section",
+            "label": "Recognize the common pitfall",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-people-and-work--section--pronunciation",
+        "section_key": "pronunciation",
+        "title": "Pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-people-and-work--pronunciation",
+            "kind": "section",
+            "label": "Practice the pronunciation focus",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-people-and-work--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-people-and-work--review",
+            "kind": "review",
+            "label": "Complete the review checklist",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-people-and-work--section--practice",
+        "section_key": "practice",
+        "title": "Practice & optional recall quizzes",
+        "checkpoints": [
+          {
+            "id": "topic-people-and-work--quiz--q-10-1",
+            "kind": "practice",
+            "label": "Which expression means “name”?",
+            "optional": true,
+            "target_id": "q-10-1"
+          },
+          {
+            "id": "topic-people-and-work--quiz--q-10-2",
+            "kind": "practice",
+            "label": "Which expression means “Mr.”?",
+            "optional": true,
+            "target_id": "q-10-2"
+          },
+          {
+            "id": "topic-people-and-work--quiz--q-10-3",
+            "kind": "practice",
+            "label": "Which expression means “finish work”?",
+            "optional": true,
+            "target_id": "q-10-3"
+          },
+          {
+            "id": "topic-people-and-work--quiz--q-10-4",
+            "kind": "practice",
+            "label": "In the example “你的名字是什么？” (nǐ de míngzi shì shénme?), what is happening?",
+            "optional": false,
+            "target_id": "q-10-4"
+          },
+          {
+            "id": "topic-people-and-work--quiz--q-10-5",
+            "kind": "practice",
+            "label": "Write this in Mandarin: “Please write your name here.”",
+            "optional": false,
+            "target_id": "q-10-5"
+          },
+          {
+            "id": "topic-people-and-work--quiz--applied-reading-1",
+            "kind": "practice",
+            "label": "Reading comprehension: Where does Mr. Wang work?",
+            "optional": false,
+            "target_id": "applied-reading-1"
+          },
+          {
+            "id": "topic-people-and-work--quiz--applied-reading-2",
+            "kind": "practice",
+            "label": "Reading comprehension: When does Mr. Wang finish work?",
+            "optional": false,
+            "target_id": "applied-reading-2"
+          },
+          {
+            "id": "topic-people-and-work--quiz--applied-speaking-1",
+            "kind": "practice",
+            "label": "Say this aloud: Introduce your name.",
+            "optional": false,
+            "target_id": "applied-speaking-1"
+          },
+          {
+            "id": "topic-people-and-work--quiz--applied-speaking-2",
+            "kind": "practice",
+            "label": "Say this aloud: Ask politely where someone works.",
+            "optional": false,
+            "target_id": "applied-speaking-2"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 25
+}

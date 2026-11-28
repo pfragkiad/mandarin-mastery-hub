@@ -1,0 +1,1568 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-people-character-and-talents",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Talents, Personalities & Types of People",
+    "subtitle": "Writers, lawyers, youth, and polite forms of address",
+    "description": "Refer to writers, lawyers, skilled workers, directors, youth, audiences, and gender or polite address terms.",
+    "slug": "hsk4-people-character-and-talents"
+  },
+  "classification": {
+    "primary_topic_id": "people-identity",
+    "topic_ids": [
+      "people-identity"
+    ],
+    "tags": [
+      "address",
+      "professions",
+      "demographics"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Name professions and leaders: 律师, 作家, 作者, 院长, 师傅, 售票员, and 人员.",
+    "Refer to age and social groups: 青年, 少年, 小伙子, 师生, and 听众.",
+    "Use formal gender and address terms: 男士, 男性, 女性, and 性别."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "也": "Characters:也",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "人": "Characters:人",
+    "今": "Characters:今",
+    "介": "Characters:介",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "份": "Characters:份",
+    "众": "Characters:众",
+    "伙": "Characters:伙",
+    "会": "Characters:会",
+    "位": "Characters:位",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "修": "Characters:修",
+    "做": "Characters:做",
+    "停": "Characters:停",
+    "傅": "Characters:傅",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "六": "Characters:六",
+    "关": "Characters:关",
+    "典": "Characters:典",
+    "写": "Characters:写",
+    "决": "Characters:决",
+    "几": "Characters:几",
+    "刚": "Characters:刚",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "区": "Characters:区",
+    "医": "Characters:医",
+    "卖": "Characters:卖",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "友": "Characters:友",
+    "受": "Characters:受",
+    "口": "Characters:口",
+    "可": "Characters:可",
+    "司": "Characters:司",
+    "各": "Characters:各",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "听": "Characters:听",
+    "员": "Characters:员",
+    "呢": "Characters:呢",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "售": "Characters:售",
+    "啊": "Characters:啊",
+    "喜": "Characters:喜",
+    "园": "Characters:园",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "场": "Characters:场",
+    "填": "Characters:填",
+    "士": "Characters:士",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "女": "Characters:女",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "姓": "Characters:姓",
+    "子": "Characters:子",
+    "学": "Characters:学",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "居": "Characters:居",
+    "工": "Characters:工",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "座": "Characters:座",
+    "开": "Characters:开",
+    "当": "Characters:当",
+    "很": "Characters:很",
+    "律": "Characters:律",
+    "忙": "Characters:忙",
+    "性": "Characters:性",
+    "您": "Characters:您",
+    "想": "Characters:想",
+    "感": "Characters:感",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "所": "Characters:所",
+    "才": "Characters:才",
+    "找": "Characters:找",
+    "把": "Characters:把",
+    "教": "Characters:教",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "旁": "Characters:旁",
+    "既": "Characters:既",
+    "星": "Characters:星",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "服": "Characters:服",
+    "期": "Characters:期",
+    "本": "Characters:本",
+    "机": "Characters:机",
+    "来": "Characters:来",
+    "校": "Characters:校",
+    "梦": "Characters:梦",
+    "欢": "Characters:欢",
+    "正": "Characters:正",
+    "每": "Characters:每",
+    "民": "Characters:民",
+    "法": "Characters:法",
+    "火": "Characters:火",
+    "炼": "Characters:炼",
+    "烦": "Characters:烦",
+    "现": "Characters:现",
+    "球": "Characters:球",
+    "生": "Characters:生",
+    "男": "Characters:男",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "示": "Characters:示",
+    "礼": "Characters:礼",
+    "社": "Characters:社",
+    "票": "Characters:票",
+    "程": "Characters:程",
+    "站": "Characters:站",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "篇": "Characters:篇",
+    "绍": "Characters:绍",
+    "给": "Characters:给",
+    "老": "Characters:老",
+    "者": "Characters:者",
+    "自": "Characters:自",
+    "节": "Characters:节",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "视": "Characters:视",
+    "解": "Characters:解",
+    "让": "Characters:让",
+    "讲": "Characters:讲",
+    "话": "Characters:话",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "读": "Characters:读",
+    "谁": "Characters:谁",
+    "谢": "Characters:谢",
+    "足": "Characters:足",
+    "路": "Characters:路",
+    "踢": "Characters:踢",
+    "车": "Characters:车",
+    "轻": "Characters:轻",
+    "边": "Characters:边",
+    "过": "Characters:过",
+    "迎": "Characters:迎",
+    "运": "Characters:运",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "连": "Characters:连",
+    "适": "Characters:适",
+    "邀": "Characters:邀",
+    "那": "Characters:那",
+    "邻": "Characters:邻",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "锻": "Characters:锻",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "院": "Characters:院",
+    "青": "Characters:青",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "题": "Characters:题",
+    "麻": "Characters:麻"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Formal and polite person nouns, professions, and demographic categories.",
+      "focus": "Use 师傅 as a respectful everyday address for drivers, repairers, and skilled workers."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1491",
+          "hanzi": "律师",
+          "pinyin": "lǜshī",
+          "meaning_en": "lawyer",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity",
+            "society-government-law"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1491-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你是律师吗？",
+              "pinyin": "Nǐ shì lǜshī ma?",
+              "english": "Are you a lawyer?",
+              "teaching_note": "Short Anki-focused spoken use of 律师; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1491-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "那位律师正在帮别人解决法律问题。",
+              "pinyin": "Nà wèi lǜshī zhèngzài bāng biérén jiějué fǎlǜ wèntí.",
+              "english": "That lawyer is helping people resolve legal problems.",
+              "teaching_note": "Written use of 律师; editorial revision, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1491
+            }
+          ]
+        },
+        {
+          "id": "w-1522",
+          "hanzi": "男士",
+          "pinyin": "nánshì",
+          "meaning_en": "man; gentleman",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1522-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那位男士是谁？",
+              "pinyin": "Nà wèi nánshì shì shéi?",
+              "english": "Who is that gentleman?",
+              "teaching_note": "Short Anki-focused spoken use of 男士; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1522-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这位男士正在等朋友。",
+              "pinyin": "Zhè wèi nánshì zhèngzài děng péngyou.",
+              "english": "This gentleman is waiting for a friend.",
+              "teaching_note": "Plain descriptive or narrative use of 男士; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1522
+            }
+          ]
+        },
+        {
+          "id": "w-1523",
+          "hanzi": "男性",
+          "pinyin": "nánxìng",
+          "meaning_en": "male; man",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1523-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "男性可以参加吗？",
+              "pinyin": "Nánxìng kěyǐ cānjiā ma?",
+              "english": "Can men participate?",
+              "teaching_note": "Short Anki-focused spoken use of 男性; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1523-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个工作有很多男性工人。",
+              "pinyin": "Zhège gōngzuò yǒu hěn duō nánxìng gōngrén.",
+              "english": "There are many male workers in this job.",
+              "teaching_note": "Plain descriptive or narrative use of 男性; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1523
+            }
+          ]
+        },
+        {
+          "id": "w-1539",
+          "hanzi": "女性",
+          "pinyin": "nǚxìng",
+          "meaning_en": "female; woman",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1539-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "女性也可以参加。",
+              "pinyin": "Nǚxìng yě kěyǐ cānjiā.",
+              "english": "Women can participate too.",
+              "teaching_note": "Short Anki-focused spoken use of 女性; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1539-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这里有很多女性在工作。",
+              "pinyin": "Zhèlǐ yǒu hěn duō nǚxìng zài gōngzuò.",
+              "english": "Many women work here.",
+              "teaching_note": "Plain written/descriptive use of 女性; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1539
+            }
+          ]
+        },
+        {
+          "id": "w-1586",
+          "hanzi": "青年",
+          "pinyin": "qīngnián",
+          "meaning_en": "young person; youth",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1586-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那位青年是谁？",
+              "pinyin": "Nà wèi qīngnián shì shéi?",
+              "english": "Who is that young person?",
+              "teaching_note": "Short Anki-focused spoken use of 青年; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1586-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "很多青年喜欢运动。",
+              "pinyin": "Hěn duō qīngnián xǐhuan yùndòng.",
+              "english": "Many young people enjoy sports.",
+              "teaching_note": "Plain descriptive or narrative use of 青年; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1586
+            }
+          ]
+        },
+        {
+          "id": "w-1612",
+          "hanzi": "人员",
+          "pinyin": "rényuán",
+          "meaning_en": "personnel; staff",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1612-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里的人员多吗？",
+              "pinyin": "Zhèlǐ de rényuán duō ma?",
+              "english": "Are there many staff members here?",
+              "teaching_note": "Short Anki-focused spoken use of 人员; editorial revision, not independently native-certified."
+            },
+            {
+              "id": "ex-1612-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医院的人员正在开会。",
+              "pinyin": "Yīyuàn de rényuán zhèngzài kāihuì.",
+              "english": "The hospital staff are having a meeting.",
+              "teaching_note": "Plain written/descriptive use of 人员; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1612
+            }
+          ]
+        },
+        {
+          "id": "w-1638",
+          "hanzi": "少年",
+          "pinyin": "shàonián",
+          "meaning_en": "youth; teenager",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1638-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "少年都喜欢运动吗？",
+              "pinyin": "Shàonián dōu xǐhuan yùndòng ma?",
+              "english": "Do young people all like sports?",
+              "teaching_note": "Short Anki-focused spoken use of 少年; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1638-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个少年每天在学校踢足球。",
+              "pinyin": "Zhège shàonián měi tiān zài xuéxiào tī zúqiú.",
+              "english": "This teenager plays soccer at school every day.",
+              "teaching_note": "Plain descriptive or narrative use of 少年; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1638
+            }
+          ]
+        },
+        {
+          "id": "w-1655",
+          "hanzi": "师傅",
+          "pinyin": "shīfu",
+          "meaning_en": "master; skilled worker; polite address",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1655-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "师傅，去车站！",
+              "pinyin": "Shīfu, qù chēzhàn!",
+              "english": "Driver, to the station, please!",
+              "teaching_note": "Short Anki-focused spoken use of 师傅; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1655-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "那位师傅正在修车。",
+              "pinyin": "Nà wèi shīfu zhèngzài xiū chē.",
+              "english": "That mechanic is repairing a car.",
+              "teaching_note": "Plain descriptive or narrative use of 师傅; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1655
+            }
+          ]
+        },
+        {
+          "id": "w-1656",
+          "hanzi": "师生",
+          "pinyin": "shīshēng",
+          "meaning_en": "teachers and students",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1656-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "师生都来了吗？",
+              "pinyin": "Shīshēng dōu lái le ma?",
+              "english": "Have the teachers and students all arrived?",
+              "teaching_note": "Short Anki-focused spoken use of 师生; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1656-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "师生们都参加了运动会。",
+              "pinyin": "Shīshēng men dōu cānjiā le yùndònghuì.",
+              "english": "The teachers and students all joined the sports day.",
+              "teaching_note": "Plain descriptive or narrative use of 师生; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1656
+            }
+          ]
+        },
+        {
+          "id": "w-1686",
+          "hanzi": "售票员",
+          "pinyin": "shòupiàoyuán",
+          "meaning_en": "ticket seller",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1686-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "售票员在吗？",
+              "pinyin": "Shòupiàoyuán zài ma?",
+              "english": "Is the ticket seller here?",
+              "teaching_note": "Short Anki-focused spoken use of 售票员; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1686-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "售票员正在给客人卖票。",
+              "pinyin": "Shòupiàoyuán zhèngzài gěi kèrén mài piào.",
+              "english": "The ticket clerk is selling tickets to customers.",
+              "teaching_note": "Plain descriptive or narrative use of 售票员; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1686
+            }
+          ]
+        },
+        {
+          "id": "w-1738",
+          "hanzi": "听众",
+          "pinyin": "tīngzhòng",
+          "meaning_en": "audience; listeners",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1738-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "听众都来了吗？",
+              "pinyin": "Tīngzhòng dōu lái le ma?",
+              "english": "Have all the listeners arrived?",
+              "teaching_note": "Short Anki-focused spoken use of 听众; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1738-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "所有听众都很喜欢这个节目。",
+              "pinyin": "Suǒyǒu tīngzhòng dōu hěn xǐhuan zhège jiémù.",
+              "english": "All the listeners enjoyed this program.",
+              "teaching_note": "Plain descriptive or narrative use of 听众; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1738
+            }
+          ]
+        },
+        {
+          "id": "w-1813",
+          "hanzi": "小伙子",
+          "pinyin": "xiǎohuǒzi",
+          "meaning_en": "young man; lad",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1813-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这小伙子是谁？",
+              "pinyin": "Zhè xiǎohuǒzi shì shéi?",
+              "english": "Who's that young man?",
+              "teaching_note": "Short Anki-focused spoken use of 小伙子; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1813-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "那个小伙子每天都来帮忙。",
+              "pinyin": "Nàge xiǎohuǒzi měi tiān dōu lái bāngmáng.",
+              "english": "That young man comes to help every day.",
+              "teaching_note": "Plain descriptive or narrative use of 小伙子; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1813
+            }
+          ]
+        },
+        {
+          "id": "w-1830",
+          "hanzi": "性别",
+          "pinyin": "xìngbié",
+          "meaning_en": "sex; gender",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1830-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "性别要写吗？",
+              "pinyin": "Xìngbié yào xiě ma?",
+              "english": "Do I need to write my gender?",
+              "teaching_note": "Short Anki-focused spoken use of 性别; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1830-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请在这里填写姓名和性别。",
+              "pinyin": "Qǐng zài zhèlǐ tiánxiě xìngmíng hé xìngbié.",
+              "english": "Please enter your name and gender here.",
+              "teaching_note": "Plain descriptive or narrative use of 性别; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1830
+            }
+          ]
+        },
+        {
+          "id": "w-1904",
+          "hanzi": "院长",
+          "pinyin": "yuànzhǎng",
+          "meaning_en": "head of an institute; director",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1904-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "院长来了吗？",
+              "pinyin": "Yuànzhǎng lái le ma?",
+              "english": "Has the director arrived?",
+              "teaching_note": "Short Anki-focused spoken use of 院长; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1904-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学院院长今天来学校了。",
+              "pinyin": "Xuéyuàn yuànzhǎng jīntiān lái xuéxiào le.",
+              "english": "The college director came to school today.",
+              "teaching_note": "Plain descriptive or narrative use of 院长; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1904
+            }
+          ]
+        },
+        {
+          "id": "w-1991",
+          "hanzi": "作家",
+          "pinyin": "zuòjiā",
+          "meaning_en": "writer; author",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity",
+            "leisure-media"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1991-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你想当作家吗？",
+              "pinyin": "Nǐ xiǎng dāng zuòjiā ma?",
+              "english": "Do you want to be a writer?",
+              "teaching_note": "Short Anki-focused spoken use of 作家; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1991-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这位作家写过很多小说。",
+              "pinyin": "Zhè wèi zuòjiā xiě guò hěn duō xiǎoshuō.",
+              "english": "This writer has written many novels.",
+              "teaching_note": "Plain descriptive or narrative use of 作家; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1991
+            }
+          ]
+        },
+        {
+          "id": "w-1996",
+          "hanzi": "作者",
+          "pinyin": "zuòzhě",
+          "meaning_en": "author; writer",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity",
+            "leisure-media"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1996-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "作者是谁？",
+              "pinyin": "Zuòzhě shì shéi?",
+              "english": "Who is the author?",
+              "teaching_note": "Short Anki-focused spoken use of 作者; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1996-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这本书的作者来自中国。",
+              "pinyin": "Zhè běn shū de zuòzhě láizì Zhōngguó.",
+              "english": "The author of this book is from China.",
+              "teaching_note": "Plain descriptive or narrative use of 作者; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1996
+            }
+          ]
+        },
+        {
+          "id": "w-0746",
+          "hanzi": "老人",
+          "pinyin": "lǎorén",
+          "meaning_en": "elderly person",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0746-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那位老人是谁？",
+              "pinyin": "nà wèi lǎorén shì shéi?",
+              "english": "Who is that elderly person?",
+              "teaching_note": "Short everyday spoken use of 老人."
+            },
+            {
+              "id": "ex-0746-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公园里有很多老人在锻炼。",
+              "pinyin": "gōngyuán lǐ yǒu hěn duō lǎorén zài duànliàn.",
+              "english": "Many elderly people are exercising in the park.",
+              "teaching_note": "Simple descriptive or narrative use of 老人."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 746
+            }
+          ]
+        },
+        {
+          "id": "w-0774",
+          "hanzi": "男人",
+          "pinyin": "nánrén",
+          "meaning_en": "man; adult male",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0774-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那个男人是谁？",
+              "pinyin": "nàge nánrén shì shéi?",
+              "english": "Who is that man?",
+              "teaching_note": "Short everyday spoken use of 男人."
+            },
+            {
+              "id": "ex-0774-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个男人是我的邻居。",
+              "pinyin": "zhège nánrén shì wǒ de línjū.",
+              "english": "This man is my neighbor.",
+              "teaching_note": "Simple descriptive or narrative use of 男人."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 774
+            }
+          ]
+        },
+        {
+          "id": "w-0787",
+          "hanzi": "女人",
+          "pinyin": "nǚrén",
+          "meaning_en": "woman; adult female",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0787-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那个女人是谁？",
+              "pinyin": "nàge nǚrén shì shéi?",
+              "english": "Who is that woman?",
+              "teaching_note": "Short everyday spoken use of 女人."
+            },
+            {
+              "id": "ex-0787-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个女人是一名医生。",
+              "pinyin": "zhège nǚrén shì yì míng yīshēng.",
+              "english": "This woman is a doctor.",
+              "teaching_note": "Simple descriptive or narrative use of 女人."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 787
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 律师 (lǜshī)",
+        "explanation": "律师 (lǜshī) means “lawyer” (noun).",
+        "example_id": "ex-1491-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 男士 (nánshì)",
+        "explanation": "男士 (nánshì) means “man; gentleman” (noun).",
+        "example_id": "ex-1522-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1491-1",
+      "ex-1522-1",
+      "ex-1523-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "Who was in the audience at the community lecture?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Young men as well as many middle-aged men and women.",
+          "explanation": "The passage says 既有年轻的小伙子，也有不少中年男士和女性."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 作家 or 作者 and 听众 or 人员.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "这位作家向现场的听众介绍他新书的写作过程，工作人员也在旁边帮忙。",
+          "explanation": "Use role and audience nouns naturally."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which word means \"lawyer\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "律师",
+              "pinyin": "lǜshī",
+              "meaning_en": "lawyer"
+            },
+            {
+              "id": "b",
+              "hanzi": "院长",
+              "pinyin": "yuànzhǎng",
+              "meaning_en": "director"
+            },
+            {
+              "id": "c",
+              "hanzi": "作家",
+              "pinyin": "zuòjiā",
+              "meaning_en": "writer"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "律师 means lawyer."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which word means \"audience / listeners\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "人员",
+              "pinyin": "rényuán",
+              "meaning_en": "staff"
+            },
+            {
+              "id": "b",
+              "hanzi": "听众",
+              "pinyin": "tīngzhòng",
+              "meaning_en": "audience"
+            },
+            {
+              "id": "c",
+              "hanzi": "师生",
+              "pinyin": "shīshēng",
+              "meaning_en": "teachers and students"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "听众 refers to listeners or an audience."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which word means \"ticket seller\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "售票员",
+              "pinyin": "shòupiàoyuán",
+              "meaning_en": "ticket seller"
+            },
+            {
+              "id": "b",
+              "hanzi": "师傅",
+              "pinyin": "shīfu",
+              "meaning_en": "master / driver"
+            },
+            {
+              "id": "c",
+              "hanzi": "作者",
+              "pinyin": "zuòzhě",
+              "meaning_en": "author"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "售票员 means ticket seller."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "At a Book Talk",
+        "context_en": "Two friends attend a talk by a famous writer at a cultural hall.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "今天的听众真多，好多青年和少年都来了！",
+            "pinyin": "Jīntiān de tīngzhòng zhēn duō, hǎoduō qīngnián hé shàonián dōu lái le!",
+            "english": "There’s such a big audience today—lots of young adults and teenagers came!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是啊，这位作家写的书很受欢迎，连我们院长也是他的读者。",
+            "pinyin": "Shì a, zhè wèi zuòjiā xiě de shū hěn shòu huānyíng, lián wǒmen yuànzhǎng yě shì tā de dúzhě.",
+            "english": "Yes, the books this writer writes are very popular—even our institute director is his reader."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "前面那个小伙子是工作人员吗？刚才我还看见售票员和他说话。",
+            "pinyin": "Qiánmiàn nàge xiǎohuǒzi shì gōngzuò rényuán ma? Gāngcái wǒ hái kànjiàn shòupiàoyuán hé tā shuōhuà.",
+            "english": "Is that young man in front a staff member? Just now I saw the ticket seller talking with him."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "对，有位女士和一位律师也在找他问座位的事呢。",
+            "pinyin": "Duì, yǒu wèi nǚshì hé yí wèi lǜshī yě zài zhǎo tā wèn zuòwèi de shì ne.",
+            "english": "Yes, a lady and a lawyer are also looking for him to ask about seating."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Respectful address with 师傅 and 男士",
+          "explanation_en": "Use 师傅 (shīfu) to address skilled workers, drivers, or cooks politely; 男士 / 女士 are formal terms (\"gentleman / lady\").",
+          "pattern_hanzi": "<Surname / Role> + 师傅  /  各位 + 男士、女士",
+          "pattern_pinyin": "<Surname / Role> + shīfu  /  gèwèi + nánshì, nǚshì",
+          "pattern_pseudo_translation": "<Surname> + master / ladies and gentlemen",
+          "examples": [
+            {
+              "hanzi": "师傅，请问去火车站还有几站？",
+              "pinyin": "Shīfu, qǐngwèn qù huǒchēzhàn hái yǒu jǐ zhàn?",
+              "english": "Excuse me driver, how many stops left to the train station?"
+            },
+            {
+              "hanzi": "那位男士把座位让给了老人。",
+              "pinyin": "Nà wèi nánshì bǎ zuòwèi ràng gěi le lǎorén.",
+              "english": "That gentleman gave his seat to an elderly person."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Distinguishing 作家 and 作者",
+          "explanation_en": "作家 (zuòjiā) is a writer by profession (\"novelist / author\"); 作者 (zuòzhě) is the author of a specific article, book, or work.",
+          "pattern_hanzi": "这本书的 + 作者 + 是 + 一位有名的 + 作家",
+          "pattern_pinyin": "zhè běn shū de + zuòzhě + shì + yí wèi yǒumíng de + zuòjiā",
+          "pattern_pseudo_translation": "this book’s + author + is + a famous + writer",
+          "examples": [
+            {
+              "hanzi": "这篇文章的作者是一名大学生。",
+              "pinyin": "Zhè piān wénzhāng de zuòzhě shì yì míng dàxuéshēng.",
+              "english": "The author of this article is a university student."
+            },
+            {
+              "hanzi": "她从小就梦想成为一名作家。",
+              "pinyin": "Tā cóngxiǎo jiù mèngxiǎng chéngwéi yì míng zuòjiā.",
+              "english": "She dreamed of becoming a writer since childhood."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Talk about professions, staff, and demographic groups.",
+        "model": {
+          "hanzi": "这家公司非常重视男性和女性员工的平等机会。",
+          "pinyin": "Zhè jiā gōngsī fēicháng zhòngshì nánxìng hé nǚxìng yuángōng de píngděng jīhuì.",
+          "english": "This company values equal opportunities for male and female employees."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say please fill in your name and gender on the form.",
+            "model_answer": {
+              "hanzi": "请在表上填写你的姓名和性别。",
+              "pinyin": "Qǐng zài biǎo shàng tiánxiě nǐ de xìngmíng hé xìngbié.",
+              "english": "Please fill in your name and gender on the form."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say all teachers and students attended the opening ceremony.",
+            "model_answer": {
+              "hanzi": "全校师生都参加了开学典礼。",
+              "pinyin": "Quánxiào shīshēng dōu cānjiā le kāixué diǎnlǐ.",
+              "english": "All teachers and students of the school attended the opening ceremony."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say he consulted a lawyer about this contract.",
+            "model_answer": {
+              "hanzi": "关于这份合同，他请教了一位律师。",
+              "pinyin": "Guānyú zhè fèn hétong, tā qǐngjiào le yí wèi lǜshī.",
+              "english": "Regarding this contract, he consulted a lawyer."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Community Lecture Night",
+        "paragraphs": [
+          {
+            "hanzi": "星期六晚上，社区邀请了一位有名的律师来给居民做讲座。来的听众里，既有年轻的小伙子，也有不少中年男士和女性。",
+            "pinyin": "Xīngqīliù wǎnshang, shèqū yāoqǐng le yí wèi yǒumíng de lǜshī lái gěi jūmín zuò jiǎngzuò. Lái de tīngzhòng lǐ, jì yǒu niánqīng de xiǎohuǒzi, yě yǒu bùshǎo zhōngnián nánshì hé nǚxìng.",
+            "english": "On Saturday evening, the community invited a famous lawyer to give a talk to residents. Among the audience were both young men and many middle-aged gentlemen and women."
+          },
+          {
+            "hanzi": "现场的工作人员服务很周到，最后院长还代表大家向讲者表示感谢。",
+            "pinyin": "Xiànchǎng de gōngzuò rényuán fúwù hěn zhōudào, zuìhòu yuànzhǎng hái dàibiǎo dàjiā xiàng jiǎngzhě biǎoshì gǎnxiè.",
+            "english": "The on-site staff provided thoughtful service, and at the end the director expressed thanks to the speaker on everyone’s behalf."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "Who gave the lecture on Saturday evening?",
+            "answer_en": "A famous lawyer."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "Who thanked the speaker on everyone’s behalf at the end?",
+            "answer_en": "The director (院长)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Address a taxi driver or repair worker politely using 师傅.",
+          "model_answer": {
+            "hanzi": "师傅，麻烦您在前面路口停一下，谢谢！",
+            "pinyin": "Shīfu, máfan nín zài qiánmiàn lùkǒu tíng yíxià, xièxie!",
+            "english": "Driver, could you please stop at the intersection ahead? Thank you!"
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Talk about a writer or book author you like using 作家 or 作者.",
+          "model_answer": {
+            "hanzi": "我最喜欢的作家写过很多适合青年读的小说。",
+            "pinyin": "Wǒ zuì xǐhuan de zuòjiā xiě guò hěn duō shìhé qīngnián dú de xiǎoshuō.",
+            "english": "My favorite writer has written many novels suitable for young people to read."
+          }
+        }
+      ],
+      "common_pitfall": "男性 / 女性 are adjective-like category nouns (\"male / female\", used for statistics, forms, or general groups), whereas 男士 / 女士 are polite nouns for individuals (\"gentleman / lady\").",
+      "pronunciation_focus": "律师 (lǜshī) keeps the rounded vowel ü in lǜ; 小伙子 (xiǎohuǒzi) shifts 小 to xiáo before huǒ and ends with neutral-tone zi.",
+      "review": {
+        "can_do": [
+          "Use 师傅, 男士, and 女士 appropriately.",
+          "Distinguish 作家 and 作者.",
+          "Name roles like 律师, 售票员, 听众, and 人员."
+        ],
+        "entry_ids": [
+          1491,
+          1522,
+          1523,
+          1539,
+          1586,
+          1612,
+          1638,
+          1655,
+          1656,
+          1686,
+          1738,
+          1813,
+          1830,
+          1904,
+          1991,
+          1996
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-people-character-and-talents--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-people-character-and-talents--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-people-character-and-talents--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-people-character-and-talents--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Respectful address with 师傅 and 男士",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-people-character-and-talents--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Distinguishing 作家 and 作者",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-people-character-and-talents--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-people-character-and-talents--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say please fill in your name and gender on the form.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-people-character-and-talents--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say all teachers and students attended the opening ceremony.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-people-character-and-talents--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say he consulted a lawyer about this contract.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-people-character-and-talents--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-people-character-and-talents--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: Who gave the lecture on Saturday evening?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-people-character-and-talents--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: Who thanked the speaker on everyone’s behalf at the end?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-people-character-and-talents--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-people-character-and-talents--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Address a taxi driver or repair worker politely using 师傅.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-people-character-and-talents--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Talk about a writer or book author you like using 作家 or 作者.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-people-character-and-talents--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-people-character-and-talents--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-people-character-and-talents--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-people-character-and-talents--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-people-character-and-talents--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-people-character-and-talents--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which word means \"lawyer\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-people-character-and-talents--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which word means \"audience / listeners\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-people-character-and-talents--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which word means \"ticket seller\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-people-character-and-talents--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-people-character-and-talents--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

@@ -1,0 +1,1530 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-stress-surprise-and-moods",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Stress, Surprise & Moods",
+    "subtitle": "Nervousness, sadness, happiness, attitude, and confidence",
+    "description": "Express moods, attitudes, excitement, disappointment, sadness, envy, romantic feelings, and self-confidence.",
+    "slug": "hsk4-stress-surprise-and-moods"
+  },
+  "classification": {
+    "primary_topic_id": "qualities-feelings",
+    "topic_ids": [
+      "qualities-feelings"
+    ],
+    "tags": [
+      "emotions",
+      "mood",
+      "attitude"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "emotions-attitudes",
+    "subtopic_ids": [
+      "emotions-attitudes"
+    ]
+  },
+  "learning_objectives": [
+    "Talk about positive feelings and confidence: 浪漫, 兴奋, 幸福, 愉快, and 自信.",
+    "Talk about negative feelings: 紧张, 难受, 伤心, 失望, and 讨厌.",
+    "Discuss mindset and interpersonal attitudes: 态度, 羡慕, and 心情."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "久": "Characters:久",
+    "么": "Characters:么",
+    "也": "Characters:也",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "他": "Characters:他",
+    "令": "Characters:令",
+    "们": "Characters:们",
+    "任": "Characters:任",
+    "会": "Characters:会",
+    "伞": "Characters:伞",
+    "伤": "Characters:伤",
+    "但": "Characters:但",
+    "体": "Characters:体",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "保": "Characters:保",
+    "信": "Characters:信",
+    "候": "Characters:候",
+    "做": "Characters:做",
+    "健": "Characters:健",
+    "儿": "Characters:儿",
+    "充": "Characters:充",
+    "免": "Characters:免",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "兴": "Characters:兴",
+    "其": "Characters:其",
+    "决": "Characters:决",
+    "冷": "Characters:冷",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "切": "Characters:切",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "刻": "Characters:刻",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "办": "Characters:办",
+    "动": "Characters:动",
+    "努": "Characters:努",
+    "勇": "Characters:勇",
+    "包": "Characters:包",
+    "化": "Characters:化",
+    "午": "Characters:午",
+    "单": "Characters:单",
+    "却": "Characters:却",
+    "厌": "Characters:厌",
+    "去": "Characters:去",
+    "又": "Characters:又",
+    "友": "Characters:友",
+    "发": "Characters:发",
+    "受": "Characters:受",
+    "变": "Characters:变",
+    "只": "Characters:只",
+    "台": "Characters:台",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "听": "Characters:听",
+    "吸": "Characters:吸",
+    "周": "Characters:周",
+    "呼": "Characters:呼",
+    "和": "Characters:和",
+    "啦": "Characters:啦",
+    "喜": "Characters:喜",
+    "园": "Characters:园",
+    "围": "Characters:围",
+    "在": "Characters:在",
+    "坏": "Characters:坏",
+    "坐": "Characters:坐",
+    "声": "Characters:声",
+    "备": "Characters:备",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "失": "Characters:失",
+    "奋": "Characters:奋",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "子": "Characters:子",
+    "孩": "Characters:孩",
+    "安": "Characters:安",
+    "官": "Characters:官",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "寄": "Characters:寄",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "尝": "Characters:尝",
+    "就": "Characters:就",
+    "工": "Characters:工",
+    "己": "Characters:己",
+    "带": "Characters:带",
+    "常": "Characters:常",
+    "年": "Characters:年",
+    "幸": "Characters:幸",
+    "度": "Characters:度",
+    "康": "Characters:康",
+    "开": "Characters:开",
+    "弄": "Characters:弄",
+    "张": "Characters:张",
+    "录": "Characters:录",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "忘": "Characters:忘",
+    "快": "Characters:快",
+    "态": "Characters:态",
+    "怎": "Characters:怎",
+    "总": "Characters:总",
+    "息": "Characters:息",
+    "情": "Characters:情",
+    "想": "Characters:想",
+    "愉": "Characters:愉",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "慕": "Characters:慕",
+    "慢": "Characters:慢",
+    "我": "Characters:我",
+    "持": "Characters:持",
+    "挺": "Characters:挺",
+    "提": "Characters:提",
+    "收": "Characters:收",
+    "放": "Characters:放",
+    "敢": "Characters:敢",
+    "散": "Characters:散",
+    "整": "Characters:整",
+    "新": "Characters:新",
+    "旅": "Characters:旅",
+    "既": "Characters:既",
+    "日": "Characters:日",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "易": "Characters:易",
+    "春": "Characters:春",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "望": "Characters:望",
+    "末": "Characters:末",
+    "本": "Characters:本",
+    "来": "Characters:来",
+    "松": "Characters:松",
+    "极": "Characters:极",
+    "果": "Characters:果",
+    "校": "Characters:校",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "步": "Characters:步",
+    "段": "Characters:段",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "气": "Characters:气",
+    "汉": "Characters:汉",
+    "没": "Characters:没",
+    "活": "Characters:活",
+    "浪": "Characters:浪",
+    "海": "Characters:海",
+    "消": "Characters:消",
+    "深": "Characters:深",
+    "湿": "Characters:湿",
+    "漫": "Characters:漫",
+    "点": "Characters:点",
+    "烧": "Characters:烧",
+    "然": "Characters:然",
+    "熊": "Characters:熊",
+    "片": "Characters:片",
+    "物": "Characters:物",
+    "特": "Characters:特",
+    "猫": "Characters:猫",
+    "玩": "Characters:玩",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "甚": "Characters:甚",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "的": "Characters:的",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "睡": "Characters:睡",
+    "知": "Characters:知",
+    "祝": "Characters:祝",
+    "福": "Characters:福",
+    "积": "Characters:积",
+    "立": "Characters:立",
+    "第": "Characters:第",
+    "答": "Characters:答",
+    "简": "Characters:简",
+    "算": "Characters:算",
+    "管": "Characters:管",
+    "糕": "Characters:糕",
+    "糟": "Characters:糟",
+    "紧": "Characters:紧",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "继": "Characters:继",
+    "续": "Characters:续",
+    "羡": "Characters:羡",
+    "老": "Characters:老",
+    "考": "Characters:考",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "至": "Characters:至",
+    "节": "Characters:节",
+    "花": "Characters:花",
+    "落": "Characters:落",
+    "行": "Characters:行",
+    "要": "Characters:要",
+    "觉": "Characters:觉",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "让": "Characters:让",
+    "试": "Characters:试",
+    "诚": "Characters:诚",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "调": "Characters:调",
+    "赛": "Characters:赛",
+    "赢": "Characters:赢",
+    "起": "Characters:起",
+    "身": "Characters:身",
+    "轻": "Characters:轻",
+    "边": "Characters:边",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "这": "Characters:这",
+    "通": "Characters:通",
+    "遇": "Characters:遇",
+    "都": "Characters:都",
+    "醒": "Characters:醒",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "错": "Characters:错",
+    "门": "Characters:门",
+    "难": "Characters:难",
+    "雨": "Characters:雨",
+    "静": "Characters:静",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "顺": "Characters:顺",
+    "饺": "Characters:饺"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Second emotion lesson covering 13 HSK 4 mood, attitude, and feeling words.",
+      "focus": "Contrast 兴奋 (xīngfèn, excited/thrilled) with 紧张 (nervous), and 幸福 (deep lasting happiness/wellbeing) with 愉快 (pleasant/cheerful)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1391",
+          "hanzi": "紧张",
+          "pinyin": "jǐnzhāng",
+          "meaning_en": "nervous; tense",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-1391-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "考试让我很紧张。",
+              "pinyin": "Kǎoshì ràng wǒ hěn jǐnzhāng.",
+              "english": "The exam makes me nervous.",
+              "teaching_note": "Short Anki-focused spoken use of 紧张; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1391-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "第一次比赛时她很紧张。",
+              "pinyin": "Dì yī cì bǐsài shí tā hěn jǐnzhāng.",
+              "english": "She was nervous during her first competition.",
+              "teaching_note": "Plain descriptive or narrative use of 紧张; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1391
+            }
+          ]
+        },
+        {
+          "id": "w-1454",
+          "hanzi": "浪漫",
+          "pinyin": "làngmàn",
+          "meaning_en": "romantic",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-1454-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里真浪漫！",
+              "pinyin": "Zhèlǐ zhēn làngmàn!",
+              "english": "It's romantic here!",
+              "teaching_note": "Short Anki-focused spoken use of 浪漫; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1454-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们一起过了一个浪漫的晚上。",
+              "pinyin": "Tāmen yìqǐ guò le yí ge làngmàn de wǎnshang.",
+              "english": "They spent a romantic evening together.",
+              "teaching_note": "Plain descriptive or narrative use of 浪漫; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1454
+            }
+          ]
+        },
+        {
+          "id": "w-1526",
+          "hanzi": "难受",
+          "pinyin": "nánshòu",
+          "meaning_en": "feel unwell; uncomfortable",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-1526-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我有点儿难受。",
+              "pinyin": "Wǒ yǒudiǎnr nánshòu.",
+              "english": "I feel a little unwell.",
+              "teaching_note": "Short Anki-focused spoken use of 难受; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1526-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他发烧了，身体很难受。",
+              "pinyin": "Tā fāshāo le, shēntǐ hěn nánshòu.",
+              "english": "He has a fever and feels unwell.",
+              "teaching_note": "Plain descriptive or narrative use of 难受; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1526
+            }
+          ]
+        },
+        {
+          "id": "w-1629",
+          "hanzi": "伤心",
+          "pinyin": "shāngxīn",
+          "meaning_en": "sad; heartbroken",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-1629-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别伤心了。",
+              "pinyin": "Bié shāngxīn le.",
+              "english": "Don't be sad.",
+              "teaching_note": "Short Anki-focused spoken use of 伤心; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1629-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "听到这个消息，她很伤心。",
+              "pinyin": "Tīng dào zhège xiāoxi, tā hěn shāngxīn.",
+              "english": "She was sad when she heard the news.",
+              "teaching_note": "Plain descriptive or narrative use of 伤心; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1629
+            }
+          ]
+        },
+        {
+          "id": "w-1654",
+          "hanzi": "失望",
+          "pinyin": "shīwàng",
+          "meaning_en": "disappointed",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-1654-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你很失望吗？",
+              "pinyin": "Nǐ hěn shīwàng ma?",
+              "english": "Are you very disappointed?",
+              "teaching_note": "Short Anki-focused spoken use of 失望; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1654-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她听到这个消息后很失望。",
+              "pinyin": "Tā tīng dào zhège xiāoxi hòu hěn shīwàng.",
+              "english": "She was disappointed when she heard the news.",
+              "teaching_note": "Plain descriptive or narrative use of 失望; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1654
+            }
+          ]
+        },
+        {
+          "id": "w-1717",
+          "hanzi": "态度",
+          "pinyin": "tàidù",
+          "meaning_en": "attitude; manner",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-1717-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你这是什么态度？",
+              "pinyin": "Nǐ zhè shì shénme tàidù?",
+              "english": "What's with that attitude?",
+              "teaching_note": "Short Anki-focused spoken use of 态度; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1717-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他的工作态度很认真。",
+              "pinyin": "Tā de gōngzuò tàidù hěn rènzhēn.",
+              "english": "He takes his work seriously.",
+              "teaching_note": "Plain descriptive or narrative use of 态度; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1717
+            }
+          ]
+        },
+        {
+          "id": "w-1724",
+          "hanzi": "讨厌",
+          "pinyin": "tǎoyàn",
+          "meaning_en": "dislike; hate; annoying",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-1724-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我讨厌下雨。",
+              "pinyin": "Wǒ tǎoyàn xià yǔ.",
+              "english": "I hate rain.",
+              "teaching_note": "Short Anki-focused spoken use of 讨厌; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1724-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他讨厌别人说话太大声。",
+              "pinyin": "Tā tǎoyàn biérén shuōhuà tài dà shēng.",
+              "english": "He dislikes people talking too loudly.",
+              "teaching_note": "Plain descriptive or narrative use of 讨厌; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1724
+            }
+          ]
+        },
+        {
+          "id": "w-1801",
+          "hanzi": "羡慕",
+          "pinyin": "xiànmù",
+          "meaning_en": "envy; admire",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-1801-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我很羡慕你！",
+              "pinyin": "Wǒ hěn xiànmù nǐ!",
+              "english": "I really envy you!",
+              "teaching_note": "Short Anki-focused spoken use of 羡慕; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1801-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他很羡慕朋友的新工作。",
+              "pinyin": "Tā hěn xiànmù péngyou de xīn gōngzuò.",
+              "english": "He envies his friend's new job.",
+              "teaching_note": "Plain descriptive or narrative use of 羡慕; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1801
+            }
+          ]
+        },
+        {
+          "id": "w-1820",
+          "hanzi": "心情",
+          "pinyin": "xīnqíng",
+          "meaning_en": "mood; state of mind",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-1820-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你今天心情好吗？",
+              "pinyin": "Nǐ jīntiān xīnqíng hǎo ma?",
+              "english": "Are you in a good mood today?",
+              "teaching_note": "Short Anki-focused spoken use of 心情; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1820-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "天气好时她的心情也很好。",
+              "pinyin": "Tiānqì hǎo shí tā de xīnqíng yě hěn hǎo.",
+              "english": "When the weather is nice, her mood is good too.",
+              "teaching_note": "Plain descriptive or narrative use of 心情; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1820
+            }
+          ]
+        },
+        {
+          "id": "w-1825",
+          "hanzi": "兴奋",
+          "pinyin": "xīngfèn",
+          "meaning_en": "excited",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-1825-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我太兴奋了！",
+              "pinyin": "Wǒ tài xīngfèn le!",
+              "english": "I'm so excited!",
+              "teaching_note": "Short Anki-focused spoken use of 兴奋; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1825-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "听到这个消息，孩子们都很兴奋。",
+              "pinyin": "Tīng dào zhège xiāoxi, háizi men dōu hěn xīngfèn.",
+              "english": "The children were excited to hear the news.",
+              "teaching_note": "Plain descriptive or narrative use of 兴奋; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1825
+            }
+          ]
+        },
+        {
+          "id": "w-1828",
+          "hanzi": "幸福",
+          "pinyin": "xìngfú",
+          "meaning_en": "happiness; fortunate",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-1828-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你幸福吗？",
+              "pinyin": "Nǐ xìngfú ma?",
+              "english": "Are you happy?",
+              "teaching_note": "Short Anki-focused spoken use of 幸福; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1828-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们一家过着幸福的生活。",
+              "pinyin": "Tāmen yì jiā guò zhe xìngfú de shēnghuó.",
+              "english": "Their family lives a happy life.",
+              "teaching_note": "Plain descriptive or narrative use of 幸福; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1828
+            }
+          ]
+        },
+        {
+          "id": "w-1896",
+          "hanzi": "愉快",
+          "pinyin": "yúkuài",
+          "meaning_en": "happy; pleasant",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-1896-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "玩得愉快！",
+              "pinyin": "Wán de yúkuài!",
+              "english": "Have fun!",
+              "teaching_note": "Short Anki-focused spoken use of 愉快; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1896-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们过了一个愉快的周末。",
+              "pinyin": "Tāmen guò le yí ge yúkuài de zhōumò.",
+              "english": "They had a pleasant weekend.",
+              "teaching_note": "Plain descriptive or narrative use of 愉快; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1896
+            }
+          ]
+        },
+        {
+          "id": "w-1983",
+          "hanzi": "自信",
+          "pinyin": "zìxìn",
+          "meaning_en": "self-confidence; confident",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun",
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-1983-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你要自信一点。",
+              "pinyin": "Nǐ yào zìxìn yì diǎn.",
+              "english": "You should be more confident.",
+              "teaching_note": "Short Anki-focused spoken use of 自信; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1983-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她对自己的汉语很自信。",
+              "pinyin": "Tā duì zìjǐ de Hànyǔ hěn zìxìn.",
+              "english": "She is confident about her Chinese.",
+              "teaching_note": "Plain descriptive or narrative use of 自信; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1983
+            }
+          ]
+        },
+        {
+          "id": "w-0526",
+          "hanzi": "变",
+          "pinyin": "biàn",
+          "meaning_en": "change; become different",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-0526-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "天气变冷了。",
+              "pinyin": "tiānqì biàn lěng le.",
+              "english": "The weather has turned cold.",
+              "teaching_note": "Short everyday spoken use of 变."
+            },
+            {
+              "id": "ex-0526-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他的生活变了很多。",
+              "pinyin": "tā de shēnghuó biàn le hěn duō.",
+              "english": "His life has changed a great deal.",
+              "teaching_note": "Simple descriptive or narrative use of 变."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 526
+            }
+          ]
+        },
+        {
+          "id": "w-0718",
+          "hanzi": "经理",
+          "pinyin": "jīnglǐ",
+          "meaning_en": "manager",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0718-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "经理在吗？",
+              "pinyin": "jīnglǐ zài ma?",
+              "english": "Is the manager here?",
+              "teaching_note": "Short everyday spoken use of 经理."
+            },
+            {
+              "id": "ex-0718-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "经理今天下午开会。",
+              "pinyin": "jīnglǐ jīntiān xiàwǔ kāihuì.",
+              "english": "The manager has a meeting this afternoon.",
+              "teaching_note": "Simple descriptive or narrative use of 经理."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 718
+            }
+          ]
+        },
+        {
+          "id": "w-0955",
+          "hanzi": "园",
+          "pinyin": "yuán",
+          "meaning_en": "garden; park; suffix for grounds",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0955-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喜欢这个花园吗？",
+              "pinyin": "nǐ xǐhuan zhège huāyuán ma?",
+              "english": "Do you like this garden?",
+              "teaching_note": "园 generally appears in compounds such as 花园、公园、校园."
+            },
+            {
+              "id": "ex-0955-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "周末很多孩子去动物园看大熊猫。",
+              "pinyin": "zhōumò hěn duō háizi qù dòngwùyuán kàn dàxióngmāo.",
+              "english": "Many children go to the zoo on weekends to see the giant pandas.",
+              "teaching_note": "园 generally appears in compounds such as 花园、公园、校园."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 955
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 紧张 (jǐnzhāng)",
+        "explanation": "紧张 (jǐnzhāng) means “nervous; tense” (adjective).",
+        "example_id": "ex-1391-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 浪漫 (làngmàn)",
+        "explanation": "浪漫 (làngmàn) means “romantic” (adjective).",
+        "example_id": "ex-1454-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1391-1",
+      "ex-1454-1",
+      "ex-1526-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What happens to people who dislike facing changes when they get nervous?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They easily lose confidence (容易失去信心).",
+          "explanation": "Paragraph 1 says 也有人讨厌遇到变化，一紧张就容易失去信心."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 态度, 自信, and 愉快 or 幸福.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "只要保持积极的态度和充分的自信，每一天都能过得愉快又幸福。",
+          "explanation": "Connect attitude and confidence to wellbeing."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"attitude / manner\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "心情",
+              "pinyin": "xīnqíng",
+              "meaning_en": "mood"
+            },
+            {
+              "id": "b",
+              "hanzi": "态度",
+              "pinyin": "tàidù",
+              "meaning_en": "attitude"
+            },
+            {
+              "id": "c",
+              "hanzi": "幸福",
+              "pinyin": "xìngfú",
+              "meaning_en": "happiness"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "态度 means attitude or manner."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb means \"to envy / admire\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "羡慕",
+              "pinyin": "xiànmù",
+              "meaning_en": "envy"
+            },
+            {
+              "id": "b",
+              "hanzi": "讨厌",
+              "pinyin": "tǎoyàn",
+              "meaning_en": "dislike"
+            },
+            {
+              "id": "c",
+              "hanzi": "失望",
+              "pinyin": "shīwàng",
+              "meaning_en": "disappointed"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "羡慕 means to envy or admire."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which adjective means \"nervous / tense\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "兴奋",
+              "pinyin": "xīngfèn",
+              "meaning_en": "excited"
+            },
+            {
+              "id": "b",
+              "hanzi": "紧张",
+              "pinyin": "jǐnzhāng",
+              "meaning_en": "nervous"
+            },
+            {
+              "id": "c",
+              "hanzi": "浪漫",
+              "pinyin": "làngmàn",
+              "meaning_en": "romantic"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "紧张 means nervous or tense."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Before and After an Interview",
+        "context_en": "Two friends talk about feeling nervous before an interview, staying confident, and cheering up after bad news.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "明天就要面试了，我现在心情又兴奋又有点儿紧张，怎么办？",
+            "pinyin": "Míngtiān jiù yào miànshì le, wǒ xiànzài xīnqíng yòu xīngfèn yòu yǒudiǎnr jǐnzhāng, zěnmebàn?",
+            "english": "The interview is tomorrow—right now my mood is both excited and a bit nervous; what should I do?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "放轻松，你准备得这么充分，一定要自信！考官最看重的就是真诚的态度。",
+            "pinyin": "Fàng qīngsōng, nǐ zhǔnbèi de zhème chōngfèn, yídìng yào zìxìn! Kǎoguān zuì kànzhòng de jiùshì zhēnchéng de tàidù.",
+            "english": "Relax—you’re so well prepared, you must be confident! What interviewers value most is a sincere attitude."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "上次没收到录用通知时，我难受了好几天，甚至有点儿伤心和失望。",
+            "pinyin": "Shàngcì méi shōudào lùyòng tōngzhī shí, wǒ nánshòu le hǎo jǐ tiān, shènzhì yǒudiǎnr shāngxīn hé shīwàng.",
+            "english": "Last time when I didn’t get an offer, I felt awful for days, even a bit sad and disappointed."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "别想不开心的事啦！我挺羡慕你这么勇敢去尝试的，祝你明天一切愉快顺利！",
+            "pinyin": "Bié xiǎng bù kāixīn de shì la! Wǒ tǐng xiànmù nǐ zhème yǒnggǎn qù chángshì de, zhù nǐ míngtiān yíqiè yúkuài shùnlì!",
+            "english": "Don’t think about unhappy things! I really admire how bravely you try; wishing you a pleasant and smooth day tomorrow!"
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Describing mood and attitude with 心情 / 态度",
+          "explanation_en": "Pair 心情 with 很好, 不错, 糟糕, or 放松, and 态度 with 认真, 友好, or 积极.",
+          "pattern_hanzi": "<Person> + 的 + 心情 + 很 + 愉快 / 对 + <Matter> + 态度 + 很认真",
+          "pattern_pinyin": "<Person> + de + xīnqíng + hěn + yúkuài / duì + <Matter> + tàidù + hěn rènzhēn",
+          "pattern_pseudo_translation": "<Person> + mood + very + pleasant / toward + <Matter> + attitude + very earnest",
+          "examples": [
+            {
+              "hanzi": "看到老朋友寄来的浪漫明信片，她心情立刻愉快起来。",
+              "pinyin": "Kàndào lǎo péngyou jìlái de làngmàn míngxìnpiàn, tā xīnqíng lìkè yúkuài qǐlái.",
+              "english": "Seeing the romantic postcard sent by her old friend, her mood immediately brightened."
+            },
+            {
+              "hanzi": "不管做什么事，认真的态度总能赢得信任。",
+              "pinyin": "Bùguǎn zuò shénme shì, rènzhēn de tàidù zǒng néng yíngdé xìnrèn.",
+              "english": "No matter what you do, an earnest attitude always wins trust."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Expressing likes, dislikes, and envy with 讨厌 / 羡慕 / 失望",
+          "explanation_en": "Use 讨厌 for strong dislike, 羡慕 for admiring/envying someone’s good luck or skill, and 对 + something + 失望 for disappointment.",
+          "pattern_hanzi": "讨厌 + <Thing> / 羡慕 + <Person> / 对 + <Result> + 感到失望",
+          "pattern_pinyin": "tǎoyàn + <Thing> / xiànmù + <Person> / duì + <Result> + gǎndào shīwàng",
+          "pattern_pseudo_translation": "dislike + <Thing> / envy + <Person> / toward + <Result> + feel disappointed",
+          "examples": [
+            {
+              "hanzi": "我最讨厌下雨天出门忘带伞，弄得全身湿答答的，特别难受。",
+              "pinyin": "Wǒ zuì tǎoyàn xiàyǔtiān chūmén wàng dài sǎn, nòng de quánshēn shīdādā de, tèbié nánshòu.",
+              "english": "I hate forgetting an umbrella on rainy days—getting soaked all over feels awful."
+            },
+            {
+              "hanzi": "大家都很羡慕他们一家人过着简单又幸福的生活。",
+              "pinyin": "Dàjiā dōu hěn xiànmù tāmen yìjiārén guòzhe jiǎndān yòu xìngfú de shēnghuó.",
+              "english": "Everyone envies their family living a simple and happy life."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 浪漫, 伤心, 自信, and 幸福.",
+        "model": {
+          "hanzi": "在海边看着日落散步，让人觉得既安静又浪漫。",
+          "pinyin": "Zài hǎibiān kànzhe rìluò sànbù, ràng rén juéde jì ānjìng yòu làngmàn.",
+          "english": "Strolling by the sea watching the sunset feels both quiet and romantic."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say don’t be sad over one small mistake; keep being confident.",
+            "model_answer": {
+              "hanzi": "别为一次小失误伤心，要继续保持自信。",
+              "pinyin": "Bié wèi yí cì xiǎo shīwù shāngxīn, yào jìxù bǎochí zìxìn.",
+              "english": "Don’t feel sad over one small mistake—keep staying confident."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say the children were so excited when they heard about the trip that they couldn’t sleep.",
+            "model_answer": {
+              "hanzi": "听说要去旅行，孩子们兴奋得睡不着觉。",
+              "pinyin": "Tīngshuō yào qù lǚxíng, háizimen xīngfèn de shuì bu zháo jiào.",
+              "english": "Hearing they were going on a trip, the children were too excited to sleep."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say having healthy family and close friends is true happiness.",
+            "model_answer": {
+              "hanzi": "家人健康、朋友常在身边，就是最大的幸福。",
+              "pinyin": "Jiārén jiànkāng, péngyou cháng zài shēnbiān, jiùshì zuì dà de xìngfú.",
+              "english": "Having healthy family and friends nearby is the greatest happiness."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "How Attitude Shapes Our Mood",
+        "paragraphs": [
+          {
+            "hanzi": "生活中难免会遇到令人失望的事，有时候努力了很久却没看到想要的结果，心里自然会觉得伤心甚至难受。也有人讨厌遇到变化，一紧张就容易失去信心。",
+            "pinyin": "Shēnghuó zhōng nánmiǎn huì yùdào lìng rén shīwàng de shì, yǒu shíhou nǔlì le hěn jiǔ què méi kàndào xiǎngyào de jiéguǒ, xīnli zìrán huì juéde shāngxīn shènzhì nánshòu. Yě yǒu rén tǎoyàn yùdào biànhuà, yì jǐnzhāng jiù róngyì shīqù xìnxīn.",
+            "english": "In life it’s hard to avoid disappointing things; sometimes after trying hard for a long time without seeing the desired result, you naturally feel sad or even awful. Some people also dislike facing changes and easily lose confidence as soon as they get nervous."
+          },
+          {
+            "hanzi": "其实，决定心情好坏的往往不是事情本身，而是我们的态度。与其羡慕别人的好运，不如保持自信，多发现日常里浪漫、愉快的小片段，幸福感就会慢慢多起来。",
+            "pinyin": "Qíshí, juédìng xīnqíng hǎohuài de wǎngwǎng bú shì shìqing běnshēn, érshì wǒmen de tàidù. Yǔqí xiànmù biérén de hǎoyùn, bùrú bǎochí zìxìn, duō fāxiàn rìcháng lǐ làngmàn, yúkuài de xiǎo piànduàn, xìngfúgǎn jiù huì mànmàn duō qǐlái.",
+            "english": "Actually, what decides whether our mood is good or bad is often not the event itself, but our attitude. Rather than envying others’ good luck, stay confident and notice more romantic, pleasant little moments in daily life, and happiness will slowly grow."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What often decides whether our mood is good or bad?",
+            "answer_en": "Our attitude (我们的态度), rather than the event itself."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What does paragraph 2 suggest doing instead of envying others’ good luck?",
+            "answer_en": "Staying confident and noticing romantic, pleasant little moments in daily life."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Talk about how you calm down when nervous or disappointed using 紧张, 失望, 心情, or 自信.",
+          "model_answer": {
+            "hanzi": "每次上台前我都会有点儿紧张，但我会深呼吸调整心情，提醒自己保持自信，就算结果不如意也不轻易失望。",
+            "pinyin": "Měicì shàngtái qián wǒ dōu huì yǒudiǎnr jǐnzhāng, dàn wǒ huì shēnhūxī tiáozhěng xīnqíng, tíxǐng zìjǐ bǎochí zìxìn, jiùsuàn jiéguǒ bù rúyì yě bù qīngyì shīwàng.",
+            "english": "Before going on stage I always get a bit nervous, so I take deep breaths to adjust my mood, remind myself to stay confident, and don’t get disappointed easily even if results aren’t ideal."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Describe a happy or pleasant memory using 幸福, 愉快, or 兴奋.",
+          "model_answer": {
+            "hanzi": "去年和全家人一起过春节特别愉快，大家围坐在一起包饺子，让我觉得非常幸福。",
+            "pinyin": "Qùnián hé quánjiārén yìqǐ guò Chūnjié tèbié yúkuài, dàjiā wéizuò zài yìqǐ bāo jiǎozi, ràng wǒ juéde fēicháng xìngfú.",
+            "english": "Spending Spring Festival with the whole family last year was especially pleasant; making dumplings together made me feel deeply happy."
+          }
+        }
+      ],
+      "common_pitfall": "兴奋 is pronounced xīngfèn (1st + 4th tone), not xìngfèn; also 难受 means both physical discomfort (\"feel unwell\") and emotional distress (\"feel upset/bad\").",
+      "pronunciation_focus": "羡慕 (xiànmù) uses two fourth tones; 浪漫 (làngmàn) also uses two fourth tones.",
+      "review": {
+        "can_do": [
+          "Express positive feelings with 兴奋, 幸福, 愉快, 浪漫, and 自信.",
+          "Express negative states with 紧张, 难受, 伤心, 失望, and 讨厌.",
+          "Discuss mindset with 态度, 心情, and 羡慕."
+        ],
+        "entry_ids": [
+          1391,
+          1454,
+          1526,
+          1629,
+          1654,
+          1717,
+          1724,
+          1801,
+          1820,
+          1825,
+          1828,
+          1896,
+          1983
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-stress-surprise-and-moods--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-stress-surprise-and-moods--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-stress-surprise-and-moods--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-stress-surprise-and-moods--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Describing mood and attitude with 心情 / 态度",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-stress-surprise-and-moods--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Expressing likes, dislikes, and envy with 讨厌 / 羡慕 / 失望",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-stress-surprise-and-moods--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-stress-surprise-and-moods--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say don’t be sad over one small mistake; keep being confident.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-stress-surprise-and-moods--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say the children were so excited when they heard about the trip that they couldn’t sleep.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-stress-surprise-and-moods--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say having healthy family and close friends is true happiness.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-stress-surprise-and-moods--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-stress-surprise-and-moods--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What often decides whether our mood is good or bad?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-stress-surprise-and-moods--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What does paragraph 2 suggest doing instead of envying others’ good luck?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-stress-surprise-and-moods--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-stress-surprise-and-moods--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Talk about how you calm down when nervous or disappointed using 紧张, 失望, 心情, or 自信.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-stress-surprise-and-moods--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Describe a happy or pleasant memory using 幸福, 愉快, or 兴奋.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-stress-surprise-and-moods--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-stress-surprise-and-moods--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-stress-surprise-and-moods--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-stress-surprise-and-moods--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-stress-surprise-and-moods--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-stress-surprise-and-moods--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"attitude / manner\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-stress-surprise-and-moods--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to envy / admire\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-stress-surprise-and-moods--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which adjective means \"nervous / tense\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-stress-surprise-and-moods--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-stress-surprise-and-moods--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

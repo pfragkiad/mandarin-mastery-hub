@@ -1,0 +1,2055 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-society-culture-and-public-life",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Society, Traditions & Public Life",
+    "subtitle": "Communities, traditions, customs, fairness, and public services",
+    "description": "Talk about traditions and customs, community residents, volunteers, civil servants, fairness, customs borders, police stations, and accidents.",
+    "slug": "hsk5-society-culture-and-public-life"
+  },
+  "classification": {
+    "primary_topic_id": "society-government-law",
+    "topic_ids": [
+      "society-government-law"
+    ],
+    "tags": [
+      "community",
+      "society",
+      "traditions"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "society-community",
+    "subtopic_ids": [
+      "society-community"
+    ]
+  },
+  "learning_objectives": [
+    "Discuss community and public institutions: 公务员, 海关, 居民, 派出所, 群体, 社区, 市民, and 志愿者.",
+    "Talk about norms, culture, and systems: 采取, 传统, 风俗, 公平, 规律, 规则, 人际, 制度, and 中华.",
+    "Handle practical civic topics: 大于, 登记, 人民币, 事故, and 现场."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "万": "Characters:万",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "丢": "Characters:丢",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "丰": "Characters:丰",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "之": "Characters:之",
+    "也": "Characters:也",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "互": "Characters:互",
+    "五": "Characters:五",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "介": "Characters:介",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "价": "Characters:价",
+    "会": "Characters:会",
+    "传": "Characters:传",
+    "位": "Characters:位",
+    "体": "Characters:体",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "供": "Characters:供",
+    "依": "Characters:依",
+    "便": "Characters:便",
+    "俗": "Characters:俗",
+    "保": "Characters:保",
+    "值": "Characters:值",
+    "健": "Characters:健",
+    "元": "Characters:元",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "入": "Characters:入",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "共": "Characters:共",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "内": "Characters:内",
+    "况": "Characters:况",
+    "减": "Characters:减",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "则": "Characters:则",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "制": "Characters:制",
+    "前": "Characters:前",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "募": "Characters:募",
+    "包": "Characters:包",
+    "化": "Characters:化",
+    "区": "Characters:区",
+    "华": "Characters:华",
+    "单": "Characters:单",
+    "即": "Characters:即",
+    "历": "Characters:历",
+    "原": "Characters:原",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "又": "Characters:又",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "台": "Characters:台",
+    "史": "Characters:史",
+    "各": "Characters:各",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "听": "Characters:听",
+    "告": "Characters:告",
+    "员": "Characters:员",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "品": "Characters:品",
+    "商": "Characters:商",
+    "啊": "Characters:啊",
+    "善": "Characters:善",
+    "喜": "Characters:喜",
+    "因": "Characters:因",
+    "团": "Characters:团",
+    "园": "Characters:园",
+    "围": "Characters:围",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "圾": "Characters:圾",
+    "垃": "Characters:垃",
+    "城": "Characters:城",
+    "境": "Characters:境",
+    "处": "Characters:处",
+    "多": "Characters:多",
+    "夜": "Characters:夜",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "失": "Characters:失",
+    "头": "Characters:头",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "始": "Characters:始",
+    "姓": "Characters:姓",
+    "婚": "Characters:婚",
+    "学": "Characters:学",
+    "守": "Characters:守",
+    "安": "Characters:安",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "宣": "Characters:宣",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "富": "Characters:富",
+    "察": "Characters:察",
+    "将": "Characters:将",
+    "尊": "Characters:尊",
+    "少": "Characters:少",
+    "居": "Characters:居",
+    "展": "Characters:展",
+    "履": "Characters:履",
+    "巡": "Characters:巡",
+    "工": "Characters:工",
+    "己": "Characters:己",
+    "已": "Characters:已",
+    "币": "Characters:币",
+    "市": "Characters:市",
+    "布": "Characters:布",
+    "带": "Characters:带",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "并": "Characters:并",
+    "应": "Characters:应",
+    "度": "Characters:度",
+    "康": "Characters:康",
+    "延": "Characters:延",
+    "建": "Characters:建",
+    "开": "Characters:开",
+    "当": "Characters:当",
+    "很": "Characters:很",
+    "律": "Characters:律",
+    "得": "Characters:得",
+    "循": "Characters:循",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "志": "Characters:志",
+    "忙": "Characters:忙",
+    "快": "Characters:快",
+    "怎": "Characters:怎",
+    "息": "Characters:息",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "愿": "Characters:愿",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "所": "Characters:所",
+    "手": "Characters:手",
+    "才": "Characters:才",
+    "打": "Characters:打",
+    "扶": "Characters:扶",
+    "护": "Characters:护",
+    "报": "Characters:报",
+    "招": "Characters:招",
+    "持": "Characters:持",
+    "掌": "Characters:掌",
+    "措": "Characters:措",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "援": "Characters:援",
+    "携": "Characters:携",
+    "支": "Characters:支",
+    "收": "Characters:收",
+    "改": "Characters:改",
+    "故": "Characters:故",
+    "效": "Characters:效",
+    "救": "Characters:救",
+    "教": "Characters:教",
+    "整": "Characters:整",
+    "文": "Characters:文",
+    "斗": "Characters:斗",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "施": "Characters:施",
+    "旅": "Characters:旅",
+    "既": "Characters:既",
+    "日": "Characters:日",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "易": "Characters:易",
+    "是": "Characters:是",
+    "显": "Characters:显",
+    "景": "Characters:景",
+    "晰": "Characters:晰",
+    "智": "Characters:智",
+    "暖": "Characters:暖",
+    "更": "Characters:更",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "期": "Characters:期",
+    "末": "Characters:末",
+    "本": "Characters:本",
+    "机": "Characters:机",
+    "来": "Characters:来",
+    "查": "Characters:查",
+    "标": "Characters:标",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "格": "Characters:格",
+    "案": "Characters:案",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "正": "Characters:正",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "民": "Characters:民",
+    "氛": "Characters:氛",
+    "沟": "Characters:沟",
+    "法": "Characters:法",
+    "注": "Characters:注",
+    "活": "Characters:活",
+    "洽": "Characters:洽",
+    "派": "Characters:派",
+    "海": "Characters:海",
+    "清": "Characters:清",
+    "温": "Characters:温",
+    "热": "Characters:热",
+    "然": "Characters:然",
+    "物": "Characters:物",
+    "特": "Characters:特",
+    "状": "Characters:状",
+    "独": "Characters:独",
+    "率": "Characters:率",
+    "环": "Characters:环",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "申": "Characters:申",
+    "登": "Characters:登",
+    "百": "Characters:百",
+    "的": "Characters:的",
+    "相": "Characters:相",
+    "真": "Characters:真",
+    "知": "Characters:知",
+    "研": "Characters:研",
+    "示": "Characters:示",
+    "礼": "Characters:礼",
+    "社": "Characters:社",
+    "离": "Characters:离",
+    "种": "Characters:种",
+    "科": "Characters:科",
+    "究": "Characters:究",
+    "立": "Characters:立",
+    "答": "Characters:答",
+    "管": "Characters:管",
+    "类": "Characters:类",
+    "系": "Characters:系",
+    "线": "Characters:线",
+    "细": "Characters:细",
+    "绍": "Characters:绍",
+    "经": "Characters:经",
+    "络": "Characters:络",
+    "统": "Characters:统",
+    "续": "Characters:续",
+    "维": "Characters:维",
+    "网": "Characters:网",
+    "置": "Characters:置",
+    "群": "Characters:群",
+    "老": "Characters:老",
+    "考": "Characters:考",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "聊": "Characters:聊",
+    "职": "Characters:职",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "良": "Characters:良",
+    "节": "Characters:节",
+    "融": "Characters:融",
+    "行": "Characters:行",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "观": "Characters:观",
+    "规": "Characters:规",
+    "解": "Characters:解",
+    "警": "Characters:警",
+    "让": "Characters:让",
+    "议": "Characters:议",
+    "记": "Characters:记",
+    "许": "Characters:许",
+    "设": "Characters:设",
+    "证": "Characters:证",
+    "诉": "Characters:诉",
+    "试": "Characters:试",
+    "该": "Characters:该",
+    "说": "Characters:说",
+    "课": "Characters:课",
+    "调": "Characters:调",
+    "责": "Characters:责",
+    "质": "Characters:质",
+    "费": "Characters:费",
+    "赛": "Characters:赛",
+    "赶": "Characters:赶",
+    "起": "Characters:起",
+    "超": "Characters:超",
+    "路": "Characters:路",
+    "践": "Characters:践",
+    "身": "Characters:身",
+    "轻": "Characters:轻",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "通": "Characters:通",
+    "逢": "Characters:逢",
+    "逻": "Characters:逻",
+    "道": "Characters:道",
+    "遵": "Characters:遵",
+    "邻": "Characters:邻",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "采": "Characters:采",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "金": "Characters:金",
+    "钱": "Characters:钱",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "间": "Characters:间",
+    "闹": "Characters:闹",
+    "队": "Characters:队",
+    "附": "Characters:附",
+    "际": "Characters:际",
+    "陪": "Characters:陪",
+    "随": "Characters:随",
+    "障": "Characters:障",
+    "需": "Characters:需",
+    "面": "Characters:面",
+    "顺": "Characters:顺",
+    "须": "Characters:须",
+    "风": "Characters:风",
+    "高": "Characters:高",
+    "龄": "Characters:龄"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "22 HSK 5 vocabulary items for communities, civic life, traditions, and public systems.",
+      "focus": "Contrast 规律 (\"objective natural/scientific law or regular pattern\") with 规则 (\"man-made rules/regulations\") and 制度 (\"institutional system\")."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2086",
+          "hanzi": "采取",
+          "pinyin": "cǎiqǔ",
+          "meaning_en": "to adopt or carry out (measures, policies, course of action)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "examples": [
+            {
+              "id": "ex-2086-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们该采取什么措施？",
+              "pinyin": "Wǒmen gāi cǎiqǔ shénme cuòshī?",
+              "english": "What measures should we take?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2086-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校采取了新的安全措施。",
+              "pinyin": "Xuéxiào cǎiqǔ le xīn de ānquán cuòshī.",
+              "english": "The school adopted new safety measures.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2086
+            }
+          ]
+        },
+        {
+          "id": "w-2187",
+          "hanzi": "传统",
+          "pinyin": "chuántǒng",
+          "meaning_en": "tradition",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adjective"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "examples": [
+            {
+              "id": "ex-2187-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是我们家的传统。",
+              "pinyin": "Zhè shì wǒmen jiā de chuántǒng.",
+              "english": "This is a family tradition of ours.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2187-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这一传统已经延续了几百年。",
+              "pinyin": "Zhè yī chuántǒng yǐjīng yán xù le jǐ bǎi nián.",
+              "english": "This tradition has lasted for several hundred years.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2187
+            }
+          ]
+        },
+        {
+          "id": "w-2231",
+          "hanzi": "大于",
+          "pinyin": "dàyú",
+          "meaning_en": "greater than; to exceed",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "examples": [
+            {
+              "id": "ex-2231-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "五大于三。",
+              "pinyin": "Wǔ dàyú sān.",
+              "english": "Five is greater than three.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2231-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "调查显示，去年支出大于收入。",
+              "pinyin": "Diàochá xiǎnshì, qùnián zhī chū dàyú shōurù.",
+              "english": "The survey shows that expenditure exceeded income last year.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2231
+            }
+          ]
+        },
+        {
+          "id": "w-2261",
+          "hanzi": "登记",
+          "pinyin": "dēngjì",
+          "meaning_en": "to register (one's name)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "examples": [
+            {
+              "id": "ex-2261-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "要先登记姓名吗？",
+              "pinyin": "Yào xiān dēngjì xìngmíng ma?",
+              "english": "Do we need to register our names first?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2261-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "参加活动的人员必须提前登记。",
+              "pinyin": "Cānjiā huódòng de rényuán bìxū tíqián dēngjì.",
+              "english": "People attending the event must register in advance.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2261
+            }
+          ]
+        },
+        {
+          "id": "w-2360",
+          "hanzi": "风俗",
+          "pinyin": "fēngsú",
+          "meaning_en": "social custom",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "examples": [
+            {
+              "id": "ex-2360-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里有什么特别的风俗？",
+              "pinyin": "Zhèlǐ yǒu shénme tèbié de fēngsú?",
+              "english": "Are there any special customs here?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2360-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "不同地区的婚礼风俗各不相同。",
+              "pinyin": "Bù tóng dìqū de hūnlǐ fēngsú gè bù xiāngtóng.",
+              "english": "Wedding customs vary across regions.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2360
+            }
+          ]
+        },
+        {
+          "id": "w-2413",
+          "hanzi": "公平",
+          "pinyin": "gōngpíng",
+          "meaning_en": "fair",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "examples": [
+            {
+              "id": "ex-2413-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这样公平吗？",
+              "pinyin": "Zhèyàng gōngpíng ma?",
+              "english": "Is this fair?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2413-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "每个学生都应该得到公平的机会。",
+              "pinyin": "Měi gè xuéshēng dōu yīnggāi dédào gōngpíng de jīhuì.",
+              "english": "Every student should have a fair opportunity.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2413
+            }
+          ]
+        },
+        {
+          "id": "w-2414",
+          "hanzi": "公务员",
+          "pinyin": "gōngwùyuán",
+          "meaning_en": "functionary",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "examples": [
+            {
+              "id": "ex-2414-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "她想考公务员。",
+              "pinyin": "Tā xiǎng kǎo gōngwùyuán.",
+              "english": "She wants to become a civil servant.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2414-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公务员应依法履行公共服务职责。",
+              "pinyin": "Gōngwùyuán yīng yī fǎ lǚ xíng gōnggòng fúwù zhí zé.",
+              "english": "Civil servants should fulfill their public-service duties according to law.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2414
+            }
+          ]
+        },
+        {
+          "id": "w-2443",
+          "hanzi": "规律",
+          "pinyin": "guīlǜ",
+          "meaning_en": "rule (e.g. of science)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adjective"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "examples": [
+            {
+              "id": "ex-2443-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里面有什么规律？",
+              "pinyin": "Zhèlǐ miàn yǒu shénme guīlǜ?",
+              "english": "What pattern is there here?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2443-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "科学家通过观察发现了自然变化的规律。",
+              "pinyin": "Kēxué jiā tōngguò guānchá fāxiàn le zìrán biànhuà de guīlǜ.",
+              "english": "Scientists identified patterns in natural changes through observation.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2443
+            }
+          ]
+        },
+        {
+          "id": "w-2445",
+          "hanzi": "规则",
+          "pinyin": "guīzé",
+          "meaning_en": "rule; regulation",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adjective"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "examples": [
+            {
+              "id": "ex-2445-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你知道比赛规则吗？",
+              "pinyin": "Nǐ zhīdào bǐsài guīzé ma?",
+              "english": "Do you know the rules of the competition?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2445-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "所有参加者都必须遵守规则。",
+              "pinyin": "Suǒyǒu cānjiā zhě dōu bìxū zūnshǒu guīzé.",
+              "english": "All participants must follow the rules.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2445
+            }
+          ]
+        },
+        {
+          "id": "w-2460",
+          "hanzi": "海关",
+          "pinyin": "hǎiguān",
+          "meaning_en": "customs (i.e. border crossing inspection)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law",
+            "travel-transport"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "examples": [
+            {
+              "id": "ex-2460-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们到海关了吗？",
+              "pinyin": "Wǒmen dào hǎiguān le ma?",
+              "english": "Have we reached customs?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2460-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "旅客入境时需要经过海关。",
+              "pinyin": "Lǚkè rù jìng shí xūyào jīngguò hǎiguān.",
+              "english": "Travelers must pass through customs when entering the country.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2460
+            }
+          ]
+        },
+        {
+          "id": "w-2632",
+          "hanzi": "居民",
+          "pinyin": "jūmín",
+          "meaning_en": "resident; inhabitant",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "examples": [
+            {
+              "id": "ex-2632-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里的居民多吗？",
+              "pinyin": "Zhèlǐ de jūmín duō ma?",
+              "english": "Are there many residents here?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2632-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "城市居民可以通过网络提交意见。",
+              "pinyin": "Chéngshì jūmín kěyǐ tōngguò wǎngluò tíjiāo yìjiàn.",
+              "english": "City residents can submit feedback online.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2632
+            }
+          ]
+        },
+        {
+          "id": "w-2813",
+          "hanzi": "派出所",
+          "pinyin": "pàichūsuǒ",
+          "meaning_en": "police station",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "examples": [
+            {
+              "id": "ex-2813-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "派出所离这里远吗？",
+              "pinyin": "Pàichūsuǒ lí zhèlǐ yuǎn ma?",
+              "english": "Is the police station far from here?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2813-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他发现钱包丢失后去了附近的派出所。",
+              "pinyin": "Tā fāxiàn qián bāo diūshī hòu qù le fùjìn de pàichūsuǒ.",
+              "english": "After discovering his wallet was missing, he went to the nearby police station.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2813
+            }
+          ]
+        },
+        {
+          "id": "w-2910",
+          "hanzi": "群体",
+          "pinyin": "qúntǐ",
+          "meaning_en": "community",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "examples": [
+            {
+              "id": "ex-2910-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个群体需要帮助。",
+              "pinyin": "Zhège qúntǐ xūyào bāngzhù.",
+              "english": "This group needs help.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2910-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究关注不同年龄群体的健康状况。",
+              "pinyin": "Yánjiū guānzhù bù tóng niánlíng qúntǐ de jiànkāng zhuàngkuàng.",
+              "english": "The research focuses on health conditions among different age groups.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2910
+            }
+          ]
+        },
+        {
+          "id": "w-2919",
+          "hanzi": "人际",
+          "pinyin": "rénjì",
+          "meaning_en": "interpersonal; among people",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "examples": [
+            {
+              "id": "ex-2919-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的人际关系怎么样？",
+              "pinyin": "Nǐ de rénjì guānxì zěnmeyàng?",
+              "english": "How are your interpersonal relationships?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2919-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "良好的人际沟通有助于提高团队效率。",
+              "pinyin": "Liánghǎo de rénjì gōutōng yǒuzhùyú tígāo tuánduì xiàolǜ.",
+              "english": "Good interpersonal communication helps improve team efficiency.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2919
+            }
+          ]
+        },
+        {
+          "id": "w-2924",
+          "hanzi": "人民币",
+          "pinyin": "rénmínbì",
+          "meaning_en": "Renminbi (RMB)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "examples": [
+            {
+              "id": "ex-2924-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里能用人民币吗？",
+              "pinyin": "Zhèlǐ néng yòng rénmínbì ma?",
+              "english": "Can I pay with renminbi here?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2924-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "商品的价格以人民币标明。",
+              "pinyin": "Shāngpǐn de jiàgé yǐ rénmínbì biāo míng.",
+              "english": "The goods' prices are displayed in renminbi.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2924
+            }
+          ]
+        },
+        {
+          "id": "w-2977",
+          "hanzi": "社区",
+          "pinyin": "shèqū",
+          "meaning_en": "community",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "examples": [
+            {
+              "id": "ex-2977-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喜欢这个社区吗？",
+              "pinyin": "Nǐ xǐhuan zhège shèqū ma?",
+              "english": "Do you like this neighborhood?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2977-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "社区居民共同参与了公园的建设。",
+              "pinyin": "Shèqū jūmín gòngtóng cānyù le gōngyuán de jiànshè.",
+              "english": "Neighborhood residents took part in building the park together.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2977
+            }
+          ]
+        },
+        {
+          "id": "w-3028",
+          "hanzi": "市民",
+          "pinyin": "shìmín",
+          "meaning_en": "city resident",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "examples": [
+            {
+              "id": "ex-3028-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "市民可以免费参观吗？",
+              "pinyin": "Shìmín kěyǐ miǎnfèi cānguān ma?",
+              "english": "Can city residents visit for free?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3028-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "市民通过网络平台提出了意见和建议。",
+              "pinyin": "Shìmín tōngguò wǎngluò píngtái tíchū le yìjiàn hé jiànyì.",
+              "english": "City residents submitted feedback and suggestions through the online platform.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3028
+            }
+          ]
+        },
+        {
+          "id": "w-3031",
+          "hanzi": "事故",
+          "pinyin": "shìgù",
+          "meaning_en": "accident",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "examples": [
+            {
+              "id": "ex-3031-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "发生事故了吗？",
+              "pinyin": "Fāshēng shìgù le ma?",
+              "english": "Was there an accident?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3031-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "有关部门正在调查事故发生的原因。",
+              "pinyin": "Yǒuguān bùmén zhèngzài diàochá shìgù fāshēng de yuányīn.",
+              "english": "The authorities are investigating the cause of the accident.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3031
+            }
+          ]
+        },
+        {
+          "id": "w-3238",
+          "hanzi": "现场",
+          "pinyin": "xiànchǎng",
+          "meaning_en": "the scene (of a crime, accident etc)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "examples": [
+            {
+              "id": "ex-3238-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你在现场吗？",
+              "pinyin": "Nǐ zài xiànchǎng ma?",
+              "english": "Are you at the scene?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3238-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "救援人员到达现场后立即开展工作。",
+              "pinyin": "Jiù yuán rényuán dàodá xiànchǎng hòu lìjí kāizhǎn gōngzuò.",
+              "english": "Rescue workers began work immediately upon reaching the scene.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3238
+            }
+          ]
+        },
+        {
+          "id": "w-3510",
+          "hanzi": "志愿者",
+          "pinyin": "zhìyuànzhě",
+          "meaning_en": "volunteer",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "examples": [
+            {
+              "id": "ex-3510-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你想当志愿者吗？",
+              "pinyin": "Nǐ xiǎng dāng zhìyuànzhě ma?",
+              "english": "Would you like to volunteer?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3510-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "志愿者为社区居民提供了多种服务。",
+              "pinyin": "Zhìyuànzhě wèi shèqū jūmín tígōng le duō zhǒng fúwù.",
+              "english": "Volunteers provided residents with various services.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3510
+            }
+          ]
+        },
+        {
+          "id": "w-3513",
+          "hanzi": "制度",
+          "pinyin": "zhìdù",
+          "meaning_en": "system (e.g. political, adminstrative etc)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "examples": [
+            {
+              "id": "ex-3513-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个制度合理吗？",
+              "pinyin": "Zhège zhìdù hélǐ ma?",
+              "english": "Is this system reasonable?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3513-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校制定了新的管理制度。",
+              "pinyin": "Xuéxiào zhìdìng le xīn de guǎnlǐ zhìdù.",
+              "english": "The school established new administrative rules.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3513
+            }
+          ]
+        },
+        {
+          "id": "w-3520",
+          "hanzi": "中华",
+          "pinyin": "Zhōnghuá",
+          "meaning_en": "China (alternate formal name)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "examples": [
+            {
+              "id": "ex-3520-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "中华文化很丰富。",
+              "pinyin": "Zhōnghuá wénhuà hěn fēngfù.",
+              "english": "Chinese culture is very rich.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3520-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "中华传统节日体现了丰富的历史文化。",
+              "pinyin": "Zhōnghuá chuántǒng jiérì tǐxiàn le fēngfù de lìshǐ wénhuà.",
+              "english": "Traditional Chinese festivals reflect a rich history and culture.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3520
+            }
+          ]
+        },
+        {
+          "id": "w-1356",
+          "hanzi": "将",
+          "pinyin": "jiāng",
+          "meaning_en": "will; about to (formal)",
+          "primary_pos_id": "preposition",
+          "pos_ids": [
+            "preposition",
+            "adverb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1356-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我将告诉你答案。",
+              "pinyin": "Wǒ jiāng gàosu nǐ dá’àn.",
+              "english": "I will tell you the answer.",
+              "teaching_note": "Short Anki-focused spoken use of 将; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1356-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校将从明天开始考试。",
+              "pinyin": "Xuéxiào jiāng cóng míngtiān kāishǐ kǎoshì.",
+              "english": "The school will start exams tomorrow.",
+              "teaching_note": "Plain descriptive or narrative use of 将; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1356
+            }
+          ]
+        },
+        {
+          "id": "w-1529",
+          "hanzi": "内容",
+          "pinyin": "nèiróng",
+          "meaning_en": "content",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1529-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这本书的内容是什么？",
+              "pinyin": "Zhè běn shū de nèiróng shì shénme?",
+              "english": "What is the content of this book?",
+              "teaching_note": "Short Anki-focused spoken use of 内容; editorial revision, not independently native-certified."
+            },
+            {
+              "id": "ex-1529-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "课文内容很容易理解。",
+              "pinyin": "Kèwén nèiróng hěn róngyì lǐjiě.",
+              "english": "The text is easy to understand.",
+              "teaching_note": "Plain descriptive or narrative use of 内容; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1529
+            }
+          ]
+        },
+        {
+          "id": "w-1791",
+          "hanzi": "细",
+          "pinyin": "xì",
+          "meaning_en": "thin; fine; careful",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-1791-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他的头发很细。",
+              "pinyin": "Tā de tóufa hěn xì.",
+              "english": "His hair is very fine.",
+              "teaching_note": "Short Anki-focused spoken use of 细; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1791-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她的头发又长又细。",
+              "pinyin": "Tā de tóufa yòu cháng yòu xì.",
+              "english": "Her hair is long and fine.",
+              "teaching_note": "Plain descriptive or narrative use of 细; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1791
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 采取 (cǎiqǔ)",
+        "explanation": "采取 (cǎiqǔ) means “to adopt or carry out (measures, policies, course of action)” (verb).",
+        "example_id": "ex-2086-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 传统 (chuántǒng)",
+        "explanation": "传统 (chuántǒng) means “tradition” (noun).",
+        "example_id": "ex-2187-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2086-1",
+      "ex-2187-1",
+      "ex-2231-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "Why did the community establish registration systems and safety rules?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "To ensure different age groups can participate safely.",
+          "explanation": "Paragraph 2 states 为了保障不同年龄群体都能安全参与."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 社区, 志愿者, and 采取 or 规则.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "为了维护社区环境，志愿者们采取了定期宣传垃圾分类规则的办法。",
+          "explanation": "Use community and civic nouns accurately."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"volunteer\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "公务员",
+              "pinyin": "gōngwùyuán",
+              "meaning_en": "civil servant"
+            },
+            {
+              "id": "b",
+              "hanzi": "志愿者",
+              "pinyin": "zhìyuànzhě",
+              "meaning_en": "volunteer"
+            },
+            {
+              "id": "c",
+              "hanzi": "居民",
+              "pinyin": "jūmín",
+              "meaning_en": "resident"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "志愿者 means volunteer."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which noun means \"social custom / tradition\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "风俗",
+              "pinyin": "fēngsú",
+              "meaning_en": "social custom"
+            },
+            {
+              "id": "b",
+              "hanzi": "制度",
+              "pinyin": "zhìdù",
+              "meaning_en": "system"
+            },
+            {
+              "id": "c",
+              "hanzi": "海关",
+              "pinyin": "hǎiguān",
+              "meaning_en": "border customs"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "风俗 means social custom."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which verb means \"to adopt (measures/policies)\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "登记",
+              "pinyin": "dēngjì",
+              "meaning_en": "register"
+            },
+            {
+              "id": "b",
+              "hanzi": "采取",
+              "pinyin": "cǎiqǔ",
+              "meaning_en": "adopt"
+            },
+            {
+              "id": "c",
+              "hanzi": "大于",
+              "pinyin": "dàyú",
+              "meaning_en": "greater than"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "采取 means to adopt or take (measures)."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Volunteering at the Community Center",
+        "context_en": "Two neighbors talk about registering as community volunteers, local customs, and keeping public order.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "听说咱们社区在招募周末志愿者，你去登记报名了吗？",
+            "pinyin": "Tīngshuō zánmen shèqū zài zhāomù zhōumò zhìyuànzhě, nǐ qù dēngjì bàomíng le ma?",
+            "english": "I heard our community is recruiting weekend volunteers—did you go register and sign up?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "已经登记了！这次活动主要面向老年居民，还要和附近的派出所一起宣传交通安全规则，减少路口事故。",
+            "pinyin": "Yǐjīng dēngjì le! Zhè cì huódòng zhǔyào miànxiàng lǎonián jūmín, hái yào hé fùjìn de pàichūsuǒ yìqǐ xuānchuán jiāotōng ānquán guīzé, jiǎnshǎo lùkǒu shìgù.",
+            "english": "I already registered! This event is mainly for senior residents, and we’ll work with the nearby police station to promote traffic safety rules and cut down intersection accidents."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "真好！社区里的年轻公务员也常来现场帮忙，大家人际关系处得特别融洽。",
+            "pinyin": "Zhēn hǎo! Shèqū lǐ de niánqīng gōngwùyuán yě cháng lái xiànchǎng bāngmáng, dàjiā rénjì guānxi chǔ de tèbié róngqià.",
+            "english": "That’s great! Young civil servants in the neighborhood often come on site to help too; everyone’s interpersonal relations are so harmonious."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是啊，下个月社区还要办中华传统风俗展，不同年龄的市民群体都能参加，既热闹又公平！",
+            "pinyin": "Shì a, xià ge yuè shèqū hái yào bàn Zhōnghuá chuántǒng fēngsú zhǎn, bùtóng niánlíng de shìmín qúntǐ dōu néng cānjiā, jì rènao yòu gōngpíng!",
+            "english": "Yes! Next month the community is also hosting a traditional Chinese customs exhibition—citizen groups of all ages can join, both lively and fair!"
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Taking measures and following rules: 采取 + 措施 / 遵守 + 规则 / 制度",
+          "explanation_en": "Pair 采取 (\"adopt/take\") with 措施/行动/办法, and 规则/制度 with 制定, 遵守, or 公平.",
+          "pattern_hanzi": "采取 + <Measure> / 制定 + 公平的 + 规则 / 制度",
+          "pattern_pinyin": "cǎiqǔ + <Measure> / zhìdìng + gōngpíng de + guīzé / zhìdù",
+          "pattern_pseudo_translation": "adopt + <Measure> / establish + fair + rules / system",
+          "examples": [
+            {
+              "hanzi": "为了保护居民安全，社区采取了夜间巡逻措施。",
+              "pinyin": "Wèile bǎohù jūmín ānquán, shèqū cǎiqǔ le yèjiān xúnluó cuòshī.",
+              "english": "To protect residents’ safety, the community adopted night patrol measures."
+            },
+            {
+              "hanzi": "公平的制度能让整个群体的合作更加顺利。",
+              "pinyin": "Gōngpíng de zhìdù néng ràng zhěnggè qúntǐ de hézuò gèngjiā shùnlì.",
+              "english": "A fair system makes cooperation across the whole group smoother."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Talking about customs, patterns, and borders: 传统 / 风俗 / 规律 / 海关",
+          "explanation_en": "Use 传统风俗 (\"traditional customs\"), 掌握……规律 (\"grasp the pattern/law of...\"), and 通过海关 (\"pass through customs\").",
+          "pattern_hanzi": "了解 + 当地 + 传统风俗 / 遵循 + 自然规律",
+          "pattern_pinyin": "liǎojiě + dāngdì + chuántǒng fēngsú / zūnxún + zìrán guīlǜ",
+          "pattern_pseudo_translation": "understand + local + traditional customs / follow + natural laws",
+          "examples": [
+            {
+              "hanzi": "出国旅行时，提前了解当地风俗和海关规定很重要。",
+              "pinyin": "Chūguó lǚxíng shí, tíqián liǎojiě dāngdì fēngsú hé hǎiguān guīdìng hěn zhòngyào.",
+              "english": "When traveling abroad, learning local customs and customs regulations ahead of time is very important."
+            },
+            {
+              "hanzi": "只有尊重作息规律，身体才能保持健康。",
+              "pinyin": "Zhǐyào zūnzhòng zuòxī guīlǜ, shēntǐ cái néng bǎochí jiànkāng.",
+              "english": "Only by respecting sleep/rest patterns can the body stay healthy."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 大于, 人民币, 现场, and 市民.",
+        "model": {
+          "hanzi": "活动现场来了上百位热心市民。",
+          "pinyin": "Huódòng xiànchǎng lái le shàngbǎi wèi rèxīn shìmín.",
+          "english": "Over a hundred enthusiastic city residents came to the event site."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say incoming passengers carrying over twenty thousand RMB in cash must declare at customs.",
+            "model_answer": {
+              "hanzi": "旅客随身携带超过两万元人民币现金时，需向海关登记申报。",
+              "pinyin": "Lǚkè suíshēn xiédài chāoguò liǎng wàn yuán rénmínbì xiànjīn shí, xū xiàng hǎiguān dēngjì shēnbào.",
+              "english": "When carrying over 20,000 RMB in cash, passengers must register and declare at customs."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say in teamwork, combined strength is far greater than working alone.",
+            "model_answer": {
+              "hanzi": "在团队里，合作的价值远远大于单打独斗。",
+              "pinyin": "Zài tuánduì lǐ, hézuò de jiàzhí yuǎnyuǎn dàyú dāndǎ-dúdòu.",
+              "english": "In a team, the value of cooperation is far greater than going it alone."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say after the traffic accident, police arrived at the scene quickly.",
+            "model_answer": {
+              "hanzi": "交通事故发生后，派出所民警很快赶到了现场。",
+              "pinyin": "Jiāotōng shìgù fāshēng hòu, pàichūsuǒ mínjǐng hěn kuài gǎndào le xiànchǎng.",
+              "english": "After the traffic accident happened, police station officers arrived at the scene quickly."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Volunteers Build Stronger Communities",
+        "paragraphs": [
+          {
+            "hanzi": "在许多城市的居民社区里，志愿者已经成为一道温暖的风景线。每逢传统节日，热心的市民和年轻公务员都会来到活动现场，一起布置场地，介绍各地的中华风俗。",
+            "pinyin": "Zài xǔduō chéngshì de jūmín shèqū lǐ, zhìyuànzhě yǐjīng chéngwéi yí dào wēnnuǎn de fēngjǐngxiàn. Měiféng chuántǒng jiérì, rèxīn de shìmín hé niánqīng gōngwùyuán dōu huì láidào huódòng xiànchǎng, yìqǐ bùzhì chǎngdì, jièshào gèdì de Zhōnghuá fēngsú.",
+            "english": "In many urban residential communities, volunteers have become a warm sight. Whenever traditional festivals arrive, enthusiastic citizens and young civil servants come to the event site to set up and introduce Chinese customs from various regions."
+          },
+          {
+            "hanzi": "为了保障不同年龄群体都能安全参与，社区制定了清晰的登记制度和安全规则，并采取措施帮扶行动不便的老人。实践证明，这种互助氛围大大改善了邻里之间的人际关系，其价值远远大于物质本身。",
+            "pinyin": "Wèile bǎozhàng bùtóng niánlíng qúntǐ dōu néng ānquán cānyù, shèqū zhìdìng le qīngxī de dēngjì zhìdù hé ānquán guīzé, bìng cǎiqǔ cuòshī bāngfú xíngdòng búbiàn de lǎorén. Shíjiàn zhèngmíng, zhè zhǒng hùzhù fēnwéi dàdà gǎishàn le línlǐ zhījiān de rénjì guānxi, qí jiàzhí yuǎnyuǎn dàyú wùzhì běnshēn.",
+            "english": "To ensure groups of all ages can join safely, the community set clear registration systems and safety rules, and took measures to assist seniors with limited mobility. Practice proves this mutual-aid atmosphere greatly improves neighborly interpersonal relations, with a value far greater than material things alone."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "Who comes to the event site during traditional festivals?",
+            "answer_en": "Enthusiastic citizens and young civil servants (热心的市民和年轻公务员)."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What has the mutual-aid atmosphere greatly improved?",
+            "answer_en": "Interpersonal relations among neighbors (邻里之间的人际关系)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe a community activity or volunteer experience using 社区, 志愿者, 登记, and 居民.",
+          "model_answer": {
+            "hanzi": "上个月我登记成了社区志愿者，周末陪老年居民聊天、教他们用智能手机，大家都很开心。",
+            "pinyin": "Shàng ge yuè wǒ dēngjì chéng le shèqū zhìyuànzhě, zhōumò péi lǎonián jūmín liáotiān, jiāo tāmen yòng zhìnéng shǒujī, dàjiā dōu hěn kāixīn.",
+            "english": "Last month I registered as a community volunteer; on weekends I chat with senior residents and teach them to use smartphones—everyone is happy."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Talk about a traditional custom or public rule using 传统, 风俗, 规则, or 公平.",
+          "model_answer": {
+            "hanzi": "每个地方都有自己独特的传统风俗，而在现代社区生活里，遵守公平的公共规则同样重要。",
+            "pinyin": "Měi ge dìfang dōu yǒu zìjǐ dútè de chuántǒng fēngsú, ér zài xiàndài shèqū shēnghuó lǐ, zūnshǒu gōngpíng de gōnggòng guīzé tóngyàng zhòngyào.",
+            "english": "Every place has its own unique traditional customs, and in modern community life, following fair public rules is equally important."
+          }
+        }
+      ],
+      "common_pitfall": "海关 means border \"customs\" (inspection of travelers/goods), whereas 风俗 means cultural \"customs / folk traditions\".",
+      "pronunciation_focus": "派出所 (pàichūsuǒ) moves 4th → 1st → 3rd; 人民币 (rénmínbì) moves 2nd → 2nd → 4th.",
+      "review": {
+        "can_do": [
+          "Discuss community life with 社区, 居民, 市民, and 志愿者.",
+          "Contrast 规律 (natural pattern), 规则 (rules), and 制度 (system).",
+          "Distinguish 海关 (border customs) and 风俗 (cultural customs)."
+        ],
+        "entry_ids": [
+          2086,
+          2187,
+          2231,
+          2261,
+          2360,
+          2413,
+          2414,
+          2443,
+          2445,
+          2460,
+          2632,
+          2813,
+          2910,
+          2919,
+          2924,
+          2977,
+          3028,
+          3031,
+          3238,
+          3510,
+          3513,
+          3520
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-society-culture-and-public-life--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-society-culture-and-public-life--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-society-culture-and-public-life--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-society-culture-and-public-life--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Taking measures and following rules: 采取 + 措施 / 遵守 + 规则 / 制度",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-society-culture-and-public-life--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Talking about customs, patterns, and borders: 传统 / 风俗 / 规律 / 海关",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-society-culture-and-public-life--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-society-culture-and-public-life--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say incoming passengers carrying over twenty thousand RMB in cash must declare at customs.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-society-culture-and-public-life--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say in teamwork, combined strength is far greater than working alone.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-society-culture-and-public-life--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say after the traffic accident, police arrived at the scene quickly.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-society-culture-and-public-life--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-society-culture-and-public-life--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: Who comes to the event site during traditional festivals?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-society-culture-and-public-life--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What has the mutual-aid atmosphere greatly improved?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-society-culture-and-public-life--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-society-culture-and-public-life--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe a community activity or volunteer experience using 社区, 志愿者, 登记, and 居民.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-society-culture-and-public-life--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Talk about a traditional custom or public rule using 传统, 风俗, 规则, or 公平.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-society-culture-and-public-life--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-society-culture-and-public-life--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-society-culture-and-public-life--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-society-culture-and-public-life--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-society-culture-and-public-life--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-society-culture-and-public-life--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"volunteer\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-society-culture-and-public-life--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"social custom / tradition\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-society-culture-and-public-life--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to adopt (measures/policies)\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-society-culture-and-public-life--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-society-culture-and-public-life--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 25
+}

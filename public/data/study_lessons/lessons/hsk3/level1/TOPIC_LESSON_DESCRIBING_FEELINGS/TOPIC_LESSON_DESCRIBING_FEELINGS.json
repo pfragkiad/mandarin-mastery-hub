@@ -1,0 +1,1207 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-describing-feelings",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Describing People and Things",
+    "subtitle": "Size, Quality, Feelings and Evaluation",
+    "description": "Use common adjectives and evaluative language to describe people and objects.",
+    "slug": "describing-feelings"
+  },
+  "classification": {
+    "primary_topic_id": "qualities-feelings",
+    "topic_ids": [
+      "qualities-feelings"
+    ],
+    "tags": [
+      "adjectives",
+      "feelings",
+      "evaluation"
+    ],
+    "course_topic_refs": [],
+    "subtopic_ids": [
+      "emotions-attitudes",
+      "judgments-evaluation"
+    ],
+    "primary_subtopic_id": null
+  },
+  "learning_objectives": [
+    "Describe appearance, size and quality.",
+    "Express simple evaluations and feelings.",
+    "Distinguish adjectives in natural context."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "Beginner Mandarin learners",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "也": "Characters:也",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "亮": "Characters:亮",
+    "人": "Characters:人",
+    "今": "Characters:今",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "但": "Characters:但",
+    "你": "Characters:你",
+    "儿": "Characters:儿",
+    "兴": "Characters:兴",
+    "到": "Characters:到",
+    "午": "Characters:午",
+    "只": "Characters:只",
+    "吃": "Characters:吃",
+    "吗": "Characters:吗",
+    "听": "Characters:听",
+    "唱": "Characters:唱",
+    "喜": "Characters:喜",
+    "在": "Characters:在",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "妈": "Characters:妈",
+    "妹": "Characters:妹",
+    "姐": "Characters:姐",
+    "学": "Characters:学",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "师": "Characters:师",
+    "常": "Characters:常",
+    "店": "Characters:店",
+    "影": "Characters:影",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "忙": "Characters:忙",
+    "我": "Characters:我",
+    "房": "Characters:房",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "本": "Characters:本",
+    "来": "Characters:来",
+    "果": "Characters:果",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "欢": "Characters:欢",
+    "歌": "Characters:歌",
+    "漂": "Characters:漂",
+    "点": "Characters:点",
+    "猫": "Characters:猫",
+    "现": "Characters:现",
+    "生": "Characters:生",
+    "电": "Characters:电",
+    "的": "Characters:的",
+    "看": "Characters:看",
+    "老": "Characters:老",
+    "色": "Characters:色",
+    "花": "Characters:花",
+    "苹": "Characters:苹",
+    "菜": "Characters:菜",
+    "衣": "Characters:衣",
+    "见": "Characters:见",
+    "觉": "Characters:觉",
+    "说": "Characters:说",
+    "课": "Characters:课",
+    "贵": "Characters:贵",
+    "这": "Characters:这",
+    "部": "Characters:部",
+    "里": "Characters:里",
+    "间": "Characters:间",
+    "非": "Characters:非",
+    "颜": "Characters:颜",
+    "饭": "Characters:饭",
+    "首": "Characters:首",
+    "高": "Characters:高",
+    "主": "Characters:主",
+    "名": "Characters:名",
+    "容": "Characters:容",
+    "形": "Characters:形",
+    "词": "Characters:词",
+    "语": "Characters:语"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Use common adjectives and evaluative language to describe people and objects.",
+      "focus": "Describe appearance, size and quality."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-025",
+          "hanzi": "大",
+          "pinyin": "dà",
+          "meaning_en": "big",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "examples": [
+            {
+              "id": "ex-025-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "这个房间很大。",
+              "pinyin": "zhège fángjiān hěn dà.",
+              "english": "This room is big.",
+              "teaching_note": "很 appears naturally before a descriptive adjective such as 大, without necessarily meaning “very.”"
+            },
+            {
+              "id": "ex-025-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "这个大学很大。",
+              "pinyin": "zhège dàxué hěn dà.",
+              "english": "This university is very big.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 25
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "qualities-feelings"
+        },
+        {
+          "id": "w-044",
+          "hanzi": "对",
+          "pinyin": "duì",
+          "meaning_en": "correct; toward",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "preposition",
+            "verb"
+          ],
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "examples": [
+            {
+              "id": "ex-044-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我说得对吗？",
+              "pinyin": "wǒ shuō de duì ma?",
+              "english": "Am I right?",
+              "teaching_note": ""
+            },
+            {
+              "id": "ex-044-2",
+              "style": "written",
+              "register": "written_dialogue",
+              "hanzi": "老师说：“对，是这样。”",
+              "pinyin": "lǎoshī shuō: “duì, shì zhèyàng.”",
+              "english": "The teacher said, \"Yes, that's right.\"",
+              "teaching_note": "Written dialogue: 对 is used naturally in a spoken exchange, rather than forced into formal prose."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 44
+            }
+          ],
+          "pos_note": "Primarily an adjective meaning correct here; also preposition/verb in other usages.",
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "primary_topic_id": "qualities-feelings"
+        },
+        {
+          "id": "w-046",
+          "hanzi": "多",
+          "pinyin": "duō",
+          "meaning_en": "many; much",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "pronoun",
+            "adverb"
+          ],
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "examples": [
+            {
+              "id": "ex-046-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "这里有很多人。",
+              "pinyin": "zhèlǐ yǒu hěn duō rén.",
+              "english": "There are many people here.",
+              "teaching_note": "很多 directly modifies 人 to express a large number of people."
+            },
+            {
+              "id": "ex-046-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "下午来的人很多。",
+              "pinyin": "xiàwǔ lái de rén hěn duō.",
+              "english": "There are many people coming this afternoon.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 46
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "qualities-feelings"
+        },
+        {
+          "id": "w-057",
+          "hanzi": "高兴",
+          "pinyin": "gāoxìng",
+          "meaning_en": "happy",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "examples": [
+            {
+              "id": "ex-057-1",
+              "style": "conversational",
+              "register": "polite",
+              "hanzi": "见到你很高兴。",
+              "pinyin": "jiàndào nǐ hěn gāoxìng.",
+              "english": "Nice to meet you.",
+              "teaching_note": "见到你很高兴 is a conventional greeting on meeting someone."
+            },
+            {
+              "id": "ex-057-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "学生们今天非常高兴。",
+              "pinyin": "xuéshēngmen jīntiān fēicháng gāoxìng.",
+              "english": "The students are very happy today.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 57
+            }
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "primary_topic_id": "qualities-feelings"
+        },
+        {
+          "id": "w-071",
+          "hanzi": "好",
+          "pinyin": "hǎo",
+          "meaning_en": "good",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "adverb"
+          ],
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "examples": [
+            {
+              "id": "ex-071-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "这本书很好。",
+              "pinyin": "zhè běn shū hěn hǎo.",
+              "english": "This book is good.",
+              "teaching_note": "好 is a broad positive adjective; 很好 can describe books, people, plans, or weather."
+            },
+            {
+              "id": "ex-071-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "这家饭店的菜很好。",
+              "pinyin": "zhè jiā fàndiàn de cài hěn hǎo.",
+              "english": "The food at this restaurant is very good.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 71
+            }
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "primary_topic_id": "qualities-feelings"
+        },
+        {
+          "id": "w-073",
+          "hanzi": "好看",
+          "pinyin": "hǎokàn",
+          "meaning_en": "good-looking",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "examples": [
+            {
+              "id": "ex-073-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "这件衣服很好看。",
+              "pinyin": "zhè jiàn yīfu hěn hǎokàn.",
+              "english": "This item of clothing looks nice.",
+              "teaching_note": "件 is a classifier for clothing; 好看 describes how the garment looks."
+            },
+            {
+              "id": "ex-073-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "这本书很好看。",
+              "pinyin": "zhè běn shū hěn hǎokàn.",
+              "english": "This book is very good to read.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 73
+            }
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "primary_topic_id": "qualities-feelings"
+        },
+        {
+          "id": "w-074",
+          "hanzi": "好听",
+          "pinyin": "hǎotīng",
+          "meaning_en": "pleasant to hear",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "topic_ids": [
+            "qualities-feelings",
+            "leisure-media"
+          ],
+          "examples": [
+            {
+              "id": "ex-074-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我觉得中文歌很好听。",
+              "pinyin": "wǒ juéde Zhōngwén gē hěn hǎotīng.",
+              "english": "I think Chinese songs sound really nice.",
+              "teaching_note": ""
+            },
+            {
+              "id": "ex-074-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "她唱的歌很好听。",
+              "pinyin": "tā chàng de gē hěn hǎotīng.",
+              "english": "The songs she sings sound very nice.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 74
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "qualities-feelings"
+        },
+        {
+          "id": "w-118",
+          "hanzi": "忙",
+          "pinyin": "máng",
+          "meaning_en": "busy",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "verb"
+          ],
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "examples": [
+            {
+              "id": "ex-118-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我今天很忙。",
+              "pinyin": "wǒ jīntiān hěn máng.",
+              "english": "I am very busy today.",
+              "teaching_note": "忙 is a state adjective; 很忙 is a natural predicate without 是."
+            },
+            {
+              "id": "ex-118-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "妈妈早上很忙，晚上有时间。",
+              "pinyin": "māma zǎoshang hěn máng, wǎnshang yǒu shíjiān.",
+              "english": "Mom is very busy in the morning but has time in the evening.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 118
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "qualities-feelings"
+        },
+        {
+          "id": "w-158",
+          "hanzi": "漂亮",
+          "pinyin": "piàoliang",
+          "meaning_en": "beautiful",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "examples": [
+            {
+              "id": "ex-158-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "这件衣服很漂亮。",
+              "pinyin": "zhè jiàn yīfu hěn piàoliang.",
+              "english": "This item of clothing is beautiful.",
+              "teaching_note": "漂亮 describes attractive appearance, here that of clothing."
+            },
+            {
+              "id": "ex-158-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "学校里有很多漂亮的花。",
+              "pinyin": "xuéxiào lǐ yǒu hěn duō piàoliang de huā.",
+              "english": "There are many beautiful flowers at the school.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 158
+            }
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "primary_topic_id": "qualities-feelings"
+        },
+        {
+          "id": "w-180",
+          "hanzi": "少",
+          "pinyin": "shǎo",
+          "meaning_en": "few; little",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "verb"
+          ],
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "examples": [
+            {
+              "id": "ex-180-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "这里的人很少。",
+              "pinyin": "zhèlǐ de rén hěn shǎo.",
+              "english": "There are very few people here.",
+              "teaching_note": "很少 describes a small number of people at this location."
+            },
+            {
+              "id": "ex-180-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "今天来上课的学生很少。",
+              "pinyin": "jīntiān lái shàngkè de xuéshēng hěn shǎo.",
+              "english": "Very few students came to class today.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 180
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "qualities-feelings"
+        },
+        {
+          "id": "w-234",
+          "hanzi": "小",
+          "pinyin": "xiǎo",
+          "meaning_en": "small",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "prefix"
+          ],
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "examples": [
+            {
+              "id": "ex-234-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "这只猫很小。",
+              "pinyin": "zhè zhī māo hěn xiǎo.",
+              "english": "This cat is very small.",
+              "teaching_note": "只 is the animal classifier; 小 describes the cat’s size."
+            },
+            {
+              "id": "ex-234-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "这个房间很小。",
+              "pinyin": "zhège fángjiān hěn xiǎo.",
+              "english": "This room is very small.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 234
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "qualities-feelings"
+        },
+        {
+          "id": "w-242",
+          "hanzi": "新",
+          "pinyin": "xīn",
+          "meaning_en": "new",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "examples": [
+            {
+              "id": "ex-242-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "这是我的新书。",
+              "pinyin": "zhè shì wǒ de xīn shū.",
+              "english": "This is my new book.",
+              "teaching_note": "新 modifies 书 to mean a new book."
+            },
+            {
+              "id": "ex-242-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "这家书店有很多新书。",
+              "pinyin": "zhè jiā shūdiàn yǒu hěn duō xīn shū.",
+              "english": "This bookstore has many new books.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 242
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "qualities-feelings"
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "g-25",
+        "title": "Describing size",
+        "explanation": "In simple affirmative descriptive sentences, a degree word can appear naturally before the adjective.",
+        "example_id": "ex-025-1"
+      },
+      {
+        "id": "g-57",
+        "title": "Talking about feelings",
+        "explanation": "Adjectives of feeling serve as predicates in simple descriptions.",
+        "example_id": "ex-057-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-025-1",
+      "ex-025-2",
+      "ex-044-1",
+      "ex-044-2"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "q-18-1",
+          "kind": "selection",
+          "prompt": "Which expression means “big”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "少",
+              "pinyin": "shǎo"
+            },
+            {
+              "id": "b",
+              "hanzi": "大",
+              "pinyin": "dà"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "The correct vocabulary entry means “big”."
+        },
+        {
+          "id": "q-18-2",
+          "kind": "selection",
+          "prompt": "Which expression means “pleasant to hear”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "好听",
+              "pinyin": "hǎotīng"
+            },
+            {
+              "id": "b",
+              "hanzi": "小",
+              "pinyin": "xiǎo"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "The correct vocabulary entry means “pleasant to hear”."
+        },
+        {
+          "id": "q-18-3",
+          "kind": "selection",
+          "prompt": "Which expression means “new”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "大",
+              "pinyin": "dà"
+            },
+            {
+              "id": "b",
+              "hanzi": "新",
+              "pinyin": "xīn"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "The correct vocabulary entry means “new”."
+        },
+        {
+          "id": "q-18-4",
+          "kind": "comprehension",
+          "prompt": "In the example “这个房间很大。” (zhège fángjiān hěn dà.), what is happening?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "This room is big.",
+          "explanation": "Use the complete sentence meaning as your guide."
+        },
+        {
+          "id": "q-18-5",
+          "kind": "production",
+          "prompt": "Write this in Mandarin: “This university is very big.”",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "这个大学很大。 (zhège dàxué hěn dà.)",
+          "explanation": "Compare your answer with the example and its tone-marked pinyin."
+        },
+        {
+          "id": "applied-reading-1",
+          "kind": "comprehension",
+          "prompt": "Reading comprehension: What is new?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "An item of clothing.",
+          "explanation": "Check against the connected reading passage, not the vocabulary cards."
+        },
+        {
+          "id": "applied-reading-2",
+          "kind": "comprehension",
+          "prompt": "Reading comprehension: What does the younger sister think about the price?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "It is a bit expensive.",
+          "explanation": "Check against the connected reading passage, not the vocabulary cards."
+        },
+        {
+          "id": "applied-speaking-1",
+          "kind": "production",
+          "prompt": "Say this aloud: Compliment the sound of a song.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "这首歌很好听！ (Zhè shǒu gē hěn hǎotīng!) — This song sounds wonderful!",
+          "explanation": "Illustrative answer. Other natural responses may be correct."
+        },
+        {
+          "id": "applied-speaking-2",
+          "kind": "production",
+          "prompt": "Say this aloud: Say a room is too small.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "这个房间太小了。 (Zhège fángjiān tài xiǎo le.) — This room is too small.",
+          "explanation": "Illustrative answer. Other natural responses may be correct."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "vocabulary_display": "reference_only",
+      "dialogue": {
+        "title": "Describing People and Things",
+        "context_en": "A conversation about a new film shows how different evaluative adjectives convey more than just “good”.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "这部电影好看吗？",
+            "pinyin": "Zhè bù diànyǐng hǎokàn ma?",
+            "english": "Is this film good to watch?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好看！歌也很好听。",
+            "pinyin": "Hǎokàn! Gē yě hěn hǎotīng.",
+            "english": "Yes! The songs are nice to listen to, too."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "你高兴吗？",
+            "pinyin": "Nǐ gāoxìng ma?",
+            "english": "Are you happy?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "很高兴，但是现在有点儿忙。",
+            "pinyin": "Hěn gāoxìng, dànshì xiànzài yǒudiǎnr máng.",
+            "english": "Very happy, but a little busy right now."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Quality adjectives are specific",
+          "explanation_en": "好看 (hǎokàn) evaluates how something looks or is to watch; 好听 (hǎotīng) evaluates sounds; 好吃 (hǎochī) evaluates taste. Choose based on the sense.",
+          "examples": [
+            {
+              "hanzi": "这首歌很好听。",
+              "pinyin": "Zhè shǒu gē hěn hǎotīng.",
+              "english": "This song sounds very nice."
+            },
+            {
+              "hanzi": "她的新衣服很漂亮。",
+              "pinyin": "Tā de xīn yīfu hěn piàoliang.",
+              "english": "Her new clothes are pretty."
+            }
+          ],
+          "pattern_hanzi": "主语 + 很 + 形容词",
+          "pattern_pinyin": "zhǔyǔ + hěn + xíngróngcí",
+          "pattern_pseudo_translation": "<subject> + 很 + <adjective>"
+        },
+        {
+          "id": "pattern-2",
+          "title": "Degree and contrasting sizes",
+          "explanation_en": "很 (hěn) before an adjective can be a neutral predicate linker; 太 (tài) adds a strong degree. 大 (dà), 小 (xiǎo), 多 (duō), 少 (shǎo) are not interchangeable.",
+          "examples": [
+            {
+              "hanzi": "这个房间太小了。",
+              "pinyin": "Zhège fángjiān tài xiǎo le.",
+              "english": "This room is too small."
+            },
+            {
+              "hanzi": "这个苹果很大。",
+              "pinyin": "Zhège píngguǒ hěn dà.",
+              "english": "This apple is big."
+            }
+          ],
+          "pattern_hanzi": "名词 + 太 + 形容词 + 了",
+          "pattern_pinyin": "míngcí + tài + xíngróngcí + le",
+          "pattern_pseudo_translation": "<noun> + 太 + <adjective> + 了"
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Change what you are evaluating and choose the matching adjective.",
+        "model": {
+          "hanzi": "这本中文书很好看。",
+          "pinyin": "Zhè běn Zhōngwén shū hěn hǎokàn.",
+          "english": "This Chinese book is a good read."
+        },
+        "substitutions": [
+          {
+            "cue_en": "song",
+            "model_answer": {
+              "hanzi": "这首歌很好听。",
+              "pinyin": "Zhè shǒu gē hěn hǎotīng.",
+              "english": "This song sounds good."
+            },
+            "id": "build-sub-01"
+          },
+          {
+            "cue_en": "food",
+            "model_answer": {
+              "hanzi": "这个菜很好吃。",
+              "pinyin": "Zhège cài hěn hǎochī.",
+              "english": "This dish tastes good."
+            },
+            "id": "build-sub-02"
+          }
+        ]
+      },
+      "reading": {
+        "title": "A short connected story",
+        "paragraphs": [
+          {
+            "hanzi": "姐姐买了一件新衣服，颜色很好看。妹妹也喜欢，但是觉得有点儿贵。",
+            "pinyin": "Jiějie mǎi le yí jiàn xīn yīfu, yánsè hěn hǎokàn. Mèimei yě xǐhuan, dànshì juéde yǒudiǎnr guì.",
+            "english": "The older sister bought a new item of clothing; its color is nice. The younger sister likes it too, but thinks it is a bit expensive."
+          }
+        ],
+        "questions": [
+          {
+            "prompt_en": "What is new?",
+            "answer_en": "An item of clothing.",
+            "id": "reading-q-01"
+          },
+          {
+            "prompt_en": "What does the younger sister think about the price?",
+            "answer_en": "It is a bit expensive.",
+            "id": "reading-q-02"
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Compliment the sound of a song.",
+          "model_answer": {
+            "hanzi": "这首歌很好听！",
+            "pinyin": "Zhè shǒu gē hěn hǎotīng!",
+            "english": "This song sounds wonderful!"
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Say a room is too small.",
+          "model_answer": {
+            "hanzi": "这个房间太小了。",
+            "pinyin": "Zhège fángjiān tài xiǎo le.",
+            "english": "This room is too small."
+          }
+        }
+      ],
+      "common_pitfall": "Do not use 好听 (hǎotīng) for food or 好吃 (hǎochī) for a song; each evaluation selects a different sense.",
+      "pronunciation_focus": "漂亮 (piàoliang) is often pronounced with a neutral second syllable, not liàng.",
+      "review": {
+        "can_do": [
+          "Describe appearance, size and quality.",
+          "Express simple evaluations and feelings.",
+          "Distinguish adjectives in natural context."
+        ],
+        "entry_ids": [
+          25,
+          57,
+          71,
+          73,
+          74,
+          118,
+          158,
+          234,
+          242
+        ]
+      }
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-describing-feelings--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-describing-feelings--dialogue",
+            "kind": "section",
+            "label": "Understand the conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-describing-feelings--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-describing-feelings--pattern--pattern-1",
+            "kind": "section",
+            "label": "Apply: Quality adjectives are specific",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-describing-feelings--pattern--pattern-2",
+            "kind": "section",
+            "label": "Apply: Degree and contrasting sizes",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-describing-feelings--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-describing-feelings--build--build-sub-01",
+            "kind": "reveal",
+            "label": "Build a sentence: song",
+            "optional": false,
+            "target_id": "build-sub-01"
+          },
+          {
+            "id": "topic-describing-feelings--build--build-sub-02",
+            "kind": "reveal",
+            "label": "Build a sentence: food",
+            "optional": false,
+            "target_id": "build-sub-02"
+          }
+        ]
+      },
+      {
+        "id": "topic-describing-feelings--section--reading",
+        "section_key": "reading",
+        "title": "Reading comprehension",
+        "checkpoints": [
+          {
+            "id": "topic-describing-feelings--read--reading-q-01",
+            "kind": "question",
+            "label": "What is new?",
+            "optional": false,
+            "target_id": "reading-q-01"
+          },
+          {
+            "id": "topic-describing-feelings--read--reading-q-02",
+            "kind": "question",
+            "label": "What does the younger sister think about the price?",
+            "optional": false,
+            "target_id": "reading-q-02"
+          }
+        ]
+      },
+      {
+        "id": "topic-describing-feelings--section--speaking",
+        "section_key": "speaking",
+        "title": "Speaking practice",
+        "checkpoints": [
+          {
+            "id": "topic-describing-feelings--speak--speaking-1",
+            "kind": "speaking",
+            "label": "Compliment the sound of a song.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-describing-feelings--speak--speaking-2",
+            "kind": "speaking",
+            "label": "Say a room is too small.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-describing-feelings--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Common pitfalls",
+        "checkpoints": [
+          {
+            "id": "topic-describing-feelings--pitfall",
+            "kind": "section",
+            "label": "Recognize the common pitfall",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-describing-feelings--section--pronunciation",
+        "section_key": "pronunciation",
+        "title": "Pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-describing-feelings--pronunciation",
+            "kind": "section",
+            "label": "Practice the pronunciation focus",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-describing-feelings--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-describing-feelings--review",
+            "kind": "review",
+            "label": "Complete the review checklist",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-describing-feelings--section--practice",
+        "section_key": "practice",
+        "title": "Practice & optional recall quizzes",
+        "checkpoints": [
+          {
+            "id": "topic-describing-feelings--quiz--q-18-1",
+            "kind": "practice",
+            "label": "Which expression means “big”?",
+            "optional": true,
+            "target_id": "q-18-1"
+          },
+          {
+            "id": "topic-describing-feelings--quiz--q-18-2",
+            "kind": "practice",
+            "label": "Which expression means “pleasant to hear”?",
+            "optional": true,
+            "target_id": "q-18-2"
+          },
+          {
+            "id": "topic-describing-feelings--quiz--q-18-3",
+            "kind": "practice",
+            "label": "Which expression means “new”?",
+            "optional": true,
+            "target_id": "q-18-3"
+          },
+          {
+            "id": "topic-describing-feelings--quiz--q-18-4",
+            "kind": "practice",
+            "label": "In the example “这个房间很大。” (zhège fángjiān hěn dà.), what is happening?",
+            "optional": false,
+            "target_id": "q-18-4"
+          },
+          {
+            "id": "topic-describing-feelings--quiz--q-18-5",
+            "kind": "practice",
+            "label": "Write this in Mandarin: “This university is very big.”",
+            "optional": false,
+            "target_id": "q-18-5"
+          },
+          {
+            "id": "topic-describing-feelings--quiz--applied-reading-1",
+            "kind": "practice",
+            "label": "Reading comprehension: What is new?",
+            "optional": false,
+            "target_id": "applied-reading-1"
+          },
+          {
+            "id": "topic-describing-feelings--quiz--applied-reading-2",
+            "kind": "practice",
+            "label": "Reading comprehension: What does the younger sister think about the price?",
+            "optional": false,
+            "target_id": "applied-reading-2"
+          },
+          {
+            "id": "topic-describing-feelings--quiz--applied-speaking-1",
+            "kind": "practice",
+            "label": "Say this aloud: Compliment the sound of a song.",
+            "optional": false,
+            "target_id": "applied-speaking-1"
+          },
+          {
+            "id": "topic-describing-feelings--quiz--applied-speaking-2",
+            "kind": "practice",
+            "label": "Say this aloud: Say a room is too small.",
+            "optional": false,
+            "target_id": "applied-speaking-2"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 25
+}

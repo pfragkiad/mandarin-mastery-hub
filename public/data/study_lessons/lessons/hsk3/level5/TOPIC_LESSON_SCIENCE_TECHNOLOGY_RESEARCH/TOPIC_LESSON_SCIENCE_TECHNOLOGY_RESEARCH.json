@@ -1,0 +1,1254 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-science-and-research",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Scientific Research & Discovery",
+    "subtitle": "Physics, chemistry, biology, labs, and R&D",
+    "description": "Talk about scientific fields like physics, chemistry, and biology, working in laboratories, experiments, and R&D.",
+    "slug": "hsk5-science-and-research"
+  },
+  "classification": {
+    "primary_topic_id": "science-technology",
+    "topic_ids": [
+      "science-technology"
+    ],
+    "tags": [
+      "science",
+      "research",
+      "laboratory"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "science-research",
+    "subtopic_ids": [
+      "science-research"
+    ]
+  },
+  "learning_objectives": [
+    "Name core scientific fields: 化学, 生物, and 物理.",
+    "Discuss lab work and research: 科研, 实验, 实验室, and 研发."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "业": "Characters:业",
+    "东": "Characters:东",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "之": "Characters:之",
+    "也": "Characters:也",
+    "了": "Characters:了",
+    "争": "Characters:争",
+    "事": "Characters:事",
+    "五": "Characters:五",
+    "产": "Characters:产",
+    "亲": "Characters:亲",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "从": "Characters:从",
+    "仔": "Characters:仔",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "企": "Characters:企",
+    "会": "Characters:会",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "供": "Characters:供",
+    "候": "Characters:候",
+    "做": "Characters:做",
+    "儿": "Characters:儿",
+    "充": "Characters:充",
+    "光": "Characters:光",
+    "入": "Characters:入",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "其": "Characters:其",
+    "别": "Characters:别",
+    "前": "Characters:前",
+    "功": "Characters:功",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "化": "Characters:化",
+    "医": "Characters:医",
+    "博": "Characters:博",
+    "反": "Characters:反",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "变": "Characters:变",
+    "可": "Characters:可",
+    "司": "Characters:司",
+    "吃": "Characters:吃",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "听": "Characters:听",
+    "告": "Characters:告",
+    "员": "Characters:员",
+    "呢": "Characters:呢",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "哪": "Characters:哪",
+    "商": "Characters:商",
+    "喜": "Characters:喜",
+    "因": "Characters:因",
+    "团": "Characters:团",
+    "园": "Characters:园",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "域": "Characters:域",
+    "基": "Characters:基",
+    "堵": "Characters:堵",
+    "士": "Characters:士",
+    "备": "Characters:备",
+    "复": "Characters:复",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "失": "Characters:失",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "学": "Characters:学",
+    "守": "Characters:守",
+    "安": "Characters:安",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "室": "Characters:室",
+    "家": "Characters:家",
+    "察": "Characters:察",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "师": "Characters:师",
+    "带": "Characters:带",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "年": "Characters:年",
+    "广": "Characters:广",
+    "店": "Characters:店",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "录": "Characters:录",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "律": "Characters:律",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忙": "Characters:忙",
+    "快": "Characters:快",
+    "怕": "Characters:怕",
+    "思": "Characters:思",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "戴": "Characters:戴",
+    "所": "Characters:所",
+    "手": "Characters:手",
+    "才": "Characters:才",
+    "打": "Characters:打",
+    "技": "Characters:技",
+    "把": "Characters:把",
+    "投": "Characters:投",
+    "护": "Characters:护",
+    "持": "Characters:持",
+    "据": "Characters:据",
+    "推": "Characters:推",
+    "提": "Characters:提",
+    "搞": "Characters:搞",
+    "改": "Characters:改",
+    "放": "Characters:放",
+    "数": "Characters:数",
+    "料": "Characters:料",
+    "断": "Characters:断",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "无": "Characters:无",
+    "既": "Characters:既",
+    "日": "Characters:日",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "最": "Characters:最",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "期": "Characters:期",
+    "术": "Characters:术",
+    "材": "Characters:材",
+    "来": "Characters:来",
+    "果": "Characters:果",
+    "校": "Characters:校",
+    "格": "Characters:格",
+    "植": "Characters:植",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "正": "Characters:正",
+    "步": "Characters:步",
+    "段": "Characters:段",
+    "每": "Characters:每",
+    "毕": "Characters:毕",
+    "求": "Characters:求",
+    "池": "Characters:池",
+    "汽": "Characters:汽",
+    "沿": "Characters:沿",
+    "洋": "Characters:洋",
+    "活": "Characters:活",
+    "海": "Characters:海",
+    "源": "Characters:源",
+    "满": "Characters:满",
+    "点": "Characters:点",
+    "物": "Characters:物",
+    "特": "Characters:特",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "电": "Characters:电",
+    "留": "Characters:留",
+    "百": "Characters:百",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "直": "Characters:直",
+    "真": "Characters:真",
+    "眼": "Characters:眼",
+    "研": "Characters:研",
+    "破": "Characters:破",
+    "础": "Characters:础",
+    "确": "Characters:确",
+    "神": "Characters:神",
+    "种": "Characters:种",
+    "科": "Characters:科",
+    "秘": "Characters:秘",
+    "稳": "Characters:稳",
+    "究": "Characters:究",
+    "突": "Characters:突",
+    "管": "Characters:管",
+    "组": "Characters:组",
+    "细": "Characters:细",
+    "终": "Characters:终",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "续": "Characters:续",
+    "网": "Characters:网",
+    "老": "Characters:老",
+    "者": "Characters:者",
+    "耐": "Characters:耐",
+    "胞": "Characters:胞",
+    "能": "Characters:能",
+    "花": "Characters:花",
+    "行": "Characters:行",
+    "西": "Characters:西",
+    "要": "Characters:要",
+    "观": "Characters:观",
+    "规": "Characters:规",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "记": "Characters:记",
+    "许": "Characters:许",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "证": "Characters:证",
+    "试": "Characters:试",
+    "课": "Characters:课",
+    "象": "Characters:象",
+    "负": "Characters:负",
+    "责": "Characters:责",
+    "败": "Characters:败",
+    "质": "Characters:质",
+    "资": "Characters:资",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "趣": "Characters:趣",
+    "路": "Characters:路",
+    "车": "Characters:车",
+    "轮": "Characters:轮",
+    "轻": "Characters:轻",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "速": "Characters:速",
+    "遵": "Characters:遵",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "金": "Characters:金",
+    "镜": "Characters:镜",
+    "队": "Characters:队",
+    "阶": "Characters:阶",
+    "难": "Characters:难",
+    "需": "Characters:需",
+    "项": "Characters:项",
+    "须": "Characters:须",
+    "领": "Characters:领",
+    "验": "Characters:验",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Seven core HSK 5 words for natural sciences, laboratories, and research & development.",
+      "focus": "Contrast 实验 (\"scientific experiment/lab test\") with 试验 (\"trial/test of a device or method\", from Lesson 11) and 科研 (\"scientific research\") with 研发 (\"R&D\")."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2498",
+          "hanzi": "化学",
+          "pinyin": "huàxué",
+          "meaning_en": "chemistry",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "science-research",
+          "subtopic_ids": [
+            "science-research"
+          ],
+          "examples": [
+            {
+              "id": "ex-2498-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "化学实验难吗？",
+              "pinyin": "Huàxué shíyàn nán ma?",
+              "english": "Are chemistry experiments difficult?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2498-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "化学研究帮助人们理解物质变化。",
+              "pinyin": "Huàxué yánjiū bāngzhù rén men lǐjiě wùzhì biànhuà.",
+              "english": "Chemistry research helps people understand changes in matter.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2498
+            }
+          ]
+        },
+        {
+          "id": "w-2662",
+          "hanzi": "科研",
+          "pinyin": "kēyán",
+          "meaning_en": "(scientific) research",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "science-research",
+          "subtopic_ids": [
+            "science-research"
+          ],
+          "examples": [
+            {
+              "id": "ex-2662-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喜欢做科研吗？",
+              "pinyin": "Nǐ xǐhuan zuò kēyán ma?",
+              "english": "Do you enjoy scientific research?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2662-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "大学为年轻科研人员提供了新的实验设备。",
+              "pinyin": "Dàxué wèi niánqīng kēyán rényuán tígōng le xīn de shíyàn shèbèi.",
+              "english": "The university provided new experimental equipment for young researchers.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2662
+            }
+          ]
+        },
+        {
+          "id": "w-2995",
+          "hanzi": "生物",
+          "pinyin": "shēngwù",
+          "meaning_en": "organism",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "science-research",
+          "subtopic_ids": [
+            "science-research"
+          ],
+          "examples": [
+            {
+              "id": "ex-2995-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这种生物生活在哪里？",
+              "pinyin": "Zhè zhǒng shēngwù shēnghuó zài nǎlǐ?",
+              "english": "Where does this organism live?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2995-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "科学家发现了新的海洋生物。",
+              "pinyin": "Kēxué jiā fāxiàn le xīn de hǎiyáng shēngwù.",
+              "english": "Scientists discovered a new marine organism.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2995
+            }
+          ]
+        },
+        {
+          "id": "w-3022",
+          "hanzi": "实验",
+          "pinyin": "shíyàn",
+          "meaning_en": "experiment",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "science-research",
+          "subtopic_ids": [
+            "science-research"
+          ],
+          "examples": [
+            {
+              "id": "ex-3022-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "明天有化学实验吗？",
+              "pinyin": "Míngtiān yǒu huàxué shíyàn ma?",
+              "english": "Is there a chemistry experiment tomorrow?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3022-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究人员在实验中发现了新的现象。",
+              "pinyin": "Yánjiū rényuán zài shíyàn zhōng fāxiàn le xīn de xiànxiàng.",
+              "english": "Researchers discovered a new phenomenon during the experiment.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3022
+            }
+          ]
+        },
+        {
+          "id": "w-3023",
+          "hanzi": "实验室",
+          "pinyin": "shíyànshì",
+          "meaning_en": "laboratory",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "science-research",
+          "subtopic_ids": [
+            "science-research"
+          ],
+          "examples": [
+            {
+              "id": "ex-3023-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "实验室里不能吃东西。",
+              "pinyin": "Shíyànshì lǐ bù néng chī dōngxi.",
+              "english": "You mustn't eat in the laboratory.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3023-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "实验室工作人员严格遵守安全要求。",
+              "pinyin": "Shíyànshì gōngzuò rényuán yángé zūnshǒu ānquán yāoqiú.",
+              "english": "Laboratory staff strictly follow safety requirements.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3023
+            }
+          ]
+        },
+        {
+          "id": "w-3216",
+          "hanzi": "物理",
+          "pinyin": "wùlǐ",
+          "meaning_en": "physics",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "science-research",
+          "subtopic_ids": [
+            "science-research"
+          ],
+          "examples": [
+            {
+              "id": "ex-3216-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喜欢物理吗？",
+              "pinyin": "Nǐ xǐhuan wùlǐ ma?",
+              "english": "Do you like physics?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3216-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "物理实验需要仔细记录数据。",
+              "pinyin": "Wùlǐ shíyàn xūyào zǐxì jìlù shùjù.",
+              "english": "Physics experiments require careful recording of data.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3216
+            }
+          ]
+        },
+        {
+          "id": "w-3328",
+          "hanzi": "研发",
+          "pinyin": "yánfā",
+          "meaning_en": "research and development",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "science-research",
+          "subtopic_ids": [
+            "science-research"
+          ],
+          "examples": [
+            {
+              "id": "ex-3328-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你们负责研发新产品吗？",
+              "pinyin": "Nǐmen fùzé yánfā xīn chǎnpǐn ma?",
+              "english": "Are you responsible for developing the new product?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-3328-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "企业持续投入资金开展技术研发。",
+              "pinyin": "Qǐyè chíxù tóurù zījīn kāizhǎn jìshù yánfā.",
+              "english": "The business continually invests in technology research and development.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3328
+            }
+          ]
+        },
+        {
+          "id": "w-1238",
+          "hanzi": "高速",
+          "pinyin": "gāosù",
+          "meaning_en": "high speed",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1238-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "高速公路堵车吗？",
+              "pinyin": "Gāosù gōnglù dǔchē ma?",
+              "english": "Is there a traffic jam on the expressway?",
+              "teaching_note": "Short Anki-focused spoken use of 高速; editorial revision, not independently native-certified."
+            },
+            {
+              "id": "ex-1238-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "高速公路上汽车开得很快。",
+              "pinyin": "Gāosù gōnglù shàng qìchē kāi de hěn kuài.",
+              "english": "Cars travel fast on the expressway.",
+              "teaching_note": "Plain descriptive or narrative use of 高速; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1238
+            }
+          ]
+        },
+        {
+          "id": "w-1276",
+          "hanzi": "广告",
+          "pinyin": "guǎnggào",
+          "meaning_en": "advertisement; ad",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1276-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个广告真有趣！",
+              "pinyin": "Zhège guǎnggào zhēn yǒuqù!",
+              "english": "This advertisement is really interesting!",
+              "teaching_note": "Short Anki-focused spoken use of 广告; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1276-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "商店在网上放了广告。",
+              "pinyin": "Shāngdiàn zài wǎngshang fàng le guǎnggào.",
+              "english": "The store posted an advertisement online.",
+              "teaching_note": "Plain descriptive or narrative use of 广告; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1276
+            }
+          ]
+        },
+        {
+          "id": "w-1950",
+          "hanzi": "植物",
+          "pinyin": "zhíwù",
+          "meaning_en": "plant",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-1950-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是什么植物？",
+              "pinyin": "Zhè shì shénme zhíwù?",
+              "english": "What kind of plant is this?",
+              "teaching_note": "Short Anki-focused spoken use of 植物; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1950-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个花园里有很多植物。",
+              "pinyin": "Zhège huāyuán lǐ yǒu hěn duō zhíwù.",
+              "english": "There are many plants in this garden.",
+              "teaching_note": "Plain descriptive or narrative use of 植物; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1950
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 化学 (huàxué)",
+        "explanation": "化学 (huàxué) means “chemistry” (noun).",
+        "example_id": "ex-2498-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 科研 (kēyán)",
+        "explanation": "科研 (kēyán) means “(scientific) research” (verb).",
+        "example_id": "ex-2662-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2498-1",
+      "ex-2662-1",
+      "ex-2995-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "Why has science entered our daily lives step by step?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Because researchers are not afraid of repetition and verify patiently.",
+          "explanation": "Paragraph 2 says 正是因为研究者不怕重复、耐心求证."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 实验室, 实验, and 化学 or 研发.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "他们在化学实验室里反复做实验，为新材料的研发打下了基础。",
+          "explanation": "Use science and lab vocabulary accurately."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"laboratory\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "实验室",
+              "pinyin": "shíyànshì",
+              "meaning_en": "laboratory"
+            },
+            {
+              "id": "b",
+              "hanzi": "科研",
+              "pinyin": "kēyán",
+              "meaning_en": "scientific research"
+            },
+            {
+              "id": "c",
+              "hanzi": "物理",
+              "pinyin": "wùlǐ",
+              "meaning_en": "physics"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "实验室 means laboratory."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which noun means \"chemistry\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "生物",
+              "pinyin": "shēngwù",
+              "meaning_en": "biology"
+            },
+            {
+              "id": "b",
+              "hanzi": "物理",
+              "pinyin": "wùlǐ",
+              "meaning_en": "physics"
+            },
+            {
+              "id": "c",
+              "hanzi": "化学",
+              "pinyin": "huàxué",
+              "meaning_en": "chemistry"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "化学 means chemistry."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which term means \"research and development (R&D)\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "研发",
+              "pinyin": "yánfā",
+              "meaning_en": "R&D"
+            },
+            {
+              "id": "b",
+              "hanzi": "实验",
+              "pinyin": "shíyàn",
+              "meaning_en": "experiment"
+            },
+            {
+              "id": "c",
+              "hanzi": "生物",
+              "pinyin": "shēngwù",
+              "meaning_en": "biology"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "研发 means research and development."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Inside the University Research Lab",
+        "context_en": "Two graduate students talk about their lab experiments in chemistry, physics, and biology.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "你这学期在学校实验室忙什么科研项目呢？",
+            "pinyin": "Nǐ zhè xuéqī zài xuéxiào shíyànshì máng shénme kēyán xiàngmù ne?",
+            "english": "What scientific research project are you busy with in the school lab this semester?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "我们在做生物新材料实验，团队里既有学化学的同学，也有学物理的博士。",
+            "pinyin": "Wǒmen zài zuò shēngwù xīn cáiliào shíyàn, tuánduì lǐ jì yǒu xué huàxué de tóngxué, yě yǒu xué wùlǐ de bóshì.",
+            "english": "We’re doing a bio-new-materials experiment; the team has both chemistry students and physics PhDs."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "听起来很前沿！你们的研究以后会和企业合作搞研发吗？",
+            "pinyin": "Tīng qǐlái hěn qiányán! Nǐmen de yánjiū yǐhòu huì hé qǐyè hézuò gǎo yánfā ma?",
+            "english": "Sounds cutting-edge! Will your research partner with companies on R&D later?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是的，如果这轮实验数据稳定，下个月就推进产品研发，争取早点儿服务生活。",
+            "pinyin": "Shì de, rúguǒ zhè lún shíyàn shùjù wěndìng, xià ge yuè jiù tuījìn chǎnpǐn yánfā, zhēngqǔ zǎodiǎnr fúwù shēnghuó.",
+            "english": "Yes—if this round of experimental data is stable, next month we’ll push forward product R&D to serve daily life sooner."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Talking about lab work with 在实验室做 + Field + 实验",
+          "explanation_en": "Pair 做实验 (\"do an experiment\") with 实验室 (\"laboratory\") and specific disciplines like 化学, 物理, or 生物.",
+          "pattern_hanzi": "在 + 实验室 + 做 + <Discipline> + 实验",
+          "pattern_pinyin": "zài + shíyànshì + zuò + <Discipline> + shíyàn",
+          "pattern_pseudo_translation": "in + laboratory + do + <Discipline> + experiment",
+          "examples": [
+            {
+              "hanzi": "中学生每周都会在实验室做一次化学或物理实验。",
+              "pinyin": "Zhōngxuéshēng měizhōu dōu huì zài shíyànshì zuò yí cì huàxué huò wùlǐ shíyàn.",
+              "english": "Middle school students do a chemistry or physics experiment in the lab every week."
+            },
+            {
+              "hanzi": "生物课上，老师带我们观察了植物细胞的变化。",
+              "pinyin": "Shēngwùkè shàng, lǎoshī dài wǒmen guānchá le zhíwù xìbāo de biànhuà.",
+              "english": "In biology class, the teacher led us to observe changes in plant cells."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Connecting academia and industry with 科研 / 研发",
+          "explanation_en": "Use 科研 (科学研究, academic/scientific research) and 研发 (研究开发, product R&D).",
+          "pattern_hanzi": "从事 + 科研工作 / 投入 + 资金 + 进行 + 研发",
+          "pattern_pinyin": "cóngshì + kēyán gōngzuò / tóurù + zījīn + jìnxíng + yánfā",
+          "pattern_pseudo_translation": "engage in + research work / invest + funds + conduct + R&D",
+          "examples": [
+            {
+              "hanzi": "她大学毕业后一直留在研究所从事科研工作。",
+              "pinyin": "Tā dàxué bìyè hòu yìzhí liú zài yánjiūsuǒ cóngshì kēyán gōngzuò.",
+              "english": "After graduating from college, she stayed at the institute doing scientific research."
+            },
+            {
+              "hanzi": "这家新能源公司每年都投入大量资金研发新电池。",
+              "pinyin": "Zhè jiā xīn néngyuán gōngsī měinián dōu tóurù dàliàng zījīn yánfā xīn diànchí.",
+              "english": "This clean-energy company invests huge funds every year into developing new batteries."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using all seven science and research words.",
+        "model": {
+          "hanzi": "进入化学实验室之前，必须戴好护目镜。",
+          "pinyin": "Jìnrù huàxué shíyànshì zhīqián, bìxū dàihǎo hùmùjìng.",
+          "english": "Before entering the chemistry lab, you must put on safety goggles."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say physics helps us understand motion, light, and energy.",
+            "model_answer": {
+              "hanzi": "物理能帮我们理解运动、光和能量的规律。",
+              "pinyin": "Wùlǐ néng bāng wǒmen lǐjiě yùndòng, guāng hé néngliàng de guīlǜ.",
+              "english": "Physics helps us understand the laws of motion, light, and energy."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say biology research has brought breakthroughs to medicine.",
+            "model_answer": {
+              "hanzi": "生物科研给现代医学带来了许多新突破。",
+              "pinyin": "Shēngwù kēyán gěi xiàndài yīxué dàilái le xǔduō xīn tūpò.",
+              "english": "Biological research has brought many new breakthroughs to modern medicine."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say the R&D team repeated the experiment five times before confirming the result.",
+            "model_answer": {
+              "hanzi": "研发小组把实验重复做了五次，才确认了最终结果。",
+              "pinyin": "Yánfā xiǎozǔ bǎ shíyàn chóngfù zuò le wǔ cì, cái quèrèn le zuìzhōng jiéguǒ.",
+              "english": "The R&D group repeated the experiment five times before confirming the final result."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "From Lab Bench to Everyday Use",
+        "paragraphs": [
+          {
+            "hanzi": "在许多人眼里，实验室是一个充满神秘感的地方。其实，无论是物理、化学还是生物领域的科研人员，每天做的最多的事，就是认真记录每一次实验中的细微变化。",
+            "pinyin": "Zài xǔduō rén yǎnlǐ, shíyànshì shì yí ge chōngmǎn shénmìgǎn de dìfang. Qíshí, wúlùn shì wùlǐ, huàxué háishi shēngwù lǐngyù de kēyán rényuán, měitiān zuò de zuì duō de shì, jiùshì rènzhēn jìlù měi yí cì shíyàn zhōng de xìwēi biànhuà.",
+            "english": "In many people’s eyes, a laboratory is a mysterious place. Actually, whether in physics, chemistry, or biology, what researchers do most every day is carefully record subtle changes in every experiment."
+          },
+          {
+            "hanzi": "很多时候，一项新成果往往需要经过上百次失败，才能进入正式的产品研发阶段。正是因为研究者不怕重复、耐心求证，科学才一步步走进了我们的日常生活。",
+            "pinyin": "Hěn duō shíhou, yí xiàng xīn chéngguǒ wǎngwǎng xūyào jīngguò shàngbǎi cì shībài, cái néng jìnrù zhèngshì de chǎnpǐn yánfā jiēduàn. Zhèng shì yīnwèi yánjiūzhě bú pà chóngfù, nàixīn qiúzhèng, kēxué cái yíbùbù zǒujìn le wǒmen de rìcháng shēnghuó.",
+            "english": "Often a new achievement must go through hundreds of failures before entering formal product R&D. Precisely because researchers aren’t afraid of repetition and verify patiently, science has entered our daily lives step by step."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What do researchers in physics, chemistry, and biology do most every day?",
+            "answer_en": "Carefully record subtle changes in every experiment."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What must a new achievement often go through before entering product R&D?",
+            "answer_en": "Hundreds of failures (上百次失败)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Say which science subject you find most interesting using 物理, 化学, or 生物.",
+          "model_answer": {
+            "hanzi": "上学时我最喜欢生物和化学，因为在实验室亲手做实验特别有意思。",
+            "pinyin": "Shàngxué shí wǒ zuì xǐhuan shēngwù hé huàxué, yīnwèi zài shíyànshì qīnshǒu zuò shíyàn tèbié yǒuyìsi.",
+            "english": "In school I liked biology and chemistry best because doing experiments hands-on in the lab was super interesting."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Explain why R&D takes patience using 科研, 研发, and 实验.",
+          "model_answer": {
+            "hanzi": "不管搞科研还是做产品研发，都不可能一次成功，需要在实验室里不断实验和改进。",
+            "pinyin": "Bùguǎn gǎo kēyán háishi zuò chǎnpǐn yánfā, dōu bù kěnéng yí cì chénggōng, xūyào zài shíyànshì lǐ búduàn shíyàn hé gǎijìn.",
+            "english": "Whether doing academic research or product R&D, you can’t succeed on the first try; you need continuous experiments and improvements in the lab."
+          }
+        }
+      ],
+      "common_pitfall": "生物 means \"biology\" as a subject (生物课) as well as \"living organism\" (海洋生物).",
+      "pronunciation_focus": "化学 (huàxué) moves from 4th to 2nd tone; 物理 (wùlǐ) moves from 4th to 3rd tone.",
+      "review": {
+        "can_do": [
+          "Name physics, chemistry, and biology.",
+          "Talk about lab experiments and research.",
+          "Distinguish 科研 and 研发."
+        ],
+        "entry_ids": [
+          2498,
+          2662,
+          2995,
+          3022,
+          3023,
+          3216,
+          3328
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-science-and-research--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-science-and-research--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-science-and-research--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-science-and-research--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Talking about lab work with 在实验室做 + Field + 实验",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-science-and-research--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Connecting academia and industry with 科研 / 研发",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-science-and-research--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-science-and-research--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say physics helps us understand motion, light, and energy.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-science-and-research--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say biology research has brought breakthroughs to medicine.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-science-and-research--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say the R&D team repeated the experiment five times before confirming the result.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-science-and-research--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-science-and-research--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What do researchers in physics, chemistry, and biology do most every day?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-science-and-research--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What must a new achievement often go through before entering product R&D?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-science-and-research--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-science-and-research--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Say which science subject you find most interesting using 物理, 化学, or 生物.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-science-and-research--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Explain why R&D takes patience using 科研, 研发, and 实验.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-science-and-research--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-science-and-research--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-science-and-research--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-science-and-research--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-science-and-research--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-science-and-research--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"laboratory\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-science-and-research--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"chemistry\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-science-and-research--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which term means \"research and development (R&D)",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-science-and-research--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-science-and-research--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 18
+}

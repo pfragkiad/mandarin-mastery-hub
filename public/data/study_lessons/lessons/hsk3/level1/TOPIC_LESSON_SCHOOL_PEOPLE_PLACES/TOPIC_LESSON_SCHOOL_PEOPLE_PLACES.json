@@ -1,0 +1,1075 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-school-people-places",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "School and University",
+    "subtitle": "Teachers, Students and Places of Learning",
+    "description": "Introduce schools, classes and people involved in education.",
+    "slug": "school-people-places"
+  },
+  "classification": {
+    "primary_topic_id": "school-language",
+    "topic_ids": [
+      "school-language",
+      "people-identity"
+    ],
+    "tags": [
+      "school",
+      "university",
+      "students"
+    ],
+    "course_topic_refs": [],
+    "subtopic_ids": [],
+    "primary_subtopic_id": null
+  },
+  "learning_objectives": [
+    "Distinguish types of schools.",
+    "Identify teachers, classmates and students.",
+    "Talk about attending school."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "Beginner Mandarin learners",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "二": "Characters:二",
+    "些": "Characters:些",
+    "京": "Characters:京",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "你": "Characters:你",
+    "儿": "Characters:儿",
+    "八": "Characters:八",
+    "北": "Characters:北",
+    "十": "Characters:十",
+    "午": "Characters:午",
+    "去": "Characters:去",
+    "友": "Characters:友",
+    "可": "Characters:可",
+    "同": "Characters:同",
+    "呢": "Characters:呢",
+    "哥": "Characters:哥",
+    "哪": "Characters:哪",
+    "喜": "Characters:喜",
+    "回": "Characters:回",
+    "在": "Characters:在",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "她": "Characters:她",
+    "妹": "Characters:妹",
+    "姐": "Characters:姐",
+    "子": "Characters:子",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "家": "Characters:家",
+    "小": "Characters:小",
+    "师": "Characters:师",
+    "弟": "Characters:弟",
+    "很": "Characters:很",
+    "我": "Characters:我",
+    "文": "Characters:文",
+    "早": "Characters:早",
+    "是": "Characters:是",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "校": "Characters:校",
+    "欢": "Characters:欢",
+    "正": "Characters:正",
+    "每": "Characters:每",
+    "汉": "Characters:汉",
+    "点": "Characters:点",
+    "生": "Characters:生",
+    "的": "Characters:的",
+    "老": "Characters:老",
+    "语": "Characters:语",
+    "读": "Characters:读",
+    "课": "Characters:课",
+    "起": "Characters:起",
+    "这": "Characters:这",
+    "里": "Characters:里",
+    "主": "Characters:主",
+    "地": "Characters:地"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Introduce schools, classes and people involved in education.",
+      "focus": "Distinguish types of schools."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-027",
+          "hanzi": "大学",
+          "pinyin": "dàxué",
+          "meaning_en": "university",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "school-language",
+            "places-directions"
+          ],
+          "examples": [
+            {
+              "id": "ex-027-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我在大学学习中文。",
+              "pinyin": "wǒ zài dàxué xuéxí Zhōngwén.",
+              "english": "I study Chinese at university.",
+              "teaching_note": "大学 is the institution; 在 + place gives the location of the study activity."
+            },
+            {
+              "id": "ex-027-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "大学里有很多学生。",
+              "pinyin": "dàxué lǐ yǒu hěn duō xuéshēng.",
+              "english": "There are many students at the university.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 27
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "school-language"
+        },
+        {
+          "id": "w-028",
+          "hanzi": "大学生",
+          "pinyin": "dàxuéshēng",
+          "meaning_en": "university student",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "school-language",
+            "people-identity"
+          ],
+          "examples": [
+            {
+              "id": "ex-028-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "她是大学生。",
+              "pinyin": "tā shì dàxuéshēng.",
+              "english": "She is a university student.",
+              "teaching_note": "大学生 refers to a university-level student, not an elementary-school pupil."
+            },
+            {
+              "id": "ex-028-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "大学生也可以在这里读书。",
+              "pinyin": "dàxuéshēng yě kěyǐ zài zhèlǐ dúshū.",
+              "english": "University students can also study here.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 28
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "school-language"
+        },
+        {
+          "id": "w-179",
+          "hanzi": "上学",
+          "pinyin": "shàngxué",
+          "meaning_en": "go to school",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "topic_ids": [
+            "school-language"
+          ],
+          "examples": [
+            {
+              "id": "ex-179-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "孩子们每天上学。",
+              "pinyin": "háizimen měitiān shàngxué.",
+              "english": "The children go to school every day.",
+              "teaching_note": "上学 means attend or go to school; 们 makes the group plural."
+            },
+            {
+              "id": "ex-179-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "孩子们早上八点上学。",
+              "pinyin": "háizimen zǎoshang bā diǎn shàngxué.",
+              "english": "The children go to school at eight in the morning.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 179
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "school-language"
+        },
+        {
+          "id": "w-211",
+          "hanzi": "同学",
+          "pinyin": "tóngxué",
+          "meaning_en": "classmate",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "school-language",
+            "people-identity"
+          ],
+          "examples": [
+            {
+              "id": "ex-211-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "他是我的同学。",
+              "pinyin": "tā shì wǒ de tóngxué.",
+              "english": "He is my classmate.",
+              "teaching_note": "同学 is someone studying in the same class or school."
+            },
+            {
+              "id": "ex-211-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "我的同学们喜欢学中文。",
+              "pinyin": "wǒ de tóngxuémen xǐhuan xué Zhōngwén.",
+              "english": "My classmates like learning Chinese.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 211
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "school-language"
+        },
+        {
+          "id": "w-237",
+          "hanzi": "小学",
+          "pinyin": "xiǎoxué",
+          "meaning_en": "primary school",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "school-language",
+            "places-directions"
+          ],
+          "examples": [
+            {
+              "id": "ex-237-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我的孩子上小学。",
+              "pinyin": "wǒ de háizi shàng xiǎoxué.",
+              "english": "My child attends primary school.",
+              "teaching_note": "上小学 refers to attending elementary or primary school."
+            },
+            {
+              "id": "ex-237-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "小学早上八点上课。",
+              "pinyin": "xiǎoxué zǎoshang bā diǎn shàngkè.",
+              "english": "Primary school classes start at eight in the morning.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 237
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "school-language"
+        },
+        {
+          "id": "w-238",
+          "hanzi": "小学生",
+          "pinyin": "xiǎoxuéshēng",
+          "meaning_en": "primary pupil",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "school-language",
+            "people-identity"
+          ],
+          "examples": [
+            {
+              "id": "ex-238-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "他是小学生。",
+              "pinyin": "tā shì xiǎoxuéshēng.",
+              "english": "He is a primary school pupil.",
+              "teaching_note": "小学生 specifies a primary-school pupil, not a college student."
+            },
+            {
+              "id": "ex-238-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "这些小学生正在上课。",
+              "pinyin": "zhèxiē xiǎoxuéshēng zhèngzài shàngkè.",
+              "english": "These primary school students are having class.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 238
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "school-language"
+        },
+        {
+          "id": "w-248",
+          "hanzi": "学生",
+          "pinyin": "xuéshēng",
+          "meaning_en": "student",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "school-language",
+            "people-identity"
+          ],
+          "examples": [
+            {
+              "id": "ex-248-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "他是学生。",
+              "pinyin": "tā shì xuéshēng.",
+              "english": "He is a student.",
+              "teaching_note": "学生 is student in general; it does not by itself specify the school level."
+            },
+            {
+              "id": "ex-248-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "这里有二十个学生。",
+              "pinyin": "zhèlǐ yǒu èr shí gè xuéshēng.",
+              "english": "There are twenty students here.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 248
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "school-language"
+        },
+        {
+          "id": "w-250",
+          "hanzi": "学校",
+          "pinyin": "xuéxiào",
+          "meaning_en": "school",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "school-language",
+            "places-directions"
+          ],
+          "examples": [
+            {
+              "id": "ex-250-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我们的学校很大。",
+              "pinyin": "wǒmen de xuéxiào hěn dà.",
+              "english": "Our school is big.",
+              "teaching_note": "学校 can refer to a school institution or its campus/buildings."
+            },
+            {
+              "id": "ex-250-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "这个学校有很多老师。",
+              "pinyin": "zhège xuéxiào yǒu hěn duō lǎoshī.",
+              "english": "This school has many teachers.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 250
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "school-language"
+        },
+        {
+          "id": "w-292",
+          "hanzi": "中学",
+          "pinyin": "zhōngxué",
+          "meaning_en": "middle school",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "school-language"
+          ],
+          "examples": [
+            {
+              "id": "ex-292-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我弟弟上中学。",
+              "pinyin": "wǒ dìdi shàng zhōngxué.",
+              "english": "My younger brother attends middle school.",
+              "teaching_note": "中学 generally denotes secondary or middle school."
+            },
+            {
+              "id": "ex-292-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "这个中学有很多老师。",
+              "pinyin": "zhège zhōngxué yǒu hěn duō lǎoshī.",
+              "english": "This middle school has many teachers.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 292
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "school-language"
+        },
+        {
+          "id": "w-293",
+          "hanzi": "中学生",
+          "pinyin": "zhōngxuéshēng",
+          "meaning_en": "middle school student",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "school-language",
+            "people-identity"
+          ],
+          "examples": [
+            {
+              "id": "ex-293-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "她是中学生。",
+              "pinyin": "tā shì zhōngxuéshēng.",
+              "english": "She is a middle school student.",
+              "teaching_note": "中学生 is a secondary-school student, distinct from 小学生 and 大学生."
+            },
+            {
+              "id": "ex-293-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "中学生上午八点上课。",
+              "pinyin": "zhōngxuéshēng shàngwǔ bā diǎn shàngkè.",
+              "english": "Middle school students have class at eight in the morning.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 293
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "school-language"
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "g-27",
+        "title": "Talking about schools",
+        "explanation": "Use the name of an institution to say where someone studies.",
+        "example_id": "ex-027-1"
+      },
+      {
+        "id": "g-248",
+        "title": "Identifying students",
+        "explanation": "A student noun describes the person, not the activity.",
+        "example_id": "ex-248-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-027-1",
+      "ex-027-2",
+      "ex-028-1",
+      "ex-028-2"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "q-14-1",
+          "kind": "selection",
+          "prompt": "Which expression means “university”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "中学",
+              "pinyin": "zhōngxué"
+            },
+            {
+              "id": "b",
+              "hanzi": "大学",
+              "pinyin": "dàxué"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "The correct vocabulary entry means “university”."
+        },
+        {
+          "id": "q-14-2",
+          "kind": "selection",
+          "prompt": "Which expression means “primary pupil”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "小学生",
+              "pinyin": "xiǎoxuéshēng"
+            },
+            {
+              "id": "b",
+              "hanzi": "中学生",
+              "pinyin": "zhōngxuéshēng"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "The correct vocabulary entry means “primary pupil”."
+        },
+        {
+          "id": "q-14-3",
+          "kind": "selection",
+          "prompt": "Which expression means “middle school student”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "大学",
+              "pinyin": "dàxué"
+            },
+            {
+              "id": "b",
+              "hanzi": "中学生",
+              "pinyin": "zhōngxuéshēng"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "The correct vocabulary entry means “middle school student”."
+        },
+        {
+          "id": "q-14-4",
+          "kind": "comprehension",
+          "prompt": "In the example “我在大学学习中文。” (wǒ zài dàxué xuéxí Zhōngwén.), what is happening?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "I study Chinese at university.",
+          "explanation": "Use the complete sentence meaning as your guide."
+        },
+        {
+          "id": "q-14-5",
+          "kind": "production",
+          "prompt": "Write this in Mandarin: “There are many students at the university.”",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "大学里有很多学生。 (dàxué lǐ yǒu hěn duō xuéshēng.)",
+          "explanation": "Compare your answer with the example and its tone-marked pinyin."
+        },
+        {
+          "id": "applied-reading-1",
+          "kind": "comprehension",
+          "prompt": "Reading comprehension: Which child is in primary school?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "The younger sister.",
+          "explanation": "Check against the connected reading passage, not the vocabulary cards."
+        },
+        {
+          "id": "applied-reading-2",
+          "kind": "comprehension",
+          "prompt": "Reading comprehension: Do they travel to school together?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Yes.",
+          "explanation": "Check against the connected reading passage, not the vocabulary cards."
+        },
+        {
+          "id": "applied-speaking-1",
+          "kind": "production",
+          "prompt": "Say this aloud: Ask where someone attends school.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "你在哪儿上学？ (Nǐ zài nǎr shàngxué?) — Where do you go to school?",
+          "explanation": "Illustrative answer. Other natural responses may be correct."
+        },
+        {
+          "id": "applied-speaking-2",
+          "kind": "production",
+          "prompt": "Say this aloud: Say a friend is a university student.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "我的朋友是大学生。 (Wǒ de péngyou shì dàxuéshēng.) — My friend is a university student.",
+          "explanation": "Illustrative answer. Other natural responses may be correct."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "vocabulary_display": "reference_only",
+      "dialogue": {
+        "title": "School and University",
+        "context_en": "A younger student and an older student compare which schools they attend.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "你在哪儿上学？",
+            "pinyin": "Nǐ zài nǎr shàngxué?",
+            "english": "Where do you go to school?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "我在中学上学。",
+            "pinyin": "Wǒ zài zhōngxué shàngxué.",
+            "english": "I go to middle school."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "你姐姐呢？",
+            "pinyin": "Nǐ jiějie ne?",
+            "english": "What about your older sister?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "她是大学生，也学汉语。",
+            "pinyin": "Tā shì dàxuéshēng, yě xué Hànyǔ.",
+            "english": "She is a university student and studies Chinese too."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "School versus student",
+          "explanation_en": "学校 (xuéxiào) is a school or educational institution; 学生 (xuéshēng) is a learner. Combining 小学/中学/大学 with 生 specifies the student level. Use one of the three school levels shown to form the corresponding student type.",
+          "examples": [
+            {
+              "hanzi": "我弟弟是小学生。",
+              "pinyin": "Wǒ dìdi shì xiǎoxuéshēng.",
+              "english": "My younger brother is a primary-school pupil."
+            },
+            {
+              "hanzi": "她在大学学习。",
+              "pinyin": "Tā zài dàxué xuéxí.",
+              "english": "She studies at university."
+            }
+          ],
+          "pattern_hanzi": "小学/中学/大学 + 生",
+          "pattern_pinyin": "xiǎoxué/zhōngxué/dàxué + shēng",
+          "pattern_pseudo_translation": "小学/中学/大学 + 生"
+        },
+        {
+          "id": "pattern-2",
+          "title": "Attending school: 上学 (shàngxué)",
+          "explanation_en": "上学 (shàngxué) describes attending school; 上课 (shàngkè) describes having/attending a class. The two do not mean exactly the same thing.",
+          "examples": [
+            {
+              "hanzi": "我在北京上学。",
+              "pinyin": "Wǒ zài Běijīng shàngxué.",
+              "english": "I attend school in Beijing."
+            },
+            {
+              "hanzi": "我们上午上课。",
+              "pinyin": "Wǒmen shàngwǔ shàngkè.",
+              "english": "We have class in the morning."
+            }
+          ],
+          "pattern_hanzi": "主语 + 在 + 地点 + 上学",
+          "pattern_pinyin": "zhǔyǔ + zài + dìdiǎn + shàngxué",
+          "pattern_pseudo_translation": "<subject> + 在 + <place> + 上学"
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Change only the school level while keeping the identity sentence.",
+        "model": {
+          "hanzi": "我是中学生。",
+          "pinyin": "Wǒ shì zhōngxuéshēng.",
+          "english": "I am a middle-school student."
+        },
+        "substitutions": [
+          {
+            "cue_en": "university",
+            "model_answer": {
+              "hanzi": "我是大学生。",
+              "pinyin": "Wǒ shì dàxuéshēng.",
+              "english": "I am a university student."
+            },
+            "id": "build-sub-01"
+          },
+          {
+            "cue_en": "primary school",
+            "model_answer": {
+              "hanzi": "我是小学生。",
+              "pinyin": "Wǒ shì xiǎoxuéshēng.",
+              "english": "I am a primary-school pupil."
+            },
+            "id": "build-sub-02"
+          }
+        ]
+      },
+      "reading": {
+        "title": "A short connected story",
+        "paragraphs": [
+          {
+            "hanzi": "哥哥是中学生，妹妹是小学生。他们每天一起去学校，下午一起回家。",
+            "pinyin": "Gēge shì zhōngxuéshēng, mèimei shì xiǎoxuéshēng. Tāmen měi tiān yìqǐ qù xuéxiào, xiàwǔ yìqǐ huí jiā.",
+            "english": "The older brother is a middle-school student, and the younger sister is in primary school. They go to school together every day and return home together in the afternoon."
+          }
+        ],
+        "questions": [
+          {
+            "prompt_en": "Which child is in primary school?",
+            "answer_en": "The younger sister.",
+            "id": "reading-q-01"
+          },
+          {
+            "prompt_en": "Do they travel to school together?",
+            "answer_en": "Yes.",
+            "id": "reading-q-02"
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Ask where someone attends school.",
+          "model_answer": {
+            "hanzi": "你在哪儿上学？",
+            "pinyin": "Nǐ zài nǎr shàngxué?",
+            "english": "Where do you go to school?"
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Say a friend is a university student.",
+          "model_answer": {
+            "hanzi": "我的朋友是大学生。",
+            "pinyin": "Wǒ de péngyou shì dàxuéshēng.",
+            "english": "My friend is a university student."
+          }
+        }
+      ],
+      "common_pitfall": "学校 (xuéxiào) names the institution; 学生 (xuéshēng) names the person. Adding 生 changes the meaning.",
+      "pronunciation_focus": "学习 (xuéxí) is a verb “study/learn”; 学校 (xuéxiào) is the place “school”.",
+      "review": {
+        "can_do": [
+          "Distinguish types of schools.",
+          "Identify teachers, classmates and students.",
+          "Talk about attending school."
+        ],
+        "entry_ids": [
+          27,
+          28,
+          179,
+          237,
+          238,
+          248,
+          250,
+          292,
+          293
+        ]
+      }
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-school-people-places--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-school-people-places--dialogue",
+            "kind": "section",
+            "label": "Understand the conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-school-people-places--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-school-people-places--pattern--pattern-1",
+            "kind": "section",
+            "label": "Apply: School versus student",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-school-people-places--pattern--pattern-2",
+            "kind": "section",
+            "label": "Apply: Attending school: 上学 (shàngxué)",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-school-people-places--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-school-people-places--build--build-sub-01",
+            "kind": "reveal",
+            "label": "Build a sentence: university",
+            "optional": false,
+            "target_id": "build-sub-01"
+          },
+          {
+            "id": "topic-school-people-places--build--build-sub-02",
+            "kind": "reveal",
+            "label": "Build a sentence: primary school",
+            "optional": false,
+            "target_id": "build-sub-02"
+          }
+        ]
+      },
+      {
+        "id": "topic-school-people-places--section--reading",
+        "section_key": "reading",
+        "title": "Reading comprehension",
+        "checkpoints": [
+          {
+            "id": "topic-school-people-places--read--reading-q-01",
+            "kind": "question",
+            "label": "Which child is in primary school?",
+            "optional": false,
+            "target_id": "reading-q-01"
+          },
+          {
+            "id": "topic-school-people-places--read--reading-q-02",
+            "kind": "question",
+            "label": "Do they travel to school together?",
+            "optional": false,
+            "target_id": "reading-q-02"
+          }
+        ]
+      },
+      {
+        "id": "topic-school-people-places--section--speaking",
+        "section_key": "speaking",
+        "title": "Speaking practice",
+        "checkpoints": [
+          {
+            "id": "topic-school-people-places--speak--speaking-1",
+            "kind": "speaking",
+            "label": "Ask where someone attends school.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-school-people-places--speak--speaking-2",
+            "kind": "speaking",
+            "label": "Say a friend is a university student.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-school-people-places--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Common pitfalls",
+        "checkpoints": [
+          {
+            "id": "topic-school-people-places--pitfall",
+            "kind": "section",
+            "label": "Recognize the common pitfall",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-school-people-places--section--pronunciation",
+        "section_key": "pronunciation",
+        "title": "Pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-school-people-places--pronunciation",
+            "kind": "section",
+            "label": "Practice the pronunciation focus",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-school-people-places--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-school-people-places--review",
+            "kind": "review",
+            "label": "Complete the review checklist",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-school-people-places--section--practice",
+        "section_key": "practice",
+        "title": "Practice & optional recall quizzes",
+        "checkpoints": [
+          {
+            "id": "topic-school-people-places--quiz--q-14-1",
+            "kind": "practice",
+            "label": "Which expression means “university”?",
+            "optional": true,
+            "target_id": "q-14-1"
+          },
+          {
+            "id": "topic-school-people-places--quiz--q-14-2",
+            "kind": "practice",
+            "label": "Which expression means “primary pupil”?",
+            "optional": true,
+            "target_id": "q-14-2"
+          },
+          {
+            "id": "topic-school-people-places--quiz--q-14-3",
+            "kind": "practice",
+            "label": "Which expression means “middle school student”?",
+            "optional": true,
+            "target_id": "q-14-3"
+          },
+          {
+            "id": "topic-school-people-places--quiz--q-14-4",
+            "kind": "practice",
+            "label": "In the example “我在大学学习中文。” (wǒ zài dàxué xuéxí Zhōngwén.), what is happening?",
+            "optional": false,
+            "target_id": "q-14-4"
+          },
+          {
+            "id": "topic-school-people-places--quiz--q-14-5",
+            "kind": "practice",
+            "label": "Write this in Mandarin: “There are many students at the university.”",
+            "optional": false,
+            "target_id": "q-14-5"
+          },
+          {
+            "id": "topic-school-people-places--quiz--applied-reading-1",
+            "kind": "practice",
+            "label": "Reading comprehension: Which child is in primary school?",
+            "optional": false,
+            "target_id": "applied-reading-1"
+          },
+          {
+            "id": "topic-school-people-places--quiz--applied-reading-2",
+            "kind": "practice",
+            "label": "Reading comprehension: Do they travel to school together?",
+            "optional": false,
+            "target_id": "applied-reading-2"
+          },
+          {
+            "id": "topic-school-people-places--quiz--applied-speaking-1",
+            "kind": "practice",
+            "label": "Say this aloud: Ask where someone attends school.",
+            "optional": false,
+            "target_id": "applied-speaking-1"
+          },
+          {
+            "id": "topic-school-people-places--quiz--applied-speaking-2",
+            "kind": "practice",
+            "label": "Say this aloud: Say a friend is a university student.",
+            "optional": false,
+            "target_id": "applied-speaking-2"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 25
+}

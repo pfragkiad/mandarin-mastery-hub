@@ -1,0 +1,1583 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-suitability-accuracy-and-merit",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Suitability, Accuracy & Merit",
+    "subtitle": "Excellence, accuracy, formality, strictness, and fame",
+    "description": "Evaluate quality, accuracy, seriousness, formality, and charm using 14 key HSK 4 adjectives.",
+    "slug": "hsk4-suitability-accuracy-and-merit"
+  },
+  "classification": {
+    "primary_topic_id": "qualities-feelings",
+    "topic_ids": [
+      "qualities-feelings"
+    ],
+    "tags": [
+      "evaluation",
+      "accuracy",
+      "descriptions"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "judgments-evaluation",
+    "subtopic_ids": [
+      "judgments-evaluation"
+    ]
+  },
+  "learning_objectives": [
+    "Describe quality and appeal: 美丽, 普通, 优秀, 有趣, and 著名.",
+    "Describe effort and ease: 轻松 and 辛苦.",
+    "Evaluate accuracy, rules, and severity: 严格, 严重, 正常, 正确, 正式, 准, and 准确."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "两": "Characters:两",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "为": "Characters:为",
+    "丽": "Characters:丽",
+    "久": "Characters:久",
+    "么": "Characters:么",
+    "乐": "Characters:乐",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "于": "Characters:于",
+    "交": "Characters:交",
+    "享": "Characters:享",
+    "人": "Characters:人",
+    "今": "Characters:今",
+    "他": "Characters:他",
+    "付": "Characters:付",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "份": "Characters:份",
+    "众": "Characters:众",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "但": "Characters:但",
+    "位": "Characters:位",
+    "体": "Characters:体",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "供": "Characters:供",
+    "便": "Characters:便",
+    "保": "Characters:保",
+    "候": "Characters:候",
+    "做": "Characters:做",
+    "儿": "Characters:儿",
+    "充": "Characters:充",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "其": "Characters:其",
+    "内": "Characters:内",
+    "冒": "Characters:冒",
+    "写": "Characters:写",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "刚": "Characters:刚",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "动": "Characters:动",
+    "十": "Characters:十",
+    "即": "Characters:即",
+    "去": "Characters:去",
+    "又": "Characters:又",
+    "反": "Characters:反",
+    "发": "Characters:发",
+    "只": "Characters:只",
+    "台": "Characters:台",
+    "司": "Characters:司",
+    "吃": "Characters:吃",
+    "合": "Characters:合",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "听": "Characters:听",
+    "告": "Characters:告",
+    "员": "Characters:员",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "哪": "Characters:哪",
+    "啊": "Characters:啊",
+    "喜": "Characters:喜",
+    "回": "Characters:回",
+    "因": "Characters:因",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "址": "Characters:址",
+    "坐": "Characters:坐",
+    "城": "Characters:城",
+    "备": "Characters:备",
+    "复": "Characters:复",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "奏": "Characters:奏",
+    "套": "Characters:套",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "始": "Characters:始",
+    "姨": "Characters:姨",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "工": "Characters:工",
+    "已": "Characters:已",
+    "市": "Characters:市",
+    "师": "Characters:师",
+    "带": "Characters:带",
+    "席": "Characters:席",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "座": "Characters:座",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "怕": "Characters:怕",
+    "总": "Characters:总",
+    "您": "Characters:您",
+    "感": "Characters:感",
+    "我": "Characters:我",
+    "所": "Characters:所",
+    "手": "Characters:手",
+    "才": "Characters:才",
+    "把": "Characters:把",
+    "报": "Characters:报",
+    "拉": "Characters:拉",
+    "持": "Characters:持",
+    "按": "Characters:按",
+    "挥": "Characters:挥",
+    "据": "Characters:据",
+    "提": "Characters:提",
+    "支": "Characters:支",
+    "放": "Characters:放",
+    "教": "Characters:教",
+    "数": "Characters:数",
+    "整": "Characters:整",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "春": "Characters:春",
+    "是": "Characters:是",
+    "显": "Characters:显",
+    "普": "Characters:普",
+    "景": "Characters:景",
+    "曲": "Characters:曲",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "本": "Characters:本",
+    "束": "Characters:束",
+    "来": "Characters:来",
+    "松": "Characters:松",
+    "查": "Characters:查",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "核": "Characters:核",
+    "格": "Characters:格",
+    "案": "Characters:案",
+    "检": "Characters:检",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "止": "Characters:止",
+    "正": "Characters:正",
+    "段": "Characters:段",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "气": "Characters:气",
+    "氛": "Characters:氛",
+    "求": "Characters:求",
+    "汉": "Characters:汉",
+    "泊": "Characters:泊",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "温": "Characters:温",
+    "湖": "Characters:湖",
+    "满": "Characters:满",
+    "演": "Characters:演",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "特": "Characters:特",
+    "王": "Characters:王",
+    "现": "Characters:现",
+    "琴": "Characters:琴",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "病": "Characters:病",
+    "的": "Characters:的",
+    "直": "Characters:直",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "知": "Characters:知",
+    "确": "Characters:确",
+    "秀": "Characters:秀",
+    "穿": "Characters:穿",
+    "答": "Characters:答",
+    "算": "Characters:算",
+    "练": "Characters:练",
+    "终": "Characters:终",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "美": "Characters:美",
+    "老": "Characters:老",
+    "考": "Characters:考",
+    "而": "Characters:而",
+    "背": "Characters:背",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "舞": "Characters:舞",
+    "色": "Characters:色",
+    "节": "Characters:节",
+    "苦": "Characters:苦",
+    "药": "Characters:药",
+    "著": "Characters:著",
+    "虽": "Characters:虽",
+    "表": "Characters:表",
+    "衫": "Characters:衫",
+    "衬": "Characters:衬",
+    "要": "Characters:要",
+    "观": "Characters:观",
+    "训": "Characters:训",
+    "讲": "Characters:讲",
+    "证": "Characters:证",
+    "试": "Characters:试",
+    "语": "Characters:语",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "课": "Characters:课",
+    "谢": "Characters:谢",
+    "赛": "Characters:赛",
+    "起": "Characters:起",
+    "越": "Characters:越",
+    "趣": "Characters:趣",
+    "轻": "Characters:轻",
+    "辛": "Characters:辛",
+    "过": "Characters:过",
+    "这": "Characters:这",
+    "适": "Characters:适",
+    "通": "Characters:通",
+    "遍": "Characters:遍",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "铁": "Characters:铁",
+    "错": "Characters:错",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "队": "Characters:队",
+    "阿": "Characters:阿",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "音": "Characters:音",
+    "须": "Characters:须",
+    "题": "Characters:题",
+    "首": "Characters:首",
+    "齐": "Characters:齐"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Second judgment lesson covering 14 HSK 4 adjectives for quality, accuracy, and formality.",
+      "focus": "Contrast 正常 (normal/usual), 正确 (correct/right), 正式 (formal/official), and 准确 (accurate/precise)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1503",
+          "hanzi": "美丽",
+          "pinyin": "měilì",
+          "meaning_en": "beautiful",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-1503-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你真美丽！",
+              "pinyin": "Nǐ zhēn měilì!",
+              "english": "You're beautiful!",
+              "teaching_note": "Short Anki-focused spoken use of 美丽; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1503-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这里的春天十分美丽。",
+              "pinyin": "Zhèlǐ de chūntiān shífēn měilì.",
+              "english": "Spring here is very beautiful.",
+              "teaching_note": "Plain descriptive or narrative use of 美丽; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1503
+            }
+          ]
+        },
+        {
+          "id": "w-1562",
+          "hanzi": "普通",
+          "pinyin": "pǔtōng",
+          "meaning_en": "ordinary; common",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-1562-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这很普通。",
+              "pinyin": "Zhè hěn pǔtōng.",
+              "english": "That's ordinary.",
+              "teaching_note": "Short Anki-focused spoken use of 普通; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1562-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他穿着一件普通衬衫。",
+              "pinyin": "Tā chuān zhe yí jiàn pǔtōng chènshān.",
+              "english": "He is wearing an ordinary shirt.",
+              "teaching_note": "Plain descriptive or narrative use of 普通; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1562
+            }
+          ]
+        },
+        {
+          "id": "w-1588",
+          "hanzi": "轻松",
+          "pinyin": "qīngsōng",
+          "meaning_en": "relaxed; easy",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-1588-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "现在轻松多了！",
+              "pinyin": "Xiànzài qīngsōng duō le!",
+              "english": "I feel much more relaxed now!",
+              "teaching_note": "Short Anki-focused spoken use of 轻松; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1588-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "考试结束后大家都很轻松。",
+              "pinyin": "Kǎoshì jiéshù hòu dàjiā dōu hěn qīngsōng.",
+              "english": "Everyone felt relaxed after the exams.",
+              "teaching_note": "Plain descriptive or narrative use of 轻松; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1588
+            }
+          ]
+        },
+        {
+          "id": "w-1821",
+          "hanzi": "辛苦",
+          "pinyin": "xīnkǔ",
+          "meaning_en": "hard; tiring; difficult",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-1821-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "辛苦你了！",
+              "pinyin": "Xīnkǔ nǐ le!",
+              "english": "Thanks for your hard work!",
+              "teaching_note": "Short Anki-focused spoken use of 辛苦; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1821-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这是一份很辛苦的工作。",
+              "pinyin": "Zhè shì yí fèn hěn xīnkǔ de gōngzuò.",
+              "english": "This is a very demanding job.",
+              "teaching_note": "Plain descriptive or narrative use of 辛苦; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1821
+            }
+          ]
+        },
+        {
+          "id": "w-1844",
+          "hanzi": "严格",
+          "pinyin": "yángé",
+          "meaning_en": "strict; rigorous",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-1844-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "老师很严格。",
+              "pinyin": "Lǎoshī hěn yángé.",
+              "english": "The teacher is very strict.",
+              "teaching_note": "Short Anki-focused spoken use of 严格; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1844-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校对考试的要求很严格。",
+              "pinyin": "Xuéxiào duì kǎoshì de yāoqiú hěn yángé.",
+              "english": "The school's exam requirements are very strict.",
+              "teaching_note": "Plain descriptive or narrative use of 严格; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1844
+            }
+          ]
+        },
+        {
+          "id": "w-1845",
+          "hanzi": "严重",
+          "pinyin": "yánzhòng",
+          "meaning_en": "serious; severe",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-1845-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "病得严重吗？",
+              "pinyin": "Bìng de yánzhòng ma?",
+              "english": "Is the illness serious?",
+              "teaching_note": "Short Anki-focused spoken use of 严重; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1845-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "今天的交通问题很严重。",
+              "pinyin": "Jīntiān de jiāotōng wèntí hěn yánzhòng.",
+              "english": "Today's traffic problems are serious.",
+              "teaching_note": "Plain descriptive or narrative use of 严重; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1845
+            }
+          ]
+        },
+        {
+          "id": "w-1882",
+          "hanzi": "优秀",
+          "pinyin": "yōuxiù",
+          "meaning_en": "excellent; outstanding",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-1882-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你真优秀！",
+              "pinyin": "Nǐ zhēn yōuxiù!",
+              "english": "You're excellent!",
+              "teaching_note": "Short Anki-focused spoken use of 优秀; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1882-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她是一位优秀的学生。",
+              "pinyin": "Tā shì yí wèi yōuxiù de xuéshēng.",
+              "english": "She is an excellent student.",
+              "teaching_note": "Plain descriptive or narrative use of 优秀; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1882
+            }
+          ]
+        },
+        {
+          "id": "w-1892",
+          "hanzi": "有趣",
+          "pinyin": "yǒuqù",
+          "meaning_en": "interesting; amusing",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-1892-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这真有趣！",
+              "pinyin": "Zhè zhēn yǒuqù!",
+              "english": "This is really interesting!",
+              "teaching_note": "Short Anki-focused spoken use of 有趣; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1892-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这本书很有趣，孩子们都喜欢。",
+              "pinyin": "Zhè běn shū hěn yǒuqù, háizi men dōu xǐhuan.",
+              "english": "This book is interesting, and the children all like it.",
+              "teaching_note": "Plain descriptive or narrative use of 有趣; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1892
+            }
+          ]
+        },
+        {
+          "id": "w-1931",
+          "hanzi": "正常",
+          "pinyin": "zhèngcháng",
+          "meaning_en": "normal; usual",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-1931-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这正常吗？",
+              "pinyin": "Zhè zhèngcháng ma?",
+              "english": "Is this normal?",
+              "teaching_note": "Short Anki-focused spoken use of 正常; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1931-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他的体温现在正常了。",
+              "pinyin": "Tā de tǐwēn xiànzài zhèngcháng le.",
+              "english": "His body temperature is normal now.",
+              "teaching_note": "Plain descriptive or narrative use of 正常; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1931
+            }
+          ]
+        },
+        {
+          "id": "w-1933",
+          "hanzi": "正确",
+          "pinyin": "zhèngquè",
+          "meaning_en": "correct; accurate",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-1933-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个答案正确吗？",
+              "pinyin": "Zhège dá’àn zhèngquè ma?",
+              "english": "Is this answer correct?",
+              "teaching_note": "Short Anki-focused spoken use of 正确; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1933-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师说我的答案是正确的。",
+              "pinyin": "Lǎoshī shuō wǒ de dá’àn shì zhèngquè de.",
+              "english": "The teacher said my answer was correct.",
+              "teaching_note": "Plain descriptive or narrative use of 正确; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1933
+            }
+          ]
+        },
+        {
+          "id": "w-1934",
+          "hanzi": "正式",
+          "pinyin": "zhèngshì",
+          "meaning_en": "formal; official",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-1934-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是正式通知吗？",
+              "pinyin": "Zhè shì zhèngshì tōngzhī ma?",
+              "english": "Is this an official notice?",
+              "teaching_note": "Short Anki-focused spoken use of 正式; editorial revision, not independently native-certified."
+            },
+            {
+              "id": "ex-1934-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校今天发出了正式通知。",
+              "pinyin": "Xuéxiào jīntiān fāchū le zhèngshì tōngzhī.",
+              "english": "The school issued an official notice today.",
+              "teaching_note": "Plain descriptive or narrative use of 正式; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1934
+            }
+          ]
+        },
+        {
+          "id": "w-1967",
+          "hanzi": "著名",
+          "pinyin": "zhùmíng",
+          "meaning_en": "famous; well-known",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-1967-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个地方很著名。",
+              "pinyin": "Zhège dìfang hěn zhùmíng.",
+              "english": "This place is very famous.",
+              "teaching_note": "Short Anki-focused spoken use of 著名; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1967-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这座城市有很多著名的景点。",
+              "pinyin": "Zhè zuò chéngshì yǒu hěn duō zhùmíng de jǐngdiǎn.",
+              "english": "This city has many famous scenic attractions.",
+              "teaching_note": "Plain written/descriptive use of 著名; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1967
+            }
+          ]
+        },
+        {
+          "id": "w-1975",
+          "hanzi": "准",
+          "pinyin": "zhǔn",
+          "meaning_en": "accurate; correct; sure",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "adverb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-1975-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "时间准吗？",
+              "pinyin": "Shíjiān zhǔn ma?",
+              "english": "Is the time accurate?",
+              "teaching_note": "Short Anki-focused spoken use of 准; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1975-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个表的时间很准。",
+              "pinyin": "Zhège biǎo de shíjiān hěn zhǔn.",
+              "english": "This watch keeps accurate time.",
+              "teaching_note": "Plain descriptive or narrative use of 准; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1975
+            }
+          ]
+        },
+        {
+          "id": "w-1976",
+          "hanzi": "准确",
+          "pinyin": "zhǔnquè",
+          "meaning_en": "accurate; precise",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-1976-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "答案准确吗？",
+              "pinyin": "Dá’àn zhǔnquè ma?",
+              "english": "Is the answer accurate?",
+              "teaching_note": "Short Anki-focused spoken use of 准确; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1976-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请提供准确的地址。",
+              "pinyin": "Qǐng tígōng zhǔnquè de dìzhǐ.",
+              "english": "Please provide the exact address.",
+              "teaching_note": "Plain descriptive or narrative use of 准确; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1976
+            }
+          ]
+        },
+        {
+          "id": "w-0501",
+          "hanzi": "阿姨",
+          "pinyin": "āyí",
+          "meaning_en": "auntie; aunt; woman addressed politely",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0501-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "阿姨，您好！",
+              "pinyin": "āyí, nín hǎo!",
+              "english": "Hello, auntie!",
+              "teaching_note": "Short everyday spoken use of 阿姨."
+            },
+            {
+              "id": "ex-0501-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "阿姨今天来我家做客。",
+              "pinyin": "āyí jīntiān lái wǒ jiā zuòkè.",
+              "english": "My aunt is visiting our home today.",
+              "teaching_note": "Simple descriptive or narrative use of 阿姨."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 501
+            }
+          ]
+        },
+        {
+          "id": "w-0619",
+          "hanzi": "方便",
+          "pinyin": "fāngbiàn",
+          "meaning_en": "convenient",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-0619-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里很方便。",
+              "pinyin": "zhèlǐ hěn fāngbiàn.",
+              "english": "It's convenient here.",
+              "teaching_note": "Short everyday spoken use of 方便."
+            },
+            {
+              "id": "ex-0619-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "坐地铁去公司很方便。",
+              "pinyin": "zuò dìtiě qù gōngsī hěn fāngbiàn.",
+              "english": "It's convenient to take the subway to work.",
+              "teaching_note": "Simple descriptive or narrative use of 方便."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 619
+            }
+          ]
+        },
+        {
+          "id": "w-0983",
+          "hanzi": "终于",
+          "pinyin": "zhōngyú",
+          "meaning_en": "finally; at last",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0983-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "终于到了！",
+              "pinyin": "zhōngyú dào le!",
+              "english": "We're finally here!",
+              "teaching_note": "Short everyday spoken use of 终于."
+            },
+            {
+              "id": "ex-0983-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他练习了很久，终于学会了。",
+              "pinyin": "tā liànxí le hěn jiǔ, zhōngyú xué huì le.",
+              "english": "He practiced for a long time and finally learned it.",
+              "teaching_note": "Simple descriptive or narrative use of 终于."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 983
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 美丽 (měilì)",
+        "explanation": "美丽 (měilì) means “beautiful” (adjective).",
+        "example_id": "ex-1503-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 普通 (pǔtōng)",
+        "explanation": "普通 (pǔtōng) means “ordinary; common” (adjective).",
+        "example_id": "ex-1562-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1503-1",
+      "ex-1562-1",
+      "ex-1588-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many audience members mistakenly think about the violinist?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They think he was born that outstanding.",
+          "explanation": "Paragraph 1 says 很多观众以为他天生就这么优秀."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 严格, 准确, and 轻松 or 正式.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "平时练习越严格、越准确，到正式比赛的时候就越轻松。",
+          "explanation": "Connect strict practice to calm formal performance."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which adjective means \"formal / official\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "正常",
+              "pinyin": "zhèngcháng",
+              "meaning_en": "normal"
+            },
+            {
+              "id": "b",
+              "hanzi": "正式",
+              "pinyin": "zhèngshì",
+              "meaning_en": "formal"
+            },
+            {
+              "id": "c",
+              "hanzi": "正确",
+              "pinyin": "zhèngquè",
+              "meaning_en": "correct"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "正式 means formal or official."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which adjective means \"strict\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "严重",
+              "pinyin": "yánzhòng",
+              "meaning_en": "serious"
+            },
+            {
+              "id": "b",
+              "hanzi": "严格",
+              "pinyin": "yángé",
+              "meaning_en": "strict"
+            },
+            {
+              "id": "c",
+              "hanzi": "辛苦",
+              "pinyin": "xīnkǔ",
+              "meaning_en": "hard"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "严格 means strict or rigorous."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which adjective means \"famous / well-known\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "普通",
+              "pinyin": "pǔtōng",
+              "meaning_en": "ordinary"
+            },
+            {
+              "id": "b",
+              "hanzi": "著名",
+              "pinyin": "zhùmíng",
+              "meaning_en": "famous"
+            },
+            {
+              "id": "c",
+              "hanzi": "优秀",
+              "pinyin": "yōuxiù",
+              "meaning_en": "outstanding"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "著名 means famous."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Preparing for a Formal Presentation",
+        "context_en": "Two colleagues review a draft report, praise a strict mentor, and talk about a famous author.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "这份正式报告里的数据都核对过了吗？明天开会时一定要保证数字准确！",
+            "pinyin": "Zhè fèn zhèngshì bàogào lǐ de shùjù dōu héduì guò le ma? Míngtiān kāihuì shí yídìng yào bǎozhèng shùzì zhǔnquè!",
+            "english": "Has all the data in this formal report been checked? At tomorrow’s meeting we must make sure the numbers are accurate!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "放心，我已经按正确的方法检查了两遍。虽然王老师对我们要求很严格，但这样才不会出严重问题。",
+            "pinyin": "Fàngxīn, wǒ yǐjīng àn zhèngquè de fāngfǎ jiǎnchá le liǎng biàn. Suīrán Wáng lǎoshī duì wǒmen yāoqiú hěn yángé, dàn zhèyàng cái bú huì chū yánzhòng wèntí.",
+            "english": "Don’t worry, I’ve already checked it twice using the right method. Although Teacher Wang is strict with us, that’s how we avoid serious problems."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "这段时间你也辛苦了！报告写完以后，咱们就能轻松一下，去看看那位著名作家的新书分享会。",
+            "pinyin": "Zhè duàn shíjiān nǐ yě xīnkǔ le! Bàogào xiěwán yǐhòu, zánmen jiù néng qīngsōng yíxià, qù kànkan nà wèi zhùmíng zuòjiā de xīnshū fēnxiǎnghuì.",
+            "english": "You’ve worked hard lately too! After finishing the report, we can relax a bit and go to that famous author’s new book talk."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好啊，听说他本人特别有趣，总能把普通的生活写得那么美丽动人。",
+            "pinyin": "Hǎo a, tīngshuō tā běnrén tèbié yǒuqù, zǒng néng bǎ pǔtōng de shēnghuó xiě de nàme měilì dòngrén.",
+            "english": "Sure! I heard he’s really interesting in person and can always write about ordinary life so beautifully and movingly."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Distinguishing 正-family adjectives: 正常 / 正确 / 正式",
+          "explanation_en": "正常 = normal/expected, 正确 = right/correct (answer/method), 正式 = formal/official (occasion/letter/clothes).",
+          "pattern_hanzi": "很正常 / 正确的 + 方法 / 正式 + 场合",
+          "pattern_pinyin": "hěn zhèngcháng / zhèngquè de + fāngfǎ / zhèngshì + chǎnghé",
+          "pattern_pseudo_translation": "very normal / correct + method / formal + occasion",
+          "examples": [
+            {
+              "hanzi": "刚开始学发音不准是很正常的，多练就会好。",
+              "pinyin": "Gāng kāishǐ xué fāyīn bù zhǔn shì hěn zhèngcháng de, duō liàn jiù huì hǎo.",
+              "english": "At the start of learning, inaccurate pronunciation is very normal; more practice will fix it."
+            },
+            {
+              "hanzi": "出席正式活动时，穿得整齐一点儿更合适。",
+              "pinyin": "Chūxí zhèngshì huódòng shí, chuān de zhěngqí yìdiǎnr gèng héshì.",
+              "english": "When attending a formal event, dressing neatly is more appropriate."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Contrasting 严格 and 严重",
+          "explanation_en": "严格 means \"strict/rigorous\" (people, rules, standards), while 严重 means \"serious/severe\" (problems, illness, consequences).",
+          "pattern_hanzi": "对 + <Person> + 很严格 / <Problem> + 很严重",
+          "pattern_pinyin": "duì + <Person> + hěn yángé / <Problem> + hěn yánzhòng",
+          "pattern_pseudo_translation": "toward + <Person> + very strict / <Problem> + very serious",
+          "examples": [
+            {
+              "hanzi": "教练在训练时非常严格，所以队员们都很优秀。",
+              "pinyin": "Jiàoliàn zài xùnliàn shí fēicháng yángé, suǒyǐ duìyuánmen dōu hěn yōuxiù.",
+              "english": "The coach is very strict during training, so the players are all outstanding."
+            },
+            {
+              "hanzi": "这次感冒不算严重，吃两天药就能好。",
+              "pinyin": "Zhè cì gǎnmào bú suàn yánzhòng, chī liǎng tiān yào jiù néng hǎo.",
+              "english": "This cold isn’t considered serious; taking medicine for two days will cure it."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 轻松, 辛苦, 有趣, 优秀, and 准确.",
+        "model": {
+          "hanzi": "谢谢大家这几天的支持，你们真的辛苦了！",
+          "pinyin": "Xièxie dàjiā zhè jǐ tiān de zhīchí, nǐmen zhēn de xīnkǔ le!",
+          "english": "Thank you everyone for your support these past few days—you’ve really worked hard!"
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say this class atmosphere is relaxed and the content is interesting.",
+            "model_answer": {
+              "hanzi": "这门课气氛轻松，内容也非常有趣。",
+              "pinyin": "Zhè mén kè qìfēn qīngsōng, nèiróng yě fēicháng yǒuqù.",
+              "english": "This class has a relaxed atmosphere, and the content is very interesting."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say she is an outstanding student whose answers are always accurate.",
+            "model_answer": {
+              "hanzi": "她是一位优秀的学生，回答问题总是非常准确。",
+              "pinyin": "Tā shì yí wèi yōuxiù de xuéshēng, huídá wèntí zǒngshì fēicháng zhǔnquè.",
+              "english": "She is an outstanding student whose answers are always very accurate."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say this ordinary little town is famous for its beautiful lake.",
+            "model_answer": {
+              "hanzi": "这座普通的小城因为美丽的湖泊而著名。",
+              "pinyin": "Zhè zuò pǔtōng de xiǎochéng yīnwèi měilì de húpō ér zhùmíng.",
+              "english": "This ordinary small town is famous for its beautiful lake."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Behind a Famous Violinist’s Ease",
+        "paragraphs": [
+          {
+            "hanzi": "舞台上那位著名的年轻小提琴手，拉起琴来总是显得那么轻松自如，把一首普通的曲子演奏得美丽动人。很多观众以为他天生就这么优秀，其实他背后付出了不少辛苦。",
+            "pinyin": "Wǔtái shàng nà wèi zhùmíng de niánqīng xiǎotíqínshǒu, lāqǐ qín lái zǒngshì xiǎnde nàme qīngsōng zìrú, bǎ yì shǒu pǔtōng de qǔzi yǎnzòu de měilì dòngrén. Hěn duō guānzhòng yǐwéi tā tiānshēng jiù zhème yōuxiù, qíshí tā bèihòu fùchū le bùshǎo xīnkǔ.",
+            "english": "That famous young violinist on stage always looks so relaxed and effortless when playing, making an ordinary piece sound beautiful and moving. Many in the audience think he was born that outstanding, when in fact he put in plenty of hard work behind the scenes."
+          },
+          {
+            "hanzi": "小时候，他的老师对每一个音准都要求十分严格。哪怕只错了一个音，也必须用正确的方法反复练习，直到节奏和音色都完全准确为止。现在即使面对最正式的音乐会，他也能保持正常发挥，把有趣又充满活力的音乐带给大家。",
+            "pinyin": "Xiǎoshíhou, tā de lǎoshī duì měi yí ge yīnzhǔn dōu yāoqiú shífēn yángé. Nǎpà zhǐ cuò le yí ge yīn, yě bìxū yòng zhèngquè de fāngfǎ fǎnfù liànxí, zhídào jiézòu hé yīnsè dōu wánquán zhǔnquè wéizhǐ. Xiànzài jíshǐ miànduì zuì zhèngshì de yīnyuèhuì, tā yě néng bǎochí zhèngcháng fāhuī, bǎ yǒuqù yòu chōngmǎn huólì de yīnyuè dài gěi dàjiā.",
+            "english": "As a child, his teacher was very strict about every single pitch. Even if just one note was off, he had to practice repeatedly with the right method until both rhythm and tone were completely accurate. Now even at the most formal concerts, he performs steadily and brings lively, interesting music to everyone."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What was the violinist’s teacher strict about when he was a child?",
+            "answer_en": "Every single pitch (每一个音准)."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "Until when did he have to repeat his practice?",
+            "answer_en": "Until both rhythm and tone were completely accurate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe a teacher or mentor using 严格, 辛苦, 优秀, or 有趣.",
+          "model_answer": {
+            "hanzi": "我的汉语老师对发音要求很严格，但她讲课特别有趣，虽然备课很辛苦，学生们都很喜欢她。",
+            "pinyin": "Wǒ de Hànyǔ lǎoshī duì fāyīn yāoqiú hěn yángé, dàn tā jiǎngkè tèbié yǒuqù, suīrán bèikè hěn xīnkǔ, xuéshēngmen dōu hěn xǐhuan tā.",
+            "english": "My Chinese teacher is strict about pronunciation, yet her classes are super interesting; although preparing lessons is tiring, all the students love her."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Talk about preparing for an exam or event using 正式, 准确, 正确, and 轻松.",
+          "model_answer": {
+            "hanzi": "正式考试前用正确的方法做几套题，保证答案准确，上考场时心里就会轻松很多。",
+            "pinyin": "Zhèngshì kǎoshì qián yòng zhèngquè de fāngfǎ zuò jǐ tào tí, bǎozhèng dá’àn zhǔnquè, shàng kǎochǎng shí xīnli jiù huì qīngsōng hěn duō.",
+            "english": "Doing a few practice sets with the right method before a formal exam to ensure accurate answers makes you feel much more relaxed in the exam room."
+          }
+        }
+      ],
+      "common_pitfall": "辛苦 means \"hard/tiring\" (工作很辛苦) and is also the polite phrase 辛苦了 (\"Thanks for your hard work!\").",
+      "pronunciation_focus": "正常 (zhèngcháng), 正确 (zhèngquè), and 正式 (zhèngshì) all start with fourth-tone zhèng.",
+      "review": {
+        "can_do": [
+          "Distinguish 正常, 正确, 正式, 准, and 准确.",
+          "Contrast 严格 (strict) and 严重 (serious).",
+          "Evaluate people and things with 优秀, 有趣, 著名, 轻松, and 辛苦."
+        ],
+        "entry_ids": [
+          1503,
+          1562,
+          1588,
+          1821,
+          1844,
+          1845,
+          1882,
+          1892,
+          1931,
+          1933,
+          1934,
+          1967,
+          1975,
+          1976
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-suitability-accuracy-and-merit--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-suitability-accuracy-and-merit--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-suitability-accuracy-and-merit--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-suitability-accuracy-and-merit--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Distinguishing 正-family adjectives: 正常 / 正确 / 正式",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-suitability-accuracy-and-merit--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Contrasting 严格 and 严重",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-suitability-accuracy-and-merit--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-suitability-accuracy-and-merit--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say this class atmosphere is relaxed and the content is interesting.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-suitability-accuracy-and-merit--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say she is an outstanding student whose answers are always accurate.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-suitability-accuracy-and-merit--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say this ordinary little town is famous for its beautiful lake.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-suitability-accuracy-and-merit--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-suitability-accuracy-and-merit--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What was the violinist’s teacher strict about when he was a child?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-suitability-accuracy-and-merit--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: Until when did he have to repeat his practice?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-suitability-accuracy-and-merit--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-suitability-accuracy-and-merit--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe a teacher or mentor using 严格, 辛苦, 优秀, or 有趣.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-suitability-accuracy-and-merit--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Talk about preparing for an exam or event using 正式, 准确, 正确, and 轻松.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-suitability-accuracy-and-merit--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-suitability-accuracy-and-merit--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-suitability-accuracy-and-merit--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-suitability-accuracy-and-merit--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-suitability-accuracy-and-merit--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-suitability-accuracy-and-merit--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which adjective means \"formal / official\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-suitability-accuracy-and-merit--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which adjective means \"strict\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-suitability-accuracy-and-merit--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which adjective means \"famous / well-known\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-suitability-accuracy-and-merit--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-suitability-accuracy-and-merit--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

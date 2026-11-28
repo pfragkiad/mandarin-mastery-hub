@@ -1,0 +1,1731 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-plans-goals-and-situations",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Plans, Goals & Situations",
+    "subtitle": "Goals, opinions, understanding, capability, and outcomes",
+    "description": "Express opinions, consider options, distinguish differences, judge situations, and talk about goals, dreams, and failure.",
+    "slug": "hsk4-plans-goals-and-situations"
+  },
+  "classification": {
+    "primary_topic_id": "abstract-concepts",
+    "topic_ids": [
+      "abstract-concepts"
+    ],
+    "tags": [
+      "thinking",
+      "goals",
+      "concepts"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Discuss goals and life experience: 经验, 梦想, 目标, 目的, 人生, 失败, and 失去.",
+    "Express thinking and analysis: 看法, 考虑, 理解, 判断, 区别, 缺点, and 实际.",
+    "Talk about results and circumstances: 结果, 内容, 能力, and 情况."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "专": "Characters:专",
+    "业": "Characters:业",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "丰": "Characters:丰",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "义": "Characters:义",
+    "之": "Characters:之",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "仔": "Characters:仔",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "会": "Characters:会",
+    "但": "Characters:但",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "信": "Characters:信",
+    "做": "Characters:做",
+    "儿": "Characters:儿",
+    "充": "Characters:充",
+    "先": "Characters:先",
+    "全": "Characters:全",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "内": "Characters:内",
+    "再": "Characters:再",
+    "写": "Characters:写",
+    "决": "Characters:决",
+    "况": "Characters:况",
+    "冷": "Characters:冷",
+    "准": "Characters:准",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "划": "Characters:划",
+    "刚": "Characters:刚",
+    "判": "Characters:判",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "功": "Characters:功",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "勇": "Characters:勇",
+    "区": "Characters:区",
+    "医": "Characters:医",
+    "却": "Characters:却",
+    "原": "Characters:原",
+    "去": "Characters:去",
+    "发": "Characters:发",
+    "受": "Characters:受",
+    "变": "Characters:变",
+    "只": "Characters:只",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "告": "Characters:告",
+    "味": "Characters:味",
+    "和": "Characters:和",
+    "哪": "Characters:哪",
+    "因": "Characters:因",
+    "在": "Characters:在",
+    "处": "Characters:处",
+    "备": "Characters:备",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "失": "Characters:失",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "始": "Characters:始",
+    "子": "Characters:子",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "宝": "Characters:宝",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "富": "Characters:富",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "己": "Characters:己",
+    "帆": "Characters:帆",
+    "师": "Characters:师",
+    "希": "Characters:希",
+    "帮": "Characters:帮",
+    "年": "Characters:年",
+    "并": "Characters:并",
+    "幸": "Characters:幸",
+    "底": "Characters:底",
+    "店": "Characters:店",
+    "度": "Characters:度",
+    "开": "Characters:开",
+    "弃": "Characters:弃",
+    "强": "Characters:强",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "快": "Characters:快",
+    "怎": "Characters:怎",
+    "思": "Characters:思",
+    "总": "Characters:总",
+    "情": "Characters:情",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "戏": "Characters:戏",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "才": "Characters:才",
+    "找": "Characters:找",
+    "把": "Characters:把",
+    "折": "Characters:折",
+    "挫": "Characters:挫",
+    "据": "Characters:据",
+    "排": "Characters:排",
+    "接": "Characters:接",
+    "推": "Characters:推",
+    "提": "Characters:提",
+    "放": "Characters:放",
+    "故": "Characters:故",
+    "整": "Characters:整",
+    "文": "Characters:文",
+    "断": "Characters:断",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "时": "Characters:时",
+    "易": "Characters:易",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "望": "Characters:望",
+    "本": "Characters:本",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "标": "Characters:标",
+    "样": "Characters:样",
+    "根": "Characters:根",
+    "梦": "Characters:梦",
+    "次": "Characters:次",
+    "步": "Characters:步",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "气": "Characters:气",
+    "求": "Characters:求",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "测": "Characters:测",
+    "清": "Characters:清",
+    "游": "Characters:游",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "爸": "Characters:爸",
+    "玩": "Characters:玩",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "病": "Characters:病",
+    "白": "Characters:白",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "知": "Characters:知",
+    "福": "Characters:福",
+    "离": "Characters:离",
+    "积": "Characters:积",
+    "突": "Characters:突",
+    "章": "Characters:章",
+    "第": "Characters:第",
+    "等": "Characters:等",
+    "篇": "Characters:篇",
+    "累": "Characters:累",
+    "细": "Characters:细",
+    "终": "Characters:终",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "绝": "Characters:绝",
+    "缺": "Characters:缺",
+    "老": "Characters:老",
+    "考": "Characters:考",
+    "者": "Characters:者",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "色": "Characters:色",
+    "虑": "Characters:虑",
+    "虽": "Characters:虽",
+    "衫": "Characters:衫",
+    "衬": "Characters:衬",
+    "要": "Characters:要",
+    "觉": "Characters:觉",
+    "解": "Characters:解",
+    "计": "Characters:计",
+    "认": "Characters:认",
+    "让": "Characters:让",
+    "讲": "Characters:讲",
+    "诉": "Characters:诉",
+    "词": "Characters:词",
+    "试": "Characters:试",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "读": "Characters:读",
+    "课": "Characters:课",
+    "谁": "Characters:谁",
+    "调": "Characters:调",
+    "败": "Characters:败",
+    "贵": "Characters:贵",
+    "赛": "Characters:赛",
+    "赶": "Characters:赶",
+    "起": "Characters:起",
+    "越": "Characters:越",
+    "路": "Characters:路",
+    "轻": "Characters:轻",
+    "达": "Characters:达",
+    "近": "Characters:近",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "追": "Characters:追",
+    "遇": "Characters:遇",
+    "道": "Characters:道",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "错": "Characters:错",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "际": "Characters:际",
+    "雨": "Characters:雨",
+    "需": "Characters:需",
+    "静": "Characters:静",
+    "面": "Characters:面",
+    "顺": "Characters:顺",
+    "须": "Characters:须",
+    "题": "Characters:题",
+    "风": "Characters:风",
+    "验": "Characters:验",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Second abstract-concepts lesson covering 18 HSK 4 nouns and verbs for reasoning, goals, and reality.",
+      "focus": "Contrast 目标 (concrete target/goal: 实现目标) with 目的 (underlying purpose/aim: 达到目的), and 理解 (comprehend) with 了解 (know about)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1384",
+          "hanzi": "结果",
+          "pinyin": "jiéguǒ",
+          "meaning_en": "result; consequently",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "conjunction"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1384-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "结果怎么样？",
+              "pinyin": "Jiéguǒ zěnmeyàng?",
+              "english": "What was the result?",
+              "teaching_note": "Short Anki-focused spoken use of 结果; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1384-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "下雨了，结果比赛没开始。",
+              "pinyin": "Xià yǔ le, jiéguǒ bǐsài méi kāishǐ.",
+              "english": "It rained, so the match did not start.",
+              "teaching_note": "Plain descriptive or narrative use of 结果; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1384
+            }
+          ]
+        },
+        {
+          "id": "w-1398",
+          "hanzi": "经验",
+          "pinyin": "jīngyàn",
+          "meaning_en": "experience; practical knowledge",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1398-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你有经验吗？",
+              "pinyin": "Nǐ yǒu jīngyàn ma?",
+              "english": "Do you have experience?",
+              "teaching_note": "Short Anki-focused spoken use of 经验; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1398-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个工作需要丰富的经验。",
+              "pinyin": "Zhège gōngzuò xūyào fēngfù de jīngyàn.",
+              "english": "This job requires extensive experience.",
+              "teaching_note": "Plain descriptive or narrative use of 经验; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1398
+            }
+          ]
+        },
+        {
+          "id": "w-1420",
+          "hanzi": "看法",
+          "pinyin": "kànfǎ",
+          "meaning_en": "opinion; view",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1420-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的看法是什么？",
+              "pinyin": "Nǐ de kànfǎ shì shénme?",
+              "english": "What's your opinion?",
+              "teaching_note": "Short Anki-focused spoken use of 看法; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1420-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "大家对这件事有不同看法。",
+              "pinyin": "Dàjiā duì zhè jiàn shì yǒu bù tóng kànfǎ.",
+              "english": "People have different views on this matter.",
+              "teaching_note": "Plain descriptive or narrative use of 看法; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1420
+            }
+          ]
+        },
+        {
+          "id": "w-1421",
+          "hanzi": "考虑",
+          "pinyin": "kǎolǜ",
+          "meaning_en": "consider; think over",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1421-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "让我考虑一下。",
+              "pinyin": "Ràng wǒ kǎolǜ yíxià.",
+              "english": "Let me think about it.",
+              "teaching_note": "Short Anki-focused spoken use of 考虑; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1421-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她考虑以后决定接受工作。",
+              "pinyin": "Tā kǎolǜ yǐhòu juédìng jiēshòu gōngzuò.",
+              "english": "After considering it, she decided to take the job.",
+              "teaching_note": "Plain descriptive or narrative use of 考虑; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1421
+            }
+          ]
+        },
+        {
+          "id": "w-1462",
+          "hanzi": "理解",
+          "pinyin": "lǐjiě",
+          "meaning_en": "understand; comprehend",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1462-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你理解我的意思吗？",
+              "pinyin": "Nǐ lǐjiě wǒ de yìsi ma?",
+              "english": "Do you understand what I mean?",
+              "teaching_note": "Short Anki-focused spoken use of 理解; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1462-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师帮助学生理解课文。",
+              "pinyin": "Lǎoshī bāngzhù xuéshēng lǐjiě kèwén.",
+              "english": "The teacher helps students understand the text.",
+              "teaching_note": "Plain descriptive or narrative use of 理解; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1462
+            }
+          ]
+        },
+        {
+          "id": "w-1506",
+          "hanzi": "梦想",
+          "pinyin": "mèngxiǎng",
+          "meaning_en": "dream; aspiration",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1506-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的梦想是什么？",
+              "pinyin": "Nǐ de mèngxiǎng shì shénme?",
+              "english": "What's your dream?",
+              "teaching_note": "Short Anki-focused spoken use of 梦想; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1506-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他的梦想是成为一名医生。",
+              "pinyin": "Tā de mèngxiǎng shì chéngwéi yì míng yīshēng.",
+              "english": "His dream is to become a doctor.",
+              "teaching_note": "Plain descriptive or narrative use of 梦想; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1506
+            }
+          ]
+        },
+        {
+          "id": "w-1517",
+          "hanzi": "目标",
+          "pinyin": "mùbiāo",
+          "meaning_en": "target; goal",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1517-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的目标是什么？",
+              "pinyin": "Nǐ de mùbiāo shì shénme?",
+              "english": "What's your goal?",
+              "teaching_note": "Short Anki-focused spoken use of 目标; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1517-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她今年的目标是学好中文。",
+              "pinyin": "Tā jīnnián de mùbiāo shì xué hǎo Zhōngwén.",
+              "english": "Her goal this year is to learn Chinese well.",
+              "teaching_note": "Plain descriptive or narrative use of 目标; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1517
+            }
+          ]
+        },
+        {
+          "id": "w-1518",
+          "hanzi": "目的",
+          "pinyin": "mùdì",
+          "meaning_en": "purpose; aim",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1518-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这样做有什么目的？",
+              "pinyin": "Zhèyàng zuò yǒu shénme mùdì?",
+              "english": "What's the purpose of doing this?",
+              "teaching_note": "Short Anki-focused spoken use of 目的; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1518-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这次活动的目的是帮助学生。",
+              "pinyin": "Zhè cì huódòng de mùdì shì bāngzhù xuéshēng.",
+              "english": "The purpose of this activity is to help students.",
+              "teaching_note": "Plain descriptive or narrative use of 目的; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1518
+            }
+          ]
+        },
+        {
+          "id": "w-1529",
+          "hanzi": "内容",
+          "pinyin": "nèiróng",
+          "meaning_en": "content",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1529-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这本书的内容是什么？",
+              "pinyin": "Zhè běn shū de nèiróng shì shénme?",
+              "english": "What is the content of this book?",
+              "teaching_note": "Short Anki-focused spoken use of 内容; editorial revision, not independently native-certified."
+            },
+            {
+              "id": "ex-1529-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "课文内容很容易理解。",
+              "pinyin": "Kèwén nèiróng hěn róngyì lǐjiě.",
+              "english": "The text is easy to understand.",
+              "teaching_note": "Plain descriptive or narrative use of 内容; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1529
+            }
+          ]
+        },
+        {
+          "id": "w-1533",
+          "hanzi": "能力",
+          "pinyin": "nénglì",
+          "meaning_en": "ability; capability",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1533-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你有什么能力？",
+              "pinyin": "Nǐ yǒu shénme nénglì?",
+              "english": "What skills do you have?",
+              "teaching_note": "Short Anki-focused spoken use of 能力; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1533-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个工作需要很强的能力。",
+              "pinyin": "Zhège gōngzuò xūyào hěn qiáng de nénglì.",
+              "english": "This job requires strong ability.",
+              "teaching_note": "Plain descriptive or narrative use of 能力; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1533
+            }
+          ]
+        },
+        {
+          "id": "w-1548",
+          "hanzi": "判断",
+          "pinyin": "pànduàn",
+          "meaning_en": "judge; determine",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1548-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你怎么判断？",
+              "pinyin": "Nǐ zěnme pànduàn?",
+              "english": "How do you judge that?",
+              "teaching_note": "Short Anki-focused spoken use of 判断; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1548-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医生需要判断病人的情况。",
+              "pinyin": "Yīshēng xūyào pànduàn bìngrén de qíngkuàng.",
+              "english": "The doctor needs to assess the patient's condition.",
+              "teaching_note": "Plain descriptive or narrative use of 判断; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1548
+            }
+          ]
+        },
+        {
+          "id": "w-1589",
+          "hanzi": "情况",
+          "pinyin": "qíngkuàng",
+          "meaning_en": "circumstances; situation",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1589-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "现在什么情况？",
+              "pinyin": "Xiànzài shénme qíngkuàng?",
+              "english": "What's happening now?",
+              "teaching_note": "Short Anki-focused spoken use of 情况; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1589-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请告诉我事情的情况。",
+              "pinyin": "Qǐng gàosu wǒ shìqing de qíngkuàng.",
+              "english": "Please tell me the details of the situation.",
+              "teaching_note": "Plain descriptive or narrative use of 情况; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1589
+            }
+          ]
+        },
+        {
+          "id": "w-1594",
+          "hanzi": "区别",
+          "pinyin": "qūbié",
+          "meaning_en": "difference; distinguish",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1594-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "有什么区别？",
+              "pinyin": "Yǒu shénme qūbié?",
+              "english": "What's the difference?",
+              "teaching_note": "Short Anki-focused spoken use of 区别; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1594-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这两个词的区别很小。",
+              "pinyin": "Zhè liǎng ge cí de qūbié hěn xiǎo.",
+              "english": "The difference between these words is small.",
+              "teaching_note": "Plain descriptive or narrative use of 区别; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1594
+            }
+          ]
+        },
+        {
+          "id": "w-1604",
+          "hanzi": "缺点",
+          "pinyin": "quēdiǎn",
+          "meaning_en": "shortcoming; weakness",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1604-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的缺点是什么？",
+              "pinyin": "Nǐ de quēdiǎn shì shénme?",
+              "english": "What is your weakness?",
+              "teaching_note": "Short Anki-focused spoken use of 缺点; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1604-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他知道自己的缺点。",
+              "pinyin": "Tā zhīdào zìjǐ de quēdiǎn.",
+              "english": "He knows his own shortcomings.",
+              "teaching_note": "Plain descriptive or narrative use of 缺点; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1604
+            }
+          ]
+        },
+        {
+          "id": "w-1610",
+          "hanzi": "人生",
+          "pinyin": "rénshēng",
+          "meaning_en": "life; human life",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1610-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "人生真不容易。",
+              "pinyin": "Rénshēng zhēn bù róngyì.",
+              "english": "Life really isn't easy.",
+              "teaching_note": "Short Anki-focused spoken use of 人生; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1610-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "每个人的人生都不一样。",
+              "pinyin": "Měi ge rén de rénshēng dōu bù yíyàng.",
+              "english": "Everyone's life is different.",
+              "teaching_note": "Plain descriptive or narrative use of 人生; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1610
+            }
+          ]
+        },
+        {
+          "id": "w-1652",
+          "hanzi": "失败",
+          "pinyin": "shībài",
+          "meaning_en": "fail; be defeated",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adjective"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1652-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我这次失败了。",
+              "pinyin": "Wǒ zhè cì shībài le.",
+              "english": "I failed this time.",
+              "teaching_note": "Short Anki-focused spoken use of 失败; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1652-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他虽然在这次比赛中失败了，但没有放弃。",
+              "pinyin": "Tā suīrán zài zhè cì bǐsài zhōng shībài le, dàn méiyǒu fàngqì.",
+              "english": "Although he lost this competition, he didn’t give up.",
+              "teaching_note": "Written use of 失败; editorial revision, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1652
+            }
+          ]
+        },
+        {
+          "id": "w-1653",
+          "hanzi": "失去",
+          "pinyin": "shīqù",
+          "meaning_en": "lose; no longer have",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1653-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我不想失去你。",
+              "pinyin": "Wǒ bù xiǎng shīqù nǐ.",
+              "english": "I don't want to lose you.",
+              "teaching_note": "Short Anki-focused spoken use of 失去; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1653-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他失去了工作，但没有失去希望。",
+              "pinyin": "Tā shīqù le gōngzuò, dàn méiyǒu shīqù xīwàng.",
+              "english": "He lost his job but did not lose hope.",
+              "teaching_note": "Plain descriptive or narrative use of 失去; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1653
+            }
+          ]
+        },
+        {
+          "id": "w-1660",
+          "hanzi": "实际",
+          "pinyin": "shíjì",
+          "meaning_en": "actual; real; practical",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adjective"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1660-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "实际情况怎么样？",
+              "pinyin": "Shíjì qíngkuàng zěnmeyàng?",
+              "english": "What's the actual situation?",
+              "teaching_note": "Short Anki-focused spoken use of 实际; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1660-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "实际的问题比我们想的多。",
+              "pinyin": "Shíjì de wèntí bǐ wǒmen xiǎng de duō.",
+              "english": "There are more actual problems than we expected.",
+              "teaching_note": "Plain descriptive or narrative use of 实际; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1660
+            }
+          ]
+        },
+        {
+          "id": "w-0558",
+          "hanzi": "衬衫",
+          "pinyin": "chènshān",
+          "meaning_en": "shirt; button-up shirt",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "clothing-accessories",
+          "subtopic_ids": [
+            "clothing-accessories"
+          ],
+          "examples": [
+            {
+              "id": "ex-0558-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这件衬衫好看吗？",
+              "pinyin": "zhè jiàn chènshān hǎokàn ma?",
+              "english": "Does this shirt look good?",
+              "teaching_note": "Short everyday spoken use of 衬衫."
+            },
+            {
+              "id": "ex-0558-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "爸爸买了一件白色的衬衫。",
+              "pinyin": "bàba mǎi le yí jiàn báisè de chènshān.",
+              "english": "Dad bought a white shirt.",
+              "teaching_note": "Editorially revised for a cumulative HSK 1–3 vocabulary ceiling while preserving the intended headword sense."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 558
+            }
+          ]
+        },
+        {
+          "id": "w-0703",
+          "hanzi": "讲",
+          "pinyin": "jiǎng",
+          "meaning_en": "talk; explain; tell",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0703-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "给我讲讲吧。",
+              "pinyin": "gěi wǒ jiǎng jiǎng ba.",
+              "english": "Tell me about it.",
+              "teaching_note": "Short everyday spoken use of 讲."
+            },
+            {
+              "id": "ex-0703-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师给学生讲了一个故事。",
+              "pinyin": "lǎoshī gěi xuéshēng jiǎng le yí ge gùshi.",
+              "english": "The teacher told the students a story.",
+              "teaching_note": "Simple descriptive or narrative use of 讲."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 703
+            }
+          ]
+        },
+        {
+          "id": "w-0945",
+          "hanzi": "游戏",
+          "pinyin": "yóuxì",
+          "meaning_en": "game",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "examples": [
+            {
+              "id": "ex-0945-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们玩个游戏吧。",
+              "pinyin": "wǒmen wán gè yóuxì ba.",
+              "english": "Let's play a game!",
+              "teaching_note": "Short everyday spoken use of 游戏."
+            },
+            {
+              "id": "ex-0945-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "孩子们放学后玩游戏。",
+              "pinyin": "háizimen fàngxué hòu wán yóuxì.",
+              "english": "The children play games after school.",
+              "teaching_note": "Simple descriptive or narrative use of 游戏."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 945
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 结果 (jiéguǒ)",
+        "explanation": "结果 (jiéguǒ) means “result; consequently” (noun).",
+        "example_id": "ex-1384-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 经验 (jīngyàn)",
+        "explanation": "经验 (jīngyàn) means “experience; practical knowledge” (noun).",
+        "example_id": "ex-1398-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1384-1",
+      "ex-1398-1",
+      "ex-1420-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What happens to people who feel their ability is insufficient when facing failure?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They quickly lose confidence (很快失去信心).",
+          "explanation": "Paragraph 1 says 有的人觉得自己能力不够，很快失去信心."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 看法, 区别, and 实际.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "大家对这个问题的看法有很多区别，需要结合实际情况再仔细考虑。",
+          "explanation": "Use reasoning nouns naturally."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which verb means \"to understand / comprehend\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "考虑",
+              "pinyin": "kǎolǜ",
+              "meaning_en": "consider"
+            },
+            {
+              "id": "b",
+              "hanzi": "理解",
+              "pinyin": "lǐjiě",
+              "meaning_en": "understand"
+            },
+            {
+              "id": "c",
+              "hanzi": "判断",
+              "pinyin": "pànduàn",
+              "meaning_en": "judge"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "理解 means to understand or comprehend."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which noun means \"shortcoming / weakness\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "缺点",
+              "pinyin": "quēdiǎn",
+              "meaning_en": "shortcoming"
+            },
+            {
+              "id": "b",
+              "hanzi": "经验",
+              "pinyin": "jīngyàn",
+              "meaning_en": "experience"
+            },
+            {
+              "id": "c",
+              "hanzi": "内容",
+              "pinyin": "nèiróng",
+              "meaning_en": "content"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "缺点 means shortcoming or weakness."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which verb means \"to lose (confidence/opportunity)\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "失败",
+              "pinyin": "shībài",
+              "meaning_en": "fail"
+            },
+            {
+              "id": "b",
+              "hanzi": "失去",
+              "pinyin": "shīqù",
+              "meaning_en": "lose"
+            },
+            {
+              "id": "c",
+              "hanzi": "区别",
+              "pinyin": "qūbié",
+              "meaning_en": "distinguish"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "失去 means to lose or no longer have."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Reflecting on Goals and Opinions",
+        "context_en": "Two friends discuss career goals, learning from failure, and judging real-world situations.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "你对今年定下的学习目标有什么看法？实际推进的情况怎么样？",
+            "pinyin": "Nǐ duì jīnnián dìngxià de xuéxí mùbiāo yǒu shénme kànfǎ? Shíjì tuījìn de qíngkuàng zěnmeyàng?",
+            "english": "What’s your view on the study goal you set this year? How is the actual progress going?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "老实说，刚开始内容太多，我差点儿失去信心，结果第一次测试就失败了。",
+            "pinyin": "Lǎoshí shuō, gāng kāishǐ nèiróng tài duō, wǒ chàdiǎnr shīqù xìnxīn, jiéguǒ dì-yī cì cèshì jiù shībài le.",
+            "english": "Honestly, at first there was too much content, I nearly lost confidence, and as a result I failed the first test."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "我完全理解！但人生中谁都会遇到挫折，关键是从中总结经验、找到自己的缺点。",
+            "pinyin": "Wǒ wánquán lǐjiě! Dàn rénshēng zhōng shéi dōu huì yùdào cuòzhé, guānjiàn shì cóngzhōng zǒngjié jīngyàn, zhǎodào zìjǐ de quēdiǎn.",
+            "english": "I completely understand! Yet everyone hits setbacks in life; the key is summarizing experience from them and finding your own shortcomings."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "没错！我重新考虑了目的和方法，发现提高真实能力比赶进度更重要，这样才能离梦想更近。",
+            "pinyin": "Méicuò! Wǒ chóngxīn kǎolǜ le mùdì hé fāngfǎ, fāxiàn tígāo zhēnshí nénglì bǐ gǎn jìndù gèng zhòngyào, zhèyàng cái néng lí mèngxiǎng gèng jìn.",
+            "english": "Right! I reconsidered my purpose and method and found that improving real ability matters more than rushing progress—only then can I get closer to my dream."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Asking and sharing views with 对……有什么看法 / 理解",
+          "explanation_en": "Use 对 + topic + 有什么看法 (\"what is your view on...\") and 理解 + person/point (\"understand deeply\").",
+          "pattern_hanzi": "对 + <Topic> + 有什么看法 / 我完全理解 + <Point>",
+          "pattern_pinyin": "duì + <Topic> + yǒu shénme kànfǎ / wǒ wánquán lǐjiě + <Point>",
+          "pattern_pseudo_translation": "toward + <Topic> + have what view / I completely understand + <Point>",
+          "examples": [
+            {
+              "hanzi": "每个人对幸福的定义都有不同的看法。",
+              "pinyin": "Měi ge rén duì xìngfú de dìngyì dōu yǒu bùtóng de kànfǎ.",
+              "english": "Everyone has a different view on the definition of happiness."
+            },
+            {
+              "hanzi": "读完这篇文章的内容，我终于理解了作者的写作目的。",
+              "pinyin": "Dúwán zhè piān wénzhāng de nèiróng, wǒ zhōngyú lǐjiě le zuòzhě de xiězuò mùdì.",
+              "english": "After reading this article’s content, I finally understood the author’s writing purpose."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Distinguishing and judging with 区别 / 判断 / 实际情况",
+          "explanation_en": "Use A 和 B 有什么区别 (\"what’s the difference between A and B\") and 根据实际情况判断 (\"judge based on actual circumstances\").",
+          "pattern_hanzi": "<A> + 和 + <B> + 的区别 ； 根据 + 实际情况 + 判断",
+          "pattern_pinyin": "<A> + hé + <B> + de qūbié ; gēnjù + shíjì qíngkuàng + pànduàn",
+          "pattern_pseudo_translation": "<A> + and + <B> + difference ; based on + actual situation + judge",
+          "examples": [
+            {
+              "hanzi": "很多人分不清“目标”和“目的”这两个词的区别。",
+              "pinyin": "Hěn duō rén fēn bu qīng \"mùbiāo\" hé \"mùdì\" zhè liǎng ge cí de qūbié.",
+              "english": "Many people can’t tell the difference between the two words \"target\" and \"purpose.\""
+            },
+            {
+              "hanzi": "在做出决定之前，必须先结合实际情况仔细判断。",
+              "pinyin": "Zài zuòchū juédìng zhīqián, bìxū xiān jiéhé shíjì qíngkuàng zǐxì pànduàn.",
+              "english": "Before making a decision, you must first judge carefully based on the actual situation."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 考虑, 经验, 能力, 失去, and 缺点.",
+        "model": {
+          "hanzi": "工作经验越丰富，处理突发情况的能力就越强。",
+          "pinyin": "Gōngzuò jīngyàn yuè fēngfù, chǔlǐ tūfā qíngkuàng de nénglì jiù yuè qiáng.",
+          "english": "The richer one’s work experience, the stronger one’s ability to handle unexpected situations."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say please give me two days to consider this arrangement.",
+            "model_answer": {
+              "hanzi": "请给我两天时间，让我好好考虑一下这个安排。",
+              "pinyin": "Qǐng gěi wǒ liǎng tiān shíjiān, ràng wǒ hǎohāo kǎolǜ yíxià zhège ānpái.",
+              "english": "Please give me two days to carefully consider this arrangement."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say everyone has shortcomings; what matters is not losing courage.",
+            "model_answer": {
+              "hanzi": "每个人都有缺点，重要的是不要失去勇气。",
+              "pinyin": "Měi ge rén dōu yǒu quēdiǎn, zhòngyào de shì bú yào shīqù yǒngqì.",
+              "english": "Everyone has shortcomings; what’s important is not losing courage."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say as a result of careful preparation, she realized her dream.",
+            "model_answer": {
+              "hanzi": "因为准备充分，结果她成功实现了自己的梦想。",
+              "pinyin": "Yīnwèi zhǔnbèi chōngfèn, jiéguǒ tā chénggōng shíxiàn le zìjǐ de mèngxiǎng.",
+              "english": "Because she prepared thoroughly, as a result she realized her dream."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Learning From Setbacks",
+        "paragraphs": [
+          {
+            "hanzi": "在追求梦想的人生路上，很少有人能一帆风顺。面对失败时，不同人的看法和判断往往有很大区别：有的人觉得自己能力不够，很快失去信心；有的人却会冷静分析原因，看看计划和实际情况到底哪里不合。",
+            "pinyin": "Zài zhuīqiú mèngxiǎng de rénshēng lùshang, hěnshǎo yǒu rén néng yìfān-fēngshùn. Miànduì shībài shí, bùtóng rén de kànfǎ hé pànduàn wǎngwǎng yǒu hěn dà qūbié: yǒude rén juéde zìjǐ nénglì bú gòu, hěn kuài shīqù xìnxīn; yǒude rén què huì lěngjìng fēnxī yuányīn, kànkan jìhuà hé shíjì qíngkuàng dàodǐ nǎlǐ bù hé.",
+            "english": "On life’s path of chasing dreams, few people have completely smooth sailing. When facing failure, different people’s views and judgments often differ greatly: some feel they lack ability and quickly lose confidence, while others calmly analyze the cause and check where their plan didn’t match reality."
+          },
+          {
+            "hanzi": "其实，失败并不意味着终点，结果往往能帮我们看清自己的缺点。只要认真考虑下一步目标，把每次挫折都变成宝贵经验，你就能不断成长，最终离梦想越来越近。",
+            "pinyin": "Qíshí, shībài bìng bú yìwèizhe zhōngdiǎn, jiéguǒ wǎngwǎng néng bāng wǒmen kànqīng zìjǐ de quēdiǎn. Zhǐyào rènzhēn kǎolǜ xià yí bù mùbiāo, bǎ měi cì cuòzhé dōu biànchéng bǎoguì jīngyàn, nǐ jiù néng búduàn chéngzhǎng, zuìzhōng lí mèngxiǎng yuèláiyuè jìn.",
+            "english": "Actually, failure doesn’t mean the end; results often help us see our shortcomings clearly. As long as you carefully consider your next goal and turn every setback into valuable experience, you can keep growing and get closer to your dream."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "How do confident learners react differently when facing failure?",
+            "answer_en": "They calmly analyze the cause and check where their plan didn’t match the actual situation."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What can results often help us see clearly?",
+            "answer_en": "Our own shortcomings (自己的缺点)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Talk about a goal or dream of yours using 目标, 梦想, 能力, and 经验.",
+          "model_answer": {
+            "hanzi": "我现在的目标是提高专业能力、积累工作经验，以后希望能实现开一家书店的梦想。",
+            "pinyin": "Wǒ xiànzài de mùbiāo shì tígāo zhuānyè nénglì, jīlěi gōngzuò jīngyàn, yǐhòu xīwàng néng shíxiàn kāi yì jiā shūdiàn de mèngxiǎng.",
+            "english": "My current goal is to improve professional skills and build work experience; later I hope to realize my dream of opening a bookstore."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Explain how you handle a failure or tough decision using 失败, 考虑, 判断, and 实际.",
+          "model_answer": {
+            "hanzi": "遇到失败时，我会先根据实际情况重新判断，认真考虑后再调整计划，绝不轻易放弃。",
+            "pinyin": "Yùdào shībài shí, wǒ huì xiān gēnjù shíjì qíngkuàng chóngxīn pànduàn, rènzhēn kǎolǜ hòu zài tiáozhěng jìhuà, jué bù qīngyì fàngqì.",
+            "english": "When facing failure, I first re-judge based on actual circumstances, think carefully, and then adjust my plan without giving up easily."
+          }
+        }
+      ],
+      "common_pitfall": "结果 can be a noun (\"result\": 等结果) or a conjunction (\"as a result / consequently\": 结果下起了大雨).",
+      "pronunciation_focus": "区别 (qūbié) moves from 1st to 2nd tone; 实际 (shíjì) moves from 2nd to 4th tone.",
+      "review": {
+        "can_do": [
+          "Express views and reasoning with 看法, 考虑, 理解, and 判断.",
+          "Contrast 目标, 目的, 区别, and 实际.",
+          "Discuss growth from setbacks with 经验, 缺点, 失败, and 梦想."
+        ],
+        "entry_ids": [
+          1384,
+          1398,
+          1420,
+          1421,
+          1462,
+          1506,
+          1517,
+          1518,
+          1529,
+          1533,
+          1548,
+          1589,
+          1594,
+          1604,
+          1610,
+          1652,
+          1653,
+          1660
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-plans-goals-and-situations--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-plans-goals-and-situations--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-plans-goals-and-situations--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-plans-goals-and-situations--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Asking and sharing views with 对……有什么看法 / 理解",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-plans-goals-and-situations--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Distinguishing and judging with 区别 / 判断 / 实际情况",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-plans-goals-and-situations--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-plans-goals-and-situations--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say please give me two days to consider this arrangement.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-plans-goals-and-situations--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say everyone has shortcomings; what matters is not losing courage.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-plans-goals-and-situations--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say as a result of careful preparation, she realized her dream.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-plans-goals-and-situations--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-plans-goals-and-situations--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: How do confident learners react differently when facing failure?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-plans-goals-and-situations--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What can results often help us see clearly?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-plans-goals-and-situations--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-plans-goals-and-situations--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Talk about a goal or dream of yours using 目标, 梦想, 能力, and 经验.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-plans-goals-and-situations--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Explain how you handle a failure or tough decision using 失败, 考虑, 判断, and 实际.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-plans-goals-and-situations--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-plans-goals-and-situations--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-plans-goals-and-situations--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-plans-goals-and-situations--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-plans-goals-and-situations--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-plans-goals-and-situations--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to understand / comprehend\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-plans-goals-and-situations--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"shortcoming / weakness\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-plans-goals-and-situations--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to lose (confidence/opportunit",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-plans-goals-and-situations--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-plans-goals-and-situations--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 24
+}

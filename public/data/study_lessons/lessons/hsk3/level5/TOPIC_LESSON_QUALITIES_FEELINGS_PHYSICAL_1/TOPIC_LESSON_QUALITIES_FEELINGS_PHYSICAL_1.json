@@ -1,0 +1,1765 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk5-physical-traits-and-textures",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Physical Traits, Shapes & Textures",
+    "subtitle": "Thin vs. huge, bold vs. timid, and long-term strengths",
+    "description": "Describe physical and figurative traits: dark, in vain, thin, long-distance, bold vs. timid, huge, wide, shallow, and strong.",
+    "slug": "hsk5-physical-traits-and-textures"
+  },
+  "classification": {
+    "primary_topic_id": "qualities-feelings",
+    "topic_ids": [
+      "qualities-feelings"
+    ],
+    "tags": [
+      "qualities",
+      "physical",
+      "adjectives"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "physical-properties",
+    "subtopic_ids": [
+      "physical-properties"
+    ]
+  },
+  "learning_objectives": [
+    "Contrast physical traits: 暗, 薄, 高大, 巨大, 宽, and 浅.",
+    "Express figurative qualities and scope: 白, 长处, 长途, 长远, 大胆, 大批, 大型, 胆小, 红, and 强大."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 5 learners with Level 1-4 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "业": "Characters:业",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "么": "Characters:么",
+    "之": "Characters:之",
+    "也": "Characters:也",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "些": "Characters:些",
+    "产": "Characters:产",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "件": "Characters:件",
+    "仿": "Characters:仿",
+    "企": "Characters:企",
+    "休": "Characters:休",
+    "众": "Characters:众",
+    "会": "Characters:会",
+    "但": "Characters:但",
+    "低": "Characters:低",
+    "体": "Characters:体",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "供": "Characters:供",
+    "做": "Characters:做",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "光": "Characters:光",
+    "免": "Characters:免",
+    "公": "Characters:公",
+    "养": "Characters:养",
+    "内": "Characters:内",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "刚": "Characters:刚",
+    "创": "Characters:创",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "势": "Characters:势",
+    "勇": "Characters:勇",
+    "化": "Characters:化",
+    "区": "Characters:区",
+    "医": "Characters:医",
+    "十": "Characters:十",
+    "单": "Characters:单",
+    "却": "Characters:却",
+    "厅": "Characters:厅",
+    "厚": "Characters:厚",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "双": "Characters:双",
+    "发": "Characters:发",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "只": "Characters:只",
+    "台": "Characters:台",
+    "司": "Characters:司",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吸": "Characters:吸",
+    "吹": "Characters:吹",
+    "员": "Characters:员",
+    "味": "Characters:味",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "响": "Characters:响",
+    "哪": "Characters:哪",
+    "啊": "Characters:啊",
+    "善": "Characters:善",
+    "喝": "Characters:喝",
+    "嘛": "Characters:嘛",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "址": "Characters:址",
+    "坐": "Characters:坐",
+    "坚": "Characters:坚",
+    "型": "Characters:型",
+    "城": "Characters:城",
+    "域": "Characters:域",
+    "培": "Characters:培",
+    "基": "Characters:基",
+    "塑": "Characters:塑",
+    "处": "Characters:处",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "失": "Characters:失",
+    "头": "Characters:头",
+    "套": "Characters:套",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "子": "Characters:子",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "宽": "Characters:宽",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "尝": "Characters:尝",
+    "就": "Characters:就",
+    "层": "Characters:层",
+    "屋": "Characters:屋",
+    "展": "Characters:展",
+    "属": "Characters:属",
+    "岸": "Characters:岸",
+    "工": "Characters:工",
+    "巨": "Characters:巨",
+    "己": "Characters:己",
+    "已": "Characters:已",
+    "巷": "Characters:巷",
+    "市": "Characters:市",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "年": "Characters:年",
+    "并": "Characters:并",
+    "幸": "Characters:幸",
+    "应": "Characters:应",
+    "座": "Characters:座",
+    "廊": "Characters:廊",
+    "建": "Characters:建",
+    "开": "Characters:开",
+    "引": "Characters:引",
+    "张": "Characters:张",
+    "弱": "Characters:弱",
+    "强": "Characters:强",
+    "当": "Characters:当",
+    "影": "Characters:影",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "志": "Characters:志",
+    "忙": "Characters:忙",
+    "快": "Characters:快",
+    "怕": "Characters:怕",
+    "思": "Characters:思",
+    "性": "Characters:性",
+    "息": "Characters:息",
+    "意": "Characters:意",
+    "愿": "Characters:愿",
+    "慎": "Characters:慎",
+    "慢": "Characters:慢",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "户": "Characters:户",
+    "才": "Characters:才",
+    "打": "Characters:打",
+    "批": "Characters:批",
+    "找": "Characters:找",
+    "技": "Characters:技",
+    "把": "Characters:把",
+    "投": "Characters:投",
+    "担": "Characters:担",
+    "拍": "Characters:拍",
+    "拓": "Characters:拓",
+    "拥": "Characters:拥",
+    "持": "Characters:持",
+    "挥": "Characters:挥",
+    "换": "Characters:换",
+    "排": "Characters:排",
+    "提": "Characters:提",
+    "支": "Characters:支",
+    "敢": "Characters:敢",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "旅": "Characters:旅",
+    "时": "Characters:时",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "暖": "Characters:暖",
+    "暗": "Characters:暗",
+    "曲": "Characters:曲",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "本": "Characters:本",
+    "术": "Characters:术",
+    "机": "Characters:机",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "构": "Characters:构",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "查": "Characters:查",
+    "样": "Characters:样",
+    "格": "Characters:格",
+    "桥": "Characters:桥",
+    "楼": "Characters:楼",
+    "模": "Characters:模",
+    "次": "Characters:次",
+    "歌": "Characters:歌",
+    "正": "Characters:正",
+    "每": "Characters:每",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "沟": "Characters:沟",
+    "没": "Characters:没",
+    "河": "Characters:河",
+    "活": "Characters:活",
+    "浅": "Characters:浅",
+    "深": "Characters:深",
+    "清": "Characters:清",
+    "温": "Characters:温",
+    "游": "Characters:游",
+    "演": "Characters:演",
+    "灾": "Characters:灾",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "牢": "Characters:牢",
+    "独": "Characters:独",
+    "现": "Characters:现",
+    "球": "Characters:球",
+    "理": "Characters:理",
+    "甚": "Characters:甚",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "由": "Characters:由",
+    "电": "Characters:电",
+    "白": "Characters:白",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "盲": "Characters:盲",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "矗": "Characters:矗",
+    "短": "Characters:短",
+    "研": "Characters:研",
+    "础": "Characters:础",
+    "社": "Characters:社",
+    "积": "Characters:积",
+    "稍": "Characters:稍",
+    "空": "Characters:空",
+    "穿": "Characters:穿",
+    "窗": "Characters:窗",
+    "立": "Characters:立",
+    "站": "Characters:站",
+    "筑": "Characters:筑",
+    "算": "Characters:算",
+    "米": "Characters:米",
+    "累": "Characters:累",
+    "红": "Characters:红",
+    "纳": "Characters:纳",
+    "纸": "Characters:纸",
+    "线": "Characters:线",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "考": "Characters:考",
+    "者": "Characters:者",
+    "耐": "Characters:耐",
+    "肯": "Characters:肯",
+    "育": "Characters:育",
+    "胆": "Characters:胆",
+    "能": "Characters:能",
+    "脸": "Characters:脸",
+    "自": "Characters:自",
+    "至": "Characters:至",
+    "致": "Characters:致",
+    "船": "Characters:船",
+    "色": "Characters:色",
+    "菜": "Characters:菜",
+    "营": "Characters:营",
+    "薄": "Characters:薄",
+    "行": "Characters:行",
+    "衣": "Characters:衣",
+    "补": "Characters:补",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "观": "Characters:观",
+    "言": "Characters:言",
+    "计": "Characters:计",
+    "认": "Characters:认",
+    "让": "Characters:让",
+    "讲": "Characters:讲",
+    "设": "Characters:设",
+    "识": "Characters:识",
+    "试": "Characters:试",
+    "话": "Characters:话",
+    "该": "Characters:该",
+    "误": "Characters:误",
+    "读": "Characters:读",
+    "谨": "Characters:谨",
+    "败": "Characters:败",
+    "贴": "Characters:贴",
+    "费": "Characters:费",
+    "资": "Characters:资",
+    "走": "Characters:走",
+    "越": "Characters:越",
+    "趟": "Characters:趟",
+    "跑": "Characters:跑",
+    "路": "Characters:路",
+    "车": "Characters:车",
+    "轻": "Characters:轻",
+    "较": "Characters:较",
+    "辆": "Characters:辆",
+    "边": "Characters:边",
+    "过": "Characters:过",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "适": "Characters:适",
+    "递": "Characters:递",
+    "途": "Characters:途",
+    "通": "Characters:通",
+    "造": "Characters:造",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "间": "Characters:间",
+    "队": "Characters:队",
+    "院": "Characters:院",
+    "难": "Characters:难",
+    "雕": "Characters:雕",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "项": "Characters:项",
+    "风": "Characters:风",
+    "飞": "Characters:飞",
+    "馆": "Characters:馆",
+    "首": "Characters:首",
+    "马": "Characters:马",
+    "驶": "Characters:驶",
+    "高": "Characters:高",
+    "齐": "Characters:齐"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "First HSK 5 physical-properties lesson covering 16 concrete and figurative adjectives.",
+      "focus": "Note 白 as an adverb (\"in vain / for nothing\": 白跑一趟), 薄 (báo, thin for flat objects like paper/clothes), and 红 (\"red\" or \"popular/hit\": 走红)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-2009",
+          "hanzi": "暗",
+          "pinyin": "àn",
+          "meaning_en": "dark; dim; hidden",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-2009-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "屋里太暗了。",
+              "pinyin": "Wū lǐ tài àn le.",
+              "english": "It is too dark in the room.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2009-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "走廊光线很暗，走路要小心。",
+              "pinyin": "Zǒu láng guāngxiàn hěn àn, zǒulù yào xiǎoxīn.",
+              "english": "The corridor is dimly lit, so walk carefully.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2009
+            }
+          ]
+        },
+        {
+          "id": "w-2012",
+          "hanzi": "白",
+          "pinyin": "bái",
+          "meaning_en": "in vain; for nothing",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-2012-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别去了，去了也是白去。",
+              "pinyin": "Bié qù le, qù le yě shì bái qù.",
+              "english": "Don't go; going would be pointless.",
+              "teaching_note": "Editorial replacement for the current official adverb-only 白 entry; language review remains outstanding."
+            },
+            {
+              "id": "ex-2012-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "由于地址有误，快递员白跑了一趟。",
+              "pinyin": "Yóuyú dìzhǐ yǒu wù, kuàidìyuán bái pǎo le yí tàng.",
+              "english": "The courier made a wasted trip because the address was wrong.",
+              "teaching_note": "Editorial replacement for the current official adverb-only 白 entry; language review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2012
+            }
+          ]
+        },
+        {
+          "id": "w-2019",
+          "hanzi": "薄",
+          "pinyin": "báo",
+          "meaning_en": "thin",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-2019-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这件衣服太薄了。",
+              "pinyin": "Zhè jiàn yīfu tài báo le.",
+              "english": "This piece of clothing is too thin.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2019-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "窗户上贴着一层薄薄的纸。",
+              "pinyin": "Chuānghu shàng tiē zhe yī céng báo báo de zhǐ.",
+              "english": "A thin layer of paper is attached to the window.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2019
+            }
+          ]
+        },
+        {
+          "id": "w-2108",
+          "hanzi": "长处",
+          "pinyin": "chángchù",
+          "meaning_en": "strength; strong point",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-2108-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你最大的长处是什么？",
+              "pinyin": "Nǐ zuì dà de chángchù shì shénme?",
+              "english": "What is your greatest strength?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2108-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他的长处是善于和别人沟通。",
+              "pinyin": "Tā de chángchù shì shànyú hé biérén gōutōng.",
+              "english": "His strength lies in communicating well with others.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2108
+            }
+          ]
+        },
+        {
+          "id": "w-2112",
+          "hanzi": "长途",
+          "pinyin": "chángtú",
+          "meaning_en": "long distance",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-2112-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "坐长途车累不累？",
+              "pinyin": "Zuò chángtú chē lèi bù lèi?",
+              "english": "Is riding a long-distance bus tiring?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2112-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "长途旅行前应提前安排休息时间。",
+              "pinyin": "Chángtú lǚxíng qián yīng tíqián ānpái xiūxi shíjiān.",
+              "english": "Rest breaks should be planned ahead of long trips.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2112
+            }
+          ]
+        },
+        {
+          "id": "w-2113",
+          "hanzi": "长远",
+          "pinyin": "chángyuǎn",
+          "meaning_en": "long-term",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-2113-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "要从长远来看。",
+              "pinyin": "Yào cóng chángyuǎn lái kàn.",
+              "english": "We need to look at the long term.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2113-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这项投资有利于公司的长远发展。",
+              "pinyin": "Zhè xiàng tóu zī yǒulì yú gōngsī de chángyuǎn fāzhǎn.",
+              "english": "This investment benefits the company's long-term development.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2113
+            }
+          ]
+        },
+        {
+          "id": "w-2218",
+          "hanzi": "大胆",
+          "pinyin": "dàdǎn",
+          "meaning_en": "bold; daring",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-2218-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你真大胆，敢一个人去！",
+              "pinyin": "Nǐ zhēn dàdǎn, gǎn yí ge rén qù!",
+              "english": "You're brave to go alone!",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2218-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她大胆提出了与以往不同的观点。",
+              "pinyin": "Tā dàdǎn tíchū le yǔ yǐ wǎng bù tóng de guāndiǎn.",
+              "english": "She boldly proposed a view different from previous ones.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2218
+            }
+          ]
+        },
+        {
+          "id": "w-2225",
+          "hanzi": "大批",
+          "pinyin": "dàpī",
+          "meaning_en": "large quantities of",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-2225-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里来了大批游客。",
+              "pinyin": "Zhèlǐ lái le dàpī yóukè.",
+              "english": "A large number of tourists have arrived here.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2225-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "大批志愿者参加了灾后清理工作。",
+              "pinyin": "Dàpī zhìyuànzhě cānjiā le zāi hòu qīng lǐ gōngzuò.",
+              "english": "Large numbers of volunteers joined the post-disaster cleanup.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2225
+            }
+          ]
+        },
+        {
+          "id": "w-2229",
+          "hanzi": "大型",
+          "pinyin": "dàxíng",
+          "meaning_en": "large",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-2229-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是大型活动。",
+              "pinyin": "Zhè shì dàxíng huódòng.",
+              "english": "This is a large-scale event.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2229-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "该地区正在建设一座大型医院。",
+              "pinyin": "Gāi dìqū zhèngzài jiànshè yī zuò dàxíng yīyuàn.",
+              "english": "A large hospital is being built in the area.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2229
+            }
+          ]
+        },
+        {
+          "id": "w-2243",
+          "hanzi": "胆小",
+          "pinyin": "dǎnxiǎo",
+          "meaning_en": "cowardice",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-2243-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他从小就胆小。",
+              "pinyin": "Tā cóngxiǎo jiù dǎnxiǎo.",
+              "english": "He has been timid since childhood.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2243-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "胆小并不意味着没有勇气。",
+              "pinyin": "Dǎnxiǎo bìng bù yìwèizhe méiyǒu yǒngqì.",
+              "english": "Being timid does not mean having no courage.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2243
+            }
+          ]
+        },
+        {
+          "id": "w-2386",
+          "hanzi": "高大",
+          "pinyin": "gāodà",
+          "meaning_en": "tall; lofty; towering",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-2386-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那座楼真高大。",
+              "pinyin": "Nà zuò lóu zhēn gāodà.",
+              "english": "That building is really tall.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2386-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "城市中心矗立着几座高大建筑。",
+              "pinyin": "Chéngshì zhōngxīn chù lì zhe jǐ zuò gāodà jiànzhù.",
+              "english": "Several tall buildings stand in the city center.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2386
+            }
+          ]
+        },
+        {
+          "id": "w-2483",
+          "hanzi": "红",
+          "pinyin": "hóng",
+          "meaning_en": "red; popular",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-2483-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他的脸一下子红了。",
+              "pinyin": "Tā de liǎn yíxià zi hóng le.",
+              "english": "His face suddenly turned red.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2483-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这首歌曲在年轻人中非常红。",
+              "pinyin": "Zhè shǒu gēqǔ zài niánqīng rén zhōng fēicháng hóng.",
+              "english": "This song is very popular among young people.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2483
+            }
+          ]
+        },
+        {
+          "id": "w-2636",
+          "hanzi": "巨大",
+          "pinyin": "jùdà",
+          "meaning_en": "huge",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-2636-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个变化太巨大了。",
+              "pinyin": "Zhège biànhuà tài jùdà le.",
+              "english": "This change is enormous.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2636-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新技术对社会生活产生了巨大影响。",
+              "pinyin": "Xīn jìshù duì shèhuì shēnghuó chǎnshēng le jùdà yǐngxiǎng.",
+              "english": "New technology has had a major impact on society.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2636
+            }
+          ]
+        },
+        {
+          "id": "w-2677",
+          "hanzi": "宽",
+          "pinyin": "kuān",
+          "meaning_en": "wide; broad",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "noun",
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-2677-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这条路够宽吗？",
+              "pinyin": "Zhè tiáo lù gòu kuān ma?",
+              "english": "Is this road wide enough?",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2677-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新建的桥面宽十米，能够让车辆双向通行。",
+              "pinyin": "Xīn jiàn de qiáo miàn kuān shí mǐ, nénggòu ràng chēliàng shuāng xiàng tōngxíng.",
+              "english": "The new bridge deck is ten meters wide, allowing traffic in both directions.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2677
+            }
+          ]
+        },
+        {
+          "id": "w-2867",
+          "hanzi": "浅",
+          "pinyin": "qiǎn",
+          "meaning_en": "shallow",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-2867-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里的水很浅。",
+              "pinyin": "Zhèlǐ de shuǐ hěn qiǎn.",
+              "english": "The water here is shallow.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            },
+            {
+              "id": "ex-2867-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "小船只能在较浅的水域行驶。",
+              "pinyin": "Xiǎo chuán zhǐ néng zài jiào qiǎn de shuǐ yù xíngshǐ.",
+              "english": "The boat can travel only in relatively shallow waters.",
+              "teaching_note": "Newly authored editorial example using the target headword in a contextual construction; independent linguistic review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2867
+            }
+          ]
+        },
+        {
+          "id": "w-2869",
+          "hanzi": "强大",
+          "pinyin": "qiángdà",
+          "meaning_en": "large",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-2869-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这支球队很强大。",
+              "pinyin": "Zhè zhī qiúduì hěn qiángdà.",
+              "english": "This team is very strong.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-2869-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新技术提供了强大的支持。",
+              "pinyin": "Xīn jìshù tígōng le qiángdà de zhīchí.",
+              "english": "The new technology provides powerful support.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 2869
+            }
+          ]
+        },
+        {
+          "id": "w-1149",
+          "hanzi": "低",
+          "pinyin": "dī",
+          "meaning_en": "low",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-1149-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "太低了！",
+              "pinyin": "Tài dī le!",
+              "english": "It's too low!",
+              "teaching_note": "Short Anki-focused spoken use of 低; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1149-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "今天的气温很低。",
+              "pinyin": "Jīntiān de qìwēn hěn dī.",
+              "english": "Today's temperature is very low.",
+              "teaching_note": "Plain descriptive or narrative use of 低; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1149
+            }
+          ]
+        },
+        {
+          "id": "w-1297",
+          "hanzi": "厚",
+          "pinyin": "hòu",
+          "meaning_en": "thick",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-1297-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这本书太厚了。",
+              "pinyin": "Zhè běn shū tài hòu le.",
+              "english": "This book is too thick.",
+              "teaching_note": "Short Anki-focused spoken use of 厚; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1297-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这件大衣很厚很暖和。",
+              "pinyin": "Zhè jiàn dàyī hěn hòu hěn nuǎnhuo.",
+              "english": "This coat is thick and warm.",
+              "teaching_note": "Plain descriptive or narrative use of 厚; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1297
+            }
+          ]
+        },
+        {
+          "id": "w-1644",
+          "hanzi": "深",
+          "pinyin": "shēn",
+          "meaning_en": "deep; profound",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "adverb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-1644-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里的水深吗？",
+              "pinyin": "Zhèlǐ de shuǐ shēn ma?",
+              "english": "Is the water deep here?",
+              "teaching_note": "Short Anki-focused spoken use of 深; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1644-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这条河的水很深。",
+              "pinyin": "Zhè tiáo hé de shuǐ hěn shēn.",
+              "english": "The water in this river is deep.",
+              "teaching_note": "Plain descriptive or narrative use of 深; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1644
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 暗 (àn)",
+        "explanation": "暗 (àn) means “dark; dim; hidden” (adjective).",
+        "example_id": "ex-2009-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 白 (bái)",
+        "explanation": "白 (bái) means “in vain; for nothing” (adverb).",
+        "example_id": "ex-2012-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-2009-1",
+      "ex-2012-1",
+      "ex-2019-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What kind of work suits bold people according to paragraph 1?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Public speaking or pioneering new business (当众演讲或开拓新业务).",
+          "explanation": "Paragraph 1 says 适合当众演讲或开拓新业务."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 长处, 长远, and 大胆 or 白.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "从长远来看，大胆发挥自己的长处去尝试，哪怕失败了也不算白忙。",
+          "explanation": "Use strengths and long-term adjectives accurately."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"strong point / strength\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "长途",
+              "pinyin": "chángtú",
+              "meaning_en": "long distance"
+            },
+            {
+              "id": "b",
+              "hanzi": "长处",
+              "pinyin": "chángchù",
+              "meaning_en": "strong point"
+            },
+            {
+              "id": "c",
+              "hanzi": "长远",
+              "pinyin": "chángyuǎn",
+              "meaning_en": "long-term"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "长处 means strong point or strength."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which adjective means \"timid / cowardly\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "大胆",
+              "pinyin": "dàdǎn",
+              "meaning_en": "bold"
+            },
+            {
+              "id": "b",
+              "hanzi": "胆小",
+              "pinyin": "dǎnxiǎo",
+              "meaning_en": "timid"
+            },
+            {
+              "id": "c",
+              "hanzi": "强大",
+              "pinyin": "qiángdà",
+              "meaning_en": "powerful"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "胆小 means timid."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which adjective means \"shallow / light (color)\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "浅",
+              "pinyin": "qiǎn",
+              "meaning_en": "shallow/light"
+            },
+            {
+              "id": "b",
+              "hanzi": "暗",
+              "pinyin": "àn",
+              "meaning_en": "dark"
+            },
+            {
+              "id": "c",
+              "hanzi": "宽",
+              "pinyin": "kuān",
+              "meaning_en": "wide"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "浅 means shallow or light in color."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "A Long-Distance Trip and Bold Choices",
+        "context_en": "Two friends talk about a large-scale exhibition, a long bus ride, and being bold enough to try.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "刚才坐了三个小时长途车过来，幸好没白跑一趟！这座大型展馆果然空间宽、气势高大。",
+            "pinyin": "Gāngcái zuò le sān ge xiǎoshí chángtúchē guòlái, xìnghǎo méi bái pǎo yí tàng! Zhè zuò dàxíng zhǎnguǎn guǒrán kōngjiān kuān, qìshì gāodà.",
+            "english": "I just took a three-hour long-distance bus here—thankfully it wasn’t a wasted trip! This large exhibition hall sure has wide space and towering presence."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是啊，门口那批红色雕塑造型巨大，吸引了一大批游客拍照。就是展厅里头光线稍微有点儿暗。",
+            "pinyin": "Shì a, ménkǒu nà pī hóngsè diāosù zàoxíng jùdà, xīyǐn le yí dàpī yóukè pāizhào. Jiùshì zhǎntīng lǐtou guāngxiàn shāowēi yǒudiǎnr àn.",
+            "english": "Yes, that batch of red sculptures at the entrance is huge, attracting a large crowd of tourists taking photos. Just the lighting inside the hall is slightly dim."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "你发现没有，这些作品把薄薄的纸张做成立体结构，创意真大胆！换作以前胆小的我肯定不敢这么设计。",
+            "pinyin": "Nǐ fāxiàn méiyǒu, zhèxiē zuòpǐn bǎ báobáo de zhǐzhāng zuòchéng lìtǐ jiégòu, chuàngyì zhēn dàdǎn! Huànzuò yǐqián dǎnxiǎo de wǒ kěndìng bù gǎn zhème shèjì.",
+            "english": "Did you notice these works turn thin paper into 3D structures—such bold creativity! Back when I was timid, I’d never have dared design like that."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "每个人长处不同嘛！从长远来看，敢于发挥自己强大的一面，哪怕认识还浅，慢慢也能越做越好。",
+            "pinyin": "Měi ge rén chángchù bùtóng ma! Cóng chángyuǎn lái kàn, gǎnyú fāhuī zìjǐ qiángdà de yímiàn, nǎpà rènshi hái qiǎn, mànmàn yě néng yuè zuò yuè hǎo.",
+            "english": "Everyone has different strengths! In the long run, daring to use your strong side—even if your understanding is still shallow—gradually lets you do better and better."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Using 长-compounds and 白 (\"in vain\"): 长处 / 长途 / 长远 / 白",
+          "explanation_en": "长处 = strong point/strength, 长途 = long-distance (长途旅行/电话), 从长远来看 = in the long run, 白 + verb = do something in vain.",
+          "pattern_hanzi": "发挥 + 长处 / 从 + 长远 + 来看 / 白 + <Verb> + 一趟",
+          "pattern_pinyin": "fāhuī + chángchù / cóng + chángyuǎn + lái kàn / bái + <Verb> + yí tàng",
+          "pattern_pseudo_translation": "use + strength / from + long-term + view / in vain + <Verb> + a trip",
+          "examples": [
+            {
+              "hanzi": "出门前先查好营业时间，免得白跑一趟。",
+              "pinyin": "Chūmén qián xiān cháhǎo yíngyè shíjiān, miǎnde bái pǎo yí tàng.",
+              "english": "Check opening hours before going out so you don’t make a wasted trip."
+            },
+            {
+              "hanzi": "从长远来看，多读书对培养独立思考很有帮助。",
+              "pinyin": "Cóng chángyuǎn lái kàn, duō dúshū duì péiyǎng dúlì sīkǎo hěn yǒu bāngzhù.",
+              "english": "In the long run, reading more helps cultivate independent thinking."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Contrasting 大胆 vs. 胆小 and 薄 vs. 浅",
+          "explanation_en": "大胆 = bold/daring, 胆小 = timid, 薄 (báo) = thin (paper/cloth/ice), 浅 = shallow (water/color/understanding).",
+          "pattern_hanzi": "大胆 + 尝试 / 性格 + 胆小 / 浅 + <Color / Water>",
+          "pattern_pinyin": "dàdǎn + chángshì / xìnggé + dǎnxiǎo / qiǎn + <Color / Water>",
+          "pattern_pseudo_translation": "boldly + try / personality + timid / shallow or light + <Color / Water>",
+          "examples": [
+            {
+              "hanzi": "他以前有点儿胆小，现在已经能大胆上台发言了。",
+              "pinyin": "Tā yǐqián yǒudiǎnr dǎnxiǎo, xiànzài yǐjīng néng dàdǎn shàngtái fāyán le.",
+              "english": "He used to be a bit timid, and now can boldly speak on stage."
+            },
+            {
+              "hanzi": "这条河水很浅，穿着薄外套站在岸边风吹着刚好。",
+              "pinyin": "Zhè tiáo hé shuǐ hěn qiǎn, chuānzhe báo wàitào zhàn zài ànbiān fēng chuīzhe gānghǎo.",
+              "english": "The water in this river is shallow; standing on the bank in a thin jacket feels just right in the breeze."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 暗, 大批, 大型, 高大, 巨大, 宽, and 强大.",
+        "model": {
+          "hanzi": "那座高大的体育馆能容纳大批观众。",
+          "pinyin": "Nà zuò gāodà de tǐyùguǎn néng róngnà dàpī guānzhòng.",
+          "english": "That tall stadium can hold large crowds of spectators."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say the street is wide, yet at night the alley looks a bit dark.",
+            "model_answer": {
+              "hanzi": "大马路很宽，但晚上小巷里光线有点儿暗。",
+              "pinyin": "Dàmǎlù hěn kuān, dàn wǎnshang xiǎoxiàng lǐ guāngxiàn yǒudiǎnr àn.",
+              "english": "The main road is wide, yet at night the lighting in the alley is a bit dim."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say this large enterprise has strong R&D capability and huge influence.",
+            "model_answer": {
+              "hanzi": "这家大型企业拥有强大的研发实力和巨大影响力。",
+              "pinyin": "Zhè jiā dàxíng qǐyè yōngyǒu qiángdà de yánfā shílì hé jùdà yǐngxiǎnglì.",
+              "english": "This large enterprise has strong R&D capability and huge influence."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say after a long-distance flight, drink more water to rest well.",
+            "model_answer": {
+              "hanzi": "坐完长途飞机以后，多喝水好好休息。",
+              "pinyin": "Zuòwán chángtú fēijī yǐhòu, duō hēshuǐ hǎohǎo xiūxi.",
+              "english": "After a long-distance flight, drink more water and rest well."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Knowing Your Strengths Beats Copying Others",
+        "paragraphs": [
+          {
+            "hanzi": "每个人都有自己的长处和短处。有的人性格大胆，适合当众演讲或开拓新业务；有的人相对谨慎甚至有点儿胆小，却往往在细致的分析工作中表现出强大的耐心。",
+            "pinyin": "Měi ge rén dōu yǒu zìjǐ de chángchù hé duǎnchù. Yǒude rén xìnggé dàdǎn, shìhé dāngzhòng yǎnjiǎng huò kāituò xīn yèwù; yǒude rén xiāngduì jǐnshèn shènzhì yǒudiǎnr dǎnxiǎo, què wǎngwǎng zài xìzhì de fēnxī gōngzuò zhōng biǎoxiàn chū qiángdà de nàixīn.",
+            "english": "Everyone has their own strengths and shortcomings. Some people are bold by nature, suited to public speaking or pioneering new business; others are relatively cautious or even a bit timid, yet often show strong patience in detailed analytical work."
+          },
+          {
+            "hanzi": "从长远来看，盲目模仿别人只会白费力气。哪怕自己现在的积累还浅，只要找准方向、把薄弱之处一点点补齐，同样能在大型项目中发挥巨大作用，走好属于自己的长途。",
+            "pinyin": "Cóng chángyuǎn lái kàn, mángmù mófǎng biérén zhǐ huì báifèi lìqi. Nǎpà zìjǐ xiànzài de jīlěi hái qiǎn, zhǐyào zhǎozhǔn fāngxiàng, bǎ bóruò zhī chù yìdiǎndiǎn bǔqí, tóngyàng néng zài dàxíng xiàngmù zhōng fāhuī jùdà zuòyòng, zǒuhǎo shǔyú zìjǐ de chángtú.",
+            "english": "In the long run, blindly imitating others only wastes effort. Even if your current accumulation is still shallow, as long as you find your direction and fill in weak spots bit by bit, you can equally play a huge role in major projects and walk your own long road well."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What do cautious or slightly timid people often show in detailed analytical work?",
+            "answer_en": "Strong patience (强大的耐心)."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "Why does paragraph 2 say you shouldn’t blindly imitate others?",
+            "answer_en": "Because in the long run, blindly imitating others only wastes effort (只会白费力气)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe a time you were bold or avoided a wasted trip using 大胆, 胆小, or 白.",
+          "model_answer": {
+            "hanzi": "以前我很胆小不敢用中文点菜，后来大胆试了一次，发现一点儿也不难，之前的担心都白担心了。",
+            "pinyin": "Yǐqián wǒ hěn dǎnxiǎo bù gǎn yòng Zhōngwén diǎncài, hòulái dàdǎn shì le yí cì, fāxiàn yìdiǎnr yě bù nán, zhīqián de dānxīn dōu bái dānxīn le.",
+            "english": "Before I was too timid to order food in Chinese; later I boldly tried once, found it wasn’t hard at all, and realized my previous worries were all in vain."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Talk about your strengths and long-term plans using 长处, 长远, and 强大.",
+          "model_answer": {
+            "hanzi": "我的长处是做事有耐心，从长远来看，只要坚持把基础打牢，内心就会变得越来越强大。",
+            "pinyin": "Wǒ de chángchù shì zuòshì yǒu nàixīn, cóng chángyuǎn lái kàn, zhǐyào jiānchí bǎ jīchǔ dǎláo, nèixīn jiù huì biànde yuèláiyuè qiángdà.",
+            "english": "My strength is patience in my work; in the long run, as long as I keep building a solid foundation, my inner self will grow stronger."
+          }
+        }
+      ],
+      "common_pitfall": "薄 is báo (2nd tone) in spoken Mandarin for \"thin\" (薄纸, 薄衣服), and bó (2nd tone) in literary compounds (薄弱, 单薄).",
+      "pronunciation_focus": "长处 (chángchù) moves from 2nd to 4th tone; 大批 (dàpī) moves from 4th to 1st tone.",
+      "review": {
+        "can_do": [
+          "Contrast 大胆 and 胆小, 宽 and 浅, 薄 and 暗.",
+          "Use 长处, 长途, 长远, and 白 (in vain).",
+          "Use 高大, 巨大, 大批, 大型, and 强大."
+        ],
+        "entry_ids": [
+          2009,
+          2012,
+          2019,
+          2108,
+          2112,
+          2113,
+          2218,
+          2225,
+          2229,
+          2243,
+          2386,
+          2483,
+          2636,
+          2677,
+          2867,
+          2869
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk5-physical-traits-and-textures--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-physical-traits-and-textures--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-physical-traits-and-textures--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-physical-traits-and-textures--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Using 长-compounds and 白 (\"in vain\"): 长处 / 长途 / 长远 / 白",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk5-physical-traits-and-textures--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Contrasting 大胆 vs. 胆小 and 薄 vs. 浅",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-physical-traits-and-textures--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-physical-traits-and-textures--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say the street is wide, yet at night the alley looks a bit dark.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk5-physical-traits-and-textures--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say this large enterprise has strong R&D capability and huge influence.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk5-physical-traits-and-textures--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say after a long-distance flight, drink more water to rest well.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-physical-traits-and-textures--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-physical-traits-and-textures--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What do cautious or slightly timid people often show in detailed analytical work?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk5-physical-traits-and-textures--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: Why does paragraph 2 say you shouldn’t blindly imitate others?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-physical-traits-and-textures--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-physical-traits-and-textures--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe a time you were bold or avoided a wasted trip using 大胆, 胆小, or 白.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk5-physical-traits-and-textures--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Talk about your strengths and long-term plans using 长处, 长远, and 强大.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-physical-traits-and-textures--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-physical-traits-and-textures--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-physical-traits-and-textures--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-physical-traits-and-textures--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk5-physical-traits-and-textures--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk5-physical-traits-and-textures--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"strong point / strength\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk5-physical-traits-and-textures--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which adjective means \"timid / cowardly\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk5-physical-traits-and-textures--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which adjective means \"shallow / light (color)\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk5-physical-traits-and-textures--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk5-physical-traits-and-textures--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

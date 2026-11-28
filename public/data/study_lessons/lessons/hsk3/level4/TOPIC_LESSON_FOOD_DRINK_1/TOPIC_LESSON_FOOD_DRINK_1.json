@@ -1,0 +1,1603 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-ingredients-flavors-and-cooking",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Ingredients, Flavors & Cooking",
+    "subtitle": "Restaurants, snacks, tea, fruit, and flavors",
+    "description": "Talk about restaurants, chefs, snacks, drinks like tea and juice, and flavors like bitter and spicy.",
+    "slug": "hsk4-ingredients-flavors-and-cooking"
+  },
+  "classification": {
+    "primary_topic_id": "food-drink",
+    "topic_ids": [
+      "food-drink"
+    ],
+    "tags": [
+      "dining",
+      "snacks",
+      "drinks"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Name dining places and staff: 餐厅, 厨师, 快餐, and 美食.",
+    "Name snacks, fruit, and food products: 饼干, 零食, 馒头, 葡萄, 巧克力, and 食品.",
+    "Talk about drinks and flavors: 白酒, 葡萄酒, 茶叶, 果汁, 汽水, 苦, and 辣."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "不": "Characters:不",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "么": "Characters:么",
+    "也": "Characters:也",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "些": "Characters:些",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "份": "Characters:份",
+    "会": "Characters:会",
+    "传": "Characters:传",
+    "但": "Characters:但",
+    "位": "Characters:位",
+    "体": "Characters:体",
+    "你": "Characters:你",
+    "候": "Characters:候",
+    "做": "Characters:做",
+    "健": "Characters:健",
+    "偶": "Characters:偶",
+    "儿": "Characters:儿",
+    "克": "Characters:克",
+    "养": "Characters:养",
+    "冰": "Characters:冰",
+    "分": "Characters:分",
+    "别": "Characters:别",
+    "力": "Characters:力",
+    "包": "Characters:包",
+    "午": "Characters:午",
+    "单": "Characters:单",
+    "卖": "Characters:卖",
+    "厅": "Characters:厅",
+    "厨": "Characters:厨",
+    "去": "Characters:去",
+    "友": "Characters:友",
+    "另": "Characters:另",
+    "可": "Characters:可",
+    "叶": "Characters:叶",
+    "吃": "Characters:吃",
+    "各": "Characters:各",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "味": "Characters:味",
+    "和": "Characters:和",
+    "咖": "Characters:咖",
+    "咱": "Characters:咱",
+    "品": "Characters:品",
+    "哪": "Characters:哪",
+    "商": "Characters:商",
+    "啡": "Characters:啡",
+    "喜": "Characters:喜",
+    "喝": "Characters:喝",
+    "四": "Characters:四",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "城": "Characters:城",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "头": "Characters:头",
+    "奶": "Characters:奶",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妹": "Characters:妹",
+    "子": "Characters:子",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "尔": "Characters:尔",
+    "川": "Characters:川",
+    "巧": "Characters:巧",
+    "市": "Characters:市",
+    "师": "Characters:师",
+    "带": "Characters:带",
+    "常": "Characters:常",
+    "干": "Characters:干",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "康": "Characters:康",
+    "当": "Characters:当",
+    "很": "Characters:很",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "忙": "Characters:忙",
+    "快": "Characters:快",
+    "怕": "Characters:怕",
+    "想": "Characters:想",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "才": "Characters:才",
+    "把": "Characters:把",
+    "提": "Characters:提",
+    "放": "Characters:放",
+    "料": "Characters:料",
+    "新": "Characters:新",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "更": "Characters:更",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "来": "Characters:来",
+    "杯": "Characters:杯",
+    "果": "Characters:果",
+    "校": "Characters:校",
+    "桌": "Characters:桌",
+    "榨": "Characters:榨",
+    "欢": "Characters:欢",
+    "水": "Characters:水",
+    "汁": "Characters:汁",
+    "汽": "Characters:汽",
+    "没": "Characters:没",
+    "油": "Characters:油",
+    "泡": "Characters:泡",
+    "炸": "Characters:炸",
+    "点": "Characters:点",
+    "热": "Characters:热",
+    "爷": "Characters:爷",
+    "爸": "Characters:爸",
+    "物": "Characters:物",
+    "特": "Characters:特",
+    "瓶": "Characters:瓶",
+    "甜": "Characters:甜",
+    "白": "Characters:白",
+    "的": "Characters:的",
+    "盐": "Characters:盐",
+    "盒": "Characters:盒",
+    "看": "Characters:看",
+    "礼": "Characters:礼",
+    "种": "Characters:种",
+    "稍": "Characters:稍",
+    "箱": "Characters:箱",
+    "糖": "Characters:糖",
+    "给": "Characters:给",
+    "统": "Characters:统",
+    "美": "Characters:美",
+    "者": "Characters:者",
+    "能": "Characters:能",
+    "苦": "Characters:苦",
+    "茶": "Characters:茶",
+    "药": "Characters:药",
+    "菜": "Characters:菜",
+    "萄": "Characters:萄",
+    "营": "Characters:营",
+    "葡": "Characters:葡",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "超": "Characters:超",
+    "越": "Characters:越",
+    "身": "Characters:身",
+    "轻": "Characters:轻",
+    "辣": "Characters:辣",
+    "过": "Characters:过",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "送": "Characters:送",
+    "道": "Characters:道",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "酒": "Characters:酒",
+    "醒": "Characters:醒",
+    "里": "Characters:里",
+    "附": "Characters:附",
+    "除": "Characters:除",
+    "零": "Characters:零",
+    "需": "Characters:需",
+    "非": "Characters:非",
+    "食": "Characters:食",
+    "餐": "Characters:餐",
+    "饭": "Characters:饭",
+    "饮": "Characters:饮",
+    "饼": "Characters:饼",
+    "馆": "Characters:馆",
+    "馒": "Characters:馒",
+    "鲜": "Characters:鲜"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "HSK 4 food, beverage, snack, and flavor vocabulary.",
+      "focus": "Contrast 白酒 (strong Chinese grain liquor) with 葡萄酒 (grape wine), and 辣 (spicy) with 苦 (bitter)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1009",
+          "hanzi": "白酒",
+          "pinyin": "báijiǔ",
+          "meaning_en": "baijiu; Chinese liquor",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1009-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喝白酒吗？",
+              "pinyin": "Nǐ hē báijiǔ ma?",
+              "english": "Do you drink baijiu?",
+              "teaching_note": "Short Anki-focused spoken use of 白酒; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1009-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他晚饭时喝了一点儿白酒。",
+              "pinyin": "Tā wǎnfàn shí hē le yìdiǎnr báijiǔ.",
+              "english": "He drank a little baijiu at dinner.",
+              "teaching_note": "Plain descriptive or narrative use of 白酒; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1009
+            }
+          ]
+        },
+        {
+          "id": "w-1038",
+          "hanzi": "饼干",
+          "pinyin": "bǐnggān",
+          "meaning_en": "biscuit; cookie",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1038-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "想吃饼干吗？",
+              "pinyin": "Xiǎng chī bǐnggān ma?",
+              "english": "Want a cookie?",
+              "teaching_note": "Short Anki-focused spoken use of 饼干; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1038-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "桌子上有一包饼干。",
+              "pinyin": "Zhuōzi shàng yǒu yì bāo bǐnggān.",
+              "english": "There is a box of cookies on the table.",
+              "teaching_note": "Plain descriptive or narrative use of 饼干; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1038
+            }
+          ]
+        },
+        {
+          "id": "w-1064",
+          "hanzi": "餐厅",
+          "pinyin": "cāntīng",
+          "meaning_en": "restaurant; dining hall",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1064-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "餐厅在哪儿？",
+              "pinyin": "Cāntīng zài nǎr?",
+              "english": "Where is the restaurant?",
+              "teaching_note": "Short Anki-focused spoken use of 餐厅; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1064-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家餐厅的饭很好吃。",
+              "pinyin": "Zhè jiā cāntīng de fàn hěn hǎochī.",
+              "english": "The food at this restaurant is tasty.",
+              "teaching_note": "Plain descriptive or narrative use of 餐厅; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1064
+            }
+          ]
+        },
+        {
+          "id": "w-1067",
+          "hanzi": "茶叶",
+          "pinyin": "cháyè",
+          "meaning_en": "tea leaves",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1067-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "茶叶在哪里买？",
+              "pinyin": "Cháyè zài nǎlǐ mǎi?",
+              "english": "Where can I buy tea leaves?",
+              "teaching_note": "Short Anki-focused spoken use of 茶叶; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1067-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他给朋友买了些茶叶。",
+              "pinyin": "Tā gěi péngyou mǎi le xiē cháyè.",
+              "english": "He bought his friend some tea leaves.",
+              "teaching_note": "Plain descriptive or narrative use of 茶叶; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1067
+            }
+          ]
+        },
+        {
+          "id": "w-1094",
+          "hanzi": "厨师",
+          "pinyin": "chúshī",
+          "meaning_en": "chef; cook",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1094-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你是厨师吗？",
+              "pinyin": "Nǐ shì chúshī ma?",
+              "english": "Are you a chef?",
+              "teaching_note": "Short Anki-focused spoken use of 厨师; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1094-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这位厨师做的菜很好吃。",
+              "pinyin": "Zhè wèi chúshī zuò de cài hěn hǎochī.",
+              "english": "The food this chef makes is delicious.",
+              "teaching_note": "Plain descriptive or narrative use of 厨师; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1094
+            }
+          ]
+        },
+        {
+          "id": "w-1281",
+          "hanzi": "果汁",
+          "pinyin": "guǒzhī",
+          "meaning_en": "fruit juice",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1281-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "来点果汁吧！",
+              "pinyin": "Lái diǎn guǒzhī ba!",
+              "english": "Let’s have some juice!",
+              "teaching_note": "Short Anki-focused spoken use of 果汁; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1281-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他早餐喝了果汁。",
+              "pinyin": "Tā zǎocān hē le guǒzhī.",
+              "english": "He drank juice with breakfast.",
+              "teaching_note": "Plain descriptive or narrative use of 果汁; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1281
+            }
+          ]
+        },
+        {
+          "id": "w-1441",
+          "hanzi": "苦",
+          "pinyin": "kǔ",
+          "meaning_en": "bitter; hardship",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1441-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "咖啡太苦了。",
+              "pinyin": "Kāfēi tài kǔ le.",
+              "english": "The coffee is too bitter.",
+              "teaching_note": "Short Anki-focused spoken use of 苦; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1441-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这种药味道很苦。",
+              "pinyin": "Zhè zhǒng yào wèidào hěn kǔ.",
+              "english": "This medicine tastes very bitter.",
+              "teaching_note": "Plain descriptive or narrative use of 苦; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1441
+            }
+          ]
+        },
+        {
+          "id": "w-1442",
+          "hanzi": "快餐",
+          "pinyin": "kuàicān",
+          "meaning_en": "fast food",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1442-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "去吃快餐吧。",
+              "pinyin": "Qù chī kuàicān ba.",
+              "english": "Let's get fast food.",
+              "teaching_note": "Short Anki-focused spoken use of 快餐; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1442-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他中午在商场吃快餐。",
+              "pinyin": "Tā zhōngwǔ zài shāngchǎng chī kuàicān.",
+              "english": "He eats fast food at the mall at noon.",
+              "teaching_note": "Plain descriptive or narrative use of 快餐; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1442
+            }
+          ]
+        },
+        {
+          "id": "w-1449",
+          "hanzi": "辣",
+          "pinyin": "là",
+          "meaning_en": "spicy",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1449-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "太辣了！",
+              "pinyin": "Tài là le!",
+              "english": "It's too spicy!",
+              "teaching_note": "Short Anki-focused spoken use of 辣; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1449-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家饭馆的菜有点儿辣。",
+              "pinyin": "Zhè jiā fànguǎn de cài yǒudiǎnr là.",
+              "english": "The food at this restaurant is a bit spicy.",
+              "teaching_note": "Plain descriptive or narrative use of 辣; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1449
+            }
+          ]
+        },
+        {
+          "id": "w-1478",
+          "hanzi": "零食",
+          "pinyin": "língshí",
+          "meaning_en": "snacks",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1478-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "买点儿零食吧。",
+              "pinyin": "Mǎi diǎn r língshí ba.",
+              "english": "Let's buy some snacks.",
+              "teaching_note": "Short Anki-focused spoken use of 零食; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1478-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "孩子们喜欢带零食去学校。",
+              "pinyin": "Háizi men xǐhuan dài língshí qù xuéxiào.",
+              "english": "The children like taking snacks to school.",
+              "teaching_note": "Plain descriptive or narrative use of 零食; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1478
+            }
+          ]
+        },
+        {
+          "id": "w-1495",
+          "hanzi": "馒头",
+          "pinyin": "mántou",
+          "meaning_en": "steamed bun (mantou)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1495-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "馒头好吃吗？",
+              "pinyin": "Mántou hǎochī ma?",
+              "english": "Does the steamed bun taste good?",
+              "teaching_note": "Short Anki-focused spoken use of 馒头; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1495-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他早餐吃了两个馒头。",
+              "pinyin": "Tā zǎocān chī le liǎng ge mántou.",
+              "english": "He ate two steamed buns for breakfast.",
+              "teaching_note": "Plain descriptive or narrative use of 馒头; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1495
+            }
+          ]
+        },
+        {
+          "id": "w-1504",
+          "hanzi": "美食",
+          "pinyin": "měishí",
+          "meaning_en": "delicious food; cuisine",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1504-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "去吃美食吧！",
+              "pinyin": "Qù chī měishí ba!",
+              "english": "Let's go eat something delicious!",
+              "teaching_note": "Short Anki-focused spoken use of 美食; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1504-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个城市有很多美食。",
+              "pinyin": "Zhège chéngshì yǒu hěn duō měishí.",
+              "english": "This city has lots of great food.",
+              "teaching_note": "Plain descriptive or narrative use of 美食; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1504
+            }
+          ]
+        },
+        {
+          "id": "w-1559",
+          "hanzi": "葡萄",
+          "pinyin": "pútao",
+          "meaning_en": "grape",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1559-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "葡萄甜吗？",
+              "pinyin": "Pútao tián ma?",
+              "english": "Are the grapes sweet?",
+              "teaching_note": "Short Anki-focused spoken use of 葡萄; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1559-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这种葡萄很甜很好吃。",
+              "pinyin": "Zhè zhǒng pútao hěn tián hěn hǎochī.",
+              "english": "These grapes are sweet and tasty.",
+              "teaching_note": "Plain descriptive or narrative use of 葡萄; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1559
+            }
+          ]
+        },
+        {
+          "id": "w-1560",
+          "hanzi": "葡萄酒",
+          "pinyin": "pútaojiǔ",
+          "meaning_en": "wine (grape wine)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1560-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喝葡萄酒吗？",
+              "pinyin": "Nǐ hē pútaojiǔ ma?",
+              "english": "Do you drink wine?",
+              "teaching_note": "Short Anki-focused spoken use of 葡萄酒; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1560-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们晚饭时喝了葡萄酒。",
+              "pinyin": "Tāmen wǎnfàn shí hē le pútaojiǔ.",
+              "english": "They drank wine with dinner.",
+              "teaching_note": "Plain descriptive or narrative use of 葡萄酒; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1560
+            }
+          ]
+        },
+        {
+          "id": "w-1573",
+          "hanzi": "汽水",
+          "pinyin": "qìshuǐ",
+          "meaning_en": "soda; soft drink",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1573-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "有汽水吗？",
+              "pinyin": "Yǒu qìshuǐ ma?",
+              "english": "Do you have soda?",
+              "teaching_note": "Short Anki-focused spoken use of 汽水; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1573-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "孩子们喜欢喝冰汽水。",
+              "pinyin": "Háizi men xǐhuan hē bīng qìshuǐ.",
+              "english": "Children like drinking cold soda.",
+              "teaching_note": "Plain descriptive or narrative use of 汽水; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1573
+            }
+          ]
+        },
+        {
+          "id": "w-1583",
+          "hanzi": "巧克力",
+          "pinyin": "qiǎokèlì",
+          "meaning_en": "chocolate",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1583-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "要吃巧克力吗？",
+              "pinyin": "Yào chī qiǎokèlì ma?",
+              "english": "Want some chocolate?",
+              "teaching_note": "Short Anki-focused spoken use of 巧克力; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1583-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她买了一包巧克力。",
+              "pinyin": "Tā mǎi le yì bāo qiǎokèlì.",
+              "english": "She bought a box of chocolates.",
+              "teaching_note": "Plain descriptive or narrative use of 巧克力; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1583
+            }
+          ]
+        },
+        {
+          "id": "w-1663",
+          "hanzi": "食品",
+          "pinyin": "shípǐn",
+          "meaning_en": "food products",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1663-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里卖食品吗？",
+              "pinyin": "Zhèlǐ mài shípǐn ma?",
+              "english": "Do they sell food here?",
+              "teaching_note": "Short Anki-focused spoken use of 食品; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1663-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这些食品需要放在冰箱里。",
+              "pinyin": "Zhèxiē shípǐn xūyào fàng zài bīngxiāng lǐ.",
+              "english": "These food products need refrigeration.",
+              "teaching_note": "Plain descriptive or narrative use of 食品; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1663
+            }
+          ]
+        },
+        {
+          "id": "w-0545",
+          "hanzi": "菜单",
+          "pinyin": "càidān",
+          "meaning_en": "menu",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0545-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "给我看看菜单吧。",
+              "pinyin": "gěi wǒ kàn kàn càidān ba.",
+              "english": "Let me see the menu.",
+              "teaching_note": "Short everyday spoken use of 菜单."
+            },
+            {
+              "id": "ex-0545-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "菜单上有很多中国菜。",
+              "pinyin": "càidān shàng yǒu hěn duō Zhōngguó cài.",
+              "english": "There are many Chinese dishes on the menu.",
+              "teaching_note": "Simple descriptive or narrative use of 菜单."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 545
+            }
+          ]
+        },
+        {
+          "id": "w-0720",
+          "hanzi": "酒",
+          "pinyin": "jiǔ",
+          "meaning_en": "alcoholic drink; liquor",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0720-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喝酒吗？",
+              "pinyin": "nǐ hē jiǔ ma?",
+              "english": "Do you drink alcohol?",
+              "teaching_note": "Short everyday spoken use of 酒."
+            },
+            {
+              "id": "ex-0720-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "爸爸今天没有喝酒。",
+              "pinyin": "bàba jīntiān méiyǒu hē jiǔ.",
+              "english": "Dad didn't drink alcohol today.",
+              "teaching_note": "Simple descriptive or narrative use of 酒."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 720
+            }
+          ]
+        },
+        {
+          "id": "w-0938",
+          "hanzi": "饮料",
+          "pinyin": "yǐnliào",
+          "meaning_en": "drink; beverage",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0938-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你要什么饮料？",
+              "pinyin": "nǐ yào shénme yǐnliào?",
+              "english": "What drink would you like?",
+              "teaching_note": "Short everyday spoken use of 饮料."
+            },
+            {
+              "id": "ex-0938-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "饭馆里有很多种饮料。",
+              "pinyin": "fànguǎn lǐ yǒu hěn duō zhǒng yǐnliào.",
+              "english": "The restaurant offers many kinds of drinks.",
+              "teaching_note": "Simple descriptive or narrative use of 饮料."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 938
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 白酒 (báijiǔ)",
+        "explanation": "白酒 (báijiǔ) means “baijiu; Chinese liquor” (noun).",
+        "example_id": "ex-1009-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 饼干 (bǐnggān)",
+        "explanation": "饼干 (bǐnggān) means “biscuit; cookie” (noun).",
+        "example_id": "ex-1038-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1009-1",
+      "ex-1038-1",
+      "ex-1064-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What two traditional items are mentioned alongside modern supermarket foods?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Steamed buns (馒头) and tea leaves (茶叶).",
+          "explanation": "The first paragraph says 除了传统的馒头和茶叶."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 餐厅 or 厨师 and 辣 or 零食.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "这家餐厅的厨师很会做辣菜，饭后还送了小饼干当零食。",
+          "explanation": "Use food and flavor vocabulary naturally."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"chef / cook\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "餐厅",
+              "pinyin": "cāntīng",
+              "meaning_en": "restaurant"
+            },
+            {
+              "id": "b",
+              "hanzi": "厨师",
+              "pinyin": "chúshī",
+              "meaning_en": "chef"
+            },
+            {
+              "id": "c",
+              "hanzi": "快餐",
+              "pinyin": "kuàicān",
+              "meaning_en": "fast food"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "厨师 means chef or cook."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which adjective means \"spicy\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "苦",
+              "pinyin": "kǔ",
+              "meaning_en": "bitter"
+            },
+            {
+              "id": "b",
+              "hanzi": "辣",
+              "pinyin": "là",
+              "meaning_en": "spicy"
+            },
+            {
+              "id": "c",
+              "hanzi": "甜",
+              "pinyin": "tián",
+              "meaning_en": "sweet"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "辣 means spicy."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which noun means \"grape wine\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "白酒",
+              "pinyin": "báijiǔ",
+              "meaning_en": "Chinese liquor"
+            },
+            {
+              "id": "b",
+              "hanzi": "葡萄酒",
+              "pinyin": "pútaojiǔ",
+              "meaning_en": "wine"
+            },
+            {
+              "id": "c",
+              "hanzi": "汽水",
+              "pinyin": "qìshuǐ",
+              "meaning_en": "soda"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "葡萄酒 means grape wine."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Ordering at a Sichuan Restaurant",
+        "context_en": "Two friends talk about spicy dishes, tea, and snacks at a restaurant.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "这家餐厅的厨师是四川人，他做的美食非常有名！",
+            "pinyin": "Zhè jiā cāntīng de chúshī shì Sìchuānrén, tā zuò de měishí fēicháng yǒumíng!",
+            "english": "The chef at this restaurant is from Sichuan—the dishes he makes are very famous!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "那菜一定很辣吧？我不太能吃辣，还是喝点儿果汁或者汽水吧。",
+            "pinyin": "Nà cài yídìng hěn là ba? Wǒ bú tài néng chī là, háishi hē diǎnr guǒzhī huòzhě qìshuǐ ba.",
+            "english": "Then the dishes must be very spicy, right? I can’t handle spicy food well, so I’ll drink some juice or soda."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "放心，也有不辣的菜和馒头！另外我爸还带了一瓶葡萄酒。",
+            "pinyin": "Fàngxīn, yě yǒu bú là de cài hé mántou! Lìngwài wǒ bà hái dài le yì píng pútaojiǔ.",
+            "english": "Don’t worry, there are non-spicy dishes and steamed buns too! Plus my dad brought a bottle of wine."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "太好了！吃完饭咱们还可以泡杯茶叶茶，配点儿饼干、葡萄和巧克力当零食。",
+            "pinyin": "Tài hǎo le! Chī wán fàn zánmen hái kěyǐ pào bēi cháyè chá, pèi diǎnr bǐnggān, pútao hé qiǎokèlì dāng língshí.",
+            "english": "Great! After dinner we can brew a cup of tea and pair it with biscuits, grapes, and chocolate as snacks."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Saying whether you can handle a flavor with 能吃 + 辣 / 苦",
+          "explanation_en": "Use 能吃 + flavor (辣, 苦) or 不怕 + flavor to say whether you handle spicy or bitter tastes.",
+          "pattern_hanzi": "<Person> + (不) + 能吃 + 辣 / 苦",
+          "pattern_pinyin": "<Person> + (bù) + néng chī + là / kǔ",
+          "pattern_pseudo_translation": "<Person> + (not) + able to eat + spicy / bitter",
+          "examples": [
+            {
+              "hanzi": "我妹妹特别能吃辣，越辣越喜欢。",
+              "pinyin": "Wǒ mèimei tèbié néng chī là, yuè là yuè xǐhuan.",
+              "english": "My younger sister can really handle spicy food—the spicier, the more she likes it."
+            },
+            {
+              "hanzi": "这种中药有点儿苦，不过对身体很好。",
+              "pinyin": "Zhè zhǒng Zhōngyào yǒudiǎnr kǔ, búguò duì shēntǐ hěn hǎo.",
+              "english": "This traditional medicine is a bit bitter, though it’s very good for your health."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Using snacks as treats with 当零食",
+          "explanation_en": "Use 把 + food + 当零食 (\"treat as a snack\") or 吃零食 (\"eat snacks\").",
+          "pattern_hanzi": "把 + <Food> + 当零食",
+          "pattern_pinyin": "bǎ + <Food> + dāng língshí",
+          "pattern_pseudo_translation": "treat + <Food> + as snack",
+          "examples": [
+            {
+              "hanzi": "小孩子喜欢把饼干和巧克力当零食。",
+              "pinyin": "Xiǎo háizi xǐhuan bǎ bǐnggān hé qiǎokèlì dāng língshí.",
+              "english": "Children like having biscuits and chocolate as snacks."
+            },
+            {
+              "hanzi": "平时少吃油炸食品和快餐，对健康更好。",
+              "pinyin": "Píngshí shǎo chī yóuzhá shípǐn hé kuàicān, duì jiànkāng gèng hǎo.",
+              "english": "Normally eating less fried food and fast food is better for health."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Talk about drinks, chefs, and restaurant meals.",
+        "model": {
+          "hanzi": "爷爷平时喜欢喝点儿白酒，奶奶更喜欢喝葡萄酒。",
+          "pinyin": "Yéye píngshí xǐhuan hē diǎnr báijiǔ, nǎinai gèng xǐhuan hē pútaojiǔ.",
+          "english": "Grandpa usually likes drinking a bit of baijiu, while Grandma prefers wine."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say you bought a box of good tea leaves as a gift.",
+            "model_answer": {
+              "hanzi": "我买了一盒好茶叶当礼物。",
+              "pinyin": "Wǒ mǎi le yì hé hǎo cháyè dāng lǐwù.",
+              "english": "I bought a box of good tea leaves as a gift."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say when busy you occasionally order fast food.",
+            "model_answer": {
+              "hanzi": "忙的时候我偶尔会点一份快餐。",
+              "pinyin": "Máng de shíhou wǒ ǒu’ěr huì diǎn yí fèn kuàicān.",
+              "english": "When busy I occasionally order a fast-food meal."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say fresh grape juice tastes very good.",
+            "model_answer": {
+              "hanzi": "新鲜榨的葡萄果汁很好喝。",
+              "pinyin": "Xīnxiān zhà de pútao guǒzhī hěn hǎohē.",
+              "english": "Freshly squeezed grape juice tastes very good."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Choosing Healthy Food Products",
+        "paragraphs": [
+          {
+            "hanzi": "如今超市里的食品越来越多，除了传统的馒头和茶叶，还有各种饼干、巧克力和果汁。",
+            "pinyin": "Rújīn chāoshì lǐ de shípǐn yuèláiyuè duō, chúle chuántǒng de mántou hé cháyè, hái yǒu gèzhǒng bǐnggān, qiǎokèlì hé guǒzhī.",
+            "english": "Nowadays there are more and more food products in supermarkets; besides traditional steamed buns and tea leaves, there are all kinds of biscuits, chocolate, and fruit juice."
+          },
+          {
+            "hanzi": "很多年轻人忙的时候喜欢吃快餐或者零食，但厨师和营养师都提醒大家：买零食或汽水时要看成分表，少糖少盐才健康。",
+            "pinyin": "Hěn duō niánqīngrén máng de shíhou xǐhuan chī kuàicān huòzhě língshí, dàn chúshī hé yíngyǎngshī dōu tíxǐng dàjiā: mǎi língshí huò qìshuǐ shí yào kàn chéngfènbiǎo, shǎo táng shǎo yán cái jiànkāng.",
+            "english": "Many young people like eating fast food or snacks when busy, but chefs and nutritionists remind everyone: when buying snacks or soda, check the ingredient list—less sugar and less salt is healthy."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What do many young people like to eat when they are busy?",
+            "answer_en": "Fast food or snacks."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What do chefs and nutritionists advise checking when buying snacks or soda?",
+            "answer_en": "The ingredient list, choosing less sugar and less salt."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Say what flavors and drinks you like or dislike using 辣, 苦, 果汁, or 茶叶.",
+          "model_answer": {
+            "hanzi": "我喜欢喝热茶，不太喝汽水，吃饭也喜欢稍微辣一点儿的菜。",
+            "pinyin": "Wǒ xǐhuan hē rè chá, bú tài hē qìshuǐ, chīfàn yě xǐhuan shāowēi là yìdiǎnr de cài.",
+            "english": "I like drinking hot tea, rarely drink soda, and enjoy slightly spicy dishes with meals."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Describe a restaurant or chef you like using 餐厅, 厨师, and 美食.",
+          "model_answer": {
+            "hanzi": "学校附近有一家小餐厅，那里的厨师做的各地美食都非常地道。",
+            "pinyin": "Xuéxiào fùjìn yǒu yì jiā xiǎo cāntīng, nàlǐ de chúshī zuò de gèdì měishí dōu fēicháng dìdao.",
+            "english": "Near school there is a small restaurant whose chef makes authentic regional dishes."
+          }
+        }
+      ],
+      "common_pitfall": "茶叶 refers to dry tea leaves (买一盒茶叶), whereas 茶 is the brewed drink (喝一杯茶).",
+      "pronunciation_focus": "葡萄 (pútao) and 馒头 (mántou) both end in neutral tones; 巧克力 (qiǎokèlì) moves from third to fourth to fourth tone.",
+      "review": {
+        "can_do": [
+          "Name restaurants, chefs, snacks, and drinks.",
+          "Describe bitter and spicy flavors.",
+          "Distinguish 茶叶 and 茶, 白酒 and 葡萄酒."
+        ],
+        "entry_ids": [
+          1009,
+          1038,
+          1064,
+          1067,
+          1094,
+          1281,
+          1441,
+          1442,
+          1449,
+          1478,
+          1495,
+          1504,
+          1559,
+          1560,
+          1573,
+          1583,
+          1663
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-ingredients-flavors-and-cooking--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-ingredients-flavors-and-cooking--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-ingredients-flavors-and-cooking--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-ingredients-flavors-and-cooking--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Saying whether you can handle a flavor with 能吃 + 辣 / 苦",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-ingredients-flavors-and-cooking--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Using snacks as treats with 当零食",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-ingredients-flavors-and-cooking--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-ingredients-flavors-and-cooking--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say you bought a box of good tea leaves as a gift.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-ingredients-flavors-and-cooking--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say when busy you occasionally order fast food.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-ingredients-flavors-and-cooking--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say fresh grape juice tastes very good.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-ingredients-flavors-and-cooking--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-ingredients-flavors-and-cooking--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What do many young people like to eat when they are busy?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-ingredients-flavors-and-cooking--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What do chefs and nutritionists advise checking when buying snacks or soda?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-ingredients-flavors-and-cooking--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-ingredients-flavors-and-cooking--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Say what flavors and drinks you like or dislike using 辣, 苦, 果汁, or 茶叶.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-ingredients-flavors-and-cooking--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Describe a restaurant or chef you like using 餐厅, 厨师, and 美食.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-ingredients-flavors-and-cooking--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-ingredients-flavors-and-cooking--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-ingredients-flavors-and-cooking--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-ingredients-flavors-and-cooking--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-ingredients-flavors-and-cooking--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-ingredients-flavors-and-cooking--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"chef / cook\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-ingredients-flavors-and-cooking--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which adjective means \"spicy\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-ingredients-flavors-and-cooking--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"grape wine\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-ingredients-flavors-and-cooking--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-ingredients-flavors-and-cooking--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

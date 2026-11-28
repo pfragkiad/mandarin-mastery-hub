@@ -1,0 +1,1312 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-dates-calendar",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Days, Months and Years",
+    "subtitle": "Dates, Calendar and Age",
+    "description": "Talk about today, yesterday and tomorrow, days of the week, years and age.",
+    "slug": "dates-calendar"
+  },
+  "classification": {
+    "primary_topic_id": "time-calendar",
+    "topic_ids": [
+      "time-calendar",
+      "numbers-quantities"
+    ],
+    "tags": [
+      "dates",
+      "calendar",
+      "age"
+    ],
+    "course_topic_refs": [],
+    "subtopic_ids": [],
+    "primary_subtopic_id": null
+  },
+  "learning_objectives": [
+    "Use day, month, year and week words.",
+    "Talk about last, this and next year.",
+    "Understand simple dates and ages."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "Beginner Mandarin learners",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "习": "Characters:习",
+    "了": "Characters:了",
+    "二": "Characters:二",
+    "五": "Characters:五",
+    "今": "Characters:今",
+    "他": "Characters:他",
+    "们": "Characters:们",
+    "休": "Characters:休",
+    "住": "Characters:住",
+    "八": "Characters:八",
+    "六": "Characters:六",
+    "几": "Characters:几",
+    "十": "Characters:十",
+    "午": "Characters:午",
+    "去": "Characters:去",
+    "友": "Characters:友",
+    "号": "Characters:号",
+    "吗": "Characters:吗",
+    "和": "Characters:和",
+    "四": "Characters:四",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "多": "Characters:多",
+    "天": "Characters:天",
+    "始": "Characters:始",
+    "子": "Characters:子",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "家": "Characters:家",
+    "小": "Characters:小",
+    "岁": "Characters:岁",
+    "市": "Characters:市",
+    "师": "Characters:师",
+    "年": "Characters:年",
+    "开": "Characters:开",
+    "影": "Characters:影",
+    "很": "Characters:很",
+    "息": "Characters:息",
+    "想": "Characters:想",
+    "我": "Characters:我",
+    "新": "Characters:新",
+    "日": "Characters:日",
+    "明": "Characters:明",
+    "星": "Characters:星",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "期": "Characters:期",
+    "李": "Characters:李",
+    "校": "Characters:校",
+    "汉": "Characters:汉",
+    "点": "Characters:点",
+    "班": "Characters:班",
+    "生": "Characters:生",
+    "电": "Characters:电",
+    "的": "Characters:的",
+    "看": "Characters:看",
+    "老": "Characters:老",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "语": "Characters:语",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "课": "Characters:课",
+    "超": "Characters:超",
+    "这": "Characters:这",
+    "里": "Characters:里",
+    "问": "Characters:问",
+    "雨": "Characters:雨",
+    "主": "Characters:主",
+    "份": "Characters:份",
+    "动": "Characters:动",
+    "时": "Characters:时",
+    "词": "Characters:词",
+    "间": "Characters:间"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Talk about today, yesterday and tomorrow, days of the week, years and age.",
+      "focus": "Use day, month, year and week words."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-076",
+          "hanzi": "号",
+          "pinyin": "hào",
+          "meaning_en": "number; date",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier",
+            "noun"
+          ],
+          "topic_ids": [
+            "time-calendar",
+            "numbers-quantities"
+          ],
+          "examples": [
+            {
+              "id": "ex-076-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "今天是十月十四号。",
+              "pinyin": "jīntiān shì shí yuè shísì hào.",
+              "english": "Today is October 14.",
+              "teaching_note": "号 is a common spoken way to state a day of the month; 月 identifies the month."
+            },
+            {
+              "id": "ex-076-2",
+              "style": "written",
+              "register": "written_dialogue",
+              "hanzi": "老师说：“十月五号不上课。”",
+              "pinyin": "lǎoshī shuō: “shí yuè wǔ hào bú shàngkè.”",
+              "english": "The teacher said, “There’s no class on October 5.”",
+              "teaching_note": "The day of the month uses hào in the teacher’s speech."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 76
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "time-calendar"
+        },
+        {
+          "id": "w-093",
+          "hanzi": "今年",
+          "pinyin": "jīnnián",
+          "meaning_en": "this year",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "examples": [
+            {
+              "id": "ex-093-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我今年在学汉语。",
+              "pinyin": "wǒ jīnnián zài xué Hànyǔ.",
+              "english": "I'm studying Chinese this year.",
+              "teaching_note": "今年 sets the time frame; 在学 marks learning in progress, rather than a finished action."
+            },
+            {
+              "id": "ex-093-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "今年学校有很多新学生。",
+              "pinyin": "jīnnián xuéxiào yǒu hěn duō xīn xuéshēng.",
+              "english": "There are many new students at the school this year.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 93
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "time-calendar"
+        },
+        {
+          "id": "w-094",
+          "hanzi": "今天",
+          "pinyin": "jīntiān",
+          "meaning_en": "today",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "examples": [
+            {
+              "id": "ex-094-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "今天我有汉语课。",
+              "pinyin": "jīntiān wǒ yǒu Hànyǔ kè.",
+              "english": "I have Chinese class today.",
+              "teaching_note": "今天 marks the current day; 汉语课 means Chinese-language class."
+            },
+            {
+              "id": "ex-094-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "今天下午我们不上课。",
+              "pinyin": "jīntiān xiàwǔ wǒmen bú shàngkè.",
+              "english": "We don't have class this afternoon.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 94
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "time-calendar"
+        },
+        {
+          "id": "w-128",
+          "hanzi": "明年",
+          "pinyin": "míngnián",
+          "meaning_en": "next year",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "examples": [
+            {
+              "id": "ex-128-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "明年我去中国。",
+              "pinyin": "míngnián wǒ qù Zhōngguó.",
+              "english": "Next year I will go to China.",
+              "teaching_note": "明年 places the trip next year; Chinese verbs do not change for future tense."
+            },
+            {
+              "id": "ex-128-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "明年学校有新的汉语课。",
+              "pinyin": "míngnián xuéxiào yǒu xīn de Hànyǔ kè.",
+              "english": "The school will have new Chinese-language classes next year.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 129
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "time-calendar"
+        },
+        {
+          "id": "w-129",
+          "hanzi": "明天",
+          "pinyin": "míngtiān",
+          "meaning_en": "tomorrow",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "examples": [
+            {
+              "id": "ex-129-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "明天我们去学校。",
+              "pinyin": "míngtiān wǒmen qù xuéxiào.",
+              "english": "Tomorrow we are going to school.",
+              "teaching_note": "明天 sets the time for a planned future action."
+            },
+            {
+              "id": "ex-129-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "明天上午八点开始上课。",
+              "pinyin": "míngtiān shàngwǔ bā diǎn kāishǐ shàngkè.",
+              "english": "Class starts at eight tomorrow morning.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 130
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "time-calendar"
+        },
+        {
+          "id": "w-149",
+          "hanzi": "年",
+          "pinyin": "nián",
+          "meaning_en": "year",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "classifier"
+          ],
+          "topic_ids": [
+            "time-calendar",
+            "numbers-quantities"
+          ],
+          "examples": [
+            {
+              "id": "ex-149-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "一年有十二个月。",
+              "pinyin": "yì nián yǒu shí'èr ge yuè.",
+              "english": "There are twelve months in a year.",
+              "teaching_note": "年 is a unit for a year; twelve months make one year."
+            },
+            {
+              "id": "ex-149-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "我们在这里住了两年。",
+              "pinyin": "wǒmen zài zhèlǐ zhù le liǎng nián.",
+              "english": "We have lived here for two years.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 149
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "time-calendar"
+        },
+        {
+          "id": "w-168",
+          "hanzi": "去年",
+          "pinyin": "qùnián",
+          "meaning_en": "last year",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "examples": [
+            {
+              "id": "ex-168-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "去年我在中国。",
+              "pinyin": "qùnián wǒ zài Zhōngguó.",
+              "english": "Last year I was in China.",
+              "teaching_note": "去年 is last year; the sentence reports a past location without verb inflection."
+            },
+            {
+              "id": "ex-168-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "去年我在这个学校学习。",
+              "pinyin": "qùnián wǒ zài zhège xuéxiào xuéxí.",
+              "english": "I studied at this school last year.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 168
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "time-calendar"
+        },
+        {
+          "id": "w-172",
+          "hanzi": "日",
+          "pinyin": "rì",
+          "meaning_en": "day; sun",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier",
+            "noun"
+          ],
+          "topic_ids": [
+            "time-calendar",
+            "numbers-quantities"
+          ],
+          "examples": [
+            {
+              "id": "ex-172-1",
+              "style": "conversational",
+              "register": "polite",
+              "hanzi": "请问，今天是十月十四日吗？",
+              "pinyin": "qǐngwèn, jīntiān shì shí yuè shísì rì ma?",
+              "english": "Excuse me, is today October 14?",
+              "teaching_note": "A polite question gives the date in a more formal style."
+            },
+            {
+              "id": "ex-172-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "今天是五月一日。",
+              "pinyin": "jīntiān shì wǔ yuè yī rì.",
+              "english": "Today is May 1.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 172
+            }
+          ],
+          "pos_note": "Day/date word; also a measure word for dates.",
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "time-calendar"
+        },
+        {
+          "id": "w-199",
+          "hanzi": "岁",
+          "pinyin": "suì",
+          "meaning_en": "years old",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "topic_ids": [
+            "time-calendar",
+            "numbers-quantities"
+          ],
+          "examples": [
+            {
+              "id": "ex-199-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我今年二十岁。",
+              "pinyin": "wǒ jīnnián èrshí suì.",
+              "english": "I am twenty years old this year.",
+              "teaching_note": "岁 expresses age; no 是 is used before the age number."
+            },
+            {
+              "id": "ex-199-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "这个孩子今年八岁。",
+              "pinyin": "zhège háizi jīnnián bā suì.",
+              "english": "This child is eight years old this year.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 199
+            }
+          ],
+          "pos_note": "Measure word for age.",
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "time-calendar"
+        },
+        {
+          "id": "w-207",
+          "hanzi": "天",
+          "pinyin": "tiān",
+          "meaning_en": "day; sky",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "classifier"
+          ],
+          "topic_ids": [
+            "time-calendar",
+            "numbers-quantities"
+          ],
+          "examples": [
+            {
+              "id": "ex-207-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我在这里住了三天。",
+              "pinyin": "wǒ zài zhèlǐ zhù le sān tiān.",
+              "english": "I stayed here for three days.",
+              "teaching_note": ""
+            },
+            {
+              "id": "ex-207-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "这个星期有三天不上课。",
+              "pinyin": "zhège xīngqī yǒu sān tiān bú shàngkè.",
+              "english": "We don't have class on three days this week.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 207
+            }
+          ],
+          "pos_note": "Day as a time noun; also a measure word for duration.",
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "time-calendar"
+        },
+        {
+          "id": "w-243",
+          "hanzi": "星期",
+          "pinyin": "xīngqī",
+          "meaning_en": "week",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "examples": [
+            {
+              "id": "ex-243-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "今天是星期三。",
+              "pinyin": "jīntiān shì xīngqī sān.",
+              "english": "Today is Wednesday.",
+              "teaching_note": "星期三 is Wednesday; weekdays are numbered from Monday as one."
+            },
+            {
+              "id": "ex-243-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "这个星期有三天汉语课。",
+              "pinyin": "zhège xīngqī yǒu sān tiān Hànyǔ kè.",
+              "english": "We have Chinese classes on three days this week.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 243
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "time-calendar"
+        },
+        {
+          "id": "w-244",
+          "hanzi": "星期日",
+          "pinyin": "xīngqīrì",
+          "meaning_en": "Sunday",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "examples": [
+            {
+              "id": "ex-244-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "星期日我休息。",
+              "pinyin": "xīngqīrì wǒ xiūxi.",
+              "english": "I rest on Sunday.",
+              "teaching_note": "星期日 is a standard way to say Sunday; 星期天 has the same meaning."
+            },
+            {
+              "id": "ex-244-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "学校星期日不上课。",
+              "pinyin": "xuéxiào xīngqīrì bú shàngkè.",
+              "english": "The school has no classes on Sundays.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 244
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "time-calendar"
+        },
+        {
+          "id": "w-245",
+          "hanzi": "星期天",
+          "pinyin": "xīngqītiān",
+          "meaning_en": "Sunday",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "examples": [
+            {
+              "id": "ex-245-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "星期天我们去超市。",
+              "pinyin": "xīngqītiān wǒmen qù chāoshì.",
+              "english": "We're going to the supermarket on Sunday.",
+              "teaching_note": ""
+            },
+            {
+              "id": "ex-245-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "这个星期天我们去看电影。",
+              "pinyin": "zhège xīngqītiān wǒmen qù kàn diànyǐng.",
+              "english": "We are going to watch a movie this Sunday.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 245
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "time-calendar"
+        },
+        {
+          "id": "w-269",
+          "hanzi": "月",
+          "pinyin": "yuè",
+          "meaning_en": "month; moon",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "examples": [
+            {
+              "id": "ex-269-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "下个月我去中国。",
+              "pinyin": "xià gè yuè wǒ qù Zhōngguó.",
+              "english": "I will go to China next month.",
+              "teaching_note": "下个月 means next month; no future-tense inflection is needed."
+            },
+            {
+              "id": "ex-269-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "明年五月我们去中国。",
+              "pinyin": "míngnián wǔ yuè wǒmen qù Zhōngguó.",
+              "english": "We are going to China next May.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 269
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "time-calendar"
+        },
+        {
+          "id": "w-297",
+          "hanzi": "昨天",
+          "pinyin": "zuótiān",
+          "meaning_en": "yesterday",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "examples": [
+            {
+              "id": "ex-297-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "昨天下雨了。",
+              "pinyin": "zuótiān xià yǔ le.",
+              "english": "It rained yesterday.",
+              "teaching_note": "昨天 places a completed rain event on the previous day."
+            },
+            {
+              "id": "ex-297-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "昨天上午我在学校上课。",
+              "pinyin": "zuótiān shàngwǔ wǒ zài xuéxiào shàngkè.",
+              "english": "I had class at school yesterday morning.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 297
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "time-calendar"
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "g-269",
+        "title": "Naming months",
+        "explanation": "The month follows the number in a date expression.",
+        "example_id": "ex-269-1"
+      },
+      {
+        "id": "g-93",
+        "title": "Reference years",
+        "explanation": "Calendar expressions distinguish this, last and next year.",
+        "example_id": "ex-093-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-076-1",
+      "ex-076-2",
+      "ex-093-1",
+      "ex-093-2"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "q-08-1",
+          "kind": "selection",
+          "prompt": "Which expression means “number”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "星期",
+              "pinyin": "xīngqī"
+            },
+            {
+              "id": "b",
+              "hanzi": "号",
+              "pinyin": "hào"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "The correct vocabulary entry means “number; date”."
+        },
+        {
+          "id": "q-08-2",
+          "kind": "selection",
+          "prompt": "Which expression means “day”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "日",
+              "pinyin": "rì"
+            },
+            {
+              "id": "b",
+              "hanzi": "星期日",
+              "pinyin": "xīngqīrì"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "The correct vocabulary entry means “day; sun”."
+        },
+        {
+          "id": "q-08-3",
+          "kind": "selection",
+          "prompt": "Which expression means “yesterday”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "星期天",
+              "pinyin": "xīngqītiān"
+            },
+            {
+              "id": "b",
+              "hanzi": "昨天",
+              "pinyin": "zuótiān"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "The correct vocabulary entry means “yesterday”."
+        },
+        {
+          "id": "q-08-4",
+          "kind": "comprehension",
+          "prompt": "In the example “今天是十月十四号。” (jīntiān shì shí yuè shísì hào.), what is happening?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Today is October 14.",
+          "explanation": "Use the complete sentence meaning as your guide."
+        },
+        {
+          "id": "q-08-5",
+          "kind": "production",
+          "prompt": "Write this in Mandarin: The teacher said, “There’s no class on October 5.”",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "老师说：“十月五号不上课。” (lǎoshī shuō: “shí yuè wǔ hào bú shàngkè.”)",
+          "explanation": "Compare your answer with the example and its tone-marked pinyin."
+        },
+        {
+          "id": "applied-reading-1",
+          "kind": "comprehension",
+          "prompt": "Reading comprehension: What does Xiao Li want to do on Saturday?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Watch a movie with a friend.",
+          "explanation": "Check against the connected reading passage, not the vocabulary cards."
+        },
+        {
+          "id": "applied-reading-2",
+          "kind": "comprehension",
+          "prompt": "Reading comprehension: What will he do on Sunday?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Study at home.",
+          "explanation": "Check against the connected reading passage, not the vocabulary cards."
+        },
+        {
+          "id": "applied-speaking-1",
+          "kind": "production",
+          "prompt": "Say this aloud: Ask someone what day of the week it is.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "今天星期几？ (Jīntiān xīngqī jǐ?) — What day is today?",
+          "explanation": "Illustrative answer. Other natural responses may be correct."
+        },
+        {
+          "id": "applied-speaking-2",
+          "kind": "production",
+          "prompt": "Say this aloud: Say what day you will study.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "我星期六学习汉语。 (Wǒ xīngqī liù xuéxí Hànyǔ.) — I study Chinese on Saturday.",
+          "explanation": "Illustrative answer. Other natural responses may be correct."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "vocabulary_display": "reference_only",
+      "dialogue": {
+        "title": "Days, Months and Years",
+        "context_en": "Make a simple plan by naming today, tomorrow and the date.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "今天星期几？",
+            "pinyin": "Jīntiān xīngqī jǐ?",
+            "english": "What day of the week is it today?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "今天星期三。",
+            "pinyin": "Jīntiān xīngqī sān.",
+            "english": "It is Wednesday."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "明天是几月几号？",
+            "pinyin": "Míngtiān shì jǐ yuè jǐ hào?",
+            "english": "What month and day is tomorrow?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "明天五月十号。",
+            "pinyin": "Míngtiān wǔ yuè shí hào.",
+            "english": "Tomorrow is May 10."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Dates: year, month, day",
+          "explanation_en": "Chinese calendar dates move from larger to smaller units: 年 (nián), 月 (yuè), and 号 (hào) or 日 (rì). In speech, 号 (hào) is very common for the date.",
+          "examples": [
+            {
+              "hanzi": "今天是八月三号。",
+              "pinyin": "Jīntiān shì bā yuè sān hào.",
+              "english": "Today is August 3."
+            },
+            {
+              "hanzi": "明天是星期六。",
+              "pinyin": "Míngtiān shì xīngqī liù.",
+              "english": "Tomorrow is Saturday."
+            }
+          ],
+          "pattern_hanzi": "年份 + 年 + 月份 + 月 + 日期 + 号",
+          "pattern_pinyin": "niánfèn + nián + yuèfèn + yuè + rìqī + hào",
+          "pattern_pseudo_translation": "<year> + 年 + <month> + 月 + <day> + 号"
+        },
+        {
+          "id": "pattern-2",
+          "title": "Relative days versus calendar days",
+          "explanation_en": "昨天 (zuótiān), 今天 (jīntiān), 明天 (míngtiān) depend on when you speak. 星期 (xīngqī) names a week or a weekday according to context.",
+          "examples": [
+            {
+              "hanzi": "我昨天上课。",
+              "pinyin": "Wǒ zuótiān shàngkè.",
+              "english": "I attended class yesterday."
+            },
+            {
+              "hanzi": "我们明天见。",
+              "pinyin": "Wǒmen míngtiān jiàn.",
+              "english": "See you tomorrow."
+            }
+          ],
+          "pattern_hanzi": "主语 + 时间 + 动词",
+          "pattern_pinyin": "zhǔyǔ + shíjiān + dòngcí",
+          "pattern_pseudo_translation": "<subject> + <time> + <verb>"
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Replace the date in a scheduling statement.",
+        "model": {
+          "hanzi": "我们五月十号见。",
+          "pinyin": "Wǒmen wǔ yuè shí hào jiàn.",
+          "english": "We will meet on May 10."
+        },
+        "substitutions": [
+          {
+            "cue_en": "May 12",
+            "model_answer": {
+              "hanzi": "我们五月十二号见。",
+              "pinyin": "Wǒmen wǔ yuè shí èr hào jiàn.",
+              "english": "We will meet on May 12."
+            },
+            "id": "build-sub-01"
+          },
+          {
+            "cue_en": "June 2",
+            "model_answer": {
+              "hanzi": "我们六月二号见。",
+              "pinyin": "Wǒmen liù yuè èr hào jiàn.",
+              "english": "We will meet on June 2."
+            },
+            "id": "build-sub-02"
+          }
+        ]
+      },
+      "reading": {
+        "title": "A short connected story",
+        "paragraphs": [
+          {
+            "hanzi": "今天是星期五。小李明天不上班，想和朋友去看电影。星期日他要在家学习。",
+            "pinyin": "Jīntiān shì xīngqī wǔ. Xiǎo Lǐ míngtiān bú shàngbān, xiǎng hé péngyou qù kàn diànyǐng. Xīngqīrì tā yào zài jiā xuéxí.",
+            "english": "Today is Friday. Xiao Li does not work tomorrow and wants to see a movie with a friend. On Sunday he plans to study at home."
+          }
+        ],
+        "questions": [
+          {
+            "prompt_en": "What does Xiao Li want to do on Saturday?",
+            "answer_en": "Watch a movie with a friend.",
+            "id": "reading-q-01"
+          },
+          {
+            "prompt_en": "What will he do on Sunday?",
+            "answer_en": "Study at home.",
+            "id": "reading-q-02"
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Ask someone what day of the week it is.",
+          "model_answer": {
+            "hanzi": "今天星期几？",
+            "pinyin": "Jīntiān xīngqī jǐ?",
+            "english": "What day is today?"
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Say what day you will study.",
+          "model_answer": {
+            "hanzi": "我星期六学习汉语。",
+            "pinyin": "Wǒ xīngqī liù xuéxí Hànyǔ.",
+            "english": "I study Chinese on Saturday."
+          }
+        }
+      ],
+      "common_pitfall": "Do not reverse the English month/day order: 十号五月 is not a normal calendar date. Say 五月十号 (wǔ yuè shí hào).",
+      "pronunciation_focus": "Use 号 (hào) for an everyday spoken date; 日 (rì) is also used in written dates and formal contexts.",
+      "review": {
+        "can_do": [
+          "Use day, month, year and week words.",
+          "Talk about last, this and next year.",
+          "Understand simple dates and ages."
+        ],
+        "entry_ids": [
+          76,
+          94,
+          130,
+          172,
+          207,
+          243,
+          244,
+          269,
+          297
+        ]
+      }
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-dates-calendar--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-dates-calendar--dialogue",
+            "kind": "section",
+            "label": "Understand the conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-dates-calendar--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-dates-calendar--pattern--pattern-1",
+            "kind": "section",
+            "label": "Apply: Dates: year, month, day",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-dates-calendar--pattern--pattern-2",
+            "kind": "section",
+            "label": "Apply: Relative days versus calendar days",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-dates-calendar--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-dates-calendar--build--build-sub-01",
+            "kind": "reveal",
+            "label": "Build a sentence: May 12",
+            "optional": false,
+            "target_id": "build-sub-01"
+          },
+          {
+            "id": "topic-dates-calendar--build--build-sub-02",
+            "kind": "reveal",
+            "label": "Build a sentence: June 2",
+            "optional": false,
+            "target_id": "build-sub-02"
+          }
+        ]
+      },
+      {
+        "id": "topic-dates-calendar--section--reading",
+        "section_key": "reading",
+        "title": "Reading comprehension",
+        "checkpoints": [
+          {
+            "id": "topic-dates-calendar--read--reading-q-01",
+            "kind": "question",
+            "label": "What does Xiao Li want to do on Saturday?",
+            "optional": false,
+            "target_id": "reading-q-01"
+          },
+          {
+            "id": "topic-dates-calendar--read--reading-q-02",
+            "kind": "question",
+            "label": "What will he do on Sunday?",
+            "optional": false,
+            "target_id": "reading-q-02"
+          }
+        ]
+      },
+      {
+        "id": "topic-dates-calendar--section--speaking",
+        "section_key": "speaking",
+        "title": "Speaking practice",
+        "checkpoints": [
+          {
+            "id": "topic-dates-calendar--speak--speaking-1",
+            "kind": "speaking",
+            "label": "Ask someone what day of the week it is.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-dates-calendar--speak--speaking-2",
+            "kind": "speaking",
+            "label": "Say what day you will study.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-dates-calendar--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Common pitfalls",
+        "checkpoints": [
+          {
+            "id": "topic-dates-calendar--pitfall",
+            "kind": "section",
+            "label": "Recognize the common pitfall",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-dates-calendar--section--pronunciation",
+        "section_key": "pronunciation",
+        "title": "Pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-dates-calendar--pronunciation",
+            "kind": "section",
+            "label": "Practice the pronunciation focus",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-dates-calendar--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-dates-calendar--review",
+            "kind": "review",
+            "label": "Complete the review checklist",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-dates-calendar--section--practice",
+        "section_key": "practice",
+        "title": "Practice & optional recall quizzes",
+        "checkpoints": [
+          {
+            "id": "topic-dates-calendar--quiz--q-08-1",
+            "kind": "practice",
+            "label": "Which expression means “number”?",
+            "optional": true,
+            "target_id": "q-08-1"
+          },
+          {
+            "id": "topic-dates-calendar--quiz--q-08-2",
+            "kind": "practice",
+            "label": "Which expression means “day”?",
+            "optional": true,
+            "target_id": "q-08-2"
+          },
+          {
+            "id": "topic-dates-calendar--quiz--q-08-3",
+            "kind": "practice",
+            "label": "Which expression means “yesterday”?",
+            "optional": true,
+            "target_id": "q-08-3"
+          },
+          {
+            "id": "topic-dates-calendar--quiz--q-08-4",
+            "kind": "practice",
+            "label": "In the example “今天是十月十四号。” (jīntiān shì shí yuè shísì hào.), what is happening?",
+            "optional": false,
+            "target_id": "q-08-4"
+          },
+          {
+            "id": "topic-dates-calendar--quiz--q-08-5",
+            "kind": "practice",
+            "label": "Write this in Mandarin: The teacher said, “There’s no class on October 5.”",
+            "optional": false,
+            "target_id": "q-08-5"
+          },
+          {
+            "id": "topic-dates-calendar--quiz--applied-reading-1",
+            "kind": "practice",
+            "label": "Reading comprehension: What does Xiao Li want to do on Saturday?",
+            "optional": false,
+            "target_id": "applied-reading-1"
+          },
+          {
+            "id": "topic-dates-calendar--quiz--applied-reading-2",
+            "kind": "practice",
+            "label": "Reading comprehension: What will he do on Sunday?",
+            "optional": false,
+            "target_id": "applied-reading-2"
+          },
+          {
+            "id": "topic-dates-calendar--quiz--applied-speaking-1",
+            "kind": "practice",
+            "label": "Say this aloud: Ask someone what day of the week it is.",
+            "optional": false,
+            "target_id": "applied-speaking-1"
+          },
+          {
+            "id": "topic-dates-calendar--quiz--applied-speaking-2",
+            "kind": "practice",
+            "label": "Say this aloud: Say what day you will study.",
+            "optional": false,
+            "target_id": "applied-speaking-2"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 25
+}

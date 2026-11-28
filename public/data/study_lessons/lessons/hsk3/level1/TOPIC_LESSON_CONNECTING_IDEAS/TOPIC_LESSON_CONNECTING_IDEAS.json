@@ -1,0 +1,1149 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-connecting-ideas",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Connecting and Emphasizing Ideas",
+    "subtitle": "Degree, Coordination, Repetition and Ongoing Action",
+    "description": "Use common function words for emphasis, coordination, repetition and progressive actions.",
+    "slug": "connecting-ideas"
+  },
+  "classification": {
+    "primary_topic_id": "grammar-functions",
+    "topic_ids": [
+      "grammar-functions",
+      "daily-actions"
+    ],
+    "tags": [
+      "degree",
+      "emphasis",
+      "progressive",
+      "connectives"
+    ],
+    "course_topic_refs": [],
+    "subtopic_ids": [],
+    "primary_subtopic_id": null
+  },
+  "learning_objectives": [
+    "Express degree and emphasis.",
+    "Recognize coordination and repetition.",
+    "Understand ongoing actions in simple sentences."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "Beginner Mandarin learners",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "中": "Characters:中",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "亮": "Characters:亮",
+    "今": "Characters:今",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "但": "Characters:但",
+    "你": "Characters:你",
+    "做": "Characters:做",
+    "兴": "Characters:兴",
+    "再": "Characters:再",
+    "写": "Characters:写",
+    "去": "Characters:去",
+    "可": "Characters:可",
+    "吃": "Characters:吃",
+    "吗": "Characters:吗",
+    "听": "Characters:听",
+    "和": "Characters:和",
+    "哥": "Characters:哥",
+    "商": "Characters:商",
+    "喜": "Characters:喜",
+    "喝": "Characters:喝",
+    "在": "Characters:在",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "妹": "Characters:妹",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "室": "Characters:室",
+    "家": "Characters:家",
+    "师": "Characters:师",
+    "常": "Characters:常",
+    "店": "Characters:店",
+    "开": "Characters:开",
+    "影": "Characters:影",
+    "很": "Characters:很",
+    "忙": "Characters:忙",
+    "想": "Characters:想",
+    "我": "Characters:我",
+    "教": "Characters:教",
+    "文": "Characters:文",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "本": "Characters:本",
+    "来": "Characters:来",
+    "校": "Characters:校",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "歌": "Characters:歌",
+    "正": "Characters:正",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "没": "Characters:没",
+    "漂": "Characters:漂",
+    "热": "Characters:热",
+    "生": "Characters:生",
+    "电": "Characters:电",
+    "的": "Characters:的",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "老": "Characters:老",
+    "茶": "Characters:茶",
+    "菜": "Characters:菜",
+    "衣": "Characters:衣",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "课": "Characters:课",
+    "贵": "Characters:贵",
+    "起": "Characters:起",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "门": "Characters:门",
+    "非": "Characters:非",
+    "饭": "Characters:饭",
+    "高": "Characters:高",
+    "主": "Characters:主",
+    "人": "Characters:人",
+    "动": "Characters:动",
+    "群": "Characters:群",
+    "词": "Characters:词",
+    "语": "Characters:语"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Use common function words for emphasis, coordination, repetition and progressive actions.",
+      "focus": "Express degree and emphasis."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-041",
+          "hanzi": "都",
+          "pinyin": "dōu",
+          "meaning_en": "all; both",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "examples": [
+            {
+              "id": "ex-041-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我们都是学生。",
+              "pinyin": "wǒmen dōu shì xuéshēng.",
+              "english": "We are all students.",
+              "teaching_note": "都 applies to everyone in the subject group; omit it and the “all” nuance disappears."
+            },
+            {
+              "id": "ex-041-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "学生们都在教室里。",
+              "pinyin": "xuéshēngmen dōu zài jiàoshì lǐ.",
+              "english": "All the students are in the classroom.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 41
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "grammar-functions"
+        },
+        {
+          "id": "w-053",
+          "hanzi": "非常",
+          "pinyin": "fēicháng",
+          "meaning_en": "extremely",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "topic_ids": [
+            "grammar-functions",
+            "qualities-feelings"
+          ],
+          "examples": [
+            {
+              "id": "ex-053-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我今天非常高兴。",
+              "pinyin": "wǒ jīntiān fēicháng gāoxìng.",
+              "english": "I am extremely happy today.",
+              "teaching_note": "非常 intensifies 高兴 more strongly than the common degree word 很."
+            },
+            {
+              "id": "ex-053-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "这件衣服非常漂亮。",
+              "pinyin": "zhè jiàn yīfu fēicháng piàoliang.",
+              "english": "This piece of clothing is very pretty.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 54
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "grammar-functions"
+        },
+        {
+          "id": "w-067",
+          "hanzi": "还",
+          "pinyin": "hái",
+          "meaning_en": "still; also",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "examples": [
+            {
+              "id": "ex-067-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "他还在学校。",
+              "pinyin": "tā hái zài xuéxiào.",
+              "english": "He is still at school.",
+              "teaching_note": "还 means “still,” showing that the school situation continues."
+            },
+            {
+              "id": "ex-067-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "这家店还没有开门。",
+              "pinyin": "zhè jiā diàn hái méiyǒu kāimén.",
+              "english": "This shop hasn't opened yet.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 67
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "grammar-functions"
+        },
+        {
+          "id": "w-078",
+          "hanzi": "和",
+          "pinyin": "hé",
+          "meaning_en": "and; with",
+          "primary_pos_id": "conjunction",
+          "pos_ids": [
+            "conjunction",
+            "preposition"
+          ],
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "examples": [
+            {
+              "id": "ex-078-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我和你一起去。",
+              "pinyin": "wǒ hé nǐ yìqǐ qù.",
+              "english": "I will go with you.",
+              "teaching_note": "和 joins two people; 一起 clarifies that they go together."
+            },
+            {
+              "id": "ex-078-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "我们和老师一起学习。",
+              "pinyin": "wǒmen hé lǎoshī yìqǐ xuéxí.",
+              "english": "We study together with the teacher.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 78
+            }
+          ],
+          "pos_note": "Connects nouns and nominal phrases as and; with is a prepositional use.",
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "grammar-functions"
+        },
+        {
+          "id": "w-079",
+          "hanzi": "很",
+          "pinyin": "hěn",
+          "meaning_en": "very",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "topic_ids": [
+            "grammar-functions",
+            "qualities-feelings"
+          ],
+          "examples": [
+            {
+              "id": "ex-079-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "他很高兴。",
+              "pinyin": "tā hěn gāoxìng.",
+              "english": "He is very happy.",
+              "teaching_note": "很 often functions as a natural degree linker before adjectives, not an emphatic “very.”"
+            },
+            {
+              "id": "ex-079-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "这家商店很大。",
+              "pinyin": "zhè jiā shāngdiàn hěn dà.",
+              "english": "This shop is very big.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 79
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "grammar-functions"
+        },
+        {
+          "id": "w-206",
+          "hanzi": "太",
+          "pinyin": "tài",
+          "meaning_en": "too; very",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "topic_ids": [
+            "grammar-functions",
+            "qualities-feelings"
+          ],
+          "examples": [
+            {
+              "id": "ex-206-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "这本书太贵了。",
+              "pinyin": "zhè běn shū tài guì le.",
+              "english": "This book is too expensive.",
+              "teaching_note": "太…了 indicates an excessive degree, not simply a high price."
+            },
+            {
+              "id": "ex-206-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "今天天气太热了。",
+              "pinyin": "jīntiān tiānqì tài rè le.",
+              "english": "The weather is too hot today.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 206
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "grammar-functions"
+        },
+        {
+          "id": "w-253",
+          "hanzi": "也",
+          "pinyin": "yě",
+          "meaning_en": "also",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "examples": [
+            {
+              "id": "ex-253-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我也喜欢茶。",
+              "pinyin": "wǒ yě xǐhuan chá.",
+              "english": "I also like tea.",
+              "teaching_note": "也 means also; it normally appears before the verb or adjective predicate."
+            },
+            {
+              "id": "ex-253-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "学生也可以在这里看书。",
+              "pinyin": "xuéshēng yě kěyǐ zài zhèlǐ kàn shū.",
+              "english": "Students can also read books here.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 253
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "grammar-functions"
+        },
+        {
+          "id": "w-270",
+          "hanzi": "再",
+          "pinyin": "zài",
+          "meaning_en": "again",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "examples": [
+            {
+              "id": "ex-270-1",
+              "style": "conversational",
+              "register": "polite",
+              "hanzi": "请再说一次。",
+              "pinyin": "qǐng zài shuō yí cì.",
+              "english": "Please say it again.",
+              "teaching_note": "再 indicates repetition; 一次 is one occurrence, and 一 is pronounced yí before 次."
+            },
+            {
+              "id": "ex-270-2",
+              "style": "written",
+              "register": "polite_instruction",
+              "hanzi": "请明天再来。",
+              "pinyin": "qǐng míngtiān zài lái.",
+              "english": "Please come back tomorrow.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 270
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "grammar-functions"
+        },
+        {
+          "id": "w-271",
+          "hanzi": "在",
+          "pinyin": "zài",
+          "meaning_en": "at; in",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "preposition",
+            "adverb"
+          ],
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "examples": [
+            {
+              "id": "ex-271-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我在家。",
+              "pinyin": "wǒ zài jiā.",
+              "english": "I am at home.",
+              "teaching_note": "在 + location states where the speaker is, not what they are doing."
+            },
+            {
+              "id": "ex-271-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "我们在学校上课。",
+              "pinyin": "wǒmen zài xuéxiào shàngkè.",
+              "english": "We have class at school.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 272
+            }
+          ],
+          "pos_note": "Three common functions: verb of location (我在家), preposition/coverb introducing a place (我们在学校上课), and progressive adverb before a verb (我在看书). The first two are illustrated here; the primary lexicographic POS remains Verb.",
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "grammar-functions"
+        },
+        {
+          "id": "w-285",
+          "hanzi": "真",
+          "pinyin": "zhēn",
+          "meaning_en": "really",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb",
+            "adjective"
+          ],
+          "topic_ids": [
+            "grammar-functions",
+            "qualities-feelings"
+          ],
+          "examples": [
+            {
+              "id": "ex-285-1",
+              "style": "conversational",
+              "register": "informal",
+              "hanzi": "今天天气真好！",
+              "pinyin": "jīntiān tiānqì zhēn hǎo!",
+              "english": "The weather is really nice today!",
+              "teaching_note": "真 adds strong, spontaneous positive emphasis to 好."
+            },
+            {
+              "id": "ex-285-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "这家饭店的菜真好吃！",
+              "pinyin": "zhè jiā fàndiàn de cài zhēn hǎochī!",
+              "english": "The food at this restaurant is really delicious!",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 285
+            }
+          ],
+          "pos_note": "Degree adverb truly/really, sometimes adjectival.",
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "grammar-functions"
+        },
+        {
+          "id": "w-286",
+          "hanzi": "正在",
+          "pinyin": "zhèngzài",
+          "meaning_en": "currently; in progress",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "examples": [
+            {
+              "id": "ex-286-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我正在看书。",
+              "pinyin": "wǒ zhèngzài kàn shū.",
+              "english": "I am reading a book right now.",
+              "teaching_note": "正在 makes the ongoing action explicit: reading right now."
+            },
+            {
+              "id": "ex-286-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "学生们正在上课。",
+              "pinyin": "xuéshēngmen zhèngzài shàngkè.",
+              "english": "The students are having class right now.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 286
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "grammar-functions"
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "g-270",
+        "title": "Doing something again",
+        "explanation": "A repetition adverb can indicate a future or additional occurrence.",
+        "example_id": "ex-270-1"
+      },
+      {
+        "id": "g-286",
+        "title": "Ongoing actions",
+        "explanation": "A progressive marker before a verb highlights an action underway.",
+        "example_id": "ex-286-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-041-1",
+      "ex-041-2",
+      "ex-053-1",
+      "ex-053-2"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "q-21-1",
+          "kind": "selection",
+          "prompt": "Which expression means “all”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "都",
+              "pinyin": "dōu"
+            },
+            {
+              "id": "b",
+              "hanzi": "在",
+              "pinyin": "zài"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "The correct vocabulary entry means “all; both”."
+        },
+        {
+          "id": "q-21-2",
+          "kind": "selection",
+          "prompt": "Which expression means “too”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "真",
+              "pinyin": "zhēn"
+            },
+            {
+              "id": "b",
+              "hanzi": "太",
+              "pinyin": "tài"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "The correct vocabulary entry means “too; very”."
+        },
+        {
+          "id": "q-21-3",
+          "kind": "selection",
+          "prompt": "Which expression means “currently”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "正在",
+              "pinyin": "zhèngzài"
+            },
+            {
+              "id": "b",
+              "hanzi": "都",
+              "pinyin": "dōu"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "The correct vocabulary entry means “currently; in progress”."
+        },
+        {
+          "id": "q-21-4",
+          "kind": "comprehension",
+          "prompt": "In the example “我们都是学生。” (wǒmen dōu shì xuéshēng.), what is happening?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "We are all students.",
+          "explanation": "Use the complete sentence meaning as your guide."
+        },
+        {
+          "id": "q-21-5",
+          "kind": "production",
+          "prompt": "Write this in Mandarin: “All the students are in the classroom.”",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "学生们都在教室里。 (xuéshēngmen dōu zài jiàoshì lǐ.)",
+          "explanation": "Compare your answer with the example and its tone-marked pinyin."
+        },
+        {
+          "id": "applied-reading-1",
+          "kind": "comprehension",
+          "prompt": "Reading comprehension: Where are the brother and sister?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Both are at home.",
+          "explanation": "Check against the connected reading passage, not the vocabulary cards."
+        },
+        {
+          "id": "applied-reading-2",
+          "kind": "comprehension",
+          "prompt": "Reading comprehension: Who is writing?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "The younger sister.",
+          "explanation": "Check against the connected reading passage, not the vocabulary cards."
+        },
+        {
+          "id": "applied-speaking-1",
+          "kind": "production",
+          "prompt": "Say this aloud: Explain what you and a friend both like.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "我们都喜欢看电影。 (Wǒmen dōu xǐhuan kàn diànyǐng.) — We both like watching movies.",
+          "explanation": "Illustrative answer. Other natural responses may be correct."
+        },
+        {
+          "id": "applied-speaking-2",
+          "kind": "production",
+          "prompt": "Say this aloud: Describe what someone is doing right now.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "他正在写字。 (Tā zhèngzài xiě zì.) — He is writing characters right now.",
+          "explanation": "Illustrative answer. Other natural responses may be correct."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "vocabulary_display": "reference_only",
+      "dialogue": {
+        "title": "Connecting and Emphasizing Ideas",
+        "context_en": "Two students compare their activities. Practise linkers, emphasis, and the difference between 在 (zài) and 正在 (zhèngzài).",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "你在看书吗？",
+            "pinyin": "Nǐ zài kàn shū ma?",
+            "english": "Are you reading?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是，我也在听歌。",
+            "pinyin": "Shì, wǒ yě zài tīng gē.",
+            "english": "Yes, and I am also listening to music."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "你今天很忙吗？",
+            "pinyin": "Nǐ jīntiān hěn máng ma?",
+            "english": "Are you busy today?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "很忙，但是我还想看电影。",
+            "pinyin": "Hěn máng, dànshì wǒ hái xiǎng kàn diànyǐng.",
+            "english": "Very busy, but I still want to watch a movie."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Adding and combining information",
+          "explanation_en": "也 (yě) means “also” and usually goes before the verb. 都 (dōu) means “all/both” when applied to an established group; 和 (hé) connects nouns or noun phrases.",
+          "examples": [
+            {
+              "hanzi": "妹妹也喜欢喝茶。",
+              "pinyin": "Mèimei yě xǐhuan hē chá.",
+              "english": "My younger sister also likes drinking tea."
+            },
+            {
+              "hanzi": "我们都喜欢中文。",
+              "pinyin": "Wǒmen dōu xǐhuan Zhōngwén.",
+              "english": "We all like Chinese."
+            }
+          ],
+          "pattern_hanzi": "主语 + 也 + 动词; 一群人 + 都 + 动词",
+          "pattern_pinyin": "zhǔyǔ + yě + dòngcí; yì qún rén + dōu + dòngcí",
+          "pattern_pseudo_translation": "<subject> + 也 + <verb>; <group> + 都 + <verb>"
+        },
+        {
+          "id": "pattern-2",
+          "title": "Degree and ongoing actions",
+          "explanation_en": "很 (hěn), 非常 (fēicháng), 真 (zhēn) and 太 (tài) modify degree with different nuance. 正在 (zhèngzài) explicitly signals an activity in progress.",
+          "examples": [
+            {
+              "hanzi": "她正在做饭。",
+              "pinyin": "Tā zhèngzài zuò fàn.",
+              "english": "She is cooking right now."
+            },
+            {
+              "hanzi": "今天真热！",
+              "pinyin": "Jīntiān zhēn rè!",
+              "english": "It is really hot today!"
+            }
+          ],
+          "pattern_hanzi": "主语 + 正在 + 动词",
+          "pattern_pinyin": "zhǔyǔ + zhèngzài + dòngcí",
+          "pattern_pseudo_translation": "<subject> + 正在 + <verb>"
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Use 也 to add another person doing the activity.",
+        "model": {
+          "hanzi": "我看书。她也看书。",
+          "pinyin": "Wǒ kàn shū. Tā yě kàn shū.",
+          "english": "I read. She reads too."
+        },
+        "substitutions": [
+          {
+            "cue_en": "studying",
+            "model_answer": {
+              "hanzi": "我学习。他也学习。",
+              "pinyin": "Wǒ xuéxí. Tā yě xuéxí.",
+              "english": "I study. He studies too."
+            },
+            "id": "build-sub-01"
+          },
+          {
+            "cue_en": "drinking water",
+            "model_answer": {
+              "hanzi": "我喝水。你也喝水。",
+              "pinyin": "Wǒ hē shuǐ. Nǐ yě hē shuǐ.",
+              "english": "I drink water. You drink water too."
+            },
+            "id": "build-sub-02"
+          }
+        ]
+      },
+      "reading": {
+        "title": "A short connected story",
+        "paragraphs": [
+          {
+            "hanzi": "哥哥和妹妹都在家。哥哥正在看书，妹妹在写字。他们也听歌。",
+            "pinyin": "Gēge hé mèimei dōu zài jiā. Gēge zhèngzài kàn shū, mèimei zài xiě zì. Tāmen yě tīng gē.",
+            "english": "The older brother and younger sister are both at home. He is reading while she is writing. They also listen to songs."
+          }
+        ],
+        "questions": [
+          {
+            "prompt_en": "Where are the brother and sister?",
+            "answer_en": "Both are at home.",
+            "id": "reading-q-01"
+          },
+          {
+            "prompt_en": "Who is writing?",
+            "answer_en": "The younger sister.",
+            "id": "reading-q-02"
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Explain what you and a friend both like.",
+          "model_answer": {
+            "hanzi": "我们都喜欢看电影。",
+            "pinyin": "Wǒmen dōu xǐhuan kàn diànyǐng.",
+            "english": "We both like watching movies."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Describe what someone is doing right now.",
+          "model_answer": {
+            "hanzi": "他正在写字。",
+            "pinyin": "Tā zhèngzài xiě zì.",
+            "english": "He is writing characters right now."
+          }
+        }
+      ],
+      "common_pitfall": "和 (hé) normally joins nouns, not two independent clauses in the way English “and” does. Use a comma or appropriate connector instead.",
+      "pronunciation_focus": "Distinguish 在 (zài) as a location preposition from 在 (zài) as an aspect marker; word order supplies the interpretation.",
+      "review": {
+        "can_do": [
+          "Express degree and emphasis.",
+          "Recognize coordination and repetition.",
+          "Understand ongoing actions in simple sentences."
+        ],
+        "entry_ids": [
+          41,
+          67,
+          78,
+          79,
+          253,
+          272,
+          285,
+          286
+        ]
+      }
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-connecting-ideas--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-connecting-ideas--dialogue",
+            "kind": "section",
+            "label": "Understand the conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-connecting-ideas--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-connecting-ideas--pattern--pattern-1",
+            "kind": "section",
+            "label": "Apply: Adding and combining information",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-connecting-ideas--pattern--pattern-2",
+            "kind": "section",
+            "label": "Apply: Degree and ongoing actions",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-connecting-ideas--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-connecting-ideas--build--build-sub-01",
+            "kind": "reveal",
+            "label": "Build a sentence: studying",
+            "optional": false,
+            "target_id": "build-sub-01"
+          },
+          {
+            "id": "topic-connecting-ideas--build--build-sub-02",
+            "kind": "reveal",
+            "label": "Build a sentence: drinking water",
+            "optional": false,
+            "target_id": "build-sub-02"
+          }
+        ]
+      },
+      {
+        "id": "topic-connecting-ideas--section--reading",
+        "section_key": "reading",
+        "title": "Reading comprehension",
+        "checkpoints": [
+          {
+            "id": "topic-connecting-ideas--read--reading-q-01",
+            "kind": "question",
+            "label": "Where are the brother and sister?",
+            "optional": false,
+            "target_id": "reading-q-01"
+          },
+          {
+            "id": "topic-connecting-ideas--read--reading-q-02",
+            "kind": "question",
+            "label": "Who is writing?",
+            "optional": false,
+            "target_id": "reading-q-02"
+          }
+        ]
+      },
+      {
+        "id": "topic-connecting-ideas--section--speaking",
+        "section_key": "speaking",
+        "title": "Speaking practice",
+        "checkpoints": [
+          {
+            "id": "topic-connecting-ideas--speak--speaking-1",
+            "kind": "speaking",
+            "label": "Explain what you and a friend both like.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-connecting-ideas--speak--speaking-2",
+            "kind": "speaking",
+            "label": "Describe what someone is doing right now.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-connecting-ideas--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Common pitfalls",
+        "checkpoints": [
+          {
+            "id": "topic-connecting-ideas--pitfall",
+            "kind": "section",
+            "label": "Recognize the common pitfall",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-connecting-ideas--section--pronunciation",
+        "section_key": "pronunciation",
+        "title": "Pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-connecting-ideas--pronunciation",
+            "kind": "section",
+            "label": "Practice the pronunciation focus",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-connecting-ideas--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-connecting-ideas--review",
+            "kind": "review",
+            "label": "Complete the review checklist",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-connecting-ideas--section--practice",
+        "section_key": "practice",
+        "title": "Practice & optional recall quizzes",
+        "checkpoints": [
+          {
+            "id": "topic-connecting-ideas--quiz--q-21-1",
+            "kind": "practice",
+            "label": "Which expression means “all”?",
+            "optional": true,
+            "target_id": "q-21-1"
+          },
+          {
+            "id": "topic-connecting-ideas--quiz--q-21-2",
+            "kind": "practice",
+            "label": "Which expression means “too”?",
+            "optional": true,
+            "target_id": "q-21-2"
+          },
+          {
+            "id": "topic-connecting-ideas--quiz--q-21-3",
+            "kind": "practice",
+            "label": "Which expression means “currently”?",
+            "optional": true,
+            "target_id": "q-21-3"
+          },
+          {
+            "id": "topic-connecting-ideas--quiz--q-21-4",
+            "kind": "practice",
+            "label": "In the example “我们都是学生。” (wǒmen dōu shì xuéshēng.), what is happening?",
+            "optional": false,
+            "target_id": "q-21-4"
+          },
+          {
+            "id": "topic-connecting-ideas--quiz--q-21-5",
+            "kind": "practice",
+            "label": "Write this in Mandarin: “All the students are in the classroom.”",
+            "optional": false,
+            "target_id": "q-21-5"
+          },
+          {
+            "id": "topic-connecting-ideas--quiz--applied-reading-1",
+            "kind": "practice",
+            "label": "Reading comprehension: Where are the brother and sister?",
+            "optional": false,
+            "target_id": "applied-reading-1"
+          },
+          {
+            "id": "topic-connecting-ideas--quiz--applied-reading-2",
+            "kind": "practice",
+            "label": "Reading comprehension: Who is writing?",
+            "optional": false,
+            "target_id": "applied-reading-2"
+          },
+          {
+            "id": "topic-connecting-ideas--quiz--applied-speaking-1",
+            "kind": "practice",
+            "label": "Say this aloud: Explain what you and a friend both like.",
+            "optional": false,
+            "target_id": "applied-speaking-1"
+          },
+          {
+            "id": "topic-connecting-ideas--quiz--applied-speaking-2",
+            "kind": "practice",
+            "label": "Say this aloud: Describe what someone is doing right now.",
+            "optional": false,
+            "target_id": "applied-speaking-2"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 25
+}

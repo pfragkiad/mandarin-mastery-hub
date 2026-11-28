@@ -1,0 +1,1104 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-basic-negation-particles",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Making Basic Statements",
+    "subtitle": "Negation, Questions and Sentence Particles",
+    "description": "Build simple affirmative, negative and interrogative sentences using core function words.",
+    "slug": "basic-negation-particles"
+  },
+  "classification": {
+    "primary_topic_id": "grammar-functions",
+    "topic_ids": [
+      "grammar-functions",
+      "communication-social"
+    ],
+    "tags": [
+      "negation",
+      "sentence-particles",
+      "basic-syntax"
+    ],
+    "course_topic_refs": [],
+    "subtopic_ids": [],
+    "primary_subtopic_id": null
+  },
+  "learning_objectives": [
+    "Negate a simple statement or request.",
+    "Recognize sentence-final particles.",
+    "Understand basic word order."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "Beginner Mandarin learners",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "东": "Characters:东",
+    "个": "Characters:个",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "今": "Characters:今",
+    "他": "Characters:他",
+    "们": "Characters:们",
+    "会": "Characters:会",
+    "但": "Characters:但",
+    "你": "Characters:你",
+    "八": "Characters:八",
+    "再": "Characters:再",
+    "午": "Characters:午",
+    "半": "Characters:半",
+    "卖": "Characters:卖",
+    "去": "Characters:去",
+    "友": "Characters:友",
+    "吃": "Characters:吃",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "呢": "Characters:呢",
+    "喜": "Characters:喜",
+    "喝": "Characters:喝",
+    "在": "Characters:在",
+    "天": "Characters:天",
+    "她": "Characters:她",
+    "妹": "Characters:妹",
+    "始": "Characters:始",
+    "学": "Characters:学",
+    "家": "Characters:家",
+    "小": "Characters:小",
+    "已": "Characters:已",
+    "师": "Characters:师",
+    "开": "Characters:开",
+    "我": "Characters:我",
+    "手": "Characters:手",
+    "早": "Characters:早",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "机": "Characters:机",
+    "来": "Characters:来",
+    "果": "Characters:果",
+    "校": "Characters:校",
+    "欢": "Characters:欢",
+    "正": "Characters:正",
+    "汉": "Characters:汉",
+    "没": "Characters:没",
+    "点": "Characters:点",
+    "爸": "Characters:爸",
+    "王": "Characters:王",
+    "现": "Characters:现",
+    "生": "Characters:生",
+    "电": "Characters:电",
+    "的": "Characters:的",
+    "经": "Characters:经",
+    "老": "Characters:老",
+    "脑": "Characters:脑",
+    "苹": "Characters:苹",
+    "茶": "Characters:茶",
+    "西": "Characters:西",
+    "要": "Characters:要",
+    "语": "Characters:语",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "课": "Characters:课",
+    "走": "Characters:走",
+    "车": "Characters:车",
+    "边": "Characters:边",
+    "这": "Characters:这",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "问": "Characters:问",
+    "饭": "Characters:饭",
+    "动": "Characters:动",
+    "句": "Characters:句",
+    "名": "Characters:名",
+    "容": "Characters:容",
+    "建": "Characters:建",
+    "形": "Characters:形",
+    "议": "Characters:议",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "述": "Characters:述",
+    "陈": "Characters:陈",
+    "题": "Characters:题"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Build simple affirmative, negative and interrogative sentences using core function words.",
+      "focus": "Negate a simple statement or request."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-004",
+          "hanzi": "吧",
+          "pinyin": "ba",
+          "meaning_en": "suggestion particle",
+          "primary_pos_id": "particle",
+          "pos_ids": [
+            "particle"
+          ],
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "examples": [
+            {
+              "id": "ex-004-1",
+              "style": "conversational",
+              "register": "informal",
+              "hanzi": "我们走吧。",
+              "pinyin": "wǒmen zǒu ba.",
+              "english": "Let's go.",
+              "teaching_note": "Sentence-final 吧 softens a proposal into a friendly suggestion to go together."
+            },
+            {
+              "id": "ex-004-2",
+              "style": "written",
+              "register": "written_dialogue",
+              "hanzi": "“明天再来吧。”老师说。",
+              "pinyin": "“míngtiān zài lái ba.” lǎoshī shuō.",
+              "english": "\"Come back tomorrow,\" the teacher said.",
+              "teaching_note": "Written dialogue: 吧 is used naturally in a spoken exchange, rather than forced into formal prose."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4
+            }
+          ],
+          "pos_note": "Sentence-final suggestion or softening particle.",
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "grammar-functions"
+        },
+        {
+          "id": "w-013",
+          "hanzi": "不",
+          "pinyin": "bù",
+          "meaning_en": "not",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "examples": [
+            {
+              "id": "ex-013-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我不喝茶。",
+              "pinyin": "wǒ bù hē chá.",
+              "english": "I do not drink tea.",
+              "teaching_note": "不 negates a general action or preference; there is no aspect marker for a habitual statement."
+            },
+            {
+              "id": "ex-013-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "这里不卖茶。",
+              "pinyin": "zhèlǐ bú mài chá.",
+              "english": "Tea is not sold here.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 13
+            }
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "grammar-functions"
+        },
+        {
+          "id": "w-015",
+          "hanzi": "不要",
+          "pinyin": "búyào",
+          "meaning_en": "do not want; don't",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb",
+            "modal-verb"
+          ],
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "examples": [
+            {
+              "id": "ex-015-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我不要这个。",
+              "pinyin": "wǒ bú yào zhège.",
+              "english": "I don't want this one.",
+              "teaching_note": "不要 directly rejects an offered object; in some contexts it can sound firm."
+            },
+            {
+              "id": "ex-015-2",
+              "style": "written",
+              "register": "polite_instruction",
+              "hanzi": "请不要在这里吃东西。",
+              "pinyin": "qǐng búyào zài zhèlǐ chī dōngxi.",
+              "english": "Please don't eat here.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 15
+            }
+          ],
+          "pos_note": "Negative request/prohibition: 不 + 要; an expression rather than a single lexical category.",
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "grammar-functions"
+        },
+        {
+          "id": "w-030",
+          "hanzi": "的",
+          "pinyin": "de",
+          "meaning_en": "possessive particle",
+          "primary_pos_id": "particle",
+          "pos_ids": [
+            "particle"
+          ],
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "examples": [
+            {
+              "id": "ex-030-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "这是我的书。",
+              "pinyin": "zhè shì wǒ de shū.",
+              "english": "This is my book.",
+              "teaching_note": "的 links the possessor 我 to the noun 书."
+            },
+            {
+              "id": "ex-030-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "爸爸的车在那边。",
+              "pinyin": "bàba de chē zài nàbiān.",
+              "english": "Dad's car is over there.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 30
+            }
+          ],
+          "pos_note": "Structural particle marking modification/possession and other constructions.",
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "grammar-functions"
+        },
+        {
+          "id": "w-108",
+          "hanzi": "了",
+          "pinyin": "le",
+          "meaning_en": "completion particle",
+          "primary_pos_id": "particle",
+          "pos_ids": [
+            "particle"
+          ],
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "examples": [
+            {
+              "id": "ex-108-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我吃了一个苹果。",
+              "pinyin": "wǒ chī le yí ge píngguǒ.",
+              "english": "I ate an apple.",
+              "teaching_note": "了 after 吃 marks a completed event, not a past-tense conjugation."
+            },
+            {
+              "id": "ex-108-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "现在八点半了，学生们已经开始上课了。",
+              "pinyin": "xiànzài bā diǎn bàn le, xuéshengmen yǐjīng kāishǐ shàngkè le.",
+              "english": "It’s eight thirty now, and the students have already started class.",
+              "teaching_note": "Both clause endings mark an update to the situation."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 108
+            }
+          ],
+          "pos_note": "Aspect particle after verbs and sentence-final particle are related but different uses.",
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "grammar-functions"
+        },
+        {
+          "id": "w-115",
+          "hanzi": "吗",
+          "pinyin": "ma",
+          "meaning_en": "yes/no particle",
+          "primary_pos_id": "particle",
+          "pos_ids": [
+            "particle"
+          ],
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "examples": [
+            {
+              "id": "ex-115-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "你喜欢茶吗？",
+              "pinyin": "nǐ xǐhuan chá ma?",
+              "english": "Do you like tea?",
+              "teaching_note": "Sentence-final 吗 turns a statement into a yes–no question."
+            },
+            {
+              "id": "ex-115-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "今天上课吗？",
+              "pinyin": "jīntiān shàngkè ma?",
+              "english": "Do we have class today?",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 115
+            }
+          ],
+          "pos_note": "Yes–no question particle.",
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "grammar-functions"
+        },
+        {
+          "id": "w-122",
+          "hanzi": "没有",
+          "pinyin": "méiyǒu",
+          "meaning_en": "do not have",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adverb"
+          ],
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "examples": [
+            {
+              "id": "ex-122-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我没有手机。",
+              "pinyin": "wǒ méiyǒu shǒujī.",
+              "english": "I don't have a mobile phone.",
+              "teaching_note": "没有 expresses non-possession; it is not combined with 不."
+            },
+            {
+              "id": "ex-122-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "今天下午没有课。",
+              "pinyin": "jīntiān xiàwǔ méiyǒu kè.",
+              "english": "There is no class this afternoon.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 122
+            }
+          ],
+          "pos_note": "Verb expressing absence or non-possession (我没有手机); negative adverbial 没(有) before a verb expresses nonoccurrence (我没有去). Both roles are kept, but the current examples illustrate non-possession/absence.",
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "grammar-functions"
+        },
+        {
+          "id": "w-124",
+          "hanzi": "们",
+          "pinyin": "men",
+          "meaning_en": "plural suffix",
+          "primary_pos_id": "suffix",
+          "pos_ids": [
+            "suffix"
+          ],
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "examples": [
+            {
+              "id": "ex-124-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "他们都是老师。",
+              "pinyin": "tāmen dōu shì lǎoshī.",
+              "english": "They are all teachers.",
+              "teaching_note": "们 marks a plural group of people in pronouns such as 他们, but is not freely added to every noun."
+            },
+            {
+              "id": "ex-124-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "老师们正在上课。",
+              "pinyin": "lǎoshīmen zhèngzài shàngkè.",
+              "english": "The teachers are having class.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 124
+            }
+          ],
+          "pos_note": "Plural suffix for personal pronouns and people nouns.",
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "grammar-functions"
+        },
+        {
+          "id": "w-144",
+          "hanzi": "呢",
+          "pinyin": "ne",
+          "meaning_en": "question particle",
+          "primary_pos_id": "particle",
+          "pos_ids": [
+            "particle"
+          ],
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "examples": [
+            {
+              "id": "ex-144-1",
+              "style": "conversational",
+              "register": "informal",
+              "hanzi": "你呢？",
+              "pinyin": "nǐ ne?",
+              "english": "And you?",
+              "teaching_note": "你呢? is a compact way to return a question to the other person."
+            },
+            {
+              "id": "ex-144-2",
+              "style": "written",
+              "register": "written_dialogue",
+              "hanzi": "“我会说汉语，你呢？”她问。",
+              "pinyin": "“wǒ huì shuō Hànyǔ, nǐ ne?” tā wèn.",
+              "english": "\"I can speak Chinese. What about you?\" she asked.",
+              "teaching_note": "Written dialogue: 呢 is used naturally in a spoken exchange, rather than forced into formal prose."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 144
+            }
+          ],
+          "pos_note": "Sentence-final particle for follow-up, topic continuation, or ongoing action.",
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "grammar-functions"
+        },
+        {
+          "id": "w-188",
+          "hanzi": "是",
+          "pinyin": "shì",
+          "meaning_en": "be",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "examples": [
+            {
+              "id": "ex-188-1",
+              "style": "conversational",
+              "register": "neutral",
+              "hanzi": "我是学生。",
+              "pinyin": "wǒ shì xuéshēng.",
+              "english": "I am a student.",
+              "teaching_note": "是 links subject and noun predicate; no article is required before 学生."
+            },
+            {
+              "id": "ex-188-2",
+              "style": "written",
+              "register": "neutral_written",
+              "hanzi": "这里是学校。",
+              "pinyin": "zhèlǐ shì xuéxiào.",
+              "english": "This is the school.",
+              "teaching_note": ""
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 188
+            }
+          ],
+          "pos_note": "Copular verb, not a general-purpose adjective.",
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "primary_topic_id": "grammar-functions"
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "g-13",
+        "title": "Negating an ordinary action",
+        "explanation": "Use the negative adverb before a verb to negate a habitual action.",
+        "example_id": "ex-013-1"
+      },
+      {
+        "id": "g-115",
+        "title": "Yes/no questions",
+        "explanation": "A sentence-final question particle changes a statement into a basic yes/no question.",
+        "example_id": "ex-115-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-004-1",
+      "ex-004-2",
+      "ex-013-1",
+      "ex-013-2"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "q-02-1",
+          "kind": "selection",
+          "prompt": "Which expression means “suggestion particle”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "呢",
+              "pinyin": "ne"
+            },
+            {
+              "id": "b",
+              "hanzi": "吧",
+              "pinyin": "ba"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "The correct vocabulary entry means “suggestion particle”."
+        },
+        {
+          "id": "q-02-2",
+          "kind": "selection",
+          "prompt": "Which expression means “yes/no particle”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "吗",
+              "pinyin": "ma"
+            },
+            {
+              "id": "b",
+              "hanzi": "是",
+              "pinyin": "shì"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "The correct vocabulary entry means “yes/no particle”."
+        },
+        {
+          "id": "q-02-3",
+          "kind": "selection",
+          "prompt": "Which expression means “be”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "吧",
+              "pinyin": "ba"
+            },
+            {
+              "id": "b",
+              "hanzi": "是",
+              "pinyin": "shì"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "The correct vocabulary entry means “be”."
+        },
+        {
+          "id": "q-02-4",
+          "kind": "comprehension",
+          "prompt": "In the example “我们走吧。” (wǒmen zǒu ba.), what is happening?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Let's go.",
+          "explanation": "Use the complete sentence meaning as your guide."
+        },
+        {
+          "id": "q-02-5",
+          "kind": "production",
+          "prompt": "Write this in Mandarin: “\"Come back tomorrow,\" the teacher said.”",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "“明天再来吧。”老师说。 (“míngtiān zài lái ba.” lǎoshī shuō.)",
+          "explanation": "Compare your answer with the example and its tone-marked pinyin."
+        },
+        {
+          "id": "applied-reading-1",
+          "kind": "comprehension",
+          "prompt": "Reading comprehension: Is Xiao Wang a teacher?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "No, he is a student.",
+          "explanation": "Check against the connected reading passage, not the vocabulary cards."
+        },
+        {
+          "id": "applied-reading-2",
+          "kind": "comprehension",
+          "prompt": "Reading comprehension: Where is he studying today?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "At home.",
+          "explanation": "Check against the connected reading passage, not the vocabulary cards."
+        },
+        {
+          "id": "applied-speaking-1",
+          "kind": "production",
+          "prompt": "Say this aloud: Ask whether your partner is a student, then answer.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "你是学生吗？我是。 (Nǐ shì xuéshēng ma? Wǒ shì.) — Are you a student? Yes, I am.",
+          "explanation": "Illustrative answer. Other natural responses may be correct."
+        },
+        {
+          "id": "applied-speaking-2",
+          "kind": "production",
+          "prompt": "Say this aloud: Ask someone about their computer; respond negatively.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "你有电脑吗？没有。 (Nǐ yǒu diànnǎo ma? Méiyǒu.) — Do you have a computer? No.",
+          "explanation": "Illustrative answer. Other natural responses may be correct."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "vocabulary_display": "reference_only",
+      "dialogue": {
+        "title": "Making Basic Statements",
+        "context_en": "Listen to how small particles change the *function* of a sentence, not its main vocabulary.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "你是老师吗？",
+            "pinyin": "Nǐ shì lǎoshī ma?",
+            "english": "Are you a teacher?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "不是，我是学生。",
+            "pinyin": "Bú shì, wǒ shì xuéshēng.",
+            "english": "No, I am a student."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "你有电脑吗？",
+            "pinyin": "Nǐ yǒu diànnǎo ma?",
+            "english": "Do you have a computer?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "没有。你的呢？",
+            "pinyin": "Méiyǒu. Nǐ de ne?",
+            "english": "No. What about yours?"
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "不 (bù) and 没有 (méiyǒu)",
+          "explanation_en": "不 (bù) typically negates identity, habitual actions, wants or future choices. 没有 (méiyǒu) negates possession and is used in common past-event negation.",
+          "examples": [
+            {
+              "hanzi": "我晚上不喝茶。",
+              "pinyin": "Wǒ wǎnshang bù hē chá.",
+              "english": "I do not drink tea in the evening."
+            },
+            {
+              "hanzi": "我妹妹没有手机。",
+              "pinyin": "Wǒ mèimei méiyǒu shǒujī.",
+              "english": "My younger sister does not have a mobile phone."
+            }
+          ],
+          "pattern_hanzi": "不 + 形容词/动词; 没有 + 名词",
+          "pattern_pinyin": "bù + xíngróngcí/dòngcí; méiyǒu + míngcí",
+          "pattern_pseudo_translation": "不 + <adjective>/<verb>; 没有 + <noun>"
+        },
+        {
+          "id": "pattern-2",
+          "title": "Particles for questions and responses",
+          "explanation_en": "吗 (ma) turns a statement into a yes/no question; 呢 (ne) often returns the topic to the listener; 吧 (ba) can soften a suggestion.",
+          "examples": [
+            {
+              "hanzi": "她是学生吗？",
+              "pinyin": "Tā shì xuéshēng ma?",
+              "english": "Is she a student?"
+            },
+            {
+              "hanzi": "我们现在走吧。",
+              "pinyin": "Wǒmen xiànzài zǒu ba.",
+              "english": "Let’s go now."
+            }
+          ],
+          "pattern_hanzi": "陈述句 + 吗？; 话题 + 呢？; 建议 + 吧",
+          "pattern_pinyin": "chénshùjù + ma?; huàtí + ne?; jiànyì + ba",
+          "pattern_pseudo_translation": "<statement> + 吗？; <topic> + 呢？; <suggestion> + 吧"
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Make the affirmative statements negative with the appropriate word.",
+        "model": {
+          "hanzi": "我是老师。→ 我不是老师。",
+          "pinyin": "Wǒ shì lǎoshī. → Wǒ bú shì lǎoshī.",
+          "english": "I am a teacher. → I am not a teacher."
+        },
+        "substitutions": [
+          {
+            "cue_en": "possession",
+            "model_answer": {
+              "hanzi": "我有电脑。→ 我没有电脑。",
+              "pinyin": "Wǒ yǒu diànnǎo. → Wǒ méiyǒu diànnǎo.",
+              "english": "I have a computer. → I do not have a computer."
+            },
+            "id": "build-sub-01"
+          },
+          {
+            "cue_en": "habit",
+            "model_answer": {
+              "hanzi": "我喝茶。→ 我不喝茶。",
+              "pinyin": "Wǒ hē chá. → Wǒ bù hē chá.",
+              "english": "I drink tea. → I do not drink tea."
+            },
+            "id": "build-sub-02"
+          }
+        ]
+      },
+      "reading": {
+        "title": "A short connected story",
+        "paragraphs": [
+          {
+            "hanzi": "小王不是老师，他是学生。他没有车，但是他的朋友有车。今天他不去学校，在家学习。",
+            "pinyin": "Xiǎo Wáng bú shì lǎoshī, tā shì xuéshēng. Tā méiyǒu chē, dànshì tā de péngyou yǒu chē. Jīntiān tā bú qù xuéxiào, zài jiā xuéxí.",
+            "english": "Xiao Wang is not a teacher; he is a student. He does not have a car, but his friend does. Today he is not going to school; he is studying at home."
+          }
+        ],
+        "questions": [
+          {
+            "prompt_en": "Is Xiao Wang a teacher?",
+            "answer_en": "No, he is a student.",
+            "id": "reading-q-01"
+          },
+          {
+            "prompt_en": "Where is he studying today?",
+            "answer_en": "At home.",
+            "id": "reading-q-02"
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Ask whether your partner is a student, then answer.",
+          "model_answer": {
+            "hanzi": "你是学生吗？我是。",
+            "pinyin": "Nǐ shì xuéshēng ma? Wǒ shì.",
+            "english": "Are you a student? Yes, I am."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Ask someone about their computer; respond negatively.",
+          "model_answer": {
+            "hanzi": "你有电脑吗？没有。",
+            "pinyin": "Nǐ yǒu diànnǎo ma? Méiyǒu.",
+            "english": "Do you have a computer? No."
+          }
+        }
+      ],
+      "common_pitfall": "Do not use 不有 to mean “do not have.” Use 没有 (méiyǒu) for lack of possession.",
+      "pronunciation_focus": "Before fourth tone, 不 (bù) changes to bú: 不是 (bú shì).",
+      "review": {
+        "can_do": [
+          "Negate a simple statement or request.",
+          "Recognize sentence-final particles.",
+          "Understand basic word order."
+        ],
+        "entry_ids": [
+          4,
+          13,
+          30,
+          115,
+          122,
+          124,
+          144,
+          188
+        ]
+      }
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-basic-negation-particles--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-basic-negation-particles--dialogue",
+            "kind": "section",
+            "label": "Understand the conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-basic-negation-particles--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-basic-negation-particles--pattern--pattern-1",
+            "kind": "section",
+            "label": "Apply: 不 (bù) and 没有 (méiyǒu)",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-basic-negation-particles--pattern--pattern-2",
+            "kind": "section",
+            "label": "Apply: Particles for questions and responses",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-basic-negation-particles--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-basic-negation-particles--build--build-sub-01",
+            "kind": "reveal",
+            "label": "Build a sentence: possession",
+            "optional": false,
+            "target_id": "build-sub-01"
+          },
+          {
+            "id": "topic-basic-negation-particles--build--build-sub-02",
+            "kind": "reveal",
+            "label": "Build a sentence: habit",
+            "optional": false,
+            "target_id": "build-sub-02"
+          }
+        ]
+      },
+      {
+        "id": "topic-basic-negation-particles--section--reading",
+        "section_key": "reading",
+        "title": "Reading comprehension",
+        "checkpoints": [
+          {
+            "id": "topic-basic-negation-particles--read--reading-q-01",
+            "kind": "question",
+            "label": "Is Xiao Wang a teacher?",
+            "optional": false,
+            "target_id": "reading-q-01"
+          },
+          {
+            "id": "topic-basic-negation-particles--read--reading-q-02",
+            "kind": "question",
+            "label": "Where is he studying today?",
+            "optional": false,
+            "target_id": "reading-q-02"
+          }
+        ]
+      },
+      {
+        "id": "topic-basic-negation-particles--section--speaking",
+        "section_key": "speaking",
+        "title": "Speaking practice",
+        "checkpoints": [
+          {
+            "id": "topic-basic-negation-particles--speak--speaking-1",
+            "kind": "speaking",
+            "label": "Ask whether your partner is a student, then answer.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-basic-negation-particles--speak--speaking-2",
+            "kind": "speaking",
+            "label": "Ask someone about their computer; respond negatively.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-basic-negation-particles--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Common pitfalls",
+        "checkpoints": [
+          {
+            "id": "topic-basic-negation-particles--pitfall",
+            "kind": "section",
+            "label": "Recognize the common pitfall",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-basic-negation-particles--section--pronunciation",
+        "section_key": "pronunciation",
+        "title": "Pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-basic-negation-particles--pronunciation",
+            "kind": "section",
+            "label": "Practice the pronunciation focus",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-basic-negation-particles--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-basic-negation-particles--review",
+            "kind": "review",
+            "label": "Complete the review checklist",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-basic-negation-particles--section--practice",
+        "section_key": "practice",
+        "title": "Practice & optional recall quizzes",
+        "checkpoints": [
+          {
+            "id": "topic-basic-negation-particles--quiz--q-02-1",
+            "kind": "practice",
+            "label": "Which expression means “suggestion particle”?",
+            "optional": true,
+            "target_id": "q-02-1"
+          },
+          {
+            "id": "topic-basic-negation-particles--quiz--q-02-2",
+            "kind": "practice",
+            "label": "Which expression means “yes/no particle”?",
+            "optional": true,
+            "target_id": "q-02-2"
+          },
+          {
+            "id": "topic-basic-negation-particles--quiz--q-02-3",
+            "kind": "practice",
+            "label": "Which expression means “be”?",
+            "optional": true,
+            "target_id": "q-02-3"
+          },
+          {
+            "id": "topic-basic-negation-particles--quiz--q-02-4",
+            "kind": "practice",
+            "label": "In the example “我们走吧。” (wǒmen zǒu ba.), what is happening?",
+            "optional": false,
+            "target_id": "q-02-4"
+          },
+          {
+            "id": "topic-basic-negation-particles--quiz--q-02-5",
+            "kind": "practice",
+            "label": "Write this in Mandarin: “\"Come back tomorrow,\" the teacher said.”",
+            "optional": false,
+            "target_id": "q-02-5"
+          },
+          {
+            "id": "topic-basic-negation-particles--quiz--applied-reading-1",
+            "kind": "practice",
+            "label": "Reading comprehension: Is Xiao Wang a teacher?",
+            "optional": false,
+            "target_id": "applied-reading-1"
+          },
+          {
+            "id": "topic-basic-negation-particles--quiz--applied-reading-2",
+            "kind": "practice",
+            "label": "Reading comprehension: Where is he studying today?",
+            "optional": false,
+            "target_id": "applied-reading-2"
+          },
+          {
+            "id": "topic-basic-negation-particles--quiz--applied-speaking-1",
+            "kind": "practice",
+            "label": "Say this aloud: Ask whether your partner is a student, then answer.",
+            "optional": false,
+            "target_id": "applied-speaking-1"
+          },
+          {
+            "id": "topic-basic-negation-particles--quiz--applied-speaking-2",
+            "kind": "practice",
+            "label": "Say this aloud: Ask someone about their computer; respond negatively.",
+            "optional": false,
+            "target_id": "applied-speaking-2"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 25
+}

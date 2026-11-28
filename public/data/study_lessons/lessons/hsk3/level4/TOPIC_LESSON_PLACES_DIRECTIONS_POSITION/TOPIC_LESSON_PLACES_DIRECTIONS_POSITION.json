@@ -1,0 +1,1670 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-positions-and-distances",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Positions, Distances & Surroundings",
+    "subtitle": "Entrances, exits, lobbies, distances, and surroundings",
+    "description": "Navigate buildings and streets using entrance, exit, lobby, opposite, ahead, underneath, courtyard, bridge, and distance.",
+    "slug": "hsk4-positions-and-distances"
+  },
+  "classification": {
+    "primary_topic_id": "places-directions",
+    "topic_ids": [
+      "places-directions"
+    ],
+    "tags": [
+      "positions",
+      "navigation",
+      "buildings"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "position-direction",
+    "subtopic_ids": [
+      "position-direction"
+    ]
+  },
+  "learning_objectives": [
+    "Navigate venues: 入口, 出口, 大厅, 十字路口, 桥, and 院子.",
+    "Describe spatial relations: 对面, 前方, 眼前, 底, 底下, 内, and 周围.",
+    "Talk about distance and scope: 距离, 各地, 全球, 进入, and 老家."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "东": "Characters:东",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "么": "Characters:么",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "五": "Characters:五",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "休": "Characters:休",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "你": "Characters:你",
+    "侧": "Characters:侧",
+    "儿": "Characters:儿",
+    "入": "Characters:入",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "内": "Characters:内",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "则": "Characters:则",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "包": "Characters:包",
+    "区": "Characters:区",
+    "医": "Characters:医",
+    "十": "Characters:十",
+    "博": "Characters:博",
+    "厅": "Characters:厅",
+    "历": "Characters:历",
+    "去": "Characters:去",
+    "口": "Characters:口",
+    "另": "Characters:另",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "史": "Characters:史",
+    "右": "Characters:右",
+    "各": "Characters:各",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "吸": "Characters:吸",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "哪": "Characters:哪",
+    "商": "Characters:商",
+    "回": "Characters:回",
+    "园": "Characters:园",
+    "围": "Characters:围",
+    "图": "Characters:图",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坏": "Characters:坏",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "安": "Characters:安",
+    "室": "Characters:室",
+    "家": "Characters:家",
+    "宽": "Characters:宽",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "屋": "Characters:屋",
+    "展": "Characters:展",
+    "左": "Characters:左",
+    "已": "Characters:已",
+    "市": "Characters:市",
+    "年": "Characters:年",
+    "床": "Characters:床",
+    "底": "Characters:底",
+    "店": "Characters:店",
+    "座": "Characters:座",
+    "建": "Characters:建",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "心": "Characters:心",
+    "怎": "Characters:怎",
+    "息": "Characters:息",
+    "我": "Characters:我",
+    "房": "Characters:房",
+    "掉": "Characters:掉",
+    "接": "Characters:接",
+    "教": "Characters:教",
+    "敞": "Characters:敞",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "是": "Characters:是",
+    "有": "Characters:有",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "杯": "Characters:杯",
+    "果": "Characters:果",
+    "树": "Characters:树",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "桌": "Characters:桌",
+    "桥": "Characters:桥",
+    "梯": "Characters:梯",
+    "棵": "Characters:棵",
+    "楼": "Characters:楼",
+    "概": "Characters:概",
+    "正": "Characters:正",
+    "步": "Characters:步",
+    "母": "Characters:母",
+    "每": "Characters:每",
+    "气": "Characters:气",
+    "汉": "Characters:汉",
+    "河": "Characters:河",
+    "满": "Characters:满",
+    "灯": "Characters:灯",
+    "烟": "Characters:烟",
+    "父": "Characters:父",
+    "爷": "Characters:爷",
+    "牌": "Characters:牌",
+    "物": "Characters:物",
+    "猫": "Characters:猫",
+    "玩": "Characters:玩",
+    "球": "Characters:球",
+    "生": "Characters:生",
+    "百": "Characters:百",
+    "的": "Characters:的",
+    "看": "Characters:看",
+    "眼": "Characters:眼",
+    "睡": "Characters:睡",
+    "知": "Characters:知",
+    "离": "Characters:离",
+    "种": "Characters:种",
+    "站": "Characters:站",
+    "等": "Characters:等",
+    "箱": "Characters:箱",
+    "米": "Characters:米",
+    "红": "Characters:红",
+    "经": "Characters:经",
+    "绿": "Characters:绿",
+    "老": "Characters:老",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "花": "Characters:花",
+    "苹": "Characters:苹",
+    "草": "Characters:草",
+    "行": "Characters:行",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "览": "Characters:览",
+    "许": "Characters:许",
+    "语": "Characters:语",
+    "请": "Characters:请",
+    "走": "Characters:走",
+    "超": "Characters:超",
+    "距": "Characters:距",
+    "路": "Characters:路",
+    "车": "Characters:车",
+    "转": "Characters:转",
+    "边": "Characters:边",
+    "过": "Characters:过",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "连": "Characters:连",
+    "道": "Characters:道",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "钟": "Characters:钟",
+    "铁": "Characters:铁",
+    "银": "Characters:银",
+    "门": "Characters:门",
+    "间": "Characters:间",
+    "附": "Characters:附",
+    "院": "Characters:院",
+    "静": "Characters:静",
+    "面": "Characters:面",
+    "餐": "Characters:餐",
+    "饭": "Characters:饭",
+    "馆": "Characters:馆"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Spatial nouns, building access points, and distance expressions.",
+      "focus": "Use 距离 + place + 有多远 / 很近 to talk about distance, and 入口 / 出口 for entering and exiting."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1089",
+          "hanzi": "出口",
+          "pinyin": "chūkǒu",
+          "meaning_en": "exit; export",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1089-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "出口在那边。",
+              "pinyin": "Chūkǒu zài nàbiān.",
+              "english": "The exit is over there.",
+              "teaching_note": "Short Anki-focused spoken use of 出口; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1089-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请从右边的出口出去。",
+              "pinyin": "Qǐng cóng yòubian de chūkǒu chūqù.",
+              "english": "Please leave through the exit on the right.",
+              "teaching_note": "Plain descriptive or narrative use of 出口; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1089
+            }
+          ]
+        },
+        {
+          "id": "w-1127",
+          "hanzi": "大厅",
+          "pinyin": "dàtīng",
+          "meaning_en": "lobby; hall",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1127-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "大厅在哪儿？",
+              "pinyin": "Dàtīng zài nǎr?",
+              "english": "Where's the main hall?",
+              "teaching_note": "Short Anki-focused spoken use of 大厅; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1127-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "大家在大厅里等。",
+              "pinyin": "Dàjiā zài dàtīng lǐ děng.",
+              "english": "Everyone is waiting in the hall.",
+              "teaching_note": "Plain descriptive or narrative use of 大厅; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1127
+            }
+          ]
+        },
+        {
+          "id": "w-1153",
+          "hanzi": "底",
+          "pinyin": "dǐ",
+          "meaning_en": "bottom; base",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "position-direction",
+          "subtopic_ids": [
+            "position-direction"
+          ],
+          "examples": [
+            {
+              "id": "ex-1153-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "箱子底坏了。",
+              "pinyin": "Xiāngzi dǐ huài le.",
+              "english": "The bottom of the box broke.",
+              "teaching_note": "Short Anki-focused spoken use of 底; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1153-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "杯子的底有一个字。",
+              "pinyin": "Bēizi de dǐ yǒu yí ge zì.",
+              "english": "There is a character on the bottom of the cup.",
+              "teaching_note": "Plain written/descriptive use of 底; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1153
+            }
+          ]
+        },
+        {
+          "id": "w-1154",
+          "hanzi": "底下",
+          "pinyin": "dǐxia",
+          "meaning_en": "underneath",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "position-direction",
+          "subtopic_ids": [
+            "position-direction"
+          ],
+          "examples": [
+            {
+              "id": "ex-1154-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "在桌子底下。",
+              "pinyin": "Zài zhuōzi dǐxia.",
+              "english": "It's under the table.",
+              "teaching_note": "Short Anki-focused spoken use of 底下; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1154-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "猫睡在床底下。",
+              "pinyin": "Māo shuì zài chuáng dǐxia.",
+              "english": "The cat is sleeping under the bed.",
+              "teaching_note": "Plain descriptive or narrative use of 底下; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1154
+            }
+          ]
+        },
+        {
+          "id": "w-1177",
+          "hanzi": "对面",
+          "pinyin": "duìmiàn",
+          "meaning_en": "opposite side",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "position-direction",
+          "subtopic_ids": [
+            "position-direction"
+          ],
+          "examples": [
+            {
+              "id": "ex-1177-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我在你对面。",
+              "pinyin": "Wǒ zài nǐ duìmiàn.",
+              "english": "I'm opposite you.",
+              "teaching_note": "Short Anki-focused spoken use of 对面; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1177-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校对面有一家书店。",
+              "pinyin": "Xuéxiào duìmiàn yǒu yì jiā shūdiàn.",
+              "english": "There is a bookshop opposite the school.",
+              "teaching_note": "Plain descriptive or narrative use of 对面; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1177
+            }
+          ]
+        },
+        {
+          "id": "w-1245",
+          "hanzi": "各地",
+          "pinyin": "gèdì",
+          "meaning_en": "various places",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1245-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "各地天气怎么样？",
+              "pinyin": "Gèdì tiānqì zěnmeyàng?",
+              "english": "How is the weather in different places?",
+              "teaching_note": "Short Anki-focused spoken use of 各地; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1245-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "各地的学生来到这里学习。",
+              "pinyin": "Gèdì de xuéshēng lái dào zhèlǐ xuéxí.",
+              "english": "Students from many places come here to study.",
+              "teaching_note": "Plain descriptive or narrative use of 各地; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1245
+            }
+          ]
+        },
+        {
+          "id": "w-1392",
+          "hanzi": "进入",
+          "pinyin": "jìnrù",
+          "meaning_en": "enter; go into",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1392-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "可以进入吗？",
+              "pinyin": "Kěyǐ jìnrù ma?",
+              "english": "May I enter?",
+              "teaching_note": "Short Anki-focused spoken use of 进入; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1392-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生们安静地进入教室。",
+              "pinyin": "Xuéshēng men ānjìng de jìnrù jiàoshì.",
+              "english": "The students entered the classroom quietly.",
+              "teaching_note": "Plain descriptive or narrative use of 进入; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1392
+            }
+          ]
+        },
+        {
+          "id": "w-1415",
+          "hanzi": "距离",
+          "pinyin": "jùlí",
+          "meaning_en": "distance; be apart",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "position-direction",
+          "subtopic_ids": [
+            "position-direction"
+          ],
+          "examples": [
+            {
+              "id": "ex-1415-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "距离多远？",
+              "pinyin": "Jùlí duō yuǎn?",
+              "english": "How far is it?",
+              "teaching_note": "Short Anki-focused spoken use of 距离; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1415-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我家到学校的距离不远。",
+              "pinyin": "Wǒ jiā dào xuéxiào de jùlí bù yuǎn.",
+              "english": "The distance from my home to school isn't far.",
+              "teaching_note": "Plain descriptive or narrative use of 距离; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1415
+            }
+          ]
+        },
+        {
+          "id": "w-1456",
+          "hanzi": "老家",
+          "pinyin": "lǎojiā",
+          "meaning_en": "hometown; family home",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1456-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的老家在哪儿？",
+              "pinyin": "Nǐ de lǎojiā zài nǎr?",
+              "english": "Where is your family's hometown?",
+              "teaching_note": "Short Anki-focused spoken use of 老家; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1456-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他每年回老家看父母。",
+              "pinyin": "Tā měi nián huí lǎojiā kàn fùmǔ.",
+              "english": "He visits his parents in his hometown every year.",
+              "teaching_note": "Plain descriptive or narrative use of 老家; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1456
+            }
+          ]
+        },
+        {
+          "id": "w-1528",
+          "hanzi": "内",
+          "pinyin": "nèi",
+          "meaning_en": "inside; within",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "position-direction",
+          "subtopic_ids": [
+            "position-direction"
+          ],
+          "examples": [
+            {
+              "id": "ex-1528-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "屋内有人吗？",
+              "pinyin": "Wū nèi yǒu rén ma?",
+              "english": "Is anyone inside the house?",
+              "teaching_note": "Short Anki-focused spoken use of 内; editorial revision, not independently native-certified."
+            },
+            {
+              "id": "ex-1528-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "房间内不能吸烟。",
+              "pinyin": "Fángjiān nèi bù néng xī yān.",
+              "english": "Smoking is not allowed inside the room.",
+              "teaching_note": "Plain descriptive or narrative use of 内; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1528
+            }
+          ]
+        },
+        {
+          "id": "w-1577",
+          "hanzi": "前方",
+          "pinyin": "qiánfāng",
+          "meaning_en": "ahead; front",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "position-direction",
+          "subtopic_ids": [
+            "position-direction"
+          ],
+          "examples": [
+            {
+              "id": "ex-1577-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "前方有车吗？",
+              "pinyin": "Qiánfāng yǒu chē ma?",
+              "english": "Are there vehicles ahead?",
+              "teaching_note": "Short Anki-focused spoken use of 前方; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1577-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "前方路口有红绿灯。",
+              "pinyin": "Qiánfāng lùkǒu yǒu hóng-lǜdēng.",
+              "english": "There is a traffic light at the intersection ahead.",
+              "teaching_note": "Plain descriptive or narrative use of 前方; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1577
+            }
+          ]
+        },
+        {
+          "id": "w-1581",
+          "hanzi": "桥",
+          "pinyin": "qiáo",
+          "meaning_en": "bridge",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1581-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "桥在哪里？",
+              "pinyin": "Qiáo zài nǎlǐ?",
+              "english": "Where's the bridge?",
+              "teaching_note": "Short Anki-focused spoken use of 桥; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1581-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这座桥连接了两边。",
+              "pinyin": "Zhè zuò qiáo lián jiē le liǎng biān.",
+              "english": "This bridge connects the two sides.",
+              "teaching_note": "Plain descriptive or narrative use of 桥; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1581
+            }
+          ]
+        },
+        {
+          "id": "w-1601",
+          "hanzi": "全球",
+          "pinyin": "quánqiú",
+          "meaning_en": "whole world; global",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1601-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "全球都知道吗？",
+              "pinyin": "Quánqiú dōu zhīdào ma?",
+              "english": "Does the whole world know?",
+              "teaching_note": "Short Anki-focused spoken use of 全球; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1601-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "全球很多人正在学习汉语。",
+              "pinyin": "Quánqiú hěn duō rén zhèngzài xuéxí Hànyǔ.",
+              "english": "Many people around the world are learning Chinese.",
+              "teaching_note": "Plain descriptive or narrative use of 全球; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1601
+            }
+          ]
+        },
+        {
+          "id": "w-1623",
+          "hanzi": "入口",
+          "pinyin": "rùkǒu",
+          "meaning_en": "entrance",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1623-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "入口在哪里？",
+              "pinyin": "Rùkǒu zài nǎlǐ?",
+              "english": "Where is the entrance?",
+              "teaching_note": "Short Anki-focused spoken use of 入口; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1623-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个商场有两个入口。",
+              "pinyin": "Zhège shāngchǎng yǒu liǎng ge rùkǒu.",
+              "english": "This mall has two entrances.",
+              "teaching_note": "Plain descriptive or narrative use of 入口; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1623
+            }
+          ]
+        },
+        {
+          "id": "w-1658",
+          "hanzi": "十字路口",
+          "pinyin": "shízì lùkǒu",
+          "meaning_en": "crossroads; intersection",
+          "primary_pos_id": "fixed-expression",
+          "pos_ids": [
+            "fixed-expression"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1658-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "十字路口在哪儿？",
+              "pinyin": "Shízì lùkǒu zài nǎr?",
+              "english": "Where is the intersection?",
+              "teaching_note": "Short Anki-focused spoken use of 十字路口; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1658-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "到了十字路口请向右转。",
+              "pinyin": "Dào le shízì lùkǒu qǐng xiàng yòu zhuǎn.",
+              "english": "Turn right when you reach the intersection.",
+              "teaching_note": "Plain descriptive or narrative use of 十字路口; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1658
+            }
+          ]
+        },
+        {
+          "id": "w-1850",
+          "hanzi": "眼前",
+          "pinyin": "yǎnqián",
+          "meaning_en": "before one's eyes; in front",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "position-direction",
+          "subtopic_ids": [
+            "position-direction"
+          ],
+          "examples": [
+            {
+              "id": "ex-1850-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "就在眼前！",
+              "pinyin": "Jiù zài yǎnqián!",
+              "english": "It's right in front of us!",
+              "teaching_note": "Short Anki-focused spoken use of 眼前; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1850-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他的眼前是一条大河。",
+              "pinyin": "Tā de yǎnqián shì yì tiáo dà hé.",
+              "english": "A large river lay before him.",
+              "teaching_note": "Plain descriptive or narrative use of 眼前; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1850
+            }
+          ]
+        },
+        {
+          "id": "w-1905",
+          "hanzi": "院子",
+          "pinyin": "yuànzi",
+          "meaning_en": "courtyard; yard",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1905-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "院子里有人吗？",
+              "pinyin": "Yuànzi lǐ yǒu rén ma?",
+              "english": "Is anyone in the courtyard?",
+              "teaching_note": "Short Anki-focused spoken use of 院子; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1905-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "孩子们在院子里玩。",
+              "pinyin": "Háizi men zài yuànzi lǐ wán.",
+              "english": "The children are playing in the courtyard.",
+              "teaching_note": "Plain descriptive or narrative use of 院子; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1905
+            }
+          ]
+        },
+        {
+          "id": "w-1963",
+          "hanzi": "周围",
+          "pinyin": "zhōuwéi",
+          "meaning_en": "around; surroundings",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "position-direction",
+          "subtopic_ids": [
+            "position-direction"
+          ],
+          "examples": [
+            {
+              "id": "ex-1963-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "周围有什么？",
+              "pinyin": "Zhōuwéi yǒu shénme?",
+              "english": "What's around here?",
+              "teaching_note": "Short Anki-focused spoken use of 周围; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1963-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校周围有很多商店。",
+              "pinyin": "Xuéxiào zhōuwéi yǒu hěn duō shāngdiàn.",
+              "english": "There are many shops around the school.",
+              "teaching_note": "Plain descriptive or narrative use of 周围; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1963
+            }
+          ]
+        },
+        {
+          "id": "w-0633",
+          "hanzi": "附近",
+          "pinyin": "fùjìn",
+          "meaning_en": "nearby; vicinity",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "position-direction",
+          "subtopic_ids": [
+            "position-direction"
+          ],
+          "examples": [
+            {
+              "id": "ex-0633-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "附近有超市吗？",
+              "pinyin": "fùjìn yǒu chāoshì ma?",
+              "english": "Is there a supermarket nearby?",
+              "teaching_note": "Short everyday spoken use of 附近."
+            },
+            {
+              "id": "ex-0633-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校附近有一家饭馆。",
+              "pinyin": "xuéxiào fùjìn yǒu yì jiā fànguǎn.",
+              "english": "There is a restaurant near the school.",
+              "teaching_note": "Simple descriptive or narrative use of 附近."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 633
+            }
+          ]
+        },
+        {
+          "id": "w-0763",
+          "hanzi": "路口",
+          "pinyin": "lùkǒu",
+          "meaning_en": "intersection; road crossing",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0763-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "路口见！",
+              "pinyin": "lùkǒu jiàn!",
+              "english": "See you at the intersection!",
+              "teaching_note": "Short everyday spoken use of 路口."
+            },
+            {
+              "id": "ex-0763-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "下一个路口往左走。",
+              "pinyin": "xià yí ge lùkǒu wǎng zuǒ zǒu.",
+              "english": "Turn left at the next intersection.",
+              "teaching_note": "Simple descriptive or narrative use of 路口."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 763
+            }
+          ]
+        },
+        {
+          "id": "w-0982",
+          "hanzi": "中间",
+          "pinyin": "zhōngjiān",
+          "meaning_en": "middle; between",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "position-direction",
+          "subtopic_ids": [
+            "position-direction"
+          ],
+          "examples": [
+            {
+              "id": "ex-0982-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "站在中间吧。",
+              "pinyin": "zhàn zài zhōngjiān ba.",
+              "english": "Stand in the middle!",
+              "teaching_note": "Short everyday spoken use of 中间."
+            },
+            {
+              "id": "ex-0982-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公园在学校和医院中间。",
+              "pinyin": "gōngyuán zài xuéxiào hé yīyuàn zhōngjiān.",
+              "english": "The park is between the school and the hospital.",
+              "teaching_note": "Simple descriptive or narrative use of 中间."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 982
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 出口 (chūkǒu)",
+        "explanation": "出口 (chūkǒu) means “exit; export” (noun).",
+        "example_id": "ex-1089-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 大厅 (dàtīng)",
+        "explanation": "大厅 (dàtīng) means “lobby; hall” (noun).",
+        "example_id": "ex-1127-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1089-1",
+      "ex-1127-1",
+      "ex-1153-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What is displayed inside the first-floor lobby of the new museum?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Historical artifacts from all over the world.",
+          "explanation": "The second paragraph says 展出了来自全球各地的历史文物."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 入口 or 出口 and 对面 or 距离.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "地铁站的出口就在商场对面，距离我家不到五百米。",
+          "explanation": "Use spatial and distance terms naturally."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"exit\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "入口",
+              "pinyin": "rùkǒu",
+              "meaning_en": "entrance"
+            },
+            {
+              "id": "b",
+              "hanzi": "出口",
+              "pinyin": "chūkǒu",
+              "meaning_en": "exit"
+            },
+            {
+              "id": "c",
+              "hanzi": "大厅",
+              "pinyin": "dàtīng",
+              "meaning_en": "lobby"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "出口 means exit."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which noun means \"opposite side / across from\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "对面",
+              "pinyin": "duìmiàn",
+              "meaning_en": "opposite"
+            },
+            {
+              "id": "b",
+              "hanzi": "底下",
+              "pinyin": "dǐxia",
+              "meaning_en": "underneath"
+            },
+            {
+              "id": "c",
+              "hanzi": "周围",
+              "pinyin": "zhōuwéi",
+              "meaning_en": "around"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "对面 means opposite."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which noun means \"crossroads / intersection\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "院子",
+              "pinyin": "yuànzi",
+              "meaning_en": "courtyard"
+            },
+            {
+              "id": "b",
+              "hanzi": "十字路口",
+              "pinyin": "shízì lùkǒu",
+              "meaning_en": "crossroads"
+            },
+            {
+              "id": "c",
+              "hanzi": "桥",
+              "pinyin": "qiáo",
+              "meaning_en": "bridge"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "十字路口 means crossroads."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Meeting at the Exhibition Lobby",
+        "context_en": "Two friends coordinate where to meet at a large exhibition center.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "我已经过桥来到十字路口了，离展览馆还有多远？",
+            "pinyin": "Wǒ yǐjīng guò qiáo láidào shízì lùkǒu le, lí zhǎnlǎnguǎn hái yǒu duō yuǎn?",
+            "english": "I’ve already crossed the bridge and reached the crossroads—how far is it to the exhibition hall?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "距离很近！就在银行对面，你往前走一百米就能看到眼前的大楼。",
+            "pinyin": "Jùlí hěn jìn! Jiù zài yínháng duìmiàn, nǐ wǎng qián zǒu yìbǎi mǐ jiù néng kàndào yǎnqián de dàlóu.",
+            "english": "The distance is very close! Right opposite the bank—walk 100 meters ahead and you’ll see the building right in front of you."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "看到了！是从东门入口进入吗？",
+            "pinyin": "Kàndào le! Shì cóng dōngmén rùkǒu jìnrù ma?",
+            "english": "I see it! Do I enter from the east gate entrance?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "对，进入以后我在一楼大厅等你，大厅周围有很多休息座位。",
+            "pinyin": "Duì, jìnrù yǐhòu wǒ zài yī lóu dàtīng děng nǐ, dàtīng zhōuwéi yǒu hěn duō xiūxi zuòwèi.",
+            "english": "Yes, after entering I’ll wait for you in the first-floor lobby; there are lots of rest seats around the lobby."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Expressing distance with 距离",
+          "explanation_en": "距离 (jùlí) works as a verb (\"be apart from\") or noun (\"the distance between A and B\").",
+          "pattern_hanzi": "<Place A> + 距离 + <Place B> + (只有) + <Distance>",
+          "pattern_pinyin": "<Place A> + jùlí + <Place B> + (zhǐyǒu) + <Distance>",
+          "pattern_pseudo_translation": "<Place A> + is distant from + <Place B> + (only) + <Distance>",
+          "examples": [
+            {
+              "hanzi": "我家距离地铁站只有五百米。",
+              "pinyin": "Wǒ jiā jùlí dìtiězhàn zhǐyǒu wǔbǎi mǐ.",
+              "english": "My home is only 500 meters away from the subway station."
+            },
+            {
+              "hanzi": "从这里到老家的距离大概三百公里。",
+              "pinyin": "Cóng zhèlǐ dào lǎojiā de jùlí dàgài sānbǎi gōnglǐ.",
+              "english": "The distance from here to my hometown is roughly 300 kilometers."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Locating items with 对面 / 底下 / 周围",
+          "explanation_en": "Place 对面 (\"opposite\"), 底下 (\"underneath\"), or 周围 (\"around\") after a noun.",
+          "pattern_hanzi": "在 + <Landmark> + 的 + 对面 / 底下 / 周围",
+          "pattern_pinyin": "zài + <Landmark> + de + duìmiàn / dǐxia / zhōuwéi",
+          "pattern_pseudo_translation": "at + <Landmark> + ’s + opposite / underneath / around",
+          "examples": [
+            {
+              "hanzi": "书包掉在桌子底下了。",
+              "pinyin": "Shūbāo diào zài zhuōzi dǐxia le.",
+              "english": "The schoolbag fell underneath the table."
+            },
+            {
+              "hanzi": "学校周围有许多小餐馆和书店。",
+              "pinyin": "Xuéxiào zhōuwéi yǒu xǔduō xiǎo cānguǎn hé shūdiàn.",
+              "english": "Around the school there are many small restaurants and bookstores."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice entrances, exits, courtyards, and global scope.",
+        "model": {
+          "hanzi": "出口在楼梯右边，请不要从入口出去。",
+          "pinyin": "Chūkǒu zài lóutī yòubiān, qǐng búyào cóng rùkǒu chūqù.",
+          "english": "The exit is to the right of the stairs; please don’t go out through the entrance."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say Grandpa planted two apple trees in the courtyard.",
+            "model_answer": {
+              "hanzi": "爷爷在院子里种了两棵苹果树。",
+              "pinyin": "Yéye zài yuànzi lǐ zhòng le liǎng kē píngguǒshù.",
+              "english": "Grandpa planted two apple trees in the courtyard."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say there is a bus stop right ahead.",
+            "model_answer": {
+              "hanzi": "前方两百米有一个公交车站。",
+              "pinyin": "Qiánfāng liǎngbǎi mǐ yǒu yí ge gōngjiāochēzhàn.",
+              "english": "There is a bus stop 200 meters ahead."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say this brand is well-known around the whole world.",
+            "model_answer": {
+              "hanzi": "这个牌子在全球各地都很有名。",
+              "pinyin": "Zhège páizi zài quánqiú gèdì dōu hěn yǒumíng.",
+              "english": "This brand is famous all over the world."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Inside the New Museum",
+        "paragraphs": [
+          {
+            "hanzi": "这座新博物馆建在河边，从市中心过桥就到。博物馆门口是一个宽敞的院子，周围种满了花草。",
+            "pinyin": "Zhè zuò xīn bówùguǎn jiàn zài hébiān, cóng shìzhōngxīn guò qiáo jiù dào. Bówùguǎn ménkǒu shì yí ge kuānchang de yuànzi, zhōuwéi zhòngmǎn le huācǎo.",
+            "english": "This new museum is built by the river; cross the bridge from downtown and you’re there. At the museum entrance is a spacious courtyard surrounded by flowers and grass."
+          },
+          {
+            "hanzi": "从正门入口进入一楼大厅后，可以看到大厅内展出了来自全球各地的历史文物，出口则在另一侧。",
+            "pinyin": "Cóng zhèngmén rùkǒu jìnrù yī lóu dàtīng hòu, kěyǐ kàndào dàtīng nèi zhǎnchū le láizì quánqiú gèdì de lìshǐ wénwù, chūkǒu zé zài lìng yí cè.",
+            "english": "After entering the first-floor lobby from the main entrance, you can see historical artifacts from all over the world displayed inside the lobby, while the exit is on the other side."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "How do you get to the new museum from downtown?",
+            "answer_en": "Cross the bridge."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "Where is the exit located?",
+            "answer_en": "On the other side of the building."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Give directions to a place near you using 十字路口, 对面, or 入口.",
+          "model_answer": {
+            "hanzi": "往前走到十字路口，银行对面就是图书馆的入口。",
+            "pinyin": "Wǎng qián zǒu dào shízì lùkǒu, yínháng duìmiàn jiùshì túshūguǎn de rùkǒu.",
+            "english": "Walk ahead to the crossroads; opposite the bank is the library entrance."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Describe how far two places are using 距离.",
+          "model_answer": {
+            "hanzi": "我住的小区距离公园很近，步行十分钟以内就能到。",
+            "pinyin": "Wǒ zhù de xiǎoqū jùlí gōngyuán hěn jìn, bùxíng shí fēnzhōng yǐnèi jiù néng dào.",
+            "english": "My neighborhood is very close to the park; you can get there within a 10-minute walk."
+          }
+        }
+      ],
+      "common_pitfall": "入口 is \"entrance\" and 出口 is \"exit\" (which can also mean \"export\" in trade). Check signs carefully so you don’t enter through the 出口.",
+      "pronunciation_focus": "距离 (jùlí) moves from fourth tone to second tone; 底下 (dǐxia) uses neutral-tone xia.",
+      "review": {
+        "can_do": [
+          "Use 入口, 出口, 大厅, 桥, and 十字路口.",
+          "Locate objects with 对面, 底下, 周围, and 内.",
+          "Describe distance with 距离."
+        ],
+        "entry_ids": [
+          1089,
+          1127,
+          1153,
+          1154,
+          1177,
+          1245,
+          1392,
+          1415,
+          1456,
+          1528,
+          1577,
+          1581,
+          1601,
+          1623,
+          1658,
+          1850,
+          1905,
+          1963
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-positions-and-distances--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-positions-and-distances--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-positions-and-distances--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-positions-and-distances--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Expressing distance with 距离",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-positions-and-distances--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Locating items with 对面 / 底下 / 周围",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-positions-and-distances--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-positions-and-distances--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say Grandpa planted two apple trees in the courtyard.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-positions-and-distances--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say there is a bus stop right ahead.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-positions-and-distances--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say this brand is well-known around the whole world.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-positions-and-distances--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-positions-and-distances--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: How do you get to the new museum from downtown?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-positions-and-distances--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: Where is the exit located?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-positions-and-distances--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-positions-and-distances--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Give directions to a place near you using 十字路口, 对面, or 入口.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-positions-and-distances--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Describe how far two places are using 距离.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-positions-and-distances--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-positions-and-distances--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-positions-and-distances--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-positions-and-distances--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-positions-and-distances--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-positions-and-distances--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"exit\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-positions-and-distances--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"opposite side / across from\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-positions-and-distances--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"crossroads / intersection\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-positions-and-distances--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-positions-and-distances--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}
