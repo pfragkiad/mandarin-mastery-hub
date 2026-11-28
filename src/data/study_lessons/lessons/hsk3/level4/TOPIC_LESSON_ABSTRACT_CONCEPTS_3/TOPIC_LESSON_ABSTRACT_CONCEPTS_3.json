@@ -1,0 +1,1719 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-culture-values-and-outcomes",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Culture, Values & Outcomes",
+    "subtitle": "Features, conditions, reasons, proof, and summaries",
+    "description": "Analyze features, conditions, effects, reasons, evidence, strong points, and final summaries.",
+    "slug": "hsk4-culture-values-and-outcomes"
+  },
+  "classification": {
+    "primary_topic_id": "abstract-concepts",
+    "topic_ids": [
+      "abstract-concepts"
+    ],
+    "tags": [
+      "analysis",
+      "evidence",
+      "concepts"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Analyze qualities and conditions: 特点, 条件, 效果, 样子, 优点, and 作用.",
+    "Discuss reasons, proof, and ideas: 原来, 原因, 证, 证明, 主意, and 做法.",
+    "Organize and wrap up: 顺序, 意见, 重, 总结, 组, and 最终."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "之": "Characters:之",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "二": "Characters:二",
+    "五": "Characters:五",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "任": "Characters:任",
+    "份": "Characters:份",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "但": "Characters:但",
+    "住": "Characters:住",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "便": "Characters:便",
+    "保": "Characters:保",
+    "做": "Characters:做",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "全": "Characters:全",
+    "兴": "Characters:兴",
+    "养": "Characters:养",
+    "再": "Characters:再",
+    "决": "Characters:决",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "办": "Characters:办",
+    "功": "Characters:功",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "包": "Characters:包",
+    "匙": "Characters:匙",
+    "十": "Characters:十",
+    "半": "Characters:半",
+    "单": "Characters:单",
+    "原": "Characters:原",
+    "又": "Characters:又",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "变": "Characters:变",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "呢": "Characters:呢",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "啊": "Characters:啊",
+    "四": "Characters:四",
+    "因": "Characters:因",
+    "在": "Characters:在",
+    "城": "Characters:城",
+    "复": "Characters:复",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "失": "Characters:失",
+    "女": "Characters:女",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "子": "Characters:子",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "安": "Characters:安",
+    "定": "Characters:定",
+    "宜": "Characters:宜",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "工": "Characters:工",
+    "己": "Characters:己",
+    "市": "Characters:市",
+    "师": "Characters:师",
+    "带": "Characters:带",
+    "常": "Characters:常",
+    "并": "Characters:并",
+    "序": "Characters:序",
+    "座": "Characters:座",
+    "式": "Characters:式",
+    "张": "Characters:张",
+    "强": "Characters:强",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "忆": "Characters:忆",
+    "快": "Characters:快",
+    "怎": "Characters:怎",
+    "怪": "Characters:怪",
+    "总": "Characters:总",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "房": "Characters:房",
+    "执": "Characters:执",
+    "找": "Characters:找",
+    "把": "Characters:把",
+    "报": "Characters:报",
+    "抬": "Characters:抬",
+    "担": "Characters:担",
+    "拿": "Characters:拿",
+    "持": "Characters:持",
+    "按": "Characters:按",
+    "挥": "Characters:挥",
+    "排": "Characters:排",
+    "提": "Characters:提",
+    "搬": "Characters:搬",
+    "支": "Characters:支",
+    "放": "Characters:放",
+    "效": "Characters:效",
+    "教": "Characters:教",
+    "整": "Characters:整",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "本": "Characters:本",
+    "束": "Characters:束",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "果": "Characters:果",
+    "样": "Characters:样",
+    "案": "Characters:案",
+    "楚": "Characters:楚",
+    "概": "Characters:概",
+    "次": "Characters:次",
+    "步": "Characters:步",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "消": "Characters:消",
+    "清": "Characters:清",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "熟": "Characters:熟",
+    "爱": "Characters:爱",
+    "片": "Characters:片",
+    "特": "Characters:特",
+    "狗": "Characters:狗",
+    "猫": "Characters:猫",
+    "班": "Characters:班",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "留": "Characters:留",
+    "的": "Characters:的",
+    "省": "Characters:省",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "确": "Characters:确",
+    "种": "Characters:种",
+    "简": "Characters:简",
+    "箱": "Characters:箱",
+    "约": "Characters:约",
+    "练": "Characters:练",
+    "组": "Characters:组",
+    "织": "Characters:织",
+    "终": "Characters:终",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "缺": "Characters:缺",
+    "老": "Characters:老",
+    "考": "Characters:考",
+    "者": "Characters:者",
+    "背": "Characters:背",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "菜": "Characters:菜",
+    "虽": "Characters:虽",
+    "行": "Characters:行",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "觉": "Characters:觉",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "证": "Characters:证",
+    "试": "Characters:试",
+    "请": "Characters:请",
+    "课": "Characters:课",
+    "调": "Characters:调",
+    "败": "Characters:败",
+    "赛": "Characters:赛",
+    "起": "Characters:起",
+    "足": "Characters:足",
+    "践": "Characters:践",
+    "身": "Characters:身",
+    "车": "Characters:车",
+    "过": "Characters:过",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "适": "Characters:适",
+    "通": "Characters:通",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "释": "Characters:释",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "钥": "Characters:钥",
+    "错": "Characters:错",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "队": "Characters:队",
+    "难": "Characters:难",
+    "非": "Characters:非",
+    "顺": "Characters:顺",
+    "题": "Characters:题",
+    "饭": "Characters:饭",
+    "馆": "Characters:馆",
+    "验": "Characters:验",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Final abstract-concepts lesson with 18 HSK 4 words for evidence, organization, and evaluation.",
+      "focus": "Note 原来 (\"originally\" vs. \"so it turns out!\"), and 重 (zhòng, heavy/important) vs. 重点 / 重要."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1698",
+          "hanzi": "顺序",
+          "pinyin": "shùnxù",
+          "meaning_en": "order; sequence",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1698-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "顺序对了吗？",
+              "pinyin": "Shùnxù duì le ma?",
+              "english": "Is the order correct?",
+              "teaching_note": "Short Anki-focused spoken use of 顺序; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1698-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请按照顺序上车。",
+              "pinyin": "Qǐng ànzhào shùnxù shàng chē.",
+              "english": "Please board in order.",
+              "teaching_note": "Plain descriptive or narrative use of 顺序; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1698
+            }
+          ]
+        },
+        {
+          "id": "w-1725",
+          "hanzi": "特点",
+          "pinyin": "tèdiǎn",
+          "meaning_en": "feature; characteristic",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1725-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "有什么特点？",
+              "pinyin": "Yǒu shénme tèdiǎn?",
+              "english": "What makes it special?",
+              "teaching_note": "Short Anki-focused spoken use of 特点; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1725-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家饭馆的特点是菜很便宜。",
+              "pinyin": "Zhè jiā fànguǎn de tèdiǎn shì cài hěn piányi.",
+              "english": "This restaurant is known for inexpensive dishes.",
+              "teaching_note": "Plain descriptive or narrative use of 特点; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1725
+            }
+          ]
+        },
+        {
+          "id": "w-1736",
+          "hanzi": "条件",
+          "pinyin": "tiáojiàn",
+          "meaning_en": "condition; requirement",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1736-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "有什么条件？",
+              "pinyin": "Yǒu shénme tiáojiàn?",
+              "english": "What are the conditions?",
+              "teaching_note": "Short Anki-focused spoken use of 条件; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1736-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这份工作的条件很好。",
+              "pinyin": "Zhè fèn gōngzuò de tiáojiàn hěn hǎo.",
+              "english": "The conditions for this job are good.",
+              "teaching_note": "Plain descriptive or narrative use of 条件; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1736
+            }
+          ]
+        },
+        {
+          "id": "w-1817",
+          "hanzi": "效果",
+          "pinyin": "xiàoguǒ",
+          "meaning_en": "effect; result",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1817-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "效果怎么样？",
+              "pinyin": "Xiàoguǒ zěnmeyàng?",
+              "english": "How effective was it?",
+              "teaching_note": "Short Anki-focused spoken use of 效果; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1817-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个新办法的效果很好。",
+              "pinyin": "Zhège xīn bànfǎ de xiàoguǒ hěn hǎo.",
+              "english": "This new method works well.",
+              "teaching_note": "Plain descriptive or narrative use of 效果; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1817
+            }
+          ]
+        },
+        {
+          "id": "w-1857",
+          "hanzi": "样子",
+          "pinyin": "yàngzi",
+          "meaning_en": "appearance; look; manner",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1857-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是什么样子？",
+              "pinyin": "Zhè shì shénme yàngzi?",
+              "english": "What does this look like?",
+              "teaching_note": "Short Anki-focused spoken use of 样子; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1857-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "看他的样子，他今天很高兴。",
+              "pinyin": "Kàn tā de yàngzi, tā jīntiān hěn gāoxìng.",
+              "english": "Judging by his expression, he is very happy today.",
+              "teaching_note": "Plain written/descriptive use of 样子; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1857
+            }
+          ]
+        },
+        {
+          "id": "w-1870",
+          "hanzi": "意见",
+          "pinyin": "yìjiàn",
+          "meaning_en": "opinion; suggestion",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1870-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你有什么意见？",
+              "pinyin": "Nǐ yǒu shénme yìjiàn?",
+              "english": "Do you have any suggestions?",
+              "teaching_note": "Short Anki-focused spoken use of 意见; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1870-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "每个人对这个问题都有自己的意见。",
+              "pinyin": "Měi ge rén duì zhège wèntí dōu yǒu zìjǐ de yìjiàn.",
+              "english": "Everyone has their own opinion about this issue.",
+              "teaching_note": "Plain descriptive or narrative use of 意见; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1870
+            }
+          ]
+        },
+        {
+          "id": "w-1881",
+          "hanzi": "优点",
+          "pinyin": "yōudiǎn",
+          "meaning_en": "advantage; strong point",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1881-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的优点是什么？",
+              "pinyin": "Nǐ de yōudiǎn shì shénme?",
+              "english": "What are your strengths?",
+              "teaching_note": "Short Anki-focused spoken use of 优点; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1881-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个办法有很多优点。",
+              "pinyin": "Zhège bànfǎ yǒu hěn duō yōudiǎn.",
+              "english": "This method has many advantages.",
+              "teaching_note": "Plain descriptive or narrative use of 优点; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1881
+            }
+          ]
+        },
+        {
+          "id": "w-1900",
+          "hanzi": "原来",
+          "pinyin": "yuánlái",
+          "meaning_en": "originally; as it turns out",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adjective",
+            "adverb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1900-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "原来是你啊！",
+              "pinyin": "Yuánlái shì nǐ a!",
+              "english": "So it was you!",
+              "teaching_note": "Short Anki-focused spoken use of 原来; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1900-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他原来住在这个城市。",
+              "pinyin": "Tā yuánlái zhù zài zhège chéngshì.",
+              "english": "He used to live in this city.",
+              "teaching_note": "Plain descriptive or narrative use of 原来; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1900
+            }
+          ]
+        },
+        {
+          "id": "w-1902",
+          "hanzi": "原因",
+          "pinyin": "yuányīn",
+          "meaning_en": "reason; cause",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1902-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "原因是什么？",
+              "pinyin": "Yuányīn shì shénme?",
+              "english": "What's the reason?",
+              "teaching_note": "Short Anki-focused spoken use of 原因; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1902-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "比赛取消了，他解释了原因。",
+              "pinyin": "Bǐsài qǔxiāo le, tā jiěshì le yuányīn.",
+              "english": "The competition was canceled, and he explained why.",
+              "teaching_note": "Plain written/descriptive use of 原因; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1902
+            }
+          ]
+        },
+        {
+          "id": "w-1935",
+          "hanzi": "证",
+          "pinyin": "zhèng",
+          "meaning_en": "certificate; proof",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1935-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "要看这个证吗？",
+              "pinyin": "Yào kàn zhège zhèng ma?",
+              "english": "Do you need to see this certificate?",
+              "teaching_note": "Short Anki-focused spoken use of 证; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1935-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "考试通过后可以拿到证。",
+              "pinyin": "Kǎoshì tōngguò hòu kěyǐ ná dào zhèng.",
+              "english": "You can get a certificate after passing the exam.",
+              "teaching_note": "Plain descriptive or narrative use of 证; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1935
+            }
+          ]
+        },
+        {
+          "id": "w-1937",
+          "hanzi": "证明",
+          "pinyin": "zhèngmíng",
+          "meaning_en": "prove; evidence",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1937-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你能证明吗？",
+              "pinyin": "Nǐ néng zhèngmíng ma?",
+              "english": "Can you prove it?",
+              "teaching_note": "Short Anki-focused spoken use of 证明; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1937-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这张照片可以证明他来过。",
+              "pinyin": "Zhè zhāng zhàopiàn kěyǐ zhèngmíng tā lái guo.",
+              "english": "This photo can prove he was here.",
+              "teaching_note": "Plain descriptive or narrative use of 证明; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1937
+            }
+          ]
+        },
+        {
+          "id": "w-1960",
+          "hanzi": "重",
+          "pinyin": "zhòng",
+          "meaning_en": "heavy; important",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adjective"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1960-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个太重了！",
+              "pinyin": "Zhège tài zhòng le!",
+              "english": "This is too heavy!",
+              "teaching_note": "Short Anki-focused spoken use of 重; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1960-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这包书很重，搬不动。",
+              "pinyin": "Zhè bāo shū hěn zhòng, bān bú dòng.",
+              "english": "This bag of books is heavy and hard to move.",
+              "teaching_note": "Plain descriptive or narrative use of 重; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1960
+            }
+          ]
+        },
+        {
+          "id": "w-1964",
+          "hanzi": "主意",
+          "pinyin": "zhǔyi",
+          "meaning_en": "idea; plan",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1964-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你有什么主意？",
+              "pinyin": "Nǐ yǒu shénme zhǔyi?",
+              "english": "Do you have any ideas?",
+              "teaching_note": "Short Anki-focused spoken use of 主意; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1964-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他想出了一个好主意。",
+              "pinyin": "Tā xiǎng chū le yí ge hǎo zhǔyi.",
+              "english": "He came up with a good idea.",
+              "teaching_note": "Plain descriptive or narrative use of 主意; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1964
+            }
+          ]
+        },
+        {
+          "id": "w-1985",
+          "hanzi": "总结",
+          "pinyin": "zǒngjié",
+          "meaning_en": "summarize; summary",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1985-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "总结一下吧。",
+              "pinyin": "Zǒngjié yíxià ba.",
+              "english": "Let's summarize it.",
+              "teaching_note": "Short Anki-focused spoken use of 总结; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1985-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师总结了今天的课。",
+              "pinyin": "Lǎoshī zǒngjié le jīntiān de kè.",
+              "english": "The teacher summarized today's lesson.",
+              "teaching_note": "Plain descriptive or narrative use of 总结; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1985
+            }
+          ]
+        },
+        {
+          "id": "w-1987",
+          "hanzi": "组",
+          "pinyin": "zǔ",
+          "meaning_en": "group; form a group",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb",
+            "classifier"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1987-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们一组吗？",
+              "pinyin": "Wǒmen yì zǔ ma?",
+              "english": "Are we in the same group?",
+              "teaching_note": "Short Anki-focused spoken use of 组; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1987-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个组有五名学生。",
+              "pinyin": "Zhège zǔ yǒu wǔ míng xuéshēng.",
+              "english": "This group has five students.",
+              "teaching_note": "Plain descriptive or narrative use of 组; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1987
+            }
+          ]
+        },
+        {
+          "id": "w-1988",
+          "hanzi": "最终",
+          "pinyin": "zuìzhōng",
+          "meaning_en": "final; ultimate",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1988-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "最终结果呢？",
+              "pinyin": "Zuìzhōng jiéguǒ ne?",
+              "english": "What's the final result?",
+              "teaching_note": "Short Anki-focused spoken use of 最终; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1988-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们最终决定明天出发。",
+              "pinyin": "Tāmen zuìzhōng juédìng míngtiān chūfā.",
+              "english": "In the end, they decided to set off tomorrow.",
+              "teaching_note": "Plain descriptive or narrative use of 最终; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1988
+            }
+          ]
+        },
+        {
+          "id": "w-1995",
+          "hanzi": "作用",
+          "pinyin": "zuòyòng",
+          "meaning_en": "function; effect; role",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1995-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "有什么作用？",
+              "pinyin": "Yǒu shénme zuòyòng?",
+              "english": "What's its function?",
+              "teaching_note": "Short Anki-focused spoken use of 作用; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1995-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个办法起了很大的作用。",
+              "pinyin": "Zhège bànfǎ qǐ le hěn dà de zuòyòng.",
+              "english": "This approach had a major effect.",
+              "teaching_note": "Plain descriptive or narrative use of 作用; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1995
+            }
+          ]
+        },
+        {
+          "id": "w-1999",
+          "hanzi": "做法",
+          "pinyin": "zuòfǎ",
+          "meaning_en": "method; way of doing",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1999-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "有什么好做法？",
+              "pinyin": "Yǒu shénme hǎo zuòfǎ?",
+              "english": "What's a good way to do it?",
+              "teaching_note": "Short Anki-focused spoken use of 做法; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1999-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他的做法得到了大家的支持。",
+              "pinyin": "Tā de zuòfǎ dédào le dàjiā de zhīchí.",
+              "english": "His approach gained everyone's support.",
+              "teaching_note": "Plain descriptive or narrative use of 做法; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1999
+            }
+          ]
+        },
+        {
+          "id": "w-0573",
+          "hanzi": "大概",
+          "pinyin": "dàgài",
+          "meaning_en": "probably; roughly",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "adverb",
+            "noun"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0573-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他大概十点来。",
+              "pinyin": "tā dàgài shí diǎn lái.",
+              "english": "He'll probably come at ten.",
+              "teaching_note": "Short everyday spoken use of 大概."
+            },
+            {
+              "id": "ex-0573-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这里大概有二十个人。",
+              "pinyin": "zhèlǐ dàgài yǒu èr shí gè rén.",
+              "english": "There are roughly twenty people here.",
+              "teaching_note": "Simple descriptive or narrative use of 大概."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 573
+            }
+          ]
+        },
+        {
+          "id": "w-0732",
+          "hanzi": "可爱",
+          "pinyin": "kě’ài",
+          "meaning_en": "cute; adorable",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "examples": [
+            {
+              "id": "ex-0732-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这只猫真可爱！",
+              "pinyin": "zhè zhǐ māo zhēn kě'ài!",
+              "english": "This cat is so cute!",
+              "teaching_note": "Short everyday spoken use of 可爱."
+            },
+            {
+              "id": "ex-0732-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "那个小女孩儿很可爱。",
+              "pinyin": "nàge xiǎo nǚháir hěn kě'ài.",
+              "english": "That little girl is adorable.",
+              "teaching_note": "Simple descriptive or narrative use of 可爱."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 732
+            }
+          ]
+        },
+        {
+          "id": "w-0919",
+          "hanzi": "养",
+          "pinyin": "yǎng",
+          "meaning_en": "raise; keep (animals); nurture",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-0919-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你养猫吗？",
+              "pinyin": "nǐ yǎng māo ma?",
+              "english": "Do you keep a cat?",
+              "teaching_note": "Short everyday spoken use of 养."
+            },
+            {
+              "id": "ex-0919-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们家养了两只狗。",
+              "pinyin": "tāmen jiā yǎng le liǎng zhī gǒu.",
+              "english": "Their family keeps two dogs.",
+              "teaching_note": "Simple descriptive or narrative use of 养."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 919
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 顺序 (shùnxù)",
+        "explanation": "顺序 (shùnxù) means “order; sequence” (noun).",
+        "example_id": "ex-1698-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 特点 (tèdiǎn)",
+        "explanation": "特点 (tèdiǎn) means “feature; characteristic” (noun).",
+        "example_id": "ex-1725-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1698-1",
+      "ex-1725-1",
+      "ex-1736-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What happens at the end when the group summarizes its experience together?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "The whole group becomes stronger (整个组都会变得更强).",
+          "explanation": "Paragraph 2 ends with 最后大家一起总结经验，整个组都会变得更强."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 原因, 证明, and 总结 or 最终.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "我们总结了失败的原因，最终证明只要调整顺序就能取得好效果。",
+          "explanation": "Use analytical nouns and verbs coherently."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"order / sequence\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "顺序",
+              "pinyin": "shùnxù",
+              "meaning_en": "order"
+            },
+            {
+              "id": "b",
+              "hanzi": "特点",
+              "pinyin": "tèdiǎn",
+              "meaning_en": "feature"
+            },
+            {
+              "id": "c",
+              "hanzi": "条件",
+              "pinyin": "tiáojiàn",
+              "meaning_en": "condition"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "顺序 means order or sequence."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which word means \"originally / as it turns out\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "最终",
+              "pinyin": "zuìzhōng",
+              "meaning_en": "finally"
+            },
+            {
+              "id": "b",
+              "hanzi": "原来",
+              "pinyin": "yuánlái",
+              "meaning_en": "originally/turns out"
+            },
+            {
+              "id": "c",
+              "hanzi": "做法",
+              "pinyin": "zuòfǎ",
+              "meaning_en": "method"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "原来 means originally or as it turns out."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which verb/noun means \"to summarize / summary\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "证明",
+              "pinyin": "zhèngmíng",
+              "meaning_en": "prove"
+            },
+            {
+              "id": "b",
+              "hanzi": "总结",
+              "pinyin": "zǒngjié",
+              "meaning_en": "summarize"
+            },
+            {
+              "id": "c",
+              "hanzi": "作用",
+              "pinyin": "zuòyòng",
+              "meaning_en": "effect"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "总结 means to summarize or a summary."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Wrapping Up a Group Project",
+        "context_en": "Team members summarize the effects of their work, discuss reasons, and gather suggestions.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "咱们组这次活动的效果很不错！大家来总结一下成功的原因和优点吧。",
+            "pinyin": "Zánmen zǔ zhè cì huódòng de xiàoguǒ hěn búcuò! Dàjiā lái zǒngjié yíxià chénggōng de yuányīn hé yōudiǎn ba.",
+            "english": "Our group’s event had great results! Let’s summarize the reasons for success and its strong points."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "我觉得最大的特点是分工顺序清楚，每个人的做法都很配合，起到了很好的作用。",
+            "pinyin": "Wǒ juéde zuì dà de tèdiǎn shì fēngōng shùnxù qīngchu, měi ge rén de zuòfǎ dōu hěn pèihé, qǐdào le hěn hǎo de zuòyòng.",
+            "english": "I think the biggest feature was the clear order of division of labor—everyone’s approach coordinated well and had a great effect."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "原来你们提前就问过大家的意见！那真是个好主意，难怪能证明条件成熟了。",
+            "pinyin": "Yuánlái nǐmen tíqián jiù wènguo dàjiā de yìjiàn! Nà zhēn shì ge hǎo zhǔyi, nánguài néng zhèngmíng tiáojiàn chéngshú le.",
+            "english": "So you asked everyone’s opinions in advance! That really was a great idea—no wonder it proved the conditions were ripe."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是啊，任务虽然重，但最终大家都拿到了活动证明，看样子下次还能合作得更好！",
+            "pinyin": "Shì a, rènwu suīrán zhòng, dàn zuìzhōng dàjiā dōu nádào le huódòng zhèngmíng, kàn yàngzi xiàcì hái néng hézuò de gèng hǎo!",
+            "english": "Yes! Even though the workload was heavy, in the end everyone got their activity certificate, and by the looks of it we’ll cooperate even better next time!"
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Expressing sudden realization with 原来 + Clause",
+          "explanation_en": "原来 means \"originally\" (原来的样子) or \"as it turns out / so that’s why!\" when discovering the truth.",
+          "pattern_hanzi": "原来 + <Discovery> ！ / 原来 + 的 + <Noun>",
+          "pattern_pinyin": "yuánlái + <Discovery> ! / yuánlái + de + <Noun>",
+          "pattern_pseudo_translation": "so it turns out + <Discovery> ! / original + <Noun>",
+          "examples": [
+            {
+              "hanzi": "我找了半天钥匙，原来就放在背包里！",
+              "pinyin": "Wǒ zhǎo le bàntiān yàoshi, yuánlái jiù fàng zài bēibāo lǐ!",
+              "english": "I looked for my keys forever—turns out they were right inside my backpack!"
+            },
+            {
+              "hanzi": "那座老房子还保留着原来的样子，非常有特点。",
+              "pinyin": "Nà zuò lǎo fángzi hái bǎoliúzhe yuánlái de yàngzi, fēicháng yǒu tèdiǎn.",
+              "english": "That old house still keeps its original look and has great character."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Giving reasons, proof, and summaries with 原因 / 证明 / 总结",
+          "explanation_en": "Use ……的原因 (\"the reason for...\"), 事实证明 (\"facts prove\"), and 总结经验 (\"summarize experience\").",
+          "pattern_hanzi": "<Event> + 的 + 原因 ； 证明 + <Claim> ； 总结 + <Experience>",
+          "pattern_pinyin": "<Event> + de + yuányīn ; zhèngmíng + <Claim> ; zǒngjié + <Experience>",
+          "pattern_pseudo_translation": "<Event> + reason ; prove + <Claim> ; summarize + <Experience>",
+          "examples": [
+            {
+              "hanzi": "事实证明，这种学习做法对提高记忆力很有作用。",
+              "pinyin": "Shìshí zhèngmíng, zhè zhǒng xuéxí zuòfǎ duì tígāo jìyìlì hěn yǒu zuòyòng.",
+              "english": "Facts prove that this study method is very helpful for improving memory."
+            },
+            {
+              "hanzi": "比赛结束后，教练带着全队按顺序总结了优点与不足。",
+              "pinyin": "Bǐsài jiéshù hòu, jiàoliàn dàizhe quánduì àn shùnxù zǒngjié le yōudiǎn yǔ bùzú.",
+              "english": "After the match ended, the coach led the whole team to summarize strengths and weaknesses in order."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 条件, 意见, 证, 重, and 组.",
+        "model": {
+          "hanzi": "在决定之前，最好先听听不同人的意见。",
+          "pinyin": "Zài juédìng zhīqián, zuìhǎo xiān tīngting bùtóng rén de yìjiàn.",
+          "english": "Before deciding, it’s best to hear different people’s opinions first."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say please bring your ID card or student card when signing up.",
+            "model_answer": {
+              "hanzi": "报名时请带上身份证或者学生证。",
+              "pinyin": "Bàomíng shí qǐng dàishàng shēnfènzhèng huòzhě xuéshengzhèng.",
+              "english": "Please bring your ID card or student card when registering."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say the teacher divided the class into four study groups.",
+            "model_answer": {
+              "hanzi": "老师把全班分成了四个学习小组。",
+              "pinyin": "Lǎoshī bǎ quánbān fēnchéng le sì ge xuéxí xiǎozǔ.",
+              "english": "The teacher divided the whole class into four study groups."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say this box is too heavy; let’s meet the safety conditions before lifting it.",
+            "model_answer": {
+              "hanzi": "这个箱子太重了，我们要先确认条件安全再抬。",
+              "pinyin": "Zhège xiāngzi tài zhòng le, wǒmen yào xiān quèrèn tiáojiàn ānquán zài tái.",
+              "english": "This box is too heavy; let’s confirm safe conditions before lifting it."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Good Ideas Need Good Execution",
+        "paragraphs": [
+          {
+            "hanzi": "在小组讨论时，大家常能想到不少好主意，但并不是每个主意最终都能做出好效果。原因很简单：如果缺少合适的条件，或者执行顺序不对，再好的想法也难以成功。",
+            "pinyin": "Zài xiǎozǔ tǎolùn shí, dàjiā cháng néng xiǎngdào bùshǎo hǎo zhǔyi, dàn bìng bú shì měi ge zhǔyi zuìzhōng dōu néng zuòchū hǎo xiàoguǒ. Yuányīn hěn jiǎndān: rúguǒ quēshǎo héshì de tiáojiàn, huòzhě zhíxíng shùnxù bú duì, zài hǎo de xiǎngfǎ yě nányǐ chénggōng.",
+            "english": "During group discussions, people often come up with good ideas, yet not every idea ultimately produces good results. The reason is simple: if suitable conditions are lacking, or the execution order is wrong, even the best idea is hard to pull off."
+          },
+          {
+            "hanzi": "有经验的组长会先听取每个人的意见，找出方案的优点和特点，再安排合理的做法。实践证明，这样的组织方式往往能发挥很大作用，最后大家一起总结经验，整个组都会变得更强。",
+            "pinyin": "Yǒu jīngyàn de zǔzhǎng huì xiān tīngqǔ měi ge rén de yìjiàn, zhǎochū fāng’àn de yōudiǎn hé tèdiǎn, zài ānpái hélǐ de zuòfǎ. Shíjiàn zhèngmíng, zhèyàng de zǔzhī fāngshì wǎngwǎng néng fāhuī hěn dà zuòyòng, zuìhòu dàjiā yìqǐ zǒngjié jīngyàn, zhěnggè zǔ dōu huì biànde gèng qiáng.",
+            "english": "An experienced group leader first listens to everyone’s opinions, identifies the plan’s strengths and features, and then arranges sensible methods. Practice proves this way of organizing often plays a major role; finally everyone summarizes lessons together and the whole group grows stronger."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What two reasons explain why good ideas sometimes fail to produce good results?",
+            "answer_en": "Lacking suitable conditions or having the wrong execution order."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What does an experienced group leader do before arranging methods?",
+            "answer_en": "Listens to everyone’s opinions and identifies the plan’s strengths and features."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Explain why a method worked well using 原因, 效果, 优点, and 证明.",
+          "model_answer": {
+            "hanzi": "这个方法效果很好，优点是省时又清楚，实践证明这就是我们进步快的原因。",
+            "pinyin": "Zhège fāngfǎ xiàoguǒ hěn hǎo, yōudiǎn shì shěngshí yòu qīngchu, shíjiàn zhèngmíng zhè jiùshì wǒmen jìnbù kuài de yuányīn.",
+            "english": "This method works very well; its strong point is saving time and being clear, and practice proves that’s why we improved fast."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Describe a time you discovered something unexpected using 原来, 主意, and 最终.",
+          "model_answer": {
+            "hanzi": "我本来担心活动没人来，原来大家早就约好了，最终不仅来了很多人，还提出了不少好主意。",
+            "pinyin": "Wǒ běnlái dānxīn huódòng méi rén lái, yuánlái dàjiā zǎojiù yuēhǎo le, zuìzhōng bùjǐn lái le hěn duō rén, hái tíchū le bùshǎo hǎo zhǔyi.",
+            "english": "I originally worried nobody would come to the event; turns out everyone had planned ahead, and in the end many people came and offered great ideas."
+          }
+        }
+      ],
+      "common_pitfall": "重 is read zhòng (4th tone) for \"heavy / important\" (太重了, 重要), and chóng (2nd tone) when meaning \"again / repeat\" (重新, 重复).",
+      "pronunciation_focus": "主意 (zhǔyi) and 样子 (yàngzi) end in neutral tones; 证明 (zhèngmíng) moves from 4th to 2nd tone.",
+      "review": {
+        "can_do": [
+          "Discuss causes, conditions, and proof with 原因, 条件, and 证明.",
+          "Use 原来 for both original states and sudden realization.",
+          "Organize ideas with 顺序, 特点, 优点, 意见, 总结, and 最终."
+        ],
+        "entry_ids": [
+          1698,
+          1725,
+          1736,
+          1817,
+          1857,
+          1870,
+          1881,
+          1900,
+          1902,
+          1935,
+          1937,
+          1960,
+          1964,
+          1985,
+          1987,
+          1988,
+          1995,
+          1999
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-culture-values-and-outcomes--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-culture-values-and-outcomes--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-culture-values-and-outcomes--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-culture-values-and-outcomes--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Expressing sudden realization with 原来 + Clause",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-culture-values-and-outcomes--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Giving reasons, proof, and summaries with 原因 / 证明 / 总结",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-culture-values-and-outcomes--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-culture-values-and-outcomes--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say please bring your ID card or student card when signing up.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-culture-values-and-outcomes--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say the teacher divided the class into four study groups.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-culture-values-and-outcomes--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say this box is too heavy; let’s meet the safety conditions before lifting it.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-culture-values-and-outcomes--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-culture-values-and-outcomes--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What two reasons explain why good ideas sometimes fail to produce good results?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-culture-values-and-outcomes--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What does an experienced group leader do before arranging methods?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-culture-values-and-outcomes--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-culture-values-and-outcomes--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Explain why a method worked well using 原因, 效果, 优点, and 证明.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-culture-values-and-outcomes--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Describe a time you discovered something unexpected using 原来, 主意, and 最终.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-culture-values-and-outcomes--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-culture-values-and-outcomes--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-culture-values-and-outcomes--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-culture-values-and-outcomes--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-culture-values-and-outcomes--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-culture-values-and-outcomes--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"order / sequence\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-culture-values-and-outcomes--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which word means \"originally / as it turns out\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-culture-values-and-outcomes--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which verb/noun means \"to summarize / summary\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-culture-values-and-outcomes--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-culture-values-and-outcomes--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 24
+}

@@ -1,0 +1,1787 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-nature-earth-and-ecology",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Nature, Earth & Ecology",
+    "subtitle": "Nature, landscapes, oceans, forests, and environmental care",
+    "description": "Describe natural scenery, oceans, forests, plants, sunshine, stars, and protecting Earth from pollution.",
+    "slug": "hsk4-nature-earth-and-ecology"
+  },
+  "classification": {
+    "primary_topic_id": "animals-weather",
+    "topic_ids": [
+      "animals-weather"
+    ],
+    "tags": [
+      "nature",
+      "ecology",
+      "scenery"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "nature-ecology",
+    "subtopic_ids": [
+      "nature-ecology"
+    ]
+  },
+  "learning_objectives": [
+    "Talk about the natural world and ecology: 大自然, 地球, 环保, 空气, 污染, and 自然.",
+    "Describe landscapes and water/land: 风景, 海洋, 江, 景色, 美景, 森林, 树林, and 土.",
+    "Name natural elements and flora: 鲜花, 星星, 阳光, 叶子, and 植物."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "举": "Characters:举",
+    "么": "Characters:么",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "二": "Characters:二",
+    "些": "Characters:些",
+    "亮": "Characters:亮",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "会": "Characters:会",
+    "伴": "Characters:伴",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "保": "Characters:保",
+    "做": "Characters:做",
+    "光": "Characters:光",
+    "共": "Characters:共",
+    "净": "Characters:净",
+    "减": "Characters:减",
+    "出": "Characters:出",
+    "刚": "Characters:刚",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "动": "Characters:动",
+    "化": "Characters:化",
+    "厂": "Characters:厂",
+    "又": "Characters:又",
+    "发": "Characters:发",
+    "受": "Characters:受",
+    "变": "Characters:变",
+    "只": "Characters:只",
+    "叫": "Characters:叫",
+    "可": "Characters:可",
+    "叶": "Characters:叶",
+    "吃": "Characters:吃",
+    "各": "Characters:各",
+    "同": "Characters:同",
+    "吗": "Characters:吗",
+    "吸": "Characters:吸",
+    "呢": "Characters:呢",
+    "呼": "Characters:呼",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "啊": "Characters:啊",
+    "喜": "Characters:喜",
+    "园": "Characters:园",
+    "国": "Characters:国",
+    "土": "Characters:土",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "坏": "Characters:坏",
+    "坐": "Characters:坐",
+    "块": "Characters:块",
+    "城": "Characters:城",
+    "塑": "Characters:塑",
+    "境": "Characters:境",
+    "多": "Characters:多",
+    "夜": "Characters:夜",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "子": "Characters:子",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "密": "Characters:密",
+    "寸": "Characters:寸",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "山": "Characters:山",
+    "工": "Characters:工",
+    "市": "Characters:市",
+    "带": "Characters:带",
+    "常": "Characters:常",
+    "干": "Characters:干",
+    "应": "Characters:应",
+    "引": "Characters:引",
+    "当": "Characters:当",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "忘": "Characters:忘",
+    "忙": "Characters:忙",
+    "总": "Characters:总",
+    "情": "Characters:情",
+    "慢": "Characters:慢",
+    "戏": "Characters:戏",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "所": "Characters:所",
+    "才": "Characters:才",
+    "护": "Characters:护",
+    "持": "Characters:持",
+    "掉": "Characters:掉",
+    "排": "Characters:排",
+    "支": "Characters:支",
+    "放": "Characters:放",
+    "散": "Characters:散",
+    "料": "Characters:料",
+    "新": "Characters:新",
+    "早": "Characters:早",
+    "星": "Characters:星",
+    "春": "Characters:春",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "晨": "Characters:晨",
+    "景": "Characters:景",
+    "晴": "Characters:晴",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "本": "Characters:本",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "极": "Characters:极",
+    "林": "Characters:林",
+    "果": "Characters:果",
+    "染": "Characters:染",
+    "树": "Characters:树",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "桌": "Characters:桌",
+    "森": "Characters:森",
+    "棵": "Characters:棵",
+    "植": "Characters:植",
+    "楚": "Characters:楚",
+    "欢": "Characters:欢",
+    "欣": "Characters:欣",
+    "步": "Characters:步",
+    "每": "Characters:每",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "永": "Characters:永",
+    "江": "Characters:江",
+    "污": "Characters:污",
+    "沃": "Characters:沃",
+    "河": "Characters:河",
+    "油": "Characters:油",
+    "洋": "Characters:洋",
+    "洒": "Characters:洒",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "海": "Characters:海",
+    "深": "Characters:深",
+    "清": "Characters:清",
+    "游": "Characters:游",
+    "满": "Characters:满",
+    "漂": "Characters:漂",
+    "灯": "Characters:灯",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "爱": "Characters:爱",
+    "片": "Characters:片",
+    "物": "Characters:物",
+    "特": "Characters:特",
+    "玩": "Characters:玩",
+    "环": "Characters:环",
+    "球": "Characters:球",
+    "瓶": "Characters:瓶",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "的": "Characters:的",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "碌": "Characters:碌",
+    "离": "Characters:离",
+    "秋": "Characters:秋",
+    "种": "Characters:种",
+    "空": "Characters:空",
+    "站": "Characters:站",
+    "类": "Characters:类",
+    "累": "Characters:累",
+    "绿": "Characters:绿",
+    "美": "Characters:美",
+    "而": "Characters:而",
+    "肥": "Characters:肥",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "色": "Characters:色",
+    "花": "Characters:花",
+    "茂": "Characters:茂",
+    "草": "Characters:草",
+    "落": "Characters:落",
+    "蓝": "Characters:蓝",
+    "行": "Characters:行",
+    "袋": "Characters:袋",
+    "被": "Characters:被",
+    "要": "Characters:要",
+    "视": "Characters:视",
+    "让": "Characters:让",
+    "许": "Characters:许",
+    "话": "Characters:话",
+    "该": "Characters:该",
+    "赏": "Characters:赏",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "踩": "Characters:踩",
+    "车": "Characters:车",
+    "边": "Characters:边",
+    "过": "Characters:过",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "迟": "Characters:迟",
+    "迷": "Characters:迷",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "铁": "Characters:铁",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "闪": "Characters:闪",
+    "间": "Characters:间",
+    "阳": "Characters:阳",
+    "陪": "Characters:陪",
+    "需": "Characters:需",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "顶": "Characters:顶",
+    "风": "Characters:风",
+    "饱": "Characters:饱",
+    "骑": "Characters:骑",
+    "鲜": "Characters:鲜",
+    "黄": "Characters:黄"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "19 HSK 4 nouns and expressions for nature, scenery, flora, and environmental protection.",
+      "focus": "Compare 风景 / 景色 / 美景 (scenery/views), and note 环保 (environmental protection) and 污染 (pollute/pollution)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1129",
+          "hanzi": "大自然",
+          "pinyin": "dàzìrán",
+          "meaning_en": "nature; natural world",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-1129-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我喜欢大自然！",
+              "pinyin": "Wǒ xǐhuan dàzìrán!",
+              "english": "I love nature!",
+              "teaching_note": "Short Anki-focused spoken use of 大自然; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1129-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "孩子们在大自然中学习。",
+              "pinyin": "Háizi men zài dàzìrán zhōng xuéxí.",
+              "english": "Children learn in the natural world.",
+              "teaching_note": "Plain descriptive or narrative use of 大自然; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1129
+            }
+          ]
+        },
+        {
+          "id": "w-1155",
+          "hanzi": "地球",
+          "pinyin": "dìqiú",
+          "meaning_en": "the earth; globe",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-1155-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "地球有多大？",
+              "pinyin": "Dìqiú yǒu duō dà?",
+              "english": "How big is Earth?",
+              "teaching_note": "Short Anki-focused spoken use of 地球; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1155-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "地球上有很多国家。",
+              "pinyin": "Dìqiú shàng yǒu hěn duō guójiā.",
+              "english": "There are many countries on Earth.",
+              "teaching_note": "Plain descriptive or narrative use of 地球; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1155
+            }
+          ]
+        },
+        {
+          "id": "w-1205",
+          "hanzi": "风景",
+          "pinyin": "fēngjǐng",
+          "meaning_en": "scenery; landscape",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-1205-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "风景真美！",
+              "pinyin": "Fēngjǐng zhēn měi!",
+              "english": "The scenery is beautiful!",
+              "teaching_note": "Short Anki-focused spoken use of 风景; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1205-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这里的风景吸引了很多游客。",
+              "pinyin": "Zhèlǐ de fēngjǐng xīyǐn le hěn duō yóukè.",
+              "english": "The scenery here attracts many tourists.",
+              "teaching_note": "Plain descriptive or narrative use of 风景; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1205
+            }
+          ]
+        },
+        {
+          "id": "w-1283",
+          "hanzi": "海洋",
+          "pinyin": "hǎiyáng",
+          "meaning_en": "ocean",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-1283-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "海洋有多深？",
+              "pinyin": "Hǎiyáng yǒu duō shēn?",
+              "english": "How deep is the ocean?",
+              "teaching_note": "Short Anki-focused spoken use of 海洋; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1283-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "许多动物生活在海洋里。",
+              "pinyin": "Xǔduō dòngwù shēnghuó zài hǎiyáng lǐ.",
+              "english": "Many animals live in the ocean.",
+              "teaching_note": "Plain descriptive or narrative use of 海洋; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1283
+            }
+          ]
+        },
+        {
+          "id": "w-1305",
+          "hanzi": "环保",
+          "pinyin": "huánbǎo",
+          "meaning_en": "environmental protection",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adjective"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather",
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-1305-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "环保很重要！",
+              "pinyin": "Huánbǎo hěn zhòngyào!",
+              "english": "Environmental protection matters!",
+              "teaching_note": "Short Anki-focused spoken use of 环保; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1305-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校举行了环保活动。",
+              "pinyin": "Xuéxiào jǔxíng le huánbǎo huódòng.",
+              "english": "The school held an environmental event.",
+              "teaching_note": "Plain descriptive or narrative use of 环保; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1305
+            }
+          ]
+        },
+        {
+          "id": "w-1355",
+          "hanzi": "江",
+          "pinyin": "jiāng",
+          "meaning_en": "river",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-1355-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这条江叫什么？",
+              "pinyin": "Zhè tiáo jiāng jiào shénme?",
+              "english": "What's this river called?",
+              "teaching_note": "Short Anki-focused spoken use of 江; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1355-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这条江从城市中间流过。",
+              "pinyin": "Zhè tiáo jiāng cóng chéngshì zhōngjiān liú guò.",
+              "english": "This river flows through the middle of the city.",
+              "teaching_note": "Plain descriptive or narrative use of 江; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1355
+            }
+          ]
+        },
+        {
+          "id": "w-1402",
+          "hanzi": "景色",
+          "pinyin": "jǐngsè",
+          "meaning_en": "scenery; view",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-1402-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "景色真美！",
+              "pinyin": "Jǐngsè zhēn měi!",
+              "english": "What beautiful scenery!",
+              "teaching_note": "Short Anki-focused spoken use of 景色; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1402-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "秋天这里的景色特别美。",
+              "pinyin": "Qiūtiān zhèlǐ de jǐngsè tèbié měi.",
+              "english": "The scenery here is especially beautiful in autumn.",
+              "teaching_note": "Plain descriptive or narrative use of 景色; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1402
+            }
+          ]
+        },
+        {
+          "id": "w-1437",
+          "hanzi": "空气",
+          "pinyin": "kōngqì",
+          "meaning_en": "air",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-1437-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "空气真好！",
+              "pinyin": "Kōngqì zhēn hǎo!",
+              "english": "The air is so fresh!",
+              "teaching_note": "Short Anki-focused spoken use of 空气; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1437-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "山上的空气很干净。",
+              "pinyin": "Shān shàng de kōngqì hěn gānjìng.",
+              "english": "The air in the mountains is clean.",
+              "teaching_note": "Plain descriptive or narrative use of 空气; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1437
+            }
+          ]
+        },
+        {
+          "id": "w-1502",
+          "hanzi": "美景",
+          "pinyin": "měijǐng",
+          "meaning_en": "beautiful scenery",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-1502-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里有美景吗？",
+              "pinyin": "Zhèlǐ yǒu měijǐng ma?",
+              "english": "Is there beautiful scenery here?",
+              "teaching_note": "Short Anki-focused spoken use of 美景; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1502-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "山上的美景吸引了游客。",
+              "pinyin": "Shān shàng de měijǐng xīyǐn le yóukè.",
+              "english": "The mountain scenery attracts tourists.",
+              "teaching_note": "Plain descriptive or narrative use of 美景; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1502
+            }
+          ]
+        },
+        {
+          "id": "w-1628",
+          "hanzi": "森林",
+          "pinyin": "sēnlín",
+          "meaning_en": "forest",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-1628-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "森林里有什么？",
+              "pinyin": "Sēnlín lǐ yǒu shénme?",
+              "english": "What's in the forest?",
+              "teaching_note": "Short Anki-focused spoken use of 森林; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1628-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这片森林里有很多动物。",
+              "pinyin": "Zhè piàn sēnlín lǐ yǒu hěn duō dòngwù.",
+              "english": "There are many animals in this forest.",
+              "teaching_note": "Plain descriptive or narrative use of 森林; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1628
+            }
+          ]
+        },
+        {
+          "id": "w-1691",
+          "hanzi": "树林",
+          "pinyin": "shùlín",
+          "meaning_en": "woods; grove",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-1691-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "树林里有什么？",
+              "pinyin": "Shùlín lǐ yǒu shénme?",
+              "english": "What's in the woods?",
+              "teaching_note": "Short Anki-focused spoken use of 树林; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1691-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "孩子们在树林里散步。",
+              "pinyin": "Háizi men zài shùlín lǐ sànbù.",
+              "english": "The children are walking in the woods.",
+              "teaching_note": "Plain descriptive or narrative use of 树林; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1691
+            }
+          ]
+        },
+        {
+          "id": "w-1754",
+          "hanzi": "土",
+          "pinyin": "tǔ",
+          "meaning_en": "earth; soil",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adjective"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-1754-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里的土很干。",
+              "pinyin": "Zhèlǐ de tǔ hěn gàn.",
+              "english": "The soil here is dry.",
+              "teaching_note": "Short Anki-focused spoken use of 土; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1754-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这块地上的土很少。",
+              "pinyin": "Zhè kuài de shàng de tǔ hěn shǎo.",
+              "english": "There is little soil on this patch of land.",
+              "teaching_note": "Plain descriptive or narrative use of 土; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1754
+            }
+          ]
+        },
+        {
+          "id": "w-1780",
+          "hanzi": "污染",
+          "pinyin": "wūrǎn",
+          "meaning_en": "pollute; contamination",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-1780-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别污染这条河。",
+              "pinyin": "Bié wūrǎn zhè tiáo hé.",
+              "english": "Don't pollute this river.",
+              "teaching_note": "Short Anki-focused spoken use of 污染; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1780-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工厂排出的水污染了河流。",
+              "pinyin": "Gōngchǎng pái chū de shuǐ wūrǎn le hé liú.",
+              "english": "The water discharged by the factory polluted the river.",
+              "teaching_note": "Plain descriptive or narrative use of 污染; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1780
+            }
+          ]
+        },
+        {
+          "id": "w-1795",
+          "hanzi": "鲜花",
+          "pinyin": "xiānhuā",
+          "meaning_en": "fresh flowers",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-1795-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这些鲜花真漂亮。",
+              "pinyin": "Zhèxiē xiānhuā zhēn piàoliang.",
+              "english": "These fresh flowers are lovely!",
+              "teaching_note": "Short Anki-focused spoken use of 鲜花; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1795-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "桌子上放着一些鲜花。",
+              "pinyin": "Zhuōzi shàng fàng zhe yìxiē xiānhuā.",
+              "english": "There are some fresh flowers on the table.",
+              "teaching_note": "Plain descriptive or narrative use of 鲜花; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1795
+            }
+          ]
+        },
+        {
+          "id": "w-1826",
+          "hanzi": "星星",
+          "pinyin": "xīngxing",
+          "meaning_en": "star",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-1826-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今天晚上星星好多！",
+              "pinyin": "Jīntiān wǎnshang xīngxing hǎoduō!",
+              "english": "There are so many stars tonight!",
+              "teaching_note": "Short Anki-focused spoken use of 星星; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1826-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "天上有很多星星。",
+              "pinyin": "Tiān shàng yǒu hěn duō xīngxing.",
+              "english": "There are many stars in the sky.",
+              "teaching_note": "Plain descriptive or narrative use of 星星; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1826
+            }
+          ]
+        },
+        {
+          "id": "w-1855",
+          "hanzi": "阳光",
+          "pinyin": "yángguāng",
+          "meaning_en": "sunshine; sunlight",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-1855-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今天阳光真好！",
+              "pinyin": "Jīntiān yángguāng zhēn hǎo!",
+              "english": "The sunshine is lovely today!",
+              "teaching_note": "Short Anki-focused spoken use of 阳光; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1855-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "孩子们在阳光下玩游戏。",
+              "pinyin": "Háizi men zài yángguāng xià wán yóuxì.",
+              "english": "The children played games in the sunlight.",
+              "teaching_note": "Plain descriptive or narrative use of 阳光; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1855
+            }
+          ]
+        },
+        {
+          "id": "w-1862",
+          "hanzi": "叶子",
+          "pinyin": "yèzi",
+          "meaning_en": "leaf",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-1862-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你看，这棵树的叶子真绿！",
+              "pinyin": "Nǐ kàn, zhè kē shù de yèzi zhēn lǜ!",
+              "english": "Look how green the leaves on this tree are!",
+              "teaching_note": "Conversational use of 叶子; editorial revision, not independently certified."
+            },
+            {
+              "id": "ex-1862-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "秋天，树上的叶子变成了黄色。",
+              "pinyin": "Qiūtiān, shù shàng de yèzi biànchéng le huángsè.",
+              "english": "In autumn, the leaves on the trees turn yellow.",
+              "teaching_note": "Plain written/descriptive use of 叶子; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1862
+            }
+          ]
+        },
+        {
+          "id": "w-1950",
+          "hanzi": "植物",
+          "pinyin": "zhíwù",
+          "meaning_en": "plant",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-1950-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是什么植物？",
+              "pinyin": "Zhè shì shénme zhíwù?",
+              "english": "What kind of plant is this?",
+              "teaching_note": "Short Anki-focused spoken use of 植物; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1950-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个花园里有很多植物。",
+              "pinyin": "Zhège huāyuán lǐ yǒu hěn duō zhíwù.",
+              "english": "There are many plants in this garden.",
+              "teaching_note": "Plain descriptive or narrative use of 植物; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1950
+            }
+          ]
+        },
+        {
+          "id": "w-1981",
+          "hanzi": "自然",
+          "pinyin": "zìrán",
+          "meaning_en": "nature; naturally",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adjective",
+            "adverb"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-1981-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "自然真美！",
+              "pinyin": "Zìrán zhēn měi!",
+              "english": "Nature is beautiful!",
+              "teaching_note": "Short Anki-focused spoken use of 自然; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1981-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "春天的大自然非常漂亮。",
+              "pinyin": "Chūntiān de dà zìrán fēicháng piàoliang.",
+              "english": "Nature is beautiful in spring.",
+              "teaching_note": "Plain descriptive or narrative use of 自然; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1981
+            }
+          ]
+        },
+        {
+          "id": "w-0515",
+          "hanzi": "饱",
+          "pinyin": "bǎo",
+          "meaning_en": "full (after eating)",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0515-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我吃饱了。",
+              "pinyin": "wǒ chī bǎo le.",
+              "english": "I'm full.",
+              "teaching_note": "Short everyday spoken use of 饱."
+            },
+            {
+              "id": "ex-0515-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "孩子们都吃饱了。",
+              "pinyin": "háizimen dōu chī bǎo le.",
+              "english": "The children have all eaten their fill.",
+              "teaching_note": "Simple descriptive or narrative use of 饱."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 515
+            }
+          ]
+        },
+        {
+          "id": "w-0796",
+          "hanzi": "瓶子",
+          "pinyin": "píngzi",
+          "meaning_en": "bottle",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "examples": [
+            {
+              "id": "ex-0796-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "瓶子里有水吗？",
+              "pinyin": "píngzi lǐ yǒu shuǐ ma?",
+              "english": "Is there water in the bottle?",
+              "teaching_note": "Short everyday spoken use of 瓶子."
+            },
+            {
+              "id": "ex-0796-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "桌子上有两个瓶子。",
+              "pinyin": "zhuōzi shàng yǒu liǎng ge píngzi.",
+              "english": "There are two bottles on the table.",
+              "teaching_note": "Editorially revised for a cumulative HSK 1–3 vocabulary ceiling while preserving the intended headword sense."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 796
+            }
+          ]
+        },
+        {
+          "id": "w-0949",
+          "hanzi": "又",
+          "pinyin": "yòu",
+          "meaning_en": "again; once more",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0949-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你又迟到了！",
+              "pinyin": "nǐ yòu chídào le!",
+              "english": "You're late again!",
+              "teaching_note": "Short everyday spoken use of 又."
+            },
+            {
+              "id": "ex-0949-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他昨天来了，今天又来了。",
+              "pinyin": "tā zuótiān lái le, jīntiān yòu lái le.",
+              "english": "He came yesterday and came again today.",
+              "teaching_note": "Simple descriptive or narrative use of 又."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 949
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 大自然 (dàzìrán)",
+        "explanation": "大自然 (dàzìrán) means “nature; natural world” (noun).",
+        "example_id": "ex-1129-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 地球 (dìqiú)",
+        "explanation": "地球 (dìqiú) means “the earth; globe” (noun).",
+        "example_id": "ex-1155-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1129-1",
+      "ex-1155-1",
+      "ex-1205-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What four natural things on Earth are listed in paragraph 1?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Blue oceans, long great rivers, dense forests, and all kinds of plants.",
+          "explanation": "Paragraph 1 lists 蓝色的海洋、长长的大江，还有茂密的森林和各种各样的植物."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 环保, 污染, and 空气 or 海洋.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "我们要支持环保，减少塑料使用，这样才能保护海洋不被污染。",
+          "explanation": "Connect eco-friendly actions to reducing pollution."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"environmental protection\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "环保",
+              "pinyin": "huánbǎo",
+              "meaning_en": "environmental protection"
+            },
+            {
+              "id": "b",
+              "hanzi": "污染",
+              "pinyin": "wūrǎn",
+              "meaning_en": "pollution"
+            },
+            {
+              "id": "c",
+              "hanzi": "地球",
+              "pinyin": "dìqiú",
+              "meaning_en": "earth"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "环保 (short for 环境保护) means environmental protection."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which noun means \"forest\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "海洋",
+              "pinyin": "hǎiyáng",
+              "meaning_en": "ocean"
+            },
+            {
+              "id": "b",
+              "hanzi": "森林",
+              "pinyin": "sēnlín",
+              "meaning_en": "forest"
+            },
+            {
+              "id": "c",
+              "hanzi": "鲜花",
+              "pinyin": "xiānhuā",
+              "meaning_en": "fresh flowers"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "森林 means forest."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which noun means \"sunshine\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "星星",
+              "pinyin": "xīngxing",
+              "meaning_en": "star"
+            },
+            {
+              "id": "b",
+              "hanzi": "阳光",
+              "pinyin": "yángguāng",
+              "meaning_en": "sunshine"
+            },
+            {
+              "id": "c",
+              "hanzi": "空气",
+              "pinyin": "kōngqì",
+              "meaning_en": "air"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "阳光 means sunshine or sunlight."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Camping Under the Stars",
+        "context_en": "Two friends hike through a forest, admire the scenery, and talk about protecting nature.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "这里的空气真新鲜！阳光照在树林和鲜花上，景色美极了！",
+            "pinyin": "Zhèlǐ de kōngqì zhēn xīnxiān! Yángguāng zhào zài shùlín hé xiānhuā shàng, jǐngsè měi jíle!",
+            "english": "The air here is so fresh! Sunlight shines on the woods and fresh flowers—the scenery is gorgeous!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是啊，大自然的风景总是让人心情特别好。你看大江对面的森林，一片绿油油的。",
+            "pinyin": "Shì a, dàzìrán de fēngjǐng zǒngshì ràng rén xīnqíng tèbié hǎo. Nǐ kàn dàjiāng duìmiàn de sēnlín, yí piàn lǜyóuyōu de.",
+            "english": "Yes, nature’s scenery always puts you in a great mood. Look at the forest across the big river—it’s all lush green."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "晚上天晴的话，咱们还能在草地上看星星呢！不过要爱护植物，别踩坏土里刚长出来的叶子。",
+            "pinyin": "Wǎnshang tiān qíng de huà, zánmen hái néng zài cǎodì shàng kàn xīngxing ne! Búguò yào àihù zhíwù, bié cǎihuài tǔ lǐ gāng zhǎng chūlái de yèzi.",
+            "english": "If the sky is clear tonight, we can even watch the stars on the grass! Just take care of the plants and don’t step on new leaves sprouting from the soil."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "当然！保护地球、减少海洋和空气污染，本来就是每个人应该做的环保小事。",
+            "pinyin": "Dāngrán! Bǎohù dìqiú, jiǎnshǎo hǎiyáng hé kōngqì wūrǎn, běnlái jiùshì měi ge rén yīnggāi zuò de huánbǎo xiǎoshì.",
+            "english": "Of course! Protecting the Earth and reducing ocean and air pollution are small eco-friendly things everyone should naturally do."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Describing natural views with 风景 / 景色 / 美景",
+          "explanation_en": "Use 风景 or 景色 for general scenery/views, and 美景 specifically for \"beautiful scenery\".",
+          "pattern_hanzi": "<Place> + 的 + 风景 / 景色 + 很美 ； 欣赏 + 美景",
+          "pattern_pinyin": "<Place> + de + fēngjǐng / jǐngsè + hěn měi ; xīnshǎng + měijǐng",
+          "pattern_pseudo_translation": "<Place> + scenery + very beautiful ; admire + beautiful view",
+          "examples": [
+            {
+              "hanzi": "站在山顶欣赏大自然的美景，所有的累都忘了。",
+              "pinyin": "Zhàn zài shāndǐng xīnshǎng dàzìrán de měijǐng, suǒyǒu de lèi dōu wàng le.",
+              "english": "Standing at the mountaintop admiring nature’s beautiful scenery, you forget all your tiredness."
+            },
+            {
+              "hanzi": "秋天的树林落满了黄色的叶子，风景特别迷人。",
+              "pinyin": "Qiūtiān de shùlín luòmǎn le huángsè de yèzi, fēngjǐng tèbié mírén.",
+              "english": "In autumn the woods are covered in yellow leaves, and the scenery is especially charming."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Talking about environmental protection with 环保 and 污染",
+          "explanation_en": "Use 环保 as a noun or modifier (\"eco-friendly\", 环保袋) and 污染 for polluting air, rivers, or oceans.",
+          "pattern_hanzi": "减少 + 空气 / 海洋 + 污染 ； 支持 + 环保",
+          "pattern_pinyin": "jiǎnshǎo + kōngqì / hǎiyáng + wūrǎn ; zhīchí + huánbǎo",
+          "pattern_pseudo_translation": "reduce + air / ocean + pollution ; support + environmental protection",
+          "examples": [
+            {
+              "hanzi": "大家出门带环保袋，能减少海洋塑料污染。",
+              "pinyin": "Dàjiā chūmén dài huánbǎodài, néng jiǎnshǎo hǎiyáng sùliào wūrǎn.",
+              "english": "Bringing reusable eco-bags when going out can reduce ocean plastic pollution."
+            },
+            {
+              "hanzi": "地球是人类共同的家园，自然环境需要大家一起保护。",
+              "pinyin": "Dìqiú shì rénlèi gòngtóng de jiāyuán, zìrán huánjìng xūyào dàjiā yìqǐ bǎohù.",
+              "english": "The Earth is humanity’s shared home, and the natural environment needs everyone’s protection."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 江, 土, 植物, 鲜花, and 星星.",
+        "model": {
+          "hanzi": "阳光照在江面上，闪闪发光，好看极了。",
+          "pinyin": "Yángguāng zhào zài jiāngmiàn shàng, shǎnshǎn fāguāng, hǎokàn jíle.",
+          "english": "Sunlight shines on the river surface, sparkling—it looks wonderful."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say rich soil helps green plants and fresh flowers grow well.",
+            "model_answer": {
+              "hanzi": "肥沃的土能让各种植物和鲜花长得更好。",
+              "pinyin": "Féiwò de tǔ néng ràng gèzhǒng zhíwù hé xiānhuā zhǎng de gèng hǎo.",
+              "english": "Fertile soil helps all kinds of plants and fresh flowers grow better."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say far from city lights you can clearly see stars in the night sky.",
+            "model_answer": {
+              "hanzi": "远离城市灯光，夜空里的星星看得一清二楚。",
+              "pinyin": "Yuǎnlí chéngshì dēngguāng, yèkōng lǐ de xīngxing kàn de yìqīng-èrchǔ.",
+              "english": "Far from city lights, you can see the stars in the night sky crystal clear."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say large forests help clean the air naturally.",
+            "model_answer": {
+              "hanzi": "大片的森林能自然地净化空气。",
+              "pinyin": "Dàpiàn de sēnlín néng zìrán de jìnghuà kōngqì.",
+              "english": "Large forests can naturally purify the air."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Protecting Our Shared Earth",
+        "paragraphs": [
+          {
+            "hanzi": "地球上有蓝色的海洋、长长的大江，还有茂密的森林和各种各样的植物。走进大自然，呼吸新鲜空气，欣赏山水美景，能让人忘掉城市的忙碌。",
+            "pinyin": "Dìqiú shàng yǒu lánsè de hǎiyáng, chángcháng de dàjiāng, hái yǒu màomì de sēnlín hé gèzhǒng gèyàng de zhíwù. Zǒujìn dàzìrán, hūxī xīnxiān kōngqì, xīnshǎng shānshuǐ měijǐng, néng ràng rén wàngdiào chéngshì de mánglù.",
+            "english": "On Earth there are blue oceans, long great rivers, dense forests, and all kinds of plants. Stepping into nature, breathing fresh air, and admiring mountain-and-water scenery lets you forget the busyness of the city."
+          },
+          {
+            "hanzi": "然而，如果人们不重视环保，空气和海洋就会受到污染，树林和鲜花也会慢慢减少。只有从小事做起，爱护每一片叶子和每一寸土地，阳光和星星才会永远陪伴我们。",
+            "pinyin": "Rán’ér, rúguǒ rénmen bú zhòngshì huánbǎo, kōngqì hé hǎiyáng jiù huì shòudào wūrǎn, shùlín hé xiānhuā yě huì mànmàn jiǎnshǎo. Zhǐyǒu cóng xiǎoshì zuòqǐ, àihù měi yí piàn yèzi hé měi yí cùn tǔdì, yángguāng hé xīngxing cái huì yǒngyuǎn péibàn wǒmen.",
+            "english": "However, if people don’t value environmental protection, the air and oceans will become polluted, and woods and fresh flowers will slowly decrease. Only by starting with small actions and caring for every leaf and inch of soil will sunshine and stars stay with us forever."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What happens if people do not value environmental protection?",
+            "answer_en": "The air and oceans become polluted, and woods and fresh flowers decrease."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What small actions does paragraph 2 mention?",
+            "answer_en": "Caring for every leaf and every inch of soil."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe a favorite natural place using 风景 or 美景, 空气, and 阳光.",
+          "model_answer": {
+            "hanzi": "我最喜欢海边，那里的空气很清新，早晨阳光洒在海面上，风景真是美极了。",
+            "pinyin": "Wǒ zuì xǐhuan hǎibiān, nàlǐ de kōngqì hěn qīngxīn, zǎochen yángguāng sǎ zài hǎimiàn shàng, fēngjǐng zhēn shì měi jíle.",
+            "english": "I like the seaside best—the air there is fresh, and in the morning sunlight scatters across the sea; the scenery is truly gorgeous."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Say one thing everyone can do for the environment using 环保, 地球, and 污染.",
+          "model_answer": {
+            "hanzi": "为了保护地球、减少空气污染，我们可以多坐地铁或骑车出门，支持绿色环保。",
+            "pinyin": "Wèile bǎohù dìqiú, jiǎnshǎo kōngqì wūrǎn, wǒmen kěyǐ duō zuò dìtiě huò qíchē chūmén, zhīchí lǜsè huánbǎo.",
+            "english": "To protect the Earth and reduce air pollution, we can take the subway or ride a bike more often and support green environmental protection."
+          }
+        }
+      ],
+      "common_pitfall": "自然 means \"nature\" or \"naturally\", while 大自然 specifically refers to \"Mother Nature / the natural world\".",
+      "pronunciation_focus": "星星 (xīngxing) and 叶子 (yèzi) both end in neutral tones; 地球 (dìqiú) moves from 4th to 2nd tone.",
+      "review": {
+        "can_do": [
+          "Describe natural views with 风景, 景色, and 美景.",
+          "Name natural features like 海洋, 江, 森林, 植物, and 星星.",
+          "Talk about environmental care with 环保 and 污染."
+        ],
+        "entry_ids": [
+          1129,
+          1155,
+          1205,
+          1283,
+          1305,
+          1355,
+          1402,
+          1437,
+          1502,
+          1628,
+          1691,
+          1754,
+          1780,
+          1795,
+          1826,
+          1855,
+          1862,
+          1950,
+          1981
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-nature-earth-and-ecology--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-nature-earth-and-ecology--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-nature-earth-and-ecology--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-nature-earth-and-ecology--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Describing natural views with 风景 / 景色 / 美景",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-nature-earth-and-ecology--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Talking about environmental protection with 环保 and 污染",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-nature-earth-and-ecology--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-nature-earth-and-ecology--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say rich soil helps green plants and fresh flowers grow well.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-nature-earth-and-ecology--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say far from city lights you can clearly see stars in the night sky.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-nature-earth-and-ecology--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say large forests help clean the air naturally.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-nature-earth-and-ecology--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-nature-earth-and-ecology--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What happens if people do not value environmental protection?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-nature-earth-and-ecology--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What small actions does paragraph 2 mention?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-nature-earth-and-ecology--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-nature-earth-and-ecology--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe a favorite natural place using 风景 or 美景, 空气, and 阳光.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-nature-earth-and-ecology--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Say one thing everyone can do for the environment using 环保, 地球, and 污染.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-nature-earth-and-ecology--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-nature-earth-and-ecology--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-nature-earth-and-ecology--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-nature-earth-and-ecology--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-nature-earth-and-ecology--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-nature-earth-and-ecology--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"environmental protection\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-nature-earth-and-ecology--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"forest\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-nature-earth-and-ecology--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"sunshine\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-nature-earth-and-ecology--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-nature-earth-and-ecology--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

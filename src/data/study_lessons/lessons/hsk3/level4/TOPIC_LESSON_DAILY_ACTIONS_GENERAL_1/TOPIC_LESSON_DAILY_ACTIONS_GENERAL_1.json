@@ -1,0 +1,1940 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-organizing-and-preparing",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Organizing, Preparing & Checking",
+    "subtitle": "Protecting, promising, checking, saving, and everyday verbs",
+    "description": "Master high-frequency daily action verbs for checking, saving, guessing, dividing, and winning awards.",
+    "slug": "hsk4-organizing-and-preparing"
+  },
+  "classification": {
+    "primary_topic_id": "daily-actions",
+    "topic_ids": [
+      "daily-actions"
+    ],
+    "tags": [
+      "actions",
+      "routines",
+      "verbs"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "everyday-routines",
+    "subtopic_ids": [
+      "everyday-routines"
+    ]
+  },
+  "learning_objectives": [
+    "Use responsibility and effort verbs: 保护, 保证, 表现, 放弃, 符合, and 获奖.",
+    "Talk about checking, saving, and planning: 查看, 查找, 存, 错过, 定, and 估计.",
+    "Handle everyday social and life verbs: 猜, 待, 当, 分为, 干杯, 管, 逛, 回忆, 活, and 活动."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "万": "Characters:万",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "世": "Characters:世",
+    "业": "Characters:业",
+    "东": "Characters:东",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "举": "Characters:举",
+    "久": "Characters:久",
+    "么": "Characters:么",
+    "乐": "Characters:乐",
+    "习": "Characters:习",
+    "乡": "Characters:乡",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "些": "Characters:些",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "估": "Characters:估",
+    "但": "Characters:但",
+    "体": "Characters:体",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "保": "Characters:保",
+    "信": "Characters:信",
+    "值": "Characters:值",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "公": "Characters:公",
+    "具": "Characters:具",
+    "写": "Characters:写",
+    "决": "Characters:决",
+    "况": "Characters:况",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "刚": "Characters:刚",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "办": "Characters:办",
+    "功": "Characters:功",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "励": "Characters:励",
+    "化": "Characters:化",
+    "医": "Characters:医",
+    "千": "Characters:千",
+    "午": "Characters:午",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "口": "Characters:口",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "各": "Characters:各",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "品": "Characters:品",
+    "商": "Characters:商",
+    "喜": "Characters:喜",
+    "回": "Characters:回",
+    "因": "Characters:因",
+    "团": "Characters:团",
+    "园": "Characters:园",
+    "困": "Characters:困",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坚": "Characters:坚",
+    "境": "Characters:境",
+    "备": "Characters:备",
+    "夏": "Characters:夏",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "奖": "Characters:奖",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "妈": "Characters:妈",
+    "始": "Characters:始",
+    "子": "Characters:子",
+    "存": "Characters:存",
+    "学": "Characters:学",
+    "安": "Characters:安",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "差": "Characters:差",
+    "己": "Characters:己",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "干": "Characters:干",
+    "年": "Characters:年",
+    "并": "Characters:并",
+    "幸": "Characters:幸",
+    "应": "Characters:应",
+    "店": "Characters:店",
+    "开": "Characters:开",
+    "弃": "Characters:弃",
+    "弟": "Characters:弟",
+    "张": "Characters:张",
+    "当": "Characters:当",
+    "待": "Characters:待",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "忆": "Characters:忆",
+    "志": "Characters:志",
+    "息": "Characters:息",
+    "情": "Characters:情",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "愿": "Characters:愿",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "手": "Characters:手",
+    "才": "Characters:才",
+    "打": "Characters:打",
+    "找": "Characters:找",
+    "把": "Characters:把",
+    "护": "Characters:护",
+    "招": "Characters:招",
+    "拿": "Characters:拿",
+    "持": "Characters:持",
+    "按": "Characters:按",
+    "排": "Characters:排",
+    "提": "Characters:提",
+    "放": "Characters:放",
+    "文": "Characters:文",
+    "料": "Characters:料",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "末": "Characters:末",
+    "机": "Characters:机",
+    "李": "Characters:李",
+    "来": "Characters:来",
+    "杯": "Characters:杯",
+    "林": "Characters:林",
+    "查": "Characters:查",
+    "标": "Characters:标",
+    "校": "Characters:校",
+    "案": "Characters:案",
+    "棒": "Characters:棒",
+    "植": "Characters:植",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "款": "Characters:款",
+    "段": "Characters:段",
+    "母": "Characters:母",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "毕": "Characters:毕",
+    "水": "Characters:水",
+    "求": "Characters:求",
+    "注": "Characters:注",
+    "活": "Characters:活",
+    "海": "Characters:海",
+    "涛": "Characters:涛",
+    "游": "Characters:游",
+    "演": "Characters:演",
+    "火": "Characters:火",
+    "点": "Characters:点",
+    "炼": "Characters:炼",
+    "照": "Characters:照",
+    "爱": "Characters:爱",
+    "父": "Characters:父",
+    "爷": "Characters:爷",
+    "片": "Characters:片",
+    "物": "Characters:物",
+    "特": "Characters:特",
+    "猜": "Characters:猜",
+    "猫": "Characters:猫",
+    "环": "Characters:环",
+    "现": "Characters:现",
+    "班": "Characters:班",
+    "生": "Characters:生",
+    "电": "Characters:电",
+    "的": "Characters:的",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "眼": "Characters:眼",
+    "着": "Characters:着",
+    "睛": "Characters:睛",
+    "矮": "Characters:矮",
+    "票": "Characters:票",
+    "秀": "Characters:秀",
+    "秋": "Characters:秋",
+    "程": "Characters:程",
+    "童": "Characters:童",
+    "符": "Characters:符",
+    "等": "Characters:等",
+    "答": "Characters:答",
+    "算": "Characters:算",
+    "管": "Characters:管",
+    "约": "Characters:约",
+    "练": "Characters:练",
+    "组": "Characters:组",
+    "终": "Characters:终",
+    "绝": "Characters:绝",
+    "编": "Characters:编",
+    "网": "Characters:网",
+    "老": "Characters:老",
+    "聊": "Characters:聊",
+    "能": "Characters:能",
+    "脑": "Characters:脑",
+    "自": "Characters:自",
+    "色": "Characters:色",
+    "节": "Characters:节",
+    "获": "Characters:获",
+    "行": "Characters:行",
+    "街": "Characters:街",
+    "表": "Characters:表",
+    "西": "Characters:西",
+    "要": "Characters:要",
+    "觉": "Characters:觉",
+    "言": "Characters:言",
+    "计": "Characters:计",
+    "让": "Characters:让",
+    "议": "Characters:议",
+    "讲": "Characters:讲",
+    "设": "Characters:设",
+    "证": "Characters:证",
+    "该": "Characters:该",
+    "语": "Characters:语",
+    "请": "Characters:请",
+    "课": "Characters:课",
+    "谁": "Characters:谁",
+    "资": "Characters:资",
+    "赛": "Characters:赛",
+    "起": "Characters:起",
+    "践": "Characters:践",
+    "车": "Characters:车",
+    "软": "Characters:软",
+    "轻": "Characters:轻",
+    "较": "Characters:较",
+    "边": "Characters:边",
+    "过": "Characters:过",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "迟": "Characters:迟",
+    "逛": "Characters:逛",
+    "遇": "Characters:遇",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "钱": "Characters:钱",
+    "错": "Characters:错",
+    "锻": "Characters:锻",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "队": "Characters:队",
+    "阶": "Characters:阶",
+    "陪": "Characters:陪",
+    "难": "Characters:难",
+    "需": "Characters:需",
+    "面": "Characters:面",
+    "音": "Characters:音",
+    "题": "Characters:题",
+    "馆": "Characters:馆",
+    "马": "Characters:马",
+    "高": "Characters:高",
+    "鼓": "Characters:鼓"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "First of four general daily-action lessons covering 22 versatile HSK 4 verbs.",
+      "focus": "Contrast 查看 (inspect/view details) with 查找 (search for/look up), and 保护 (protect) with 保证 (guarantee)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1014",
+          "hanzi": "保护",
+          "pinyin": "bǎohù",
+          "meaning_en": "protect",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1014-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "要保护眼睛！",
+              "pinyin": "Yào bǎohù yǎnjing!",
+              "english": "Protect your eyes!",
+              "teaching_note": "Short Anki-focused spoken use of 保护; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1014-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我们应该保护环境。",
+              "pinyin": "Wǒmen yīnggāi bǎohù huánjìng.",
+              "english": "We should protect the environment.",
+              "teaching_note": "Plain descriptive or narrative use of 保护; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1014
+            }
+          ]
+        },
+        {
+          "id": "w-1015",
+          "hanzi": "保证",
+          "pinyin": "bǎozhèng",
+          "meaning_en": "guarantee; promise",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1015-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你能保证吗？",
+              "pinyin": "Nǐ néng bǎozhèng ma?",
+              "english": "Can you promise?",
+              "teaching_note": "Short Anki-focused spoken use of 保证; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1015-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他保证明天准时到。",
+              "pinyin": "Tā bǎozhèng míngtiān zhǔnshí dào.",
+              "english": "He promises to arrive on time tomorrow.",
+              "teaching_note": "Plain descriptive or narrative use of 保证; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1015
+            }
+          ]
+        },
+        {
+          "id": "w-1036",
+          "hanzi": "表现",
+          "pinyin": "biǎoxiàn",
+          "meaning_en": "show; performance",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1036-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你今天表现真好！",
+              "pinyin": "Nǐ jīntiān biǎoxiàn zhēn hǎo!",
+              "english": "You did really well today!",
+              "teaching_note": "Short Anki-focused spoken use of 表现; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1036-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她在比赛中表现不错。",
+              "pinyin": "Tā zài bǐsài zhōng biǎoxiàn búcuò.",
+              "english": "She performed well in the competition.",
+              "teaching_note": "Plain descriptive or narrative use of 表现; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1036
+            }
+          ]
+        },
+        {
+          "id": "w-1060",
+          "hanzi": "猜",
+          "pinyin": "cāi",
+          "meaning_en": "guess",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1060-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你猜是谁？",
+              "pinyin": "Nǐ cāi shì shéi?",
+              "english": "Guess who it is?",
+              "teaching_note": "Short Anki-focused spoken use of 猜; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1060-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他猜对了问题的答案。",
+              "pinyin": "Tā cāi duì le wèntí de dá’àn.",
+              "english": "He guessed the answer correctly.",
+              "teaching_note": "Plain descriptive or narrative use of 猜; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1060
+            }
+          ]
+        },
+        {
+          "id": "w-1068",
+          "hanzi": "查看",
+          "pinyin": "chákàn",
+          "meaning_en": "check; inspect",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1068-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你查看了吗？",
+              "pinyin": "Nǐ chákàn le ma?",
+              "english": "Have you checked?",
+              "teaching_note": "Short Anki-focused spoken use of 查看; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1068-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请查看今天的课程安排。",
+              "pinyin": "Qǐng chákàn jīntiān de kèchéng ānpái.",
+              "english": "Please check today's class schedule.",
+              "teaching_note": "Plain descriptive or narrative use of 查看; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1068
+            }
+          ]
+        },
+        {
+          "id": "w-1069",
+          "hanzi": "查找",
+          "pinyin": "cházhǎo",
+          "meaning_en": "search for; look up",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1069-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "帮我查找一下。",
+              "pinyin": "Bāng wǒ cházhǎo yíxià.",
+              "english": "Help me look it up.",
+              "teaching_note": "Short Anki-focused spoken use of 查找; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1069-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他在网上查找资料。",
+              "pinyin": "Tā zài wǎngshang cházhǎo zīliào.",
+              "english": "He searches for information online.",
+              "teaching_note": "Plain descriptive or narrative use of 查找; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1069
+            }
+          ]
+        },
+        {
+          "id": "w-1108",
+          "hanzi": "存",
+          "pinyin": "cún",
+          "meaning_en": "save; store",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1108-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把钱存起来吧。",
+              "pinyin": "Bǎ qián cún qǐlái ba.",
+              "english": "Save the money.",
+              "teaching_note": "Short Anki-focused spoken use of 存; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1108-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他把文件存在电脑里。",
+              "pinyin": "Tā bǎ wénjiàn cún zài diànnǎo lǐ.",
+              "english": "He saved the file on his computer.",
+              "teaching_note": "Plain descriptive or narrative use of 存; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1108
+            }
+          ]
+        },
+        {
+          "id": "w-1109",
+          "hanzi": "错过",
+          "pinyin": "cuòguò",
+          "meaning_en": "miss; pass up",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1109-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别错过机会！",
+              "pinyin": "Bié cuòguò jīhuì!",
+              "english": "Don't miss the opportunity!",
+              "teaching_note": "Short Anki-focused spoken use of 错过; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1109-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他因为迟到错过了火车。",
+              "pinyin": "Tā yīnwèi chídào cuòguò le huǒchē.",
+              "english": "He missed the train because he was late.",
+              "teaching_note": "Plain descriptive or narrative use of 错过; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1109
+            }
+          ]
+        },
+        {
+          "id": "w-1130",
+          "hanzi": "待",
+          "pinyin": "dāi",
+          "meaning_en": "stay; remain",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1130-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你待多久？",
+              "pinyin": "Nǐ dāi duō jiǔ?",
+              "english": "How long are you staying?",
+              "teaching_note": "Short Anki-focused spoken use of 待; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1130-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他打算在这里待三天。",
+              "pinyin": "Tā dǎsuàn zài zhèlǐ dāi sān tiān.",
+              "english": "He plans to stay here for three days.",
+              "teaching_note": "Plain descriptive or narrative use of 待; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1130
+            }
+          ]
+        },
+        {
+          "id": "w-1135",
+          "hanzi": "当",
+          "pinyin": "dāng",
+          "meaning_en": "serve as; when",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "preposition"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1135-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你想当老师吗？",
+              "pinyin": "Nǐ xiǎng dāng lǎoshī ma?",
+              "english": "Do you want to be a teacher?",
+              "teaching_note": "Short Anki-focused spoken use of 当; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1135-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他长大后想当医生。",
+              "pinyin": "Tā cháng dà hòu xiǎng dāng yīshēng.",
+              "english": "He wants to be a doctor when he grows up.",
+              "teaching_note": "Plain descriptive or narrative use of 当; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1135
+            }
+          ]
+        },
+        {
+          "id": "w-1164",
+          "hanzi": "定",
+          "pinyin": "dìng",
+          "meaning_en": "set; decide; fix",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1164-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "时间定了吗？",
+              "pinyin": "Shíjiān dìng le ma?",
+              "english": "Has the time been set?",
+              "teaching_note": "Short Anki-focused spoken use of 定; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1164-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "会议定在下周举行。",
+              "pinyin": "Huìyì dìng zài xià zhōu jǔxíng.",
+              "english": "The meeting is set for next week.",
+              "teaching_note": "Plain descriptive or narrative use of 定; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1164
+            }
+          ]
+        },
+        {
+          "id": "w-1197",
+          "hanzi": "放弃",
+          "pinyin": "fàngqì",
+          "meaning_en": "give up",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1197-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别放弃！",
+              "pinyin": "Bié fàngqì!",
+              "english": "Don't give up!",
+              "teaching_note": "Short Anki-focused spoken use of 放弃; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1197-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "遇到困难时不要马上放弃。",
+              "pinyin": "Yùdào kùnnan shí búyào mǎshàng fàngqì.",
+              "english": "Do not give up immediately when facing difficulties.",
+              "teaching_note": "Plain descriptive or narrative use of 放弃; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1197
+            }
+          ]
+        },
+        {
+          "id": "w-1202",
+          "hanzi": "分为",
+          "pinyin": "fēnwéi",
+          "meaning_en": "divide into",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1202-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "分为两组吧。",
+              "pinyin": "Fēnwéi liǎng zǔ ba.",
+              "english": "Let's split into two groups.",
+              "teaching_note": "Short Anki-focused spoken use of 分为; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1202-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师把学生分为三个小组。",
+              "pinyin": "Lǎoshī bǎ xuéshēng fēnwéi sān ge xiǎozǔ.",
+              "english": "The teacher divided the students into three groups.",
+              "teaching_note": "Plain descriptive or narrative use of 分为; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1202
+            }
+          ]
+        },
+        {
+          "id": "w-1207",
+          "hanzi": "符合",
+          "pinyin": "fúhé",
+          "meaning_en": "meet requirements; conform",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1207-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这符合要求吗？",
+              "pinyin": "Zhè fúhé yāoqiú ma?",
+              "english": "Does this meet the requirements?",
+              "teaching_note": "Short Anki-focused spoken use of 符合; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1207-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他的表现符合标准。",
+              "pinyin": "Tā de biǎoxiàn fúhé biāozhǔn.",
+              "english": "His performance meets the standard.",
+              "teaching_note": "Plain descriptive or narrative use of 符合; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1207
+            }
+          ]
+        },
+        {
+          "id": "w-1221",
+          "hanzi": "干杯",
+          "pinyin": "gānbēi",
+          "meaning_en": "cheers; toast",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1221-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "干杯！",
+              "pinyin": "Gānbēi!",
+              "english": "Cheers!",
+              "teaching_note": "Short Anki-focused spoken use of 干杯; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1221-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "大家举起杯子一起干杯。",
+              "pinyin": "Dàjiā jǔ qǐ bēizi yìqǐ gānbēi.",
+              "english": "Everyone raised their glasses and toasted.",
+              "teaching_note": "Plain descriptive or narrative use of 干杯; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1221
+            }
+          ]
+        },
+        {
+          "id": "w-1263",
+          "hanzi": "估计",
+          "pinyin": "gūjì",
+          "meaning_en": "estimate; guess",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1263-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你估计要多久？",
+              "pinyin": "Nǐ gūjì yào duō jiǔ?",
+              "english": "How long do you estimate it will take?",
+              "teaching_note": "Short Anki-focused spoken use of 估计; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1263-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我估计他明天回来。",
+              "pinyin": "Wǒ gūjì tā míngtiān huílái.",
+              "english": "I guess he'll return tomorrow.",
+              "teaching_note": "Plain descriptive or narrative use of 估计; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1263
+            }
+          ]
+        },
+        {
+          "id": "w-1272",
+          "hanzi": "管",
+          "pinyin": "guǎn",
+          "meaning_en": "manage; take care of",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun",
+            "classifier"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1272-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "谁来管这件事？",
+              "pinyin": "Shéi lái guǎn zhè jiàn shì?",
+              "english": "Who will handle this matter?",
+              "teaching_note": "Short Anki-focused spoken use of 管; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1272-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "妈妈不让我管这件事。",
+              "pinyin": "Māma bú ràng wǒ guǎn zhè jiàn shì.",
+              "english": "Mom won't let me get involved in this matter.",
+              "teaching_note": "Plain descriptive or narrative use of 管; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1272
+            }
+          ]
+        },
+        {
+          "id": "w-1277",
+          "hanzi": "逛",
+          "pinyin": "guàng",
+          "meaning_en": "stroll; browse shops",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-1277-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "一起逛逛吧！",
+              "pinyin": "Yìqǐ guàng guàng ba!",
+              "english": "Let's look around together!",
+              "teaching_note": "Short Anki-focused spoken use of 逛; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1277-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她下班后喜欢逛商店。",
+              "pinyin": "Tā xiàbān hòu xǐhuan guàng shāngdiàn.",
+              "english": "She likes browsing shops after work.",
+              "teaching_note": "Plain descriptive or narrative use of 逛; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1277
+            }
+          ]
+        },
+        {
+          "id": "w-1309",
+          "hanzi": "回忆",
+          "pinyin": "huíyì",
+          "meaning_en": "recall; remember",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1309-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你能回忆一下当时的情况吗？",
+              "pinyin": "Nǐ néng huíyì yíxià dāngshí de qíngkuàng ma?",
+              "english": "Can you recall what was happening at the time?",
+              "teaching_note": "Conversational use of 回忆; editorial revision, not independently certified."
+            },
+            {
+              "id": "ex-1309-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这张照片让我回忆起童年。",
+              "pinyin": "Zhè zhāng zhàopiàn ràng wǒ huíyì qǐ tóngnián.",
+              "english": "This photo reminded me of my childhood.",
+              "teaching_note": "Plain descriptive or narrative use of 回忆; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1309
+            }
+          ]
+        },
+        {
+          "id": "w-1311",
+          "hanzi": "活",
+          "pinyin": "huó",
+          "meaning_en": "be alive; live",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adjective",
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1311-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他还活着！",
+              "pinyin": "Tā huán huó zhe!",
+              "english": "He's still alive!",
+              "teaching_note": "Short Anki-focused spoken use of 活; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1311-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这些植物需要水才能活。",
+              "pinyin": "Zhèxiē zhíwù xūyào shuǐ cái néng huó.",
+              "english": "These plants need water to survive.",
+              "teaching_note": "Plain descriptive or narrative use of 活; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1311
+            }
+          ]
+        },
+        {
+          "id": "w-1312",
+          "hanzi": "活动",
+          "pinyin": "huódòng",
+          "meaning_en": "activity; event",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1312-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今天有什么活动？",
+              "pinyin": "Jīntiān yǒu shénme huódòng?",
+              "english": "What's happening today?",
+              "teaching_note": "Short Anki-focused spoken use of 活动; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1312-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校举办了一个活动。",
+              "pinyin": "Xuéxiào jǔbàn le yí ge huódòng.",
+              "english": "The school organized an event.",
+              "teaching_note": "Plain descriptive or narrative use of 活动; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1312
+            }
+          ]
+        },
+        {
+          "id": "w-1317",
+          "hanzi": "获奖",
+          "pinyin": "huòjiǎng",
+          "meaning_en": "win an award",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1317-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你获奖了？",
+              "pinyin": "Nǐ huòjiǎng le?",
+              "english": "Did you win an award?",
+              "teaching_note": "Short Anki-focused spoken use of 获奖; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1317-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他去年在比赛中获奖。",
+              "pinyin": "Tā qùnián zài bǐsài zhōng huòjiǎng.",
+              "english": "He won an award in a competition last year.",
+              "teaching_note": "Plain descriptive or narrative use of 获奖; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1317
+            }
+          ]
+        },
+        {
+          "id": "w-0502",
+          "hanzi": "矮",
+          "pinyin": "ǎi",
+          "meaning_en": "short (in height)",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-0502-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他比我矮。",
+              "pinyin": "tā bǐ wǒ ǎi.",
+              "english": "He is shorter than me.",
+              "teaching_note": "Short everyday spoken use of 矮."
+            },
+            {
+              "id": "ex-0502-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "弟弟的个子比较矮。",
+              "pinyin": "dìdi de gèzi bǐjiào ǎi.",
+              "english": "My younger brother is relatively short.",
+              "teaching_note": "Simple descriptive or narrative use of 矮."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 502
+            }
+          ]
+        },
+        {
+          "id": "w-0661",
+          "hanzi": "海",
+          "pinyin": "hǎi",
+          "meaning_en": "sea; ocean",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "examples": [
+            {
+              "id": "ex-0661-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喜欢大海吗？",
+              "pinyin": "nǐ xǐhuan dà hǎi ma?",
+              "english": "Do you like the sea?",
+              "teaching_note": "Short everyday spoken use of 海."
+            },
+            {
+              "id": "ex-0661-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "夏天很多游客去海边。",
+              "pinyin": "xiàtiān hěn duō yóukè qù hǎi biān.",
+              "english": "Many tourists go to the seaside in summer.",
+              "teaching_note": "Simple descriptive or narrative use of 海."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 661
+            }
+          ]
+        },
+        {
+          "id": "w-0888",
+          "hanzi": "喜爱",
+          "pinyin": "xǐ’ài",
+          "meaning_en": "love; be fond of",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-0888-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我很喜爱这只猫。",
+              "pinyin": "wǒ hěn xǐ'ài zhè zhǐ māo.",
+              "english": "I'm very fond of this cat.",
+              "teaching_note": "Short everyday spoken use of 喜爱."
+            },
+            {
+              "id": "ex-0888-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "爷爷很喜爱中国音乐。",
+              "pinyin": "yéye hěn xǐ'ài Zhōngguó yīnyuè.",
+              "english": "Grandpa loves Chinese music.",
+              "teaching_note": "Simple descriptive or narrative use of 喜爱."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 888
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 保护 (bǎohù)",
+        "explanation": "保护 (bǎohù) means “protect” (verb).",
+        "example_id": "ex-1014-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 保证 (bǎozhèng)",
+        "explanation": "保证 (bǎozhèng) means “guarantee; promise” (verb).",
+        "example_id": "ex-1015-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1014-1",
+      "ex-1015-1",
+      "ex-1036-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "Why did Lin Tao and his classmates almost give up at the beginning?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They ran into many tough problems when looking up materials.",
+          "explanation": "Paragraph 1 says 刚开始查找资料时，他们遇到了不少难题，差点儿想要放弃."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 保证 or 保护 and 错过 or 放弃.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "我保证每天按时练习，绝不错过这次提高口语的机会。",
+          "explanation": "Combine responsibility verbs with everyday goals."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which verb means \"to search for / look up\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "查看",
+              "pinyin": "chákàn",
+              "meaning_en": "inspect"
+            },
+            {
+              "id": "b",
+              "hanzi": "查找",
+              "pinyin": "cházhǎo",
+              "meaning_en": "search for"
+            },
+            {
+              "id": "c",
+              "hanzi": "错过",
+              "pinyin": "cuòguò",
+              "meaning_en": "miss"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "查找 means to search for or look up."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb means \"to win an award\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "获奖",
+              "pinyin": "huòjiǎng",
+              "meaning_en": "win an award"
+            },
+            {
+              "id": "b",
+              "hanzi": "干杯",
+              "pinyin": "gānbēi",
+              "meaning_en": "toast"
+            },
+            {
+              "id": "c",
+              "hanzi": "回忆",
+              "pinyin": "huíyì",
+              "meaning_en": "recall"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "获奖 means to win an award."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which verb means \"to meet requirements / conform\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "分为",
+              "pinyin": "fēnwéi",
+              "meaning_en": "divide into"
+            },
+            {
+              "id": "b",
+              "hanzi": "符合",
+              "pinyin": "fúhé",
+              "meaning_en": "meet requirements"
+            },
+            {
+              "id": "c",
+              "hanzi": "估计",
+              "pinyin": "gūjì",
+              "meaning_en": "estimate"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "符合 means to conform to or meet requirements."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Planning a Weekend Street Stroll",
+        "context_en": "Two friends look up event details, promise not to miss the gathering, and recall past memories.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "你猜我刚才在手机上查找到什么好活动了？周末老街有文化节！",
+            "pinyin": "Nǐ cāi wǒ gāngcái zài shǒujī shàng cházhǎo dào shénme hǎo huódòng le? Zhōumò lǎojiē yǒu wénhuàjié!",
+            "english": "Guess what great event I just looked up on my phone? The old street has a cultural festival this weekend!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "太棒了！我先查看一下具体时间，估计得提前定票，可不能错过。",
+            "pinyin": "Tài bàng le! Wǒ xiān chákàn yíxià jùtǐ shíjiān, gūjì děi tíqián dìng piào, kě bù néng cuòguò.",
+            "english": "Awesome! Let me check the exact time first; I estimate we need to book tickets early so we don’t miss it."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "活动分为上午和下午两场，咱们去逛逛老店，晚上还能一起干杯回忆大学生活。",
+            "pinyin": "Huódòng fēnwéi shàngwǔ hé xiàwǔ liǎng chǎng, zánmen qù guàngguang lǎodiàn, wǎnshang hái néng yìqǐ gānbēi huíyì dàxué shēnghuó.",
+            "english": "The event is divided into morning and afternoon sessions—we can stroll around old shops and toast together in the evening while recalling college life."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "我保证准时到！对了，我妈让我管好行李，别把重要的东西存放在外面。",
+            "pinyin": "Wǒ bǎozhèng zhǔnshí dào! Duìle, wǒ mā ràng wǒ guǎnhǎo xíngli, bié bǎ zhòngyào de dōngxi cúnfàng zài wàimiàn.",
+            "english": "I promise to arrive on time! By the way, my mom told me to look after my luggage and not store important things outside."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Dividing into parts with 分为 + Number + Parts",
+          "explanation_en": "Use 分为 (\"be divided into\") to explain how a program, book, or group is structured.",
+          "pattern_hanzi": "<Whole> + 分为 + <Part 1> + 和 + <Part 2>",
+          "pattern_pinyin": "<Whole> + fēnwéi + <Part 1> + hé + <Part 2>",
+          "pattern_pseudo_translation": "<Whole> + is divided into + <Part 1> + and + <Part 2>",
+          "examples": [
+            {
+              "hanzi": "这次比赛分为初赛和决赛两个阶段。",
+              "pinyin": "Zhè cì bǐsài fēnwéi chūsài hé juésài liǎng ge jiēduàn.",
+              "english": "This competition is divided into two stages: preliminaries and finals."
+            },
+            {
+              "hanzi": "参加志愿活动不仅能帮到别人，还符合学校的实践要求。",
+              "pinyin": "Cānjiā zhìyuàn huódòng bùjǐn néng bāngdào biérén, hái fúhé xuéxiào de shíjiàn yāoqiú.",
+              "english": "Joining volunteer activities not only helps others, it also meets the school’s practical requirements."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Staying or serving as with 待 / 当",
+          "explanation_en": "Use 待 (dāi) for staying in a place and 当 (dāng) for serving as a role or acting as something.",
+          "pattern_hanzi": "在 + <Place> + 待 + <Duration> / 当 + <Role>",
+          "pattern_pinyin": "zài + <Place> + dāi + <Duration> / dāng + <Role>",
+          "pattern_pseudo_translation": "at + <Place> + stay + <Duration> / serve as + <Role>",
+          "examples": [
+            {
+              "hanzi": "他决定在家乡多待几天，陪父母聊聊天。",
+              "pinyin": "Tā juédìng zài jiāxiāng duō dāi jǐ tiān, péi fùmǔ liáoliao tiān.",
+              "english": "He decided to stay in his hometown a few more days to chat with his parents."
+            },
+            {
+              "hanzi": "大学毕业后，她回母校当了一名老师。",
+              "pinyin": "Dàxué bìyè hòu, tā huí mǔxiào dāng le yì míng lǎoshī.",
+              "english": "After graduating from college, she returned to her alma mater to serve as a teacher."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 保护, 放弃, 表现, and 获奖.",
+        "model": {
+          "hanzi": "不管遇到什么困难，我们都不能轻言放弃。",
+          "pinyin": "Bùguǎn yùdào shénme kùnnan, wǒmen dōu bù néng qīngyán fàngqì.",
+          "english": "No matter what difficulties we meet, we must never give up lightly."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say everyone should protect personal information online.",
+            "model_answer": {
+              "hanzi": "上网时每个人都要注意保护个人信息。",
+              "pinyin": "Shàngwǎng shí měi ge rén dōu yào zhùyì bǎohù gèrén xìnxī.",
+              "english": "When going online, everyone should pay attention to protecting personal information."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say her team performed wonderfully in the contest and won an award.",
+            "model_answer": {
+              "hanzi": "她的团队在比赛中表现出色，最后成功获奖了。",
+              "pinyin": "Tā de tuánduì zài bǐsài zhōng biǎoxiàn chūsè, zuìhòu chénggōng huòjiǎng le.",
+              "english": "Her team performed outstandingly in the contest and ended up winning an award."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say people should live actively and stay healthy.",
+            "model_answer": {
+              "hanzi": "人活在世上，每天都应该开开心心地生活。",
+              "pinyin": "Rén huó zài shìshàng, měitiān dōu yīnggāi kāikāixīnxīn de shēnghuó.",
+              "english": "Living in this world, we should live happily every day."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Looking Back on an Award-Winning Project",
+        "paragraphs": [
+          {
+            "hanzi": "去年秋天，林涛和同学一起设计了一款环保小软件。刚开始查找资料时，他们遇到了不少难题，差点儿想要放弃，但老师鼓励他们千万别错过这次锻炼机会。",
+            "pinyin": "Qùnián qiūtiān, Lín Tāo hé tóngxué yìqǐ shèjì le yì kuǎn huánbǎo xiǎo ruǎnjiàn. Gāng kāishǐ cházhǎo zīliào shí, tāmen yùdào le bùshǎo nántí, chàdiǎnr xiǎngyào fàngqì, dàn lǎoshī gǔlì tāmen qiānwàn bié cuòguò zhè cì duànliàn jīhuì.",
+            "english": "Last autumn, Lin Tao and his classmates designed a small eco-friendly app. At first when looking up materials, they ran into quite a few tough problems and almost wanted to give up, but their teacher encouraged them not to miss this chance to practice."
+          },
+          {
+            "hanzi": "后来团队分为设计组和编写组，各自管好自己的部分，终于拿出了符合比赛要求的作品。他们不仅在决赛中表现优秀并成功获奖，现在每次回忆起来还觉得特别值得。",
+            "pinyin": "Hòulái tuánduì fēnwéi shèjìzǔ hé biānxiězǔ, gèzì guǎnhǎo zìjǐ de bùfen, zhōngyú náchū le fúhé bǐsài yāoqiú de zuòpǐn. Tāmen bùjǐn zài juésài zhōng biǎoxiàn yōuxiù bìng chénggōng huòjiǎng, xiànzài měicì huíyì qǐlái hái juéde tèbié zhídé.",
+            "english": "Later the team split into a design group and a coding group, each managing its own part, and finally produced a work that met competition requirements. Not only did they perform well and win an award in the finals, even now whenever they recall it they feel it was truly worthwhile."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "How was Lin Tao’s team divided?",
+            "answer_en": "Into a design group and a coding group (设计组和编写组)."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What happened in the finals?",
+            "answer_en": "They performed well and won an award (表现优秀并成功获奖)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Talk about a time you didn’t give up and achieved something using 放弃, 表现, or 获奖.",
+          "model_answer": {
+            "hanzi": "准备演讲比赛时我差点儿放弃，幸好坚持了下来，最后表现不错还获了奖。",
+            "pinyin": "Zhǔnbèi yǎnjiǎng bǐsài shí wǒ chàdiǎnr fàngqì, xìnghǎo jiānchí le xiàlái, zuìhòu biǎoxiàn búcuò hái huò le jiǎng.",
+            "english": "While preparing for the speech contest I almost gave up, luckily I kept going, performed well, and even won an award."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Describe a weekend plan with friends using 逛, 干杯, or 回忆.",
+          "model_answer": {
+            "hanzi": "周末我想约老同学去逛逛公园，晚上找家小馆子干杯，一起回忆以前的事。",
+            "pinyin": "Zhōumò wǒ xiǎng yuē lǎo tóngxué qù guàngguang gōngyuán, wǎnshang zhǎo jiā xiǎo guǎnzi gānbēi, yìqǐ huíyì yǐqián de shì.",
+            "english": "This weekend I want to invite old classmates to stroll around the park, find a small eatery at night to toast, and recall the old days."
+          }
+        }
+      ],
+      "common_pitfall": "待 is pronounced dāi (1st tone) when meaning \"to stay somewhere\" (在家待两天), whereas dài (4th tone) means \"to treat / wait\" (招待, 等待).",
+      "pronunciation_focus": "干杯 (gānbēi) uses two crisp first tones; 逛 (guàng) is a falling fourth tone.",
+      "review": {
+        "can_do": [
+          "Contrast 查看 and 查找, 保护 and 保证.",
+          "Structure explanations with 分为 and 符合.",
+          "Use 错过, 放弃, 表现, 获奖, and 回忆 in narratives."
+        ],
+        "entry_ids": [
+          1014,
+          1015,
+          1036,
+          1060,
+          1068,
+          1069,
+          1108,
+          1109,
+          1130,
+          1135,
+          1164,
+          1197,
+          1202,
+          1207,
+          1221,
+          1263,
+          1272,
+          1277,
+          1309,
+          1311,
+          1312,
+          1317
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-organizing-and-preparing--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-organizing-and-preparing--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-organizing-and-preparing--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-organizing-and-preparing--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Dividing into parts with 分为 + Number + Parts",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-organizing-and-preparing--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Staying or serving as with 待 / 当",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-organizing-and-preparing--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-organizing-and-preparing--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say everyone should protect personal information online.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-organizing-and-preparing--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say her team performed wonderfully in the contest and won an award.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-organizing-and-preparing--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say people should live actively and stay healthy.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-organizing-and-preparing--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-organizing-and-preparing--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: How was Lin Tao’s team divided?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-organizing-and-preparing--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What happened in the finals?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-organizing-and-preparing--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-organizing-and-preparing--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Talk about a time you didn’t give up and achieved something using 放弃, 表现, or 获奖.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-organizing-and-preparing--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Describe a weekend plan with friends using 逛, 干杯, or 回忆.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-organizing-and-preparing--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-organizing-and-preparing--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-organizing-and-preparing--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-organizing-and-preparing--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-organizing-and-preparing--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-organizing-and-preparing--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to search for / look up\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-organizing-and-preparing--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to win an award\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-organizing-and-preparing--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to meet requirements / conform",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-organizing-and-preparing--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-organizing-and-preparing--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 25
+}

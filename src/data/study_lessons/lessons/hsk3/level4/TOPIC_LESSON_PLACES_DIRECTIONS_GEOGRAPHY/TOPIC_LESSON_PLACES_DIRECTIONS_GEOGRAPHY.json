@@ -1,0 +1,1684 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-geography-and-public-places",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Regions, Capitals & Public Places",
+    "subtitle": "Regions, provinces, suburbs, villages, and scenic areas",
+    "description": "Describe regions of a country, provinces, capitals, urban districts, suburbs, villages, addresses, and scenic spots.",
+    "slug": "hsk4-geography-and-public-places"
+  },
+  "classification": {
+    "primary_topic_id": "places-directions",
+    "topic_ids": [
+      "places-directions"
+    ],
+    "tags": [
+      "geography",
+      "regions",
+      "scenic-spots"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "geography-places",
+    "subtopic_ids": [
+      "geography-places"
+    ]
+  },
+  "learning_objectives": [
+    "Name geographic regions and divisions: 亚洲, 北部, 东部, 南部, 西部, 省, 区, and 首都.",
+    "Contrast urban and rural areas: 城, 市区, 街道, 郊区, 农村, 村, and 家乡.",
+    "Talk about addresses and tourism sites: 地址, 景点, and 景区."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "东": "Characters:东",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "丽": "Characters:丽",
+    "也": "Characters:也",
+    "乡": "Characters:乡",
+    "了": "Characters:了",
+    "于": "Characters:于",
+    "亚": "Characters:亚",
+    "交": "Characters:交",
+    "京": "Characters:京",
+    "亮": "Characters:亮",
+    "人": "Characters:人",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "们": "Characters:们",
+    "份": "Characters:份",
+    "会": "Characters:会",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "便": "Characters:便",
+    "候": "Characters:候",
+    "假": "Characters:假",
+    "儿": "Characters:儿",
+    "公": "Characters:公",
+    "写": "Characters:写",
+    "农": "Characters:农",
+    "冷": "Characters:冷",
+    "几": "Characters:几",
+    "到": "Characters:到",
+    "北": "Characters:北",
+    "区": "Characters:区",
+    "十": "Characters:十",
+    "南": "Characters:南",
+    "历": "Characters:历",
+    "原": "Characters:原",
+    "去": "Characters:去",
+    "又": "Characters:又",
+    "发": "Characters:发",
+    "史": "Characters:史",
+    "右": "Characters:右",
+    "各": "Characters:各",
+    "名": "Characters:名",
+    "吗": "Characters:吗",
+    "听": "Characters:听",
+    "吸": "Characters:吸",
+    "呀": "Characters:呀",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "哪": "Characters:哪",
+    "喜": "Characters:喜",
+    "回": "Characters:回",
+    "园": "Characters:园",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "址": "Characters:址",
+    "坐": "Characters:坐",
+    "城": "Characters:城",
+    "填": "Characters:填",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "奶": "Characters:奶",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "子": "Characters:子",
+    "学": "Characters:学",
+    "安": "Characters:安",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "宽": "Characters:宽",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "山": "Characters:山",
+    "工": "Characters:工",
+    "市": "Characters:市",
+    "带": "Characters:带",
+    "年": "Characters:年",
+    "店": "Characters:店",
+    "座": "Characters:座",
+    "建": "Characters:建",
+    "开": "Characters:开",
+    "引": "Characters:引",
+    "很": "Characters:很",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "手": "Characters:手",
+    "把": "Characters:把",
+    "拍": "Characters:拍",
+    "搬": "Characters:搬",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "时": "Characters:时",
+    "是": "Characters:是",
+    "景": "Characters:景",
+    "暖": "Characters:暖",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "末": "Characters:末",
+    "本": "Characters:本",
+    "机": "Characters:机",
+    "村": "Characters:村",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "林": "Characters:林",
+    "树": "Characters:树",
+    "校": "Characters:校",
+    "格": "Characters:格",
+    "森": "Characters:森",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "每": "Characters:每",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "洲": "Characters:洲",
+    "海": "Characters:海",
+    "游": "Characters:游",
+    "满": "Characters:满",
+    "漂": "Characters:漂",
+    "点": "Characters:点",
+    "照": "Characters:照",
+    "爷": "Characters:爷",
+    "片": "Characters:片",
+    "玩": "Characters:玩",
+    "现": "Characters:现",
+    "班": "Characters:班",
+    "的": "Characters:的",
+    "省": "Characters:省",
+    "看": "Characters:看",
+    "离": "Characters:离",
+    "种": "Characters:种",
+    "算": "Characters:算",
+    "细": "Characters:细",
+    "给": "Characters:给",
+    "绿": "Characters:绿",
+    "美": "Characters:美",
+    "老": "Characters:老",
+    "自": "Characters:自",
+    "草": "Characters:草",
+    "街": "Characters:街",
+    "表": "Characters:表",
+    "西": "Characters:西",
+    "要": "Characters:要",
+    "许": "Characters:许",
+    "话": "Characters:话",
+    "详": "Characters:详",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "越": "Characters:越",
+    "车": "Characters:车",
+    "边": "Characters:边",
+    "过": "Characters:过",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "通": "Characters:通",
+    "逛": "Characters:逛",
+    "道": "Characters:道",
+    "那": "Characters:那",
+    "郊": "Characters:郊",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "铁": "Characters:铁",
+    "长": "Characters:长",
+    "间": "Characters:间",
+    "附": "Characters:附",
+    "需": "Characters:需",
+    "静": "Characters:静",
+    "面": "Characters:面",
+    "顶": "Characters:顶",
+    "风": "Characters:风",
+    "首": "Characters:首",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Geographic regions, administrative divisions, and urban/rural places.",
+      "focus": "Combine 北/东/南/西 + 部 for parts of a country or continent (南部, 西部, 亚洲东部)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1022",
+          "hanzi": "北部",
+          "pinyin": "běibù",
+          "meaning_en": "northern part",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-1022-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "北部冷吗？",
+              "pinyin": "Běibù lěng ma?",
+              "english": "Is the north cold?",
+              "teaching_note": "Short Anki-focused spoken use of 北部; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1022-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个国家北部有很多山。",
+              "pinyin": "Zhège guójiā běibù yǒu hěn duō shān.",
+              "english": "There are many mountains in the north of this country.",
+              "teaching_note": "Plain descriptive or narrative use of 北部; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1022
+            }
+          ]
+        },
+        {
+          "id": "w-1080",
+          "hanzi": "城",
+          "pinyin": "chéng",
+          "meaning_en": "city; walled town",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-1080-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是哪座城？",
+              "pinyin": "Zhè shì nǎ zuò chéng?",
+              "english": "Which city is this?",
+              "teaching_note": "Short Anki-focused spoken use of 城; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1080-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "那座城有很长的历史。",
+              "pinyin": "Nà zuò chéng yǒu hěn cháng de lìshǐ.",
+              "english": "That city has a long history.",
+              "teaching_note": "Plain descriptive or narrative use of 城; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1080
+            }
+          ]
+        },
+        {
+          "id": "w-1107",
+          "hanzi": "村",
+          "pinyin": "cūn",
+          "meaning_en": "village",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-1107-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你住在村里吗？",
+              "pinyin": "Nǐ zhù zài cūn lǐ ma?",
+              "english": "Do you live in a village?",
+              "teaching_note": "Short Anki-focused spoken use of 村; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1107-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个村有小学。",
+              "pinyin": "Zhège cūn yǒu xiǎoxué.",
+              "english": "There is a primary school in this village.",
+              "teaching_note": "Plain descriptive or narrative use of 村; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1107
+            }
+          ]
+        },
+        {
+          "id": "w-1156",
+          "hanzi": "地址",
+          "pinyin": "dìzhǐ",
+          "meaning_en": "address",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-1156-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "地址写对了吗？",
+              "pinyin": "Dìzhǐ xiě duì le ma?",
+              "english": "Did you write the address correctly?",
+              "teaching_note": "Short Anki-focused spoken use of 地址; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1156-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请在表格上填写地址。",
+              "pinyin": "Qǐng zài biǎogé shàng tiánxiě dìzhǐ.",
+              "english": "Please enter your address on the form.",
+              "teaching_note": "Plain descriptive or narrative use of 地址; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1156
+            }
+          ]
+        },
+        {
+          "id": "w-1165",
+          "hanzi": "东部",
+          "pinyin": "dōngbù",
+          "meaning_en": "eastern region",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-1165-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "东部天气好吗？",
+              "pinyin": "Dōngbù tiānqì hǎo ma?",
+              "english": "Is the weather good in the east?",
+              "teaching_note": "Short Anki-focused spoken use of 东部; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1165-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个国家的东部有海。",
+              "pinyin": "Zhège guójiā de dōngbù yǒu hǎi.",
+              "english": "There is sea along the east of this country.",
+              "teaching_note": "Plain descriptive or narrative use of 东部; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1165
+            }
+          ]
+        },
+        {
+          "id": "w-1343",
+          "hanzi": "家乡",
+          "pinyin": "jiāxiāng",
+          "meaning_en": "hometown",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions",
+            "family-relationships"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-1343-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的家乡在哪儿？",
+              "pinyin": "Nǐ de jiāxiāng zài nǎr?",
+              "english": "Where is your hometown?",
+              "teaching_note": "Short Anki-focused spoken use of 家乡; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1343-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "每年假期他都会回家乡。",
+              "pinyin": "Měi nián jiàqī tā dōu huì huí jiāxiāng.",
+              "english": "He returns to his hometown each holiday.",
+              "teaching_note": "Plain descriptive or narrative use of 家乡; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1343
+            }
+          ]
+        },
+        {
+          "id": "w-1371",
+          "hanzi": "郊区",
+          "pinyin": "jiāoqū",
+          "meaning_en": "suburb; outskirts",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-1371-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你住在郊区吗？",
+              "pinyin": "Nǐ zhù zài jiāoqū ma?",
+              "english": "Do you live in the suburbs?",
+              "teaching_note": "Short Anki-focused spoken use of 郊区; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1371-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她每天从郊区坐车上班。",
+              "pinyin": "Tā měi tiān cóng jiāoqū zuò chē shàngbān.",
+              "english": "She commutes from the suburbs every day.",
+              "teaching_note": "Plain descriptive or narrative use of 郊区; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1371
+            }
+          ]
+        },
+        {
+          "id": "w-1381",
+          "hanzi": "街道",
+          "pinyin": "jiēdào",
+          "meaning_en": "street; road",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-1381-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这条街道很长。",
+              "pinyin": "Zhè tiáo jiēdào hěn cháng.",
+              "english": "This street is very long.",
+              "teaching_note": "Short Anki-focused spoken use of 街道; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1381-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校在这条街道的右边。",
+              "pinyin": "Xuéxiào zài zhè tiáo jiēdào de yòubian.",
+              "english": "The school is on the right side of this street.",
+              "teaching_note": "Plain descriptive or narrative use of 街道; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1381
+            }
+          ]
+        },
+        {
+          "id": "w-1400",
+          "hanzi": "景点",
+          "pinyin": "jǐngdiǎn",
+          "meaning_en": "scenic attraction",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-1400-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "哪个景点最好看？",
+              "pinyin": "Nǎge jǐngdiǎn zuìhǎo kàn?",
+              "english": "Which attraction is most beautiful?",
+              "teaching_note": "Short Anki-focused spoken use of 景点; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1400-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "游客来到这个景点拍照。",
+              "pinyin": "Yóukè lái dào zhège jǐngdiǎn pāizhào.",
+              "english": "Tourists come to this attraction to take photos.",
+              "teaching_note": "Plain descriptive or narrative use of 景点; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1400
+            }
+          ]
+        },
+        {
+          "id": "w-1401",
+          "hanzi": "景区",
+          "pinyin": "jǐngqū",
+          "meaning_en": "scenic area",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-1401-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "景区远吗？",
+              "pinyin": "Jǐngqū yuǎn ma?",
+              "english": "Is the scenic area far?",
+              "teaching_note": "Short Anki-focused spoken use of 景区; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1401-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个景区有很多游客。",
+              "pinyin": "Zhège jǐngqū yǒu hěn duō yóukè.",
+              "english": "This scenic area attracts many visitors.",
+              "teaching_note": "Plain descriptive or narrative use of 景区; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1401
+            }
+          ]
+        },
+        {
+          "id": "w-1524",
+          "hanzi": "南部",
+          "pinyin": "nánbù",
+          "meaning_en": "southern part",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-1524-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "南部暖和吗？",
+              "pinyin": "Nánbù nuǎnhuo ma?",
+              "english": "Is the south warm?",
+              "teaching_note": "Short Anki-focused spoken use of 南部; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1524-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个国家南部有很多海边城市。",
+              "pinyin": "Zhège guójiā nánbù yǒu hěn duō hǎi biān chéngshì.",
+              "english": "The southern part of this country has many coastal cities.",
+              "teaching_note": "Plain descriptive or narrative use of 南部; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1524
+            }
+          ]
+        },
+        {
+          "id": "w-1537",
+          "hanzi": "农村",
+          "pinyin": "nóngcūn",
+          "meaning_en": "countryside; rural area",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-1537-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你住在农村吗？",
+              "pinyin": "Nǐ zhù zài nóngcūn ma?",
+              "english": "Do you live in the countryside?",
+              "teaching_note": "Short Anki-focused spoken use of 农村; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1537-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他的爷爷奶奶住在农村。",
+              "pinyin": "Tā de yéye nǎinai zhù zài nóngcūn.",
+              "english": "His grandparents live in the countryside.",
+              "teaching_note": "Plain descriptive or narrative use of 农村; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1537
+            }
+          ]
+        },
+        {
+          "id": "w-1593",
+          "hanzi": "区",
+          "pinyin": "qū",
+          "meaning_en": "area; district",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-1593-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你住哪个区？",
+              "pinyin": "Nǐ zhù nǎge qū?",
+              "english": "Which district do you live in?",
+              "teaching_note": "Short Anki-focused spoken use of 区; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1593-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个区有很多学校。",
+              "pinyin": "Zhège qū yǒu hěn duō xuéxiào.",
+              "english": "There are many schools in this district.",
+              "teaching_note": "Plain descriptive or narrative use of 区; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1593
+            }
+          ]
+        },
+        {
+          "id": "w-1650",
+          "hanzi": "省",
+          "pinyin": "shěng",
+          "meaning_en": "province",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-1650-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你住哪个省？",
+              "pinyin": "Nǐ zhù nǎge shěng?",
+              "english": "Which province do you live in?",
+              "teaching_note": "Short Anki-focused spoken use of 省; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1650-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个省有很多城市。",
+              "pinyin": "Zhège shěng yǒu hěn duō chéngshì.",
+              "english": "This province has many cities.",
+              "teaching_note": "Plain descriptive or narrative use of 省; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1650
+            }
+          ]
+        },
+        {
+          "id": "w-1671",
+          "hanzi": "市区",
+          "pinyin": "shìqū",
+          "meaning_en": "urban district; downtown",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-1671-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "市区远吗？",
+              "pinyin": "Shìqū yuǎn ma?",
+              "english": "Is downtown far away?",
+              "teaching_note": "Short Anki-focused spoken use of 市区; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1671-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们在市区开了一家新店。",
+              "pinyin": "Tāmen zài shìqū kāi le yì jiā xīn diàn.",
+              "english": "They opened a new shop downtown.",
+              "teaching_note": "Plain descriptive or narrative use of 市区; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1671
+            }
+          ]
+        },
+        {
+          "id": "w-1682",
+          "hanzi": "首都",
+          "pinyin": "shǒudū",
+          "meaning_en": "capital city",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-1682-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "首都是哪个城市？",
+              "pinyin": "Shǒudū shì nǎge chéngshì?",
+              "english": "Which city is the capital?",
+              "teaching_note": "Short Anki-focused spoken use of 首都; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1682-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这座城市是国家的首都。",
+              "pinyin": "Zhè zuò chéngshì shì guójiā de shǒudū.",
+              "english": "This city is the country's capital.",
+              "teaching_note": "Plain descriptive or narrative use of 首都; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1682
+            }
+          ]
+        },
+        {
+          "id": "w-1787",
+          "hanzi": "西部",
+          "pinyin": "xībù",
+          "meaning_en": "western part; west",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-1787-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "西部很冷吗？",
+              "pinyin": "Xībù hěn lěng ma?",
+              "english": "Is it cold in the west?",
+              "teaching_note": "Short Anki-focused spoken use of 西部; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1787-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个国家西部有很多山。",
+              "pinyin": "Zhège guójiā xībù yǒu hěn duō shān.",
+              "english": "There are many mountains in the west of this country.",
+              "teaching_note": "Plain descriptive or narrative use of 西部; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1787
+            }
+          ]
+        },
+        {
+          "id": "w-1842",
+          "hanzi": "亚洲",
+          "pinyin": "Yàzhōu",
+          "meaning_en": "Asia",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-1842-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你去过亚洲吗？",
+              "pinyin": "Nǐ qù guo Yàzhōu ma?",
+              "english": "Have you been to Asia?",
+              "teaching_note": "Short Anki-focused spoken use of 亚洲; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1842-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "中国在亚洲的东部。",
+              "pinyin": "Zhōngguó zài Yàzhōu de dōngbù.",
+              "english": "China lies in eastern Asia.",
+              "teaching_note": "Plain descriptive or narrative use of 亚洲; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1842
+            }
+          ]
+        },
+        {
+          "id": "w-0560",
+          "hanzi": "城市",
+          "pinyin": "chéngshì",
+          "meaning_en": "city",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-0560-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喜欢这个城市吗？",
+              "pinyin": "nǐ xǐhuan zhège chéngshì ma?",
+              "english": "Do you like this city?",
+              "teaching_note": "Short everyday spoken use of 城市."
+            },
+            {
+              "id": "ex-0560-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个城市有很多公园。",
+              "pinyin": "zhège chéngshì yǒu hěn duō gōngyuán.",
+              "english": "This city has many parks.",
+              "teaching_note": "Editorially revised for a cumulative HSK 1–3 vocabulary ceiling while preserving the intended headword sense."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 560
+            }
+          ]
+        },
+        {
+          "id": "w-0658",
+          "hanzi": "国家",
+          "pinyin": "guójiā",
+          "meaning_en": "country; nation",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions",
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-0658-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你去过哪个国家？",
+              "pinyin": "nǐ qù guo nǎge guójiā?",
+              "english": "Which countries have you been to?",
+              "teaching_note": "Short everyday spoken use of 国家."
+            },
+            {
+              "id": "ex-0658-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "中国是一个很大的国家。",
+              "pinyin": "Zhōngguó shì yí ge hěn dà de guójiā.",
+              "english": "China is a very large country.",
+              "teaching_note": "Simple descriptive or narrative use of 国家."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 658
+            }
+          ]
+        },
+        {
+          "id": "w-0865",
+          "hanzi": "外地",
+          "pinyin": "wàidì",
+          "meaning_en": "another place; out of town",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-0865-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你是外地人吗？",
+              "pinyin": "nǐ shì wàidì rén ma?",
+              "english": "Are you from out of town?",
+              "teaching_note": "Short everyday spoken use of 外地."
+            },
+            {
+              "id": "ex-0865-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他从外地来到这里工作。",
+              "pinyin": "tā cóng wàidì lái dào zhèlǐ gōngzuò.",
+              "english": "He came from another place to work here.",
+              "teaching_note": "Editorially revised for a cumulative HSK 1–3 vocabulary ceiling while preserving the intended headword sense."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 865
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 北部 (běibù)",
+        "explanation": "北部 (běibù) means “northern part” (noun).",
+        "example_id": "ex-1022-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 城 (chéng)",
+        "explanation": "城 (chéng) means “city; walled town” (noun).",
+        "example_id": "ex-1080-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1022-1",
+      "ex-1080-1",
+      "ex-1107-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What transportation improvement is mentioned in the narrator’s hometown?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "The streets are wider and the subway now reaches the suburbs.",
+          "explanation": "The second paragraph says 街道宽了、地铁通到郊区了."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 家乡 and 景区 or 地址.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "我的家乡在南方郊区，那里有一个有名的景区，需要的话我把地址发给你。",
+          "explanation": "Use geography and place terms naturally."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"capital city\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "市区",
+              "pinyin": "shìqū",
+              "meaning_en": "urban district"
+            },
+            {
+              "id": "b",
+              "hanzi": "首都",
+              "pinyin": "shǒudū",
+              "meaning_en": "capital city"
+            },
+            {
+              "id": "c",
+              "hanzi": "郊区",
+              "pinyin": "jiāoqū",
+              "meaning_en": "suburb"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "首都 means capital city."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which noun means \"countryside / rural area\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "农村",
+              "pinyin": "nóngcūn",
+              "meaning_en": "countryside"
+            },
+            {
+              "id": "b",
+              "hanzi": "街道",
+              "pinyin": "jiēdào",
+              "meaning_en": "street"
+            },
+            {
+              "id": "c",
+              "hanzi": "省",
+              "pinyin": "shěng",
+              "meaning_en": "province"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "农村 means countryside."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which noun means \"address\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "景点",
+              "pinyin": "jǐngdiǎn",
+              "meaning_en": "attraction"
+            },
+            {
+              "id": "b",
+              "hanzi": "地址",
+              "pinyin": "dìzhǐ",
+              "meaning_en": "address"
+            },
+            {
+              "id": "c",
+              "hanzi": "亚洲",
+              "pinyin": "Yàzhōu",
+              "meaning_en": "Asia"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "地址 means address."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Talking About Hometowns and Travel",
+        "context_en": "Two classmates compare their hometowns and recommend scenic spots.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "你的家乡在哪个省？离首都远吗？",
+            "pinyin": "Nǐ de jiāxiāng zài nǎge shěng? Lí shǒudū yuǎn ma?",
+            "english": "Which province is your hometown in? Is it far from the capital?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "在南部的一个省。我家原本在农村的一个小村里，现在搬到市区住了。",
+            "pinyin": "Zài nánbù de yí ge shěng. Wǒ jiā yuánběn zài nóngcūn de yí ge xiǎo cūn lǐ, xiànzài bān dào shìqū zhù le.",
+            "english": "In a southern province. My family originally lived in a small village in the countryside, and now moved to the urban district."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "听说你们那儿郊区有不少有名的景区和景点！",
+            "pinyin": "Tīngshuō nǐmen nàr jiāoqū yǒu bùshǎo yǒumíng de jǐngqū hé jǐngdiǎn!",
+            "english": "I heard the suburbs there have quite a few famous scenic areas and attractions!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "对呀，下次你来玩儿，我把地址发给你，带你逛逛老街道！",
+            "pinyin": "Duì ya, xià cì nǐ lái wánr, wǒ bǎ dìzhǐ fā gěi nǐ, dài nǐ guàngguang lǎo jiēdào!",
+            "english": "Yes! Next time you visit, I’ll send you the address and take you around the old streets!"
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Specifying regions with 北部 / 东部 / 南部 / 西部",
+          "explanation_en": "Attach 北部, 东部, 南部, or 西部 after a country or continent name to refer to that region.",
+          "pattern_hanzi": "<Country / Continent> + 的 + 东部 / 西部 / 南部 / 北部",
+          "pattern_pinyin": "<Country / Continent> + de + dōngbù / xībù / nánbù / běibù",
+          "pattern_pseudo_translation": "<Country / Continent> + ’s + eastern / western / southern / northern part",
+          "examples": [
+            {
+              "hanzi": "中国位于亚洲的东部。",
+              "pinyin": "Zhōngguó wèiyú Yàzhōu de dōngbù.",
+              "english": "China is located in the eastern part of Asia."
+            },
+            {
+              "hanzi": "这个省的北部有很多高山，西部是一片草原。",
+              "pinyin": "Zhège shěng de běibù yǒu hěn duō gāoshān, xībù shì yí piàn cǎoyuán.",
+              "english": "The northern part of this province has many high mountains, and the west is a grassland."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Distinguishing 市区 vs. 郊区 / 农村",
+          "explanation_en": "市区 (shìqū) is the downtown/urban core; 郊区 (jiāoqū) is the suburbs; 农村 (nóngcūn) is the countryside.",
+          "pattern_hanzi": "住在 + 市区 / 郊区 / 农村",
+          "pattern_pinyin": "zhù zài + shìqū / jiāoqū / nóngcūn",
+          "pattern_pseudo_translation": "live in + downtown / suburbs / countryside",
+          "examples": [
+            {
+              "hanzi": "周末很多住在市区的人会开车去郊区玩儿。",
+              "pinyin": "Zhōumò hěn duō zhù zài shìqū de rén huì kāichē qù jiāoqū wánr.",
+              "english": "On weekends many people living downtown drive to the suburbs for fun."
+            },
+            {
+              "hanzi": "这几年农村的交通也越来越方便了。",
+              "pinyin": "Zhè jǐ nián nóngcūn de jiāotōng yě yuèláiyuè fāngbiàn le.",
+              "english": "In recent years, transportation in the countryside has become more and more convenient too."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Talk about addresses, districts, and scenic attractions.",
+        "model": {
+          "hanzi": "请把新家的详细地址发到我的手机上。",
+          "pinyin": "Qǐng bǎ xīn jiā de xiángxì dìzhǐ fā dào wǒ de shǒujī shàng.",
+          "english": "Please send the detailed address of your new home to my phone."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say this scenic area has more than ten attractions.",
+            "model_answer": {
+              "hanzi": "这个景区里面有十几个景点。",
+              "pinyin": "Zhège jǐngqū lǐmiàn yǒu shí jǐ ge jǐngdiǎn.",
+              "english": "This scenic area has over ten attractions inside."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say both sides of this street are full of green trees.",
+            "model_answer": {
+              "hanzi": "这条街道两边种满了绿树。",
+              "pinyin": "Zhè tiáo jiēdào liǎngbiān zhòngmǎn le lǜshù.",
+              "english": "Both sides of this street are planted full of green trees."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say this small village is quiet and peaceful.",
+            "model_answer": {
+              "hanzi": "这个小村子又安静又漂亮。",
+              "pinyin": "Zhège xiǎo cūnzi yòu ānjìng yòu piàoliang.",
+              "english": "This small village is both quiet and pretty."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Changes in My Hometown",
+        "paragraphs": [
+          {
+            "hanzi": "我的家乡在一个美丽的南方省份。小时候，我住在城外的一个小村里，那时候去一次市区要坐很长时间的车。",
+            "pinyin": "Wǒ de jiāxiāng zài yí ge měilì de nánfāng shěngfèn. Xiǎoshíhou, wǒ zhù zài chéngwài de yí ge xiǎo cūn lǐ, nà shíhou qù yí cì shìqū yào zuò hěn cháng shíjiān de chē.",
+            "english": "My hometown is in a beautiful southern province. When I was young, I lived in a small village outside the city; back then going downtown once took a very long bus ride."
+          },
+          {
+            "hanzi": "如今不仅街道宽了、地铁通到郊区了，附近的山水还建成了有名的景区，吸引了许多来自亚洲各地的游客。",
+            "pinyin": "Rújīn bùjǐn jiēdào kuān le, dìtiě tōng dào jiāoqū le, fùjìn de shānshuǐ hái jiànchéng le yǒumíng de jǐngqū, xīyǐn le xǔduō láizì Yàzhōu gèdì de yóukè.",
+            "english": "Nowadays not only are the streets wider and the subway reaches the suburbs, the nearby mountains and waters have also been developed into a famous scenic area, attracting many tourists from all over Asia."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "Where did the narrator live as a child?",
+            "answer_en": "In a small village outside the city."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What attracts tourists from all over Asia to the hometown now?",
+            "answer_en": "The nearby mountains and waters developed into a famous scenic area."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe where your hometown is using 省, 市区, or 农村 and a compass region.",
+          "model_answer": {
+            "hanzi": "我的家乡在中国东部的一个城市，离首都北京不算太远。",
+            "pinyin": "Wǒ de jiāxiāng zài Zhōngguó dōngbù de yí ge chéngshì, lí shǒudū Běijīng bú suàn tài yuǎn.",
+            "english": "My hometown is a city in eastern China, not too far from the capital Beijing."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Recommend a scenic area or attraction using 景区 and 景点.",
+          "model_answer": {
+            "hanzi": "郊区那个森林景区很大，山顶的景点风景最美。",
+            "pinyin": "Jiāoqū nàge sēnlín jǐngqū hěn dà, shāndǐng de jǐngdiǎn fēngjǐng zuì měi.",
+            "english": "That forest scenic area in the suburbs is huge, and the mountaintop attraction has the prettiest view."
+          }
+        }
+      ],
+      "common_pitfall": "景区 is the whole scenic park/zone, whereas 景点 is a specific attraction or viewpoint inside it.",
+      "pronunciation_focus": "首都 (shǒudū) moves from third tone to first tone; 郊区 (jiāoqū) has two flat first tones.",
+      "review": {
+        "can_do": [
+          "Name regions like 东部, 西部, 南部, 北部, and 亚洲.",
+          "Contrast 市区, 郊区, and 农村.",
+          "Use 地址, 省, 首都, 景区, and 景点."
+        ],
+        "entry_ids": [
+          1022,
+          1080,
+          1107,
+          1156,
+          1165,
+          1343,
+          1371,
+          1381,
+          1400,
+          1401,
+          1524,
+          1537,
+          1593,
+          1650,
+          1671,
+          1682,
+          1787,
+          1842
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-geography-and-public-places--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-geography-and-public-places--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-geography-and-public-places--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-geography-and-public-places--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Specifying regions with 北部 / 东部 / 南部 / 西部",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-geography-and-public-places--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Distinguishing 市区 vs. 郊区 / 农村",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-geography-and-public-places--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-geography-and-public-places--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say this scenic area has more than ten attractions.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-geography-and-public-places--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say both sides of this street are full of green trees.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-geography-and-public-places--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say this small village is quiet and peaceful.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-geography-and-public-places--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-geography-and-public-places--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: Where did the narrator live as a child?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-geography-and-public-places--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What attracts tourists from all over Asia to the hometown now?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-geography-and-public-places--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-geography-and-public-places--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe where your hometown is using 省, 市区, or 农村 and a compass region.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-geography-and-public-places--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Recommend a scenic area or attraction using 景区 and 景点.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-geography-and-public-places--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-geography-and-public-places--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-geography-and-public-places--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-geography-and-public-places--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-geography-and-public-places--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-geography-and-public-places--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"capital city\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-geography-and-public-places--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"countryside / rural area\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-geography-and-public-places--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"address\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-geography-and-public-places--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-geography-and-public-places--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

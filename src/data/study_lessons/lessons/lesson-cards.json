@@ -306,6 +306,306 @@
       "optional": 3,
       "estimated_minutes": 44
     },
+    "topic-hsk4-adverbs-of-attitude-and-focus": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 25
+    },
+    "topic-hsk4-adverbs-of-degree-and-scope": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 25
+    },
+    "topic-hsk4-advice-promises-and-messages": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-amounts-ratios-and-counts": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-arts-film-and-performance": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-body-symptoms-and-care": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-books-media-and-hobbies": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-careers-and-workplace": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 25
+    },
+    "topic-hsk4-cause-effect-and-conditions": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk4-changes-growth-and-results": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-character-traits-and-manners": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk4-classifiers-and-measures": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-clothing-and-everyday-objects": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-conjunctions-and-contrast": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 25
+    },
+    "topic-hsk4-culture-values-and-outcomes": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk4-degree-complexity-and-order": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk4-effort-habits-and-choice": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 25
+    },
+    "topic-hsk4-evaluating-quality-and-value": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-everyday-interactions-and-use": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk4-exams-skills-and-guidance": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-expressing-and-discussing": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-family-and-social-ties": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-fitness-rest-and-recovery": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-flights-trains-and-bookings": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-geography-and-public-places": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-hand-and-body-actions": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-handling-and-moving-objects": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-home-furniture-and-spaces": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 18
+    },
+    "topic-hsk4-ideas-reasons-and-meaning": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk4-ingredients-flavors-and-cooking": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-inviting-praising-and-apologizing": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-meals-drinks-and-dining": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-modals-and-discourse-markers": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 25
+    },
+    "topic-hsk4-money-income-and-saving": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-nature-earth-and-ecology": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-order-range-and-totals": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 20
+    },
+    "topic-hsk4-organizing-and-preparing": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 25
+    },
+    "topic-hsk4-past-present-and-future": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-people-character-and-talents": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-people-roles-and-backgrounds": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-physical-properties-and-states": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 20
+    },
+    "topic-hsk4-plans-goals-and-situations": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk4-positions-and-distances": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-positive-feelings-and-attitudes": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-prepositions-and-particles": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 25
+    },
+    "topic-hsk4-progress-reduction-and-repair": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-reading-writing-and-translation": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-reference-and-pronouns": {
+      "required": 13,
+      "optional": 3,
+      "estimated_minutes": 12
+    },
+    "topic-hsk4-roads-traffic-and-sightseeing": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-science-and-technology": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 18
+    },
+    "topic-hsk4-shopping-and-commerce": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 18
+    },
+    "topic-hsk4-situations-and-impressions": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk4-society-law-and-rules": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 20
+    },
+    "topic-hsk4-sports-and-recreation": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-starting-continuing-and-stopping": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 24
+    },
+    "topic-hsk4-stress-surprise-and-moods": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-study-subjects-and-degrees": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-suitability-accuracy-and-merit": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-timing-pace-and-duration": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
+    "topic-hsk4-weather-climate-and-wildlife": {
+      "required": 13,
+      "optional": 4,
+      "estimated_minutes": 22
+    },
     "topic-introducing-people-by-name": {
       "required": 15,
       "optional": 3,

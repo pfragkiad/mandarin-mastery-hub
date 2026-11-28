@@ -1,0 +1,1593 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-meals-drinks-and-dining",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Meals, Drinks & Dining Out",
+    "subtitle": "Breakfast, lunch, canteen meals, ingredients, and flavors",
+    "description": "Talk about breakfast and lunch, school canteens, cooking ingredients, and tastes like sour, salty, and fragrant.",
+    "slug": "hsk4-meals-drinks-and-dining"
+  },
+  "classification": {
+    "primary_topic_id": "food-drink",
+    "topic_ids": [
+      "food-drink"
+    ],
+    "tags": [
+      "meals",
+      "flavors",
+      "cooking"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Name meals and dining spots: 早餐, 午餐, 中餐, 食堂, 食物, 小吃, and 月饼.",
+    "Name everyday ingredients and dishes: 西红柿, 酸奶, 汤, 盐, and 油.",
+    "Describe tastes and aromas: 酸, 咸, 香, 味, and 味道."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "丰": "Characters:丰",
+    "么": "Characters:么",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "了": "Characters:了",
+    "二": "Characters:二",
+    "些": "Characters:些",
+    "京": "Characters:京",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "他": "Characters:他",
+    "们": "Characters:们",
+    "会": "Characters:会",
+    "你": "Characters:你",
+    "供": "Characters:供",
+    "候": "Characters:候",
+    "做": "Characters:做",
+    "健": "Characters:健",
+    "儿": "Characters:儿",
+    "公": "Characters:公",
+    "其": "Characters:其",
+    "再": "Characters:再",
+    "冰": "Characters:冰",
+    "准": "Characters:准",
+    "出": "Characters:出",
+    "刚": "Characters:刚",
+    "到": "Characters:到",
+    "加": "Characters:加",
+    "包": "Characters:包",
+    "北": "Characters:北",
+    "午": "Characters:午",
+    "卖": "Characters:卖",
+    "厨": "Characters:厨",
+    "去": "Characters:去",
+    "又": "Characters:又",
+    "口": "Characters:口",
+    "只": "Characters:只",
+    "司": "Characters:司",
+    "吃": "Characters:吃",
+    "各": "Characters:各",
+    "合": "Characters:合",
+    "名": "Characters:名",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "味": "Characters:味",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "咸": "Characters:咸",
+    "哪": "Characters:哪",
+    "商": "Characters:商",
+    "啊": "Characters:啊",
+    "喜": "Characters:喜",
+    "喝": "Characters:喝",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "堂": "Characters:堂",
+    "备": "Characters:备",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "奶": "Characters:奶",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "妈": "Characters:妈",
+    "子": "Characters:子",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "富": "Characters:富",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "尝": "Characters:尝",
+    "就": "Characters:就",
+    "常": "Characters:常",
+    "店": "Characters:店",
+    "康": "Characters:康",
+    "开": "Characters:开",
+    "当": "Characters:当",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "怎": "Characters:怎",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "房": "Characters:房",
+    "才": "Characters:才",
+    "提": "Characters:提",
+    "放": "Characters:放",
+    "新": "Characters:新",
+    "无": "Characters:无",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "晨": "Characters:晨",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "杯": "Characters:杯",
+    "极": "Characters:极",
+    "果": "Characters:果",
+    "柿": "Characters:柿",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "楼": "Characters:楼",
+    "欢": "Characters:欢",
+    "每": "Characters:每",
+    "水": "Characters:水",
+    "汤": "Characters:汤",
+    "没": "Characters:没",
+    "油": "Characters:油",
+    "淡": "Characters:淡",
+    "清": "Characters:清",
+    "炒": "Characters:炒",
+    "点": "Characters:点",
+    "烧": "Characters:烧",
+    "热": "Characters:热",
+    "物": "Characters:物",
+    "瓶": "Characters:瓶",
+    "甜": "Characters:甜",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "的": "Characters:的",
+    "盐": "Characters:盐",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "碗": "Characters:碗",
+    "神": "Characters:神",
+    "秋": "Characters:秋",
+    "种": "Characters:种",
+    "稍": "Characters:稍",
+    "箱": "Characters:箱",
+    "精": "Characters:精",
+    "糕": "Characters:糕",
+    "红": "Characters:红",
+    "给": "Characters:给",
+    "胃": "Characters:胃",
+    "节": "Characters:节",
+    "苹": "Characters:苹",
+    "菜": "Characters:菜",
+    "蛋": "Characters:蛋",
+    "街": "Characters:街",
+    "西": "Characters:西",
+    "要": "Characters:要",
+    "觉": "Characters:觉",
+    "论": "Characters:论",
+    "请": "Characters:请",
+    "起": "Characters:起",
+    "辣": "Characters:辣",
+    "过": "Characters:过",
+    "这": "Characters:这",
+    "适": "Characters:适",
+    "道": "Characters:道",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "酸": "Characters:酸",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "锅": "Characters:锅",
+    "错": "Characters:错",
+    "闻": "Characters:闻",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "顿": "Characters:顿",
+    "食": "Characters:食",
+    "餐": "Characters:餐",
+    "饭": "Characters:饭",
+    "饼": "Characters:饼",
+    "馆": "Characters:馆",
+    "香": "Characters:香",
+    "鱼": "Characters:鱼",
+    "鲜": "Characters:鲜",
+    "鸡": "Characters:鸡"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Daily meals, canteen dining, basic cooking ingredients, and flavor adjectives.",
+      "focus": "Note that 中餐 can mean either \"Chinese food\" (vs. 西餐) or \"lunch\" (midday meal, alongside 午餐)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1664",
+          "hanzi": "食堂",
+          "pinyin": "shítáng",
+          "meaning_en": "school canteen; cafeteria",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1664-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "食堂在哪儿？",
+              "pinyin": "Shítáng zài nǎr?",
+              "english": "Where's the canteen?",
+              "teaching_note": "Short Anki-focused spoken use of 食堂; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1664-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生们中午在食堂吃饭。",
+              "pinyin": "Xuéshēng men zhōngwǔ zài shítáng chī fàn.",
+              "english": "The students eat lunch in the cafeteria.",
+              "teaching_note": "Plain descriptive or narrative use of 食堂; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1664
+            }
+          ]
+        },
+        {
+          "id": "w-1665",
+          "hanzi": "食物",
+          "pinyin": "shíwù",
+          "meaning_en": "food; things to eat",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1665-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这些食物好吃吗？",
+              "pinyin": "Zhèxiē shíwù hǎochī ma?",
+              "english": "Is this food tasty?",
+              "teaching_note": "Short Anki-focused spoken use of 食物; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1665-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "冰箱里有一些新鲜食物。",
+              "pinyin": "Bīngxiāng lǐ yǒu yìxiē xīnxiān shíwù.",
+              "english": "There is some fresh food in the refrigerator.",
+              "teaching_note": "Plain descriptive or narrative use of 食物; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1665
+            }
+          ]
+        },
+        {
+          "id": "w-1706",
+          "hanzi": "酸",
+          "pinyin": "suān",
+          "meaning_en": "sour; acidic",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1706-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这苹果真酸！",
+              "pinyin": "Zhè píngguǒ zhēn suān!",
+              "english": "This apple is really sour!",
+              "teaching_note": "Short Anki-focused spoken use of 酸; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1706-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个水果很酸，不太好吃。",
+              "pinyin": "Zhège shuǐguǒ hěn suān, bú tài hǎochī.",
+              "english": "This fruit is sour and doesn't taste very good.",
+              "teaching_note": "Plain descriptive or narrative use of 酸; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1706
+            }
+          ]
+        },
+        {
+          "id": "w-1707",
+          "hanzi": "酸奶",
+          "pinyin": "suānnǎi",
+          "meaning_en": "yogurt",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1707-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喝酸奶吗？",
+              "pinyin": "Nǐ hē suānnǎi ma?",
+              "english": "Do you drink yogurt?",
+              "teaching_note": "Short Anki-focused spoken use of 酸奶; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1707-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "早饭时她喜欢喝酸奶。",
+              "pinyin": "Zǎofàn shí tā xǐhuan hē suānnǎi.",
+              "english": "She likes yogurt for breakfast.",
+              "teaching_note": "Plain descriptive or narrative use of 酸奶; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1707
+            }
+          ]
+        },
+        {
+          "id": "w-1720",
+          "hanzi": "汤",
+          "pinyin": "tāng",
+          "meaning_en": "soup",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1720-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这汤真好喝！",
+              "pinyin": "Zhè tāng zhēn hǎo hē!",
+              "english": "This soup is delicious!",
+              "teaching_note": "Short Anki-focused spoken use of 汤; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1720-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "妈妈晚饭做了鱼汤。",
+              "pinyin": "Māma wǎnfàn zuò le yú tāng.",
+              "english": "Mom made fish soup for dinner.",
+              "teaching_note": "Plain descriptive or narrative use of 汤; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1720
+            }
+          ]
+        },
+        {
+          "id": "w-1773",
+          "hanzi": "味",
+          "pinyin": "wèi",
+          "meaning_en": "flavor; taste; smell",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1773-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是什么味？",
+              "pinyin": "Zhè shì shénme wèi?",
+              "english": "What's that smell?",
+              "teaching_note": "Short Anki-focused spoken use of 味; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1773-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这道菜的味太重，不适合孩子吃。",
+              "pinyin": "Zhè dào cài de wèi tài zhòng, bú shìhé háizi chī.",
+              "english": "This dish is too strongly flavored for children.",
+              "teaching_note": "Written use of 味; editorial revision, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1773
+            }
+          ]
+        },
+        {
+          "id": "w-1774",
+          "hanzi": "味道",
+          "pinyin": "wèidào",
+          "meaning_en": "taste; flavor; smell",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1774-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "味道怎么样？",
+              "pinyin": "Wèidào zěnmeyàng?",
+              "english": "How does it taste?",
+              "teaching_note": "Short Anki-focused spoken use of 味道; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1774-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家饭馆的菜味道很好。",
+              "pinyin": "Zhè jiā fànguǎn de cài wèidào hěn hǎo.",
+              "english": "The food at this restaurant tastes great.",
+              "teaching_note": "Plain descriptive or narrative use of 味道; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1774
+            }
+          ]
+        },
+        {
+          "id": "w-1785",
+          "hanzi": "午餐",
+          "pinyin": "wǔcān",
+          "meaning_en": "lunch; midday meal",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1785-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "午餐吃什么？",
+              "pinyin": "Wǔcān chī shénme?",
+              "english": "What's for lunch?",
+              "teaching_note": "Short Anki-focused spoken use of 午餐; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1785-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公司每天给大家提供午餐。",
+              "pinyin": "Gōngsī měi tiān gěi dàjiā tígōng wǔcān.",
+              "english": "The company provides lunch for everyone every day.",
+              "teaching_note": "Plain written/descriptive use of 午餐; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1785
+            }
+          ]
+        },
+        {
+          "id": "w-1788",
+          "hanzi": "西红柿",
+          "pinyin": "xīhóngshì",
+          "meaning_en": "tomato",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1788-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "要西红柿吗？",
+              "pinyin": "Yào xīhóngshì ma?",
+              "english": "Do you want tomatoes?",
+              "teaching_note": "Short Anki-focused spoken use of 西红柿; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1788-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她做饭时用了两个西红柿。",
+              "pinyin": "Tā zuò fàn shí yòng le liǎng ge xīhóngshì.",
+              "english": "She used two tomatoes while cooking.",
+              "teaching_note": "Plain descriptive or narrative use of 西红柿; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1788
+            }
+          ]
+        },
+        {
+          "id": "w-1796",
+          "hanzi": "咸",
+          "pinyin": "xián",
+          "meaning_en": "salty",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1796-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这汤太咸了。",
+              "pinyin": "Zhè tāng tài xián le.",
+              "english": "This soup is too salty.",
+              "teaching_note": "Short Anki-focused spoken use of 咸; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1796-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "盐放多了，菜有点咸。",
+              "pinyin": "Yán fàng duō le, cài yǒu diǎn xián.",
+              "english": "Too much salt was added, so the dish is slightly salty.",
+              "teaching_note": "Plain descriptive or narrative use of 咸; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1796
+            }
+          ]
+        },
+        {
+          "id": "w-1806",
+          "hanzi": "香",
+          "pinyin": "xiāng",
+          "meaning_en": "fragrant; smells good",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1806-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "真香啊！",
+              "pinyin": "Zhēn xiāng a!",
+              "english": "It smells so good!",
+              "teaching_note": "Short Anki-focused spoken use of 香; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1806-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "厨房里有很香的味道。",
+              "pinyin": "Chúfáng lǐ yǒu hěn xiāng de wèidào.",
+              "english": "There is a delicious smell in the kitchen.",
+              "teaching_note": "Plain descriptive or narrative use of 香; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1806
+            }
+          ]
+        },
+        {
+          "id": "w-1812",
+          "hanzi": "小吃",
+          "pinyin": "xiǎochī",
+          "meaning_en": "snack; local delicacy",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1812-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "有什么小吃？",
+              "pinyin": "Yǒu shénme xiǎochī?",
+              "english": "What snacks are there?",
+              "teaching_note": "Short Anki-focused spoken use of 小吃; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1812-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这条街有很多有名的小吃。",
+              "pinyin": "Zhè tiáo jiē yǒu hěn duō yǒumíng de xiǎochī.",
+              "english": "This street has many famous local snacks.",
+              "teaching_note": "Plain descriptive or narrative use of 小吃; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1812
+            }
+          ]
+        },
+        {
+          "id": "w-1848",
+          "hanzi": "盐",
+          "pinyin": "yán",
+          "meaning_en": "salt",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1848-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "盐放多了！",
+              "pinyin": "Yán fàng duō le!",
+              "english": "You added too much salt!",
+              "teaching_note": "Short Anki-focused spoken use of 盐; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1848-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这道菜里没有放盐。",
+              "pinyin": "Zhè dào cài lǐ méiyǒu fàng yán.",
+              "english": "No salt was added to this dish.",
+              "teaching_note": "Plain descriptive or narrative use of 盐; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1848
+            }
+          ]
+        },
+        {
+          "id": "w-1887",
+          "hanzi": "油",
+          "pinyin": "yóu",
+          "meaning_en": "oil; cooking oil",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1887-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "再加一点油。",
+              "pinyin": "Zài jiā yì diǎn yóu.",
+              "english": "Add a little more oil.",
+              "teaching_note": "Short Anki-focused spoken use of 油; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1887-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "妈妈做菜时放了少量的油。",
+              "pinyin": "Māma zuò cài shí fàng le shǎoliàng de yóu.",
+              "english": "Mom uses a little oil when cooking.",
+              "teaching_note": "Plain descriptive or narrative use of 油; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1887
+            }
+          ]
+        },
+        {
+          "id": "w-1908",
+          "hanzi": "月饼",
+          "pinyin": "yuèbing",
+          "meaning_en": "mooncake",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1908-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你吃月饼吗？",
+              "pinyin": "Nǐ chī yuèbing ma?",
+              "english": "Do you eat mooncakes?",
+              "teaching_note": "Short Anki-focused spoken use of 月饼; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1908-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "过节的时候大家喜欢吃月饼。",
+              "pinyin": "Guòjié de shíhou dàjiā xǐhuan chī yuèbing.",
+              "english": "People like eating mooncakes at festival time.",
+              "teaching_note": "Plain descriptive or narrative use of 月饼; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1908
+            }
+          ]
+        },
+        {
+          "id": "w-1918",
+          "hanzi": "早餐",
+          "pinyin": "zǎocān",
+          "meaning_en": "breakfast",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1918-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "早餐吃了吗？",
+              "pinyin": "Zǎocān chī le ma?",
+              "english": "Have you had breakfast?",
+              "teaching_note": "Short Anki-focused spoken use of 早餐; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1918-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他每天在家吃早餐。",
+              "pinyin": "Tā měi tiān zài jiā chī zǎocān.",
+              "english": "He eats breakfast at home every day.",
+              "teaching_note": "Plain descriptive or narrative use of 早餐; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1918
+            }
+          ]
+        },
+        {
+          "id": "w-1957",
+          "hanzi": "中餐",
+          "pinyin": "zhōngcān",
+          "meaning_en": "Chinese meal; Chinese food",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1957-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "中餐好吃吗？",
+              "pinyin": "Zhōngcān hǎochī ma?",
+              "english": "Is Chinese food tasty?",
+              "teaching_note": "Short Anki-focused spoken use of 中餐; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1957-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们今天中午在饭馆吃中餐。",
+              "pinyin": "Tāmen jīntiān zhōngwǔ zài fànguǎn chī zhōngcān.",
+              "english": "They ate Chinese food at a restaurant for lunch.",
+              "teaching_note": "Plain descriptive or narrative use of 中餐; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1957
+            }
+          ]
+        },
+        {
+          "id": "w-0553",
+          "hanzi": "尝",
+          "pinyin": "cháng",
+          "meaning_en": "taste; try a bite",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0553-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "尝尝这个吧！",
+              "pinyin": "cháng cháng zhège ba!",
+              "english": "Try a taste of this!",
+              "teaching_note": "Short everyday spoken use of 尝."
+            },
+            {
+              "id": "ex-0553-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请尝一下这个菜。",
+              "pinyin": "qǐng cháng yíxià zhège cài.",
+              "english": "Please taste this dish.",
+              "teaching_note": "Editorially revised for a cumulative HSK 1–3 vocabulary ceiling while preserving the intended headword sense."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 553
+            }
+          ]
+        },
+        {
+          "id": "w-0855",
+          "hanzi": "甜",
+          "pinyin": "tián",
+          "meaning_en": "sweet",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0855-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个蛋糕真甜！",
+              "pinyin": "zhège dàngāo zhēn tián!",
+              "english": "This cake is so sweet!",
+              "teaching_note": "Short everyday spoken use of 甜."
+            },
+            {
+              "id": "ex-0855-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这种水果很甜。",
+              "pinyin": "zhè zhǒng shuǐguǒ hěn tián.",
+              "english": "This kind of fruit is very sweet.",
+              "teaching_note": "Simple descriptive or narrative use of 甜."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 855
+            }
+          ]
+        },
+        {
+          "id": "w-0905",
+          "hanzi": "新鲜",
+          "pinyin": "xīnxiān",
+          "meaning_en": "fresh",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0905-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "水果真新鲜！",
+              "pinyin": "shuǐguǒ zhēn xīnxiān!",
+              "english": "The fruit is really fresh!",
+              "teaching_note": "Short everyday spoken use of 新鲜."
+            },
+            {
+              "id": "ex-0905-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家商店卖新鲜水果。",
+              "pinyin": "zhè jiā shāngdiàn mài xīnxiān shuǐguǒ.",
+              "english": "This shop sells fresh fruit.",
+              "teaching_note": "Simple descriptive or narrative use of 新鲜."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 905
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 食堂 (shítáng)",
+        "explanation": "食堂 (shítáng) means “school canteen; cafeteria” (noun).",
+        "example_id": "ex-1664-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 食物 (shíwù)",
+        "explanation": "食物 (shíwù) means “food; things to eat” (noun).",
+        "example_id": "ex-1665-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1664-1",
+      "ex-1665-1",
+      "ex-1706-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What does the school canteen prepare at noon?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Rich Chinese meals and all kinds of soups and dishes.",
+          "explanation": "The second paragraph says 学校食堂会准备丰富的中餐和各种汤菜."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 食堂 or 早餐 and 味道 or 盐.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "今天食堂的西红柿汤味道不错，就是盐稍微多了一点儿，有点儿咸。",
+          "explanation": "Use canteen and taste words naturally."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"canteen / cafeteria\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "食堂",
+              "pinyin": "shítáng",
+              "meaning_en": "canteen"
+            },
+            {
+              "id": "b",
+              "hanzi": "早餐",
+              "pinyin": "zǎocān",
+              "meaning_en": "breakfast"
+            },
+            {
+              "id": "c",
+              "hanzi": "小吃",
+              "pinyin": "xiǎochī",
+              "meaning_en": "local snack"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "食堂 means school/company canteen."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which adjective means \"salty\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "酸",
+              "pinyin": "suān",
+              "meaning_en": "sour"
+            },
+            {
+              "id": "b",
+              "hanzi": "咸",
+              "pinyin": "xián",
+              "meaning_en": "salty"
+            },
+            {
+              "id": "c",
+              "hanzi": "香",
+              "pinyin": "xiāng",
+              "meaning_en": "fragrant"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "咸 means salty."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which noun means \"tomato\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "西红柿",
+              "pinyin": "xīhóngshì",
+              "meaning_en": "tomato"
+            },
+            {
+              "id": "b",
+              "hanzi": "酸奶",
+              "pinyin": "suānnǎi",
+              "meaning_en": "yogurt"
+            },
+            {
+              "id": "c",
+              "hanzi": "月饼",
+              "pinyin": "yuèbing",
+              "meaning_en": "mooncake"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "西红柿 means tomato."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Eating at the School Canteen",
+        "context_en": "Two students eat lunch at the canteen and talk about a tomato soup.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "中午咱们去二楼食堂吃午餐吧，那儿的中餐和小吃都很多！",
+            "pinyin": "Zhōngwǔ zánmen qù èr lóu shítáng chī wǔcān ba, nàr de zhōngcān hé xiǎochī dōu hěn duō!",
+            "english": "At noon let’s go to the second-floor canteen for lunch—there are lots of Chinese dishes and snacks there!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好啊，我每天早餐常喝一杯酸奶，中午就想吃点儿热菜热汤。",
+            "pinyin": "Hǎo a, wǒ měitiān zǎocān cháng hē yì bēi suānnǎi, zhōngwǔ jiù xiǎng chī diǎnr rè cài rè tāng.",
+            "english": "Sure, for breakfast every day I often drink a cup of yogurt, so at noon I want hot dishes and hot soup."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "你看那碗西红柿鸡蛋汤闻起来真香！",
+            "pinyin": "Nǐ kàn nà wǎn xīhóngshì jīdàn tāng wén qǐlái zhēn xiāng!",
+            "english": "Look at that bowl of tomato egg soup—it smells so fragrant!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "我尝了一口，味道好极了，酸酸甜甜的，油和盐也放得刚刚好，一点儿也不咸。",
+            "pinyin": "Wǒ cháng le yì kǒu, wèidào hǎo jíle, suānsuān tiántián de, yóu hé yán yě fàng de gānggāng hǎo, yìdiǎnr yě bù xián.",
+            "english": "I took a taste—the flavor is wonderful, sweet and sour, and the oil and salt are just right, not salty at all."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Describing taste and smell with 味道 / 香",
+          "explanation_en": "Use 味道 + adj (很好 / 不错 / 有点儿咸) or 闻起来很香 (\"smells delicious\") to comment on food.",
+          "pattern_hanzi": "<Dish> + 的 + 味道 + <Adjective>  /  闻起来 + 真香",
+          "pattern_pinyin": "<Dish> + de + wèidào + <Adjective>  /  wén qǐlái + zhēn xiāng",
+          "pattern_pseudo_translation": "<Dish> + ’s + flavor + <Adjective>  /  smells + truly fragrant",
+          "examples": [
+            {
+              "hanzi": "妈妈做的红烧鱼味道好极了。",
+              "pinyin": "Māma zuò de hóngshāoyú wèidào hǎo jíle.",
+              "english": "The braised fish Mom cooks tastes wonderful."
+            },
+            {
+              "hanzi": "刚出锅的月饼闻起来真香！",
+              "pinyin": "Gāng chūguō de yuèbing wén qǐlái zhēn xiāng!",
+              "english": "Mooncakes fresh out of the oven smell so good!"
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Pairing flavors with 又……又……",
+          "explanation_en": "Combine two taste adjectives (酸, 甜, 辣, 咸, 香) with 又……又…….",
+          "pattern_hanzi": "<Dish> + 又 + <Flavor A> + 又 + <Flavor B>",
+          "pattern_pinyin": "<Dish> + yòu + <Flavor A> + yòu + <Flavor B>",
+          "pattern_pseudo_translation": "<Dish> + both + <Flavor A> + and + <Flavor B>",
+          "examples": [
+            {
+              "hanzi": "这道西红柿炒鸡蛋又香又下饭。",
+              "pinyin": "Zhè dào xīhóngshì chǎo jīdàn yòu xiāng yòu xiàfàn.",
+              "english": "This tomato scrambled eggs is both fragrant and goes great with rice."
+            },
+            {
+              "hanzi": "这碗酸辣汤又酸又辣，非常开胃。",
+              "pinyin": "Zhè wǎn suānlàtāng yòu suān yòu là, fēicháng kāiwèi.",
+              "english": "This hot and sour soup is both sour and spicy, very appetizing."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Talk about meals, ingredients, and regional snacks.",
+        "model": {
+          "hanzi": "做菜时少放一点儿油和盐，食物更健康。",
+          "pinyin": "Zuòcài shí shǎo fàng yìdiǎnr yóu hé yán, shíwù gèng jiànkāng.",
+          "english": "When cooking, put in a little less oil and salt so the food is healthier."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say this dish is a bit too salty.",
+            "model_answer": {
+              "hanzi": "这道菜有点儿太咸了。",
+              "pinyin": "Zhè dào cài yǒudiǎnr tài xián le.",
+              "english": "This dish is a bit too salty."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say Beijing has many famous local snacks.",
+            "model_answer": {
+              "hanzi": "北京有很多有名的当地小吃。",
+              "pinyin": "Běijīng yǒu hěn duō yǒumíng de dāngdì xiǎochī.",
+              "english": "Beijing has many famous local snacks."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say people eat mooncakes during Mid-Autumn Festival.",
+            "model_answer": {
+              "hanzi": "中秋节的时候大家习惯吃月饼。",
+              "pinyin": "Zhōngqiūjié de shíhou dàjiā xíguàn chī yuèbing.",
+              "english": "During Mid-Autumn Festival everyone customarily eats mooncakes."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Three Meals a Day",
+        "paragraphs": [
+          {
+            "hanzi": "很多人觉得早餐是一天中最重要的一顿饭。清晨喝一瓶酸奶、吃两个包子或鸡蛋，上午学习才有精神。",
+            "pinyin": "Hěn duō rén juéde zǎocān shì yì tiān zhōng zuì zhòngyào de yí dùn fàn. Qīngchén hē yì píng suānnǎi, chī liǎng ge bāozi huò jīdàn, shàngwǔ xuéxí cái yǒu jīngshen.",
+            "english": "Many people feel breakfast is the most important meal of the day. Drinking a bottle of yogurt and eating two buns or eggs in the morning gives you energy for studying."
+          },
+          {
+            "hanzi": "到了中午，学校食堂会准备丰富的中餐和各种汤菜。其实无论吃什么食物，只要新鲜、清淡、少油少盐，味道都会不错。",
+            "pinyin": "Dào le zhōngwǔ, xuéxiào shítáng huì zhǔnbèi fēngfù de zhōngcān hé gèzhǒng tāngcài. Qíshí wúlùn chī shénme shíwù, zhǐyào xīnxiān, qīngdàn, shǎo yóu shǎo yán, wèidào dōu huì búcuò.",
+            "english": "At noon, the school canteen prepares rich Chinese meals and all kinds of soups and dishes. Actually, whatever food you eat, as long as it is fresh, light, and low in oil and salt, the flavor will be good."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What breakfast items are mentioned as giving morning energy?",
+            "answer_en": "A bottle of yogurt and two buns or eggs."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What makes food taste good and healthy according to the second paragraph?",
+            "answer_en": "Being fresh, light, and low in oil and salt."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe what you usually eat for breakfast and lunch using 早餐, 午餐, and 酸奶 or 汤.",
+          "model_answer": {
+            "hanzi": "我早餐常喝酸奶吃面包，午餐在学校食堂吃中餐和喝汤。",
+            "pinyin": "Wǒ zǎocān cháng hē suānnǎi chī miànbāo, wǔcān zài xuéxiào shítáng chī zhōngcān hé hē tāng.",
+            "english": "For breakfast I often have yogurt and bread, and for lunch I eat Chinese food and soup in the school canteen."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Describe a favorite dish using 味道, 香, 酸, or 咸.",
+          "model_answer": {
+            "hanzi": "我最喜欢西红柿鸡蛋汤，味道又酸又鲜，非常香！",
+            "pinyin": "Wǒ zuì xǐhuan xīhóngshì jīdàn tāng, wèidào yòu suān yòu xiān, fēicháng xiāng!",
+            "english": "I like tomato egg soup best—the flavor is tangy and savory, very fragrant!"
+          }
+        }
+      ],
+      "common_pitfall": "香 (xiāng) describes both pleasant smells (\"fragrant / smells good\") and delicious savory flavors (\"tastes great / appetizing\").",
+      "pronunciation_focus": "西红柿 (xīhóngshì) moves from first to second to fourth tone; 月饼 (yuèbing) uses neutral-tone bing.",
+      "review": {
+        "can_do": [
+          "Talk about 早餐, 午餐, 食堂, and 小吃.",
+          "Name ingredients like 西红柿, 酸奶, 汤, 盐, and 油.",
+          "Describe tastes with 酸, 咸, 香, and 味道."
+        ],
+        "entry_ids": [
+          1664,
+          1665,
+          1706,
+          1707,
+          1720,
+          1773,
+          1774,
+          1785,
+          1788,
+          1796,
+          1806,
+          1812,
+          1848,
+          1887,
+          1908,
+          1918,
+          1957
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-meals-drinks-and-dining--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-meals-drinks-and-dining--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-meals-drinks-and-dining--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-meals-drinks-and-dining--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Describing taste and smell with 味道 / 香",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-meals-drinks-and-dining--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Pairing flavors with 又……又……",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-meals-drinks-and-dining--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-meals-drinks-and-dining--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say this dish is a bit too salty.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-meals-drinks-and-dining--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say Beijing has many famous local snacks.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-meals-drinks-and-dining--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say people eat mooncakes during Mid-Autumn Festival.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-meals-drinks-and-dining--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-meals-drinks-and-dining--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What breakfast items are mentioned as giving morning energy?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-meals-drinks-and-dining--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What makes food taste good and healthy according to the second paragraph?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-meals-drinks-and-dining--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-meals-drinks-and-dining--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe what you usually eat for breakfast and lunch using 早餐, 午餐, and 酸奶 or 汤.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-meals-drinks-and-dining--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Describe a favorite dish using 味道, 香, 酸, or 咸.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-meals-drinks-and-dining--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-meals-drinks-and-dining--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-meals-drinks-and-dining--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-meals-drinks-and-dining--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-meals-drinks-and-dining--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-meals-drinks-and-dining--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"canteen / cafeteria\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-meals-drinks-and-dining--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which adjective means \"salty\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-meals-drinks-and-dining--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"tomato\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-meals-drinks-and-dining--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-meals-drinks-and-dining--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

@@ -1,0 +1,1555 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-arts-film-and-performance",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Arts, Film & Performance",
+    "subtitle": "Theaters, stage plays, Peking opera, piano, and performances",
+    "description": "Talk about watching stage plays and Peking opera, playing piano, performers, singing voices, and artistic works.",
+    "slug": "hsk4-arts-film-and-performance"
+  },
+  "classification": {
+    "primary_topic_id": "leisure-media",
+    "topic_ids": [
+      "leisure-media"
+    ],
+    "tags": [
+      "arts",
+      "music",
+      "theater"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "arts-entertainment",
+    "subtopic_ids": [
+      "arts-entertainment"
+    ]
+  },
+  "learning_objectives": [
+    "Name art forms and venues: 话剧, 京剧, 剧院, 艺术, and 作品.",
+    "Talk about music and instruments: 钢琴, 歌声, 琴, and 弹.",
+    "Discuss watching and performing: 观看, 演, 演唱, 演出, and 演员."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "七": "Characters:七",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "丰": "Characters:丰",
+    "主": "Characters:主",
+    "乐": "Characters:乐",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "五": "Characters:五",
+    "京": "Characters:京",
+    "亮": "Characters:亮",
+    "人": "Characters:人",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "们": "Characters:们",
+    "休": "Characters:休",
+    "众": "Characters:众",
+    "会": "Characters:会",
+    "传": "Characters:传",
+    "位": "Characters:位",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "保": "Characters:保",
+    "候": "Characters:候",
+    "儿": "Characters:儿",
+    "入": "Characters:入",
+    "六": "Characters:六",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "典": "Characters:典",
+    "冰": "Characters:冰",
+    "准": "Characters:准",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "则": "Characters:则",
+    "创": "Characters:创",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "刷": "Characters:刷",
+    "前": "Characters:前",
+    "剧": "Characters:剧",
+    "力": "Characters:力",
+    "动": "Characters:动",
+    "十": "Characters:十",
+    "厅": "Characters:厅",
+    "去": "Characters:去",
+    "又": "Characters:又",
+    "受": "Characters:受",
+    "变": "Characters:变",
+    "古": "Characters:古",
+    "台": "Characters:台",
+    "各": "Characters:各",
+    "合": "Characters:合",
+    "吉": "Characters:吉",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "吸": "Characters:吸",
+    "吹": "Characters:吹",
+    "员": "Characters:员",
+    "周": "Characters:周",
+    "味": "Characters:味",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "哪": "Characters:哪",
+    "唱": "Characters:唱",
+    "啊": "Characters:啊",
+    "喜": "Characters:喜",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坚": "Characters:坚",
+    "城": "Characters:城",
+    "声": "Characters:声",
+    "备": "Characters:备",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "奏": "Characters:奏",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "始": "Characters:始",
+    "子": "Characters:子",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "安": "Characters:安",
+    "实": "Characters:实",
+    "室": "Characters:室",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "富": "Characters:富",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "层": "Characters:层",
+    "屋": "Characters:屋",
+    "岁": "Characters:岁",
+    "市": "Characters:市",
+    "师": "Characters:师",
+    "带": "Characters:带",
+    "常": "Characters:常",
+    "幅": "Characters:幅",
+    "年": "Characters:年",
+    "开": "Characters:开",
+    "引": "Characters:引",
+    "弹": "Characters:弹",
+    "当": "Characters:当",
+    "彩": "Characters:彩",
+    "影": "Characters:影",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "息": "Characters:息",
+    "想": "Characters:想",
+    "感": "Characters:感",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "所": "Characters:所",
+    "手": "Characters:手",
+    "打": "Characters:打",
+    "把": "Characters:把",
+    "投": "Characters:投",
+    "持": "Characters:持",
+    "排": "Characters:排",
+    "故": "Characters:故",
+    "教": "Characters:教",
+    "新": "Characters:新",
+    "既": "Characters:既",
+    "时": "Characters:时",
+    "易": "Characters:易",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "曲": "Characters:曲",
+    "更": "Characters:更",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "末": "Characters:末",
+    "本": "Characters:本",
+    "术": "Characters:术",
+    "来": "Characters:来",
+    "架": "Characters:架",
+    "柔": "Characters:柔",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "梦": "Characters:梦",
+    "欢": "Characters:欢",
+    "歌": "Characters:歌",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "民": "Characters:民",
+    "水": "Characters:水",
+    "清": "Characters:清",
+    "温": "Characters:温",
+    "演": "Characters:演",
+    "澈": "Characters:澈",
+    "灯": "Characters:灯",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "熟": "Characters:熟",
+    "爱": "Characters:爱",
+    "牙": "Characters:牙",
+    "特": "Characters:特",
+    "独": "Characters:独",
+    "现": "Characters:现",
+    "琴": "Characters:琴",
+    "生": "Characters:生",
+    "电": "Characters:电",
+    "画": "Characters:画",
+    "留": "Characters:留",
+    "疼": "Characters:疼",
+    "的": "Characters:的",
+    "直": "Characters:直",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "程": "Characters:程",
+    "筝": "Characters:筝",
+    "精": "Characters:精",
+    "红": "Characters:红",
+    "练": "Characters:练",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "统": "Characters:统",
+    "绿": "Characters:绿",
+    "美": "Characters:美",
+    "翻": "Characters:翻",
+    "老": "Characters:老",
+    "腔": "Characters:腔",
+    "自": "Characters:自",
+    "舞": "Characters:舞",
+    "色": "Characters:色",
+    "艺": "Characters:艺",
+    "节": "Characters:节",
+    "花": "Characters:花",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "观": "Characters:观",
+    "视": "Characters:视",
+    "角": "Characters:角",
+    "让": "Characters:让",
+    "讲": "Characters:讲",
+    "话": "Characters:话",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "课": "Characters:课",
+    "赛": "Characters:赛",
+    "起": "Characters:起",
+    "路": "Characters:路",
+    "轻": "Characters:轻",
+    "过": "Characters:过",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "述": "Characters:述",
+    "迷": "Characters:迷",
+    "适": "Characters:适",
+    "道": "Characters:道",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "钢": "Characters:钢",
+    "间": "Characters:间",
+    "院": "Characters:院",
+    "静": "Characters:静",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "音": "Characters:音",
+    "频": "Characters:频",
+    "首": "Characters:首",
+    "马": "Characters:马",
+    "魅": "Characters:魅",
+    "龄": "Characters:龄"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "14 HSK 4 vocabulary items for music, theater, opera, and artistic creation.",
+      "focus": "Note 弹 (tán, pluck/play keyboard or stringed instruments like 弹钢琴) and distinguish 演 (act), 演唱 (sing), and 演出 (perform/performance)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1235",
+          "hanzi": "钢琴",
+          "pinyin": "gāngqín",
+          "meaning_en": "piano",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "examples": [
+            {
+              "id": "ex-1235-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "会弹钢琴吗？",
+              "pinyin": "Huì tán gāngqín ma?",
+              "english": "Can you play piano?",
+              "teaching_note": "Short Anki-focused spoken use of 钢琴; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1235-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她从小学习弹钢琴。",
+              "pinyin": "Tā cóngxiǎo xuéxí tán gāngqín.",
+              "english": "She has studied piano since childhood.",
+              "teaching_note": "Plain descriptive or narrative use of 钢琴; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1235
+            }
+          ]
+        },
+        {
+          "id": "w-1242",
+          "hanzi": "歌声",
+          "pinyin": "gēshēng",
+          "meaning_en": "singing voice",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "examples": [
+            {
+              "id": "ex-1242-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "歌声真好听！",
+              "pinyin": "Gēshēng zhēn hǎotīng!",
+              "english": "Such lovely singing!",
+              "teaching_note": "Short Anki-focused spoken use of 歌声; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1242-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她的歌声很好听。",
+              "pinyin": "Tā de gēshēng hěn hǎotīng.",
+              "english": "She has a beautiful singing voice.",
+              "teaching_note": "Plain descriptive or narrative use of 歌声; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1242
+            }
+          ]
+        },
+        {
+          "id": "w-1270",
+          "hanzi": "观看",
+          "pinyin": "guānkàn",
+          "meaning_en": "watch; view",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "examples": [
+            {
+              "id": "ex-1270-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "一起观看吧！",
+              "pinyin": "Yìqǐ guānkàn ba!",
+              "english": "Let's watch together!",
+              "teaching_note": "Short Anki-focused spoken use of 观看; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1270-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生们观看了比赛视频。",
+              "pinyin": "Xuéshēng men guānkàn le bǐsài shìpín.",
+              "english": "The students watched a video of the match.",
+              "teaching_note": "Plain descriptive or narrative use of 观看; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1270
+            }
+          ]
+        },
+        {
+          "id": "w-1302",
+          "hanzi": "话剧",
+          "pinyin": "huàjù",
+          "meaning_en": "stage play; drama",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "examples": [
+            {
+              "id": "ex-1302-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "喜欢看话剧吗？",
+              "pinyin": "Xǐhuan kàn huàjù ma?",
+              "english": "Do you like watching plays?",
+              "teaching_note": "Short Anki-focused spoken use of 话剧; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1302-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "今天晚上剧院有一场话剧。",
+              "pinyin": "Jīntiān wǎnshang jùyuàn yǒu yì chǎng huàjù.",
+              "english": "There is a play at the theater tonight.",
+              "teaching_note": "Plain descriptive or narrative use of 话剧; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1302
+            }
+          ]
+        },
+        {
+          "id": "w-1395",
+          "hanzi": "京剧",
+          "pinyin": "jīngjù",
+          "meaning_en": "Peking opera",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "examples": [
+            {
+              "id": "ex-1395-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "喜欢听京剧吗？",
+              "pinyin": "Xǐhuan tīng jīngjù ma?",
+              "english": "Do you like Peking opera?",
+              "teaching_note": "Short Anki-focused spoken use of 京剧; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1395-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师带我们去看京剧。",
+              "pinyin": "Lǎoshī dài wǒmen qù kàn jīngjù.",
+              "english": "The teacher took us to watch Peking opera.",
+              "teaching_note": "Plain descriptive or narrative use of 京剧; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1395
+            }
+          ]
+        },
+        {
+          "id": "w-1414",
+          "hanzi": "剧院",
+          "pinyin": "jùyuàn",
+          "meaning_en": "theater",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "examples": [
+            {
+              "id": "ex-1414-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "剧院在哪儿？",
+              "pinyin": "Jùyuàn zài nǎr?",
+              "english": "Where's the theater?",
+              "teaching_note": "Short Anki-focused spoken use of 剧院; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1414-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "今天晚上剧院有一场音乐演出。",
+              "pinyin": "Jīntiān wǎnshang jùyuàn yǒu yì chǎng yīnyuè yǎnchū.",
+              "english": "There is a musical performance at the theater tonight.",
+              "teaching_note": "Plain descriptive or narrative use of 剧院; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1414
+            }
+          ]
+        },
+        {
+          "id": "w-1585",
+          "hanzi": "琴",
+          "pinyin": "qín",
+          "meaning_en": "musical instrument (string)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "examples": [
+            {
+              "id": "ex-1585-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "会弹琴吗？",
+              "pinyin": "Huì tán qín ma?",
+              "english": "Can you play an instrument?",
+              "teaching_note": "Short Anki-focused spoken use of 琴; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1585-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她每天练习弹琴。",
+              "pinyin": "Tā měi tiān liànxí tán qín.",
+              "english": "She practices playing the piano every day.",
+              "teaching_note": "Plain descriptive or narrative use of 琴; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1585
+            }
+          ]
+        },
+        {
+          "id": "w-1719",
+          "hanzi": "弹",
+          "pinyin": "tán",
+          "meaning_en": "play a stringed instrument; pluck",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "examples": [
+            {
+              "id": "ex-1719-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你会弹琴吗？",
+              "pinyin": "Nǐ huì tán qín ma?",
+              "english": "Can you play an instrument?",
+              "teaching_note": "Short Anki-focused spoken use of 弹; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1719-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她每天晚上弹钢琴。",
+              "pinyin": "Tā měi tiān wǎnshang tán gāngqín.",
+              "english": "She plays the piano every evening.",
+              "teaching_note": "Plain descriptive or narrative use of 弹; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1719
+            }
+          ]
+        },
+        {
+          "id": "w-1851",
+          "hanzi": "演",
+          "pinyin": "yǎn",
+          "meaning_en": "perform; act",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "examples": [
+            {
+              "id": "ex-1851-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你演得真好！",
+              "pinyin": "Nǐ yǎn de zhēn hǎo!",
+              "english": "You acted really well!",
+              "teaching_note": "Short Anki-focused spoken use of 演; editorial revision, not independently native-certified."
+            },
+            {
+              "id": "ex-1851-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她在电影里演一位老师。",
+              "pinyin": "Tā zài diànyǐng lǐ yǎn yí wèi lǎoshī.",
+              "english": "She plays a teacher in the film.",
+              "teaching_note": "Plain descriptive or narrative use of 演; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1851
+            }
+          ]
+        },
+        {
+          "id": "w-1852",
+          "hanzi": "演唱",
+          "pinyin": "yǎnchàng",
+          "meaning_en": "sing; perform a song",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "examples": [
+            {
+              "id": "ex-1852-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你来演唱吧！",
+              "pinyin": "Nǐ lái yǎnchàng ba!",
+              "english": "Come and sing!",
+              "teaching_note": "Short Anki-focused spoken use of 演唱; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1852-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她在晚会上演唱了一首歌。",
+              "pinyin": "Tā zài wǎnhuì shàng yǎnchàng le yì shǒu gē.",
+              "english": "She sang a song at the evening party.",
+              "teaching_note": "Plain descriptive or narrative use of 演唱; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1852
+            }
+          ]
+        },
+        {
+          "id": "w-1853",
+          "hanzi": "演出",
+          "pinyin": "yǎnchū",
+          "meaning_en": "performance; perform",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "examples": [
+            {
+              "id": "ex-1853-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "演出开始了吗？",
+              "pinyin": "Yǎnchū kāishǐ le ma?",
+              "english": "Has the performance started?",
+              "teaching_note": "Short Anki-focused spoken use of 演出; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1853-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校的演出晚上七点开始。",
+              "pinyin": "Xuéxiào de yǎnchū wǎnshang qī diǎn kāishǐ.",
+              "english": "The school's performance begins at seven p.m.",
+              "teaching_note": "Plain descriptive or narrative use of 演出; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1853
+            }
+          ]
+        },
+        {
+          "id": "w-1854",
+          "hanzi": "演员",
+          "pinyin": "yǎnyuán",
+          "meaning_en": "performer; actor",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "examples": [
+            {
+              "id": "ex-1854-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喜欢这个演员吗？",
+              "pinyin": "Nǐ xǐhuan zhège yǎnyuán ma?",
+              "english": "Do you like this actor?",
+              "teaching_note": "Short Anki-focused spoken use of 演员; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1854-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这位演员演过很多电影。",
+              "pinyin": "Zhè wèi yǎnyuán yǎn guò hěn duō diànyǐng.",
+              "english": "This actor has appeared in many films.",
+              "teaching_note": "Plain descriptive or narrative use of 演员; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1854
+            }
+          ]
+        },
+        {
+          "id": "w-1869",
+          "hanzi": "艺术",
+          "pinyin": "yìshù",
+          "meaning_en": "art; arts",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "examples": [
+            {
+              "id": "ex-1869-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喜欢艺术吗？",
+              "pinyin": "Nǐ xǐhuan yìshù ma?",
+              "english": "Do you like art?",
+              "teaching_note": "Short Anki-focused spoken use of 艺术; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1869-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个学校有很多艺术课程。",
+              "pinyin": "Zhège xuéxiào yǒu hěn duō yìshù kèchéng.",
+              "english": "This school has many arts courses.",
+              "teaching_note": "Plain descriptive or narrative use of 艺术; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1869
+            }
+          ]
+        },
+        {
+          "id": "w-1992",
+          "hanzi": "作品",
+          "pinyin": "zuòpǐn",
+          "meaning_en": "work; artistic creation",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "examples": [
+            {
+              "id": "ex-1992-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是你的作品吗？",
+              "pinyin": "Zhè shì nǐ de zuòpǐn ma?",
+              "english": "Is this your work?",
+              "teaching_note": "Short Anki-focused spoken use of 作品; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1992-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这幅画是那位画家的作品。",
+              "pinyin": "Zhè fú huà shì nà wèi huàjiā de zuòpǐn.",
+              "english": "This painting is a work by that artist.",
+              "teaching_note": "Plain descriptive or narrative use of 作品; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1992
+            }
+          ]
+        },
+        {
+          "id": "w-0527",
+          "hanzi": "变成",
+          "pinyin": "biànchéng",
+          "meaning_en": "become; turn into",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-0527-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "水变成冰了。",
+              "pinyin": "shuǐ biànchéng bīng le.",
+              "english": "The water has turned into ice.",
+              "teaching_note": "Short everyday spoken use of 变成."
+            },
+            {
+              "id": "ex-0527-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这间屋子变成了教室。",
+              "pinyin": "zhè jiān wūzi biànchéng le jiàoshì.",
+              "english": "This room has been turned into a classroom.",
+              "teaching_note": "Simple descriptive or narrative use of 变成."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 527
+            }
+          ]
+        },
+        {
+          "id": "w-0670",
+          "hanzi": "红绿灯",
+          "pinyin": "hóng-lǜdēng",
+          "meaning_en": "traffic light",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0670-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "前面有红绿灯。",
+              "pinyin": "qiánmiàn yǒu hóng-lǜdēng.",
+              "english": "There's a traffic light ahead.",
+              "teaching_note": "Short everyday spoken use of 红绿灯."
+            },
+            {
+              "id": "ex-0670-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "过马路时要看红绿灯。",
+              "pinyin": "guò mǎlù shí yào kàn hóng-lǜdēng.",
+              "english": "Watch the traffic lights when crossing the road.",
+              "teaching_note": "Simple descriptive or narrative use of 红绿灯."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 670
+            }
+          ]
+        },
+        {
+          "id": "w-0916",
+          "hanzi": "牙",
+          "pinyin": "yá",
+          "meaning_en": "tooth",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0916-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我的牙疼！",
+              "pinyin": "wǒ de yá téng!",
+              "english": "My tooth hurts!",
+              "teaching_note": "Short everyday spoken use of 牙."
+            },
+            {
+              "id": "ex-0916-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "孩子每天都要刷牙。",
+              "pinyin": "háizi měi tiān dōu yào shuā yá.",
+              "english": "The child needs to brush their teeth every day.",
+              "teaching_note": "Simple descriptive or narrative use of 牙."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 916
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 钢琴 (gāngqín)",
+        "explanation": "钢琴 (gāngqín) means “piano” (noun).",
+        "example_id": "ex-1235-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 歌声 (gēshēng)",
+        "explanation": "歌声 (gēshēng) means “singing voice” (noun).",
+        "example_id": "ex-1242-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1235-1",
+      "ex-1242-1",
+      "ex-1270-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What are the two benefits of combining piano music with traditional vocal styles?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "It preserves the classic flavor and makes it easier for young people to fall in love with stage arts.",
+          "explanation": "Paragraph 2 says 既保留了老味道，又让年轻人更容易爱上舞台艺术."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 剧院, 观看, and 弹钢琴 or 京剧.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "周末我们去剧院观看了京剧演出，中场休息时大厅里还有人弹钢琴。",
+          "explanation": "Combine theater and music terms naturally."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which verb is used for playing the piano?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "吹",
+              "pinyin": "chuī",
+              "meaning_en": "blow"
+            },
+            {
+              "id": "b",
+              "hanzi": "弹",
+              "pinyin": "tán",
+              "meaning_en": "pluck/play"
+            },
+            {
+              "id": "c",
+              "hanzi": "演",
+              "pinyin": "yǎn",
+              "meaning_en": "act"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "弹 (tán) is used for piano and stringed instruments."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which noun means \"stage play / drama\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "话剧",
+              "pinyin": "huàjù",
+              "meaning_en": "stage play"
+            },
+            {
+              "id": "b",
+              "hanzi": "京剧",
+              "pinyin": "Jīngjù",
+              "meaning_en": "Peking opera"
+            },
+            {
+              "id": "c",
+              "hanzi": "剧院",
+              "pinyin": "jùyuàn",
+              "meaning_en": "theater"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "话剧 means stage play or spoken drama."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which noun means \"artistic work / creation\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "歌声",
+              "pinyin": "gēshēng",
+              "meaning_en": "singing voice"
+            },
+            {
+              "id": "b",
+              "hanzi": "艺术",
+              "pinyin": "yìshù",
+              "meaning_en": "art"
+            },
+            {
+              "id": "c",
+              "hanzi": "作品",
+              "pinyin": "zuòpǐn",
+              "meaning_en": "work"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "作品 means a work of art or literature."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "An Evening at the Grand Theater",
+        "context_en": "Two friends leave a theater after watching a show and discuss stage plays, Peking opera, and piano.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "今晚在国家大剧院观看的这场演出真是太精彩了！",
+            "pinyin": "Jīnwǎn zài Guójiā Dàjùyuàn guānkàn de zhè chǎng yǎnchū zhēn shì tài jīngcǎi le!",
+            "english": "The performance we watched tonight at the National Grand Theater was truly brilliant!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是啊，那位年轻演员不仅演得好，现场演唱的歌声也特别打动人。",
+            "pinyin": "Shì a, nà wèi niánqīng yǎnyuán bùjǐn yǎn de hǎo, xiànchǎng yǎnchàng de gēshēng yě tèbié dǎdòng rén.",
+            "english": "Yes! That young performer not only acted well, their live singing voice was also very moving."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "我还听说下个月有现代话剧和传统京剧的艺术节，你想去吗？",
+            "pinyin": "Wǒ hái tīngshuō xià ge yuè yǒu xiàndài huàjù hé chuántǒng Jīngjù de yìshùjié, nǐ xiǎng qù ma?",
+            "english": "I also heard there’s a modern stage play and traditional Peking opera arts festival next month—do you want to go?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "当然想！其实我小时候也学过弹钢琴，对舞台艺术和音乐作品一直很着迷。",
+            "pinyin": "Dāngrán xiǎng! Qíshí wǒ xiǎoshíhou yě xuéguo tán gāngqín, duì wǔtái yìshù hé yīnyuè zuòpǐn yìzhí hěn zháomí.",
+            "english": "Of course! Actually I learned to play piano as a kid too, and I’ve always been fascinated by stage arts and musical works."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Playing instruments with 弹 + 钢琴 / 琴",
+          "explanation_en": "Use 弹 (tán) for plucked string instruments and keyboard instruments like 钢琴 (piano), 吉他 (guitar), or 古筝.",
+          "pattern_hanzi": "会 / 学 / 喜欢 + 弹 + 钢琴 / 琴",
+          "pattern_pinyin": "huì / xué / xǐhuan + tán + gāngqín / qín",
+          "pattern_pseudo_translation": "can / learn / like + play + piano / instrument",
+          "examples": [
+            {
+              "hanzi": "她从六岁起就开始学弹钢琴，现在弹得非常熟练。",
+              "pinyin": "Tā cóng liù suì qǐ jiù kāishǐ xué tán gāngqín, xiànzài tán de fēicháng shúliàn.",
+              "english": "She started learning piano at age six and plays very skillfully now."
+            },
+            {
+              "hanzi": "这架琴的音色很美，适合演奏古典作品。",
+              "pinyin": "Zhè jià qín de yīnsè hěn měi, shìhé yǎnzòu gǔdiǎn zuòpǐn.",
+              "english": "This piano/instrument has a lovely tone, ideal for playing classical works."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Watching and performing with 观看 / 演出 / 演 / 演唱",
+          "explanation_en": "Use 观看 for watching performances/games, 演出 as a verb (\"perform\") or noun (\"a show\"), 演 for acting, and 演唱 for singing on stage.",
+          "pattern_hanzi": "在 + 剧院 + 观看 + 演出 / 话剧 / 京剧",
+          "pattern_pinyin": "zài + jùyuàn + guānkàn + yǎnchū / huàjù / Jīngjù",
+          "pattern_pseudo_translation": "at + theater + watch + performance / play / Peking opera",
+          "examples": [
+            {
+              "hanzi": "周末很多市民带着家人去剧院观看京剧演出。",
+              "pinyin": "Zhōumò hěn duō shìmín dàizhe jiārén qù jùyuàn guānkàn Jīngjù yǎnchū.",
+              "english": "On weekends many residents take their families to the theater to watch Peking opera performances."
+            },
+            {
+              "hanzi": "这位歌手昨晚演唱了三首新作品，歌声十分动听。",
+              "pinyin": "Zhè wèi gēshǒu zuówǎn yǎnchàng le sān shǒu xīn zuòpǐn, gēshēng shífēn dòngtīng.",
+              "english": "This singer performed three new songs last night, and their singing voice was lovely."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 话剧, 演员, 艺术, and 作品.",
+        "model": {
+          "hanzi": "这部话剧讲述了一个关于梦想与坚持的感人故事。",
+          "pinyin": "Zhè bù huàjù jiǎngshù le yí ge guānyú mèngxiǎng yǔ jiānchí de gǎnrén gùshi.",
+          "english": "This stage play tells a moving story about dreams and perseverance."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say the lead actor spent three months preparing for this role.",
+            "model_answer": {
+              "hanzi": "主角演员花了三个月时间来准备这个角色。",
+              "pinyin": "Zhǔjué yǎnyuán huā le sān ge yuè shíjiān lái zhǔnbèi zhège juésè.",
+              "english": "The lead actor spent three months preparing for this role."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say different countries have their own traditional art works.",
+            "model_answer": {
+              "hanzi": "不同国家都有各自独特的传统艺术作品。",
+              "pinyin": "Bùtóng guójiā dōu yǒu gèzì dútè de chuántǒng yìshù zuòpǐn.",
+              "english": "Different countries all have their own unique traditional works of art."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say she played a gentle melody on the piano while everyone listened quietly.",
+            "model_answer": {
+              "hanzi": "她在钢琴上弹了一首温柔的曲子，大家都安静地听着。",
+              "pinyin": "Tā zài gāngqín shàng tán le yì shǒu wēnróu de qǔzi, dàjiā dōu ānjìng de tīngzhe.",
+              "english": "She played a gentle piece on the piano while everyone listened quietly."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Where Tradition Meets Modern Stage",
+        "paragraphs": [
+          {
+            "hanzi": "城市中心的老剧院经过翻新后，每周都会安排丰富多彩的艺术演出。周五晚上常有年轻演员带来的现代话剧，周六则有经典京剧专场，吸引了各年龄层的观众前去观看。",
+            "pinyin": "Chéngshì zhōngxīn de lǎo jùyuàn jīngguò fānxīn hòu, měizhōu dōu huì ānpái fēngfù duōcǎi de yìshù yǎnchū. Zhōuwǔ wǎnshang cháng yǒu niánqīng yǎnyuán dàilái de xiàndài huàjù, zhōuliù zé yǒu jīngdiǎn Jīngjù zhuānchǎng, xīyǐn le gè niánlíngcéng de guānzhòng qiánqù guānkàn.",
+            "english": "After being renovated, the old theater downtown schedules rich artistic performances every week. Friday nights often feature modern stage plays by young actors, while Saturday has classic Peking opera specials, attracting audiences of all ages."
+          },
+          {
+            "hanzi": "更特别的是，有时候演员还会请来钢琴演奏家同台合作，把清亮的琴声和传统唱腔结合在一起。这样的创新作品既保留了老味道，又让年轻人更容易爱上舞台艺术。",
+            "pinyin": "Gèng tèbié de shì, yǒu shíhou yǎnyuán hái huì qǐnglái gāngqín yǎnzòujiā tóngtái hézuò, bǎ qīngliàng de qínshēng hé chuántǒng chàngqiāng jiéhé zài yìqǐ. Zhèyàng de chuàngxīn zuòpǐn jì bǎoliú le lǎo wèidào, yòu ràng niánqīngrén gèng róngyì àishàng wǔtái yìshù.",
+            "english": "Even more specially, sometimes actors invite pianists to collaborate on stage, blending crisp piano tones with traditional vocal styles. Such innovative works preserve the classic flavor while making it easier for young people to fall in love with stage arts."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What is scheduled on Friday nights vs. Saturdays at the renovated theater?",
+            "answer_en": "Modern stage plays on Friday nights and classic Peking opera specials on Saturdays."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "How do performers collaborate with pianists?",
+            "answer_en": "They combine crisp piano tones with traditional vocal styles on stage."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe a concert, play, or opera you watched using 剧院, 观看, 演出, and 演员.",
+          "model_answer": {
+            "hanzi": "去年我在本地剧院观看了一场话剧演出，所有演员的表演都非常投入。",
+            "pinyin": "Qùnián wǒ zài běndì jùyuàn guānkàn le yì chǎng huàjù yǎnchū, suǒyǒu yǎnyuán de biǎoyǎn dōu fēicháng tóurù.",
+            "english": "Last year I watched a stage play at a local theater; all the actors’ performances were very dedicated."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Talk about an instrument or song you like using 钢琴 or 琴, 弹, 歌声, and 艺术.",
+          "model_answer": {
+            "hanzi": "我很喜欢听别人弹钢琴，配上清澈的歌声，让人感受到音乐艺术的魅力。",
+            "pinyin": "Wǒ hěn xǐhuan tīng biérén tán gāngqín, pèishàng qīngchè de gēshēng, ràng rén gǎnshòu dào yīnyuè yìshù de mèilì.",
+            "english": "I love listening to people play the piano; paired with a clear singing voice, it lets you feel the charm of musical art."
+          }
+        }
+      ],
+      "common_pitfall": "弹 is read tán (2nd tone) when playing stringed/keyboard instruments (弹钢琴, 弹吉他), whereas dàn (4th tone) means \"bullet\" (子弹).",
+      "pronunciation_focus": "话剧 (huàjù) and 剧院 (jùyuàn) share fourth-tone 剧; 京剧 (Jīngjù) has a flat first-tone 京.",
+      "review": {
+        "can_do": [
+          "Discuss theater and opera with 话剧, 京剧, and 剧院.",
+          "Use 弹钢琴, 歌声, and 演唱 for music.",
+          "Talk about performers and creations with 演员, 演出, 艺术, and 作品."
+        ],
+        "entry_ids": [
+          1235,
+          1242,
+          1270,
+          1302,
+          1395,
+          1414,
+          1585,
+          1719,
+          1851,
+          1852,
+          1853,
+          1854,
+          1869,
+          1992
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-arts-film-and-performance--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-arts-film-and-performance--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-arts-film-and-performance--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-arts-film-and-performance--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Playing instruments with 弹 + 钢琴 / 琴",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-arts-film-and-performance--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Watching and performing with 观看 / 演出 / 演 / 演唱",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-arts-film-and-performance--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-arts-film-and-performance--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say the lead actor spent three months preparing for this role.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-arts-film-and-performance--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say different countries have their own traditional art works.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-arts-film-and-performance--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say she played a gentle melody on the piano while everyone listened quietly.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-arts-film-and-performance--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-arts-film-and-performance--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What is scheduled on Friday nights vs. Saturdays at the renovated theater?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-arts-film-and-performance--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: How do performers collaborate with pianists?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-arts-film-and-performance--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-arts-film-and-performance--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe a concert, play, or opera you watched using 剧院, 观看, 演出, and 演员.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-arts-film-and-performance--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Talk about an instrument or song you like using 钢琴 or 琴, 弹, 歌声, and 艺术.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-arts-film-and-performance--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-arts-film-and-performance--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-arts-film-and-performance--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-arts-film-and-performance--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-arts-film-and-performance--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-arts-film-and-performance--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which verb is used for playing the piano?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-arts-film-and-performance--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"stage play / drama\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-arts-film-and-performance--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"artistic work / creation\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-arts-film-and-performance--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-arts-film-and-performance--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

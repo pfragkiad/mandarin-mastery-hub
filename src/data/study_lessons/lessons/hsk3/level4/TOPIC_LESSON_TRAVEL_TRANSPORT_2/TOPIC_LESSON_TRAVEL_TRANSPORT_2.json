@@ -1,0 +1,1605 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-roads-traffic-and-sightseeing",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Roads, Traffic & Sightseeing",
+    "subtitle": "Flights, transfers, visas, hotels, and parking lots",
+    "description": "Talk about airline flights, transferring planes or trains, visas, destinations, gas stations, parking lots, and hotel check-in.",
+    "slug": "hsk4-roads-traffic-and-sightseeing"
+  },
+  "classification": {
+    "primary_topic_id": "travel-transport",
+    "topic_ids": [
+      "travel-transport"
+    ],
+    "tags": [
+      "flights",
+      "hotels",
+      "transfers"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Handle air and transit connections: 航班, 降落, 转机, 换乘, and 速度.",
+    "Handle trip logistics: 签证, 目的地, 入住, 旅馆, 旅客, and 旅行.",
+    "Navigate driving and passing by: 交通, 加油站, 停车, 停车场, 路过, and 外出."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "么": "Characters:么",
+    "乘": "Characters:乘",
+    "九": "Characters:九",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "交": "Characters:交",
+    "京": "Characters:京",
+    "人": "Characters:人",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "会": "Characters:会",
+    "伞": "Characters:伞",
+    "但": "Characters:但",
+    "住": "Characters:住",
+    "你": "Characters:你",
+    "便": "Characters:便",
+    "停": "Characters:停",
+    "儿": "Characters:儿",
+    "允": "Characters:允",
+    "先": "Characters:先",
+    "入": "Characters:入",
+    "共": "Characters:共",
+    "况": "Characters:况",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "划": "Characters:划",
+    "刚": "Characters:刚",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "北": "Characters:北",
+    "十": "Characters:十",
+    "午": "Characters:午",
+    "半": "Characters:半",
+    "去": "Characters:去",
+    "又": "Characters:又",
+    "发": "Characters:发",
+    "口": "Characters:口",
+    "可": "Characters:可",
+    "号": "Characters:号",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "哪": "Characters:哪",
+    "商": "Characters:商",
+    "喜": "Characters:喜",
+    "四": "Characters:四",
+    "回": "Characters:回",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坐": "Characters:坐",
+    "城": "Characters:城",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "好": "Characters:好",
+    "学": "Characters:学",
+    "完": "Characters:完",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "宾": "Characters:宾",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "巴": "Characters:巴",
+    "市": "Characters:市",
+    "带": "Characters:带",
+    "年": "Characters:年",
+    "广": "Characters:广",
+    "店": "Characters:店",
+    "度": "Characters:度",
+    "座": "Characters:座",
+    "当": "Characters:当",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "快": "Characters:快",
+    "怎": "Characters:怎",
+    "情": "Characters:情",
+    "我": "Characters:我",
+    "房": "Characters:房",
+    "把": "Characters:把",
+    "护": "Characters:护",
+    "换": "Characters:换",
+    "提": "Characters:提",
+    "放": "Characters:放",
+    "方": "Characters:方",
+    "旁": "Characters:旁",
+    "旅": "Characters:旅",
+    "既": "Characters:既",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "最": "Characters:最",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "机": "Characters:机",
+    "李": "Characters:李",
+    "查": "Characters:查",
+    "校": "Characters:校",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "欧": "Characters:欧",
+    "正": "Characters:正",
+    "每": "Characters:每",
+    "民": "Characters:民",
+    "没": "Characters:没",
+    "油": "Characters:油",
+    "洲": "Characters:洲",
+    "海": "Characters:海",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "王": "Characters:王",
+    "现": "Characters:现",
+    "班": "Characters:班",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "直": "Characters:直",
+    "省": "Characters:省",
+    "示": "Characters:示",
+    "票": "Characters:票",
+    "离": "Characters:离",
+    "稳": "Characters:稳",
+    "空": "Characters:空",
+    "站": "Characters:站",
+    "第": "Characters:第",
+    "签": "Characters:签",
+    "线": "Characters:线",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "舒": "Characters:舒",
+    "航": "Characters:航",
+    "花": "Characters:花",
+    "落": "Characters:落",
+    "虽": "Characters:虽",
+    "行": "Characters:行",
+    "要": "Characters:要",
+    "计": "Characters:计",
+    "订": "Characters:订",
+    "许": "Characters:许",
+    "证": "Characters:证",
+    "请": "Characters:请",
+    "起": "Characters:起",
+    "趟": "Characters:趟",
+    "路": "Characters:路",
+    "车": "Characters:车",
+    "转": "Characters:转",
+    "辆": "Characters:辆",
+    "边": "Characters:边",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "途": "Characters:途",
+    "通": "Characters:通",
+    "速": "Characters:速",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "钟": "Characters:钟",
+    "铁": "Characters:铁",
+    "门": "Characters:门",
+    "间": "Characters:间",
+    "附": "Characters:附",
+    "降": "Characters:降",
+    "雨": "Characters:雨",
+    "需": "Characters:需",
+    "面": "Characters:面",
+    "顺": "Characters:顺",
+    "飞": "Characters:飞",
+    "馆": "Characters:馆",
+    "驾": "Characters:驾",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "International and domestic trip logistics, transfers, and accommodation.",
+      "focus": "Contrast 转机 (transferring planes) with 换乘 (transferring trains, subways, or buses)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1289",
+          "hanzi": "航班",
+          "pinyin": "hángbān",
+          "meaning_en": "flight (airline)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1289-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "航班晚点了吗？",
+              "pinyin": "Hángbān wǎndiǎn le ma?",
+              "english": "Is the flight delayed?",
+              "teaching_note": "Short Anki-focused spoken use of 航班; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1289-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "今天的航班下午到。",
+              "pinyin": "Jīntiān de hángbān xiàwǔ dào.",
+              "english": "Today’s flight arrives in the afternoon.",
+              "teaching_note": "Plain descriptive or narrative use of 航班; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1289
+            }
+          ]
+        },
+        {
+          "id": "w-1306",
+          "hanzi": "换乘",
+          "pinyin": "huànchéng",
+          "meaning_en": "transfer (transport)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1306-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "在哪里换乘？",
+              "pinyin": "Zài nǎlǐ huànchéng?",
+              "english": "Where do I transfer?",
+              "teaching_note": "Short Anki-focused spoken use of 换乘; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1306-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "到车站后要换乘地铁。",
+              "pinyin": "Dào chēzhàn hòu yào huànchéng dìtiě.",
+              "english": "After reaching the station, you need to transfer to the subway.",
+              "teaching_note": "Plain descriptive or narrative use of 换乘; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1306
+            }
+          ]
+        },
+        {
+          "id": "w-1340",
+          "hanzi": "加油站",
+          "pinyin": "jiāyóuzhàn",
+          "meaning_en": "gas station",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1340-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "加油站远吗？",
+              "pinyin": "Jiāyóuzhàn yuǎn ma?",
+              "english": "Is the gas station far?",
+              "teaching_note": "Short Anki-focused spoken use of 加油站; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1340-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "前面有一家加油站。",
+              "pinyin": "Qiánmiàn yǒu yì jiā jiāyóuzhàn.",
+              "english": "There's a gas station ahead.",
+              "teaching_note": "Plain descriptive or narrative use of 加油站; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1340
+            }
+          ]
+        },
+        {
+          "id": "w-1365",
+          "hanzi": "降落",
+          "pinyin": "jiàngluò",
+          "meaning_en": "land; descend",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1365-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "飞机降落了吗？",
+              "pinyin": "Fēijī jiàngluò le ma?",
+              "english": "Has the plane landed?",
+              "teaching_note": "Short Anki-focused spoken use of 降落; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1365-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "飞机将在十分钟后降落。",
+              "pinyin": "Fēijī jiāng zài shí fēnzhōng hòu jiàngluò.",
+              "english": "The plane will land in ten minutes.",
+              "teaching_note": "Plain descriptive or narrative use of 降落; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1365
+            }
+          ]
+        },
+        {
+          "id": "w-1370",
+          "hanzi": "交通",
+          "pinyin": "jiāotōng",
+          "meaning_en": "transportation; traffic",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1370-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里交通方便吗？",
+              "pinyin": "Zhèlǐ jiāotōng fāngbiàn ma?",
+              "english": "Is transportation convenient here?",
+              "teaching_note": "Short Anki-focused spoken use of 交通; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1370-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这座城市的交通很方便。",
+              "pinyin": "Zhè zuò chéngshì de jiāotōng hěn fāngbiàn.",
+              "english": "Transport in this city is convenient.",
+              "teaching_note": "Plain descriptive or narrative use of 交通; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1370
+            }
+          ]
+        },
+        {
+          "id": "w-1487",
+          "hanzi": "路过",
+          "pinyin": "lùguò",
+          "meaning_en": "pass by",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1487-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我刚路过这里。",
+              "pinyin": "Wǒ gāng lùguò zhèlǐ.",
+              "english": "I just passed by here.",
+              "teaching_note": "Short Anki-focused spoken use of 路过; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1487-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他每天上班时路过学校。",
+              "pinyin": "Tā měi tiān shàngbān shí lùguò xuéxiào.",
+              "english": "He passes the school on his commute every day.",
+              "teaching_note": "Plain descriptive or narrative use of 路过; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1487
+            }
+          ]
+        },
+        {
+          "id": "w-1488",
+          "hanzi": "旅馆",
+          "pinyin": "lǚguǎn",
+          "meaning_en": "inn; guesthouse",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1488-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "附近有旅馆吗？",
+              "pinyin": "Fùjìn yǒu lǚguǎn ma?",
+              "english": "Is there a guesthouse nearby?",
+              "teaching_note": "Short Anki-focused spoken use of 旅馆; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1488-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家旅馆有很多空房间。",
+              "pinyin": "Zhè jiā lǚguǎn yǒu hěn duō kōng fángjiān.",
+              "english": "This guesthouse has many vacant rooms.",
+              "teaching_note": "Plain descriptive or narrative use of 旅馆; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1488
+            }
+          ]
+        },
+        {
+          "id": "w-1489",
+          "hanzi": "旅客",
+          "pinyin": "lǚkè",
+          "meaning_en": "traveler; passenger",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport",
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1489-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "旅客都到了吗？",
+              "pinyin": "Lǚkè dōu dào le ma?",
+              "english": "Have all the travelers arrived?",
+              "teaching_note": "Short Anki-focused spoken use of 旅客; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1489-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "旅客需要提前买票。",
+              "pinyin": "Lǚkè xūyào tíqián mǎi piào.",
+              "english": "Travelers need to buy tickets in advance.",
+              "teaching_note": "Plain descriptive or narrative use of 旅客; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1489
+            }
+          ]
+        },
+        {
+          "id": "w-1490",
+          "hanzi": "旅行",
+          "pinyin": "lǚxíng",
+          "meaning_en": "travel; journey",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport",
+            "places-directions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1490-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喜欢旅行吗？",
+              "pinyin": "Nǐ xǐhuan lǚxíng ma?",
+              "english": "Do you like traveling?",
+              "teaching_note": "Short Anki-focused spoken use of 旅行; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1490-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们明年计划一起旅行。",
+              "pinyin": "Tāmen míngnián jìhuà yìqǐ lǚxíng.",
+              "english": "They plan to travel together next year.",
+              "teaching_note": "Plain descriptive or narrative use of 旅行; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1490
+            }
+          ]
+        },
+        {
+          "id": "w-1519",
+          "hanzi": "目的地",
+          "pinyin": "mùdìdì",
+          "meaning_en": "destination",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1519-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "目的地到了吗？",
+              "pinyin": "Mùdìdì dào le ma?",
+              "english": "Have we reached our destination?",
+              "teaching_note": "Short Anki-focused spoken use of 目的地; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1519-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我们的目的地是一座小城。",
+              "pinyin": "Wǒmen de mùdìdì shì yí zuò xiǎo chéng.",
+              "english": "Our destination is a small town.",
+              "teaching_note": "Plain descriptive or narrative use of 目的地; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1519
+            }
+          ]
+        },
+        {
+          "id": "w-1576",
+          "hanzi": "签证",
+          "pinyin": "qiānzhèng",
+          "meaning_en": "visa",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1576-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你办签证了吗？",
+              "pinyin": "Nǐ bàn qiānzhèng le ma?",
+              "english": "Have you applied for a visa?",
+              "teaching_note": "Short Anki-focused spoken use of 签证; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1576-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "出国以前要办理签证。",
+              "pinyin": "Chūguó yǐqián yào bànlǐ qiānzhèng.",
+              "english": "You need a visa before going abroad.",
+              "teaching_note": "Plain descriptive or narrative use of 签证; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1576
+            }
+          ]
+        },
+        {
+          "id": "w-1625",
+          "hanzi": "入住",
+          "pinyin": "rùzhù",
+          "meaning_en": "check in; move in",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1625-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "现在可以入住吗？",
+              "pinyin": "Xiànzài kěyǐ rùzhù ma?",
+              "english": "Can I check in now?",
+              "teaching_note": "Short Anki-focused spoken use of 入住; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1625-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "客人下午三点后可以入住。",
+              "pinyin": "Kèrén xiàwǔ sān diǎn hòu kěyǐ rùzhù.",
+              "english": "Guests may check in after three p.m.",
+              "teaching_note": "Plain descriptive or narrative use of 入住; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1625
+            }
+          ]
+        },
+        {
+          "id": "w-1704",
+          "hanzi": "速度",
+          "pinyin": "sùdù",
+          "meaning_en": "speed; rate",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1704-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "速度太快了！",
+              "pinyin": "Sùdù tài kuài le!",
+              "english": "The speed is too high!",
+              "teaching_note": "Short Anki-focused spoken use of 速度; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1704-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这辆车的速度很快。",
+              "pinyin": "Zhè liàng chē de sùdù hěn kuài.",
+              "english": "This vehicle is very fast.",
+              "teaching_note": "Plain descriptive or narrative use of 速度; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1704
+            }
+          ]
+        },
+        {
+          "id": "w-1740",
+          "hanzi": "停车",
+          "pinyin": "tíngchē",
+          "meaning_en": "park a vehicle",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1740-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里能停车吗？",
+              "pinyin": "Zhèlǐ néng tíngchē ma?",
+              "english": "Can I park here?",
+              "teaching_note": "Short Anki-focused spoken use of 停车; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1740-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个地方不允许停车。",
+              "pinyin": "Zhège dìfang bù yǔnxǔ tíngchē.",
+              "english": "Parking is not allowed here.",
+              "teaching_note": "Plain descriptive or narrative use of 停车; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1740
+            }
+          ]
+        },
+        {
+          "id": "w-1741",
+          "hanzi": "停车场",
+          "pinyin": "tíngchēchǎng",
+          "meaning_en": "parking lot",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1741-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "停车场在哪儿？",
+              "pinyin": "Tíngchēchǎng zài nǎr?",
+              "english": "Where is the parking lot?",
+              "teaching_note": "Short Anki-focused spoken use of 停车场; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1741-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "商场后面有一个停车场。",
+              "pinyin": "Shāngchǎng hòumiàn yǒu yí ge tíngchēchǎng.",
+              "english": "There is a car park behind the mall.",
+              "teaching_note": "Plain descriptive or narrative use of 停车场; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1741
+            }
+          ]
+        },
+        {
+          "id": "w-1760",
+          "hanzi": "外出",
+          "pinyin": "wàichū",
+          "meaning_en": "go out; be away",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1760-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今天要外出吗？",
+              "pinyin": "Jīntiān yào wàichū ma?",
+              "english": "Are you going out today?",
+              "teaching_note": "Short Anki-focused spoken use of 外出; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1760-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "下雨时外出要带伞。",
+              "pinyin": "Xià yǔ shí wàichū yào dài sǎn.",
+              "english": "Bring an umbrella when going out in the rain.",
+              "teaching_note": "Plain descriptive or narrative use of 外出; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1760
+            }
+          ]
+        },
+        {
+          "id": "w-1972",
+          "hanzi": "转机",
+          "pinyin": "zhuǎnjī",
+          "meaning_en": "connecting flight; change planes",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1972-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "在哪里转机？",
+              "pinyin": "Zài nǎlǐ zhuǎnjī?",
+              "english": "Where do I change planes?",
+              "teaching_note": "Short Anki-focused spoken use of 转机; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1972-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我们要在这个机场转机。",
+              "pinyin": "Wǒmen yào zài zhège jīchǎng zhuǎnjī.",
+              "english": "We have to change planes at this airport.",
+              "teaching_note": "Plain descriptive or narrative use of 转机; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1972
+            }
+          ]
+        },
+        {
+          "id": "w-0533",
+          "hanzi": "宾馆",
+          "pinyin": "bīnguǎn",
+          "meaning_en": "hotel; guesthouse",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0533-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "宾馆在哪儿？",
+              "pinyin": "bīnguǎn zài nǎr?",
+              "english": "Where is the hotel?",
+              "teaching_note": "Short everyday spoken use of 宾馆."
+            },
+            {
+              "id": "ex-0533-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家宾馆离车站很近。",
+              "pinyin": "zhè jiā bīnguǎn lí chēzhàn hěn jìn.",
+              "english": "This hotel is close to the station.",
+              "teaching_note": "Simple descriptive or narrative use of 宾馆."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 533
+            }
+          ]
+        },
+        {
+          "id": "w-0802",
+          "hanzi": "起飞",
+          "pinyin": "qǐfēi",
+          "meaning_en": "take off (of an aircraft)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0802-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "飞机几点起飞？",
+              "pinyin": "fēijī jǐ diǎn qǐfēi?",
+              "english": "When does the plane take off?",
+              "teaching_note": "Short everyday spoken use of 起飞."
+            },
+            {
+              "id": "ex-0802-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "飞机上午九点起飞。",
+              "pinyin": "fēijī shàngwǔ jiǔ diǎn qǐfēi.",
+              "english": "The plane takes off at nine in the morning.",
+              "teaching_note": "Simple descriptive or narrative use of 起飞."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 802
+            }
+          ]
+        },
+        {
+          "id": "w-0909",
+          "hanzi": "行李",
+          "pinyin": "xíngli",
+          "meaning_en": "luggage; baggage",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0909-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "行李都带了吗？",
+              "pinyin": "xíngli dōu dài le ma?",
+              "english": "Did you bring all your luggage?",
+              "teaching_note": "Short everyday spoken use of 行李."
+            },
+            {
+              "id": "ex-0909-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他的行李放在房间里。",
+              "pinyin": "tā de xíngli fàng zài fángjiān lǐ.",
+              "english": "His luggage is in the room.",
+              "teaching_note": "Simple descriptive or narrative use of 行李."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 909
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 航班 (hángbān)",
+        "explanation": "航班 (hángbān) means “flight (airline)” (noun).",
+        "example_id": "ex-1289-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 换乘 (huànchéng)",
+        "explanation": "换乘 (huànchéng) means “transfer (transport)” (verb).",
+        "example_id": "ex-1306-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1289-1",
+      "ex-1306-1",
+      "ex-1340-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "Did Mr. Wang’s flight land on time despite needing a transfer?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Yes, the plane landed on time.",
+          "explanation": "The second paragraph says 虽然航班中途需要转机一次，但飞机准时降落."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 航班 or 签证 and 换乘 or 入住.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "这趟航班下午两点降落，下飞机后换乘地铁半小时就能去旅馆办理入住。",
+          "explanation": "Use travel and accommodation terms naturally."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which verb means \"to transfer (trains/buses/subway)\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "转机",
+              "pinyin": "zhuǎnjī",
+              "meaning_en": "transfer planes"
+            },
+            {
+              "id": "b",
+              "hanzi": "换乘",
+              "pinyin": "huànchéng",
+              "meaning_en": "transfer transit"
+            },
+            {
+              "id": "c",
+              "hanzi": "路过",
+              "pinyin": "lùguò",
+              "meaning_en": "pass by"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "换乘 is used for ground/rail transit transfers."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which noun means \"visa\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "签证",
+              "pinyin": "qiānzhèng",
+              "meaning_en": "visa"
+            },
+            {
+              "id": "b",
+              "hanzi": "航班",
+              "pinyin": "hángbān",
+              "meaning_en": "flight"
+            },
+            {
+              "id": "c",
+              "hanzi": "目的地",
+              "pinyin": "mùdìdì",
+              "meaning_en": "destination"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "签证 means visa."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which verb means \"to check into (a hotel)\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "降落",
+              "pinyin": "jiàngluò",
+              "meaning_en": "land"
+            },
+            {
+              "id": "b",
+              "hanzi": "入住",
+              "pinyin": "rùzhù",
+              "meaning_en": "check in"
+            },
+            {
+              "id": "c",
+              "hanzi": "停车",
+              "pinyin": "tíngchē",
+              "meaning_en": "park"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "入住 means to check in / move in."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Connecting Flights and Hotel Check-In",
+        "context_en": "Two travelers talk about their flight connection, visa, and checking into a guesthouse.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "你去欧洲旅行的签证办好了吗？买的哪个航班？",
+            "pinyin": "Nǐ qù Ōuzhōu lǚxíng de qiānzhèng bàn hǎo le ma? Mǎi de nǎge hángbān?",
+            "english": "Is your visa for traveling to Europe ready? Which flight did you buy?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "办好了！先飞到北京转机，然后直飞目的地，下午四点降落。",
+            "pinyin": "Bàn hǎo le! Xiān fēi dào Běijīng zhuǎnjī, ránhòu zhífēi mùdìdì, xiàwǔ sì diǎn jiàngluò.",
+            "english": "All set! First I fly to Beijing to transfer planes, then fly direct to my destination, landing at 4 p.m."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "从机场怎么去旅馆？要换乘地铁吗？",
+            "pinyin": "Cóng jīchǎng zěnme qù lǚguǎn? Yào huànchéng dìtiě ma?",
+            "english": "How do you get from the airport to the guesthouse? Do you need to transfer subways?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "不用，坐机场大巴正好路过那家旅馆门口，下车就能办理入住！",
+            "pinyin": "Búyòng, zuò jīchǎng dàbā zhènghǎo lùguò nà jiā lǚguǎn ménkǒu, xiàchē jiù néng bànlǐ rùzhù!",
+            "english": "No need—the airport bus happens to pass right by the guesthouse entrance, so I can check in as soon as I get off!"
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Transferring planes vs. ground transit: 转机 / 换乘",
+          "explanation_en": "Use 转机 (zhuǎnjī) for connecting flights; use 换乘 (huànchéng) for transferring between subway lines, buses, or trains.",
+          "pattern_hanzi": "在 + <Hub> + 转机 / 换乘 + <Line>",
+          "pattern_pinyin": "zài + <Hub> + zhuǎnjī / huànchéng + <Line>",
+          "pattern_pseudo_translation": "at + <Hub> + transfer plane / transfer transit + <Line>",
+          "examples": [
+            {
+              "hanzi": "这趟航班要在上海转机，一共要飞十个小时。",
+              "pinyin": "Zhè tàng hángbān yào zài Shànghǎi zhuǎnjī, yígòng yào fēi shí ge xiǎoshí.",
+              "english": "This flight requires a layover/transfer in Shanghai and takes ten hours in total."
+            },
+            {
+              "hanzi": "坐三号线到人民广场换乘一号线。",
+              "pinyin": "Zuò sān hào xiàn dào Rénmín Guǎngchǎng huànchéng yī hào xiàn.",
+              "english": "Take Line 3 to People’s Square and transfer to Line 1."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Passing by on the way with 路过",
+          "explanation_en": "路过 (lùguò) + place means passing by somewhere on your way to another destination.",
+          "pattern_hanzi": "<Subject> + 路过 + <Place>",
+          "pattern_pinyin": "<Subject> + lùguò + <Place>",
+          "pattern_pseudo_translation": "<Subject> + pass by + <Place>",
+          "examples": [
+            {
+              "hanzi": "回家的路上我路过一个加油站，顺便加了油。",
+              "pinyin": "Huí jiā de lùshang wǒ lùguò yí ge jiāyóuzhàn, shùnbiàn jiā le yóu.",
+              "english": "On the way home I passed a gas station and filled up on gas."
+            },
+            {
+              "hanzi": "每天上班我都会路过这家花店。",
+              "pinyin": "Měitiān shàngbān wǒ dōu huì lùguò zhè jiā huādiàn.",
+              "english": "Every day on my way to work I pass by this flower shop."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Talk about parking, speed, and checking into hotels.",
+        "model": {
+          "hanzi": "商场旁边有一个很大的地下停车场，停车很方便。",
+          "pinyin": "Shāngchǎng pángbiān yǒu yí ge hěn dà de dìxià tíngchēchǎng, tíngchē hěn fāngbiàn.",
+          "english": "Beside the mall there is a huge underground parking lot, so parking is very convenient."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say high-speed rail speed is fast and comfortable.",
+            "model_answer": {
+              "hanzi": "高铁的速度既快又稳，旅客坐得很舒服。",
+              "pinyin": "Gāotiě de sùdù jì kuài yòu wěn, lǚkè zuò de hěn shūfu.",
+              "english": "High-speed rail’s speed is both fast and steady, so passengers sit comfortably."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say please bring your passport to check in at the hotel.",
+            "model_answer": {
+              "hanzi": "入住旅馆时请出示护照。",
+              "pinyin": "Rùzhù lǚguǎn shí qǐng chūshì hùzhào.",
+              "english": "Please show your passport when checking into the hotel."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say when going out of town, check traffic conditions first.",
+            "model_answer": {
+              "hanzi": "外出旅行前先查一下当地交通情况。",
+              "pinyin": "Wàichū lǚxíng qián xiān chá yíxià dāngdì jiāotōng qíngkuàng.",
+              "english": "Before going out to travel, check local traffic conditions first."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "A Smooth International Trip",
+        "paragraphs": [
+          {
+            "hanzi": "上个月，王先生第一次出国旅行。出发前，他提前一个月就办好了签证，还把目的地附近交通最方便的旅馆订好了。",
+            "pinyin": "Shàng ge yuè, Wáng xiānsheng dì-yī cì chūguó lǚxíng. Chūfā qián, tā tíqián yí ge yuè jiù bàn hǎo le qiānzhèng, hái bǎ mùdìdì fùjìn jiāotōng zuì fāngbiàn de lǚguǎn dìng hǎo le.",
+            "english": "Last month, Mr. Wang traveled abroad for the first time. Before leaving, he got his visa a month in advance and booked a guesthouse with the most convenient transit near his destination."
+          },
+          {
+            "hanzi": "虽然航班中途需要转机一次，但飞机准时降落。办完入住后，他发现旅馆门口就是地铁站，去哪儿换乘都很省时间。",
+            "pinyin": "Suīrán hángbān zhōngtú xūyào zhuǎnjī yí cì, dàn fēijī zhǔnshí jiàngluò. Bàn wán rùzhù hòu, tā fāxiàn lǚguǎn ménkǒu jiùshì dìtiězhàn, qù nǎr huànchéng dōu hěn shěng shíjiān.",
+            "english": "Although the flight required one layover along the way, the plane landed on time. After checking in, he discovered the subway station was right outside the guesthouse, so transferring to anywhere saved a lot of time."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "How far in advance did Mr. Wang get his visa?",
+            "answer_en": "One month in advance."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What did he discover right outside his guesthouse after checking in?",
+            "answer_en": "A subway station, making transfers anywhere time-saving."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe a trip or commute using 换乘 or 转机 and 目的地.",
+          "model_answer": {
+            "hanzi": "我每天坐地铁上班，需要在市中心换乘一次，半小时就能到达目的地。",
+            "pinyin": "Wǒ měitiān zuò dìtiě shàngbān, xūyào zài shìzhōngxīn huànchéng yí cì, bàn xiǎoshí jiù néng dàodá mùdìdì.",
+            "english": "Every day I take the subway to work, transfer once downtown, and reach my destination in half an hour."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Say what you do when driving or checking into a hotel using 停车场 or 入住.",
+          "model_answer": {
+            "hanzi": "自驾外出时，我会先查好目的地附近有没有停车场。",
+            "pinyin": "Zìjià wàichū shí, wǒ huì xiān chá hǎo mùdìdì fùjìn yǒu méiyǒu tíngchēchǎng.",
+            "english": "When driving out on a trip, I first check if there is a parking lot near my destination."
+          }
+        }
+      ],
+      "common_pitfall": "停车 is a separable verb (\"park the car\"): say 停一会儿车 (\"park for a bit\") or 把车停在停车场.",
+      "pronunciation_focus": "降落 (jiàngluò) has two fourth tones; 目的地 (mùdìdì) has three fourth tones.",
+      "review": {
+        "can_do": [
+          "Distinguish 转机 and 换乘.",
+          "Talk about visas, flights, landings, and hotel check-in.",
+          "Use 加油站, 停车场, 路过, and 速度."
+        ],
+        "entry_ids": [
+          1289,
+          1306,
+          1340,
+          1365,
+          1370,
+          1487,
+          1488,
+          1489,
+          1490,
+          1519,
+          1576,
+          1625,
+          1704,
+          1740,
+          1741,
+          1760,
+          1972
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-roads-traffic-and-sightseeing--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-roads-traffic-and-sightseeing--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-roads-traffic-and-sightseeing--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-roads-traffic-and-sightseeing--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Transferring planes vs. ground transit: 转机 / 换乘",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-roads-traffic-and-sightseeing--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Passing by on the way with 路过",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-roads-traffic-and-sightseeing--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-roads-traffic-and-sightseeing--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say high-speed rail speed is fast and comfortable.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-roads-traffic-and-sightseeing--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say please bring your passport to check in at the hotel.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-roads-traffic-and-sightseeing--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say when going out of town, check traffic conditions first.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-roads-traffic-and-sightseeing--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-roads-traffic-and-sightseeing--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: How far in advance did Mr. Wang get his visa?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-roads-traffic-and-sightseeing--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What did he discover right outside his guesthouse after checking in?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-roads-traffic-and-sightseeing--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-roads-traffic-and-sightseeing--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe a trip or commute using 换乘 or 转机 and 目的地.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-roads-traffic-and-sightseeing--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Say what you do when driving or checking into a hotel using 停车场 or 入住.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-roads-traffic-and-sightseeing--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-roads-traffic-and-sightseeing--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-roads-traffic-and-sightseeing--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-roads-traffic-and-sightseeing--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-roads-traffic-and-sightseeing--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-roads-traffic-and-sightseeing--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to transfer (trains/buses/subw",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-roads-traffic-and-sightseeing--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"visa\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-roads-traffic-and-sightseeing--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to check into (a hotel)\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-roads-traffic-and-sightseeing--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-roads-traffic-and-sightseeing--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

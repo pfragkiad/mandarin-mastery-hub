@@ -1,0 +1,1801 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-timing-pace-and-duration",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Timing, Pace & Duration",
+    "subtitle": "Schedules, summer break, postponing, and life stages",
+    "description": "Talk about timetables, dates, advancing or postponing plans, punctuality, and life stages from childhood to middle age.",
+    "slug": "hsk4-timing-pace-and-duration"
+  },
+  "classification": {
+    "primary_topic_id": "time-calendar",
+    "topic_ids": [
+      "time-calendar"
+    ],
+    "tags": [
+      "schedules",
+      "punctuality",
+      "life-stages"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Manage schedules and dates: 日期, 月份, 时间表, 提前, 推迟, 准时, and 暂时.",
+    "Describe recurring times and parts of the day: 早晨, 夜晚, 夜, 晚餐, 往往, 再次, and 同时.",
+    "Talk about life and history: 童年, 中年, 一生, 日子, and 世纪."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "七": "Characters:七",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "世": "Characters:世",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "丰": "Characters:丰",
+    "为": "Characters:为",
+    "举": "Characters:举",
+    "么": "Characters:么",
+    "乐": "Characters:乐",
+    "九": "Characters:九",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "了": "Characters:了",
+    "二": "Characters:二",
+    "五": "Characters:五",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "份": "Characters:份",
+    "会": "Characters:会",
+    "但": "Characters:但",
+    "位": "Characters:位",
+    "体": "Characters:体",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "候": "Characters:候",
+    "假": "Characters:假",
+    "做": "Characters:做",
+    "像": "Characters:像",
+    "儿": "Characters:儿",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "六": "Characters:六",
+    "再": "Characters:再",
+    "写": "Characters:写",
+    "农": "Characters:农",
+    "决": "Characters:决",
+    "冷": "Characters:冷",
+    "准": "Characters:准",
+    "凉": "Characters:凉",
+    "几": "Characters:几",
+    "分": "Characters:分",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "办": "Characters:办",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "努": "Characters:努",
+    "十": "Characters:十",
+    "午": "Characters:午",
+    "半": "Characters:半",
+    "单": "Characters:单",
+    "历": "Characters:历",
+    "原": "Characters:原",
+    "去": "Characters:去",
+    "又": "Characters:又",
+    "友": "Characters:友",
+    "发": "Characters:发",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "史": "Characters:史",
+    "吃": "Characters:吃",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "哪": "Characters:哪",
+    "商": "Characters:商",
+    "啊": "Characters:啊",
+    "喜": "Characters:喜",
+    "回": "Characters:回",
+    "因": "Characters:因",
+    "园": "Characters:园",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坐": "Characters:坐",
+    "夏": "Characters:夏",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "夜": "Characters:夜",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "奶": "Characters:奶",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "始": "Characters:始",
+    "子": "Characters:子",
+    "学": "Characters:学",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "室": "Characters:室",
+    "家": "Characters:家",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "己": "Characters:己",
+    "已": "Characters:已",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "幸": "Characters:幸",
+    "床": "Characters:床",
+    "店": "Characters:店",
+    "座": "Characters:座",
+    "庭": "Characters:庭",
+    "开": "Characters:开",
+    "往": "Characters:往",
+    "待": "Characters:待",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "忆": "Characters:忆",
+    "忘": "Characters:忘",
+    "忙": "Characters:忙",
+    "快": "Characters:快",
+    "怎": "Characters:怎",
+    "总": "Characters:总",
+    "感": "Characters:感",
+    "我": "Characters:我",
+    "技": "Characters:技",
+    "把": "Characters:把",
+    "排": "Characters:排",
+    "接": "Characters:接",
+    "推": "Characters:推",
+    "提": "Characters:提",
+    "改": "Characters:改",
+    "放": "Characters:放",
+    "教": "Characters:教",
+    "散": "Characters:散",
+    "数": "Characters:数",
+    "新": "Characters:新",
+    "日": "Characters:日",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "晨": "Characters:晨",
+    "暂": "Characters:暂",
+    "暑": "Characters:暑",
+    "暖": "Characters:暖",
+    "最": "Characters:最",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "期": "Characters:期",
+    "本": "Characters:本",
+    "机": "Characters:机",
+    "村": "Characters:村",
+    "来": "Characters:来",
+    "松": "Characters:松",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "桥": "Characters:桥",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "步": "Characters:步",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "气": "Characters:气",
+    "汉": "Characters:汉",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "深": "Characters:深",
+    "温": "Characters:温",
+    "灯": "Characters:灯",
+    "点": "Characters:点",
+    "炼": "Characters:炼",
+    "爱": "Characters:爱",
+    "现": "Characters:现",
+    "班": "Characters:班",
+    "生": "Characters:生",
+    "的": "Characters:的",
+    "盛": "Characters:盛",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "睡": "Characters:睡",
+    "知": "Characters:知",
+    "福": "Characters:福",
+    "科": "Characters:科",
+    "空": "Characters:空",
+    "童": "Characters:童",
+    "简": "Characters:简",
+    "纪": "Characters:纪",
+    "经": "Characters:经",
+    "给": "Characters:给",
+    "老": "Characters:老",
+    "而": "Characters:而",
+    "聊": "Characters:聊",
+    "聚": "Characters:聚",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "航": "Characters:航",
+    "行": "Characters:行",
+    "街": "Characters:街",
+    "表": "Characters:表",
+    "认": "Characters:认",
+    "让": "Characters:让",
+    "议": "Characters:议",
+    "记": "Characters:记",
+    "试": "Characters:试",
+    "语": "Characters:语",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "课": "Characters:课",
+    "谁": "Characters:谁",
+    "调": "Characters:调",
+    "谢": "Characters:谢",
+    "起": "Characters:起",
+    "跑": "Characters:跑",
+    "身": "Characters:身",
+    "轻": "Characters:轻",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "迟": "Characters:迟",
+    "适": "Characters:适",
+    "通": "Characters:通",
+    "遇": "Characters:遇",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "钟": "Characters:钟",
+    "铁": "Characters:铁",
+    "锻": "Characters:锻",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "阵": "Characters:阵",
+    "陈": "Characters:陈",
+    "雨": "Characters:雨",
+    "静": "Characters:静",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "项": "Characters:项",
+    "顿": "Characters:顿",
+    "题": "Characters:题",
+    "风": "Characters:风",
+    "餐": "Characters:餐"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Scheduling verbs, parts of the day, and long-term time nouns.",
+      "focus": "Contrast 提前 (\"move earlier / in advance\") with 推迟 (\"postpone / delay\")."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1620",
+          "hanzi": "日期",
+          "pinyin": "rìqī",
+          "meaning_en": "date; calendar date",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1620-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今天日期是多少？",
+              "pinyin": "Jīntiān rìqī shì duōshao?",
+              "english": "What's today's date?",
+              "teaching_note": "Short Anki-focused spoken use of 日期; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1620-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请在这里写上日期。",
+              "pinyin": "Qǐng zài zhèlǐ xiě shàng rìqī.",
+              "english": "Please write the date here.",
+              "teaching_note": "Plain descriptive or narrative use of 日期; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1620
+            }
+          ]
+        },
+        {
+          "id": "w-1621",
+          "hanzi": "日子",
+          "pinyin": "rìzi",
+          "meaning_en": "day; life; days",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1621-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "日子过得怎么样？",
+              "pinyin": "Rìzi guò de zěnmeyàng?",
+              "english": "How are things going?",
+              "teaching_note": "Short Anki-focused spoken use of 日子; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1621-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们在这里过着快乐的日子。",
+              "pinyin": "Tāmen zài zhèlǐ guò zhe kuàilè de rìzi.",
+              "english": "They lead happy lives here.",
+              "teaching_note": "Plain descriptive or narrative use of 日子; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1621
+            }
+          ]
+        },
+        {
+          "id": "w-1659",
+          "hanzi": "时间表",
+          "pinyin": "shíjiānbiǎo",
+          "meaning_en": "timetable; schedule",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1659-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "给我时间表吧。",
+              "pinyin": "Gěi wǒ shíjiānbiǎo ba.",
+              "english": "Give me the schedule, please.",
+              "teaching_note": "Short Anki-focused spoken use of 时间表; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1659-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校已经发了新的时间表。",
+              "pinyin": "Xuéxiào yǐjīng fā le xīn de shíjiānbiǎo.",
+              "english": "The school has issued the new timetable.",
+              "teaching_note": "Plain descriptive or narrative use of 时间表; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1659
+            }
+          ]
+        },
+        {
+          "id": "w-1669",
+          "hanzi": "世纪",
+          "pinyin": "shìjì",
+          "meaning_en": "century",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1669-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是哪个世纪的？",
+              "pinyin": "Zhè shì nǎge shìjì de?",
+              "english": "Which century is this from?",
+              "teaching_note": "Short Anki-focused spoken use of 世纪; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1669-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这座桥已经有一个世纪的历史了。",
+              "pinyin": "Zhè zuò qiáo yǐjīng yǒu yí ge shìjì de lìshǐ le.",
+              "english": "This bridge is already a century old.",
+              "teaching_note": "Written use of 世纪; editorial revision, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1669
+            }
+          ]
+        },
+        {
+          "id": "w-1690",
+          "hanzi": "暑假",
+          "pinyin": "shǔjià",
+          "meaning_en": "summer vacation",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1690-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "暑假去哪儿？",
+              "pinyin": "Shǔjià qù nǎr?",
+              "english": "Where are you going for summer vacation?",
+              "teaching_note": "Short Anki-focused spoken use of 暑假; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1690-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "每年暑假学生们都回家。",
+              "pinyin": "Měi nián shǔjià xuéshēng men dōu huí jiā.",
+              "english": "Students go home every summer vacation.",
+              "teaching_note": "Plain descriptive or narrative use of 暑假; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1690
+            }
+          ]
+        },
+        {
+          "id": "w-1730",
+          "hanzi": "提前",
+          "pinyin": "tíqián",
+          "meaning_en": "ahead of time; in advance",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1730-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "能提前来吗？",
+              "pinyin": "Néng tíqián lái ma?",
+              "english": "Can you come early?",
+              "teaching_note": "Short Anki-focused spoken use of 提前; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1730-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请提前十分钟到教室。",
+              "pinyin": "Qǐng tíqián shí fēnzhōng dào jiàoshì.",
+              "english": "Please arrive at the classroom ten minutes early.",
+              "teaching_note": "Plain descriptive or narrative use of 提前; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1730
+            }
+          ]
+        },
+        {
+          "id": "w-1746",
+          "hanzi": "同时",
+          "pinyin": "tóngshí",
+          "meaning_en": "at the same time; meanwhile",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "conjunction"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1746-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "可以同时做吗？",
+              "pinyin": "Kěyǐ tóngshí zuò ma?",
+              "english": "Can we do both at once?",
+              "teaching_note": "Short Anki-focused spoken use of 同时; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1746-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他同时学习汉语和数学。",
+              "pinyin": "Tā tóngshí xuéxí Hànyǔ hé shùxué.",
+              "english": "He studies Chinese and mathematics at the same time.",
+              "teaching_note": "Plain written/descriptive use of 同时; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1746
+            }
+          ]
+        },
+        {
+          "id": "w-1748",
+          "hanzi": "童年",
+          "pinyin": "tóngnián",
+          "meaning_en": "childhood",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1748-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你童年快乐吗？",
+              "pinyin": "Nǐ tóngnián kuàilè ma?",
+              "english": "Was your childhood happy?",
+              "teaching_note": "Short Anki-focused spoken use of 童年; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1748-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他常常回忆自己的童年。",
+              "pinyin": "Tā chángcháng huíyì zìjǐ de tóngnián.",
+              "english": "He often thinks back to his childhood.",
+              "teaching_note": "Plain descriptive or narrative use of 童年; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1748
+            }
+          ]
+        },
+        {
+          "id": "w-1756",
+          "hanzi": "推迟",
+          "pinyin": "tuīchí",
+          "meaning_en": "postpone; delay",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1756-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "能推迟吗？",
+              "pinyin": "Néng tuīchí ma?",
+              "english": "Can we postpone it?",
+              "teaching_note": "Short Anki-focused spoken use of 推迟; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1756-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "会议推迟到下周举行。",
+              "pinyin": "Huìyì tuīchí dào xià zhōu jǔxíng.",
+              "english": "The meeting was postponed until next week.",
+              "teaching_note": "Plain descriptive or narrative use of 推迟; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1756
+            }
+          ]
+        },
+        {
+          "id": "w-1764",
+          "hanzi": "晚餐",
+          "pinyin": "wǎncān",
+          "meaning_en": "dinner; evening meal",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1764-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "晚餐吃什么？",
+              "pinyin": "Wǎncān chī shénme?",
+              "english": "What's for dinner?",
+              "teaching_note": "Short Anki-focused spoken use of 晚餐; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1764-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们今天晚上在家吃晚餐。",
+              "pinyin": "Tāmen jīntiān wǎnshang zài jiā chī wǎncān.",
+              "english": "They're having dinner at home tonight.",
+              "teaching_note": "Plain descriptive or narrative use of 晚餐; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1764
+            }
+          ]
+        },
+        {
+          "id": "w-1769",
+          "hanzi": "往往",
+          "pinyin": "wǎngwǎng",
+          "meaning_en": "often; frequently",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1769-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他往往来得很早。",
+              "pinyin": "Tā wǎngwǎng lái de hěn zǎo.",
+              "english": "He often arrives early.",
+              "teaching_note": "Short Anki-focused spoken use of 往往; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1769-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "天气冷的时候，人们往往待在家里。",
+              "pinyin": "Tiānqì lěng de shíhou, rén men wǎngwǎng dāi zài jiā lǐ.",
+              "english": "People often stay home when it is cold.",
+              "teaching_note": "Plain descriptive or narrative use of 往往; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1769
+            }
+          ]
+        },
+        {
+          "id": "w-1863",
+          "hanzi": "夜",
+          "pinyin": "yè",
+          "meaning_en": "night; nighttime",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "classifier"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1863-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "夜深了，睡吧。",
+              "pinyin": "Yè shēn le, shuì ba.",
+              "english": "It's late at night; go to sleep.",
+              "teaching_note": "Short Anki-focused spoken use of 夜; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1863-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "夜里天气很冷。",
+              "pinyin": "Yè lǐ tiānqì hěn lěng.",
+              "english": "It gets cold at night.",
+              "teaching_note": "Plain descriptive or narrative use of 夜; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1863
+            }
+          ]
+        },
+        {
+          "id": "w-1864",
+          "hanzi": "夜晚",
+          "pinyin": "yèwǎn",
+          "meaning_en": "evening; nighttime",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1864-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "夜晚很安静。",
+              "pinyin": "Yèwǎn hěn ānjìng.",
+              "english": "The night is quiet.",
+              "teaching_note": "Short Anki-focused spoken use of 夜晚; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1864-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "夜晚的街上有很多灯。",
+              "pinyin": "Yèwǎn de jiē shàng yǒu hěn duō dēng.",
+              "english": "There are many lights along the street at night.",
+              "teaching_note": "Plain descriptive or narrative use of 夜晚; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1864
+            }
+          ]
+        },
+        {
+          "id": "w-1866",
+          "hanzi": "一生",
+          "pinyin": "yìshēng",
+          "meaning_en": "whole life; lifetime",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1866-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你一生最爱谁？",
+              "pinyin": "Nǐ yìshēng zuì ài shéi?",
+              "english": "Who do you love most in your life?",
+              "teaching_note": "Short Anki-focused spoken use of 一生; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1866-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她一生都在帮助别人。",
+              "pinyin": "Tā yìshēng dōu zài bāngzhù biérén.",
+              "english": "She spent her life helping others.",
+              "teaching_note": "Plain descriptive or narrative use of 一生; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1866
+            }
+          ]
+        },
+        {
+          "id": "w-1909",
+          "hanzi": "月份",
+          "pinyin": "yuèfèn",
+          "meaning_en": "month; calendar month",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1909-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你几月份有空？",
+              "pinyin": "Nǐ jǐ yuèfèn yǒu kōng?",
+              "english": "What month are you free?",
+              "teaching_note": "Short Anki-focused spoken use of 月份; editorial revision, not independently native-certified."
+            },
+            {
+              "id": "ex-1909-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我最喜欢的月份是五月。",
+              "pinyin": "Wǒ zuì xǐhuan de yuèfèn shì wǔ yuè.",
+              "english": "My favorite month is May.",
+              "teaching_note": "Plain written/descriptive use of 月份; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1909
+            }
+          ]
+        },
+        {
+          "id": "w-1914",
+          "hanzi": "再次",
+          "pinyin": "zàicì",
+          "meaning_en": "once again; again",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1914-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "请再次试一试。",
+              "pinyin": "Qǐng zàicì shì yí shì.",
+              "english": "Please try again.",
+              "teaching_note": "Short Anki-focused spoken use of 再次; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1914-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师再次说明了这个问题。",
+              "pinyin": "Lǎoshī zàicì shuōmíng le zhège wèntí.",
+              "english": "The teacher explained the question again.",
+              "teaching_note": "Plain descriptive or narrative use of 再次; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1914
+            }
+          ]
+        },
+        {
+          "id": "w-1916",
+          "hanzi": "暂时",
+          "pinyin": "zànshí",
+          "meaning_en": "temporarily; for now",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1916-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "暂时没办法。",
+              "pinyin": "Zànshí méi bànfǎ.",
+              "english": "There's no solution for now.",
+              "teaching_note": "Short Anki-focused spoken use of 暂时; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1916-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家商店暂时不开门。",
+              "pinyin": "Zhè jiā shāngdiàn zànshí bù kāi mén.",
+              "english": "This shop is temporarily closed.",
+              "teaching_note": "Plain descriptive or narrative use of 暂时; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1916
+            }
+          ]
+        },
+        {
+          "id": "w-1919",
+          "hanzi": "早晨",
+          "pinyin": "zǎochen",
+          "meaning_en": "early morning",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1919-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "早晨真冷啊！",
+              "pinyin": "Zǎochen zhēn lěng a!",
+              "english": "It's cold this morning!",
+              "teaching_note": "Short Anki-focused spoken use of 早晨; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1919-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她每天早晨六点起床。",
+              "pinyin": "Tā měi tiān zǎochen liù diǎn qǐchuáng.",
+              "english": "She gets up at six every morning.",
+              "teaching_note": "Plain descriptive or narrative use of 早晨; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1919
+            }
+          ]
+        },
+        {
+          "id": "w-1958",
+          "hanzi": "中年",
+          "pinyin": "zhōngnián",
+          "meaning_en": "middle age",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1958-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他已经中年了吗？",
+              "pinyin": "Tā yǐjīng zhōngnián le ma?",
+              "english": "Is he already middle-aged?",
+              "teaching_note": "Short Anki-focused spoken use of 中年; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1958-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这位中年老师工作很认真。",
+              "pinyin": "Zhè wèi zhōngnián lǎoshī gōngzuò hěn rènzhēn.",
+              "english": "This middle-aged teacher works diligently.",
+              "teaching_note": "Plain descriptive or narrative use of 中年; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1958
+            }
+          ]
+        },
+        {
+          "id": "w-1977",
+          "hanzi": "准时",
+          "pinyin": "zhǔnshí",
+          "meaning_en": "punctual; on time",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1977-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你会准时来吗？",
+              "pinyin": "Nǐ huì zhǔnshí lái ma?",
+              "english": "Will you come on time?",
+              "teaching_note": "Short Anki-focused spoken use of 准时; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1977-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "会议在九点准时开始。",
+              "pinyin": "Huìyì zài jiǔ diǎn zhǔnshí kāishǐ.",
+              "english": "The meeting began at nine sharp.",
+              "teaching_note": "Written use of 准时; editorial revision, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1977
+            }
+          ]
+        },
+        {
+          "id": "w-0561",
+          "hanzi": "迟到",
+          "pinyin": "chídào",
+          "meaning_en": "arrive late; be late",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0561-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别迟到啊！",
+              "pinyin": "bié chídào a!",
+              "english": "Don't be late!",
+              "teaching_note": "Short everyday spoken use of 迟到."
+            },
+            {
+              "id": "ex-0561-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他今天上课迟到了。",
+              "pinyin": "tā jīntiān shàngkè chídào le.",
+              "english": "He was late for class today.",
+              "teaching_note": "Simple descriptive or narrative use of 迟到."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 561
+            }
+          ]
+        },
+        {
+          "id": "w-0795",
+          "hanzi": "平时",
+          "pinyin": "píngshí",
+          "meaning_en": "usually; ordinarily",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0795-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你平时几点起床？",
+              "pinyin": "nǐ píngshí jǐ diǎn qǐchuáng?",
+              "english": "What time do you normally get up?",
+              "teaching_note": "Short everyday spoken use of 平时."
+            },
+            {
+              "id": "ex-0795-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他平时坐地铁上班。",
+              "pinyin": "tā píngshí zuò dìtiě shàngbān.",
+              "english": "He normally takes the subway to work.",
+              "teaching_note": "Simple descriptive or narrative use of 平时."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 795
+            }
+          ]
+        },
+        {
+          "id": "w-0994",
+          "hanzi": "总是",
+          "pinyin": "zǒngshì",
+          "meaning_en": "always; invariably",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0994-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你怎么总是迟到？",
+              "pinyin": "nǐ zěnme zǒngshì chídào?",
+              "english": "Why are you always late?",
+              "teaching_note": "Short everyday spoken use of 总是."
+            },
+            {
+              "id": "ex-0994-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他总是早上七点起床。",
+              "pinyin": "tā zǒngshì zǎoshang qī diǎn qǐchuáng.",
+              "english": "He always gets up at seven in the morning.",
+              "teaching_note": "Simple descriptive or narrative use of 总是."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 994
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 日期 (rìqī)",
+        "explanation": "日期 (rìqī) means “date; calendar date” (noun).",
+        "example_id": "ex-1620-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 日子 (rìzi)",
+        "explanation": "日子 (rìzi) means “day; life; days” (noun).",
+        "example_id": "ex-1621-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1620-1",
+      "ex-1621-1",
+      "ex-1659-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "How does Xiao Chen’s summer timetable compare with his school-term schedule?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "It is much more relaxed.",
+          "explanation": "The passage says 时间表比上学时轻松多了."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 提前 or 推迟 and 准时 or 暂时.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "航班因为大风暂时推迟了，但大家还是准时到达了机场。",
+          "explanation": "Use scheduling words naturally."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which verb means \"to postpone / delay\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "提前",
+              "pinyin": "tíqián",
+              "meaning_en": "advance"
+            },
+            {
+              "id": "b",
+              "hanzi": "推迟",
+              "pinyin": "tuīchí",
+              "meaning_en": "postpone"
+            },
+            {
+              "id": "c",
+              "hanzi": "准时",
+              "pinyin": "zhǔnshí",
+              "meaning_en": "punctual"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "推迟 means to postpone."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which noun means \"summer vacation\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "暑假",
+              "pinyin": "shǔjià",
+              "meaning_en": "summer vacation"
+            },
+            {
+              "id": "b",
+              "hanzi": "童年",
+              "pinyin": "tóngnián",
+              "meaning_en": "childhood"
+            },
+            {
+              "id": "c",
+              "hanzi": "世纪",
+              "pinyin": "shìjì",
+              "meaning_en": "century"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "暑假 means summer vacation."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which word means \"temporarily / for now\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "往往",
+              "pinyin": "wǎngwǎng",
+              "meaning_en": "often"
+            },
+            {
+              "id": "b",
+              "hanzi": "暂时",
+              "pinyin": "zànshí",
+              "meaning_en": "temporarily"
+            },
+            {
+              "id": "c",
+              "hanzi": "再次",
+              "pinyin": "zàicì",
+              "meaning_en": "once again"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "暂时 means temporarily or for now."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Rescheduling the Meeting",
+        "context_en": "Two colleagues check a timetable and adjust a meeting date.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "你看到新的时间表了吗？下周的会议日期好像改了。",
+            "pinyin": "Nǐ kàndào xīn de shíjiānbiǎo le ma? Xià zhōu de huìyì rìqī hǎoxiàng gǎi le.",
+            "english": "Did you see the new timetable? Next week’s meeting date seems to have changed."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "看到了，原本推迟到周五，现在又提前到周三早晨九点准时开始。",
+            "pinyin": "Kàndào le, yuánběn tuīchí dào zhōuwǔ, xiànzài yòu tíqián dào zhōusān zǎochen jiǔ diǎn zhǔnshí kāishǐ.",
+            "english": "I saw—originally it was postponed to Friday, and now it’s moved up to Wednesday at 9 a.m. sharp."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "好，我暂时把周三上午的别的安排调一下，同时通知大家。",
+            "pinyin": "Hǎo, wǒ zànshí bǎ zhōusān shàngwǔ de biéde ānpái tiáo yíxià, tóngshí tōngzhī dàjiā.",
+            "english": "Okay, I’ll adjust my other Wednesday morning plans for now and notify everyone at the same time."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "谢谢！暑假快到了，忙完这阵子咱们就能好好吃顿晚餐放松一下。",
+            "pinyin": "Xièxie! Shǔjià kuài dào le, máng wán zhè zhènzi zánmen jiù néng hǎohāo chī dùn wǎncān fàngsōng yíxià.",
+            "english": "Thanks! Summer break is almost here; once we finish this busy stretch we can have a nice dinner to relax."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Moving events earlier or later: 提前 / 推迟",
+          "explanation_en": "Use 提前到 + time (\"move earlier to\") or 推迟到 + time (\"postpone to\"); 提前 can also precede a verb (\"in advance\").",
+          "pattern_hanzi": "<Event> + 提前 / 推迟 + 到 + <Time>",
+          "pattern_pinyin": "<Event> + tíqián / tuīchí + dào + <Time>",
+          "pattern_pseudo_translation": "<Event> + moved earlier / postponed + to + <Time>",
+          "examples": [
+            {
+              "hanzi": "因为下大雨，运动会推迟到下周举行。",
+              "pinyin": "Yīnwèi xià dà yǔ, yùndònghuì tuīchí dào xià zhōu jǔxíng.",
+              "english": "Because of heavy rain, the sports meet was postponed until next week."
+            },
+            {
+              "hanzi": "我们提前半个小时到了机场。",
+              "pinyin": "Wǒmen tíqián bàn ge xiǎoshí dào le jīchǎng.",
+              "english": "We arrived at the airport half an hour early."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Doing two things at once with 同时",
+          "explanation_en": "Use 在……的同时 or start the second clause with 同时 (tóngshí, \"at the same time / meanwhile\").",
+          "pattern_hanzi": "<Clause A> + ，同时 + <Clause B>",
+          "pattern_pinyin": "<Clause A> + , tóngshí + <Clause B>",
+          "pattern_pseudo_translation": "<Clause A> + , at the same time + <Clause B>",
+          "examples": [
+            {
+              "hanzi": "他努力工作，同时也没有忘记锻炼身体。",
+              "pinyin": "Tā nǔlì gōngzuò, tóngshí yě méiyǒu wàngjì duànliàn shēntǐ.",
+              "english": "He works hard, and at the same time hasn’t forgotten to exercise."
+            },
+            {
+              "hanzi": "这两项活动将在同一个月份同时开始。",
+              "pinyin": "Zhè liǎng xiàng huódòng jiāng zài tóng yí ge yuèfèn tóngshí kāishǐ.",
+              "english": "These two events will start simultaneously in the same month."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Talk about childhood, daily life, and punctuality.",
+        "model": {
+          "hanzi": "奶奶一生都过着简单而快乐的日子。",
+          "pinyin": "Nǎinai yìshēng dōu guò zhe jiǎndān ér kuàilè de rìzi.",
+          "english": "Grandma lived a simple and happy life her whole lifetime."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say he often recalls his childhood in the countryside.",
+            "model_answer": {
+              "hanzi": "他常常回忆自己在农村的童年。",
+              "pinyin": "Tā chángcháng huíyì zìjǐ zài nóngcūn de tóngnián.",
+              "english": "He often recalls his childhood in the countryside."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say this is a temporary arrangement; we’ll decide again next month.",
+            "model_answer": {
+              "hanzi": "这只是暂时的安排，下个月再决定。",
+              "pinyin": "Zhè zhǐshì zànshí de ānpái, xià ge yuè zài juédìng.",
+              "english": "This is just a temporary arrangement; we’ll decide again next month."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say twenty-first century technology develops fast.",
+            "model_answer": {
+              "hanzi": "二十一世纪的科技发展得非常快。",
+              "pinyin": "Èrshíyī shìjì de kējì fāzhǎn de fēicháng kuài.",
+              "english": "Twenty-first century technology develops very fast."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Summer Mornings and Evenings",
+        "paragraphs": [
+          {
+            "hanzi": "放暑假的时候，小陈的时间表比上学时轻松多了。早晨七点半，他准时起床去公园跑步，往往能遇到不少中年人在锻炼。",
+            "pinyin": "Fàng shǔjià de shíhou, Xiǎo Chén de shíjiānbiǎo bǐ shàngxué shí qīngsōng duō le. Zǎochen qī diǎn bàn, tā zhǔnshí qǐchuáng qù gōngyuán pǎobù, wǎngwǎng néng yùdào bùshǎo zhōngniánrén zài duànliàn.",
+            "english": "During summer vacation, Xiao Chen’s timetable is much more relaxed than during the school term. At 7:30 in the morning, he gets up on time to run in the park, and often meets quite a few middle-aged people exercising."
+          },
+          {
+            "hanzi": "到了夜晚，全家人一起吃一顿丰盛的晚餐，接着散步聊天。这样平静幸福的日子让他再次感到家庭的温暖。",
+            "pinyin": "Dào le yèwǎn, quánjiārén yìqǐ chī yí dùn fēngshèng de wǎncān, jiēzhe sànbù liáotiān. Zhèyàng píngjìng xìngfú de rìzi ràng tā zàicì gǎndào jiātíng de wēnnuǎn.",
+            "english": "When evening comes, the whole family eats a hearty dinner together and then goes for a walk and chats. Peaceful, happy days like this make him feel the warmth of family once again."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "Who does Xiao Chen often meet when running in the morning?",
+            "answer_en": "Quite a few middle-aged people exercising."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What does the whole family do in the evening?",
+            "answer_en": "They eat dinner together, then go for a walk and chat."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Talk about a plan that was moved up or delayed using 提前 or 推迟.",
+          "model_answer": {
+            "hanzi": "因为朋友提前回国了，我们把聚会也提前到了周六。",
+            "pinyin": "Yīnwèi péngyou tíqián huíguó le, wǒmen bǎ jùhuì yě tíqián dào le zhōuliù.",
+            "english": "Because my friend returned early, we moved the gathering up to Saturday too."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Describe your favorite time of day using 早晨 or 夜晚.",
+          "model_answer": {
+            "hanzi": "我最喜欢夏天的夜晚，天气凉快，适合在外面散步。",
+            "pinyin": "Wǒ zuì xǐhuan xiàtiān de yèwǎn, tiānqì liángkuai, shìhé zài wàimiàn sànbù.",
+            "english": "I like summer evenings best—the weather is cool and great for walking outside."
+          }
+        }
+      ],
+      "common_pitfall": "往往 (\"often / tends to\") describes regular past or general patterns, and is NOT used for future commands or wishes (use 常常 / 经常 instead).",
+      "pronunciation_focus": "暂时 (zànshí) moves from fourth tone to second tone; 日子 (rìzi) ends in neutral-tone zi.",
+      "review": {
+        "can_do": [
+          "Manage schedules with 时间表, 提前, 推迟, and 准时.",
+          "Use 往往, 暂时, 再次, and 同时.",
+          "Name life stages like 童年, 中年, and 一生."
+        ],
+        "entry_ids": [
+          1620,
+          1621,
+          1659,
+          1669,
+          1690,
+          1730,
+          1746,
+          1748,
+          1756,
+          1764,
+          1769,
+          1863,
+          1864,
+          1866,
+          1909,
+          1914,
+          1916,
+          1919,
+          1958,
+          1977
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-timing-pace-and-duration--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-timing-pace-and-duration--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-timing-pace-and-duration--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-timing-pace-and-duration--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Moving events earlier or later: 提前 / 推迟",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-timing-pace-and-duration--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Doing two things at once with 同时",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-timing-pace-and-duration--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-timing-pace-and-duration--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say he often recalls his childhood in the countryside.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-timing-pace-and-duration--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say this is a temporary arrangement; we’ll decide again next month.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-timing-pace-and-duration--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say twenty-first century technology develops fast.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-timing-pace-and-duration--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-timing-pace-and-duration--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: Who does Xiao Chen often meet when running in the morning?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-timing-pace-and-duration--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What does the whole family do in the evening?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-timing-pace-and-duration--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-timing-pace-and-duration--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Talk about a plan that was moved up or delayed using 提前 or 推迟.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-timing-pace-and-duration--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Describe your favorite time of day using 早晨 or 夜晚.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-timing-pace-and-duration--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-timing-pace-and-duration--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-timing-pace-and-duration--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-timing-pace-and-duration--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-timing-pace-and-duration--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-timing-pace-and-duration--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to postpone / delay\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-timing-pace-and-duration--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"summer vacation\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-timing-pace-and-duration--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which word means \"temporarily / for now\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-timing-pace-and-duration--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-timing-pace-and-duration--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

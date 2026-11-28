@@ -1,12 +1,12 @@
 {
   "schema_version": "mandarin-curriculum/3.0.0",
   "curriculum_id": "hsk3-2025",
-  "title": "HSK 3.0 (2025) — Level 1, Level 2 and Level 3 Learning Path",
+  "title": "HSK 3.0 (2025) — Level 1, Level 2, Level 3 and Level 4 Learning Path",
   "kind": "syllabus",
   "language": "zh-CN",
   "edition": "2025-11",
   "status": "draft",
-  "description": "Practise foundational Mandarin through complete thematic lessons covering all 300 Level 1, 200 Level 2 and 500 Level 3 vocabulary entries, with conversations, grammar, reading, speaking and progress checkpoints.",
+  "description": "Practise foundational Mandarin through complete thematic lessons covering all 300 Level 1, 200 Level 2, 500 Level 3 and 1,000 Level 4 vocabulary entries, with conversations, grammar, reading, speaking and progress checkpoints.",
   "course_topics": [
     {
       "id": "numbers-quantities",
@@ -2704,6 +2704,2188 @@
                 41,
                 78,
                 206
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "hsk3-level-4",
+      "sequence": 4,
+      "title": "Level 4 — Upper Intermediate Topics",
+      "description": "Complete coverage of all 1,000 current official HSK Level 4 vocabulary entries across 60 thematic lessons.",
+      "units": [
+        {
+          "unit_id": "hsk4-unit-people-identity",
+          "sequence": 1,
+          "title": "People & Identity",
+          "placements": [
+            {
+              "placement_id": "hsk4-topic-hsk4-people-roles-and-backgrounds",
+              "lesson_id": "topic-hsk4-people-roles-and-backgrounds",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "people-identity"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1030,
+                1168,
+                1174,
+                1175,
+                1195,
+                1243,
+                1264,
+                1267,
+                1279,
+                1310,
+                1328,
+                1368,
+                1374,
+                1375,
+                1376,
+                1403
+              ],
+              "reviewed_syllabus_entry_ids": [
+                532,
+                676,
+                961
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-people-character-and-talents",
+              "lesson_id": "topic-hsk4-people-character-and-talents",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "people-identity"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1491,
+                1522,
+                1523,
+                1539,
+                1586,
+                1612,
+                1638,
+                1655,
+                1656,
+                1686,
+                1738,
+                1813,
+                1830,
+                1904,
+                1991,
+                1996
+              ],
+              "reviewed_syllabus_entry_ids": [
+                746,
+                774,
+                787
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk4-unit-reference-questions",
+          "sequence": 2,
+          "title": "Pronouns, Questions & Pointing",
+          "placements": [
+            {
+              "placement_id": "hsk4-topic-hsk4-reference-and-pronouns",
+              "lesson_id": "topic-hsk4-reference-and-pronouns",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "reference-questions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1176,
+                1568
+              ],
+              "reviewed_syllabus_entry_ids": [
+                531,
+                798,
+                962
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk4-unit-family-relationships",
+          "sequence": 3,
+          "title": "Family & Relationships",
+          "placements": [
+            {
+              "placement_id": "hsk4-topic-hsk4-family-and-social-ties",
+              "lesson_id": "topic-hsk4-family-and-social-ties",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "family-relationships"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1002,
+                1003,
+                1183,
+                1209,
+                1210,
+                1211,
+                1212,
+                1342,
+                1344,
+                1514,
+                1515,
+                1516,
+                1584,
+                1711,
+                1712,
+                1832,
+                1890,
+                1891
+              ],
+              "reviewed_syllabus_entry_ids": [
+                501,
+                758,
+                841
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk4-unit-work-jobs",
+          "sequence": 4,
+          "title": "Work & Jobs",
+          "placements": [
+            {
+              "placement_id": "hsk4-topic-hsk4-careers-and-workplace",
+              "lesson_id": "topic-hsk4-careers-and-workplace",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "work-jobs"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1010,
+                1011,
+                1012,
+                1058,
+                1072,
+                1088,
+                1116,
+                1134,
+                1214,
+                1215,
+                1234,
+                1250,
+                1251,
+                1273,
+                1334,
+                1396,
+                1510,
+                1614,
+                1641,
+                1876,
+                1920,
+                1923,
+                1949,
+                1969
+              ],
+              "reviewed_syllabus_entry_ids": [
+                512,
+                718,
+                859
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk4-unit-shopping-money",
+          "sequence": 5,
+          "title": "Shopping & Money",
+          "placements": [
+            {
+              "placement_id": "hsk4-topic-hsk4-shopping-and-commerce",
+              "lesson_id": "topic-hsk4-shopping-and-commerce",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "shopping-money"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1092,
+                1121,
+                1163,
+                1260,
+                1261,
+                1315,
+                1443,
+                1631,
+                1649,
+                1670,
+                1765,
+                1956
+              ],
+              "reviewed_syllabus_entry_ids": [
+                907,
+                936,
+                937
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-money-income-and-saving",
+              "lesson_id": "topic-hsk4-money-income-and-saving",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "shopping-money"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1150,
+                1196,
+                1199,
+                1200,
+                1213,
+                1236,
+                1252,
+                1295,
+                1346,
+                1347,
+                1360,
+                1364,
+                1385,
+                1476,
+                1477,
+                1508,
+                1677,
+                1678,
+                1797,
+                1944,
+                1973,
+                1986
+              ],
+              "reviewed_syllabus_entry_ids": [
+                164,
+                174,
+                936
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk4-unit-science-technology",
+          "sequence": 6,
+          "title": "Science & Technology",
+          "placements": [
+            {
+              "placement_id": "hsk4-topic-hsk4-science-and-technology",
+              "lesson_id": "topic-hsk4-science-and-technology",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "science-technology"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1118,
+                1119,
+                1216,
+                1299,
+                1329,
+                1424,
+                1425,
+                1766,
+                1768,
+                1799,
+                1823,
+                1846
+              ],
+              "reviewed_syllabus_entry_ids": [
+                595,
+                653,
+                873
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk4-unit-society-government-law",
+          "sequence": 7,
+          "title": "Society, Government & Law",
+          "placements": [
+            {
+              "placement_id": "hsk4-topic-hsk4-society-law-and-rules",
+              "lesson_id": "topic-hsk4-society-law-and-rules",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "society-government-law"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1004,
+                1187,
+                1188,
+                1253,
+                1278,
+                1280,
+                1394,
+                1512,
+                1639,
+                1643,
+                1667,
+                1912,
+                1936
+              ],
+              "reviewed_syllabus_entry_ids": [
+                505,
+                658,
+                674
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk4-unit-communication-social",
+          "sequence": 8,
+          "title": "Communication & Social Language",
+          "placements": [
+            {
+              "placement_id": "hsk4-topic-hsk4-expressing-and-discussing",
+              "lesson_id": "topic-hsk4-expressing-and-discussing",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "communication-social"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1035,
+                1037,
+                1111,
+                1113,
+                1117,
+                1120,
+                1144,
+                1172,
+                1186,
+                1192,
+                1233,
+                1265,
+                1276,
+                1287,
+                1307,
+                1308,
+                1352
+              ],
+              "reviewed_syllabus_entry_ids": [
+                682,
+                837,
+                860
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-inviting-praising-and-apologizing",
+              "lesson_id": "topic-hsk4-inviting-praising-and-apologizing",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "communication-social"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1369,
+                1386,
+                1413,
+                1470,
+                1507,
+                1550,
+                1619,
+                1630,
+                1699,
+                1700,
+                1701,
+                1718,
+                1723,
+                1727,
+                1728,
+                1731
+              ],
+              "reviewed_syllabus_entry_ids": [
+                609,
+                755,
+                989
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-advice-promises-and-messages",
+              "lesson_id": "topic-hsk4-advice-promises-and-messages",
+              "sequence": 3,
+              "role": "core",
+              "course_topic_ids": [
+                "communication-social"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1745,
+                1767,
+                1776,
+                1786,
+                1800,
+                1811,
+                1822,
+                1858,
+                1901,
+                1907,
+                1915,
+                1943,
+                1954,
+                1965,
+                1966,
+                1971
+              ],
+              "reviewed_syllabus_entry_ids": [
+                614,
+                677,
+                891
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk4-unit-school-language",
+          "sequence": 9,
+          "title": "Education & Language",
+          "placements": [
+            {
+              "placement_id": "hsk4-topic-hsk4-study-subjects-and-degrees",
+              "lesson_id": "topic-hsk4-study-subjects-and-degrees",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "school-language"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1016,
+                1017,
+                1024,
+                1028,
+                1029,
+                1034,
+                1042,
+                1098,
+                1114,
+                1157,
+                1189,
+                1201,
+                1237,
+                1257,
+                1361
+              ],
+              "reviewed_syllabus_entry_ids": [
+                559,
+                759,
+                999
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-reading-writing-and-translation",
+              "lesson_id": "topic-hsk4-reading-writing-and-translation",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "school-language"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1377,
+                1378,
+                1411,
+                1422,
+                1433,
+                1434,
+                1440,
+                1467,
+                1563,
+                1565,
+                1566,
+                1624,
+                1672,
+                1702,
+                1737
+              ],
+              "reviewed_syllabus_entry_ids": [
+                846,
+                852,
+                867
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-exams-skills-and-guidance",
+              "lesson_id": "topic-hsk4-exams-skills-and-guidance",
+              "sequence": 3,
+              "role": "core",
+              "course_topic_ids": [
+                "school-language"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1777,
+                1778,
+                1815,
+                1837,
+                1838,
+                1847,
+                1898,
+                1899,
+                1910,
+                1945,
+                1961,
+                1978,
+                1982,
+                1984,
+                1994
+              ],
+              "reviewed_syllabus_entry_ids": [
+                523,
+                634,
+                738
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk4-unit-time-calendar",
+          "sequence": 10,
+          "title": "Time & Calendar",
+          "placements": [
+            {
+              "placement_id": "hsk4-topic-hsk4-past-present-and-future",
+              "lesson_id": "topic-hsk4-past-present-and-future",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "time-calendar"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1007,
+                1100,
+                1136,
+                1140,
+                1285,
+                1325,
+                1348,
+                1357,
+                1380,
+                1382,
+                1387,
+                1450,
+                1451,
+                1457,
+                1511,
+                1513,
+                1520,
+                1535,
+                1557,
+                1578,
+                1618
+              ],
+              "reviewed_syllabus_entry_ids": [
+                625,
+                696,
+                986
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-timing-pace-and-duration",
+              "lesson_id": "topic-hsk4-timing-pace-and-duration",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "time-calendar"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1620,
+                1621,
+                1659,
+                1669,
+                1690,
+                1730,
+                1746,
+                1748,
+                1756,
+                1764,
+                1769,
+                1863,
+                1864,
+                1866,
+                1909,
+                1914,
+                1916,
+                1919,
+                1958,
+                1977
+              ],
+              "reviewed_syllabus_entry_ids": [
+                561,
+                795,
+                994
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk4-unit-numbers-quantities",
+          "sequence": 11,
+          "title": "Numbers & Quantities",
+          "placements": [
+            {
+              "placement_id": "hsk4-topic-hsk4-classifiers-and-measures",
+              "lesson_id": "topic-hsk4-classifiers-and-measures",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "numbers-quantities"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1023,
+                1047,
+                1055,
+                1056,
+                1073,
+                1074,
+                1125,
+                1142,
+                1152,
+                1179,
+                1181,
+                1203,
+                1208,
+                1240,
+                1248,
+                1254
+              ],
+              "reviewed_syllabus_entry_ids": [
+                549,
+                648,
+                967
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-amounts-ratios-and-counts",
+              "lesson_id": "topic-hsk4-amounts-ratios-and-counts",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "numbers-quantities"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1258,
+                1262,
+                1389,
+                1426,
+                1430,
+                1468,
+                1472,
+                1473,
+                1536,
+                1554,
+                1555,
+                1564,
+                1574,
+                1599,
+                1600,
+                1611
+              ],
+              "reviewed_syllabus_entry_ids": [
+                648,
+                716,
+                925
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-order-range-and-totals",
+              "lesson_id": "topic-hsk4-order-range-and-totals",
+              "sequence": 3,
+              "role": "core",
+              "course_topic_ids": [
+                "numbers-quantities"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1636,
+                1637,
+                1640,
+                1681,
+                1692,
+                1693,
+                1694,
+                1713,
+                1714,
+                1722,
+                1810,
+                1836,
+                1868,
+                1990,
+                1997
+              ],
+              "reviewed_syllabus_entry_ids": [
+                573,
+                931,
+                934
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk4-unit-food-drink",
+          "sequence": 12,
+          "title": "Food, Drinks & Meals",
+          "placements": [
+            {
+              "placement_id": "hsk4-topic-hsk4-ingredients-flavors-and-cooking",
+              "lesson_id": "topic-hsk4-ingredients-flavors-and-cooking",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "food-drink"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1009,
+                1038,
+                1064,
+                1067,
+                1094,
+                1281,
+                1441,
+                1442,
+                1449,
+                1478,
+                1495,
+                1504,
+                1559,
+                1560,
+                1573,
+                1583,
+                1663
+              ],
+              "reviewed_syllabus_entry_ids": [
+                545,
+                720,
+                938
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-meals-drinks-and-dining",
+              "lesson_id": "topic-hsk4-meals-drinks-and-dining",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "food-drink"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1664,
+                1665,
+                1706,
+                1707,
+                1720,
+                1773,
+                1774,
+                1785,
+                1788,
+                1796,
+                1806,
+                1812,
+                1848,
+                1887,
+                1908,
+                1918,
+                1957
+              ],
+              "reviewed_syllabus_entry_ids": [
+                553,
+                855,
+                905
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk4-unit-home-objects",
+          "sequence": 13,
+          "title": "Home, Clothing & Objects",
+          "placements": [
+            {
+              "placement_id": "hsk4-topic-hsk4-home-furniture-and-spaces",
+              "lesson_id": "topic-hsk4-home-furniture-and-spaces",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "home-objects"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1021,
+                1033,
+                1066,
+                1093,
+                1095,
+                1096,
+                1137,
+                1268,
+                1341,
+                1432,
+                1498,
+                1546
+              ],
+              "reviewed_syllabus_entry_ids": [
+                509,
+                623,
+                879
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-clothing-and-everyday-objects",
+              "lesson_id": "topic-hsk4-clothing-and-everyday-objects",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "home-objects"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1132,
+                1133,
+                1294,
+                1406,
+                1497,
+                1499,
+                1547,
+                1552,
+                1679,
+                1705,
+                1749,
+                1759,
+                1761,
+                1849,
+                1860,
+                1952,
+                1998
+              ],
+              "reviewed_syllabus_entry_ids": [
+                558,
+                796,
+                901
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk4-unit-places-directions",
+          "sequence": 14,
+          "title": "Places, Position & Direction",
+          "placements": [
+            {
+              "placement_id": "hsk4-topic-hsk4-geography-and-public-places",
+              "lesson_id": "topic-hsk4-geography-and-public-places",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "places-directions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1022,
+                1080,
+                1107,
+                1156,
+                1165,
+                1343,
+                1371,
+                1381,
+                1400,
+                1401,
+                1524,
+                1537,
+                1593,
+                1650,
+                1671,
+                1682,
+                1787,
+                1842
+              ],
+              "reviewed_syllabus_entry_ids": [
+                560,
+                658,
+                865
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-positions-and-distances",
+              "lesson_id": "topic-hsk4-positions-and-distances",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "places-directions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1089,
+                1127,
+                1153,
+                1154,
+                1177,
+                1245,
+                1392,
+                1415,
+                1456,
+                1528,
+                1577,
+                1581,
+                1601,
+                1623,
+                1658,
+                1850,
+                1905,
+                1963
+              ],
+              "reviewed_syllabus_entry_ids": [
+                633,
+                763,
+                982
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk4-unit-travel-transport",
+          "sequence": 15,
+          "title": "Travel & Transport",
+          "placements": [
+            {
+              "placement_id": "hsk4-topic-hsk4-flights-trains-and-bookings",
+              "lesson_id": "topic-hsk4-flights-trains-and-bookings",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "travel-transport"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1062,
+                1075,
+                1076,
+                1081,
+                1082,
+                1083,
+                1091,
+                1123,
+                1138,
+                1143,
+                1146,
+                1159,
+                1166,
+                1169,
+                1171,
+                1238,
+                1255
+              ],
+              "reviewed_syllabus_entry_ids": [
+                562,
+                644,
+                699
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-roads-traffic-and-sightseeing",
+              "lesson_id": "topic-hsk4-roads-traffic-and-sightseeing",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "travel-transport"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1289,
+                1306,
+                1340,
+                1365,
+                1370,
+                1487,
+                1488,
+                1489,
+                1490,
+                1519,
+                1576,
+                1625,
+                1704,
+                1740,
+                1741,
+                1760,
+                1972
+              ],
+              "reviewed_syllabus_entry_ids": [
+                533,
+                802,
+                909
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk4-unit-daily-actions",
+          "sequence": 16,
+          "title": "Daily Actions & Activities",
+          "placements": [
+            {
+              "placement_id": "hsk4-topic-hsk4-hand-and-body-actions",
+              "lesson_id": "topic-hsk4-hand-and-body-actions",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "daily-actions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1018,
+                1020,
+                1059,
+                1141,
+                1158,
+                1162,
+                1222,
+                1225,
+                1409,
+                1410,
+                1412,
+                1448,
+                1493,
+                1542,
+                1544
+              ],
+              "reviewed_syllabus_entry_ids": [
+                508,
+                624,
+                966
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-handling-and-moving-objects",
+              "lesson_id": "topic-hsk4-handling-and-moving-objects",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "daily-actions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1580,
+                1595,
+                1615,
+                1684,
+                1715,
+                1716,
+                1726,
+                1755,
+                1758,
+                1789,
+                1839,
+                1925,
+                1930,
+                1970,
+                1974
+              ],
+              "reviewed_syllabus_entry_ids": [
+                571,
+                652,
+                941
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-changes-growth-and-results",
+              "lesson_id": "topic-hsk4-changes-growth-and-results",
+              "sequence": 3,
+              "role": "core",
+              "course_topic_ids": [
+                "daily-actions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1071,
+                1112,
+                1161,
+                1185,
+                1218,
+                1332,
+                1335,
+                1336,
+                1349,
+                1350,
+                1351,
+                1362,
+                1363,
+                1393
+              ],
+              "reviewed_syllabus_entry_ids": [
+                525,
+                622,
+                860
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-progress-reduction-and-repair",
+              "lesson_id": "topic-hsk4-progress-reduction-and-repair",
+              "sequence": 4,
+              "role": "core",
+              "course_topic_ids": [
+                "daily-actions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1596,
+                1646,
+                1666,
+                1676,
+                1735,
+                1739,
+                1742,
+                1793,
+                1872,
+                1917,
+                1921,
+                1922,
+                1959
+              ],
+              "reviewed_syllabus_entry_ids": [
+                580,
+                745,
+                922
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-organizing-and-preparing",
+              "lesson_id": "topic-hsk4-organizing-and-preparing",
+              "sequence": 5,
+              "role": "core",
+              "course_topic_ids": [
+                "daily-actions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1014,
+                1015,
+                1036,
+                1060,
+                1068,
+                1069,
+                1108,
+                1109,
+                1130,
+                1135,
+                1164,
+                1197,
+                1202,
+                1207,
+                1221,
+                1263,
+                1272,
+                1277,
+                1309,
+                1311,
+                1312,
+                1317
+              ],
+              "reviewed_syllabus_entry_ids": [
+                502,
+                661,
+                888
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-effort-habits-and-choice",
+              "lesson_id": "topic-hsk4-effort-habits-and-choice",
+              "sequence": 6,
+              "role": "core",
+              "course_topic_ids": [
+                "daily-actions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1320,
+                1333,
+                1337,
+                1339,
+                1367,
+                1373,
+                1379,
+                1383,
+                1397,
+                1416,
+                1417,
+                1423,
+                1435,
+                1439,
+                1453,
+                1475,
+                1479,
+                1482,
+                1483,
+                1484,
+                1486,
+                1509
+              ],
+              "reviewed_syllabus_entry_ids": [
+                514,
+                650,
+                961
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-starting-continuing-and-stopping",
+              "lesson_id": "topic-hsk4-starting-continuing-and-stopping",
+              "sequence": 7,
+              "role": "core",
+              "course_topic_ids": [
+                "daily-actions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1527,
+                1538,
+                1543,
+                1549,
+                1558,
+                1569,
+                1597,
+                1603,
+                1605,
+                1622,
+                1626,
+                1627,
+                1632,
+                1651,
+                1668,
+                1675,
+                1687,
+                1689,
+                1703,
+                1708,
+                1729
+              ],
+              "reviewed_syllabus_entry_ids": [
+                509,
+                692,
+                871
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-everyday-interactions-and-use",
+              "lesson_id": "topic-hsk4-everyday-interactions-and-use",
+              "sequence": 8,
+              "role": "core",
+              "course_topic_ids": [
+                "daily-actions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1743,
+                1744,
+                1757,
+                1763,
+                1779,
+                1790,
+                1798,
+                1802,
+                1808,
+                1834,
+                1835,
+                1856,
+                1893,
+                1903,
+                1906,
+                1947,
+                1948,
+                1953,
+                1962,
+                1989,
+                2000
+              ],
+              "reviewed_syllabus_entry_ids": [
+                533,
+                738,
+                976
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk4-unit-health-wellbeing",
+          "sequence": 17,
+          "title": "Health & Wellbeing",
+          "placements": [
+            {
+              "placement_id": "hsk4-topic-hsk4-body-symptoms-and-care",
+              "lesson_id": "topic-hsk4-body-symptoms-and-care",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "health-wellbeing"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1027,
+                1122,
+                1131,
+                1170,
+                1198,
+                1241,
+                1288,
+                1301,
+                1353,
+                1354,
+                1427,
+                1428,
+                1461,
+                1464,
+                1551,
+                1602
+              ],
+              "reviewed_syllabus_entry_ids": [
+                656,
+                783,
+                899
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-fitness-rest-and-recovery",
+              "lesson_id": "topic-hsk4-fitness-rest-and-recovery",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "health-wellbeing"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1642,
+                1648,
+                1685,
+                1721,
+                1732,
+                1733,
+                1734,
+                1750,
+                1751,
+                1772,
+                1818,
+                1819,
+                1827,
+                1840,
+                1841
+              ],
+              "reviewed_syllabus_entry_ids": [
+                572,
+                709,
+                987
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk4-unit-animals-weather",
+          "sequence": 18,
+          "title": "Animals & Weather",
+          "placements": [
+            {
+              "placement_id": "hsk4-topic-hsk4-weather-climate-and-wildlife",
+              "lesson_id": "topic-hsk4-weather-climate-and-wildlife",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "animals-weather"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1097,
+                1151,
+                1239,
+                1274,
+                1314,
+                1366,
+                1447,
+                1455,
+                1570,
+                1571,
+                1572,
+                1775,
+                1833,
+                1843,
+                1911
+              ],
+              "reviewed_syllabus_entry_ids": [
+                588,
+                761,
+                882
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-nature-earth-and-ecology",
+              "lesson_id": "topic-hsk4-nature-earth-and-ecology",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "animals-weather"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1129,
+                1155,
+                1205,
+                1283,
+                1305,
+                1355,
+                1402,
+                1437,
+                1502,
+                1628,
+                1691,
+                1754,
+                1780,
+                1795,
+                1826,
+                1855,
+                1862,
+                1950,
+                1981
+              ],
+              "reviewed_syllabus_entry_ids": [
+                515,
+                796,
+                949
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk4-unit-leisure-media",
+          "sequence": 19,
+          "title": "Leisure, Music & Media",
+          "placements": [
+            {
+              "placement_id": "hsk4-topic-hsk4-sports-and-recreation",
+              "lesson_id": "topic-hsk4-sports-and-recreation",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "leisure-media"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1063,
+                1065,
+                1115,
+                1126,
+                1173,
+                1256,
+                1404,
+                1545,
+                1556,
+                1591,
+                1592,
+                1874,
+                1875
+              ],
+              "reviewed_syllabus_entry_ids": [
+                507,
+                742,
+                859
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-arts-film-and-performance",
+              "lesson_id": "topic-hsk4-arts-film-and-performance",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "leisure-media"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1235,
+                1242,
+                1270,
+                1302,
+                1395,
+                1414,
+                1585,
+                1719,
+                1851,
+                1852,
+                1853,
+                1854,
+                1869,
+                1992
+              ],
+              "reviewed_syllabus_entry_ids": [
+                527,
+                670,
+                916
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-books-media-and-hobbies",
+              "lesson_id": "topic-hsk4-books-media-and-hobbies",
+              "sequence": 3,
+              "role": "core",
+              "course_topic_ids": [
+                "leisure-media"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1041,
+                1160,
+                1271,
+                1275,
+                1359,
+                1418,
+                1419,
+                1590,
+                1673,
+                1680,
+                1752,
+                1753,
+                1814,
+                1816,
+                1888,
+                1913
+              ],
+              "reviewed_syllabus_entry_ids": [
+                626,
+                751,
+                902
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk4-unit-qualities-feelings",
+          "sequence": 20,
+          "title": "Qualities, Feelings & Evaluation",
+          "placements": [
+            {
+              "placement_id": "hsk4-topic-hsk4-physical-properties-and-states",
+              "lesson_id": "topic-hsk4-physical-properties-and-states",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "qualities-feelings"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1105,
+                1149,
+                1220,
+                1297,
+                1436,
+                1471,
+                1474,
+                1496,
+                1587,
+                1644,
+                1791,
+                1794
+              ],
+              "reviewed_syllabus_entry_ids": [
+                517,
+                687,
+                811
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-positive-feelings-and-attitudes",
+              "lesson_id": "topic-hsk4-positive-feelings-and-attitudes",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "qualities-feelings"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1145,
+                1190,
+                1191,
+                1228,
+                1229,
+                1230,
+                1231,
+                1232,
+                1284,
+                1296,
+                1303,
+                1324,
+                1372
+              ],
+              "reviewed_syllabus_entry_ids": [
+                522,
+                694,
+                941
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-stress-surprise-and-moods",
+              "lesson_id": "topic-hsk4-stress-surprise-and-moods",
+              "sequence": 3,
+              "role": "core",
+              "course_topic_ids": [
+                "qualities-feelings"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1391,
+                1454,
+                1526,
+                1629,
+                1654,
+                1717,
+                1724,
+                1801,
+                1820,
+                1825,
+                1828,
+                1896,
+                1983
+              ],
+              "reviewed_syllabus_entry_ids": [
+                526,
+                718,
+                955
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-evaluating-quality-and-value",
+              "lesson_id": "topic-hsk4-evaluating-quality-and-value",
+              "sequence": 4,
+              "role": "core",
+              "course_topic_ids": [
+                "qualities-feelings"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1013,
+                1079,
+                1110,
+                1204,
+                1217,
+                1292,
+                1293,
+                1399,
+                1429,
+                1431,
+                1446,
+                1465,
+                1485,
+                1500,
+                1501
+              ],
+              "reviewed_syllabus_entry_ids": [
+                504,
+                678,
+                926
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-suitability-accuracy-and-merit",
+              "lesson_id": "topic-hsk4-suitability-accuracy-and-merit",
+              "sequence": 5,
+              "role": "core",
+              "course_topic_ids": [
+                "qualities-feelings"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1503,
+                1562,
+                1588,
+                1821,
+                1844,
+                1845,
+                1882,
+                1892,
+                1931,
+                1933,
+                1934,
+                1967,
+                1975,
+                1976
+              ],
+              "reviewed_syllabus_entry_ids": [
+                501,
+                619,
+                983
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-character-traits-and-manners",
+              "lesson_id": "topic-hsk4-character-traits-and-manners",
+              "sequence": 6,
+              "role": "core",
+              "course_topic_ids": [
+                "qualities-feelings"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1019,
+                1025,
+                1026,
+                1044,
+                1053,
+                1070,
+                1084,
+                1085,
+                1106,
+                1182,
+                1226,
+                1259,
+                1286,
+                1291,
+                1313,
+                1319,
+                1321,
+                1345,
+                1444,
+                1445,
+                1452
+              ],
+              "reviewed_syllabus_entry_ids": [
+                506,
+                654,
+                967
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-degree-complexity-and-order",
+              "lesson_id": "topic-hsk4-degree-complexity-and-order",
+              "sequence": 7,
+              "role": "core",
+              "course_topic_ids": [
+                "qualities-feelings"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1459,
+                1460,
+                1463,
+                1492,
+                1494,
+                1505,
+                1521,
+                1530,
+                1540,
+                1553,
+                1561,
+                1579,
+                1582,
+                1598,
+                1609,
+                1635,
+                1647,
+                1662,
+                1688,
+                1695,
+                1697
+              ],
+              "reviewed_syllabus_entry_ids": [
+                505,
+                675,
+                914
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-situations-and-impressions",
+              "lesson_id": "topic-hsk4-situations-and-impressions",
+              "sequence": 8,
+              "role": "core",
+              "course_topic_ids": [
+                "qualities-feelings"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1747,
+                1762,
+                1770,
+                1783,
+                1792,
+                1803,
+                1805,
+                1807,
+                1809,
+                1824,
+                1831,
+                1873,
+                1878,
+                1883,
+                1889,
+                1927,
+                1928,
+                1929,
+                1932,
+                1946,
+                1979
+              ],
+              "reviewed_syllabus_entry_ids": [
+                508,
+                639,
+                954
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk4-unit-abstract-concepts",
+          "sequence": 21,
+          "title": "Abstract & General Concepts",
+          "placements": [
+            {
+              "placement_id": "hsk4-topic-hsk4-ideas-reasons-and-meaning",
+              "lesson_id": "topic-hsk4-ideas-reasons-and-meaning",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "abstract-concepts"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1005,
+                1032,
+                1057,
+                1061,
+                1077,
+                1078,
+                1090,
+                1167,
+                1193,
+                1194,
+                1219,
+                1269,
+                1282,
+                1290,
+                1304,
+                1316,
+                1318,
+                1323,
+                1327
+              ],
+              "reviewed_syllabus_entry_ids": [
+                503,
+                735,
+                920
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-plans-goals-and-situations",
+              "lesson_id": "topic-hsk4-plans-goals-and-situations",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "abstract-concepts"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1384,
+                1398,
+                1420,
+                1421,
+                1462,
+                1506,
+                1517,
+                1518,
+                1529,
+                1533,
+                1548,
+                1589,
+                1594,
+                1604,
+                1610,
+                1652,
+                1653,
+                1660
+              ],
+              "reviewed_syllabus_entry_ids": [
+                558,
+                703,
+                945
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-culture-values-and-outcomes",
+              "lesson_id": "topic-hsk4-culture-values-and-outcomes",
+              "sequence": 3,
+              "role": "core",
+              "course_topic_ids": [
+                "abstract-concepts"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1698,
+                1725,
+                1736,
+                1817,
+                1857,
+                1870,
+                1881,
+                1900,
+                1902,
+                1935,
+                1937,
+                1960,
+                1964,
+                1985,
+                1987,
+                1988,
+                1995,
+                1999
+              ],
+              "reviewed_syllabus_entry_ids": [
+                573,
+                732,
+                919
+              ],
+              "prerequisite_lesson_ids": []
+            }
+          ]
+        },
+        {
+          "unit_id": "hsk4-unit-grammar-functions",
+          "sequence": 22,
+          "title": "Grammar & Function Words",
+          "placements": [
+            {
+              "placement_id": "hsk4-topic-hsk4-conjunctions-and-contrast",
+              "lesson_id": "topic-hsk4-conjunctions-and-contrast",
+              "sequence": 1,
+              "role": "core",
+              "course_topic_ids": [
+                "grammar-functions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1001,
+                1006,
+                1008,
+                1031,
+                1039,
+                1040,
+                1043,
+                1045,
+                1046,
+                1048,
+                1049,
+                1050,
+                1051,
+                1052,
+                1054,
+                1086,
+                1087,
+                1099,
+                1101
+              ],
+              "reviewed_syllabus_entry_ids": [
+                500,
+                610,
+                887
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-cause-effect-and-conditions",
+              "lesson_id": "topic-hsk4-cause-effect-and-conditions",
+              "sequence": 2,
+              "role": "core",
+              "course_topic_ids": [
+                "grammar-functions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1102,
+                1103,
+                1104,
+                1124,
+                1128,
+                1139,
+                1147,
+                1148,
+                1178,
+                1180,
+                1184,
+                1206,
+                1223,
+                1224,
+                1227,
+                1244,
+                1246,
+                1247,
+                1249
+              ],
+              "reviewed_syllabus_entry_ids": [
+                550,
+                667,
+                891
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-adverbs-of-degree-and-scope",
+              "lesson_id": "topic-hsk4-adverbs-of-degree-and-scope",
+              "sequence": 3,
+              "role": "core",
+              "course_topic_ids": [
+                "grammar-functions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1266,
+                1298,
+                1300,
+                1322,
+                1326,
+                1330,
+                1331,
+                1338,
+                1356,
+                1358,
+                1388,
+                1390,
+                1405,
+                1407,
+                1408,
+                1438,
+                1458,
+                1466,
+                1469
+              ],
+              "reviewed_syllabus_entry_ids": [
+                518,
+                706,
+                978
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-adverbs-of-attitude-and-focus",
+              "lesson_id": "topic-hsk4-adverbs-of-attitude-and-focus",
+              "sequence": 4,
+              "role": "core",
+              "course_topic_ids": [
+                "grammar-functions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1480,
+                1481,
+                1525,
+                1531,
+                1532,
+                1534,
+                1541,
+                1567,
+                1575,
+                1606,
+                1607,
+                1608,
+                1613,
+                1616,
+                1617,
+                1633,
+                1634,
+                1645,
+                1657
+              ],
+              "reviewed_syllabus_entry_ids": [
+                513,
+                681,
+                950
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-prepositions-and-particles",
+              "lesson_id": "topic-hsk4-prepositions-and-particles",
+              "sequence": 5,
+              "role": "core",
+              "course_topic_ids": [
+                "grammar-functions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1661,
+                1674,
+                1683,
+                1696,
+                1709,
+                1710,
+                1771,
+                1781,
+                1782,
+                1784,
+                1804,
+                1829,
+                1859,
+                1861,
+                1865,
+                1867,
+                1871,
+                1877,
+                1879
+              ],
+              "reviewed_syllabus_entry_ids": [
+                544,
+                712,
+                974
+              ],
+              "prerequisite_lesson_ids": []
+            },
+            {
+              "placement_id": "hsk4-topic-hsk4-modals-and-discourse-markers",
+              "lesson_id": "topic-hsk4-modals-and-discourse-markers",
+              "sequence": 6,
+              "role": "core",
+              "course_topic_ids": [
+                "grammar-functions"
+              ],
+              "introduced_syllabus_entry_ids": [
+                1880,
+                1884,
+                1885,
+                1886,
+                1894,
+                1895,
+                1897,
+                1924,
+                1926,
+                1938,
+                1939,
+                1940,
+                1941,
+                1942,
+                1951,
+                1955,
+                1968,
+                1980,
+                1993
+              ],
+              "reviewed_syllabus_entry_ids": [
+                510,
+                740,
+                991
               ],
               "prerequisite_lesson_ids": []
             }

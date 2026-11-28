@@ -1,0 +1,1586 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-classifiers-and-measures",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Classifiers & Physical Measures",
+    "subtitle": "Classifiers for films, meals, pictures, and comparisons",
+    "description": "Use HSK 4 classifiers and quantity comparisons such as 部, 场, 顿, 份, 幅, 倍, 超过, 高于, and 低于.",
+    "slug": "hsk4-classifiers-and-measures"
+  },
+  "classification": {
+    "primary_topic_id": "numbers-quantities",
+    "topic_ids": [
+      "numbers-quantities"
+    ],
+    "tags": [
+      "classifiers",
+      "quantities",
+      "comparisons"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Use specialized classifiers: 部, 场, 道, 顿, 份, 幅, and 公里.",
+    "Compare quantities and levels: 倍, 超过, 高于, and 低于.",
+    "Express abundance and variety: 大量, 多数, 各种, 步, and 不够."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "举": "Characters:举",
+    "之": "Characters:之",
+    "九": "Characters:九",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "二": "Characters:二",
+    "于": "Characters:于",
+    "五": "Characters:五",
+    "人": "Characters:人",
+    "亿": "Characters:亿",
+    "今": "Characters:今",
+    "他": "Characters:他",
+    "们": "Characters:们",
+    "份": "Characters:份",
+    "众": "Characters:众",
+    "会": "Characters:会",
+    "低": "Characters:低",
+    "住": "Characters:住",
+    "你": "Characters:你",
+    "倍": "Characters:倍",
+    "做": "Characters:做",
+    "元": "Characters:元",
+    "入": "Characters:入",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "其": "Characters:其",
+    "再": "Characters:再",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "别": "Characters:别",
+    "前": "Characters:前",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "十": "Characters:十",
+    "午": "Characters:午",
+    "厅": "Characters:厅",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "司": "Characters:司",
+    "吃": "Characters:吃",
+    "各": "Characters:各",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "哈": "Characters:哈",
+    "哪": "Characters:哪",
+    "商": "Characters:商",
+    "啊": "Characters:啊",
+    "喜": "Characters:喜",
+    "四": "Characters:四",
+    "图": "Characters:图",
+    "在": "Characters:在",
+    "场": "Characters:场",
+    "城": "Characters:城",
+    "备": "Characters:备",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "好": "Characters:好",
+    "子": "Characters:子",
+    "学": "Characters:学",
+    "完": "Characters:完",
+    "客": "Characters:客",
+    "室": "Characters:室",
+    "家": "Characters:家",
+    "少": "Characters:少",
+    "层": "Characters:层",
+    "屋": "Characters:屋",
+    "展": "Characters:展",
+    "差": "Characters:差",
+    "市": "Characters:市",
+    "师": "Characters:师",
+    "带": "Characters:带",
+    "幅": "Characters:幅",
+    "年": "Characters:年",
+    "店": "Characters:店",
+    "度": "Characters:度",
+    "座": "Characters:座",
+    "张": "Characters:张",
+    "影": "Characters:影",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "志": "Characters:志",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "愿": "Characters:愿",
+    "我": "Characters:我",
+    "房": "Characters:房",
+    "报": "Characters:报",
+    "拉": "Characters:拉",
+    "择": "Characters:择",
+    "挂": "Characters:挂",
+    "摄": "Characters:摄",
+    "收": "Characters:收",
+    "故": "Characters:故",
+    "教": "Characters:教",
+    "数": "Characters:数",
+    "料": "Characters:料",
+    "斤": "Characters:斤",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "材": "Characters:材",
+    "来": "Characters:来",
+    "松": "Characters:松",
+    "果": "Characters:果",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "案": "Characters:案",
+    "桌": "Characters:桌",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "步": "Characters:步",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "氏": "Characters:氏",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "沿": "Characters:沿",
+    "活": "Characters:活",
+    "温": "Characters:温",
+    "游": "Characters:游",
+    "炒": "Characters:炒",
+    "点": "Characters:点",
+    "照": "Characters:照",
+    "片": "Characters:片",
+    "物": "Characters:物",
+    "特": "Characters:特",
+    "率": "Characters:率",
+    "班": "Characters:班",
+    "生": "Characters:生",
+    "电": "Characters:电",
+    "画": "Characters:画",
+    "百": "Characters:百",
+    "的": "Characters:的",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "票": "Characters:票",
+    "离": "Characters:离",
+    "秋": "Characters:秋",
+    "种": "Characters:种",
+    "积": "Characters:积",
+    "程": "Characters:程",
+    "答": "Characters:答",
+    "算": "Characters:算",
+    "纸": "Characters:纸",
+    "给": "Characters:给",
+    "网": "Characters:网",
+    "老": "Characters:老",
+    "者": "Characters:者",
+    "色": "Characters:色",
+    "苹": "Characters:苹",
+    "行": "Characters:行",
+    "要": "Characters:要",
+    "观": "Characters:观",
+    "览": "Characters:览",
+    "讲": "Characters:讲",
+    "评": "Characters:评",
+    "说": "Characters:说",
+    "赛": "Characters:赛",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "超": "Characters:超",
+    "车": "Characters:车",
+    "轻": "Characters:轻",
+    "过": "Characters:过",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "选": "Characters:选",
+    "途": "Characters:途",
+    "道": "Characters:道",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "量": "Characters:量",
+    "钱": "Characters:钱",
+    "错": "Characters:错",
+    "间": "Characters:间",
+    "附": "Characters:附",
+    "零": "Characters:零",
+    "需": "Characters:需",
+    "面": "Characters:面",
+    "顿": "Characters:顿",
+    "题": "Characters:题",
+    "颜": "Characters:颜",
+    "食": "Characters:食",
+    "餐": "Characters:餐",
+    "饭": "Characters:饭",
+    "饮": "Characters:饮",
+    "馆": "Characters:馆",
+    "香": "Characters:香",
+    "马": "Characters:马",
+    "骑": "Characters:骑",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "HSK 4 classifiers, distance units, and quantitative comparison verbs.",
+      "focus": "Use 倍 (\"times / -fold\") for multiples, and 高于 / 低于 / 超过 for comparing numbers."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1023",
+          "hanzi": "倍",
+          "pinyin": "bèi",
+          "meaning_en": "times; fold",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1023-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "大了两倍吗？",
+              "pinyin": "Dà le liǎng bèi ma?",
+              "english": "Is it twice as big?",
+              "teaching_note": "Short Anki-focused spoken use of 倍; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1023-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "今年的收入是去年的两倍。",
+              "pinyin": "Jīnnián de shōurù shì qùnián de liǎng bèi.",
+              "english": "This year's income is twice last year's.",
+              "teaching_note": "Plain descriptive or narrative use of 倍; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1023
+            }
+          ]
+        },
+        {
+          "id": "w-1047",
+          "hanzi": "不够",
+          "pinyin": "búgòu",
+          "meaning_en": "not enough",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adverb"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1047-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "时间不够！",
+              "pinyin": "Shíjiān búgòu!",
+              "english": "There isn't enough time!",
+              "teaching_note": "Short Anki-focused spoken use of 不够; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1047-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "今天带的钱不够。",
+              "pinyin": "Jīntiān dài de qián búgòu.",
+              "english": "I didn't bring enough money today.",
+              "teaching_note": "Plain descriptive or narrative use of 不够; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1047
+            }
+          ]
+        },
+        {
+          "id": "w-1055",
+          "hanzi": "步",
+          "pinyin": "bù",
+          "meaning_en": "step; pace",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1055-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "再走一步！",
+              "pinyin": "Zài zǒu yí bù!",
+              "english": "Take one more step!",
+              "teaching_note": "Short Anki-focused spoken use of 步; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1055-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他向前走了两步。",
+              "pinyin": "Tā xiàng qián zǒu le liǎng bù.",
+              "english": "He took two steps forward.",
+              "teaching_note": "Plain descriptive or narrative use of 步; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1055
+            }
+          ]
+        },
+        {
+          "id": "w-1056",
+          "hanzi": "部",
+          "pinyin": "bù",
+          "meaning_en": "part; classifier for films/books",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1056-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是哪一部电影？",
+              "pinyin": "Zhè shì nǎ yí bù diànyǐng?",
+              "english": "Which movie is this?",
+              "teaching_note": "Short Anki-focused spoken use of 部; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1056-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这部电影讲了一个故事。",
+              "pinyin": "Zhè bù diànyǐng jiǎng le yí ge gùshi.",
+              "english": "This film tells a story.",
+              "teaching_note": "Plain descriptive or narrative use of 部; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1056
+            }
+          ]
+        },
+        {
+          "id": "w-1073",
+          "hanzi": "场",
+          "pinyin": "chǎng",
+          "meaning_en": "classifier for events",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1073-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今天有一场比赛吗？",
+              "pinyin": "Jīntiān yǒu yì chǎng bǐsài ma?",
+              "english": "Is there a match today?",
+              "teaching_note": "Short Anki-focused spoken use of 场; editorial revision, not independently native-certified."
+            },
+            {
+              "id": "ex-1073-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校举行了一场晚会。",
+              "pinyin": "Xuéxiào jǔxíng le yì chǎng wǎnhuì.",
+              "english": "The school held an evening party.",
+              "teaching_note": "Plain descriptive or narrative use of 场; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1073
+            }
+          ]
+        },
+        {
+          "id": "w-1074",
+          "hanzi": "超过",
+          "pinyin": "chāoguò",
+          "meaning_en": "exceed; surpass",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1074-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "超过十个人了！",
+              "pinyin": "Chāoguò shí ge rén le!",
+              "english": "There are more than ten people!",
+              "teaching_note": "Short Anki-focused spoken use of 超过; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1074-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "今天的气温超过三十摄氏度。",
+              "pinyin": "Jīntiān de qìwēn chāoguò sān shí shèshìdù.",
+              "english": "Today's temperature exceeds thirty degrees.",
+              "teaching_note": "Plain descriptive or narrative use of 超过; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1074
+            }
+          ]
+        },
+        {
+          "id": "w-1125",
+          "hanzi": "大量",
+          "pinyin": "dàliàng",
+          "meaning_en": "large quantity; abundant",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1125-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "来了大量游客。",
+              "pinyin": "Lái le dàliàng yóukè.",
+              "english": "Many tourists have come.",
+              "teaching_note": "Short Anki-focused spoken use of 大量; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1125-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这次活动需要大量材料。",
+              "pinyin": "Zhè cì huódòng xūyào dàliàng cáiliào.",
+              "english": "This event requires a large amount of material.",
+              "teaching_note": "Plain descriptive or narrative use of 大量; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1125
+            }
+          ]
+        },
+        {
+          "id": "w-1142",
+          "hanzi": "道",
+          "pinyin": "dào",
+          "meaning_en": "road; way; classifier",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1142-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这道题会吗？",
+              "pinyin": "Zhè dào tí huì ma?",
+              "english": "Can you do this question?",
+              "teaching_note": "Short Anki-focused spoken use of 道; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1142-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师出了三道题。",
+              "pinyin": "Lǎoshī chū le sān dào tí.",
+              "english": "The teacher set three questions.",
+              "teaching_note": "Plain descriptive or narrative use of 道; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1142
+            }
+          ]
+        },
+        {
+          "id": "w-1152",
+          "hanzi": "低于",
+          "pinyin": "dīyú",
+          "meaning_en": "lower than",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1152-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "低于十元吗？",
+              "pinyin": "Dīyú shí yuán ma?",
+              "english": "Is it less than ten yuan?",
+              "teaching_note": "Short Anki-focused spoken use of 低于; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1152-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "今天气温低于昨天。",
+              "pinyin": "Jīntiān qìwēn dīyú zuótiān.",
+              "english": "Today's temperature is lower than yesterday's.",
+              "teaching_note": "Plain descriptive or narrative use of 低于; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1152
+            }
+          ]
+        },
+        {
+          "id": "w-1179",
+          "hanzi": "顿",
+          "pinyin": "dùn",
+          "meaning_en": "measure word for meals",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier",
+            "verb"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1179-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "吃一顿饭吧。",
+              "pinyin": "Chī yí dùn fàn ba.",
+              "english": "Let's have a meal.",
+              "teaching_note": "Short Anki-focused spoken use of 顿; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1179-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "今天我们一起吃了一顿午饭。",
+              "pinyin": "Jīntiān wǒmen yìqǐ chī le yí dùn wǔfàn.",
+              "english": "We ate lunch together today.",
+              "teaching_note": "Plain descriptive or narrative use of 顿; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1179
+            }
+          ]
+        },
+        {
+          "id": "w-1181",
+          "hanzi": "多数",
+          "pinyin": "duōshù",
+          "meaning_en": "most; majority",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1181-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "多数人同意吗？",
+              "pinyin": "Duōshù rén tóngyì ma?",
+              "english": "Do most people agree?",
+              "teaching_note": "Short Anki-focused spoken use of 多数; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1181-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "多数学生选择了这个答案。",
+              "pinyin": "Duōshù xuéshēng xuǎnzé le zhège dá’àn.",
+              "english": "Most students chose this answer.",
+              "teaching_note": "Plain descriptive or narrative use of 多数; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1181
+            }
+          ]
+        },
+        {
+          "id": "w-1203",
+          "hanzi": "份",
+          "pinyin": "fèn",
+          "meaning_en": "portion; copy (classifier)",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1203-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "再来一份吧。",
+              "pinyin": "Zài lái yí fèn ba.",
+              "english": "Another serving, please.",
+              "teaching_note": "Short Anki-focused spoken use of 份; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1203-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他点了两份早餐。",
+              "pinyin": "Tā diǎn le liǎng fèn zǎocān.",
+              "english": "He ordered two breakfasts.",
+              "teaching_note": "Plain descriptive or narrative use of 份; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1203
+            }
+          ]
+        },
+        {
+          "id": "w-1208",
+          "hanzi": "幅",
+          "pinyin": "fú",
+          "meaning_en": "classifier for pictures",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1208-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "一幅画多少钱？",
+              "pinyin": "Yì fú huà duōshao qián?",
+              "english": "How much is a painting?",
+              "teaching_note": "Short Anki-focused spoken use of 幅; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1208-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "教室里挂着一幅画。",
+              "pinyin": "Jiàoshì lǐ guà zhe yì fú huà.",
+              "english": "A painting hangs in the classroom.",
+              "teaching_note": "Plain descriptive or narrative use of 幅; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1208
+            }
+          ]
+        },
+        {
+          "id": "w-1240",
+          "hanzi": "高于",
+          "pinyin": "gāoyú",
+          "meaning_en": "higher than",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1240-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "高于多少？",
+              "pinyin": "Gāoyú duōshao?",
+              "english": "Higher than how much?",
+              "teaching_note": "Short Anki-focused spoken use of 高于; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1240-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "今年气温高于去年。",
+              "pinyin": "Jīnnián qìwēn gāoyú qùnián.",
+              "english": "This year's temperature is higher than last year's.",
+              "teaching_note": "Plain descriptive or narrative use of 高于; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1240
+            }
+          ]
+        },
+        {
+          "id": "w-1248",
+          "hanzi": "各种",
+          "pinyin": "gèzhǒng",
+          "meaning_en": "all sorts of",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1248-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "有各种颜色吗？",
+              "pinyin": "Yǒu gèzhǒng yánsè ma?",
+              "english": "Are there various colors?",
+              "teaching_note": "Short Anki-focused spoken use of 各种; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1248-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "商店里有各种水果。",
+              "pinyin": "Shāngdiàn lǐ yǒu gèzhǒng shuǐguǒ.",
+              "english": "The shop has all kinds of fruit.",
+              "teaching_note": "Plain descriptive or narrative use of 各种; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1248
+            }
+          ]
+        },
+        {
+          "id": "w-1254",
+          "hanzi": "公里",
+          "pinyin": "gōnglǐ",
+          "meaning_en": "kilometer",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1254-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "还有两公里！",
+              "pinyin": "Hái yǒu liǎng gōnglǐ!",
+              "english": "Two kilometers to go!",
+              "teaching_note": "Short Anki-focused spoken use of 公里; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1254-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校离这里三公里。",
+              "pinyin": "Xuéxiào lí zhèlǐ sān gōnglǐ.",
+              "english": "The school is three kilometers from here.",
+              "teaching_note": "Plain descriptive or narrative use of 公里; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1254
+            }
+          ]
+        },
+        {
+          "id": "w-0549",
+          "hanzi": "层",
+          "pinyin": "céng",
+          "meaning_en": "floor; layer; classifier",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0549-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你住在几层？",
+              "pinyin": "nǐ zhù zài jǐ céng?",
+              "english": "Which floor do you live on?",
+              "teaching_note": "Short everyday spoken use of 层."
+            },
+            {
+              "id": "ex-0549-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "教室在三层。",
+              "pinyin": "jiàoshì zài sān céng.",
+              "english": "The classroom is on the third floor.",
+              "teaching_note": "Simple descriptive or narrative use of 层."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 549
+            }
+          ]
+        },
+        {
+          "id": "w-0648",
+          "hanzi": "公斤",
+          "pinyin": "gōngjīn",
+          "meaning_en": "kilogram",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0648-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "苹果一公斤多少钱？",
+              "pinyin": "píngguǒ yì gōngjīn duōshao qián?",
+              "english": "How much is a kilo of apples?",
+              "teaching_note": "Short everyday spoken use of 公斤."
+            },
+            {
+              "id": "ex-0648-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他买了两公斤苹果。",
+              "pinyin": "tā mǎi le liǎng gōngjīn píngguǒ.",
+              "english": "He bought two kilograms of apples.",
+              "teaching_note": "Simple descriptive or narrative use of 公斤."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 648
+            }
+          ]
+        },
+        {
+          "id": "w-0967",
+          "hanzi": "张",
+          "pinyin": "zhāng",
+          "meaning_en": "sheet; piece; classifier for flat objects",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "verb",
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0967-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "给我一张纸。",
+              "pinyin": "gěi wǒ yì zhāng zhǐ.",
+              "english": "Give me a sheet of paper.",
+              "teaching_note": "Short everyday spoken use of 张."
+            },
+            {
+              "id": "ex-0967-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "桌子上有三张照片。",
+              "pinyin": "zhuōzi shàng yǒu sān zhāng zhàopiàn.",
+              "english": "There are three photos on the table.",
+              "teaching_note": "Simple descriptive or narrative use of 张."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 967
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 倍 (bèi)",
+        "explanation": "倍 (bèi) means “times; fold” (classifier).",
+        "example_id": "ex-1023-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 不够 (búgòu)",
+        "explanation": "不够 (búgòu) means “not enough” (verb).",
+        "example_id": "ex-1047-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1023-1",
+      "ex-1047-1",
+      "ex-1055-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What did the volunteers prepare along the marathon route?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "All kinds of drinks and food.",
+          "explanation": "The second paragraph says 准备了各种饮料和食物."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 部 or 幅 and 超过 or 倍.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "这部电影的票房超过十亿元，是去年那部电影的两倍。",
+          "explanation": "Use classifiers and comparison terms naturally."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which classifier is used for movies and novels?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "幅",
+              "pinyin": "fú",
+              "meaning_en": "for paintings"
+            },
+            {
+              "id": "b",
+              "hanzi": "部",
+              "pinyin": "bù",
+              "meaning_en": "for films/books"
+            },
+            {
+              "id": "c",
+              "hanzi": "顿",
+              "pinyin": "dùn",
+              "meaning_en": "for meals"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "部 is used for films, TV series, and literary works."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb means \"to be lower than\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "高于",
+              "pinyin": "gāoyú",
+              "meaning_en": "higher than"
+            },
+            {
+              "id": "b",
+              "hanzi": "低于",
+              "pinyin": "dīyú",
+              "meaning_en": "lower than"
+            },
+            {
+              "id": "c",
+              "hanzi": "超过",
+              "pinyin": "chāoguò",
+              "meaning_en": "exceed"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "低于 means lower than."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which classifier means \"times / -fold\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "倍",
+              "pinyin": "bèi",
+              "meaning_en": "times / -fold"
+            },
+            {
+              "id": "b",
+              "hanzi": "份",
+              "pinyin": "fèn",
+              "meaning_en": "portion"
+            },
+            {
+              "id": "c",
+              "hanzi": "场",
+              "pinyin": "chǎng",
+              "meaning_en": "event"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "倍 expresses multiples."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Comparing Books, Films, and Distances",
+        "context_en": "Two friends talk about a museum exhibition and a film they watched.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "昨天那场画展真不错，展出了大量名画，其中好几幅我都特别喜欢！",
+            "pinyin": "Zuótiān nà chǎng huàzhǎn zhēn búcuò, zhǎnchū le dàliàng mínghuà, qízhōng hǎo jǐ fú wǒ dōu tèbié xǐhuan!",
+            "english": "Yesterday’s art exhibition was great—it displayed a huge number of famous paintings, and I especially liked several of them!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是啊，听说观众人数超过了去年，是去年的两倍多。",
+            "pinyin": "Shì a, tīngshuō guānzhòng rénshù chāoguò le qùnián, shì qùnián de liǎng bèi duō.",
+            "english": "Yes, I heard the visitor count exceeded last year’s—over twice as many as last year."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "看完展览咱们还走了一步步算下来差不多三公里，晚上那顿饭吃得真香。",
+            "pinyin": "Kàn wán zhǎnlǎn zánmen hái zǒu le chàbuduō sān gōnglǐ, wǎnshang nà dùn fàn chī de zhēn xiāng.",
+            "english": "After the exhibition we walked about three kilometers, so that evening meal tasted delicious."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "哈哈，晚上我还看了一部好电影，大多数观众的评分都高于九分！",
+            "pinyin": "Hāhā, wǎnshang wǒ hái kàn le yí bù hǎo diànyǐng, dàduōshù guānzhòng de píngfēn dōu gāoyú jiǔ fēn!",
+            "english": "Haha, at night I also watched a great movie—the majority of viewers rated it above nine!"
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Comparing numbers with 高于 / 低于 / 超过",
+          "explanation_en": "Place 高于 (\"higher than\"), 低于 (\"lower than\"), or 超过 (\"exceed\") between two quantities or a metric and a number.",
+          "pattern_hanzi": "<Metric> + 高于 / 低于 / 超过 + <Number>",
+          "pattern_pinyin": "<Metric> + gāoyú / dīyú / chāoguò + <Number>",
+          "pattern_pseudo_translation": "<Metric> + higher than / lower than / exceeds + <Number>",
+          "examples": [
+            {
+              "hanzi": "今天的气温低于零摄氏度。",
+              "pinyin": "Jīntiān de qìwēn dīyú líng shèshìdù.",
+              "english": "Today’s temperature is below zero degrees Celsius."
+            },
+            {
+              "hanzi": "这家网店的好评率高于百分之九十五。",
+              "pinyin": "Zhè jiā wǎngdiàn de hǎopínglǜ gāoyú bǎifēnzhī jiǔshíwǔ.",
+              "english": "This online shop’s positive rating is higher than 95%."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Expressing multiples with 倍",
+          "explanation_en": "Use Number + 倍 (bèi) to say \"N times as much/many\"; 是 A 的两倍 means \"twice A\".",
+          "pattern_hanzi": "<B> + 是 + <A> + 的 + <Number> + 倍",
+          "pattern_pinyin": "<B> + shì + <A> + de + <Number> + bèi",
+          "pattern_pseudo_translation": "<B> + is + <A> + ’s + <Number> + times",
+          "examples": [
+            {
+              "hanzi": "今年参加比赛的人数是去年的三倍。",
+              "pinyin": "Jīnnián cānjiā bǐsài de rénshù shì qùnián de sān bèi.",
+              "english": "The number of participants this year is three times last year’s."
+            },
+            {
+              "hanzi": "这间屋子的面积比那间大一倍。",
+              "pinyin": "Zhè jiān wūzi de miànjī bǐ nà jiān dà yí bèi.",
+              "english": "This room’s area is twice as big as that one."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Pair nouns with their exact HSK 4 classifiers.",
+        "model": {
+          "hanzi": "我点了一份炒饭，还做了两道数学题。",
+          "pinyin": "Wǒ diǎn le yí fèn chǎofàn, hái zuò le liǎng dào shùxué tí.",
+          "english": "I ordered a portion of fried rice and also did two math problems."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say there are all kinds of books in the library.",
+            "model_answer": {
+              "hanzi": "图书馆里有各种各样的书。",
+              "pinyin": "Túshūguǎn lǐ yǒu gèzhǒng gèyàng de shū.",
+              "english": "There are all kinds of books in the library."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say this time is not enough; we need one more step.",
+            "model_answer": {
+              "hanzi": "时间不够，咱们还得再走一步。",
+              "pinyin": "Shíjiān búgòu, zánmen hái děi zài zǒu yí bù.",
+              "english": "Time isn’t enough; we still need to take one more step."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say he bought two paintings to hang in the living room.",
+            "model_answer": {
+              "hanzi": "他买了两幅画挂在客厅里。",
+              "pinyin": "Tā mǎi le liǎng fú huà guà zài kètīng lǐ.",
+              "english": "He bought two paintings to hang in the living room."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "City Marathon Day",
+        "paragraphs": [
+          {
+            "hanzi": "每年秋天，这座城市都会举办一场马拉松比赛，全程超过四十二公里。",
+            "pinyin": "Měi nián qiūtiān, zhè zuò chéngshì dōu huì jǔbàn yì chǎng mǎlāsōng bǐsài, quánchéng chāoguò sìshí’èr gōnglǐ.",
+            "english": "Every autumn, this city holds a marathon race, with a total distance exceeding 42 kilometers."
+          },
+          {
+            "hanzi": "今年报名的多数是年轻人，人数比五年前多了一倍。沿途还有大量志愿者为大家准备了各种饮料和食物。",
+            "pinyin": "Jīnnián bàomíng de duōshù shì niánqīngrén, rénshù shì wǔ nián qián de liǎng bèi. Yántú hái yǒu dàliàng zhìyuànzhě wèi dàjiā zhǔnbèi le gèzhǒng yǐnliào hé shíwù.",
+            "english": "This year the majority of registrants are young people, with the participant count double that of five years ago. Along the route, a large number of volunteers also prepared all kinds of drinks and food for everyone."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "How long is the marathon race?",
+            "answer_en": "Over 42 kilometers."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "Who makes up the majority of registrants this year?",
+            "answer_en": "Young people."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Recommend a movie or book using 部 and 超过 or 高于.",
+          "model_answer": {
+            "hanzi": "我最近看了一部很感人的电影，网上评分高于九分。",
+            "pinyin": "Wǒ zuìjìn kàn le yí bù hěn gǎnrén de diànyǐng, wǎngshàng píngfēn gāoyú jiǔ fēn.",
+            "english": "I recently watched a very moving movie; its online rating is above nine."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Describe a meal or distance using 顿 or 公里.",
+          "model_answer": {
+            "hanzi": "我家离公司五公里，我每天骑车上班，中午在附近吃一顿午饭。",
+            "pinyin": "Wǒ jiā lí gōngsī wǔ gōnglǐ, wǒ měitiān qíchē shàngbān, zhōngwǔ zài fùjìn chī yí dùn wǔfàn.",
+            "english": "My home is 5 km from the company; I bike to work daily and eat a lunch nearby at noon."
+          }
+        }
+      ],
+      "common_pitfall": "Use 部 for films/novels/machines (一部电影), 场 for events/matches/rain (一场比赛), 幅 for paintings/maps (一幅画), and 顿 for meals (一顿饭).",
+      "pronunciation_focus": "公里 (gōnglǐ) moves from first tone to third tone; 大量 (dàliàng) has two fourth tones.",
+      "review": {
+        "can_do": [
+          "Use 部, 场, 道, 顿, 份, and 幅.",
+          "Compare numbers with 倍, 超过, 高于, and 低于.",
+          "Use 大量, 多数, 各种, and 公里."
+        ],
+        "entry_ids": [
+          1023,
+          1047,
+          1055,
+          1056,
+          1073,
+          1074,
+          1125,
+          1142,
+          1152,
+          1179,
+          1181,
+          1203,
+          1208,
+          1240,
+          1248,
+          1254
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-classifiers-and-measures--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-classifiers-and-measures--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-classifiers-and-measures--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-classifiers-and-measures--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Comparing numbers with 高于 / 低于 / 超过",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-classifiers-and-measures--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Expressing multiples with 倍",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-classifiers-and-measures--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-classifiers-and-measures--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say there are all kinds of books in the library.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-classifiers-and-measures--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say this time is not enough; we need one more step.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-classifiers-and-measures--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say he bought two paintings to hang in the living room.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-classifiers-and-measures--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-classifiers-and-measures--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: How long is the marathon race?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-classifiers-and-measures--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: Who makes up the majority of registrants this year?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-classifiers-and-measures--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-classifiers-and-measures--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Recommend a movie or book using 部 and 超过 or 高于.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-classifiers-and-measures--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Describe a meal or distance using 顿 or 公里.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-classifiers-and-measures--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-classifiers-and-measures--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-classifiers-and-measures--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-classifiers-and-measures--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-classifiers-and-measures--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-classifiers-and-measures--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which classifier is used for movies and novels?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-classifiers-and-measures--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to be lower than\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-classifiers-and-measures--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which classifier means \"times / -fold\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-classifiers-and-measures--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-classifiers-and-measures--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

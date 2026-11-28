@@ -1,0 +1,1877 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-starting-continuing-and-stopping",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Starting, Continuing & Stopping",
+    "subtitle": "Digital habits, errands, walking, and suitability",
+    "description": "Talk about scanning QR codes, home delivery services, lining up, cancelling plans, and whether things fit or are lacking.",
+    "slug": "hsk4-starting-continuing-and-stopping"
+  },
+  "classification": {
+    "primary_topic_id": "daily-actions",
+    "topic_ids": [
+      "daily-actions"
+    ],
+    "tags": [
+      "errands",
+      "services",
+      "daily-life"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Use modern service and errand verbs: 扫码, 上门, 取消, 提供, and 使用.",
+    "Talk about availability and fit: 缺, 缺少, 剩, 适合, 熟悉, and 算.",
+    "Handle daily actions and feelings: 难忘, 弄, 排, 陪, 破, 起到, 入, 散步, 输, and 死."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "且": "Characters:且",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "临": "Characters:临",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "二": "Characters:二",
+    "于": "Characters:于",
+    "些": "Characters:些",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "付": "Characters:付",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "休": "Characters:休",
+    "会": "Characters:会",
+    "但": "Characters:但",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "供": "Characters:供",
+    "依": "Characters:依",
+    "便": "Characters:便",
+    "修": "Characters:修",
+    "候": "Characters:候",
+    "健": "Characters:健",
+    "傍": "Characters:傍",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "光": "Characters:光",
+    "免": "Characters:免",
+    "入": "Characters:入",
+    "公": "Characters:公",
+    "具": "Characters:具",
+    "典": "Characters:典",
+    "内": "Characters:内",
+    "再": "Characters:再",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "剩": "Characters:剩",
+    "办": "Characters:办",
+    "务": "Characters:务",
+    "助": "Characters:助",
+    "区": "Characters:区",
+    "医": "Characters:医",
+    "十": "Characters:十",
+    "午": "Characters:午",
+    "单": "Characters:单",
+    "历": "Characters:历",
+    "去": "Characters:去",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "口": "Characters:口",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "台": "Characters:台",
+    "合": "Characters:合",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "呀": "Characters:呀",
+    "员": "Characters:员",
+    "咱": "Characters:咱",
+    "哎": "Characters:哎",
+    "啊": "Characters:啊",
+    "器": "Characters:器",
+    "因": "Characters:因",
+    "园": "Characters:园",
+    "在": "Characters:在",
+    "坏": "Characters:坏",
+    "坐": "Characters:坐",
+    "处": "Characters:处",
+    "夏": "Characters:夏",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妈": "Characters:妈",
+    "姐": "Characters:姐",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "它": "Characters:它",
+    "安": "Characters:安",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "己": "Characters:己",
+    "已": "Characters:已",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "序": "Characters:序",
+    "应": "Characters:应",
+    "店": "Characters:店",
+    "康": "Characters:康",
+    "弄": "Characters:弄",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "忘": "Characters:忘",
+    "快": "Characters:快",
+    "怎": "Characters:怎",
+    "急": "Characters:急",
+    "息": "Characters:息",
+    "悉": "Characters:悉",
+    "我": "Characters:我",
+    "房": "Characters:房",
+    "手": "Characters:手",
+    "扫": "Characters:扫",
+    "把": "Characters:把",
+    "拿": "Characters:拿",
+    "按": "Characters:按",
+    "排": "Characters:排",
+    "提": "Characters:提",
+    "搬": "Characters:搬",
+    "效": "Characters:效",
+    "散": "Characters:散",
+    "数": "Characters:数",
+    "方": "Characters:方",
+    "旅": "Characters:旅",
+    "族": "Characters:族",
+    "日": "Characters:日",
+    "旧": "Characters:旧",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "本": "Characters:本",
+    "机": "Characters:机",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "果": "Characters:果",
+    "枯": "Characters:枯",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "桌": "Characters:桌",
+    "椅": "Characters:椅",
+    "楼": "Characters:楼",
+    "次": "Characters:次",
+    "款": "Characters:款",
+    "正": "Characters:正",
+    "步": "Characters:步",
+    "死": "Characters:死",
+    "段": "Characters:段",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "水": "Characters:水",
+    "法": "Characters:法",
+    "洗": "Characters:洗",
+    "活": "Characters:活",
+    "消": "Characters:消",
+    "游": "Characters:游",
+    "湖": "Characters:湖",
+    "火": "Characters:火",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "熟": "Characters:熟",
+    "爷": "Characters:爷",
+    "特": "Characters:特",
+    "现": "Characters:现",
+    "班": "Characters:班",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "病": "Characters:病",
+    "的": "Characters:的",
+    "盆": "Characters:盆",
+    "省": "Characters:省",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "码": "Characters:码",
+    "破": "Characters:破",
+    "碗": "Characters:碗",
+    "社": "Characters:社",
+    "票": "Characters:票",
+    "离": "Characters:离",
+    "秋": "Characters:秋",
+    "种": "Characters:种",
+    "穿": "Characters:穿",
+    "站": "Characters:站",
+    "简": "Characters:简",
+    "算": "Characters:算",
+    "约": "Characters:约",
+    "经": "Characters:经",
+    "络": "Characters:络",
+    "维": "Characters:维",
+    "缺": "Characters:缺",
+    "网": "Characters:网",
+    "老": "Characters:老",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "聊": "Characters:聊",
+    "能": "Characters:能",
+    "脑": "Characters:脑",
+    "自": "Characters:自",
+    "花": "Characters:花",
+    "苹": "Characters:苹",
+    "虽": "Characters:虽",
+    "行": "Characters:行",
+    "衣": "Characters:衣",
+    "袋": "Characters:袋",
+    "要": "Characters:要",
+    "让": "Characters:让",
+    "记": "Characters:记",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "该": "Characters:该",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "读": "Characters:读",
+    "费": "Characters:费",
+    "赛": "Characters:赛",
+    "起": "Characters:起",
+    "越": "Characters:越",
+    "路": "Characters:路",
+    "车": "Characters:车",
+    "输": "Characters:输",
+    "边": "Characters:边",
+    "过": "Characters:过",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "送": "Characters:送",
+    "适": "Characters:适",
+    "遇": "Characters:遇",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "钟": "Characters:钟",
+    "钱": "Characters:钱",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "间": "Characters:间",
+    "队": "Characters:队",
+    "阳": "Characters:阳",
+    "附": "Characters:附",
+    "院": "Characters:院",
+    "陪": "Characters:陪",
+    "难": "Characters:难",
+    "雨": "Characters:雨",
+    "静": "Characters:静",
+    "非": "Characters:非",
+    "顺": "Characters:顺",
+    "预": "Characters:预",
+    "饭": "Characters:饭",
+    "验": "Characters:验",
+    "鱼": "Characters:鱼"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "21 practical HSK 4 verbs for errands, modern digital life, and evaluating fit.",
+      "focus": "Note 扫码 (scan a QR code) and 上门 (come to one’s door / home service), plus 起到 + role/effect (起到重要作用)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1527",
+          "hanzi": "难忘",
+          "pinyin": "nánwàng",
+          "meaning_en": "unforgettable",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1527-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这次旅行真难忘！",
+              "pinyin": "Zhè cì lǚxíng zhēn nánwàng!",
+              "english": "This trip was truly unforgettable!",
+              "teaching_note": "Short Anki-focused spoken use of 难忘; editorial revision, not independently native-certified."
+            },
+            {
+              "id": "ex-1527-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "那段在大学学习的日子让他十分难忘。",
+              "pinyin": "Nà duàn zài dàxué xuéxí de rìzi ràng tā shífēn nánwàng.",
+              "english": "Those days at university left a lasting impression on him.",
+              "teaching_note": "Written use of 难忘; editorial revision, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1527
+            }
+          ]
+        },
+        {
+          "id": "w-1538",
+          "hanzi": "弄",
+          "pinyin": "nòng",
+          "meaning_en": "handle; do",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1538-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你在弄什么？",
+              "pinyin": "Nǐ zài nòng shénme?",
+              "english": "What are you doing?",
+              "teaching_note": "Short Anki-focused spoken use of 弄; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1538-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他正在弄一台旧电脑。",
+              "pinyin": "Tā zhèngzài nòng yì tái jiù diànnǎo.",
+              "english": "He is working on an old computer.",
+              "teaching_note": "Plain descriptive or narrative use of 弄; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1538
+            }
+          ]
+        },
+        {
+          "id": "w-1543",
+          "hanzi": "排",
+          "pinyin": "pái",
+          "meaning_en": "arrange in a row; line up",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun",
+            "classifier"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1543-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "大家排队吧。",
+              "pinyin": "Dàjiā pái duì ba.",
+              "english": "Everyone, line up!",
+              "teaching_note": "Short Anki-focused spoken use of 排; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1543-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师把椅子排好了。",
+              "pinyin": "Lǎoshī bǎ yǐzi pái hǎo le.",
+              "english": "The teacher arranged the chairs neatly.",
+              "teaching_note": "Plain descriptive or narrative use of 排; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1543
+            }
+          ]
+        },
+        {
+          "id": "w-1549",
+          "hanzi": "陪",
+          "pinyin": "péi",
+          "meaning_en": "accompany",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1549-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你能陪我吗？",
+              "pinyin": "Nǐ néng péi wǒ ma?",
+              "english": "Can you come with me?",
+              "teaching_note": "Short Anki-focused spoken use of 陪; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1549-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "妈妈每天陪孩子读书。",
+              "pinyin": "Māma měi tiān péi háizi dúshū.",
+              "english": "Mom reads with her child every day.",
+              "teaching_note": "Plain descriptive or narrative use of 陪; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1549
+            }
+          ]
+        },
+        {
+          "id": "w-1558",
+          "hanzi": "破",
+          "pinyin": "pò",
+          "meaning_en": "broken; torn",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adjective"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1558-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这件衣服破了！",
+              "pinyin": "Zhè jiàn yīfu pò le!",
+              "english": "These clothes have torn!",
+              "teaching_note": "Short Anki-focused spoken use of 破; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1558-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她发现袋子破了。",
+              "pinyin": "Tā fāxiàn dàizi pò le.",
+              "english": "She discovered the bag was torn.",
+              "teaching_note": "Plain descriptive or narrative use of 破; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1558
+            }
+          ]
+        },
+        {
+          "id": "w-1569",
+          "hanzi": "起到",
+          "pinyin": "qǐdào",
+          "meaning_en": "play a role; have an effect",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1569-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这样能起到作用吗？",
+              "pinyin": "Zhèyàng néng qǐdào zuòyòng ma?",
+              "english": "Can this have an effect?",
+              "teaching_note": "Short Anki-focused spoken use of 起到; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1569-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个办法起到了很大作用。",
+              "pinyin": "Zhège bànfǎ qǐdào le hěn dà zuòyòng.",
+              "english": "This approach made a big difference.",
+              "teaching_note": "Plain descriptive or narrative use of 起到; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1569
+            }
+          ]
+        },
+        {
+          "id": "w-1597",
+          "hanzi": "取消",
+          "pinyin": "qǔxiāo",
+          "meaning_en": "cancel",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1597-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "取消了吗？",
+              "pinyin": "Qǔxiāo le ma?",
+              "english": "Has it been canceled?",
+              "teaching_note": "Short Anki-focused spoken use of 取消; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1597-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "因为下雨，比赛取消了。",
+              "pinyin": "Yīnwèi xià yǔ, bǐsài qǔxiāo le.",
+              "english": "The match was canceled because of rain.",
+              "teaching_note": "Plain descriptive or narrative use of 取消; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1597
+            }
+          ]
+        },
+        {
+          "id": "w-1603",
+          "hanzi": "缺",
+          "pinyin": "quē",
+          "meaning_en": "lack; be short of",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1603-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们缺什么？",
+              "pinyin": "Wǒmen quē shénme?",
+              "english": "What are we missing?",
+              "teaching_note": "Short Anki-focused spoken use of 缺; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1603-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校还缺三位老师。",
+              "pinyin": "Xuéxiào huán quē sān wèi lǎoshī.",
+              "english": "The school still needs three teachers.",
+              "teaching_note": "Plain descriptive or narrative use of 缺; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1603
+            }
+          ]
+        },
+        {
+          "id": "w-1605",
+          "hanzi": "缺少",
+          "pinyin": "quēshǎo",
+          "meaning_en": "lack; be insufficient",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1605-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里缺少什么？",
+              "pinyin": "Zhèlǐ quēshǎo shénme?",
+              "english": "What is missing here?",
+              "teaching_note": "Short Anki-focused spoken use of 缺少; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1605-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家医院缺少医生。",
+              "pinyin": "Zhè jiā yīyuàn quēshǎo yīshēng.",
+              "english": "This hospital lacks doctors.",
+              "teaching_note": "Plain descriptive or narrative use of 缺少; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1605
+            }
+          ]
+        },
+        {
+          "id": "w-1622",
+          "hanzi": "入",
+          "pinyin": "rù",
+          "meaning_en": "enter; go in",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1622-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "可以入内吗？",
+              "pinyin": "Kěyǐ rù nèi ma?",
+              "english": "May I enter?",
+              "teaching_note": "Short Anki-focused spoken use of 入; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1622-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "游客从这个入口进入。",
+              "pinyin": "Yóukè cóng zhège rù kǒu jìn rù.",
+              "english": "Visitors enter through this entrance.",
+              "teaching_note": "Plain descriptive or narrative use of 入; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1622
+            }
+          ]
+        },
+        {
+          "id": "w-1626",
+          "hanzi": "散步",
+          "pinyin": "sànbù",
+          "meaning_en": "take a walk; stroll",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-1626-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "去散步吧！",
+              "pinyin": "Qù sànbù ba!",
+              "english": "Let's go for a walk!",
+              "teaching_note": "Short Anki-focused spoken use of 散步; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1626-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "晚饭后他们在公园散步。",
+              "pinyin": "Wǎnfàn hòu tāmen zài gōngyuán sànbù.",
+              "english": "They walk in the park after dinner.",
+              "teaching_note": "Plain descriptive or narrative use of 散步; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1626
+            }
+          ]
+        },
+        {
+          "id": "w-1627",
+          "hanzi": "扫码",
+          "pinyin": "sǎomǎ",
+          "meaning_en": "scan a QR code",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1627-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里要扫码吗？",
+              "pinyin": "Zhèlǐ yào sǎomǎ ma?",
+              "english": "Do I need to scan a code here?",
+              "teaching_note": "Short Anki-focused spoken use of 扫码; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1627-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "买票前请先扫码。",
+              "pinyin": "Mǎi piào qián qǐng xiān sǎomǎ.",
+              "english": "Please scan the code before buying a ticket.",
+              "teaching_note": "Plain descriptive or narrative use of 扫码; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1627
+            }
+          ]
+        },
+        {
+          "id": "w-1632",
+          "hanzi": "上门",
+          "pinyin": "shàngmén",
+          "meaning_en": "come to someone's door; home service",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1632-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你们可以上门吗？",
+              "pinyin": "Nǐmen kěyǐ shàngmén ma?",
+              "english": "Can you come to the customer’s place?",
+              "teaching_note": "Short Anki-focused spoken use of 上门; editorial revision, not independently native-certified."
+            },
+            {
+              "id": "ex-1632-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医生明天上午会上门看病。",
+              "pinyin": "Yīshēng míngtiān shàngwǔ huì shàngmén kànbìng.",
+              "english": "The doctor will make a house call tomorrow morning.",
+              "teaching_note": "Plain descriptive or narrative use of 上门; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1632
+            }
+          ]
+        },
+        {
+          "id": "w-1651",
+          "hanzi": "剩",
+          "pinyin": "shèng",
+          "meaning_en": "remain; be left over",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1651-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "还剩几个？",
+              "pinyin": "Huán shèng jǐ ge?",
+              "english": "How many are left?",
+              "teaching_note": "Short Anki-focused spoken use of 剩; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1651-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "桌子上只剩两个苹果了。",
+              "pinyin": "Zhuōzi shàng zhī shèng liǎng ge píngguǒ le.",
+              "english": "Only two apples remain on the table.",
+              "teaching_note": "Plain descriptive or narrative use of 剩; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1651
+            }
+          ]
+        },
+        {
+          "id": "w-1668",
+          "hanzi": "使用",
+          "pinyin": "shǐyòng",
+          "meaning_en": "use; employ",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1668-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "怎么使用这个？",
+              "pinyin": "Zěnme shǐyòng zhège?",
+              "english": "How do I use this?",
+              "teaching_note": "Short Anki-focused spoken use of 使用; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1668-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生可以使用学校的电脑。",
+              "pinyin": "Xuéshēng kěyǐ shǐyòng xuéxiào de diànnǎo.",
+              "english": "Students can use the school's computers.",
+              "teaching_note": "Plain descriptive or narrative use of 使用; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1668
+            }
+          ]
+        },
+        {
+          "id": "w-1675",
+          "hanzi": "适合",
+          "pinyin": "shìhé",
+          "meaning_en": "suit; fit; be appropriate",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1675-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这件适合你吗？",
+              "pinyin": "Zhè jiàn shìhé nǐ ma?",
+              "english": "Does this suit you?",
+              "teaching_note": "Short Anki-focused spoken use of 适合; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1675-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这件衣服很适合夏天穿。",
+              "pinyin": "Zhè jiàn yīfu hěn shìhé xiàtiān chuān.",
+              "english": "This outfit is well suited to summer.",
+              "teaching_note": "Plain descriptive or narrative use of 适合; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1675
+            }
+          ]
+        },
+        {
+          "id": "w-1687",
+          "hanzi": "输",
+          "pinyin": "shū",
+          "meaning_en": "lose; be defeated",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1687-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们输了吗？",
+              "pinyin": "Wǒmen shū le ma?",
+              "english": "Did we lose?",
+              "teaching_note": "Short Anki-focused spoken use of 输; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1687-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们在上次比赛中输了。",
+              "pinyin": "Tāmen zài shàng cì bǐsài zhōng shū le.",
+              "english": "They lost in the previous match.",
+              "teaching_note": "Plain descriptive or narrative use of 输; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1687
+            }
+          ]
+        },
+        {
+          "id": "w-1689",
+          "hanzi": "熟悉",
+          "pinyin": "shúxi",
+          "meaning_en": "familiar with; know well",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1689-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你熟悉这里吗？",
+              "pinyin": "Nǐ shúxi zhèlǐ ma?",
+              "english": "Are you familiar with this place?",
+              "teaching_note": "Short Anki-focused spoken use of 熟悉; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1689-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他对这条路很熟悉。",
+              "pinyin": "Tā duì zhè tiáo lù hěn shúxi.",
+              "english": "He knows this road well.",
+              "teaching_note": "Plain descriptive or narrative use of 熟悉; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1689
+            }
+          ]
+        },
+        {
+          "id": "w-1703",
+          "hanzi": "死",
+          "pinyin": "sǐ",
+          "meaning_en": "die; dead",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adjective",
+            "adverb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1703-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "鱼死了吗？",
+              "pinyin": "Yú sǐ le ma?",
+              "english": "Did the fish die?",
+              "teaching_note": "Short Anki-focused spoken use of 死; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1703-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这条鱼已经死了。",
+              "pinyin": "Zhè tiáo yú yǐjīng sǐ le.",
+              "english": "This fish has already died.",
+              "teaching_note": "Plain descriptive or narrative use of 死; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1703
+            }
+          ]
+        },
+        {
+          "id": "w-1708",
+          "hanzi": "算",
+          "pinyin": "suàn",
+          "meaning_en": "calculate; count; be considered",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adverb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1708-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你算好了吗？",
+              "pinyin": "Nǐ suàn hǎo le ma?",
+              "english": "Have you finished calculating?",
+              "teaching_note": "Short Anki-focused spoken use of 算; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1708-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师让我们算一算这些数字。",
+              "pinyin": "Lǎoshī ràng wǒmen suàn yí suàn zhèxiē shùzì.",
+              "english": "The teacher asked us to calculate these numbers.",
+              "teaching_note": "Plain descriptive or narrative use of 算; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1708
+            }
+          ]
+        },
+        {
+          "id": "w-1729",
+          "hanzi": "提供",
+          "pinyin": "tígōng",
+          "meaning_en": "provide; supply",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1729-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你们提供午饭吗？",
+              "pinyin": "Nǐmen tígōng wǔfàn ma?",
+              "english": "Do you provide lunch?",
+              "teaching_note": "Short Anki-focused spoken use of 提供; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1729-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校为学生提供免费的水。",
+              "pinyin": "Xuéxiào wèi xuéshēng tígōng miǎnfèi de shuǐ.",
+              "english": "The school provides free water to students.",
+              "teaching_note": "Plain descriptive or narrative use of 提供; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1729
+            }
+          ]
+        },
+        {
+          "id": "w-0509",
+          "hanzi": "搬家",
+          "pinyin": "bānjiā",
+          "meaning_en": "move house",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "home-household",
+          "subtopic_ids": [
+            "home-household"
+          ],
+          "examples": [
+            {
+              "id": "ex-0509-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你什么时候搬家？",
+              "pinyin": "nǐ shénme shíhou bānjiā?",
+              "english": "When are you moving house?",
+              "teaching_note": "Short everyday spoken use of 搬家."
+            },
+            {
+              "id": "ex-0509-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "姐姐下个月要搬家。",
+              "pinyin": "jiějie xià gè yuè yào bānjiā.",
+              "english": "My older sister will move house next month.",
+              "teaching_note": "Simple descriptive or narrative use of 搬家."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 509
+            }
+          ]
+        },
+        {
+          "id": "w-0692",
+          "hanzi": "记",
+          "pinyin": "jì",
+          "meaning_en": "remember; note down",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0692-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我记不住这个字。",
+              "pinyin": "wǒ jì bú zhù zhège zì.",
+              "english": "I can't remember this character.",
+              "teaching_note": "Short everyday spoken use of 记."
+            },
+            {
+              "id": "ex-0692-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请记下老师说的话。",
+              "pinyin": "qǐng jì xià lǎoshī shuō dehuà.",
+              "english": "Please note down what the teacher says.",
+              "teaching_note": "Simple descriptive or narrative use of 记."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 692
+            }
+          ]
+        },
+        {
+          "id": "w-0871",
+          "hanzi": "碗",
+          "pinyin": "wǎn",
+          "meaning_en": "bowl (dish and classifier)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0871-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "再来一碗饭！",
+              "pinyin": "zài lái yì wǎn fàn!",
+              "english": "Another bowl of rice, please!",
+              "teaching_note": "Short everyday spoken use of 碗."
+            },
+            {
+              "id": "ex-0871-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "桌子上有三个碗。",
+              "pinyin": "zhuōzi shàng yǒu sān gè wǎn.",
+              "english": "There are three bowls on the table.",
+              "teaching_note": "Simple descriptive or narrative use of 碗."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 871
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 难忘 (nánwàng)",
+        "explanation": "难忘 (nánwàng) means “unforgettable” (verb).",
+        "example_id": "ex-1527-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 弄 (nòng)",
+        "explanation": "弄 (nòng) means “handle; do” (verb).",
+        "example_id": "ex-1538-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1527-1",
+      "ex-1538-1",
+      "ex-1543-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What did people have to do in the past when a home appliance got broken?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Take it to a shop themselves and wait in a long line for repair.",
+          "explanation": "Paragraph 1 contrasts the past (自己拿去店里排长队修理) with today."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 扫码 or 上门 and 适合 or 熟悉.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "这家店很适合上班族，因为它提供上门服务，而且扫码付款非常简单，用一次就熟悉了。",
+          "explanation": "Combine service verbs with evaluation verbs."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which verb means \"to scan a QR code\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "扫码",
+              "pinyin": "sǎomǎ",
+              "meaning_en": "scan a QR code"
+            },
+            {
+              "id": "b",
+              "hanzi": "取消",
+              "pinyin": "qǔxiāo",
+              "meaning_en": "cancel"
+            },
+            {
+              "id": "c",
+              "hanzi": "散步",
+              "pinyin": "sànbù",
+              "meaning_en": "take a walk"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "扫码 means to scan a QR code."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb means \"to accompany\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "陪",
+              "pinyin": "péi",
+              "meaning_en": "accompany"
+            },
+            {
+              "id": "b",
+              "hanzi": "输",
+              "pinyin": "shū",
+              "meaning_en": "lose"
+            },
+            {
+              "id": "c",
+              "hanzi": "算",
+              "pinyin": "suàn",
+              "meaning_en": "calculate"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "陪 means to accompany."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which verb means \"to be left over / remain\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "缺",
+              "pinyin": "quē",
+              "meaning_en": "lack"
+            },
+            {
+              "id": "b",
+              "hanzi": "剩",
+              "pinyin": "shèng",
+              "meaning_en": "remain"
+            },
+            {
+              "id": "c",
+              "hanzi": "破",
+              "pinyin": "pò",
+              "meaning_en": "broken"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "剩 means to remain or be left over."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Ordering Home Repair and Taking a Walk",
+        "context_en": "Two roommates deal with a broken chair, use a QR code for home repair, and go for a walk.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "哎呀，阳台那把旧椅子弄破了，怎么修都不太适合再坐了。",
+            "pinyin": "Āiyā, yángtái nà bǎ jiù yǐzi nòng pò le, zěnme xiū dōu bú tài shìhé zài zuò le.",
+            "english": "Oh no, that old chair on the balcony got broken—no matter how we fix it, it’s no longer really suitable to sit on."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "别急，我熟悉一家提供上门维修的小店，扫码就能预约，还不用排队。",
+            "pinyin": "Bié jí, wǒ shúxi yì jiā tígōng shàngmén wéixiū de xiǎodiàn, sǎomǎ jiù néng yùyuē, hái bú yòng páiduì.",
+            "english": "Don’t worry, I know a small shop well that provides home repair—you can book by scanning a QR code without lining up."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "真方便！不过他们如果今天人手缺，会不会临时取消啊？",
+            "pinyin": "Zhēn fāngbiàn! Búguò tāmen rúguǒ jīntiān rénshǒu quē, huì bu huì línshí qǔxiāo a?",
+            "english": "So convenient! Though if they’re short on staff today, will they cancel at the last minute?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "应该不会，你先算一下还有多少时间，我陪你下楼散步去！",
+            "pinyin": "Yīnggāi bú huì, nǐ xiān suàn yíxià hái yǒu duōshǎo shíjiān, wǒ péi nǐ xiàlóu sànbù qù!",
+            "english": "Probably not—calculate how much time is left first, and I’ll go downstairs with you for a walk!"
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Playing a role with 起到 + Adjective + 作用",
+          "explanation_en": "Use 起到 (\"play/have\") with nouns like 作用 (\"role/effect\") or 效果 (\"result\").",
+          "pattern_hanzi": "<Thing> + 对 + <Target> + 起到 + <Adj> + 作用",
+          "pattern_pinyin": "<Thing> + duì + <Target> + qǐdào + <Adj> + zuòyòng",
+          "pattern_pseudo_translation": "<Thing> + toward + <Target> + plays + <Adj> + role",
+          "examples": [
+            {
+              "hanzi": "每天晚饭后散步对健康起到了很好的作用。",
+              "pinyin": "Měitiān wǎnfàn hòu sànbù duì jiànkāng qǐdào le hěn hǎo de zuòyòng.",
+              "english": "Taking a walk after dinner every day plays a very good role in health."
+            },
+            {
+              "hanzi": "这本词典为初学者提供了很大帮助。",
+              "pinyin": "Zhè běn cídiǎn wèi chūxuézhě tígōng le hěn dà bāngzhù.",
+              "english": "This dictionary provides great help for beginners."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Talking about shortages and leftovers with 缺 / 缺少 / 剩",
+          "explanation_en": "Use 缺 or 缺少 for what is missing/insufficient, and 剩 for what remains or is left over.",
+          "pattern_hanzi": "缺 / 缺少 + <Needed Item> ； 还剩 + <Remaining Amount>",
+          "pattern_pinyin": "quē / quēshǎo + <Needed Item> ; hái shèng + <Remaining Amount>",
+          "pattern_pseudo_translation": "lack + <Needed Item> ; still left + <Remaining Amount>",
+          "examples": [
+            {
+              "hanzi": "这个房间什么都有，就是缺少一点儿阳光。",
+              "pinyin": "Zhège fángjiān shénme dōu yǒu, jiùshì quēshǎo yìdiǎnr yángguāng.",
+              "english": "This room has everything except it lacks a bit of sunlight."
+            },
+            {
+              "hanzi": "离火车出发只剩二十分钟了，咱们快入站吧。",
+              "pinyin": "Lí huǒchē chūfā zhǐ shèng èrshí fēnzhōng le, zánmen kuài rùzhàn ba.",
+              "english": "Only twenty minutes remain before the train departs—let’s enter the station quickly."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 难忘, 熟悉, 使用, 输, and 死.",
+        "model": {
+          "hanzi": "虽然这次比赛输了，但那段经历依然非常难忘。",
+          "pinyin": "Suīrán zhè cì bǐsài shū le, dàn nà duàn jīnglì yīrán fēicháng nánwàng.",
+          "english": "Although we lost this match, that experience is still very unforgettable."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say after using this tool a few times you will become familiar with it.",
+            "model_answer": {
+              "hanzi": "这个工具使用几次以后，你就会非常熟悉了。",
+              "pinyin": "Zhège gōngjù shǐyòng jǐ cì yǐhòu, nǐ jiù huì fēicháng shúxi le.",
+              "english": "After using this tool a few times, you will become very familiar with it."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say please line up in order at the entrance.",
+            "model_answer": {
+              "hanzi": "请大家在入口处按顺序排好队。",
+              "pinyin": "Qǐng dàjiā zài rùkǒuchù àn shùnxù páihǎo duì.",
+              "english": "Please line up in order at the entrance."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say the houseplant nearly died because it lacked water.",
+            "model_answer": {
+              "hanzi": "那盆花因为缺水，差点儿枯死了。",
+              "pinyin": "Nà pén huā yīnwèi quēshuǐ, chàdiǎnr kūsǐ le.",
+              "english": "That potted flower nearly withered and died because it lacked water."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Convenient Neighborhood Services",
+        "paragraphs": [
+          {
+            "hanzi": "现在社区里的生活越来越方便。以前家里电器弄坏了，人们得自己拿去店里排长队修理；现在只要扫码下单，工作人员就会按时上门服务。",
+            "pinyin": "Xiànzài shèqū lǐ de shēnghuó yuèláiyuè fāngbiàn. Yǐqián jiālǐ diànqì nònghuài le, rénmen děi zìjǐ ná qù diànlǐ pái chángduì xiūlǐ; xiànzài zhǐyào sǎomǎ xiàdān, gōngzuò rényuán jiù huì ànshí shàngmén fúwù.",
+            "english": "Life in the neighborhood is getting more and more convenient. Before, when home appliances got broken, people had to take them to a shop and wait in long lines; now you just scan a QR code to order, and staff come to your door on time."
+          },
+          {
+            "hanzi": "对于平时缺少时间出门的老人来说，这种服务起到了很大的帮助作用。不过使用网络预约时，如果遇到临时取消，也要记得提前算好时间。",
+            "pinyin": "Duìyú píngshí quēshǎo shíjiān chūmén de lǎorén lái shuō, zhè zhǒng fúwù qǐdào le hěn dà de bāngzhù zuòyòng. Búguò shǐyòng wǎngluò yùyuē shí, rúguǒ yùdào línshí qǔxiāo, yě yào jìde tíqián suànhǎo shíjiān.",
+            "english": "For seniors who usually lack time to go out, this kind of service plays a very helpful role. However, when using online booking, if you run into a last-minute cancellation, remember to calculate your time ahead."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "How do people book home repair service now?",
+            "answer_en": "By scanning a QR code to place an order (扫码下单)."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "Who does this service help a lot?",
+            "answer_en": "Seniors who usually lack time to go out."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe a convenient modern service using 扫码, 上门, and 提供.",
+          "model_answer": {
+            "hanzi": "我家附近的洗衣店提供上门取送服务，手机扫码就能下单，特别省事。",
+            "pinyin": "Wǒ jiā fùjìn de xǐyīdiàn tígōng shàngmén qǔsòng fúwù, shǒujī sǎomǎ jiù néng xiàdān, tèbié shěngshì.",
+            "english": "The laundry shop near my home provides door-to-door pickup and delivery—scanning a QR code on your phone places an order, super convenient."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Talk about an unforgettable evening or walk with someone using 陪, 散步, and 难忘.",
+          "model_answer": {
+            "hanzi": "去年秋天我陪爷爷在湖边散步聊天，那个安静的傍晚让我特别难忘。",
+            "pinyin": "Qùnián qiūtiān wǒ péi yéye zài húbiān sànbù liáotiān, nàge ānjìng de bàngwǎn ràng wǒ tèbié nánwàng.",
+            "english": "Last autumn I accompanied Grandpa for a walk and chat by the lake; that quiet evening was unforgettable for me."
+          }
+        }
+      ],
+      "common_pitfall": "缺 and 缺少 both mean \"lack\", but 缺 can stand with single-syllable nouns (缺水, 缺钱), while 缺少 usually takes longer objects (缺少经验, 缺少休息时间).",
+      "pronunciation_focus": "熟悉 is pronounced shúxi (with neutral xi), and 散步 is sànbù (4th + 4th).",
+      "review": {
+        "can_do": [
+          "Talk about QR codes, home service, and cancellations.",
+          "Use 起到 with 作用 to describe effects.",
+          "Contrast 缺, 缺少, and 剩."
+        ],
+        "entry_ids": [
+          1527,
+          1538,
+          1543,
+          1549,
+          1558,
+          1569,
+          1597,
+          1603,
+          1605,
+          1622,
+          1626,
+          1627,
+          1632,
+          1651,
+          1668,
+          1675,
+          1687,
+          1689,
+          1703,
+          1708,
+          1729
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-starting-continuing-and-stopping--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-starting-continuing-and-stopping--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-starting-continuing-and-stopping--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-starting-continuing-and-stopping--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Playing a role with 起到 + Adjective + 作用",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-starting-continuing-and-stopping--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Talking about shortages and leftovers with 缺 / 缺少 / 剩",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-starting-continuing-and-stopping--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-starting-continuing-and-stopping--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say after using this tool a few times you will become familiar with it.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-starting-continuing-and-stopping--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say please line up in order at the entrance.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-starting-continuing-and-stopping--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say the houseplant nearly died because it lacked water.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-starting-continuing-and-stopping--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-starting-continuing-and-stopping--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: How do people book home repair service now?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-starting-continuing-and-stopping--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: Who does this service help a lot?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-starting-continuing-and-stopping--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-starting-continuing-and-stopping--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe a convenient modern service using 扫码, 上门, and 提供.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-starting-continuing-and-stopping--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Talk about an unforgettable evening or walk with someone using 陪, 散步, and 难忘.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-starting-continuing-and-stopping--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-starting-continuing-and-stopping--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-starting-continuing-and-stopping--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-starting-continuing-and-stopping--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-starting-continuing-and-stopping--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-starting-continuing-and-stopping--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to scan a QR code\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-starting-continuing-and-stopping--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to accompany\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-starting-continuing-and-stopping--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to be left over / remain\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-starting-continuing-and-stopping--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-starting-continuing-and-stopping--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 24
+}

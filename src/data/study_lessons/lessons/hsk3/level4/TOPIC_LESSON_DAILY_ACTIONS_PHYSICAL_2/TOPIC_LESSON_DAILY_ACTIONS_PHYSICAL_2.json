@@ -1,0 +1,1574 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-handling-and-moving-objects",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Handling & Moving Objects",
+    "subtitle": "Lifting, pushing, knocking, organizing, and taking off",
+    "description": "Use manual action verbs: knock, fetch, throw, lift, look up, carry, push, take off, inhale, press, organize, turn, and load.",
+    "slug": "hsk4-handling-and-moving-objects"
+  },
+  "classification": {
+    "primary_topic_id": "daily-actions",
+    "topic_ids": [
+      "daily-actions"
+    ],
+    "tags": [
+      "manual-actions",
+      "organizing",
+      "handling"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "physical-actions",
+    "subtopic_ids": [
+      "physical-actions"
+    ]
+  },
+  "learning_objectives": [
+    "Use hand and body verbs: 敲, 取, 扔, 抬, 抬头, 提, 推, 脱, 吸, and 压.",
+    "Handle objects and emergencies: 整理, 转, 装, and 着火.",
+    "Express inability to stand something with 受不了."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "万": "Characters:万",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "东": "Characters:东",
+    "个": "Characters:个",
+    "么": "Characters:么",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "些": "Characters:些",
+    "亮": "Characters:亮",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仔": "Characters:仔",
+    "他": "Characters:他",
+    "们": "Characters:们",
+    "会": "Characters:会",
+    "住": "Characters:住",
+    "保": "Characters:保",
+    "做": "Characters:做",
+    "傅": "Characters:傅",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "全": "Characters:全",
+    "关": "Characters:关",
+    "再": "Characters:再",
+    "冷": "Characters:冷",
+    "几": "Characters:几",
+    "分": "Characters:分",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "动": "Characters:动",
+    "包": "Characters:包",
+    "千": "Characters:千",
+    "压": "Characters:压",
+    "厨": "Characters:厨",
+    "去": "Characters:去",
+    "取": "Characters:取",
+    "受": "Characters:受",
+    "口": "Characters:口",
+    "右": "Characters:右",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "吸": "Characters:吸",
+    "呀": "Characters:呀",
+    "味": "Characters:味",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "噪": "Characters:噪",
+    "回": "Characters:回",
+    "在": "Characters:在",
+    "圾": "Characters:圾",
+    "垃": "Characters:垃",
+    "塑": "Characters:塑",
+    "声": "Characters:声",
+    "夏": "Characters:夏",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "头": "Characters:头",
+    "套": "Characters:套",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "姨": "Characters:姨",
+    "子": "Characters:子",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "实": "Characters:实",
+    "室": "Characters:室",
+    "家": "Characters:家",
+    "就": "Characters:就",
+    "屋": "Characters:屋",
+    "左": "Characters:左",
+    "已": "Characters:已",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "开": "Characters:开",
+    "张": "Characters:张",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "忘": "Characters:忘",
+    "快": "Characters:快",
+    "怎": "Characters:怎",
+    "意": "Characters:意",
+    "慌": "Characters:慌",
+    "我": "Characters:我",
+    "房": "Characters:房",
+    "扇": "Characters:扇",
+    "手": "Characters:手",
+    "才": "Characters:才",
+    "打": "Characters:打",
+    "扔": "Characters:扔",
+    "扫": "Characters:扫",
+    "把": "Characters:把",
+    "报": "Characters:报",
+    "抬": "Characters:抬",
+    "拉": "Characters:拉",
+    "持": "Characters:持",
+    "掉": "Characters:掉",
+    "推": "Characters:推",
+    "提": "Characters:提",
+    "搬": "Characters:搬",
+    "放": "Characters:放",
+    "教": "Characters:教",
+    "敲": "Characters:敲",
+    "整": "Characters:整",
+    "料": "Characters:料",
+    "新": "Characters:新",
+    "旧": "Characters:旧",
+    "时": "Characters:时",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "本": "Characters:本",
+    "来": "Characters:来",
+    "果": "Characters:果",
+    "查": "Characters:查",
+    "桶": "Characters:桶",
+    "检": "Characters:检",
+    "楼": "Characters:楼",
+    "正": "Characters:正",
+    "每": "Characters:每",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汁": "Characters:汁",
+    "汉": "Characters:汉",
+    "没": "Characters:没",
+    "注": "Characters:注",
+    "漂": "Characters:漂",
+    "火": "Characters:火",
+    "灯": "Characters:灯",
+    "点": "Characters:点",
+    "烟": "Characters:烟",
+    "热": "Characters:热",
+    "煤": "Characters:煤",
+    "物": "Characters:物",
+    "玻": "Characters:玻",
+    "理": "Characters:理",
+    "璃": "Characters:璃",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "的": "Characters:的",
+    "盒": "Characters:盒",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "眼": "Characters:眼",
+    "着": "Characters:着",
+    "碗": "Characters:碗",
+    "礼": "Characters:礼",
+    "票": "Characters:票",
+    "离": "Characters:离",
+    "空": "Characters:空",
+    "站": "Characters:站",
+    "筷": "Characters:筷",
+    "管": "Characters:管",
+    "箱": "Characters:箱",
+    "紧": "Characters:紧",
+    "累": "Characters:累",
+    "纸": "Characters:纸",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "给": "Characters:给",
+    "股": "Characters:股",
+    "背": "Characters:背",
+    "脑": "Characters:脑",
+    "脱": "Characters:脱",
+    "节": "Characters:节",
+    "衣": "Characters:衣",
+    "袋": "Characters:袋",
+    "装": "Characters:装",
+    "西": "Characters:西",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "记": "Characters:记",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "请": "Characters:请",
+    "调": "Characters:调",
+    "资": "Characters:资",
+    "起": "Characters:起",
+    "路": "Characters:路",
+    "车": "Characters:车",
+    "转": "Characters:转",
+    "轻": "Characters:轻",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "送": "Characters:送",
+    "递": "Characters:递",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "醒": "Characters:醒",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "锅": "Characters:锅",
+    "门": "Characters:门",
+    "间": "Characters:间",
+    "闷": "Characters:闷",
+    "阿": "Characters:阿",
+    "静": "Characters:静",
+    "面": "Characters:面",
+    "音": "Characters:音",
+    "饭": "Characters:饭"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Precise physical handling verbs and reaction expressions.",
+      "focus": "Note the difference between 抬 (lift with two hands/people), 提 (carry hanging from one hand), and 背 (carry on back)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1580",
+          "hanzi": "敲",
+          "pinyin": "qiāo",
+          "meaning_en": "knock; tap",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-1580-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "先敲门吧。",
+              "pinyin": "Xiān qiāo mén ba.",
+              "english": "Knock first.",
+              "teaching_note": "Short Anki-focused spoken use of 敲; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1580-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他轻轻敲了三下门。",
+              "pinyin": "Tā qīng qīng qiāo le sān xià mén.",
+              "english": "He knocked softly on the door three times.",
+              "teaching_note": "Plain descriptive or narrative use of 敲; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1580
+            }
+          ]
+        },
+        {
+          "id": "w-1595",
+          "hanzi": "取",
+          "pinyin": "qǔ",
+          "meaning_en": "take; collect",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-1595-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "去取票吧。",
+              "pinyin": "Qù qǔ piào ba.",
+              "english": "Go collect the tickets.",
+              "teaching_note": "Short Anki-focused spoken use of 取; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1595-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他去车站取了车票。",
+              "pinyin": "Tā qù chēzhàn qǔ le chē piào.",
+              "english": "He collected his ticket at the station.",
+              "teaching_note": "Plain descriptive or narrative use of 取; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1595
+            }
+          ]
+        },
+        {
+          "id": "w-1615",
+          "hanzi": "扔",
+          "pinyin": "rēng",
+          "meaning_en": "throw; toss",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-1615-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别扔这个！",
+              "pinyin": "Bié rēng zhège!",
+              "english": "Don't throw this away!",
+              "teaching_note": "Short Anki-focused spoken use of 扔; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1615-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他把旧报纸扔了。",
+              "pinyin": "Tā bǎ jiù bàozhǐ rēng le.",
+              "english": "He threw away the old newspapers.",
+              "teaching_note": "Plain descriptive or narrative use of 扔; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1615
+            }
+          ]
+        },
+        {
+          "id": "w-1684",
+          "hanzi": "受不了",
+          "pinyin": "shòubuliǎo",
+          "meaning_en": "can't stand; can't bear",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-1684-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我受不了了！",
+              "pinyin": "Wǒ shòubuliǎo le!",
+              "english": "I can't take it anymore!",
+              "teaching_note": "Short Anki-focused spoken use of 受不了; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1684-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他太累了，已经受不了了。",
+              "pinyin": "Tā tài lèi le, yǐjīng shòubuliǎo le.",
+              "english": "He’s so tired he can’t take it anymore.",
+              "teaching_note": "Written use of 受不了; editorial revision, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1684
+            }
+          ]
+        },
+        {
+          "id": "w-1715",
+          "hanzi": "抬",
+          "pinyin": "tái",
+          "meaning_en": "lift; raise",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-1715-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "抬一下头。",
+              "pinyin": "Tái yíxià tóu.",
+              "english": "Raise your head a little.",
+              "teaching_note": "Short Anki-focused spoken use of 抬; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1715-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他把箱子抬到了楼上。",
+              "pinyin": "Tā bǎ xiāngzi tái dào le lóu shàng.",
+              "english": "He lifted the box upstairs.",
+              "teaching_note": "Plain descriptive or narrative use of 抬; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1715
+            }
+          ]
+        },
+        {
+          "id": "w-1716",
+          "hanzi": "抬头",
+          "pinyin": "táitóu",
+          "meaning_en": "raise one's head; look up",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-1716-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "抬头看看吧。",
+              "pinyin": "Táitóu kàn kàn ba.",
+              "english": "Look up a moment.",
+              "teaching_note": "Short Anki-focused spoken use of 抬头; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1716-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她抬头看见了天空。",
+              "pinyin": "Tā táitóu kànjiàn le tiān kōng.",
+              "english": "She looked up and saw the sky.",
+              "teaching_note": "Plain descriptive or narrative use of 抬头; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1716
+            }
+          ]
+        },
+        {
+          "id": "w-1726",
+          "hanzi": "提",
+          "pinyin": "tí",
+          "meaning_en": "carry; lift; mention",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-1726-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "帮我提一下。",
+              "pinyin": "Bāng wǒ tí yíxià.",
+              "english": "Help me carry this.",
+              "teaching_note": "Short Anki-focused spoken use of 提; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1726-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他提着一个很大的包。",
+              "pinyin": "Tā tí zhe yí ge hěn dà de bāo.",
+              "english": "He was carrying a large bag.",
+              "teaching_note": "Plain descriptive or narrative use of 提; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1726
+            }
+          ]
+        },
+        {
+          "id": "w-1755",
+          "hanzi": "推",
+          "pinyin": "tuī",
+          "meaning_en": "push",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-1755-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "推一下门。",
+              "pinyin": "Tuī yíxià mén.",
+              "english": "Push the door a little.",
+              "teaching_note": "Short Anki-focused spoken use of 推; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1755-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他用手轻轻推开了门。",
+              "pinyin": "Tā yòng shǒu qīng qīng tuī kāi le mén.",
+              "english": "He gently pushed the door open.",
+              "teaching_note": "Plain descriptive or narrative use of 推; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1755
+            }
+          ]
+        },
+        {
+          "id": "w-1758",
+          "hanzi": "脱",
+          "pinyin": "tuō",
+          "meaning_en": "take off; remove",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-1758-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "快把外套脱了。",
+              "pinyin": "Kuài bǎ wàitào tuō le.",
+              "english": "Take off your coat quickly.",
+              "teaching_note": "Short Anki-focused spoken use of 脱; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1758-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "回家后他脱下了外套。",
+              "pinyin": "Huí jiā hòu tā tuō xià le wàitào.",
+              "english": "He took off his coat after getting home.",
+              "teaching_note": "Plain descriptive or narrative use of 脱; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1758
+            }
+          ]
+        },
+        {
+          "id": "w-1789",
+          "hanzi": "吸",
+          "pinyin": "xī",
+          "meaning_en": "suck; inhale",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-1789-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "用吸管吸吧。",
+              "pinyin": "Yòng xī guǎn xī ba.",
+              "english": "Drink it through a straw.",
+              "teaching_note": "Short Anki-focused spoken use of 吸; editorial revision, not independently native-certified."
+            },
+            {
+              "id": "ex-1789-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "孩子用吸管吸果汁。",
+              "pinyin": "Háizi yòng xī guǎn xī guǒzhī.",
+              "english": "The child drinks juice through a straw.",
+              "teaching_note": "Plain descriptive or narrative use of 吸; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1789
+            }
+          ]
+        },
+        {
+          "id": "w-1839",
+          "hanzi": "压",
+          "pinyin": "yā",
+          "meaning_en": "press down; push; pressure",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-1839-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别压我的手。",
+              "pinyin": "Bié yā wǒ de shǒu.",
+              "english": "Don't press on my hand.",
+              "teaching_note": "Short Anki-focused spoken use of 压; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1839-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他用一本书压住了纸。",
+              "pinyin": "Tā yòng yì běn shū yā zhù le zhǐ.",
+              "english": "He held the paper down with a book.",
+              "teaching_note": "Plain descriptive or narrative use of 压; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1839
+            }
+          ]
+        },
+        {
+          "id": "w-1925",
+          "hanzi": "着火",
+          "pinyin": "zháohuǒ",
+          "meaning_en": "catch fire",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-1925-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "着火了！",
+              "pinyin": "Zháohuǒ le!",
+              "english": "There's a fire!",
+              "teaching_note": "Short Anki-focused spoken use of 着火; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1925-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "厨房昨天晚上着火了。",
+              "pinyin": "Chúfáng zuótiān wǎnshang zháohuǒ le.",
+              "english": "The kitchen caught fire last night.",
+              "teaching_note": "Plain descriptive or narrative use of 着火; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1925
+            }
+          ]
+        },
+        {
+          "id": "w-1930",
+          "hanzi": "整理",
+          "pinyin": "zhěnglǐ",
+          "meaning_en": "put in order; organize",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-1930-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "整理一下房间吧。",
+              "pinyin": "Zhěnglǐ yíxià fángjiān ba.",
+              "english": "Tidy up the room.",
+              "teaching_note": "Short Anki-focused spoken use of 整理; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1930-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她晚上整理了书包。",
+              "pinyin": "Tā wǎnshang zhěnglǐ le shūbāo.",
+              "english": "She organized her schoolbag in the evening.",
+              "teaching_note": "Plain descriptive or narrative use of 整理; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1930
+            }
+          ]
+        },
+        {
+          "id": "w-1970",
+          "hanzi": "转",
+          "pinyin": "zhuǎn",
+          "meaning_en": "turn; transfer; change direction",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-1970-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "往左转！",
+              "pinyin": "Wǎng zuǒ zhuǎn!",
+              "english": "Turn left!",
+              "teaching_note": "Short Anki-focused spoken use of 转; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1970-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "到了路口请向右转。",
+              "pinyin": "Dào le lùkǒu qǐng xiàng yòu zhuǎn.",
+              "english": "Turn right at the intersection.",
+              "teaching_note": "Plain descriptive or narrative use of 转; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1970
+            }
+          ]
+        },
+        {
+          "id": "w-1974",
+          "hanzi": "装",
+          "pinyin": "zhuāng",
+          "meaning_en": "install; load; put on; pretend",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-1974-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "装进去了吗？",
+              "pinyin": "Zhuāng jìnqù le ma?",
+              "english": "Did you put it in?",
+              "teaching_note": "Short Anki-focused spoken use of 装; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1974-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她把书装进了书包。",
+              "pinyin": "Tā bǎ shū zhuāng jìn le shūbāo.",
+              "english": "She packed the books into her schoolbag.",
+              "teaching_note": "Plain descriptive or narrative use of 装; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1974
+            }
+          ]
+        },
+        {
+          "id": "w-0571",
+          "hanzi": "打扫",
+          "pinyin": "dǎsǎo",
+          "meaning_en": "clean; sweep",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "examples": [
+            {
+              "id": "ex-0571-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "一起打扫吧。",
+              "pinyin": "yìqǐ dǎsǎo ba.",
+              "english": "Let's clean up together.",
+              "teaching_note": "Short everyday spoken use of 打扫."
+            },
+            {
+              "id": "ex-0571-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生们放学后打扫教室。",
+              "pinyin": "xuéshēngmen fàngxué hòu dǎsǎo jiàoshì.",
+              "english": "The students clean the classroom after school.",
+              "teaching_note": "Simple descriptive or narrative use of 打扫."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 571
+            }
+          ]
+        },
+        {
+          "id": "w-0652",
+          "hanzi": "关",
+          "pinyin": "guān",
+          "meaning_en": "close; turn off",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-0652-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "请关门。",
+              "pinyin": "qǐng guān mén.",
+              "english": "Please close the door.",
+              "teaching_note": "Short everyday spoken use of 关."
+            },
+            {
+              "id": "ex-0652-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "离开教室时要关灯。",
+              "pinyin": "líkāi jiàoshì shí yào guān dēng.",
+              "english": "Turn off the lights when leaving the classroom.",
+              "teaching_note": "Simple descriptive or narrative use of 关."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 652
+            }
+          ]
+        },
+        {
+          "id": "w-0941",
+          "hanzi": "用",
+          "pinyin": "yòng",
+          "meaning_en": "use; employ",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0941-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个怎么用？",
+              "pinyin": "zhège zěnme yòng?",
+              "english": "How do you use this?",
+              "teaching_note": "Short everyday spoken use of 用."
+            },
+            {
+              "id": "ex-0941-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生用电脑学习汉语。",
+              "pinyin": "xuéshēng yòng diànnǎo xuéxí Hànyǔ.",
+              "english": "The student uses a computer to learn Chinese.",
+              "teaching_note": "Simple descriptive or narrative use of 用."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 941
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 敲 (qiāo)",
+        "explanation": "敲 (qiāo) means “knock; tap” (verb).",
+        "example_id": "ex-1580-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 取 (qǔ)",
+        "explanation": "取 (qǔ) means “take; collect” (verb).",
+        "example_id": "ex-1595-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1580-1",
+      "ex-1595-1",
+      "ex-1615-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What three steps does Auntie Zhang take in the kitchen after cooking?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "She organizes the bowls and chopsticks, throws out the trash, and checks that the gas is off.",
+          "explanation": "The first paragraph lists these three steps in order."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 整理 or 装 and 敲 or 抬.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "有人敲门送来快递，我们把东西取回来后一起抬进屋整理装好。",
+          "explanation": "Use manual action verbs naturally."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which verb means \"to knock (on a door)\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "推",
+              "pinyin": "tuī",
+              "meaning_en": "push"
+            },
+            {
+              "id": "b",
+              "hanzi": "敲",
+              "pinyin": "qiāo",
+              "meaning_en": "knock"
+            },
+            {
+              "id": "c",
+              "hanzi": "扔",
+              "pinyin": "rēng",
+              "meaning_en": "throw"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "敲 means to knock or tap."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb means \"to take off (clothes/shoes)\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "脱",
+              "pinyin": "tuō",
+              "meaning_en": "take off"
+            },
+            {
+              "id": "b",
+              "hanzi": "装",
+              "pinyin": "zhuāng",
+              "meaning_en": "pack / install"
+            },
+            {
+              "id": "c",
+              "hanzi": "取",
+              "pinyin": "qǔ",
+              "meaning_en": "fetch"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "脱 means to take off."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which phrase means \"cannot stand / unbearable\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "着火",
+              "pinyin": "zháohuǒ",
+              "meaning_en": "catch fire"
+            },
+            {
+              "id": "b",
+              "hanzi": "受不了",
+              "pinyin": "shòubuliǎo",
+              "meaning_en": "cannot bear"
+            },
+            {
+              "id": "c",
+              "hanzi": "抬头",
+              "pinyin": "táitóu",
+              "meaning_en": "look up"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "受不了 means cannot stand/bear."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Moving Boxes and Organizing the Office",
+        "context_en": "Two coworkers organize deliveries and carry heavy boxes into a room.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "有人敲门，是不是快递到了？我去取一下！",
+            "pinyin": "Yǒu rén qiāomén, shì bu shì kuàidì dào le? Wǒ qù qǔ yíxià!",
+            "english": "Someone is knocking at the door—is it the courier? I’ll go pick it up!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好！这几个大箱子太重了，我一个人提不动，咱们一起抬进去吧。",
+            "pinyin": "Hǎo! Zhè jǐ ge dà xiāngzi tài zhòng le, wǒ yí ge rén tí bú dòng, zánmen yìqǐ tái jìnqù ba.",
+            "english": "Okay! These big boxes are too heavy for me to lift alone—let’s lift and carry them inside together."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "屋里有点儿闷热，我先脱掉外套。里面装着什么呀？",
+            "pinyin": "Wū lǐ yǒudiǎnr mēnrè, wǒ xiān tuō diào wàitào. Lǐmiàn zhuāng zhe shénme ya?",
+            "english": "It’s a bit stuffy inside—let me take off my jacket first. What’s packed inside?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "都是新书和资料！咱们把纸箱整理好，用不着的塑料袋扔进垃圾桶。",
+            "pinyin": "Dōu shì xīn shū hé zīliào! Zánmen bǎ zhǐxiāng zhěnglǐ hǎo, yòng bu zháo de sùliàodài rēng jìn lājītǒng.",
+            "english": "All new books and materials! Let’s organize the cartons neatly and toss the unneeded plastic bags into the trash bin."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Expressing \"can’t stand\" with 受不了",
+          "explanation_en": "Use 受不了 (shòubuliǎo) before or after a noun/situation to say you cannot bear heat, noise, smell, or behavior.",
+          "pattern_hanzi": "<Subject> + 受不了 + <Unpleasant Thing>",
+          "pattern_pinyin": "<Subject> + shòubuliǎo + <Unpleasant Thing>",
+          "pattern_pseudo_translation": "<Subject> + cannot bear + <Unpleasant Thing>",
+          "examples": [
+            {
+              "hanzi": "外面的噪音太大了，我实在受不了。",
+              "pinyin": "Wàimiàn de zàoyīn tài dà le, wǒ shízài shòubuliǎo.",
+              "english": "The noise outside is too loud—I really can’t stand it."
+            },
+            {
+              "hanzi": "夏天这么热，不开空调真是受不了！",
+              "pinyin": "Xiàtiān zhème rè, bù kāi kōngtiáo zhēnshì shòubuliǎo!",
+              "english": "With summer this hot, not turning on the AC is truly unbearable!"
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Loading and packing with 装",
+          "explanation_en": "装 (zhuāng) means to pack/load things into a container, or to install equipment.",
+          "pattern_hanzi": "把 + <Items> + 装进 + <Container>",
+          "pattern_pinyin": "bǎ + <Items> + zhuāng jìn + <Container>",
+          "pattern_pseudo_translation": "take + <Items> + pack into + <Container>",
+          "examples": [
+            {
+              "hanzi": "她把礼物装进一个漂亮的盒子里。",
+              "pinyin": "Tā bǎ lǐwù zhuāng jìn yí ge piàoliang de hézi lǐ.",
+              "english": "She packed the gift into a pretty box."
+            },
+            {
+              "hanzi": "师傅正在给新屋子装空调。",
+              "pinyin": "Shīfu zhèngzài gěi xīn wūzi zhuāng kōngtiáo.",
+              "english": "The technician is installing an air conditioner in the new room."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice manual actions like pushing, pressing, turning, and looking up.",
+        "model": {
+          "hanzi": "听到声音，他抬头向门口看去。",
+          "pinyin": "Tīngdào shēngyīn, tā táitóu xiàng ménkǒu kànqù.",
+          "english": "Hearing a sound, he raised his head and looked toward the door."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say please push open this glass door.",
+            "model_answer": {
+              "hanzi": "请把这扇玻璃门推开。",
+              "pinyin": "Qǐng bǎ zhè shàn bōlimén tuīkāi.",
+              "english": "Please push open this glass door."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say don’t press the clothes down too tightly in the box.",
+            "model_answer": {
+              "hanzi": "别把箱子里的衣服压得太紧。",
+              "pinyin": "Bié bǎ xiāngzi lǐ de yīfu yā de tài jǐn.",
+              "english": "Don’t press the clothes in the box down too tightly."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say turn right at the next street corner.",
+            "model_answer": {
+              "hanzi": "到前面路口往右转就到了。",
+              "pinyin": "Dào qiánmiàn lùkǒu wǎng yòu zhuǎn jiù dào le.",
+              "english": "Turn right at the intersection ahead and you’re there."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Kitchen Safety",
+        "paragraphs": [
+          {
+            "hanzi": "每天做完饭，张阿姨都会仔细检查厨房。她先把用完的碗筷整理好，再把垃圾扔掉，最后看一眼煤气关没关。",
+            "pinyin": "Měitiān zuò wán fàn, Zhāng āyí dōu huì zǐxì jiǎnchá chúfáng. Tā xiān bǎ yòng wán de wǎnkuài zhěnglǐ hǎo, zài bǎ lājī rēngdiào, zuìhòu kàn yì yǎn méiqì guān méi guān.",
+            "english": "Every day after cooking, Auntie Zhang carefully checks the kitchen. She first organizes the used bowls and chopsticks, throws out the trash, and finally checks whether the gas is turned off."
+          },
+          {
+            "hanzi": "她常提醒大家，做饭时千万别忘记看火，万一锅里着火了，要保持冷静，不要慌张。平时多注意这些细节，家里才更安全。",
+            "pinyin": "Tā cháng tíxǐng dàjiā, zuòfàn shí qiānwàn bié wàngjì kàn huǒ, wànyī guō lǐ zháohuǒ le, yào bǎochí lěngjìng, búyào huāngzhāng. Píngshí duō zhùyì zhèxiē xìjié, jiālǐ cái gèng ānquán.",
+            "english": "She often reminds everyone never to forget watching the stove when cooking; in case a pan catches fire, stay calm and don’t panic. Paying attention to these details daily makes the home safer."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What does Auntie Zhang check last in the kitchen after cooking?",
+            "answer_en": "Whether the gas is turned off."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What advice does she give in case a pan catches fire?",
+            "answer_en": "Stay calm and don’t panic."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Say something you can’t stand (noise, heat, etc.) using 受不了.",
+          "model_answer": {
+            "hanzi": "屋子里有人吸烟的话，那股烟味我真受不了。",
+            "pinyin": "Wūzi lǐ yǒu rén xīyān dehuà, nà gǔ yānwèi wǒ zhēn shòubuliǎo.",
+            "english": "If someone smokes indoors, I really can’t stand that smoke smell."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Describe packing or organizing things using 整理 and 装.",
+          "model_answer": {
+            "hanzi": "搬家前我把书都整理好，分别装进了三个纸箱里。",
+            "pinyin": "Bānjiā qián wǒ bǎ shū dōu zhěnglǐ hǎo, fēnbié zhuāng jìn le sān ge zhǐxiāng lǐ.",
+            "english": "Before moving, I organized all my books and packed them into three cardboard boxes."
+          }
+        }
+      ],
+      "common_pitfall": "抬 (tái) means lifting something up (often two people lifting a table/box together); 提 (tí) means carrying by a handle (提包, 提水); 推 (tuī) is push, 拉 (lā) is pull.",
+      "pronunciation_focus": "着火 (zháohuǒ) reads 着 as zháo (second tone); 整理 (zhěnglǐ) shifts 整 to zhénglǐ.",
+      "review": {
+        "can_do": [
+          "Distinguish 抬, 提, 推, and 压.",
+          "Use 敲, 取, 扔, 脱, 整理, and 装.",
+          "Express inability to bear something with 受不了."
+        ],
+        "entry_ids": [
+          1580,
+          1595,
+          1615,
+          1684,
+          1715,
+          1716,
+          1726,
+          1755,
+          1758,
+          1789,
+          1839,
+          1925,
+          1930,
+          1970,
+          1974
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-handling-and-moving-objects--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-handling-and-moving-objects--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-handling-and-moving-objects--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-handling-and-moving-objects--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Expressing \"can’t stand\" with 受不了",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-handling-and-moving-objects--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Loading and packing with 装",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-handling-and-moving-objects--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-handling-and-moving-objects--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say please push open this glass door.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-handling-and-moving-objects--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say don’t press the clothes down too tightly in the box.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-handling-and-moving-objects--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say turn right at the next street corner.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-handling-and-moving-objects--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-handling-and-moving-objects--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What does Auntie Zhang check last in the kitchen after cooking?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-handling-and-moving-objects--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What advice does she give in case a pan catches fire?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-handling-and-moving-objects--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-handling-and-moving-objects--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Say something you can’t stand (noise, heat, etc.) using 受不了.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-handling-and-moving-objects--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Describe packing or organizing things using 整理 and 装.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-handling-and-moving-objects--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-handling-and-moving-objects--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-handling-and-moving-objects--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-handling-and-moving-objects--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-handling-and-moving-objects--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-handling-and-moving-objects--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to knock (on a door)\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-handling-and-moving-objects--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to take off (clothes/shoes)\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-handling-and-moving-objects--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which phrase means \"cannot stand / unbearable\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-handling-and-moving-objects--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-handling-and-moving-objects--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

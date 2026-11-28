@@ -1,0 +1,1595 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-advice-promises-and-messages",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Advice, Promises & Messages",
+    "subtitle": "Invitations, misunderstandings, apologies, and good wishes",
+    "description": "Handle invitations, appointments, misunderstandings, forgiveness, notifications, forwarding, and congratulations.",
+    "slug": "hsk4-advice-promises-and-messages"
+  },
+  "classification": {
+    "primary_topic_id": "communication-social",
+    "topic_ids": [
+      "communication-social"
+    ],
+    "tags": [
+      "invitations",
+      "social",
+      "congratulations"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Resolve misunderstandings and show support: 误会, 原谅, 支持, and 指出.",
+    "Send notices, files, and messages: 通知, 文件, 消息, 信号, and 转发.",
+    "Make plans and offer wishes: 邀请, 约会, 网友, 线下, 祝, 祝贺, and 再说."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "业": "Characters:业",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "久": "Characters:久",
+    "乐": "Characters:乐",
+    "也": "Characters:也",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "享": "Characters:享",
+    "人": "Characters:人",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "份": "Characters:份",
+    "会": "Characters:会",
+    "位": "Characters:位",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "便": "Characters:便",
+    "信": "Characters:信",
+    "儿": "Characters:儿",
+    "全": "Characters:全",
+    "六": "Characters:六",
+    "关": "Characters:关",
+    "再": "Characters:再",
+    "决": "Characters:决",
+    "冷": "Characters:冷",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "刚": "Characters:刚",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "功": "Characters:功",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "原": "Characters:原",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "友": "Characters:友",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "句": "Characters:句",
+    "号": "Characters:号",
+    "吃": "Characters:吃",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "呢": "Characters:呢",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "喜": "Characters:喜",
+    "回": "Characters:回",
+    "因": "Characters:因",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坐": "Characters:坐",
+    "外": "Characters:外",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "奖": "Characters:奖",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "子": "Characters:子",
+    "学": "Characters:学",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "宜": "Characters:宜",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "山": "Characters:山",
+    "工": "Characters:工",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "平": "Characters:平",
+    "开": "Characters:开",
+    "影": "Characters:影",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "忘": "Characters:忘",
+    "快": "Characters:快",
+    "总": "Characters:总",
+    "息": "Characters:息",
+    "想": "Characters:想",
+    "愉": "Characters:愉",
+    "意": "Characters:意",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "手": "Characters:手",
+    "才": "Characters:才",
+    "找": "Characters:找",
+    "把": "Characters:把",
+    "拿": "Characters:拿",
+    "持": "Characters:持",
+    "指": "Characters:指",
+    "支": "Characters:支",
+    "收": "Characters:收",
+    "故": "Characters:故",
+    "教": "Characters:教",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "旅": "Characters:旅",
+    "日": "Characters:日",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "末": "Characters:末",
+    "本": "Characters:本",
+    "机": "Characters:机",
+    "来": "Characters:来",
+    "果": "Characters:果",
+    "校": "Characters:校",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "正": "Characters:正",
+    "母": "Characters:母",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "毕": "Characters:毕",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "消": "Characters:消",
+    "演": "Characters:演",
+    "火": "Characters:火",
+    "烈": "Characters:烈",
+    "热": "Characters:热",
+    "父": "Characters:父",
+    "特": "Characters:特",
+    "王": "Characters:王",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "电": "Characters:电",
+    "的": "Characters:的",
+    "直": "Characters:直",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "知": "Characters:知",
+    "祝": "Characters:祝",
+    "程": "Characters:程",
+    "站": "Characters:站",
+    "章": "Characters:章",
+    "第": "Characters:第",
+    "等": "Characters:等",
+    "系": "Characters:系",
+    "约": "Characters:约",
+    "线": "Characters:线",
+    "练": "Characters:练",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "绩": "Characters:绩",
+    "网": "Characters:网",
+    "美": "Characters:美",
+    "老": "Characters:老",
+    "考": "Characters:考",
+    "聊": "Characters:聊",
+    "获": "Characters:获",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "认": "Characters:认",
+    "讲": "Characters:讲",
+    "识": "Characters:识",
+    "试": "Characters:试",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "读": "Characters:读",
+    "课": "Characters:课",
+    "谅": "Characters:谅",
+    "谢": "Characters:谢",
+    "贺": "Characters:贺",
+    "赛": "Characters:赛",
+    "赶": "Characters:赶",
+    "起": "Characters:起",
+    "路": "Characters:路",
+    "车": "Characters:车",
+    "转": "Characters:转",
+    "过": "Characters:过",
+    "迎": "Characters:迎",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "途": "Characters:途",
+    "通": "Characters:通",
+    "邀": "Characters:邀",
+    "那": "Characters:那",
+    "邮": "Characters:邮",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "金": "Characters:金",
+    "铁": "Characters:铁",
+    "错": "Characters:错",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "雨": "Characters:雨",
+    "面": "Characters:面",
+    "顺": "Characters:顺",
+    "题": "Characters:题",
+    "饭": "Characters:饭",
+    "验": "Characters:验"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Social-communication verbs and nouns for invitations, misunderstandings, and congratulations.",
+      "focus": "Distinguish 祝 (\"wish someone [good luck/health]\") from 祝贺 (\"congratulate someone on an achievement\")."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1745",
+          "hanzi": "通知",
+          "pinyin": "tōngzhī",
+          "meaning_en": "notify; notice",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1745-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你通知他了吗？",
+              "pinyin": "Nǐ tōngzhī tā le ma?",
+              "english": "Have you notified him?",
+              "teaching_note": "Short Anki-focused spoken use of 通知; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1745-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校通知学生明天不上课。",
+              "pinyin": "Xuéxiào tōngzhī xuéshēng míngtiān bú shàngkè.",
+              "english": "The school informed students that there is no class tomorrow.",
+              "teaching_note": "Plain descriptive or narrative use of 通知; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1745
+            }
+          ]
+        },
+        {
+          "id": "w-1767",
+          "hanzi": "网友",
+          "pinyin": "wǎngyǒu",
+          "meaning_en": "online friend",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1767-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那是你的网友吗？",
+              "pinyin": "Nà shì nǐ de wǎngyǒu ma?",
+              "english": "Is that your online friend?",
+              "teaching_note": "Short Anki-focused spoken use of 网友; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1767-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他和一位网友聊了很久。",
+              "pinyin": "Tā hé yí wèi wǎngyǒu liáo le hěn jiǔ.",
+              "english": "He chatted with an online friend for a long time.",
+              "teaching_note": "Plain descriptive or narrative use of 网友; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1767
+            }
+          ]
+        },
+        {
+          "id": "w-1776",
+          "hanzi": "文件",
+          "pinyin": "wénjiàn",
+          "meaning_en": "document; file",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1776-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "文件发给我了吗？",
+              "pinyin": "Wénjiàn fā gěi wǒ le ma?",
+              "english": "Did you send me the file?",
+              "teaching_note": "Short Anki-focused spoken use of 文件; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1776-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "经理正在看这份文件。",
+              "pinyin": "Jīnglǐ zhèngzài kàn zhè fèn wénjiàn.",
+              "english": "The manager is reading this document.",
+              "teaching_note": "Plain descriptive or narrative use of 文件; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1776
+            }
+          ]
+        },
+        {
+          "id": "w-1786",
+          "hanzi": "误会",
+          "pinyin": "wùhuì",
+          "meaning_en": "misunderstand; misunderstanding",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1786-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你误会我了！",
+              "pinyin": "Nǐ wùhuì wǒ le!",
+              "english": "You misunderstood me!",
+              "teaching_note": "Short Anki-focused spoken use of 误会; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1786-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "两个人因为这件事有了误会。",
+              "pinyin": "Liǎng ge rén yīnwèi zhè jiàn shì yǒu le wùhuì.",
+              "english": "The two people had a misunderstanding about this matter.",
+              "teaching_note": "Plain descriptive or narrative use of 误会; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1786
+            }
+          ]
+        },
+        {
+          "id": "w-1800",
+          "hanzi": "线下",
+          "pinyin": "xiànxià",
+          "meaning_en": "offline; in person",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1800-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "有线下的课吗？",
+              "pinyin": "Yǒu xiànxià de kè ma?",
+              "english": "Are there in-person classes?",
+              "teaching_note": "Short Anki-focused spoken use of 线下; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1800-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校每周都有线下课程。",
+              "pinyin": "Xuéxiào měi zhōu dōu yǒu xiànxià kèchéng.",
+              "english": "The school has in-person courses every week.",
+              "teaching_note": "Plain descriptive or narrative use of 线下; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1800
+            }
+          ]
+        },
+        {
+          "id": "w-1811",
+          "hanzi": "消息",
+          "pinyin": "xiāoxi",
+          "meaning_en": "news; message; information",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1811-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "有新消息吗？",
+              "pinyin": "Yǒu xīn xiāoxi ma?",
+              "english": "Any news?",
+              "teaching_note": "Short Anki-focused spoken use of 消息; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1811-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他从朋友那里得到了好消息。",
+              "pinyin": "Tā cóng péngyou nàlǐ dédào le hǎo xiāoxi.",
+              "english": "He got good news from a friend.",
+              "teaching_note": "Plain descriptive or narrative use of 消息; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1811
+            }
+          ]
+        },
+        {
+          "id": "w-1822",
+          "hanzi": "信号",
+          "pinyin": "xìnhào",
+          "meaning_en": "signal",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1822-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里没信号。",
+              "pinyin": "Zhèlǐ méi xìnhào.",
+              "english": "There's no signal here.",
+              "teaching_note": "Short Anki-focused spoken use of 信号; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1822-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "山上手机信号不太好。",
+              "pinyin": "Shān shàng shǒujī xìnhào bú tài hǎo.",
+              "english": "Mobile reception isn't very good in the mountains.",
+              "teaching_note": "Plain descriptive or narrative use of 信号; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1822
+            }
+          ]
+        },
+        {
+          "id": "w-1858",
+          "hanzi": "邀请",
+          "pinyin": "yāoqǐng",
+          "meaning_en": "invite; invitation",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1858-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我邀请你来。",
+              "pinyin": "Wǒ yāoqǐng nǐ lái.",
+              "english": "I invite you to come.",
+              "teaching_note": "Short Anki-focused spoken use of 邀请; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1858-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师邀请家长参加学校的活动。",
+              "pinyin": "Lǎoshī yāoqǐng jiāzhǎng cānjiā xuéxiào de huódòng.",
+              "english": "The teacher invited parents to the school event.",
+              "teaching_note": "Plain descriptive or narrative use of 邀请; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1858
+            }
+          ]
+        },
+        {
+          "id": "w-1901",
+          "hanzi": "原谅",
+          "pinyin": "yuánliàng",
+          "meaning_en": "forgive; excuse",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1901-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "请原谅我。",
+              "pinyin": "Qǐng yuánliàng wǒ.",
+              "english": "Please forgive me.",
+              "teaching_note": "Short Anki-focused spoken use of 原谅; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1901-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她原谅了朋友的错误。",
+              "pinyin": "Tā yuánliàng le péngyou de cuòwù.",
+              "english": "She forgave her friend's mistake.",
+              "teaching_note": "Plain descriptive or narrative use of 原谅; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1901
+            }
+          ]
+        },
+        {
+          "id": "w-1907",
+          "hanzi": "约会",
+          "pinyin": "yuēhuì",
+          "meaning_en": "date; appointment",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1907-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今天晚上有约会吗？",
+              "pinyin": "Jīntiān wǎnshang yǒu yuēhuì ma?",
+              "english": "Do you have a date tonight?",
+              "teaching_note": "Short Anki-focused spoken use of 约会; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1907-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们周末约会，一起看电影。",
+              "pinyin": "Tāmen zhōumò yuēhuì, yìqǐ kàn diànyǐng.",
+              "english": "They went on a date over the weekend and watched a movie.",
+              "teaching_note": "Plain descriptive or narrative use of 约会; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1907
+            }
+          ]
+        },
+        {
+          "id": "w-1915",
+          "hanzi": "再说",
+          "pinyin": "zàishuō",
+          "meaning_en": "talk later; besides",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "conjunction"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1915-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "等会儿再说吧。",
+              "pinyin": "Děng huì r zàishuō ba.",
+              "english": "Let's talk about it later.",
+              "teaching_note": "Short Anki-focused spoken use of 再说; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1915-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "坐火车便宜，再说她也不赶时间。",
+              "pinyin": "Zuò huǒchē piányi, zàishuō tā yě bù gǎn shíjiān.",
+              "english": "Taking the train is cheap; besides, she is not in a hurry.",
+              "teaching_note": "Shortened to the owner-requested punctuation-inclusive ceiling; original editorial draft, requiring language review."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1915
+            }
+          ]
+        },
+        {
+          "id": "w-1943",
+          "hanzi": "支持",
+          "pinyin": "zhīchí",
+          "meaning_en": "support; back",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1943-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我支持你！",
+              "pinyin": "Wǒ zhīchí nǐ!",
+              "english": "I support you!",
+              "teaching_note": "Short Anki-focused spoken use of 支持; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1943-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "父母一直支持他的决定。",
+              "pinyin": "Fùmǔ yìzhí zhīchí tā de juédìng.",
+              "english": "His parents have always supported his decision.",
+              "teaching_note": "Plain descriptive or narrative use of 支持; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1943
+            }
+          ]
+        },
+        {
+          "id": "w-1954",
+          "hanzi": "指出",
+          "pinyin": "zhǐchū",
+          "meaning_en": "point out; indicate",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1954-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "请指出错误。",
+              "pinyin": "Qǐng zhǐchū cuòwù.",
+              "english": "Please point out the error.",
+              "teaching_note": "Short Anki-focused spoken use of 指出; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1954-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师指出了句子中的问题。",
+              "pinyin": "Lǎoshī zhǐchū le jùzi zhōng de wèntí.",
+              "english": "The teacher pointed out the problem in the sentence.",
+              "teaching_note": "Plain descriptive or narrative use of 指出; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1954
+            }
+          ]
+        },
+        {
+          "id": "w-1965",
+          "hanzi": "祝",
+          "pinyin": "zhù",
+          "meaning_en": "wish; congratulate",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1965-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "祝你生日快乐！",
+              "pinyin": "Zhù nǐ shēngrì kuàilè!",
+              "english": "Happy birthday!",
+              "teaching_note": "Short Anki-focused spoken use of 祝; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1965-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师祝学生考试成功。",
+              "pinyin": "Lǎoshī zhù xuéshēng kǎoshì chénggōng.",
+              "english": "The teacher wished the students success in their exams.",
+              "teaching_note": "Plain descriptive or narrative use of 祝; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1965
+            }
+          ]
+        },
+        {
+          "id": "w-1966",
+          "hanzi": "祝贺",
+          "pinyin": "zhùhè",
+          "meaning_en": "congratulate",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1966-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "祝贺你！",
+              "pinyin": "Zhùhè nǐ!",
+              "english": "Congratulations!",
+              "teaching_note": "Short Anki-focused spoken use of 祝贺; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1966-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "大家祝贺他取得了好成绩。",
+              "pinyin": "Dàjiā zhùhè tā qǔdé le hǎo chéngjì.",
+              "english": "Everyone congratulated him on his good results.",
+              "teaching_note": "Plain descriptive or narrative use of 祝贺; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1966
+            }
+          ]
+        },
+        {
+          "id": "w-1971",
+          "hanzi": "转发",
+          "pinyin": "zhuǎnfā",
+          "meaning_en": "forward; repost",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1971-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "帮我转发一下。",
+              "pinyin": "Bāng wǒ zhuǎnfā yíxià.",
+              "english": "Please forward this for me.",
+              "teaching_note": "Short Anki-focused spoken use of 转发; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1971-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她把消息转发给了朋友。",
+              "pinyin": "Tā bǎ xiāoxi zhuǎnfā gěi le péngyou.",
+              "english": "She forwarded the message to her friend.",
+              "teaching_note": "Plain descriptive or narrative use of 转发; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1971
+            }
+          ]
+        },
+        {
+          "id": "w-0614",
+          "hanzi": "发",
+          "pinyin": "fā",
+          "meaning_en": "send; issue; emit",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0614-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "给我发个邮件吧。",
+              "pinyin": "gěi wǒ fā gè yóujiàn ba.",
+              "english": "Send me an email, please.",
+              "teaching_note": "Short everyday spoken use of 发."
+            },
+            {
+              "id": "ex-0614-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师给学生发了邮件。",
+              "pinyin": "lǎoshī gěi xuéshēng fā le yóujiàn.",
+              "english": "The teacher sent the students an email.",
+              "teaching_note": "Simple descriptive or narrative use of 发."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 614
+            }
+          ]
+        },
+        {
+          "id": "w-0677",
+          "hanzi": "欢迎",
+          "pinyin": "huānyíng",
+          "meaning_en": "welcome",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0677-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "欢迎来我家！",
+              "pinyin": "huānyíng lái wǒ jiā!",
+              "english": "Welcome to my home!",
+              "teaching_note": "Short everyday spoken use of 欢迎."
+            },
+            {
+              "id": "ex-0677-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师欢迎新学生。",
+              "pinyin": "lǎoshī huānyíng xīn xuéshēng.",
+              "english": "The teacher welcomes the new students.",
+              "teaching_note": "Simple descriptive or narrative use of 欢迎."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 677
+            }
+          ]
+        },
+        {
+          "id": "w-0891",
+          "hanzi": "相信",
+          "pinyin": "xiāngxìn",
+          "meaning_en": "believe; trust",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0891-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我相信你！",
+              "pinyin": "wǒ xiāngxìn nǐ!",
+              "english": "I believe you!",
+              "teaching_note": "Short everyday spoken use of 相信."
+            },
+            {
+              "id": "ex-0891-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "大家都相信他的话。",
+              "pinyin": "dàjiā dōu xiāngxìn tā dehuà.",
+              "english": "Everyone believes what he says.",
+              "teaching_note": "Simple descriptive or narrative use of 相信."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 891
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 通知 (tōngzhī)",
+        "explanation": "通知 (tōngzhī) means “notify; notice” (verb).",
+        "example_id": "ex-1745-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 网友 (wǎngyǒu)",
+        "explanation": "网友 (wǎngyǒu) means “online friend” (noun).",
+        "example_id": "ex-1767-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1745-1",
+      "ex-1767-1",
+      "ex-1776-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "How did the in-person reading club go compared with what Xiao Mei worried about?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Everyone chatted happily, so her worry that it would be awkward turned out to be a misunderstanding.",
+          "explanation": "The passage says 大家聊得特别开心...结果完全是个误会."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 邀请 or 通知 and 祝贺 or 原谅.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "我们收到通知后，邀请大家一起去祝贺小王获得一等奖。",
+          "explanation": "Use social communication words naturally."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which verb means \"to forgive / excuse\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "误会",
+              "pinyin": "wùhuì",
+              "meaning_en": "misunderstand"
+            },
+            {
+              "id": "b",
+              "hanzi": "原谅",
+              "pinyin": "yuánliàng",
+              "meaning_en": "forgive"
+            },
+            {
+              "id": "c",
+              "hanzi": "指出",
+              "pinyin": "zhǐchū",
+              "meaning_en": "point out"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "原谅 means to forgive or excuse."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb means \"to forward / repost\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "转发",
+              "pinyin": "zhuǎnfā",
+              "meaning_en": "forward / repost"
+            },
+            {
+              "id": "b",
+              "hanzi": "邀请",
+              "pinyin": "yāoqǐng",
+              "meaning_en": "invite"
+            },
+            {
+              "id": "c",
+              "hanzi": "支持",
+              "pinyin": "zhīchí",
+              "meaning_en": "support"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "转发 means to forward or repost."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which noun means \"signal\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "消息",
+              "pinyin": "xiāoxi",
+              "meaning_en": "news / message"
+            },
+            {
+              "id": "b",
+              "hanzi": "信号",
+              "pinyin": "xìnhào",
+              "meaning_en": "signal"
+            },
+            {
+              "id": "c",
+              "hanzi": "文件",
+              "pinyin": "wénjiàn",
+              "meaning_en": "document"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "信号 means signal."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Clearing Up a Misunderstanding",
+        "context_en": "Xiao Wang apologizes for missing a meetup because of poor phone signal and congratulates his friend.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "真对不起，刚才地铁里没有信号，我没收到你转发的通知！",
+            "pinyin": "Zhēn duìbuqǐ, gāngcái dìtiě lǐ méiyǒu xìnhào, wǒ méi shōudào nǐ zhuǎnfā de tōngzhī!",
+            "english": "I’m so sorry—there was no signal in the subway just now, so I didn’t get the notice you forwarded!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "没关系，我还以为你忘了咱们的约会呢，原来是个误会！",
+            "pinyin": "Méiguānxi, wǒ hái yǐwéi nǐ wàng le zánmen de yuēhuì ne, yuánlái shì ge wùhuì!",
+            "english": "No worries! I thought you’d forgotten our appointment—turns out it was a misunderstanding!"
+          },
+          {
+            "speaker": "A",
+            "hanzi": "谢谢你原谅我！对了，听到你拿到奖学金的好消息，真心祝贺你！",
+            "pinyin": "Xièxie nǐ yuánliàng wǒ! Duìle, tīngdào nǐ nádào jiǎngxuéjīn de hǎo xiāoxi, zhēnxīn zhùhè nǐ!",
+            "english": "Thank you for forgiving me! By the way, hearing the good news that you got the scholarship—sincere congratulations!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "谢谢支持！周末我邀请几位线下见过的网友一起吃饭，你也来吧？",
+            "pinyin": "Xièxie zhīchí! Zhōumò wǒ yāoqǐng jǐ wèi xiànxià jiàn guò de wǎngyǒu yìqǐ chīfàn, nǐ yě lái ba?",
+            "english": "Thanks for the support! This weekend I’m inviting a few online friends I’ve met in person to dinner—will you come too?"
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Wishing vs. congratulating with 祝 / 祝贺",
+          "explanation_en": "Use 祝 + person + wish (祝你生日快乐) for future wishes; use 祝贺 + person + achievement for congratulating on success.",
+          "pattern_hanzi": "祝 + <Person> + <Wish>  /  祝贺 + <Person> + <Achievement>",
+          "pattern_pinyin": "zhù + <Person> + <Wish>  /  zhùhè + <Person> + <Achievement>",
+          "pattern_pseudo_translation": "wish + <Person> + <Wish>  /  congratulate + <Person> + <Achievement>",
+          "examples": [
+            {
+              "hanzi": "祝你旅途愉快，一路平安！",
+              "pinyin": "Zhù nǐ lǚtú yúkuài, yílù píng’ān!",
+              "english": "Wish you a pleasant trip and a safe journey!"
+            },
+            {
+              "hanzi": "大家热烈祝贺他比赛获得第一名。",
+              "pinyin": "Dàjiā rèliè zhùhè tā bǐsài huòdé dì-yī míng.",
+              "english": "Everyone warmly congratulated him on winning first place in the competition."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Postponing or adding a reason with 再说",
+          "explanation_en": "再说 (zàishuō) at the end means \"talk about it later\"; between clauses it means \"moreover / besides\".",
+          "pattern_hanzi": "<Clause A> + ，再说 + <Clause B>  /  <Topic> + 以后再说",
+          "pattern_pinyin": "<Clause A> + , zàishuō + <Clause B>  /  <Topic> + yǐhòu zàishuō",
+          "pattern_pseudo_translation": "<Clause A> + , besides + <Clause B>  /  <Topic> + later talk",
+          "examples": [
+            {
+              "hanzi": "外面下着雨，再说时间也晚了，明天再去吧。",
+              "pinyin": "Wàimiàn xià zhe yǔ, zàishuō shíjiān yě wǎn le, míngtiān zài qù ba.",
+              "english": "It’s raining outside, and besides it’s already late—let’s go tomorrow."
+            },
+            {
+              "hanzi": "这件事等我们开完会再说。",
+              "pinyin": "Zhè jiàn shì děng wǒmen kāi wán huì zàishuō.",
+              "english": "Let’s talk about this matter after we finish the meeting."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice inviting, pointing out issues, and sending files.",
+        "model": {
+          "hanzi": "请把这份重要文件转发给部门里的每位同事。",
+          "pinyin": "Qǐng bǎ zhè fèn zhòngyào wénjiàn zhuǎnfā gěi bùmén lǐ de měi wèi tóngshì.",
+          "english": "Please forward this important document to every colleague in the department."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say the teacher pointed out two grammar mistakes in my essay.",
+            "model_answer": {
+              "hanzi": "老师指出了我作文里的两个语法错误。",
+              "pinyin": "Lǎoshī zhǐchū le wǒ zuòwén lǐ de liǎng ge yǔfǎ cuòwù.",
+              "english": "The teacher pointed out two grammar mistakes in my essay."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say we invited an experienced coach to give us a talk.",
+            "model_answer": {
+              "hanzi": "我们邀请了一位有经验的教练来演讲。",
+              "pinyin": "Wǒmen yāoqǐng le yí wèi yǒu jīngyàn de jiàoliàn lái yǎnjiǎng.",
+              "english": "We invited an experienced coach to give a talk."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say thank you for supporting my decision.",
+            "model_answer": {
+              "hanzi": "谢谢你一直支持我的决定。",
+              "pinyin": "Xièxie nǐ yìzhí zhīchí wǒ de juédìng.",
+              "english": "Thank you for always supporting my decision."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "From Online Friends to In-Person Meetups",
+        "paragraphs": [
+          {
+            "hanzi": "小美通过一个读书网站认识了几位喜欢文学的网友。平时大家总是在网上分享消息、转发好文章。",
+            "pinyin": "Xiǎo Měi tōngguò yí ge dúshū wǎngzhàn rènshi le jǐ wèi xǐhuan wénxué de wǎngyǒu. Píngshí dàjiā zǒngshì zài wǎngshàng fēnxiǎng xiāoxi, zhuǎnfā hǎo wénzhāng.",
+            "english": "Xiao Mei met several online friends who like literature through a reading website. Usually everyone shares news and forwards good articles online."
+          },
+          {
+            "hanzi": "上周六，她发出通知，邀请大家参加一次线下读书会。见面以后，大家聊得特别开心，原本以为会冷场，结果完全是个误会。",
+            "pinyin": "Shàng zhōuliù, tā fāchū tōngzhī, yāoqǐng dàjiā cānjiā yí cì xiànxià dúshūhuì. Jiànmiàn yǐhòu, dàjiā liáo de tèbié kāixīn, yuánlái yǐwéi huì lěngchǎng, jiéguǒ wánquán shì ge wùhuì.",
+            "english": "Last Saturday, she sent out a notice inviting everyone to an in-person reading club. After meeting, everyone chatted happily; she’d thought it might be awkward, which turned out to be completely a misunderstanding."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "How did Xiao Mei meet her online friends?",
+            "answer_en": "Through a reading website."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What did she invite everyone to last Saturday?",
+            "answer_en": "An in-person reading club."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Congratulate a friend on good news and offer a wish using 祝贺 and 祝.",
+          "model_answer": {
+            "hanzi": "祝贺你顺利毕业！祝你找到一份理想的工作！",
+            "pinyin": "Zhùhè nǐ shùnlì bìyè! Zhù nǐ zhǎodào yí fèn lǐxiǎng de gōngzuò!",
+            "english": "Congratulations on graduating smoothly! Wish you find an ideal job!"
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Explain why you couldn’t reply earlier using 信号 or 误会.",
+          "model_answer": {
+            "hanzi": "刚才山里信号不好，不是故意不回消息，请别误会。",
+            "pinyin": "Gāngcái shān lǐ xìnhào bù hǎo, bú shì gùyì bù huí xiāoxi, qǐng bié wùhuì.",
+            "english": "The signal in the mountains wasn’t good just now—I didn’t ignore your message on purpose, please don’t misunderstand."
+          }
+        }
+      ],
+      "common_pitfall": "约会 can mean a romantic date OR any scheduled appointment/meetup, depending on context.",
+      "pronunciation_focus": "误会 (wùhuì) has two fourth tones; 原谅 (yuánliàng) moves from second tone to fourth tone.",
+      "review": {
+        "can_do": [
+          "Resolve misunderstandings and forgive.",
+          "Send notices, forward files, and invite friends.",
+          "Distinguish 祝 and 祝贺, and use 再说."
+        ],
+        "entry_ids": [
+          1745,
+          1767,
+          1776,
+          1786,
+          1800,
+          1811,
+          1822,
+          1858,
+          1901,
+          1907,
+          1915,
+          1943,
+          1954,
+          1965,
+          1966,
+          1971
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-advice-promises-and-messages--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-advice-promises-and-messages--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-advice-promises-and-messages--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-advice-promises-and-messages--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Wishing vs. congratulating with 祝 / 祝贺",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-advice-promises-and-messages--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Postponing or adding a reason with 再说",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-advice-promises-and-messages--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-advice-promises-and-messages--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say the teacher pointed out two grammar mistakes in my essay.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-advice-promises-and-messages--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say we invited an experienced coach to give us a talk.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-advice-promises-and-messages--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say thank you for supporting my decision.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-advice-promises-and-messages--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-advice-promises-and-messages--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: How did Xiao Mei meet her online friends?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-advice-promises-and-messages--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What did she invite everyone to last Saturday?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-advice-promises-and-messages--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-advice-promises-and-messages--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Congratulate a friend on good news and offer a wish using 祝贺 and 祝.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-advice-promises-and-messages--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Explain why you couldn’t reply earlier using 信号 or 误会.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-advice-promises-and-messages--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-advice-promises-and-messages--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-advice-promises-and-messages--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-advice-promises-and-messages--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-advice-promises-and-messages--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-advice-promises-and-messages--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to forgive / excuse\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-advice-promises-and-messages--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to forward / repost\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-advice-promises-and-messages--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"signal\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-advice-promises-and-messages--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-advice-promises-and-messages--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

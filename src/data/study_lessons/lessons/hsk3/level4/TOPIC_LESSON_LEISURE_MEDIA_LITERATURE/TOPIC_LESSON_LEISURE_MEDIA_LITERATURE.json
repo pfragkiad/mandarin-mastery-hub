@@ -1,0 +1,1641 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-books-media-and-hobbies",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Books, Media & Hobbies",
+    "subtitle": "Videos, broadcasts, novels, magazines, jokes, and parties",
+    "description": "Talk about watching videos and TV dramas, listening to broadcasts, reading novels and magazines, and celebrating at parties.",
+    "slug": "hsk4-books-media-and-hobbies"
+  },
+  "classification": {
+    "primary_topic_id": "leisure-media",
+    "topic_ids": [
+      "leisure-media"
+    ],
+    "tags": [
+      "media",
+      "reading",
+      "celebration"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "media-literature",
+    "subtopic_ids": [
+      "media-literature"
+    ]
+  },
+  "learning_objectives": [
+    "Discuss broadcast and digital media: 播放, 电视剧, 观众, 广播, 视频, and 收听.",
+    "Talk about reading and visual content: 图, 图片, 小说, and 杂志.",
+    "Describe fun, humor, and celebrations: 奖, 聚会, 开玩笑, 庆祝, 笑话, and 游玩."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "专": "Characters:专",
+    "业": "Characters:业",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "举": "Characters:举",
+    "么": "Characters:么",
+    "乐": "Characters:乐",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "五": "Characters:五",
+    "些": "Characters:些",
+    "享": "Characters:享",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "众": "Characters:众",
+    "伙": "Characters:伙",
+    "会": "Characters:会",
+    "你": "Characters:你",
+    "便": "Characters:便",
+    "候": "Characters:候",
+    "假": "Characters:假",
+    "儿": "Characters:儿",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "兴": "Characters:兴",
+    "再": "Characters:再",
+    "写": "Characters:写",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "则": "Characters:则",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "剧": "Characters:剧",
+    "功": "Characters:功",
+    "历": "Characters:历",
+    "去": "Characters:去",
+    "友": "Characters:友",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "古": "Characters:古",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "史": "Characters:史",
+    "吃": "Characters:吃",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "呀": "Characters:呀",
+    "呢": "Characters:呢",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "喜": "Characters:喜",
+    "回": "Characters:回",
+    "园": "Characters:园",
+    "国": "Characters:国",
+    "图": "Characters:图",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "奖": "Characters:奖",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "妈": "Characters:妈",
+    "妹": "Characters:妹",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "完": "Characters:完",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "己": "Characters:己",
+    "师": "Characters:师",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "广": "Characters:广",
+    "庆": "Characters:庆",
+    "店": "Characters:店",
+    "庭": "Characters:庭",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "张": "Characters:张",
+    "当": "Characters:当",
+    "待": "Characters:待",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "志": "Characters:志",
+    "忙": "Characters:忙",
+    "思": "Characters:思",
+    "怪": "Characters:怪",
+    "息": "Characters:息",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "愿": "Characters:愿",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "把": "Characters:把",
+    "拍": "Characters:拍",
+    "拿": "Characters:拿",
+    "据": "Characters:据",
+    "搞": "Characters:搞",
+    "播": "Characters:播",
+    "收": "Characters:收",
+    "改": "Characters:改",
+    "放": "Characters:放",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "旅": "Characters:旅",
+    "日": "Characters:日",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "景": "Characters:景",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "期": "Characters:期",
+    "末": "Characters:末",
+    "本": "Characters:本",
+    "杂": "Characters:杂",
+    "来": "Characters:来",
+    "杯": "Characters:杯",
+    "松": "Characters:松",
+    "校": "Characters:校",
+    "根": "Characters:根",
+    "楚": "Characters:楚",
+    "欢": "Characters:欢",
+    "正": "Characters:正",
+    "段": "Characters:段",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "毕": "Characters:毕",
+    "气": "Characters:气",
+    "汉": "Characters:汉",
+    "没": "Characters:没",
+    "消": "Characters:消",
+    "清": "Characters:清",
+    "游": "Characters:游",
+    "演": "Characters:演",
+    "热": "Characters:热",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "爸": "Characters:爸",
+    "片": "Characters:片",
+    "玩": "Characters:玩",
+    "班": "Characters:班",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "番": "Characters:番",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "直": "Characters:直",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "睡": "Characters:睡",
+    "短": "Characters:短",
+    "祝": "Characters:祝",
+    "笑": "Characters:笑",
+    "第": "Characters:第",
+    "等": "Characters:等",
+    "篇": "Characters:篇",
+    "糕": "Characters:糕",
+    "约": "Characters:约",
+    "练": "Characters:练",
+    "给": "Characters:给",
+    "编": "Characters:编",
+    "网": "Characters:网",
+    "翻": "Characters:翻",
+    "老": "Characters:老",
+    "者": "Characters:者",
+    "聚": "Characters:聚",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "节": "Characters:节",
+    "著": "Characters:著",
+    "蛋": "Characters:蛋",
+    "行": "Characters:行",
+    "要": "Characters:要",
+    "观": "Characters:观",
+    "视": "Characters:视",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讲": "Characters:讲",
+    "访": "Characters:访",
+    "话": "Characters:话",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "读": "Characters:读",
+    "谁": "Characters:谁",
+    "赛": "Characters:赛",
+    "起": "Characters:起",
+    "跟": "Characters:跟",
+    "路": "Characters:路",
+    "车": "Characters:车",
+    "轻": "Characters:轻",
+    "边": "Characters:边",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "那": "Characters:那",
+    "郊": "Characters:郊",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "采": "Characters:采",
+    "释": "Characters:释",
+    "里": "Characters:里",
+    "量": "Characters:量",
+    "镇": "Characters:镇",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "间": "Characters:间",
+    "闹": "Characters:闹",
+    "闻": "Characters:闻",
+    "集": "Characters:集",
+    "非": "Characters:非",
+    "音": "Characters:音",
+    "页": "Characters:页",
+    "顺": "Characters:顺",
+    "频": "Characters:频",
+    "风": "Characters:风",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "16 HSK 4 words for audiovisual media, reading, humor, and social celebrations.",
+      "focus": "Note 开玩笑 (make a joke / be kidding) vs. 笑话 (a joke / laugh at), and 播放 (play audio/video) vs. 收听 (listen to a broadcast)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1041",
+          "hanzi": "播放",
+          "pinyin": "bōfàng",
+          "meaning_en": "play (audio/video)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "examples": [
+            {
+              "id": "ex-1041-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "能播放吗？",
+              "pinyin": "Néng bōfàng ma?",
+              "english": "Can you play it?",
+              "teaching_note": "Short Anki-focused spoken use of 播放; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1041-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师播放了一段视频。",
+              "pinyin": "Lǎoshī bōfàng le yí duàn shìpín.",
+              "english": "The teacher played a video clip.",
+              "teaching_note": "Plain descriptive or narrative use of 播放; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1041
+            }
+          ]
+        },
+        {
+          "id": "w-1160",
+          "hanzi": "电视剧",
+          "pinyin": "diànshìjù",
+          "meaning_en": "TV drama",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "examples": [
+            {
+              "id": "ex-1160-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你看电视剧吗？",
+              "pinyin": "Nǐ kàn diànshìjù ma?",
+              "english": "Do you watch TV dramas?",
+              "teaching_note": "Short Anki-focused spoken use of 电视剧; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1160-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这部电视剧很长。",
+              "pinyin": "Zhè bù diànshìjù hěn cháng.",
+              "english": "This television series is long.",
+              "teaching_note": "Plain descriptive or narrative use of 电视剧; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1160
+            }
+          ]
+        },
+        {
+          "id": "w-1271",
+          "hanzi": "观众",
+          "pinyin": "guānzhòng",
+          "meaning_en": "audience; spectator",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1271-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "观众都来了吗？",
+              "pinyin": "Guānzhòng dōu lái le ma?",
+              "english": "Has the audience arrived?",
+              "teaching_note": "Short Anki-focused spoken use of 观众; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1271-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "观众认真观看演出。",
+              "pinyin": "Guānzhòng rènzhēn guānkàn yǎnchū.",
+              "english": "The audience watched the performance attentively.",
+              "teaching_note": "Plain descriptive or narrative use of 观众; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1271
+            }
+          ]
+        },
+        {
+          "id": "w-1275",
+          "hanzi": "广播",
+          "pinyin": "guǎngbō",
+          "meaning_en": "broadcast; radio",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "examples": [
+            {
+              "id": "ex-1275-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "听广播吗？",
+              "pinyin": "Tīng guǎngbō ma?",
+              "english": "Do you listen to the radio?",
+              "teaching_note": "Short Anki-focused spoken use of 广播; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1275-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "广播正在播放天气消息。",
+              "pinyin": "Guǎngbō zhèngzài bōfàng tiānqì xiāoxi.",
+              "english": "The radio is broadcasting weather news.",
+              "teaching_note": "Plain descriptive or narrative use of 广播; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1275
+            }
+          ]
+        },
+        {
+          "id": "w-1359",
+          "hanzi": "奖",
+          "pinyin": "jiǎng",
+          "meaning_en": "award; prize",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1359-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你拿奖了吗？",
+              "pinyin": "Nǐ ná jiǎng le ma?",
+              "english": "Did you win a prize?",
+              "teaching_note": "Short Anki-focused spoken use of 奖; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1359-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校给了她一个奖。",
+              "pinyin": "Xuéxiào gěi le tā yí ge jiǎng.",
+              "english": "The school gave her a prize.",
+              "teaching_note": "Plain descriptive or narrative use of 奖; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1359
+            }
+          ]
+        },
+        {
+          "id": "w-1418",
+          "hanzi": "聚会",
+          "pinyin": "jùhuì",
+          "meaning_en": "party; gather",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1418-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今天晚上有聚会吗？",
+              "pinyin": "Jīntiān wǎnshang yǒu jùhuì ma?",
+              "english": "Is there a gathering tonight?",
+              "teaching_note": "Short Anki-focused spoken use of 聚会; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1418-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "周末他们举行了朋友聚会。",
+              "pinyin": "Zhōumò tāmen jǔxíng le péngyou jùhuì.",
+              "english": "They held a gathering with friends over the weekend.",
+              "teaching_note": "Plain descriptive or narrative use of 聚会; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1418
+            }
+          ]
+        },
+        {
+          "id": "w-1419",
+          "hanzi": "开玩笑",
+          "pinyin": "kāi wánxiào",
+          "meaning_en": "make a joke; kidding",
+          "primary_pos_id": "fixed-expression",
+          "pos_ids": [
+            "fixed-expression"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1419-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别开玩笑！",
+              "pinyin": "Bié kāi wánxiào!",
+              "english": "Don't joke around!",
+              "teaching_note": "Short Anki-focused spoken use of 开玩笑; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1419-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他喜欢和朋友开玩笑。",
+              "pinyin": "Tā xǐhuan hé péngyou kāi wánxiào.",
+              "english": "He enjoys joking with friends.",
+              "teaching_note": "Plain descriptive or narrative use of 开玩笑; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1419
+            }
+          ]
+        },
+        {
+          "id": "w-1590",
+          "hanzi": "庆祝",
+          "pinyin": "qìngzhù",
+          "meaning_en": "celebrate",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1590-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "一起庆祝吧！",
+              "pinyin": "Yìqǐ qìngzhù ba!",
+              "english": "Let's celebrate together!",
+              "teaching_note": "Short Anki-focused spoken use of 庆祝; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1590-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们庆祝比赛取得成功。",
+              "pinyin": "Tāmen qìngzhù bǐsài qǔdé chénggōng.",
+              "english": "They celebrated winning the game.",
+              "teaching_note": "Plain descriptive or narrative use of 庆祝; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1590
+            }
+          ]
+        },
+        {
+          "id": "w-1673",
+          "hanzi": "视频",
+          "pinyin": "shìpín",
+          "meaning_en": "video",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "examples": [
+            {
+              "id": "ex-1673-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "发个视频给我。",
+              "pinyin": "Fā ge shìpín gěi wǒ.",
+              "english": "Send me a video.",
+              "teaching_note": "Short Anki-focused spoken use of 视频; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1673-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师给学生看了一个短视频。",
+              "pinyin": "Lǎoshī gěi xuéshēng kàn le yí ge duǎn shìpín.",
+              "english": "The teacher showed the students a short video.",
+              "teaching_note": "Plain descriptive or narrative use of 视频; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1673
+            }
+          ]
+        },
+        {
+          "id": "w-1680",
+          "hanzi": "收听",
+          "pinyin": "shōutīng",
+          "meaning_en": "listen to a broadcast",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "examples": [
+            {
+              "id": "ex-1680-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你收听广播吗？",
+              "pinyin": "Nǐ shōutīng guǎngbō ma?",
+              "english": "Do you listen to the radio?",
+              "teaching_note": "Short Anki-focused spoken use of 收听; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1680-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "很多人每天早上收听新闻。",
+              "pinyin": "Hěn duō rén měi tiān zǎoshang shōutīng xīnwén.",
+              "english": "Many people listen to the news each morning.",
+              "teaching_note": "Plain descriptive or narrative use of 收听; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1680
+            }
+          ]
+        },
+        {
+          "id": "w-1752",
+          "hanzi": "图",
+          "pinyin": "tú",
+          "meaning_en": "picture; diagram; map",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "examples": [
+            {
+              "id": "ex-1752-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是什么图？",
+              "pinyin": "Zhè shì shénme tú?",
+              "english": "What kind of diagram is this?",
+              "teaching_note": "Short Anki-focused spoken use of 图; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1752-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "书上有一张中国地图。",
+              "pinyin": "Shū shàng yǒu yì zhāng Zhōngguó de tú.",
+              "english": "There is a map of China in the book.",
+              "teaching_note": "Plain descriptive or narrative use of 图; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1752
+            }
+          ]
+        },
+        {
+          "id": "w-1753",
+          "hanzi": "图片",
+          "pinyin": "túpiàn",
+          "meaning_en": "picture; image",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "examples": [
+            {
+              "id": "ex-1753-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把图片发给我。",
+              "pinyin": "Bǎ túpiàn fā gěi wǒ.",
+              "english": "Send me the picture.",
+              "teaching_note": "Short Anki-focused spoken use of 图片; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1753-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这张图片是昨天拍的。",
+              "pinyin": "Zhè zhāng túpiàn shì zuótiān pāi de.",
+              "english": "This picture was taken yesterday.",
+              "teaching_note": "Plain descriptive or narrative use of 图片; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1753
+            }
+          ]
+        },
+        {
+          "id": "w-1814",
+          "hanzi": "小说",
+          "pinyin": "xiǎoshuō",
+          "meaning_en": "novel; fiction",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "examples": [
+            {
+              "id": "ex-1814-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喜欢这本小说吗？",
+              "pinyin": "Nǐ xǐhuan zhè běn xiǎoshuō ma?",
+              "english": "Do you like this novel?",
+              "teaching_note": "Short Anki-focused spoken use of 小说; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1814-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她正在读一本历史小说。",
+              "pinyin": "Tā zhèngzài dú yì běn lìshǐ xiǎoshuō.",
+              "english": "She is reading a historical novel.",
+              "teaching_note": "Plain descriptive or narrative use of 小说; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1814
+            }
+          ]
+        },
+        {
+          "id": "w-1816",
+          "hanzi": "笑话",
+          "pinyin": "xiàohua",
+          "meaning_en": "joke; funny story",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "examples": [
+            {
+              "id": "ex-1816-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "讲个笑话吧！",
+              "pinyin": "Jiǎng ge xiàohua ba!",
+              "english": "Tell a joke!",
+              "teaching_note": "Short Anki-focused spoken use of 笑话; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1816-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他给孩子讲了一个笑话。",
+              "pinyin": "Tā gěi háizi jiǎng le yí ge xiàohua.",
+              "english": "He told a joke to the child.",
+              "teaching_note": "Plain descriptive or narrative use of 笑话; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1816
+            }
+          ]
+        },
+        {
+          "id": "w-1888",
+          "hanzi": "游玩",
+          "pinyin": "yóuwán",
+          "meaning_en": "visit for pleasure; have fun",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1888-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "去公园游玩吧。",
+              "pinyin": "Qù gōngyuán yóuwán ba.",
+              "english": "Let's visit the park!",
+              "teaching_note": "Short Anki-focused spoken use of 游玩; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1888-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "很多游客来这里游玩。",
+              "pinyin": "Hěn duō yóukè lái zhèlǐ yóuwán.",
+              "english": "Many tourists come here for sightseeing.",
+              "teaching_note": "Plain descriptive or narrative use of 游玩; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1888
+            }
+          ]
+        },
+        {
+          "id": "w-1913",
+          "hanzi": "杂志",
+          "pinyin": "zázhì",
+          "meaning_en": "magazine",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "examples": [
+            {
+              "id": "ex-1913-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你看杂志吗？",
+              "pinyin": "Nǐ kàn zázhì ma?",
+              "english": "Do you read magazines?",
+              "teaching_note": "Short Anki-focused spoken use of 杂志; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1913-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她在书店买了一本杂志。",
+              "pinyin": "Tā zài shūdiàn mǎi le yì běn zázhì.",
+              "english": "She bought a magazine at the bookstore.",
+              "teaching_note": "Plain descriptive or narrative use of 杂志; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1913
+            }
+          ]
+        },
+        {
+          "id": "w-0626",
+          "hanzi": "放心",
+          "pinyin": "fàngxīn",
+          "meaning_en": "be reassured; don't worry",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-0626-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "放心吧！",
+              "pinyin": "fàngxīn ba!",
+              "english": "Don't worry!",
+              "teaching_note": "Short everyday spoken use of 放心."
+            },
+            {
+              "id": "ex-0626-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "孩子回家了，妈妈就放心了。",
+              "pinyin": "háizi huí jiā le, māma jiù fàngxīn le.",
+              "english": "The child came home, so Mom felt relieved.",
+              "teaching_note": "Editorially revised for a cumulative HSK 1–3 vocabulary ceiling while preserving the intended headword sense."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 626
+            }
+          ]
+        },
+        {
+          "id": "w-0751",
+          "hanzi": "练",
+          "pinyin": "liàn",
+          "meaning_en": "practice; train",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0751-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "再练一下吧。",
+              "pinyin": "zài liàn yíxià ba.",
+              "english": "Let's practice a bit more.",
+              "teaching_note": "Short everyday spoken use of 练."
+            },
+            {
+              "id": "ex-0751-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生每天练写汉字。",
+              "pinyin": "xuéshēng měi tiān liàn xiě Hànzì.",
+              "english": "The students practice writing Chinese characters daily.",
+              "teaching_note": "Simple descriptive or narrative use of 练."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 751
+            }
+          ]
+        },
+        {
+          "id": "w-0902",
+          "hanzi": "心里",
+          "pinyin": "xīnlǐ",
+          "meaning_en": "in one's heart; in one's mind",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0902-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我心里很高兴。",
+              "pinyin": "wǒ xīnlǐ hěn gāoxìng.",
+              "english": "I'm happy inside.",
+              "teaching_note": "Short everyday spoken use of 心里."
+            },
+            {
+              "id": "ex-0902-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她心里一直想着家人。",
+              "pinyin": "tā xīnlǐ yìzhí xiǎng zhe jiārén.",
+              "english": "She keeps thinking about her family.",
+              "teaching_note": "Simple descriptive or narrative use of 心里."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 902
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 播放 (bōfàng)",
+        "explanation": "播放 (bōfàng) means “play (audio/video)” (verb).",
+        "example_id": "ex-1041-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 电视剧 (diànshìjù)",
+        "explanation": "电视剧 (diànshìjù) means “TV drama” (noun).",
+        "example_id": "ex-1160-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1041-1",
+      "ex-1160-1",
+      "ex-1271-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What two online/audio activities are mentioned in paragraph 1?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Watching funny videos online and listening to favorite radio programs.",
+          "explanation": "Paragraph 1 mentions 在网上观看搞笑视频，或者收听自己喜欢的广播节目."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 播放 or 收听 and 庆祝 or 聚会.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "聚会上大家一边播放着轻松的音乐，一边举杯庆祝好消息。",
+          "explanation": "Use media and celebration vocabulary naturally."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which verb means \"to play (audio/video)\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "收听",
+              "pinyin": "shōutīng",
+              "meaning_en": "listen to"
+            },
+            {
+              "id": "b",
+              "hanzi": "播放",
+              "pinyin": "bōfàng",
+              "meaning_en": "play"
+            },
+            {
+              "id": "c",
+              "hanzi": "庆祝",
+              "pinyin": "qìngzhù",
+              "meaning_en": "celebrate"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "播放 means to play or broadcast audio/video."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which noun means \"novel / fiction\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "杂志",
+              "pinyin": "zázhì",
+              "meaning_en": "magazine"
+            },
+            {
+              "id": "b",
+              "hanzi": "小说",
+              "pinyin": "xiǎoshuō",
+              "meaning_en": "novel"
+            },
+            {
+              "id": "c",
+              "hanzi": "图片",
+              "pinyin": "túpiàn",
+              "meaning_en": "picture"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "小说 means novel or fiction."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which phrase means \"to make a joke / be kidding\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "开玩笑",
+              "pinyin": "kāi wánxiào",
+              "meaning_en": "make a joke"
+            },
+            {
+              "id": "b",
+              "hanzi": "得奖",
+              "pinyin": "déjiǎng",
+              "meaning_en": "win a prize"
+            },
+            {
+              "id": "c",
+              "hanzi": "看图",
+              "pinyin": "kàntú",
+              "meaning_en": "look at a picture"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "开玩笑 means to joke or kid."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Weekend Relaxing and Celebrating a Prize",
+        "context_en": "Two friends talk about a video broadcast, reading novels and magazines, and planning a small party.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "听说你写的短篇小说在杂志上得了奖，真的假的？",
+            "pinyin": "Tīngshuō nǐ xiě de duǎnpiān xiǎoshuō zài zázhì shàng dé le jiǎng, zhēn de jiǎ de?",
+            "english": "I heard the short story you wrote won a prize in a magazine—is that true or not?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "真的，我可没开玩笑！昨天晚上广播里还专门播放了采访我的视频呢。",
+            "pinyin": "Zhēn de, wǒ kě méi kāi wánxiào! Zuótiān wǎnshang guǎngbō lǐ hái zhuānmén bōfàng le cǎifǎng wǒ de shìpín ne.",
+            "english": "It’s true, I’m not kidding! Last night the broadcast even played the video interview with me."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "怪不得那么多观众和听众收听！咱们周末开个聚会庆祝一下吧，顺便去郊外游玩拍些图片。",
+            "pinyin": "Guàibude nàme duō guānzhòng hé tīngzhòng shōutīng! Zánmen zhōumò kāi ge jùhuì qìngzhù yíxià ba, shùnbiàn qù jiāowài yóuwán pāi xiē túpiàn.",
+            "english": "No wonder so many viewers and listeners tuned in! Let’s have a party this weekend to celebrate, and also go out to the suburbs to have fun and take some pictures."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好呀！到时候我还给大家讲几个好笑的笑话，比看电视剧还有意思！",
+            "pinyin": "Hǎo ya! Dào shíhou wǒ hái gěi dàjiā jiǎng jǐ ge hǎoxiào de xiàohua, bǐ kàn diànshìjù hái yǒuyìsi!",
+            "english": "Sounds great! Then I’ll also tell everyone a few funny jokes—even more fun than watching TV dramas!"
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Playing media and tuning in with 播放 / 收听",
+          "explanation_en": "Use 播放 for playing videos, music, or broadcasts, and 收听 for tuning in to radio or audio programs.",
+          "pattern_hanzi": "播放 + <Video / Music / Program> ； 收听 + 广播",
+          "pattern_pinyin": "bōfàng + <Video / Music / Program> ; shōutīng + guǎngbō",
+          "pattern_pseudo_translation": "play + <Video / Music / Program> ; listen to + broadcast",
+          "examples": [
+            {
+              "hanzi": "开车上班的路上，爸爸习惯收听早间新闻广播。",
+              "pinyin": "Kāichē shàngbān de lùshang, bàba xíguàn shōutīng zǎojiān xīnwén guǎngbō.",
+              "english": "On the drive to work, Dad is used to listening to the morning news broadcast."
+            },
+            {
+              "hanzi": "这个短视频播放量很高，很多观众都喜欢看。",
+              "pinyin": "Zhège duǎnshìpín bōfàngliàng hěn gāo, hěn duō guānzhòng dōu xǐhuan kàn.",
+              "english": "This short video has high play counts, and many viewers like watching it."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Joking and celebrating with 开玩笑 / 笑话 / 庆祝",
+          "explanation_en": "Use 开玩笑 (\"make a joke / kid\") and 讲笑话 (\"tell a joke\"), and 庆祝 (\"celebrate\") with events like 聚会 or 节日.",
+          "pattern_hanzi": "开 + 玩笑 / 讲 + 笑话 ； 开 + 聚会 + 庆祝 + <Occasion>",
+          "pattern_pinyin": "kāi + wánxiào / jiǎng + xiàohua ; kāi + jùhuì + qìngzhù + <Occasion>",
+          "pattern_pseudo_translation": "make + joke / tell + joke ; hold + party + celebrate + <Occasion>",
+          "examples": [
+            {
+              "hanzi": "他只是跟你开玩笑，别放在心上。",
+              "pinyin": "Tā zhǐshì gēn nǐ kāi wánxiào, bié fàng zài xīnshang.",
+              "english": "He was only joking with you—don’t take it to heart."
+            },
+            {
+              "hanzi": "全家人聚在一起吃蛋糕，庆祝妹妹拿到一等奖。",
+              "pinyin": "Quánjiārén jù zài yìqǐ chī dàngāo, qìngzhù mèimei nádào yīděngjiǎng.",
+              "english": "The whole family gathered to eat cake and celebrate my younger sister winning first prize."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 电视剧, 小说, 杂志, 图 / 图片, and 游玩.",
+        "model": {
+          "hanzi": "这本杂志里的风景图片拍得非常清楚。",
+          "pinyin": "Zhè běn zázhì lǐ de fēngjǐng túpiàn pāi de fēicháng qīngchu.",
+          "english": "The scenery pictures in this magazine are photographed very clearly."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say this popular TV drama was adapted from a famous novel.",
+            "model_answer": {
+              "hanzi": "这部热门电视剧是根据一本著名小说改编的。",
+              "pinyin": "Zhè bù rèmén diànshìjù shì gēnjù yì běn zhùmíng xiǎoshuō gǎibiān de.",
+              "english": "This hit TV drama was adapted from a famous novel."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say please look at the diagram on page five and explain it.",
+            "model_answer": {
+              "hanzi": "请看看第五页的图，然后用自己的话解释一下。",
+              "pinyin": "Qǐng kànkan dì-wǔ yè de tú, ránhòu yòng zìjǐ de huà jiěshì yíxià.",
+              "english": "Please look at the diagram on page five and explain it in your own words."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say during the holiday many families go to the old town to have fun.",
+            "model_answer": {
+              "hanzi": "假期里很多家庭一起去古镇游玩拍照。",
+              "pinyin": "Jiàqī lǐ hěn duō jiātíng yìqǐ qù gǔzhèn yóuwán pāizhào.",
+              "english": "During the holiday many families go together to the old town to sightsee and take photos."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "How People Spend Their Free Time",
+        "paragraphs": [
+          {
+            "hanzi": "周末的时候，不同的人有不同的放松方式。有的人喜欢待在家里看电视剧、翻杂志或者读一本长篇小说；有的人则喜欢在网上观看搞笑视频，或者收听自己喜欢的广播节目。",
+            "pinyin": "Zhōumò de shíhou, bùtóng de rén yǒu bùtóng de fàngsōng fāngshì. Yǒude rén xǐhuan dāi zài jiālǐ kàn diànshìjù, fān zázhì huòzhě dú yì běn chángpiān xiǎoshuō; yǒude rén zé xǐhuan zài wǎngshang guānkàn gǎoxiào shìpín, huòzhě shōutīng zìjǐ xǐhuan de guǎngbō jiémù.",
+            "english": "On weekends, different people have different ways to relax. Some like staying home to watch TV dramas, flip through magazines, or read a full-length novel; others like watching funny videos online or listening to their favorite radio programs."
+          },
+          {
+            "hanzi": "当然，也有不少人更愿意约朋友去公园游玩，或者开个小聚会。大家一边分享旅行图片，一边讲笑话、开玩笑，要是有谁最近得了奖，大伙儿还会一起热热闹闹地庆祝一番。",
+            "pinyin": "Dāngrán, yě yǒu bùshǎo rén gèng yuànyì yuē péngyou qù gōngyuán yóuwán, huòzhě kāi ge xiǎo jùhuì. Dàjiā yìbiān fēnxiǎng lǚxíng túpiàn, yìbiān jiǎng xiàohua, kāi wánxiào, yàoshi yǒu shéi zuìjìn dé le jiǎng, dàhuǒr hái huì yìqǐ rèrènàonào de qìngzhù yìfān.",
+            "english": "Of course, quite a few people prefer inviting friends to visit a park or throwing a small party. Everyone shares travel pictures while telling jokes and kidding around; if anyone recently won an award, everyone celebrates together cheerfully."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What do some people like doing at home on weekends?",
+            "answer_en": "Watching TV dramas, flipping through magazines, or reading a novel."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What do friends do together at a small party according to paragraph 2?",
+            "answer_en": "Share travel pictures, tell jokes, kid around, and celebrate if someone won an award."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Talk about your favorite media to relax with using 电视剧, 小说, 视频, or 广播.",
+          "model_answer": {
+            "hanzi": "平时忙完以后，我喜欢看一集电视剧，或者在睡前读几页小说、听会儿广播。",
+            "pinyin": "Píngshí mángwán yǐhòu, wǒ xǐhuan kàn yì jí diànshìjù, huòzhě zài shuìqián dú jǐ yè xiǎoshuō, tīng huìr guǎngbō.",
+            "english": "After finishing work, I like watching an episode of a TV drama, or reading a few pages of a novel and listening to the radio before sleep."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Describe a fun gathering with friends using 聚会, 庆祝, 笑话, or 图片.",
+          "model_answer": {
+            "hanzi": "上周末我们开聚会庆祝朋友毕业，大家看了以前的游玩图片，还讲了不少笑话。",
+            "pinyin": "Shàng zhōumò wǒmen kāi jùhuì qìngzhù péngyou bìyè, dàjiā kàn le yǐqián de yóuwán túpiàn, hái jiǎng le bùshǎo xiàohua.",
+            "english": "Last weekend we held a party to celebrate our friend’s graduation; everyone looked at old travel pictures and told lots of jokes."
+          }
+        }
+      ],
+      "common_pitfall": "开玩笑 means \"to joke / kid around\" (别开玩笑), whereas 笑话 is either a noun (\"a joke\": 讲笑话) or a verb (\"laugh at someone\": 别笑话他).",
+      "pronunciation_focus": "笑话 (xiàohua) has a neutral second syllable; 杂志 (zázhì) moves from rising 2nd to falling 4th tone.",
+      "review": {
+        "can_do": [
+          "Talk about media with 播放, 视频, 广播, 收听, and 电视剧.",
+          "Discuss reading and images with 小说, 杂志, 图, and 图片.",
+          "Describe humor and celebrations with 开玩笑, 笑话, 聚会, and 庆祝."
+        ],
+        "entry_ids": [
+          1041,
+          1160,
+          1271,
+          1275,
+          1359,
+          1418,
+          1419,
+          1590,
+          1673,
+          1680,
+          1752,
+          1753,
+          1814,
+          1816,
+          1888,
+          1913
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-books-media-and-hobbies--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-books-media-and-hobbies--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-books-media-and-hobbies--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-books-media-and-hobbies--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Playing media and tuning in with 播放 / 收听",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-books-media-and-hobbies--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Joking and celebrating with 开玩笑 / 笑话 / 庆祝",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-books-media-and-hobbies--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-books-media-and-hobbies--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say this popular TV drama was adapted from a famous novel.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-books-media-and-hobbies--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say please look at the diagram on page five and explain it.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-books-media-and-hobbies--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say during the holiday many families go to the old town to have fun.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-books-media-and-hobbies--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-books-media-and-hobbies--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What do some people like doing at home on weekends?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-books-media-and-hobbies--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What do friends do together at a small party according to paragraph 2?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-books-media-and-hobbies--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-books-media-and-hobbies--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Talk about your favorite media to relax with using 电视剧, 小说, 视频, or 广播.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-books-media-and-hobbies--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Describe a fun gathering with friends using 聚会, 庆祝, 笑话, or 图片.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-books-media-and-hobbies--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-books-media-and-hobbies--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-books-media-and-hobbies--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-books-media-and-hobbies--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-books-media-and-hobbies--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-books-media-and-hobbies--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to play (audio/video)\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-books-media-and-hobbies--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"novel / fiction\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-books-media-and-hobbies--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which phrase means \"to make a joke / be kidding\"",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-books-media-and-hobbies--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-books-media-and-hobbies--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

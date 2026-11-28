@@ -1,0 +1,893 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-reference-and-pronouns",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Pronouns & Referring Back",
+    "subtitle": "Referring to the other side and items within a group",
+    "description": "Use 对方 to refer to the other party in a conversation or match, and 其中 to pick out items from a group.",
+    "slug": "hsk4-reference-and-pronouns"
+  },
+  "classification": {
+    "primary_topic_id": "reference-questions",
+    "topic_ids": [
+      "reference-questions"
+    ],
+    "tags": [
+      "reference",
+      "discourse",
+      "pronouns"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Refer to the other person, team, or side with 对方.",
+    "Highlight part of a larger group with 其中.",
+    "Combine 对方 and 其中 smoothly in discussions and reports."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "不": "Characters:不",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "也": "Characters:也",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "二": "Characters:二",
+    "五": "Characters:五",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "今": "Characters:今",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "份": "Characters:份",
+    "会": "Characters:会",
+    "但": "Characters:但",
+    "位": "Characters:位",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "信": "Characters:信",
+    "候": "Characters:候",
+    "倾": "Characters:倾",
+    "先": "Characters:先",
+    "入": "Characters:入",
+    "八": "Characters:八",
+    "公": "Characters:公",
+    "共": "Characters:共",
+    "其": "Characters:其",
+    "刚": "Characters:刚",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "十": "Characters:十",
+    "半": "Characters:半",
+    "去": "Characters:去",
+    "友": "Characters:友",
+    "双": "Characters:双",
+    "发": "Characters:发",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "员": "Characters:员",
+    "呢": "Characters:呢",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "啊": "Characters:啊",
+    "四": "Characters:四",
+    "回": "Characters:回",
+    "园": "Characters:园",
+    "在": "Characters:在",
+    "复": "Characters:复",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "好": "Characters:好",
+    "学": "Characters:学",
+    "安": "Characters:安",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "尊": "Characters:尊",
+    "尽": "Characters:尽",
+    "巧": "Characters:巧",
+    "已": "Characters:已",
+    "师": "Characters:师",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "应": "Characters:应",
+    "度": "Characters:度",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "快": "Characters:快",
+    "思": "Characters:思",
+    "急": "Characters:急",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "才": "Characters:才",
+    "打": "Characters:打",
+    "技": "Characters:技",
+    "择": "Characters:择",
+    "排": "Characters:排",
+    "收": "Characters:收",
+    "故": "Characters:故",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "期": "Characters:期",
+    "本": "Characters:本",
+    "果": "Characters:果",
+    "楚": "Characters:楚",
+    "比": "Characters:比",
+    "水": "Characters:水",
+    "汉": "Characters:汉",
+    "沟": "Characters:沟",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "清": "Characters:清",
+    "爷": "Characters:爷",
+    "现": "Characters:现",
+    "班": "Characters:班",
+    "瓜": "Characters:瓜",
+    "甜": "Characters:甜",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "申": "Characters:申",
+    "留": "Characters:留",
+    "的": "Characters:的",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "短": "Characters:短",
+    "站": "Characters:站",
+    "系": "Characters:系",
+    "经": "Characters:经",
+    "给": "Characters:给",
+    "老": "Characters:老",
+    "耐": "Characters:耐",
+    "联": "Characters:联",
+    "能": "Characters:能",
+    "色": "Characters:色",
+    "表": "Characters:表",
+    "西": "Characters:西",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "论": "Characters:论",
+    "试": "Characters:试",
+    "话": "Characters:话",
+    "该": "Characters:该",
+    "语": "Characters:语",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "课": "Characters:课",
+    "谁": "Characters:谁",
+    "谈": "Characters:谈",
+    "赛": "Characters:赛",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "趣": "Characters:趣",
+    "较": "Characters:较",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "选": "Characters:选",
+    "通": "Characters:通",
+    "道": "Characters:道",
+    "邮": "Characters:邮",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "错": "Characters:错",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "队": "Characters:队",
+    "难": "Characters:难",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "题": "Characters:题",
+    "颜": "Characters:颜"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Two high-frequency HSK 4 reference nouns: 对方 (the other party) and 其中 (among them).",
+      "focus": "Place 其中 at the start of a follow-up clause after introducing a plural group."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1176",
+          "hanzi": "对方",
+          "pinyin": "duìfāng",
+          "meaning_en": "the other party",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "reference-questions",
+          "topic_ids": [
+            "reference-questions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1176-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "对方是谁？",
+              "pinyin": "Duìfāng shì shéi?",
+              "english": "Who is the other person?",
+              "teaching_note": "Short Anki-focused spoken use of 对方; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1176-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "对方还没有回复邮件。",
+              "pinyin": "Duìfāng hái méiyǒu huífù yóujiàn.",
+              "english": "The other party hasn't replied to the email.",
+              "teaching_note": "Plain descriptive or narrative use of 对方; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1176
+            }
+          ]
+        },
+        {
+          "id": "w-1568",
+          "hanzi": "其中",
+          "pinyin": "qízhōng",
+          "meaning_en": "among them; in it",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "reference-questions",
+          "topic_ids": [
+            "reference-questions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1568-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "其中有你吗？",
+              "pinyin": "Qízhōng yǒu nǐ ma?",
+              "english": "Are you among them?",
+              "teaching_note": "Short Anki-focused spoken use of 其中; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1568-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "有五个人，其中两个是老师。",
+              "pinyin": "Yǒu wǔ ge rén, qízhōng liǎng ge shì lǎoshī.",
+              "english": "There are five people, two of whom are teachers.",
+              "teaching_note": "Plain descriptive or narrative use of 其中; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1568
+            }
+          ]
+        },
+        {
+          "id": "w-0531",
+          "hanzi": "别的",
+          "pinyin": "biéde",
+          "meaning_en": "other; another",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "primary_topic_id": "reference-questions",
+          "topic_ids": [
+            "reference-questions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0531-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "有没有别的颜色？",
+              "pinyin": "yǒu méiyǒu biéde yánsè?",
+              "english": "Do you have another color?",
+              "teaching_note": "Short everyday spoken use of 别的."
+            },
+            {
+              "id": "ex-0531-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我们还可以用别的办法。",
+              "pinyin": "wǒmen hái kěyǐ yòng biéde bànfǎ.",
+              "english": "We can also use another method.",
+              "teaching_note": "Simple descriptive or narrative use of 别的."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 531
+            }
+          ]
+        },
+        {
+          "id": "w-0798",
+          "hanzi": "其他",
+          "pinyin": "qítā",
+          "meaning_en": "other; others",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "primary_topic_id": "reference-questions",
+          "topic_ids": [
+            "reference-questions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0798-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "其他人呢？",
+              "pinyin": "qítā rén ne?",
+              "english": "What about the others?",
+              "teaching_note": "Short everyday spoken use of 其他."
+            },
+            {
+              "id": "ex-0798-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "其他学生已经回家了。",
+              "pinyin": "qítā xuéshēng yǐjīng huí jiā le.",
+              "english": "The other students have already gone home.",
+              "teaching_note": "Simple descriptive or narrative use of 其他."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 798
+            }
+          ]
+        },
+        {
+          "id": "w-0962",
+          "hanzi": "咱们",
+          "pinyin": "zánmen",
+          "meaning_en": "we; us (including listener)",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "primary_topic_id": "reference-questions",
+          "topic_ids": [
+            "reference-questions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0962-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "咱们走吧！",
+              "pinyin": "zánmen zǒu ba!",
+              "english": "Let's go!",
+              "teaching_note": "Short everyday spoken use of 咱们."
+            },
+            {
+              "id": "ex-0962-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "“咱们明天一起去公园吧。”爷爷说。",
+              "pinyin": "“zánmen míngtiān yìqǐ qù gōngyuán ba.” yéye shuō.",
+              "english": "“Let’s go to the park together tomorrow,” Grandpa said.",
+              "teaching_note": "Quoted speech in a written narrative frame."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 962
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 对方 (duìfāng)",
+        "explanation": "对方 (duìfāng) means “the other party” (noun).",
+        "example_id": "ex-1176-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 其中 (qízhōng)",
+        "explanation": "其中 (qízhōng) means “among them; in it” (noun).",
+        "example_id": "ex-1568-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1176-1",
+      "ex-1568-1",
+      "ex-0531-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "Why does the passage say we need to understand the other side’s thoughts?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Only then can both sides cooperate better.",
+          "explanation": "The passage says 只有了解对方的想法，双方才能更好配合."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences: one using 其中 and one using 对方.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "我们班有二十位同学，其中五位是留学生。平时讨论时，大家都会尊重对方的意见。",
+          "explanation": "Use 其中 for a subset and 对方 for the other side."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which word means \"among them / in it\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "对方",
+              "pinyin": "duìfāng",
+              "meaning_en": "the other party"
+            },
+            {
+              "id": "b",
+              "hanzi": "其中",
+              "pinyin": "qízhōng",
+              "meaning_en": "among them"
+            },
+            {
+              "id": "c",
+              "hanzi": "其他",
+              "pinyin": "qítā",
+              "meaning_en": "others"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "其中 means among them."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which word means \"the other party / counterpart\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "对方",
+              "pinyin": "duìfāng",
+              "meaning_en": "the other party"
+            },
+            {
+              "id": "b",
+              "hanzi": "别人",
+              "pinyin": "biérén",
+              "meaning_en": "other people"
+            },
+            {
+              "id": "c",
+              "hanzi": "其中",
+              "pinyin": "qízhōng",
+              "meaning_en": "among them"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "对方 means the other party."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Reviewing a Match and Club Applications",
+        "context_en": "Two club organizers talk about a debate match and new member applications.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "昨天的比赛，对方的队员表现得真不错。",
+            "pinyin": "Zuótiān de bǐsài, duìfāng de duìyuán biǎoxiàn de zhēn búcuò.",
+            "english": "In yesterday’s match, the other team’s players performed really well."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是啊，他们一共有八个人，其中三位还是刚加入的新队员。",
+            "pinyin": "Shì a, tāmen yígòng yǒu bā ge rén, qízhōng sān wèi hái shì gāng jiārù de xīn duìyuán.",
+            "english": "Yes, they had eight people in total, and among them three were brand-new members."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "咱们也收到了二十份申请，其中一半以上都是大一新生。",
+            "pinyin": "Zánmen yě shōudào le èrshí fèn shēnqǐng, qízhōng yíbàn yǐshàng dōu shì dà-yī xīnshēng.",
+            "english": "We also received twenty applications, and over half of them are first-year freshmen."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "太好了，咱们尽快联系对方安排面试吧。",
+            "pinyin": "Tài hǎo le, zánmen jǐnkuài liánxì duìfāng ānpái miànshì ba.",
+            "english": "Great—let’s contact the applicants soon to arrange interviews."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Singling out part of a group with 其中",
+          "explanation_en": "After mentioning a group or total, start the next clause with 其中 (qízhōng, \"among them\") + subset.",
+          "pattern_hanzi": "<Total Group> + ，其中 + <Subset>",
+          "pattern_pinyin": "<Total Group> + , qízhōng + <Subset>",
+          "pattern_pseudo_translation": "<Total Group> + , among them + <Subset>",
+          "examples": [
+            {
+              "hanzi": "我买了很多水果，其中西瓜最甜。",
+              "pinyin": "Wǒ mǎi le hěn duō shuǐguǒ, qízhōng xīguā zuì tián.",
+              "english": "I bought lots of fruit; among them, the watermelon is the sweetest."
+            },
+            {
+              "hanzi": "班里有三十个学生，其中十个是留学生。",
+              "pinyin": "Bān lǐ yǒu sānshí ge xuéshēng, qízhōng shí ge shì liúxuéshēng.",
+              "english": "There are thirty students in the class; ten of them are international students."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Referring to the other side with 对方",
+          "explanation_en": "对方 (duìfāng) refers to the person you are talking to, negotiating with, or competing against.",
+          "pattern_hanzi": "了解 / 尊重 / 联系 + 对方 + (的 + <Noun>)",
+          "pattern_pinyin": "liǎojiě / zūnzhòng / liánxì + duìfāng + (de + <Noun>)",
+          "pattern_pseudo_translation": "understand / respect / contact + the other side + (’s + <Noun>)",
+          "examples": [
+            {
+              "hanzi": "谈话时要认真听对方的意见。",
+              "pinyin": "Tánhuà shí yào rènzhēn tīng duìfāng de yìjiàn.",
+              "english": "When talking, listen carefully to the other person’s opinion."
+            },
+            {
+              "hanzi": "我给对方发了短信，但还没收到回复。",
+              "pinyin": "Wǒ gěi duìfāng fā le duǎnxìn, dàn hái méi shōudào huífù.",
+              "english": "I sent a text message to the other party, but haven’t received a reply yet."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice referring to groups and the other party.",
+        "model": {
+          "hanzi": "这本书有十个故事，其中三个最感人。",
+          "pinyin": "Zhè běn shū yǒu shí ge gùshi, qízhōng sān ge zuì gǎnrén.",
+          "english": "This book has ten stories; among them, three are the most moving."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say you should respect the other person’s choice.",
+            "model_answer": {
+              "hanzi": "我们应该尊重对方的选择。",
+              "pinyin": "Wǒmen yīnggāi zūnzhòng duìfāng de xuǎnzé.",
+              "english": "We should respect the other person’s choice."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say there are five questions, and among them two are hard.",
+            "model_answer": {
+              "hanzi": "一共有五道题，其中两道比较难。",
+              "pinyin": "Yígòng yǒu wǔ dào tí, qízhōng liǎng dào bǐjiào nán.",
+              "english": "There are five questions altogether, and two of them are relatively hard."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say the other team played very fast.",
+            "model_answer": {
+              "hanzi": "今天的比赛，对方打得非常快。",
+              "pinyin": "Jīntiān de bǐsài, duìfāng dǎ de fēicháng kuài.",
+              "english": "In today’s match, the other side played very fast."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Good Communication",
+        "paragraphs": [
+          {
+            "hanzi": "在交朋友或合作的时候，最重要的是多站在对方的角度想一想。只有了解对方的想法，双方才能更好配合。",
+            "pinyin": "Zài jiāo péngyou huò hézuò de shíhou, zuì zhòngyào de shì duō zhàn zài duìfāng de jiǎodù xiǎng yì xiǎng. Zhǐyǒu liǎojiě duìfāng de xiǎngfǎ, shuāngfāng cái néng gèng hǎo pèihé.",
+            "english": "When making friends or cooperating, the most important thing is to think from the other person’s perspective. Only by understanding the other side’s thoughts can both sides cooperate better."
+          },
+          {
+            "hanzi": "沟通的技巧有很多，其中耐心倾听往往比急着说话更有用。",
+            "pinyin": "Gōutōng de jìqiǎo yǒu hěn duō, qízhōng nàixīn qīngtīng wǎngwǎng bǐ jí zhe shuōhuà gèng yǒuyòng.",
+            "english": "There are many communication skills, and among them, listening patiently is often more useful than rushing to speak."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What is most important when making friends or cooperating?",
+            "answer_en": "Thinking from the other person’s perspective."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "Which communication skill is highlighted as especially useful?",
+            "answer_en": "Listening patiently (耐心倾听)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Mention a group of items or classes and highlight one using 其中.",
+          "model_answer": {
+            "hanzi": "这学期我有四门课，其中汉语课最有趣。",
+            "pinyin": "Zhè xuéqī wǒ yǒu sì mén kè, qízhōng Hànyǔ kè zuì yǒuqù.",
+            "english": "This semester I have four courses; among them, Chinese class is the most interesting."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Say why it helps to understand the other person using 对方.",
+          "model_answer": {
+            "hanzi": "和别人讨论问题时，要先听清楚对方的意思。",
+            "pinyin": "Hé biérén tǎolùn wèntí shí, yào xiān tīng qīngchu duìfāng de yìsi.",
+            "english": "When discussing a problem with someone, first listen clearly to what the other person means."
+          }
+        }
+      ],
+      "common_pitfall": "其中 must refer back to a plural or multi-part group already mentioned (or implied); never use 其中 alone to mean \"inside a single box\" (use 里面).",
+      "pronunciation_focus": "对方 (duìfāng) moves from falling fourth tone to flat first tone; 其中 (qízhōng) moves from rising second tone to flat first tone.",
+      "review": {
+        "can_do": [
+          "Refer to the other party with 对方.",
+          "Pick out items from a group with 其中."
+        ],
+        "entry_ids": [
+          1176,
+          1568
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-reference-and-pronouns--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-reference-and-pronouns--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-reference-and-pronouns--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-reference-and-pronouns--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Singling out part of a group with 其中",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-reference-and-pronouns--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Referring to the other side with 对方",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-reference-and-pronouns--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-reference-and-pronouns--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say you should respect the other person’s choice.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-reference-and-pronouns--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say there are five questions, and among them two are hard.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-reference-and-pronouns--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say the other team played very fast.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-reference-and-pronouns--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-reference-and-pronouns--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What is most important when making friends or cooperating?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-reference-and-pronouns--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: Which communication skill is highlighted as especially useful?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-reference-and-pronouns--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-reference-and-pronouns--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Mention a group of items or classes and highlight one using 其中.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-reference-and-pronouns--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Say why it helps to understand the other person using 对方.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-reference-and-pronouns--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-reference-and-pronouns--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-reference-and-pronouns--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-reference-and-pronouns--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-reference-and-pronouns--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-reference-and-pronouns--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which word means \"among them / in it\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-reference-and-pronouns--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which word means \"the other party / counterpart\"",
+            "optional": true,
+            "target_id": "recall-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-reference-and-pronouns--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-reference-and-pronouns--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 12
+}

@@ -1,0 +1,1518 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-exams-skills-and-guidance",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Exams, Skills & Guidance",
+    "subtitle": "Essays, grammar, previewing, self-study, and key points",
+    "description": "Talk about essays, written characters, grammar, previewing, reading, self-study, tuition, and study materials.",
+    "slug": "hsk4-exams-skills-and-guidance"
+  },
+  "classification": {
+    "primary_topic_id": "school-language",
+    "topic_ids": [
+      "school-language"
+    ],
+    "tags": [
+      "reading",
+      "writing",
+      "self-study"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Discuss writing and language structure: 文章, 作文, 文字, 语法, and 知识.",
+    "Talk about study habits: 预习, 阅读, 自习, 自学, and 重点.",
+    "Name academic groups and resources: 小组, 学院, 研究生, 学费, and 资料."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "丰": "Characters:丰",
+    "么": "Characters:么",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "五": "Characters:五",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "介": "Characters:介",
+    "他": "Characters:他",
+    "付": "Characters:付",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "住": "Characters:住",
+    "余": "Characters:余",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "便": "Characters:便",
+    "候": "Characters:候",
+    "做": "Characters:做",
+    "先": "Characters:先",
+    "光": "Characters:光",
+    "再": "Characters:再",
+    "写": "Characters:写",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "刚": "Characters:刚",
+    "利": "Characters:利",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "加": "Characters:加",
+    "助": "Characters:助",
+    "半": "Characters:半",
+    "历": "Characters:历",
+    "去": "Characters:去",
+    "史": "Characters:史",
+    "各": "Characters:各",
+    "吉": "Characters:吉",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "听": "Characters:听",
+    "呢": "Characters:呢",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "哪": "Characters:哪",
+    "喜": "Characters:喜",
+    "国": "Characters:国",
+    "图": "Characters:图",
+    "在": "Characters:在",
+    "堂": "Characters:堂",
+    "增": "Characters:增",
+    "复": "Characters:复",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "她": "Characters:她",
+    "始": "Characters:始",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "完": "Characters:完",
+    "室": "Characters:室",
+    "家": "Characters:家",
+    "富": "Characters:富",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "已": "Characters:已",
+    "师": "Characters:师",
+    "希": "Characters:希",
+    "带": "Characters:带",
+    "帮": "Characters:帮",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "开": "Characters:开",
+    "张": "Characters:张",
+    "弹": "Characters:弹",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "快": "Characters:快",
+    "想": "Characters:想",
+    "懂": "Characters:懂",
+    "我": "Characters:我",
+    "才": "Characters:才",
+    "把": "Characters:把",
+    "抓": "Characters:抓",
+    "提": "Characters:提",
+    "收": "Characters:收",
+    "教": "Characters:教",
+    "文": "Characters:文",
+    "料": "Characters:料",
+    "新": "Characters:新",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "有": "Characters:有",
+    "望": "Characters:望",
+    "期": "Characters:期",
+    "末": "Characters:末",
+    "本": "Characters:本",
+    "来": "Characters:来",
+    "松": "Characters:松",
+    "标": "Characters:标",
+    "欢": "Characters:欢",
+    "正": "Characters:正",
+    "母": "Characters:母",
+    "每": "Characters:每",
+    "水": "Characters:水",
+    "汉": "Characters:汉",
+    "法": "Characters:法",
+    "点": "Characters:点",
+    "父": "Characters:父",
+    "现": "Characters:现",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "的": "Characters:的",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "知": "Characters:知",
+    "研": "Characters:研",
+    "秀": "Characters:秀",
+    "科": "Characters:科",
+    "究": "Characters:究",
+    "章": "Characters:章",
+    "笔": "Characters:笔",
+    "篇": "Characters:篇",
+    "类": "Characters:类",
+    "纸": "Characters:纸",
+    "组": "Characters:组",
+    "绍": "Characters:绍",
+    "经": "Characters:经",
+    "给": "Characters:给",
+    "网": "Characters:网",
+    "老": "Characters:老",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "节": "Characters:节",
+    "要": "Characters:要",
+    "视": "Characters:视",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "让": "Characters:让",
+    "记": "Characters:记",
+    "讲": "Characters:讲",
+    "论": "Characters:论",
+    "识": "Characters:识",
+    "词": "Characters:词",
+    "语": "Characters:语",
+    "读": "Characters:读",
+    "课": "Characters:课",
+    "费": "Characters:费",
+    "资": "Characters:资",
+    "轻": "Characters:轻",
+    "过": "Characters:过",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "通": "Characters:通",
+    "遇": "Characters:遇",
+    "遍": "Characters:遍",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "钱": "Characters:钱",
+    "错": "Characters:错",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "院": "Characters:院",
+    "难": "Characters:难",
+    "集": "Characters:集",
+    "靠": "Characters:靠",
+    "顺": "Characters:顺",
+    "预": "Characters:预",
+    "频": "Characters:频",
+    "题": "Characters:题",
+    "饭": "Characters:饭",
+    "馆": "Characters:馆",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Independent study, academic writing, and university-department vocabulary.",
+      "focus": "Contrast 自习 (\"do self-study / homework on one’s own\") with 自学 (\"teach oneself a subject without a teacher\")."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1777",
+          "hanzi": "文章",
+          "pinyin": "wénzhāng",
+          "meaning_en": "article; essay",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1777-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你看过这篇文章吗？",
+              "pinyin": "Nǐ kàn guo zhè piān wénzhāng ma?",
+              "english": "Have you read this article?",
+              "teaching_note": "Short Anki-focused spoken use of 文章; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1777-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这篇文章介绍了中国的历史。",
+              "pinyin": "Zhè piān wénzhāng jièshào le Zhōngguó de lìshǐ.",
+              "english": "This article introduces the history of China.",
+              "teaching_note": "Plain descriptive or narrative use of 文章; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1777
+            }
+          ]
+        },
+        {
+          "id": "w-1778",
+          "hanzi": "文字",
+          "pinyin": "wénzì",
+          "meaning_en": "written characters; writing",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1778-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这些文字看得懂吗？",
+              "pinyin": "Zhèxiē wénzì kàn de dǒng ma?",
+              "english": "Can you understand this writing?",
+              "teaching_note": "Short Anki-focused spoken use of 文字; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1778-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这张纸上有很多文字。",
+              "pinyin": "Zhè zhāng zhǐ shàng yǒu hěn duō wénzì.",
+              "english": "There is a lot of writing on this sheet of paper.",
+              "teaching_note": "Plain written/descriptive use of 文字; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1778
+            }
+          ]
+        },
+        {
+          "id": "w-1815",
+          "hanzi": "小组",
+          "pinyin": "xiǎozǔ",
+          "meaning_en": "small group; team",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1815-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你在哪个小组？",
+              "pinyin": "Nǐ zài nǎge xiǎozǔ?",
+              "english": "Which group are you in?",
+              "teaching_note": "Short Anki-focused spoken use of 小组; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1815-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个小组有五名学生。",
+              "pinyin": "Zhège xiǎozǔ yǒu wǔ míng xuéshēng.",
+              "english": "This group has five students.",
+              "teaching_note": "Plain descriptive or narrative use of 小组; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1815
+            }
+          ]
+        },
+        {
+          "id": "w-1837",
+          "hanzi": "学费",
+          "pinyin": "xuéfèi",
+          "meaning_en": "tuition; school fees",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1837-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "学费多少钱？",
+              "pinyin": "Xuéfèi duōshao qián?",
+              "english": "How much is the tuition?",
+              "teaching_note": "Short Anki-focused spoken use of 学费; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1837-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他的父母已经交了学费。",
+              "pinyin": "Tā de fùmǔ yǐjīng jiāo le xuéfèi.",
+              "english": "His parents have already paid the tuition.",
+              "teaching_note": "Plain descriptive or narrative use of 学费; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1837
+            }
+          ]
+        },
+        {
+          "id": "w-1838",
+          "hanzi": "学院",
+          "pinyin": "xuéyuàn",
+          "meaning_en": "college; institute",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1838-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你在哪个学院？",
+              "pinyin": "Nǐ zài nǎge xuéyuàn?",
+              "english": "Which college are you at?",
+              "teaching_note": "Short Anki-focused spoken use of 学院; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1838-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个学院有很多外国学生。",
+              "pinyin": "Zhège xuéyuàn yǒu hěn duō wàiguó xuéshēng.",
+              "english": "This college has many foreign students.",
+              "teaching_note": "Plain descriptive or narrative use of 学院; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1838
+            }
+          ]
+        },
+        {
+          "id": "w-1847",
+          "hanzi": "研究生",
+          "pinyin": "yánjiūshēng",
+          "meaning_en": "postgraduate student",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1847-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他是研究生吗？",
+              "pinyin": "Tā shì yánjiūshēng ma?",
+              "english": "Is he a graduate student?",
+              "teaching_note": "Short Anki-focused spoken use of 研究生; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1847-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个大学有很多研究生。",
+              "pinyin": "Zhège dàxué yǒu hěn duō yánjiūshēng.",
+              "english": "This university has many graduate students.",
+              "teaching_note": "Plain descriptive or narrative use of 研究生; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1847
+            }
+          ]
+        },
+        {
+          "id": "w-1898",
+          "hanzi": "语法",
+          "pinyin": "yǔfǎ",
+          "meaning_en": "grammar",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1898-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "语法很难吗？",
+              "pinyin": "Yǔfǎ hěn nán ma?",
+              "english": "Is grammar difficult?",
+              "teaching_note": "Short Anki-focused spoken use of 语法; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1898-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生正在学习新的汉语语法。",
+              "pinyin": "Xuéshēng zhèngzài xuéxí xīn de Hànyǔ yǔfǎ.",
+              "english": "The students are learning new Chinese grammar.",
+              "teaching_note": "Plain descriptive or narrative use of 语法; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1898
+            }
+          ]
+        },
+        {
+          "id": "w-1899",
+          "hanzi": "预习",
+          "pinyin": "yùxí",
+          "meaning_en": "preview a lesson",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1899-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你预习了吗？",
+              "pinyin": "Nǐ yùxí le ma?",
+              "english": "Did you prepare for the lesson?",
+              "teaching_note": "Short Anki-focused spoken use of 预习; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1899-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "上课前学生先预习课文。",
+              "pinyin": "Shàngkè qián xuéshēng xiān yùxí kèwén.",
+              "english": "Students preview the text before class.",
+              "teaching_note": "Plain descriptive or narrative use of 预习; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1899
+            }
+          ]
+        },
+        {
+          "id": "w-1910",
+          "hanzi": "阅读",
+          "pinyin": "yuèdú",
+          "meaning_en": "read; reading",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1910-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喜欢阅读吗？",
+              "pinyin": "Nǐ xǐhuan yuèdú ma?",
+              "english": "Do you enjoy reading?",
+              "teaching_note": "Short Anki-focused spoken use of 阅读; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1910-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她每天晚上阅读半个小时。",
+              "pinyin": "Tā měi tiān wǎnshang yuèdú bàn ge xiǎoshí.",
+              "english": "She reads for half an hour each evening.",
+              "teaching_note": "Plain descriptive or narrative use of 阅读; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1910
+            }
+          ]
+        },
+        {
+          "id": "w-1945",
+          "hanzi": "知识",
+          "pinyin": "zhīshi",
+          "meaning_en": "knowledge",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1945-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你学到新知识了吗？",
+              "pinyin": "Nǐ xué dào xīn zhīshi le ma?",
+              "english": "Have you learned anything new?",
+              "teaching_note": "Short Anki-focused spoken use of 知识; editorial revision, not independently native-certified."
+            },
+            {
+              "id": "ex-1945-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "阅读能帮助我们学习新知识。",
+              "pinyin": "Yuèdú néng bāngzhù wǒmen xuéxí xīn zhīshi.",
+              "english": "Reading helps us gain new knowledge.",
+              "teaching_note": "Plain descriptive or narrative use of 知识; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1945
+            }
+          ]
+        },
+        {
+          "id": "w-1961",
+          "hanzi": "重点",
+          "pinyin": "zhòngdiǎn",
+          "meaning_en": "key point; focus",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adverb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1961-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "重点是什么？",
+              "pinyin": "Zhòngdiǎn shì shénme?",
+              "english": "What's the main point?",
+              "teaching_note": "Short Anki-focused spoken use of 重点; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1961-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师讲了今天课上的重点。",
+              "pinyin": "Lǎoshī jiǎng le jīntiān kè shàng de zhòngdiǎn.",
+              "english": "The teacher explained the key points of today's lesson.",
+              "teaching_note": "Plain descriptive or narrative use of 重点; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1961
+            }
+          ]
+        },
+        {
+          "id": "w-1978",
+          "hanzi": "资料",
+          "pinyin": "zīliào",
+          "meaning_en": "materials; information",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1978-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "资料带了吗？",
+              "pinyin": "Zīliào dài le ma?",
+              "english": "Did you bring the materials?",
+              "teaching_note": "Short Anki-focused spoken use of 资料; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1978-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师给了我们一些学习资料。",
+              "pinyin": "Lǎoshī gěi le wǒmen yìxiē xuéxí zīliào.",
+              "english": "The teacher gave us some study materials.",
+              "teaching_note": "Plain descriptive or narrative use of 资料; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1978
+            }
+          ]
+        },
+        {
+          "id": "w-1982",
+          "hanzi": "自习",
+          "pinyin": "zìxí",
+          "meaning_en": "study on one's own",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1982-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今天晚上要自习吗？",
+              "pinyin": "Jīntiān wǎnshang yào zìxí ma?",
+              "english": "Are you studying on your own tonight?",
+              "teaching_note": "Short Anki-focused spoken use of 自习; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1982-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生们晚上在教室自习。",
+              "pinyin": "Xuéshēng men wǎnshang zài jiàoshì zìxí.",
+              "english": "The students study independently in the classroom at night.",
+              "teaching_note": "Plain descriptive or narrative use of 自习; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1982
+            }
+          ]
+        },
+        {
+          "id": "w-1984",
+          "hanzi": "自学",
+          "pinyin": "zìxué",
+          "meaning_en": "study independently; self-study",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1984-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我想自学汉语。",
+              "pinyin": "Wǒ xiǎng zìxué Hànyǔ.",
+              "english": "I want to teach myself Chinese.",
+              "teaching_note": "Short Anki-focused spoken use of 自学; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1984-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他在家自学了两年中文。",
+              "pinyin": "Tā zài jiā zìxué le liǎng nián Zhōngwén.",
+              "english": "He studied Chinese on his own for two years.",
+              "teaching_note": "Plain descriptive or narrative use of 自学; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1984
+            }
+          ]
+        },
+        {
+          "id": "w-1994",
+          "hanzi": "作文",
+          "pinyin": "zuòwén",
+          "meaning_en": "composition; essay",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1994-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "作文写完了吗？",
+              "pinyin": "Zuòwén xiě wán le ma?",
+              "english": "Have you finished the essay?",
+              "teaching_note": "Short Anki-focused spoken use of 作文; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1994-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师让学生写一篇作文。",
+              "pinyin": "Lǎoshī ràng xuéshēng xiě yì piān zuòwén.",
+              "english": "The teacher asked the students to write an essay.",
+              "teaching_note": "Plain written/descriptive use of 作文; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1994
+            }
+          ]
+        },
+        {
+          "id": "w-0523",
+          "hanzi": "笔记",
+          "pinyin": "bǐjì",
+          "meaning_en": "notes; written notes",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0523-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你做笔记了吗？",
+              "pinyin": "nǐ zuò bǐjì le ma?",
+              "english": "Did you take notes?",
+              "teaching_note": "Short everyday spoken use of 笔记."
+            },
+            {
+              "id": "ex-0523-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "上课时学生们在做笔记。",
+              "pinyin": "shàngkè shí xuéshēngmen zài zuò bǐjì.",
+              "english": "The students are taking notes during class.",
+              "teaching_note": "Simple descriptive or narrative use of 笔记."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 523
+            }
+          ]
+        },
+        {
+          "id": "w-0634",
+          "hanzi": "复习",
+          "pinyin": "fùxí",
+          "meaning_en": "review; revise for an exam",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0634-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我想复习汉语。",
+              "pinyin": "wǒ xiǎng fùxí Hànyǔ.",
+              "english": "I want to review Chinese.",
+              "teaching_note": "Short everyday spoken use of 复习."
+            },
+            {
+              "id": "ex-0634-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生晚上在家复习课文。",
+              "pinyin": "xuéshēng wǎnshang zài jiā fùxí kèwén.",
+              "english": "The student reviews the text at home in the evening.",
+              "teaching_note": "Simple descriptive or narrative use of 复习."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 634
+            }
+          ]
+        },
+        {
+          "id": "w-0738",
+          "hanzi": "课文",
+          "pinyin": "kèwén",
+          "meaning_en": "lesson text; reading passage",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0738-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今天的课文难吗？",
+              "pinyin": "jīntiān de kèwén nán ma?",
+              "english": "Is today's lesson text difficult?",
+              "teaching_note": "Editorially revised for a cumulative HSK 1–3 vocabulary ceiling while preserving the intended headword sense."
+            },
+            {
+              "id": "ex-0738-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师正在读课文。",
+              "pinyin": "lǎoshī zhèngzài dú kèwén.",
+              "english": "The teacher is reading the lesson text.",
+              "teaching_note": "Simple descriptive or narrative use of 课文."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 738
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 文章 (wénzhāng)",
+        "explanation": "文章 (wénzhāng) means “article; essay” (noun).",
+        "example_id": "ex-1777-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 文字 (wénzì)",
+        "explanation": "文字 (wénzì) means “written characters; writing” (noun).",
+        "example_id": "ex-1778-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1777-1",
+      "ex-1778-1",
+      "ex-1815-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do outstanding students write down when previewing before class?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Key grammar and character questions.",
+          "explanation": "The passage says 遇到重点语法和文字问题就记下来."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 预习 or 自学 and 文章 or 知识.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "我每天晚上先预习明天的课文，再阅读一篇中文文章来增长知识。",
+          "explanation": "Use study and reading vocabulary naturally."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which verb means \"to preview a lesson\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "自习",
+              "pinyin": "zìxí",
+              "meaning_en": "self-study"
+            },
+            {
+              "id": "b",
+              "hanzi": "预习",
+              "pinyin": "yùxí",
+              "meaning_en": "preview"
+            },
+            {
+              "id": "c",
+              "hanzi": "阅读",
+              "pinyin": "yuèdú",
+              "meaning_en": "read"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "预习 means to preview before class."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which noun means \"tuition / school fees\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "学费",
+              "pinyin": "xuéfèi",
+              "meaning_en": "tuition"
+            },
+            {
+              "id": "b",
+              "hanzi": "资料",
+              "pinyin": "zīliào",
+              "meaning_en": "materials"
+            },
+            {
+              "id": "c",
+              "hanzi": "学院",
+              "pinyin": "xuéyuàn",
+              "meaning_en": "college"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "学费 means tuition fees."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which noun means \"grammar\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "文字",
+              "pinyin": "wénzì",
+              "meaning_en": "writing/characters"
+            },
+            {
+              "id": "b",
+              "hanzi": "知识",
+              "pinyin": "zhīshi",
+              "meaning_en": "knowledge"
+            },
+            {
+              "id": "c",
+              "hanzi": "语法",
+              "pinyin": "yǔfǎ",
+              "meaning_en": "grammar"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "语法 means grammar."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Self-Study at the College Library",
+        "context_en": "Two graduate students share study materials and prepare for an essay.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "你刚才在自习室看什么资料呢？这么认真！",
+            "pinyin": "Nǐ gāngcái zài zìxíshì kàn shénme zīliào ne? Zhème rènzhēn!",
+            "english": "What materials were you reading in the study room just now? So focused!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "我在预习明天学院的讨论课，顺便把重点语法再看一遍。",
+            "pinyin": "Wǒ zài yùxí míngtiān xuéyuàn de tǎolùnkè, shùnbiàn bǎ zhòngdiǎn yǔfǎ zài kàn yí biàn.",
+            "english": "I’m previewing tomorrow’s college seminar and reviewing the key grammar points at the same time."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "对了，咱们研究小组周末要交一篇作文，你开始写文章了吗？",
+            "pinyin": "Duìle, zánmen yánjiū xiǎozǔ zhōumò yào jiāo yì piān zuòwén, nǐ kāishǐ xiě wénzhāng le ma?",
+            "english": "By the way, our research group has to hand in an essay this weekend—have you started writing the article?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "快写完了，这学期我不仅学会了阅读长文章，还自学了不少新知识。",
+            "pinyin": "Kuài xiě wán le, zhè xuéqī wǒ bùjǐn xuéhuì le yuèdú cháng wénzhāng, hái zìxué le bùshǎo xīn zhīshi.",
+            "english": "Almost done—this semester I not only learned to read long articles, I also taught myself quite a bit of new knowledge."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Focusing on key points with 重点",
+          "explanation_en": "重点 (zhòngdiǎn) works as a noun (\"key point / focus\") or adverb (\"mainly / with focus on\").",
+          "pattern_hanzi": "抓住 + 重点  /  重点 + <Verb>",
+          "pattern_pinyin": "zhuāzhù + zhòngdiǎn  /  zhòngdiǎn + <Verb>",
+          "pattern_pseudo_translation": "grasp + key point  /  with focus + <Verb>",
+          "examples": [
+            {
+              "hanzi": "复习的时候要先抓住每课的重点。",
+              "pinyin": "Fùxí de shíhou yào xiān zhuāzhù měi kè de zhòngdiǎn.",
+              "english": "When reviewing, first grasp the key points of each lesson."
+            },
+            {
+              "hanzi": "这篇文章重点介绍了中国文字的历史。",
+              "pinyin": "Zhè piān wénzhāng zhòngdiǎn jièshào le Zhōngguó wénzì de lìshǐ.",
+              "english": "This article focuses on introducing the history of Chinese characters."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Previewing before class with 预习",
+          "explanation_en": "Use 预习 (yùxí) before 新课, 课文, or 生词 for studying material ahead of class.",
+          "pattern_hanzi": "上课前 + 预习 + <Lesson / Material>",
+          "pattern_pinyin": "shàngkè qián + yùxí + <Lesson / Material>",
+          "pattern_pseudo_translation": "before class + preview + <Lesson / Material>",
+          "examples": [
+            {
+              "hanzi": "老师希望我们每节课前都预习生词。",
+              "pinyin": "Lǎoshī xīwàng wǒmen měi jié kè qián dōu yùxí shēngcí.",
+              "english": "The teacher hopes we preview new words before every class."
+            },
+            {
+              "hanzi": "提前预习以后，听课就轻松多了。",
+              "pinyin": "Tíqián yùxí yǐhòu, tīngkè jiù qīngsōng duō le.",
+              "english": "After previewing in advance, following the lecture is much easier."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Talk about essays, tuition, and independent learning.",
+        "model": {
+          "hanzi": "很多研究生通过做助教来付一部分学费。",
+          "pinyin": "Hěn duō yánjiūshēng tōngguò zuò zhùjiào lái fù yí bùfen xuéfèi.",
+          "english": "Many graduate students pay part of their tuition by working as teaching assistants."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say you taught yourself cooking by watching online videos.",
+            "model_answer": {
+              "hanzi": "我看着网上的视频自学了做饭。",
+              "pinyin": "Wǒ kàn zhe wǎngshàng de shìpín zìxué le zuòfàn.",
+              "english": "I taught myself cooking by watching online videos."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say our group collected lots of useful materials.",
+            "model_answer": {
+              "hanzi": "我们小组收集了很多有用的资料。",
+              "pinyin": "Wǒmen xiǎozǔ shōují le hěn duō yǒuyòng de zīliào.",
+              "english": "Our small group collected lots of useful materials."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say reading widely increases your knowledge.",
+            "model_answer": {
+              "hanzi": "多阅读能增加我们的知识。",
+              "pinyin": "Duō yuèdú néng zēngjiā wǒmen de zhīshi.",
+              "english": "Reading more can increase our knowledge."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Good Habits of Independent Learners",
+        "paragraphs": [
+          {
+            "hanzi": "在大学和学院里，光靠课堂听讲远远不够。优秀的本科生和研究生往往很会利用课余时间去图书馆自习。",
+            "pinyin": "Zài dàxué hé xuéyuàn lǐ, guāng kào kètáng tīngjiǎng yuǎnyuǎn búgòu. Yōuxiù de běnkēshēng hé yánjiūshēng wǎngwǎng hěn huì lìyòng kèyú shíjiān qù túshūguǎn zìxí.",
+            "english": "At universities and colleges, relying only on classroom lectures is far from enough. Outstanding undergraduates and graduate students are often very good at using spare time to study on their own in the library."
+          },
+          {
+            "hanzi": "他们课前会认真预习，遇到重点语法和文字问题就记下来，还会通过阅读各类文章来丰富知识、提高作文水平。",
+            "pinyin": "Tāmen kèqián huì rènzhēn yùxí, yùdào zhòngdiǎn yǔfǎ hé wénzì wèntí jiù jì xiàlái, hái huì tōngguò yuèdú gè lèi wénzhāng lái fēngfù zhīshi, tígāo zuòwén shuǐpíng.",
+            "english": "Before class they preview carefully, write down key grammar and character questions, and enrich their knowledge and improve their essay writing by reading all kinds of articles."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "Where do outstanding students often go in their spare time?",
+            "answer_en": "To the library to do self-study (自习)."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "How do they enrich their knowledge and improve essay writing?",
+            "answer_en": "By reading all kinds of articles."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Say one skill you taught yourself using 自学.",
+          "model_answer": {
+            "hanzi": "高中时我利用周末自学了弹吉他，现在弹得还不错。",
+            "pinyin": "Gāozhōng shí wǒ lìyòng zhōumò zìxué le tán jítā, xiànzài tán de hái búcuò.",
+            "english": "In high school I used weekends to teach myself guitar, and now I play pretty well."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Describe how you prepare for class using 预习 and 重点.",
+          "model_answer": {
+            "hanzi": "上课前我会预习课文，把重点词语和语法标出来。",
+            "pinyin": "Shàngkè qián wǒ huì yùxí kèwén, bǎ zhòngdiǎn cíyǔ hé yǔfǎ biāo chūlái.",
+            "english": "Before class I preview the text and mark out key expressions and grammar."
+          }
+        }
+      ],
+      "common_pitfall": "作文 is a school composition/essay (一篇作文), whereas 文章 is any published article, essay, or piece of writing (一篇文章).",
+      "pronunciation_focus": "知识 (zhīshi) uses neutral-tone shi; 语法 (yǔfǎ) has two third tones, shifting 语 to yúfǎ.",
+      "review": {
+        "can_do": [
+          "Distinguish 自习 and 自学, 作文 and 文章.",
+          "Talk about previewing, reading, and key points.",
+          "Name academic resources like 资料, 学费, and 学院."
+        ],
+        "entry_ids": [
+          1777,
+          1778,
+          1815,
+          1837,
+          1838,
+          1847,
+          1898,
+          1899,
+          1910,
+          1945,
+          1961,
+          1978,
+          1982,
+          1984,
+          1994
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-exams-skills-and-guidance--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-exams-skills-and-guidance--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-exams-skills-and-guidance--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-exams-skills-and-guidance--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Focusing on key points with 重点",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-exams-skills-and-guidance--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Previewing before class with 预习",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-exams-skills-and-guidance--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-exams-skills-and-guidance--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say you taught yourself cooking by watching online videos.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-exams-skills-and-guidance--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say our group collected lots of useful materials.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-exams-skills-and-guidance--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say reading widely increases your knowledge.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-exams-skills-and-guidance--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-exams-skills-and-guidance--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: Where do outstanding students often go in their spare time?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-exams-skills-and-guidance--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: How do they enrich their knowledge and improve essay writing?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-exams-skills-and-guidance--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-exams-skills-and-guidance--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Say one skill you taught yourself using 自学.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-exams-skills-and-guidance--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Describe how you prepare for class using 预习 and 重点.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-exams-skills-and-guidance--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-exams-skills-and-guidance--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-exams-skills-and-guidance--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-exams-skills-and-guidance--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-exams-skills-and-guidance--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-exams-skills-and-guidance--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to preview a lesson\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-exams-skills-and-guidance--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"tuition / school fees\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-exams-skills-and-guidance--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"grammar\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-exams-skills-and-guidance--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-exams-skills-and-guidance--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

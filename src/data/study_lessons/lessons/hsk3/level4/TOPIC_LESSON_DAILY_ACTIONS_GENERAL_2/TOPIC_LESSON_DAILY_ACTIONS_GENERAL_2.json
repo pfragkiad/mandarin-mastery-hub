@@ -1,0 +1,1930 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-effort-habits-and-choice",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Effort, Habits & Choosing",
+    "subtitle": "Accumulating, joining, accepting, saving, and facing challenges",
+    "description": "Talk about building experience, joining groups, saving resources, gathering for meals, and facing situations.",
+    "slug": "hsk4-effort-habits-and-choice"
+  },
+  "classification": {
+    "primary_topic_id": "daily-actions",
+    "topic_ids": [
+      "daily-actions"
+    ],
+    "tags": [
+      "habits",
+      "social",
+      "experience"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Talk about learning and work progress: 积累, 加入, 交, 接受, and 经历.",
+    "Express conservation vs. waste: 节约 and 浪费.",
+    "Use everyday social and descriptive actions: 寄, 加油, 叫作, 聚, 聚餐, 烤, 肯定, 空, 列, 零下, 留, 留下, 流, 流行, and 面对."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "业": "Characters:业",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "串": "Characters:串",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "之": "Characters:之",
+    "乐": "Characters:乐",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "五": "Characters:五",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "会": "Characters:会",
+    "位": "Characters:位",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "保": "Characters:保",
+    "信": "Characters:信",
+    "假": "Characters:假",
+    "做": "Characters:做",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "入": "Characters:入",
+    "关": "Characters:关",
+    "兴": "Characters:兴",
+    "其": "Characters:其",
+    "写": "Characters:写",
+    "冬": "Characters:冬",
+    "决": "Characters:决",
+    "况": "Characters:况",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "划": "Characters:划",
+    "列": "Characters:列",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "勇": "Characters:勇",
+    "包": "Characters:包",
+    "化": "Characters:化",
+    "北": "Characters:北",
+    "十": "Characters:十",
+    "印": "Characters:印",
+    "历": "Characters:历",
+    "去": "Characters:去",
+    "友": "Characters:友",
+    "发": "Characters:发",
+    "受": "Characters:受",
+    "叫": "Characters:叫",
+    "可": "Characters:可",
+    "吃": "Characters:吃",
+    "各": "Characters:各",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "告": "Characters:告",
+    "员": "Characters:员",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "哪": "Characters:哪",
+    "啊": "Characters:啊",
+    "喜": "Characters:喜",
+    "因": "Characters:因",
+    "团": "Characters:团",
+    "困": "Characters:困",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "城": "Characters:城",
+    "夏": "Characters:夏",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "宝": "Characters:宝",
+    "家": "Characters:家",
+    "寄": "Characters:寄",
+    "对": "Characters:对",
+    "封": "Characters:封",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "尽": "Characters:尽",
+    "市": "Characters:市",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "年": "Characters:年",
+    "应": "Characters:应",
+    "度": "Characters:度",
+    "建": "Characters:建",
+    "张": "Characters:张",
+    "影": "Characters:影",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "必": "Characters:必",
+    "忆": "Characters:忆",
+    "志": "Characters:志",
+    "忙": "Characters:忙",
+    "快": "Characters:快",
+    "怎": "Characters:怎",
+    "怕": "Characters:怕",
+    "思": "Characters:思",
+    "怨": "Characters:怨",
+    "总": "Characters:总",
+    "情": "Characters:情",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "愿": "Characters:愿",
+    "慢": "Characters:慢",
+    "我": "Characters:我",
+    "房": "Characters:房",
+    "才": "Characters:才",
+    "打": "Characters:打",
+    "把": "Characters:把",
+    "抱": "Characters:抱",
+    "择": "Characters:择",
+    "按": "Characters:按",
+    "接": "Characters:接",
+    "摄": "Characters:摄",
+    "放": "Characters:放",
+    "故": "Characters:故",
+    "教": "Characters:教",
+    "敢": "Characters:敢",
+    "数": "Characters:数",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "旅": "Characters:旅",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "春": "Characters:春",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "期": "Characters:期",
+    "末": "Characters:末",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "果": "Characters:果",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "棒": "Characters:棒",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "歌": "Characters:歌",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "氏": "Characters:氏",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "没": "Characters:没",
+    "河": "Characters:河",
+    "油": "Characters:油",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "浪": "Characters:浪",
+    "深": "Characters:深",
+    "温": "Characters:温",
+    "火": "Characters:火",
+    "灯": "Characters:灯",
+    "点": "Characters:点",
+    "炼": "Characters:炼",
+    "烤": "Characters:烤",
+    "爷": "Characters:爷",
+    "片": "Characters:片",
+    "物": "Characters:物",
+    "环": "Characters:环",
+    "现": "Characters:现",
+    "班": "Characters:班",
+    "球": "Characters:球",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "留": "Characters:留",
+    "的": "Characters:的",
+    "真": "Characters:真",
+    "社": "Characters:社",
+    "种": "Characters:种",
+    "积": "Characters:积",
+    "空": "Characters:空",
+    "突": "Characters:突",
+    "粮": "Characters:粮",
+    "累": "Characters:累",
+    "约": "Characters:约",
+    "纸": "Characters:纸",
+    "经": "Characters:经",
+    "给": "Characters:给",
+    "绝": "Characters:绝",
+    "绿": "Characters:绿",
+    "美": "Characters:美",
+    "老": "Characters:老",
+    "考": "Characters:考",
+    "聊": "Characters:聊",
+    "聚": "Characters:聚",
+    "肉": "Characters:肉",
+    "肯": "Characters:肯",
+    "能": "Characters:能",
+    "色": "Characters:色",
+    "节": "Characters:节",
+    "菜": "Characters:菜",
+    "行": "Characters:行",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "言": "Characters:言",
+    "计": "Characters:计",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "让": "Characters:让",
+    "议": "Characters:议",
+    "记": "Characters:记",
+    "讲": "Characters:讲",
+    "论": "Characters:论",
+    "识": "Characters:识",
+    "诉": "Characters:诉",
+    "词": "Characters:词",
+    "试": "Characters:试",
+    "该": "Characters:该",
+    "语": "Characters:语",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "课": "Characters:课",
+    "谢": "Characters:谢",
+    "象": "Characters:象",
+    "贵": "Characters:贵",
+    "费": "Characters:费",
+    "赛": "Characters:赛",
+    "起": "Characters:起",
+    "足": "Characters:足",
+    "轻": "Characters:轻",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "选": "Characters:选",
+    "通": "Characters:通",
+    "邀": "Characters:邀",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "钱": "Characters:钱",
+    "锻": "Characters:锻",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "队": "Characters:队",
+    "降": "Characters:降",
+    "难": "Characters:难",
+    "零": "Characters:零",
+    "需": "Characters:需",
+    "面": "Characters:面",
+    "音": "Characters:音",
+    "项": "Characters:项",
+    "须": "Characters:须",
+    "题": "Characters:题",
+    "风": "Characters:风",
+    "食": "Characters:食",
+    "餐": "Characters:餐",
+    "首": "Characters:首",
+    "验": "Characters:验",
+    "高": "Characters:高",
+    "鱼": "Characters:鱼"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "22 high-utility verbs and expressions for experience, thrift, social gatherings, and trends.",
+      "focus": "Note 留 / 留下 (stay/leave behind) vs. 流 / 流行 (flow/be popular), and 空 (kòng, free time/make time) vs. kōng (empty)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1320",
+          "hanzi": "积累",
+          "pinyin": "jīlěi",
+          "meaning_en": "accumulate; build up",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1320-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "要慢慢积累。",
+              "pinyin": "Yào màn màn jīlěi.",
+              "english": "You need to build it up slowly.",
+              "teaching_note": "Short Anki-focused spoken use of 积累; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1320-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学习语言需要积累词语。",
+              "pinyin": "Xuéxí yǔyán xūyào jīlěi cíyǔ.",
+              "english": "Learning a language requires building vocabulary.",
+              "teaching_note": "Plain descriptive or narrative use of 积累; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1320
+            }
+          ]
+        },
+        {
+          "id": "w-1333",
+          "hanzi": "寄",
+          "pinyin": "jì",
+          "meaning_en": "mail; send",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1333-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "可以帮我寄吗？",
+              "pinyin": "Kěyǐ bāng wǒ jì ma?",
+              "english": "Can you mail it for me?",
+              "teaching_note": "Short Anki-focused spoken use of 寄; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1333-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他寄了一封信给朋友。",
+              "pinyin": "Tā jì le yì fēng xìn gěi péngyou.",
+              "english": "He mailed a letter to a friend.",
+              "teaching_note": "Plain descriptive or narrative use of 寄; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1333
+            }
+          ]
+        },
+        {
+          "id": "w-1337",
+          "hanzi": "加入",
+          "pinyin": "jiārù",
+          "meaning_en": "join; enter",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1337-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我能加入吗？",
+              "pinyin": "Wǒ néng jiārù ma?",
+              "english": "Can I join?",
+              "teaching_note": "Short Anki-focused spoken use of 加入; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1337-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他加入了学校的足球队。",
+              "pinyin": "Tā jiārù le xuéxiào de zúqiú duì.",
+              "english": "He joined the school soccer team.",
+              "teaching_note": "Plain descriptive or narrative use of 加入; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1337
+            }
+          ]
+        },
+        {
+          "id": "w-1339",
+          "hanzi": "加油",
+          "pinyin": "jiāyóu",
+          "meaning_en": "cheer on; refuel",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1339-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "加油！你能行！",
+              "pinyin": "Jiāyóu! nǐ néng xíng!",
+              "english": "Come on! You can do it!",
+              "teaching_note": "Short Anki-focused spoken use of 加油; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1339-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "比赛时大家为球队加油。",
+              "pinyin": "Bǐsài shí dàjiā wèi qiúduì jiāyóu.",
+              "english": "Everyone cheered for the team at the match.",
+              "teaching_note": "Plain descriptive or narrative use of 加油; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1339
+            }
+          ]
+        },
+        {
+          "id": "w-1367",
+          "hanzi": "交",
+          "pinyin": "jiāo",
+          "meaning_en": "hand in; pay; make friends",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1367-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "作业交了吗？",
+              "pinyin": "Zuòyè jiāo le ma?",
+              "english": "Have you handed in your homework?",
+              "teaching_note": "Short Anki-focused spoken use of 交; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1367-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生明天要交作业。",
+              "pinyin": "Xuéshēng míngtiān yào jiāo zuòyè.",
+              "english": "Students need to submit homework tomorrow.",
+              "teaching_note": "Plain descriptive or narrative use of 交; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1367
+            }
+          ]
+        },
+        {
+          "id": "w-1373",
+          "hanzi": "叫作",
+          "pinyin": "jiàozuò",
+          "meaning_en": "be called; be named",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1373-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这叫作什么？",
+              "pinyin": "Zhè jiàozuò shénme?",
+              "english": "What is this called?",
+              "teaching_note": "Short Anki-focused spoken use of 叫作; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1373-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这种运动叫作足球。",
+              "pinyin": "Zhè zhǒng yùndòng jiàozuò zúqiú.",
+              "english": "This sport is called soccer.",
+              "teaching_note": "Plain descriptive or narrative use of 叫作; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1373
+            }
+          ]
+        },
+        {
+          "id": "w-1379",
+          "hanzi": "接受",
+          "pinyin": "jiēshòu",
+          "meaning_en": "accept; receive",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1379-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你接受吗？",
+              "pinyin": "Nǐ jiēshòu ma?",
+              "english": "Do you accept?",
+              "teaching_note": "Short Anki-focused spoken use of 接受; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1379-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她接受了我们的邀请。",
+              "pinyin": "Tā jiēshòu le wǒmen de yāoqǐng.",
+              "english": "She accepted our invitation.",
+              "teaching_note": "Plain descriptive or narrative use of 接受; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1379
+            }
+          ]
+        },
+        {
+          "id": "w-1383",
+          "hanzi": "节约",
+          "pinyin": "jiéyuē",
+          "meaning_en": "save; economize",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1383-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "要节约用水！",
+              "pinyin": "Yào jiéyuē yòng shuǐ!",
+              "english": "Save water!",
+              "teaching_note": "Short Anki-focused spoken use of 节约; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1383-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我们应该节约时间和钱。",
+              "pinyin": "Wǒmen yīnggāi jiéyuē shíjiān hé qián.",
+              "english": "We should save time and money.",
+              "teaching_note": "Plain descriptive or narrative use of 节约; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1383
+            }
+          ]
+        },
+        {
+          "id": "w-1397",
+          "hanzi": "经历",
+          "pinyin": "jīnglì",
+          "meaning_en": "experience; go through",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1397-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你经历过什么？",
+              "pinyin": "Nǐ jīnglì guò shénme?",
+              "english": "What have you been through?",
+              "teaching_note": "Short Anki-focused spoken use of 经历; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1397-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她经历了很多困难。",
+              "pinyin": "Tā jīnglì le hěn duō kùnnan.",
+              "english": "She has gone through many difficulties.",
+              "teaching_note": "Plain descriptive or narrative use of 经历; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1397
+            }
+          ]
+        },
+        {
+          "id": "w-1416",
+          "hanzi": "聚",
+          "pinyin": "jù",
+          "meaning_en": "gather; assemble",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1416-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "大家聚在一起吧！",
+              "pinyin": "Dàjiā jù zài yìqǐ ba!",
+              "english": "Let's gather together!",
+              "teaching_note": "Short Anki-focused spoken use of 聚; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1416-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "朋友们周末聚在他家。",
+              "pinyin": "Péngyou men zhōumò jù zài tā jiā.",
+              "english": "The friends gathered at his house on the weekend.",
+              "teaching_note": "Plain descriptive or narrative use of 聚; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1416
+            }
+          ]
+        },
+        {
+          "id": "w-1417",
+          "hanzi": "聚餐",
+          "pinyin": "jùcān",
+          "meaning_en": "have a group meal",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1417-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "去聚餐吧！",
+              "pinyin": "Qù jùcān ba!",
+              "english": "Let's eat together!",
+              "teaching_note": "Short Anki-focused spoken use of 聚餐; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1417-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "同学们下课后一起聚餐。",
+              "pinyin": "Tóngxué men xiàkè hòu yìqǐ jùcān.",
+              "english": "The classmates ate together after class.",
+              "teaching_note": "Plain descriptive or narrative use of 聚餐; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1417
+            }
+          ]
+        },
+        {
+          "id": "w-1423",
+          "hanzi": "烤",
+          "pinyin": "kǎo",
+          "meaning_en": "roast; bake",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1423-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "烤点儿肉吧。",
+              "pinyin": "Kǎo diǎn r ròu ba.",
+              "english": "Let's grill some meat.",
+              "teaching_note": "Short Anki-focused spoken use of 烤; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1423-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他把鱼放在火上烤。",
+              "pinyin": "Tā bǎ yú fàng zài huǒ shàng kǎo.",
+              "english": "He put the fish over a fire to roast.",
+              "teaching_note": "Plain descriptive or narrative use of 烤; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1423
+            }
+          ]
+        },
+        {
+          "id": "w-1435",
+          "hanzi": "肯定",
+          "pinyin": "kěndìng",
+          "meaning_en": "certain; definitely",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adjective",
+            "adverb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1435-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你肯定吗？",
+              "pinyin": "Nǐ kěndìng ma?",
+              "english": "Are you sure?",
+              "teaching_note": "Short Anki-focused spoken use of 肯定; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1435-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他肯定能通过考试。",
+              "pinyin": "Tā kěndìng néng tōngguò kǎoshì.",
+              "english": "He will definitely pass the exam.",
+              "teaching_note": "Plain descriptive or narrative use of 肯定; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1435
+            }
+          ]
+        },
+        {
+          "id": "w-1439",
+          "hanzi": "空",
+          "pinyin": "kòng",
+          "meaning_en": "free time; make time",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adjective",
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1439-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你明天有空吗？",
+              "pinyin": "Nǐ míngtiān yǒu kòng ma?",
+              "english": "Are you free tomorrow?",
+              "teaching_note": "Short Anki-focused spoken use of 空; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1439-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他忙了一天，晚上才有空。",
+              "pinyin": "Tā máng le yì tiān, wǎnshang cái yǒu kòng.",
+              "english": "He was busy all day and only had time in the evening.",
+              "teaching_note": "Plain descriptive or narrative use of 空; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1439
+            }
+          ]
+        },
+        {
+          "id": "w-1453",
+          "hanzi": "浪费",
+          "pinyin": "làngfèi",
+          "meaning_en": "waste; squander",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1453-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别浪费时间！",
+              "pinyin": "Bié làngfèi shíjiān!",
+              "english": "Don't waste time!",
+              "teaching_note": "Short Anki-focused spoken use of 浪费; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1453-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这样做会浪费很多水。",
+              "pinyin": "Zhèyàng zuò huì làngfèi hěn duō shuǐ.",
+              "english": "Doing that wastes a lot of water.",
+              "teaching_note": "Plain descriptive or narrative use of 浪费; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1453
+            }
+          ]
+        },
+        {
+          "id": "w-1475",
+          "hanzi": "列",
+          "pinyin": "liè",
+          "meaning_en": "list; line; row",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "classifier"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1475-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "请列三项。",
+              "pinyin": "Qǐng liè sān xiàng.",
+              "english": "Please list three items.",
+              "teaching_note": "Short Anki-focused spoken use of 列; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1475-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师列出了学习计划。",
+              "pinyin": "Lǎoshī liè chū le xuéxí jìhuà.",
+              "english": "The teacher listed the study plan.",
+              "teaching_note": "Plain descriptive or narrative use of 列; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1475
+            }
+          ]
+        },
+        {
+          "id": "w-1479",
+          "hanzi": "零下",
+          "pinyin": "líng xià",
+          "meaning_en": "below zero",
+          "primary_pos_id": "fixed-expression",
+          "pos_ids": [
+            "fixed-expression"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1479-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "现在零下几摄氏度？",
+              "pinyin": "Xiànzài líng xià jǐ shèshìdù?",
+              "english": "How many degrees below zero is it?",
+              "teaching_note": "Short Anki-focused spoken use of 零下; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1479-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "晚上气温降到零下五摄氏度。",
+              "pinyin": "Wǎnshang qìwēn jiàng dào líng xià wǔ shèshìdù.",
+              "english": "The temperature will drop to minus five degrees tonight.",
+              "teaching_note": "Plain descriptive or narrative use of 零下; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1479
+            }
+          ]
+        },
+        {
+          "id": "w-1482",
+          "hanzi": "留",
+          "pinyin": "liú",
+          "meaning_en": "stay; leave behind",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1482-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你想留在这里吗？",
+              "pinyin": "Nǐ xiǎng liú zài zhèlǐ ma?",
+              "english": "Would you like to stay here?",
+              "teaching_note": "Short Anki-focused spoken use of 留; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1482-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他决定留在学校学习。",
+              "pinyin": "Tā juédìng liú zài xuéxiào xuéxí.",
+              "english": "He decided to stay at school to study.",
+              "teaching_note": "Plain descriptive or narrative use of 留; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1482
+            }
+          ]
+        },
+        {
+          "id": "w-1483",
+          "hanzi": "留下",
+          "pinyin": "liúxia",
+          "meaning_en": "remain; stay behind",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1483-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "留下来吧！",
+              "pinyin": "Liúxia lái ba!",
+              "english": "Stay here!",
+              "teaching_note": "Short Anki-focused spoken use of 留下; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1483-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "下课后有几个学生留下来。",
+              "pinyin": "Xiàkè hòu yǒu jǐ ge xuéshēng liúxia lái.",
+              "english": "A few students stayed after class.",
+              "teaching_note": "Plain descriptive or narrative use of 留下; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1483
+            }
+          ]
+        },
+        {
+          "id": "w-1484",
+          "hanzi": "流",
+          "pinyin": "liú",
+          "meaning_en": "flow; circulate",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1484-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "水在流。",
+              "pinyin": "Shuǐ zài liú.",
+              "english": "The water is flowing.",
+              "teaching_note": "Short Anki-focused spoken use of 流; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1484-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这条河里的水流得很快。",
+              "pinyin": "Zhè tiáo hé lǐ de shuǐ liú de hěn kuài.",
+              "english": "The river water flows quickly.",
+              "teaching_note": "Plain descriptive or narrative use of 流; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1484
+            }
+          ]
+        },
+        {
+          "id": "w-1486",
+          "hanzi": "流行",
+          "pinyin": "liúxíng",
+          "meaning_en": "popular; fashionable",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1486-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个很流行！",
+              "pinyin": "Zhège hěn liúxíng!",
+              "english": "This is very popular!",
+              "teaching_note": "Short Anki-focused spoken use of 流行; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1486-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这种音乐在年轻人中很流行。",
+              "pinyin": "Zhè zhǒng yīnyuè zài niánqīng rén zhōng hěn liúxíng.",
+              "english": "This kind of music is popular among young people.",
+              "teaching_note": "Plain descriptive or narrative use of 流行; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1486
+            }
+          ]
+        },
+        {
+          "id": "w-1509",
+          "hanzi": "面对",
+          "pinyin": "miànduì",
+          "meaning_en": "face; confront",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1509-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别怕，要面对问题。",
+              "pinyin": "Bié pà, yào miànduì wèntí.",
+              "english": "Don't be afraid; face the problem.",
+              "teaching_note": "Short Anki-focused spoken use of 面对; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1509-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我们应该认真面对困难。",
+              "pinyin": "Wǒmen yīnggāi rènzhēn miànduì kùnnan.",
+              "english": "We should face difficulties seriously.",
+              "teaching_note": "Plain descriptive or narrative use of 面对; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1509
+            }
+          ]
+        },
+        {
+          "id": "w-0514",
+          "hanzi": "帮助",
+          "pinyin": "bāngzhù",
+          "meaning_en": "help; assistance",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0514-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "谢谢你的帮助！",
+              "pinyin": "xièxie nǐ de bāngzhù!",
+              "english": "Thank you for your help!",
+              "teaching_note": "Short everyday spoken use of 帮助."
+            },
+            {
+              "id": "ex-0514-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "朋友的帮助很重要。",
+              "pinyin": "péngyou de bāngzhù hěn zhòngyào.",
+              "english": "Help from friends is important.",
+              "teaching_note": "Simple descriptive or narrative use of 帮助."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 514
+            }
+          ]
+        },
+        {
+          "id": "w-0650",
+          "hanzi": "故事",
+          "pinyin": "gùshi",
+          "meaning_en": "story",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "examples": [
+            {
+              "id": "ex-0650-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "讲个故事吧！",
+              "pinyin": "jiǎng gè gùshi ba!",
+              "english": "Tell me a story!",
+              "teaching_note": "Short everyday spoken use of 故事."
+            },
+            {
+              "id": "ex-0650-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "爷爷常给孩子讲故事。",
+              "pinyin": "yéye cháng gěi háizi jiǎng gùshi.",
+              "english": "Grandpa often tells stories to the children.",
+              "teaching_note": "Simple descriptive or narrative use of 故事."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 650
+            }
+          ]
+        },
+        {
+          "id": "w-0961",
+          "hanzi": "运动员",
+          "pinyin": "yùndòngyuán",
+          "meaning_en": "athlete",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity",
+            "leisure-media"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0961-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他是运动员吗？",
+              "pinyin": "tā shì yùndòngyuán ma?",
+              "english": "Is he an athlete?",
+              "teaching_note": "Short everyday spoken use of 运动员."
+            },
+            {
+              "id": "ex-0961-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这位运动员每天都锻炼。",
+              "pinyin": "zhè wèi yùndòngyuán měi tiān dōu duànliàn.",
+              "english": "This athlete trains every day.",
+              "teaching_note": "Simple descriptive or narrative use of 运动员."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 961
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 积累 (jīlěi)",
+        "explanation": "积累 (jīlěi) means “accumulate; build up” (verb).",
+        "example_id": "ex-1320-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 寄 (jì)",
+        "explanation": "寄 (jì) means “mail; send” (verb).",
+        "example_id": "ex-1333-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1320-1",
+      "ex-1333-1",
+      "ex-1337-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "Besides leaving fond memories, what else does travel teach people?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "How to face all kinds of unexpected situations.",
+          "explanation": "Paragraph 2 states 还能让人学会面对各种突发情况."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 节约, 浪费, and 聚餐 or 留下.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "昨天我们班聚餐，大家都很有节约意识，没有浪费一点儿食物，还留下了很多快乐的合影。",
+          "explanation": "Use the social and conservation verbs naturally."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which verb means \"to save / economize\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "浪费",
+              "pinyin": "làngfèi",
+              "meaning_en": "waste"
+            },
+            {
+              "id": "b",
+              "hanzi": "节约",
+              "pinyin": "jiéyuē",
+              "meaning_en": "save"
+            },
+            {
+              "id": "c",
+              "hanzi": "接受",
+              "pinyin": "jiēshòu",
+              "meaning_en": "accept"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "节约 means to save or economize."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb means \"to accumulate\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "积累",
+              "pinyin": "jīlěi",
+              "meaning_en": "accumulate"
+            },
+            {
+              "id": "b",
+              "hanzi": "加入",
+              "pinyin": "jiārù",
+              "meaning_en": "join"
+            },
+            {
+              "id": "c",
+              "hanzi": "面对",
+              "pinyin": "miànduì",
+              "meaning_en": "face"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "积累 means to accumulate or build up."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which expression means \"below zero\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "零下",
+              "pinyin": "líng xià",
+              "meaning_en": "below zero"
+            },
+            {
+              "id": "b",
+              "hanzi": "流行",
+              "pinyin": "liúxíng",
+              "meaning_en": "popular"
+            },
+            {
+              "id": "c",
+              "hanzi": "加油",
+              "pinyin": "jiāyóu",
+              "meaning_en": "cheer on"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "零下 means below zero degrees."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Joining a Club and Planning a Dinner",
+        "context_en": "Two classmates talk about joining an organization, cheering each other on, and planning a barbecue meal.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "听说你最近加入了一个叫作“绿色生活”的社团，活动一定很有意思吧？",
+            "pinyin": "Tīngshuō nǐ zuìjìn jiārù le yí ge jiàozuò \"Lǜsè Shēnghuó\" de shètuán, huódòng yídìng hěn yǒuyìsi ba?",
+            "english": "I heard you recently joined a club called \"Green Life\"—the activities must be very interesting, right?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是啊！我们经常讨论怎么节约水电、不浪费食物，这让我积累了不少环保经验。",
+            "pinyin": "Shì a! Wǒmen jīngcháng tǎolùn zěnme jiéyuē shuǐdiàn, bú làngfèi shíwù, zhè ràng wǒ jīlěi le bùshǎo huánbǎo jīngyàn.",
+            "english": "Yes! We often discuss how to save water and electricity and not waste food, which helped me accumulate lots of eco experience."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "太棒了，加油！对了，周五晚上大家聚餐，你肯定有空来吧？",
+            "pinyin": "Tài bàng le, jiāyóu! Duìle, zhōuwǔ wǎnshang dàjiā jùcān, nǐ kěndìng yǒukòng lái ba?",
+            "english": "Awesome, keep it up! By the way, everyone is having a group meal Friday night—you definitely have free time to come, right?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "没问题！我先列出想点的烤串，吃不完就打包留下，绝对不浪费。",
+            "pinyin": "Méiwèntí! Wǒ xiān lièchū xiǎng diǎn de kǎochuàn, chī bu wán jiù dǎbāo liúxia, juéduì bú làngfèi.",
+            "english": "No problem! I’ll list the skewers I want to order first, and if we can’t finish them we’ll pack up the leftovers—definitely no waste."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Naming things with 叫作 and listing with 列",
+          "explanation_en": "Use 叫作 (\"be called/named\") to introduce a specific name or term, and 列 / 列出 to list items.",
+          "pattern_hanzi": "一个 + 叫作 + <Name> + 的 + <Noun>",
+          "pattern_pinyin": "yí ge + jiàozuò + <Name> + de + <Noun>",
+          "pattern_pseudo_translation": "a + called + <Name> + <Noun>",
+          "examples": [
+            {
+              "hanzi": "他们写了一首叫作《春风》的流行歌。",
+              "pinyin": "Tāmen xiě le yì shǒu jiàozuò \"Chūnfēng\" de liúxíng gē.",
+              "english": "They wrote a pop song called \"Spring Breeze.\""
+            },
+            {
+              "hanzi": "面对这么多选择，我先把重要事项列在纸上。",
+              "pinyin": "Miànduì zhème duō xuǎnzé, wǒ xiān bǎ zhòngyào shìxiàng liè zài zhǐ shàng.",
+              "english": "Facing so many choices, I first listed the important items on paper."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Saving vs. wasting with 节约 / 浪费",
+          "explanation_en": "Pair 节约 (\"save/economize\") and 浪费 (\"waste\") with resources like 水, 电, 时间, or 钱.",
+          "pattern_hanzi": "节约 / 浪费 + <Resource>",
+          "pattern_pinyin": "jiéyuē / làngfèi + <Resource>",
+          "pattern_pseudo_translation": "save / waste + <Resource>",
+          "examples": [
+            {
+              "hanzi": "出门记得关灯，这样才能节约用电。",
+              "pinyin": "Chūmén jìde guāndēng, zhèyàng cái néng jiéyuē yòngdiàn.",
+              "english": "Remember to turn off lights when going out so we can save electricity."
+            },
+            {
+              "hanzi": "与其浪费时间抱怨，不如勇敢面对困难。",
+              "pinyin": "Yǔqí làngfèi shíjiān bàoyuàn, bùrú yǒnggǎn miànduì kùnnan.",
+              "english": "Rather than wasting time complaining, it’s better to face difficulties bravely."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 寄, 交, 接受, 零下, and 流.",
+        "model": {
+          "hanzi": "他把写好的信寄给了远方的朋友。",
+          "pinyin": "Tā bǎ xiěhǎo de xìn jì gěi le yuǎnfāng de péngyou.",
+          "english": "He mailed the finished letter to his friend far away."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say students must hand in their homework before Friday.",
+            "model_answer": {
+              "hanzi": "学生们必须在周五之前交作业。",
+              "pinyin": "Xuéshēngmen bìxū zài zhōuwǔ zhīqián jiāo zuòyè.",
+              "english": "Students must hand in their homework before Friday."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say he gladly accepted everyone’s suggestion.",
+            "model_answer": {
+              "hanzi": "他高兴地接受了大家的建议。",
+              "pinyin": "Tā gāoxìng de jiēshòu le dàjiā de jiànyì.",
+              "english": "He gladly accepted everyone’s suggestion."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say outside it is ten degrees below zero, and river water still flows.",
+            "model_answer": {
+              "hanzi": "外面零下十度，大河里的水还在慢慢流。",
+              "pinyin": "Wàimiàn líng xià shí dù, dàhé lǐ de shuǐ hái zài mànmàn liú.",
+              "english": "Outside it is ten below zero, and water in the big river is still flowing slowly."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "What Travel Teaches Us",
+        "paragraphs": [
+          {
+            "hanzi": "很多人喜欢在假期出去旅行，因为不同的经历能让人积累宝贵的见识。哪怕冬天去北方零下十几度的城市，大家也愿意聚在一起吃烤肉、聊生活。",
+            "pinyin": "Hěn duō rén xǐhuan zài jiàqī chūqù lǚxíng, yīnwèi bùtóng de jīnglì néng ràng rén jīlěi bǎoguì de jiànshi. Nǎpà dōngtiān qù běifāng líng xià shí jǐ dù de chéngshì, dàjiā yě yuànyì jù zài yìqǐ chī kǎoròu, liáo shēnghuó.",
+            "english": "Many people like traveling during holidays because different experiences help people accumulate valuable perspective. Even in winter going to northern cities over ten below zero, people are happy to gather together for barbecue and chat about life."
+          },
+          {
+            "hanzi": "旅行不仅能给人们留下美好的记忆，还能让人学会面对各种突发情况。下次你如果也有空，不妨寄一张明信片给老朋友，告诉他们你的新故事。",
+            "pinyin": "Lǚxíng bùjǐn néng gěi rénmen liúxia měihǎo de jìyì, hái néng ràng rén xuéhuì miànduì gèzhǒng tūfā qíngkuàng. Xiàcì nǐ rúguǒ yě yǒukòng, bùfáng jì yì zhāng míngxìnpiàn gěi lǎo péngyou, gàosu tāmen nǐ de xīn gùshi.",
+            "english": "Travel not only leaves people with fond memories, it also teaches you to face all kinds of unexpected situations. Next time if you have free time too, why not mail a postcard to old friends and tell them your new stories."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "Why do many people enjoy traveling during holidays?",
+            "answer_en": "Because different experiences help accumulate valuable perspective."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What does the reading suggest mailing to old friends if you have free time?",
+            "answer_en": "A postcard (明信片)."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe a memorable experience using 经历, 积累, and 留下.",
+          "model_answer": {
+            "hanzi": "去年夏天的志愿经历让我积累了教学经验，也给我留下了最深的印象。",
+            "pinyin": "Qùnián xiàtiān de zhìyuàn jīnglì ràng wǒ jīlěi le jiàoxué jīngyàn, yě gěi wǒ liúxia le zuì shēn de yìnxiàng.",
+            "english": "Last summer’s volunteer experience helped me accumulate teaching experience and left me with the deepest impression."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Talk about how you save resources or gather with friends using 节约, 浪费, or 聚餐.",
+          "model_answer": {
+            "hanzi": "周末和朋友聚餐时，我们总是按人数点菜，尽量节约，不浪费粮食。",
+            "pinyin": "Zhōumò hé péngyou jùcān shí, wǒmen zǒngshì àn rénshù diǎncài, jìnliàng jiéyuē, bú làngfèi liángshi.",
+            "english": "When having a group meal with friends on weekends, we always order by headcount to save and not waste food."
+          }
+        }
+      ],
+      "common_pitfall": "空 is pronounced kòng (4th tone) for \"free time / spare space\" (有空, 留空), and kōng (1st tone) for \"empty / sky\" (空气, 空房间).",
+      "pronunciation_focus": "留 (liú) and 流 (liú) are homophones; pay attention to their characters and collocations (留下记忆 vs. 流行文化).",
+      "review": {
+        "can_do": [
+          "Use 积累, 经历, and 面对 for personal growth.",
+          "Contrast 节约 and 浪费.",
+          "Talk about mail, gatherings, and free time with 寄, 聚餐, and 空."
+        ],
+        "entry_ids": [
+          1320,
+          1333,
+          1337,
+          1339,
+          1367,
+          1373,
+          1379,
+          1383,
+          1397,
+          1416,
+          1417,
+          1423,
+          1435,
+          1439,
+          1453,
+          1475,
+          1479,
+          1482,
+          1483,
+          1484,
+          1486,
+          1509
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-effort-habits-and-choice--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-effort-habits-and-choice--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-effort-habits-and-choice--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-effort-habits-and-choice--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Naming things with 叫作 and listing with 列",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-effort-habits-and-choice--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Saving vs. wasting with 节约 / 浪费",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-effort-habits-and-choice--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-effort-habits-and-choice--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say students must hand in their homework before Friday.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-effort-habits-and-choice--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say he gladly accepted everyone’s suggestion.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-effort-habits-and-choice--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say outside it is ten degrees below zero, and river water still flows.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-effort-habits-and-choice--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-effort-habits-and-choice--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: Why do many people enjoy traveling during holidays?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-effort-habits-and-choice--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What does the reading suggest mailing to old friends if you have free time?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-effort-habits-and-choice--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-effort-habits-and-choice--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe a memorable experience using 经历, 积累, and 留下.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-effort-habits-and-choice--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Talk about how you save resources or gather with friends using 节约, 浪费, or 聚餐.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-effort-habits-and-choice--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-effort-habits-and-choice--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-effort-habits-and-choice--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-effort-habits-and-choice--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-effort-habits-and-choice--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-effort-habits-and-choice--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to save / economize\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-effort-habits-and-choice--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to accumulate\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-effort-habits-and-choice--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which expression means \"below zero\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-effort-habits-and-choice--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-effort-habits-and-choice--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 25
+}

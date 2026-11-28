@@ -1,0 +1,1600 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-body-symptoms-and-care",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Body, Symptoms & Medical Care",
+    "subtitle": "Body parts, clinics, exercise, and relaxation",
+    "description": "Talk about body parts, visiting doctors and nurses, coughing, working out at the gym, and relaxing.",
+    "slug": "hsk4-body-symptoms-and-care"
+  },
+  "classification": {
+    "primary_topic_id": "health-wellbeing",
+    "topic_ids": [
+      "health-wellbeing"
+    ],
+    "tags": [
+      "health",
+      "body",
+      "fitness"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Name body parts and physical traits: 鼻子, 肚子, 胳膊, 汗, 力气, 皮肤, and 全身.",
+    "Talk about medical care and symptoms: 打针, 大夫, 护士, 咳, and 咳嗽.",
+    "Discuss fitness and self-care: 放松, 健身, 健身房, and 理发."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "么": "Characters:么",
+    "乐": "Characters:乐",
+    "也": "Characters:也",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "亮": "Characters:亮",
+    "人": "Characters:人",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "休": "Characters:休",
+    "会": "Characters:会",
+    "伤": "Characters:伤",
+    "但": "Characters:但",
+    "体": "Characters:体",
+    "你": "Characters:你",
+    "保": "Characters:保",
+    "停": "Characters:停",
+    "健": "Characters:健",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "再": "Characters:再",
+    "冒": "Characters:冒",
+    "冬": "Characters:冬",
+    "准": "Characters:准",
+    "凉": "Characters:凉",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "别": "Characters:别",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "办": "Characters:办",
+    "动": "Characters:动",
+    "勉": "Characters:勉",
+    "医": "Characters:医",
+    "去": "Characters:去",
+    "友": "Characters:友",
+    "反": "Characters:反",
+    "发": "Characters:发",
+    "受": "Characters:受",
+    "只": "Characters:只",
+    "吃": "Characters:吃",
+    "后": "Characters:后",
+    "吓": "Characters:吓",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "咳": "Characters:咳",
+    "哪": "Characters:哪",
+    "喜": "Characters:喜",
+    "喝": "Characters:喝",
+    "嗽": "Characters:嗽",
+    "回": "Characters:回",
+    "园": "Characters:园",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "坐": "Characters:坐",
+    "士": "Characters:士",
+    "备": "Characters:备",
+    "复": "Characters:复",
+    "夏": "Characters:夏",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "夫": "Characters:夫",
+    "头": "Characters:头",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妈": "Characters:妈",
+    "妹": "Characters:妹",
+    "始": "Characters:始",
+    "子": "Characters:子",
+    "孩": "Characters:孩",
+    "完": "Characters:完",
+    "室": "Characters:室",
+    "家": "Characters:家",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "已": "Characters:已",
+    "常": "Characters:常",
+    "干": "Characters:干",
+    "年": "Characters:年",
+    "幸": "Characters:幸",
+    "开": "Characters:开",
+    "张": "Characters:张",
+    "强": "Characters:强",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "怎": "Characters:怎",
+    "急": "Characters:急",
+    "恢": "Characters:恢",
+    "息": "Characters:息",
+    "情": "Characters:情",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "慢": "Characters:慢",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "房": "Characters:房",
+    "打": "Characters:打",
+    "护": "Characters:护",
+    "拿": "Characters:拿",
+    "按": "Characters:按",
+    "提": "Characters:提",
+    "搬": "Characters:搬",
+    "放": "Characters:放",
+    "整": "Characters:整",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "暖": "Characters:暖",
+    "更": "Characters:更",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "服": "Characters:服",
+    "末": "Characters:末",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "松": "Characters:松",
+    "果": "Characters:果",
+    "柔": "Characters:柔",
+    "树": "Characters:树",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "正": "Characters:正",
+    "步": "Characters:步",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汗": "Characters:汗",
+    "没": "Characters:没",
+    "注": "Characters:注",
+    "洗": "Characters:洗",
+    "温": "Characters:温",
+    "满": "Characters:满",
+    "漂": "Characters:漂",
+    "澡": "Characters:澡",
+    "点": "Characters:点",
+    "炼": "Characters:炼",
+    "热": "Characters:热",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "特": "Characters:特",
+    "现": "Characters:现",
+    "班": "Characters:班",
+    "球": "Characters:球",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "疼": "Characters:疼",
+    "病": "Characters:病",
+    "痒": "Characters:痒",
+    "的": "Characters:的",
+    "皮": "Characters:皮",
+    "直": "Characters:直",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "秋": "Characters:秋",
+    "空": "Characters:空",
+    "等": "Characters:等",
+    "算": "Characters:算",
+    "箱": "Characters:箱",
+    "篮": "Characters:篮",
+    "紧": "Characters:紧",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "经": "Characters:经",
+    "给": "Characters:给",
+    "老": "Characters:老",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "肚": "Characters:肚",
+    "肤": "Characters:肤",
+    "胳": "Characters:胳",
+    "能": "Characters:能",
+    "膊": "Characters:膊",
+    "舒": "Characters:舒",
+    "药": "Characters:药",
+    "虽": "Characters:虽",
+    "要": "Characters:要",
+    "觉": "Characters:觉",
+    "让": "Characters:让",
+    "说": "Characters:说",
+    "赛": "Characters:赛",
+    "走": "Characters:走",
+    "赶": "Characters:赶",
+    "起": "Characters:起",
+    "跑": "Characters:跑",
+    "路": "Characters:路",
+    "身": "Characters:身",
+    "躲": "Characters:躲",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "通": "Characters:通",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "醒": "Characters:醒",
+    "里": "Characters:里",
+    "针": "Characters:针",
+    "锻": "Characters:锻",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "院": "Characters:院",
+    "非": "Characters:非",
+    "音": "Characters:音",
+    "顾": "Characters:顾",
+    "鼻": "Characters:鼻"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "First health and wellbeing lesson covering body parts, clinic visits, and gym routines.",
+      "focus": "Note 大夫 (dàifu, doctor, colloquial) vs. 医生 (yīshēng), and distinguish 理发 (get a haircut) from 健身 (work out)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1027",
+          "hanzi": "鼻子",
+          "pinyin": "bízi",
+          "meaning_en": "nose",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1027-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你鼻子怎么了？",
+              "pinyin": "Nǐ bízi zěnme le?",
+              "english": "What's wrong with your nose?",
+              "teaching_note": "Short Anki-focused spoken use of 鼻子; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1027-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他的鼻子很大。",
+              "pinyin": "Tā de bízi hěn dà.",
+              "english": "His nose is big.",
+              "teaching_note": "Plain descriptive or narrative use of 鼻子; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1027
+            }
+          ]
+        },
+        {
+          "id": "w-1122",
+          "hanzi": "打针",
+          "pinyin": "dǎzhēn",
+          "meaning_en": "get an injection",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1122-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "要打针吗？",
+              "pinyin": "Yào dǎzhēn ma?",
+              "english": "Do I need an injection?",
+              "teaching_note": "Short Anki-focused spoken use of 打针; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1122-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医生给生病的孩子打针。",
+              "pinyin": "Yīshēng gěi shēngbìng de háizi dǎzhēn.",
+              "english": "The doctor gave the sick child an injection.",
+              "teaching_note": "Plain descriptive or narrative use of 打针; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1122
+            }
+          ]
+        },
+        {
+          "id": "w-1131",
+          "hanzi": "大夫",
+          "pinyin": "dàifu",
+          "meaning_en": "doctor (colloquial)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1131-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "大夫在吗？",
+              "pinyin": "Dàifu zài ma?",
+              "english": "Is the doctor here?",
+              "teaching_note": "Short Anki-focused spoken use of 大夫; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1131-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "大夫让病人多休息。",
+              "pinyin": "Dàifu ràng bìngrén duō xiūxi.",
+              "english": "The doctor told the patient to rest more.",
+              "teaching_note": "Plain descriptive or narrative use of 大夫; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1131
+            }
+          ]
+        },
+        {
+          "id": "w-1170",
+          "hanzi": "肚子",
+          "pinyin": "dùzi",
+          "meaning_en": "belly; stomach",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1170-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "肚子疼吗？",
+              "pinyin": "Dùzi téng ma?",
+              "english": "Does your stomach hurt?",
+              "teaching_note": "Short Anki-focused spoken use of 肚子; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1170-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他吃了太多，肚子不舒服。",
+              "pinyin": "Tā chī le tài duō, dùzi bù shūfu.",
+              "english": "He ate too much and his stomach feels bad.",
+              "teaching_note": "Plain descriptive or narrative use of 肚子; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1170
+            }
+          ]
+        },
+        {
+          "id": "w-1198",
+          "hanzi": "放松",
+          "pinyin": "fàngsōng",
+          "meaning_en": "relax",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1198-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "放松一下吧！",
+              "pinyin": "Fàngsōng yíxià ba!",
+              "english": "Relax a little!",
+              "teaching_note": "Short Anki-focused spoken use of 放松; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1198-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "运动后他听音乐来放松。",
+              "pinyin": "Yùndòng hòu tā tīng yīnyuè lái fàngsōng.",
+              "english": "He listens to music to relax after exercise.",
+              "teaching_note": "Plain descriptive or narrative use of 放松; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1198
+            }
+          ]
+        },
+        {
+          "id": "w-1241",
+          "hanzi": "胳膊",
+          "pinyin": "gēbo",
+          "meaning_en": "arm",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1241-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "胳膊疼吗？",
+              "pinyin": "Gēbo téng ma?",
+              "english": "Does your arm hurt?",
+              "teaching_note": "Short Anki-focused spoken use of 胳膊; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1241-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他的胳膊受伤了。",
+              "pinyin": "Tā de gēbo shòushāng le.",
+              "english": "He injured his arm.",
+              "teaching_note": "Plain descriptive or narrative use of 胳膊; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1241
+            }
+          ]
+        },
+        {
+          "id": "w-1288",
+          "hanzi": "汗",
+          "pinyin": "hàn",
+          "meaning_en": "sweat",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1288-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "出了很多汗！",
+              "pinyin": "Chū le hěn duō hàn!",
+              "english": "I'm sweating a lot!",
+              "teaching_note": "Short Anki-focused spoken use of 汗; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1288-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "跑步以后他满头是汗。",
+              "pinyin": "Pǎobù yǐhòu tā mǎn tóu shì hàn.",
+              "english": "After running, he was covered in sweat.",
+              "teaching_note": "Plain descriptive or narrative use of 汗; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1288
+            }
+          ]
+        },
+        {
+          "id": "w-1301",
+          "hanzi": "护士",
+          "pinyin": "hùshi",
+          "meaning_en": "nurse",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1301-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "护士在哪里？",
+              "pinyin": "Hùshi zài nǎlǐ?",
+              "english": "Where's the nurse?",
+              "teaching_note": "Short Anki-focused spoken use of 护士; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1301-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "护士正在照顾病人。",
+              "pinyin": "Hùshi zhèngzài zhàogù bìngrén.",
+              "english": "The nurse is taking care of a patient.",
+              "teaching_note": "Plain descriptive or narrative use of 护士; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1301
+            }
+          ]
+        },
+        {
+          "id": "w-1353",
+          "hanzi": "健身",
+          "pinyin": "jiànshēn",
+          "meaning_en": "work out; exercise",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing",
+            "leisure-media"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1353-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "一起去健身吧！",
+              "pinyin": "Yìqǐ qù jiànshēn ba!",
+              "english": "Let's work out together!",
+              "teaching_note": "Short Anki-focused spoken use of 健身; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1353-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他每天早上都会健身。",
+              "pinyin": "Tā měi tiān zǎoshang dōu huì jiànshēn.",
+              "english": "He works out every morning.",
+              "teaching_note": "Plain descriptive or narrative use of 健身; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1353
+            }
+          ]
+        },
+        {
+          "id": "w-1354",
+          "hanzi": "健身房",
+          "pinyin": "jiànshēnfáng",
+          "meaning_en": "gym; fitness center",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing",
+            "leisure-media"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1354-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "健身房在哪儿？",
+              "pinyin": "Jiànshēnfáng zài nǎr?",
+              "english": "Where's the gym?",
+              "teaching_note": "Short Anki-focused spoken use of 健身房; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1354-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家健身房每天很早开门。",
+              "pinyin": "Zhè jiā jiànshēnfáng měi tiān hěn zǎo kāi mén.",
+              "english": "This gym opens early every day.",
+              "teaching_note": "Plain descriptive or narrative use of 健身房; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1354
+            }
+          ]
+        },
+        {
+          "id": "w-1427",
+          "hanzi": "咳",
+          "pinyin": "ké",
+          "meaning_en": "cough",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1427-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你怎么一直咳？",
+              "pinyin": "Nǐ zěnme yìzhí ké?",
+              "english": "Why do you keep coughing?",
+              "teaching_note": "Short Anki-focused spoken use of 咳; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1427-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他感冒后不停地咳。",
+              "pinyin": "Tā gǎnmào hòu bù tíng de ké.",
+              "english": "He has been coughing since his cold.",
+              "teaching_note": "Plain descriptive or narrative use of 咳; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1427
+            }
+          ]
+        },
+        {
+          "id": "w-1428",
+          "hanzi": "咳嗽",
+          "pinyin": "késou",
+          "meaning_en": "cough; coughing",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1428-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "咳嗽好点儿了吗？",
+              "pinyin": "Késou hǎo diǎn r le ma?",
+              "english": "Is your cough any better?",
+              "teaching_note": "Short Anki-focused spoken use of 咳嗽; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1428-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "孩子感冒了，一直咳嗽。",
+              "pinyin": "Háizi gǎnmào le, yìzhí késou.",
+              "english": "The child has a cold and keeps coughing.",
+              "teaching_note": "Plain descriptive or narrative use of 咳嗽; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1428
+            }
+          ]
+        },
+        {
+          "id": "w-1461",
+          "hanzi": "理发",
+          "pinyin": "lǐfà",
+          "meaning_en": "get a haircut",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1461-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你想去理发吗？",
+              "pinyin": "Nǐ xiǎng qù lǐfà ma?",
+              "english": "Do you want a haircut?",
+              "teaching_note": "Short Anki-focused spoken use of 理发; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1461-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他每个月去理发一次。",
+              "pinyin": "Tā měi ge yuè qù lǐfà yí cì.",
+              "english": "He gets a haircut once a month.",
+              "teaching_note": "Plain descriptive or narrative use of 理发; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1461
+            }
+          ]
+        },
+        {
+          "id": "w-1464",
+          "hanzi": "力气",
+          "pinyin": "lìqi",
+          "meaning_en": "strength; energy",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1464-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "没力气了。",
+              "pinyin": "Méi lìqi le.",
+              "english": "I'm out of energy.",
+              "teaching_note": "Short Anki-focused spoken use of 力气; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1464-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他太累了，没有力气走路。",
+              "pinyin": "Tā tài lèi le, méiyǒu lìqi zǒulù.",
+              "english": "He was so tired he had no strength to walk.",
+              "teaching_note": "Plain descriptive or narrative use of 力气; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1464
+            }
+          ]
+        },
+        {
+          "id": "w-1551",
+          "hanzi": "皮肤",
+          "pinyin": "pífū",
+          "meaning_en": "skin",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1551-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "皮肤不太好。",
+              "pinyin": "Pífū bú tài hǎo.",
+              "english": "The skin is not in very good condition.",
+              "teaching_note": "Short Anki-focused spoken use of 皮肤; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1551-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "夏天要注意保护皮肤。",
+              "pinyin": "Xiàtiān yào zhùyì bǎohù pífū.",
+              "english": "Protect your skin in summer.",
+              "teaching_note": "Plain descriptive or narrative use of 皮肤; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1551
+            }
+          ]
+        },
+        {
+          "id": "w-1602",
+          "hanzi": "全身",
+          "pinyin": "quánshēn",
+          "meaning_en": "whole body",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1602-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我全身都疼。",
+              "pinyin": "Wǒ quánshēn dōu téng.",
+              "english": "My whole body hurts.",
+              "teaching_note": "Short Anki-focused spoken use of 全身; editorial revision, not independently native-certified."
+            },
+            {
+              "id": "ex-1602-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "跑步以后他全身都是汗。",
+              "pinyin": "Pǎobù yǐhòu tā quánshēn dōu shì hàn.",
+              "english": "He was covered in sweat after running.",
+              "teaching_note": "Plain descriptive or narrative use of 全身; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1602
+            }
+          ]
+        },
+        {
+          "id": "w-0656",
+          "hanzi": "关于",
+          "pinyin": "guānyú",
+          "meaning_en": "about; regarding",
+          "primary_pos_id": "preposition",
+          "pos_ids": [
+            "preposition"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0656-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "关于这件事，你怎么想？",
+              "pinyin": "guānyú zhè jiàn shì, nǐ zěnme xiǎng?",
+              "english": "What do you think about this matter?",
+              "teaching_note": "Short everyday spoken use of 关于."
+            },
+            {
+              "id": "ex-0656-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "关于明天的比赛，我们已经准备好了。",
+              "pinyin": "guānyú míngtiān de bǐsài, wǒmen yǐjīng zhǔnbèi hǎo le.",
+              "english": "We are ready for tomorrow's match.",
+              "teaching_note": "Simple descriptive or narrative use of 关于."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 656
+            }
+          ]
+        },
+        {
+          "id": "w-0783",
+          "hanzi": "年级",
+          "pinyin": "niánjí",
+          "meaning_en": "school grade; year",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0783-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你上几年级？",
+              "pinyin": "nǐ shàng jǐ niánjí?",
+              "english": "What grade are you in?",
+              "teaching_note": "Short everyday spoken use of 年级."
+            },
+            {
+              "id": "ex-0783-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "妹妹今年上三年级。",
+              "pinyin": "mèimei jīnnián shàng sān niánjí.",
+              "english": "My younger sister is in third grade this year.",
+              "teaching_note": "Simple descriptive or narrative use of 年级."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 783
+            }
+          ]
+        },
+        {
+          "id": "w-0899",
+          "hanzi": "校园",
+          "pinyin": "xiàoyuán",
+          "meaning_en": "school campus",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0899-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "校园真漂亮！",
+              "pinyin": "xiàoyuán zhēn piàoliang!",
+              "english": "The campus is beautiful!",
+              "teaching_note": "Short everyday spoken use of 校园."
+            },
+            {
+              "id": "ex-0899-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "秋天，校园里的树非常漂亮。",
+              "pinyin": "qiūtiān, xiàoyuán lǐ de shù fēicháng piàoliang.",
+              "english": "In autumn, the trees on campus are especially beautiful.",
+              "teaching_note": "Simple descriptive or narrative use of 校园."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 899
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 鼻子 (bízi)",
+        "explanation": "鼻子 (bízi) means “nose” (noun).",
+        "example_id": "ex-1027-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 打针 (dǎzhēn)",
+        "explanation": "打针 (dǎzhēn) means “get an injection” (verb).",
+        "example_id": "ex-1122-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1027-1",
+      "ex-1122-1",
+      "ex-1131-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do doctors and nurses advise if you have a cough or upset stomach?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Don’t force yourself to exercise; rest well first and wait until you recover.",
+          "explanation": "Paragraph 2 says 先好好休息，等身体恢复了再去健身."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 健身房 or 放松 and 汗 or 力气.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在健身房锻炼一个小时虽然出了很多汗，但反而更有力气、更放松了。",
+          "explanation": "Use fitness and body vocabulary naturally."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which noun means \"nurse\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "大夫",
+              "pinyin": "dàifu",
+              "meaning_en": "doctor"
+            },
+            {
+              "id": "b",
+              "hanzi": "护士",
+              "pinyin": "hùshi",
+              "meaning_en": "nurse"
+            },
+            {
+              "id": "c",
+              "hanzi": "皮肤",
+              "pinyin": "pífū",
+              "meaning_en": "skin"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "护士 means nurse."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb means \"to get an injection\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "打针",
+              "pinyin": "dǎzhēn",
+              "meaning_en": "get an injection"
+            },
+            {
+              "id": "b",
+              "hanzi": "理发",
+              "pinyin": "lǐfà",
+              "meaning_en": "get a haircut"
+            },
+            {
+              "id": "c",
+              "hanzi": "咳嗽",
+              "pinyin": "késou",
+              "meaning_en": "cough"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "打针 means to get or give an injection."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which noun means \"strength / energy\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "力气",
+              "pinyin": "lìqi",
+              "meaning_en": "strength"
+            },
+            {
+              "id": "b",
+              "hanzi": "汗",
+              "pinyin": "hàn",
+              "meaning_en": "sweat"
+            },
+            {
+              "id": "c",
+              "hanzi": "全身",
+              "pinyin": "quánshēn",
+              "meaning_en": "whole body"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "力气 means physical strength or energy."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Recovering From a Cold and Going Back to the Gym",
+        "context_en": "Two friends talk about seeing a doctor for a cough and getting back to exercise.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "你前几天老咳嗽，鼻子也不通气，后来去医院看大夫了吗？",
+            "pinyin": "Nǐ qián jǐ tiān lǎo késou, bízi yě bù tōngqì, hòulái qù yīyuàn kàn dàifu le ma?",
+            "english": "You kept coughing a few days ago and had a stuffy nose—did you go to the hospital to see the doctor later?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "去了！大夫说只是小感冒，没打针，护士让我多喝水、好好放松休息。",
+            "pinyin": "Qù le! Dàifu shuō zhǐshì xiǎo gǎnmào, méi dǎzhēn, hùshi ràng wǒ duō hēshuǐ, hǎohāo fàngsōng xiūxi.",
+            "english": "I did! The doctor said it’s just a mild cold, no injection needed; the nurse told me to drink more water and relax and rest well."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "现在力气恢复得怎么样？今天还去健身房吗？",
+            "pinyin": "Xiànzài lìqi huīfù de zěnmeyàng? Jīntiān hái qù jiànshēnfáng ma?",
+            "english": "How is your strength recovering now? Are you still going to the gym today?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "不急，明天再去健身吧！今天先去理发，然后洗个热水澡，让全身和胳膊都暖和暖和。",
+            "pinyin": "Bù jí, míngtiān zài qù jiànshēn ba! Jīntiān xiān qù lǐfà, ránhòu xǐ ge rèshuǐzǎo, ràng quánshēn hé gēbo dōu nuǎnhuo nuǎnhuo.",
+            "english": "No rush, I’ll go work out tomorrow! Today I’ll get a haircut first, then take a hot shower to warm up my whole body and arms."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Describing symptoms and body parts with <Body Part> + 疼 / 不舒服",
+          "explanation_en": "Name the body part (鼻子, 肚子, 胳膊, 皮肤, 全身) followed by an adjective or verb like 疼, 痒, or 没力气.",
+          "pattern_hanzi": "<Body Part> + 有点儿 + <Symptom> / 没 + 力气",
+          "pattern_pinyin": "<Body Part> + yǒudiǎnr + <Symptom> / méi + lìqi",
+          "pattern_pseudo_translation": "<Body Part> + a bit + <Symptom> / have no + strength",
+          "examples": [
+            {
+              "hanzi": "今天搬完箱子，两条胳膊一点儿力气都没有了。",
+              "pinyin": "Jīntiān bān wán xiāngzi, liǎng tiáo gēbo yìdiǎnr lìqi dōu méiyǒu le.",
+              "english": "After moving boxes today, both of my arms have no strength left at all."
+            },
+            {
+              "hanzi": "冬天空气干，要注意保护皮肤，肚子也别着凉。",
+              "pinyin": "Dōngtiān kōngqì gān, yào zhùyì bǎohù pífū, dùzi yě bié zháoliáng.",
+              "english": "Winter air is dry, so pay attention to protecting your skin and don’t let your stomach catch a chill."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Talking about clinic visits and workouts",
+          "explanation_en": "Use 看大夫 (\"see the doctor\"), 打针 (\"get an injection\"), and 去健身房健身 (\"go to the gym to work out\").",
+          "pattern_hanzi": "去 + 医院 + 看大夫 / 去 + 健身房 + 健身",
+          "pattern_pinyin": "qù + yīyuàn + kàn dàifu / qù + jiànshēnfáng + jiànshēn",
+          "pattern_pseudo_translation": "go to + hospital + see doctor / go to + gym + work out",
+          "examples": [
+            {
+              "hanzi": "每次跑完步出一身汗，全身都觉得特别放松。",
+              "pinyin": "Měicì pǎowán bù chū yì shēn hàn, quánshēn dōu juéde tèbié fàngsōng.",
+              "english": "Every time I finish running and break a sweat, my whole body feels especially relaxed."
+            },
+            {
+              "hanzi": "小朋友一听说要打针，吓得直往妈妈身后躲。",
+              "pinyin": "Xiǎo péngyou yì tīngshuō yào dǎzhēn, xià de zhí wǎng māma shēnhòu duǒ.",
+              "english": "As soon as the little child heard about getting a shot, they hid right behind Mom."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 咳, 咳嗽, 汗, and 理发.",
+        "model": {
+          "hanzi": "他从昨天晚上开始咳个不停，得赶紧吃点儿药。",
+          "pinyin": "Tā cóng zuótiān wǎnshang kāishǐ ké ge bùtíng, děi gǎnjǐn chī diǎnr yào.",
+          "english": "He started coughing nonstop last night and needs to take some medicine right away."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say the nurse gently reminded everyone to take medicine on time.",
+            "model_answer": {
+              "hanzi": "护士温柔地提醒大家按时吃药。",
+              "pinyin": "Hùshi wēnróu de tíxǐng dàjiā ànshí chīyào.",
+              "english": "The nurse gently reminded everyone to take medicine on time."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say after playing basketball, he was covered in sweat.",
+            "model_answer": {
+              "hanzi": "打完篮球以后，他满头都是汗。",
+              "pinyin": "Dǎ wán lánqiú yǐhòu, tā mǎntóu dōu shì hàn.",
+              "english": "After playing basketball, his head was covered in sweat."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say your hair is getting long so you plan to get a haircut tomorrow.",
+            "model_answer": {
+              "hanzi": "头发长了，我打算明天去理发。",
+              "pinyin": "Tóufa cháng le, wǒ dǎsuàn míngtiān qù lǐfà.",
+              "english": "My hair has grown long, so I plan to get a haircut tomorrow."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Balanced Exercise After Work",
+        "paragraphs": [
+          {
+            "hanzi": "很多人在办公室坐了一整天，下班后会去健身房锻炼一小时。出点儿汗不仅能锻炼胳膊和全身的力气，还能让紧张的心情慢慢放松下来。",
+            "pinyin": "Hěn duō rén zài bàngōngshì zuò le yì zhěng tiān, xiàbān hòu huì qù jiànshēnfáng duànliàn yì xiǎoshí. Chū diǎnr hàn bùjǐn néng duànliàn gēbo hé quánshēn de lìqi, hái néng ràng jǐnzhāng de xīnqíng mànmàn fàngsōng xiàlái.",
+            "english": "Many people sit in an office all day and go to the gym to work out for an hour after work. Breaking a light sweat not only trains arm and full-body strength, it also helps a tense mood slowly relax."
+          },
+          {
+            "hanzi": "不过大夫和护士提醒大家，如果那天正好感冒咳嗽，或者觉得肚子不舒服，就别勉强运动，先好好休息，等身体恢复了再去健身。",
+            "pinyin": "Búguò dàifu hé hùshi tíxǐng dàjiā, rúguǒ nàtiān zhènghǎo gǎnmào késou, huòzhě juéde dùzi bù shūfu, jiù bié miǎnqiǎng yùndòng, xiān hǎohāo xiūxi, děng shēntǐ huīfù le zài qù jiànshēn.",
+            "english": "However, doctors and nurses remind everyone that if you happen to have a cold and cough or an upset stomach that day, don’t force yourself to exercise—rest well first and go back to working out after recovering."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What are two benefits of working out for an hour after sitting all day?",
+            "answer_en": "It trains arm and full-body strength and helps a tense mood relax."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "When should you avoid forcing yourself to exercise?",
+            "answer_en": "When you have a cold and cough or an upset stomach."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe how you relax or exercise using 健身房, 汗, and 放松.",
+          "model_answer": {
+            "hanzi": "周末我喜欢去健身房跑步，出一身汗以后全身都觉得很放松。",
+            "pinyin": "Zhōumò wǒ xǐhuan qù jiànshēnfáng pǎobù, chū yì shēn hàn yǐhòu quánshēn dōu juéde hěn fàngsōng.",
+            "english": "On weekends I like going to the gym to run; after breaking a sweat my whole body feels very relaxed."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Tell a short story about seeing a doctor using 大夫, 护士, or 咳嗽.",
+          "model_answer": {
+            "hanzi": "上周我一直咳嗽，去医院看了大夫，幸好不用打针，拿了药回家休息两天就好了。",
+            "pinyin": "Shàngzhōu wǒ yìzhí késou, qù yīyuàn kàn le dàifu, xìnghǎo bú yòng dǎzhēn, ná le yào huíjiā xiūxi liǎng tiān jiù hǎo le.",
+            "english": "Last week I kept coughing and saw a doctor at the hospital; luckily I didn’t need an injection and got better after resting two days with medicine."
+          }
+        }
+      ],
+      "common_pitfall": "大夫 is read dàifu (with neutral fu) when meaning \"doctor\", whereas dài fū is not used in Mandarin; also remember 咳 (ké) vs. 咳嗽 (késou, neutral second syllable).",
+      "pronunciation_focus": "鼻子 (bízi), 肚子 (dùzi), 胳膊 (gēbo), 护士 (hùshi), and 力气 (lìqi) all end in neutral tones.",
+      "review": {
+        "can_do": [
+          "Name body parts like 鼻子, 肚子, 胳膊, and 皮肤.",
+          "Talk about clinics and symptoms with 大夫, 护士, 打针, and 咳嗽.",
+          "Discuss fitness and self-care with 健身房, 放松, and 理发."
+        ],
+        "entry_ids": [
+          1027,
+          1122,
+          1131,
+          1170,
+          1198,
+          1241,
+          1288,
+          1301,
+          1353,
+          1354,
+          1427,
+          1428,
+          1461,
+          1464,
+          1551,
+          1602
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-body-symptoms-and-care--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-body-symptoms-and-care--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-body-symptoms-and-care--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-body-symptoms-and-care--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Describing symptoms and body parts with <Body Part> + 疼 / 不舒服",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-body-symptoms-and-care--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Talking about clinic visits and workouts",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-body-symptoms-and-care--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-body-symptoms-and-care--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say the nurse gently reminded everyone to take medicine on time.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-body-symptoms-and-care--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say after playing basketball, he was covered in sweat.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-body-symptoms-and-care--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say your hair is getting long so you plan to get a haircut tomorrow.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-body-symptoms-and-care--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-body-symptoms-and-care--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What are two benefits of working out for an hour after sitting all day?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-body-symptoms-and-care--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: When should you avoid forcing yourself to exercise?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-body-symptoms-and-care--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-body-symptoms-and-care--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe how you relax or exercise using 健身房, 汗, and 放松.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-body-symptoms-and-care--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Tell a short story about seeing a doctor using 大夫, 护士, or 咳嗽.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-body-symptoms-and-care--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-body-symptoms-and-care--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-body-symptoms-and-care--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-body-symptoms-and-care--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-body-symptoms-and-care--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-body-symptoms-and-care--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"nurse\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-body-symptoms-and-care--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to get an injection\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-body-symptoms-and-care--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"strength / energy\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-body-symptoms-and-care--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-body-symptoms-and-care--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

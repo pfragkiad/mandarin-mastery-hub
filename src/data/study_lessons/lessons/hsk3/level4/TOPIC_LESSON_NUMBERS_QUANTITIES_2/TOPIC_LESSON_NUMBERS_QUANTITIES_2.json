@@ -1,0 +1,1569 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-amounts-ratios-and-counts",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Amounts, Ratios & Counts",
+    "subtitle": "Weights, totals, ages, and literary classifiers",
+    "description": "Use weights (克, 千克), totals (共, 全部, 全都), age and headcount nouns (年龄, 人数), and classifiers like 棵, 篇, 片, and 期.",
+    "slug": "hsk4-amounts-ratios-and-counts"
+  },
+  "classification": {
+    "primary_topic_id": "numbers-quantities",
+    "topic_ids": [
+      "numbers-quantities"
+    ],
+    "tags": [
+      "weights",
+      "totals",
+      "classifiers"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Use weight and count words: 克, 千克, 两, 共, 够, 仅仅, and 俩.",
+    "Talk about totals and groups: 全部, 全都, 人数, and 年龄.",
+    "Use specialized classifiers: 棵, 篇, 片, 期, and verb 量."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "且": "Characters:且",
+    "业": "Characters:业",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "为": "Characters:为",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "二": "Characters:二",
+    "五": "Characters:五",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "任": "Characters:任",
+    "会": "Characters:会",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "俩": "Characters:俩",
+    "做": "Characters:做",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "克": "Characters:克",
+    "全": "Characters:全",
+    "八": "Characters:八",
+    "公": "Characters:公",
+    "共": "Characters:共",
+    "写": "Characters:写",
+    "决": "Characters:决",
+    "几": "Characters:几",
+    "分": "Characters:分",
+    "到": "Characters:到",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "包": "Characters:包",
+    "医": "Characters:医",
+    "十": "Characters:十",
+    "千": "Characters:千",
+    "午": "Characters:午",
+    "半": "Characters:半",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "友": "Characters:友",
+    "右": "Characters:右",
+    "叶": "Characters:叶",
+    "吃": "Characters:吃",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "品": "Characters:品",
+    "哪": "Characters:哪",
+    "商": "Characters:商",
+    "四": "Characters:四",
+    "回": "Characters:回",
+    "园": "Characters:园",
+    "在": "Characters:在",
+    "填": "Characters:填",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "好": "Characters:好",
+    "妹": "Characters:妹",
+    "姐": "Characters:姐",
+    "子": "Characters:子",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "岁": "Characters:岁",
+    "左": "Characters:左",
+    "市": "Characters:市",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "干": "Characters:干",
+    "年": "Characters:年",
+    "张": "Characters:张",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "念": "Characters:念",
+    "感": "Characters:感",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "所": "Characters:所",
+    "把": "Characters:把",
+    "报": "Characters:报",
+    "拿": "Characters:拿",
+    "数": "Characters:数",
+    "整": "Characters:整",
+    "文": "Characters:文",
+    "料": "Characters:料",
+    "斤": "Characters:斤",
+    "新": "Characters:新",
+    "时": "Characters:时",
+    "是": "Characters:是",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "期": "Characters:期",
+    "末": "Characters:末",
+    "本": "Characters:本",
+    "来": "Characters:来",
+    "果": "Characters:果",
+    "树": "Characters:树",
+    "校": "Characters:校",
+    "棵": "Characters:棵",
+    "植": "Characters:植",
+    "次": "Characters:次",
+    "比": "Characters:比",
+    "油": "Characters:油",
+    "活": "Characters:活",
+    "满": "Characters:满",
+    "片": "Characters:片",
+    "班": "Characters:班",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "百": "Characters:百",
+    "的": "Characters:的",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "知": "Characters:知",
+    "票": "Characters:票",
+    "种": "Characters:种",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "答": "Characters:答",
+    "篇": "Characters:篇",
+    "米": "Characters:米",
+    "粉": "Characters:粉",
+    "糕": "Characters:糕",
+    "糖": "Characters:糖",
+    "纪": "Characters:纪",
+    "组": "Characters:组",
+    "织": "Characters:织",
+    "给": "Characters:给",
+    "绿": "Characters:绿",
+    "翻": "Characters:翻",
+    "老": "Characters:老",
+    "而": "Characters:而",
+    "肯": "Characters:肯",
+    "苗": "Characters:苗",
+    "苹": "Characters:苹",
+    "茶": "Characters:茶",
+    "蛋": "Characters:蛋",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "觉": "Characters:觉",
+    "议": "Characters:议",
+    "译": "Characters:译",
+    "试": "Characters:试",
+    "请": "Characters:请",
+    "读": "Characters:读",
+    "课": "Characters:课",
+    "资": "Characters:资",
+    "赛": "Characters:赛",
+    "起": "Characters:起",
+    "超": "Characters:超",
+    "足": "Characters:足",
+    "身": "Characters:身",
+    "这": "Characters:这",
+    "道": "Characters:道",
+    "那": "Characters:那",
+    "郊": "Characters:郊",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "钟": "Characters:钟",
+    "钱": "Characters:钱",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "院": "Characters:院",
+    "需": "Characters:需",
+    "面": "Characters:面",
+    "题": "Characters:题",
+    "高": "Characters:高",
+    "黄": "Characters:黄",
+    "龄": "Characters:龄"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Metric weights, totalizers, and classifiers for trees, articles, slices, and terms.",
+      "focus": "Note 俩 (liǎ = 两个, no extra classifier after it!) and 仅仅 (\"only / merely\") before numbers."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1258",
+          "hanzi": "共",
+          "pinyin": "gòng",
+          "meaning_en": "in total; altogether",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1258-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "一共多少钱？",
+              "pinyin": "Yí gòng duōshao qián?",
+              "english": "How much altogether?",
+              "teaching_note": "Short Anki-focused spoken use of 共; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1258-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我们共买了十本书。",
+              "pinyin": "Wǒmen gòng mǎi le shí běn shū.",
+              "english": "We bought ten books in total.",
+              "teaching_note": "Plain descriptive or narrative use of 共; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1258
+            }
+          ]
+        },
+        {
+          "id": "w-1262",
+          "hanzi": "够",
+          "pinyin": "gòu",
+          "meaning_en": "enough; sufficient",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adverb"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1262-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "够了吗？",
+              "pinyin": "Gòu le ma?",
+              "english": "Is that enough?",
+              "teaching_note": "Short Anki-focused spoken use of 够; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1262-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这些钱够买一张票。",
+              "pinyin": "Zhèxiē qián gòu mǎi yì zhāng piào.",
+              "english": "This money is enough for one ticket.",
+              "teaching_note": "Plain descriptive or narrative use of 够; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1262
+            }
+          ]
+        },
+        {
+          "id": "w-1389",
+          "hanzi": "仅仅",
+          "pinyin": "jǐnjǐn",
+          "meaning_en": "only; merely",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1389-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "仅仅五分钟！",
+              "pinyin": "Jǐnjǐn wǔ fēnzhōng!",
+              "english": "Only five minutes!",
+              "teaching_note": "Short Anki-focused spoken use of 仅仅; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1389-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这次会议仅仅用了半小时。",
+              "pinyin": "Zhè cì huìyì jǐnjǐn yòng le bàn xiǎoshí.",
+              "english": "The meeting took only half an hour.",
+              "teaching_note": "Plain descriptive or narrative use of 仅仅; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1389
+            }
+          ]
+        },
+        {
+          "id": "w-1426",
+          "hanzi": "棵",
+          "pinyin": "kē",
+          "meaning_en": "classifier for trees",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1426-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这棵树真高！",
+              "pinyin": "Zhè kē shù zhēn gāo!",
+              "english": "This tree is really tall!",
+              "teaching_note": "Short Anki-focused spoken use of 棵; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1426-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "院子里有三棵大树。",
+              "pinyin": "Yuànzi lǐ yǒu sān kē dà shù.",
+              "english": "There are three large trees in the yard.",
+              "teaching_note": "Plain descriptive or narrative use of 棵; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1426
+            }
+          ]
+        },
+        {
+          "id": "w-1430",
+          "hanzi": "克",
+          "pinyin": "kè",
+          "meaning_en": "gram (weight unit)",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1430-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "要多少克？",
+              "pinyin": "Yào duōshao kè?",
+              "english": "How many grams?",
+              "teaching_note": "Short Anki-focused spoken use of 克; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1430-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这包糖有两百克。",
+              "pinyin": "Zhè bāo táng yǒu liǎng bǎi kè.",
+              "english": "This bag of sugar weighs 200 grams.",
+              "teaching_note": "Plain descriptive or narrative use of 克; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1430
+            }
+          ]
+        },
+        {
+          "id": "w-1468",
+          "hanzi": "俩",
+          "pinyin": "liǎ",
+          "meaning_en": "two people (colloquial)",
+          "primary_pos_id": "quantifier",
+          "pos_ids": [
+            "quantifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1468-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你们俩去哪儿？",
+              "pinyin": "Nǐmen liǎ qù nǎr?",
+              "english": "Where are you two going?",
+              "teaching_note": "Short Anki-focused spoken use of 俩; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1468-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们俩从小就是朋友。",
+              "pinyin": "Tāmen liǎ cóngxiǎo jiùshì péngyou.",
+              "english": "The two of them have been friends since childhood.",
+              "teaching_note": "Plain descriptive or narrative use of 俩; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1468
+            }
+          ]
+        },
+        {
+          "id": "w-1472",
+          "hanzi": "量",
+          "pinyin": "liáng",
+          "meaning_en": "measure; quantify",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1472-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "帮我量一下。",
+              "pinyin": "Bāng wǒ liáng yíxià.",
+              "english": "Help me measure it.",
+              "teaching_note": "Short Anki-focused spoken use of 量; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1472-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医生给孩子量了身高。",
+              "pinyin": "Yīshēng gěi háizi liáng le shēngāo.",
+              "english": "The doctor measured the child's height.",
+              "teaching_note": "Plain descriptive or narrative use of 量; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1472
+            }
+          ]
+        },
+        {
+          "id": "w-1473",
+          "hanzi": "两",
+          "pinyin": "liǎng",
+          "meaning_en": "classifier for weight; tael",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1473-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "买二两茶叶吧。",
+              "pinyin": "Mǎi èr liǎng cháyè ba.",
+              "english": "Let us buy 100 grams of tea leaves.",
+              "teaching_note": "Short Anki-focused spoken use of 两; editorial revision, not independently native-certified."
+            },
+            {
+              "id": "ex-1473-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这包茶叶重四两。",
+              "pinyin": "Zhè bāo cháyè zhòng sì liǎng.",
+              "english": "This packet of tea leaves weighs 200 grams.",
+              "teaching_note": "Plain written/descriptive use of 两; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1473
+            }
+          ]
+        },
+        {
+          "id": "w-1536",
+          "hanzi": "年龄",
+          "pinyin": "niánlíng",
+          "meaning_en": "age",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1536-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你知道他的年龄吗？",
+              "pinyin": "Nǐ zhīdào tā de niánlíng ma?",
+              "english": "Do you know his age?",
+              "teaching_note": "Short Anki-focused spoken use of 年龄; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1536-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "报名表上要填写年龄。",
+              "pinyin": "Bàomíng biǎo shàng yào tiánxiě niánlíng.",
+              "english": "You need to enter your age on the registration form.",
+              "teaching_note": "Plain descriptive or narrative use of 年龄; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1536
+            }
+          ]
+        },
+        {
+          "id": "w-1554",
+          "hanzi": "篇",
+          "pinyin": "piān",
+          "meaning_en": "piece of writing; measure word",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1554-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "读一篇文章吧！",
+              "pinyin": "Dú yì piān wénzhāng ba!",
+              "english": "Let's read an article!",
+              "teaching_note": "Short Anki-focused spoken use of 篇; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1554-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生写了一篇作文。",
+              "pinyin": "Xuéshēng xiě le yì piān zuòwén.",
+              "english": "The student wrote an essay.",
+              "teaching_note": "Plain descriptive or narrative use of 篇; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1554
+            }
+          ]
+        },
+        {
+          "id": "w-1555",
+          "hanzi": "片",
+          "pinyin": "piàn",
+          "meaning_en": "slice; piece",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1555-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "给我一片面包吧。",
+              "pinyin": "Gěi wǒ yí piàn miànbāo ba.",
+              "english": "Give me a slice of bread.",
+              "teaching_note": "Short Anki-focused spoken use of 片; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1555-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他吃了两片面包。",
+              "pinyin": "Tā chī le liǎng piàn miànbāo.",
+              "english": "He ate two slices of bread.",
+              "teaching_note": "Plain descriptive or narrative use of 片; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1555
+            }
+          ]
+        },
+        {
+          "id": "w-1564",
+          "hanzi": "期",
+          "pinyin": "qī",
+          "meaning_en": "period; term (classifier)",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1564-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "下期见！",
+              "pinyin": "Xià qī jiàn!",
+              "english": "See you next issue!",
+              "teaching_note": "Short Anki-focused spoken use of 期; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1564-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这门课分为三期。",
+              "pinyin": "Zhè mén kè fēnwéi sān qī.",
+              "english": "This course has three sessions.",
+              "teaching_note": "Plain descriptive or narrative use of 期; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1564
+            }
+          ]
+        },
+        {
+          "id": "w-1574",
+          "hanzi": "千克",
+          "pinyin": "qiānkè",
+          "meaning_en": "kilogram",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1574-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "要买几千克？",
+              "pinyin": "Yào mǎi jǐ qiānkè?",
+              "english": "How many kilograms do we need?",
+              "teaching_note": "Short Anki-focused spoken use of 千克; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1574-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这包米重五千克。",
+              "pinyin": "Zhè bāo mǐ zhòng wǔ qiānkè.",
+              "english": "This bag of rice weighs five kilograms.",
+              "teaching_note": "Plain descriptive or narrative use of 千克; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1574
+            }
+          ]
+        },
+        {
+          "id": "w-1599",
+          "hanzi": "全部",
+          "pinyin": "quánbù",
+          "meaning_en": "all; entire",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1599-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "全部完成了吗？",
+              "pinyin": "Quánbù wánchéng le ma?",
+              "english": "Is everything finished?",
+              "teaching_note": "Short Anki-focused spoken use of 全部; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1599-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师看了全部的作业。",
+              "pinyin": "Lǎoshī kàn le quánbù de zuòyè.",
+              "english": "The teacher checked all the homework.",
+              "teaching_note": "Plain descriptive or narrative use of 全部; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1599
+            }
+          ]
+        },
+        {
+          "id": "w-1600",
+          "hanzi": "全都",
+          "pinyin": "quándōu",
+          "meaning_en": "all; entirely",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1600-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他们全都来了。",
+              "pinyin": "Tāmen quándōu lái le.",
+              "english": "They all came.",
+              "teaching_note": "Short Anki-focused spoken use of 全都; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1600-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这几个问题我们全都回答了。",
+              "pinyin": "Zhè jǐ ge wèntí wǒmen quándōu huídá le.",
+              "english": "We answered all these questions.",
+              "teaching_note": "Plain descriptive or narrative use of 全都; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1600
+            }
+          ]
+        },
+        {
+          "id": "w-1611",
+          "hanzi": "人数",
+          "pinyin": "rénshù",
+          "meaning_en": "number of people",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1611-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "人数有多少？",
+              "pinyin": "Rénshù yǒu duōshao?",
+              "english": "How many people are there?",
+              "teaching_note": "Short Anki-focused spoken use of 人数; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1611-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "今天参加比赛的人数很多。",
+              "pinyin": "Jīntiān cānjiā bǐsài de rénshù hěn duō.",
+              "english": "Many people entered today's competition.",
+              "teaching_note": "Plain descriptive or narrative use of 人数; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1611
+            }
+          ]
+        },
+        {
+          "id": "w-0648",
+          "hanzi": "公斤",
+          "pinyin": "gōngjīn",
+          "meaning_en": "kilogram",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0648-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "苹果一公斤多少钱？",
+              "pinyin": "píngguǒ yì gōngjīn duōshao qián?",
+              "english": "How much is a kilo of apples?",
+              "teaching_note": "Short everyday spoken use of 公斤."
+            },
+            {
+              "id": "ex-0648-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他买了两公斤苹果。",
+              "pinyin": "tā mǎi le liǎng gōngjīn píngguǒ.",
+              "english": "He bought two kilograms of apples.",
+              "teaching_note": "Simple descriptive or narrative use of 公斤."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 648
+            }
+          ]
+        },
+        {
+          "id": "w-0716",
+          "hanzi": "斤",
+          "pinyin": "jīn",
+          "meaning_en": "jin; 500 grams (weight unit)",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0716-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "苹果一斤多少钱？",
+              "pinyin": "píngguǒ yì jīn duōshao qián?",
+              "english": "How much is a jin of apples?",
+              "teaching_note": "Short everyday spoken use of 斤."
+            },
+            {
+              "id": "ex-0716-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他买了两斤苹果。",
+              "pinyin": "tā mǎi le liǎng jīn píngguǒ.",
+              "english": "He bought one kilogram of apples.",
+              "teaching_note": "Simple descriptive or narrative use of 斤."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 716
+            }
+          ]
+        },
+        {
+          "id": "w-0925",
+          "hanzi": "一共",
+          "pinyin": "yígòng",
+          "meaning_en": "altogether; in total",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0925-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "一共多少钱？",
+              "pinyin": "yígòng duōshao qián?",
+              "english": "How much is it altogether?",
+              "teaching_note": "Short everyday spoken use of 一共."
+            },
+            {
+              "id": "ex-0925-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "班里一共有二十名学生。",
+              "pinyin": "bān lǐ yígòng yǒu èr shí míng xuéshēng.",
+              "english": "There are twenty students in the class in total.",
+              "teaching_note": "Simple descriptive or narrative use of 一共."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 925
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 共 (gòng)",
+        "explanation": "共 (gòng) means “in total; altogether” (adverb).",
+        "example_id": "ex-1258-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 够 (gòu)",
+        "explanation": "够 (gòu) means “enough; sufficient” (verb).",
+        "example_id": "ex-1262-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1258-1",
+      "ex-1262-1",
+      "ex-1389-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What was the age range of the students who joined the tree-planting event?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "From 18 to 25 years old.",
+          "explanation": "The first paragraph states 大家的年龄从十八岁到二十五岁不等."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 俩 and 全部 or 仅仅.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "我们俩仅仅用了两天就把全部文章翻译完了。",
+          "explanation": "Use 俩, 仅仅, and 全部 naturally."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which classifier is used for trees?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "篇",
+              "pinyin": "piān",
+              "meaning_en": "for articles"
+            },
+            {
+              "id": "b",
+              "hanzi": "棵",
+              "pinyin": "kē",
+              "meaning_en": "for trees"
+            },
+            {
+              "id": "c",
+              "hanzi": "片",
+              "pinyin": "piàn",
+              "meaning_en": "for slices"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "棵 is the classifier for trees and plants."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which word means \"the two of (people)\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "俩",
+              "pinyin": "liǎ",
+              "meaning_en": "two people"
+            },
+            {
+              "id": "b",
+              "hanzi": "共",
+              "pinyin": "gòng",
+              "meaning_en": "in total"
+            },
+            {
+              "id": "c",
+              "hanzi": "两",
+              "pinyin": "liǎng",
+              "meaning_en": "tael / two"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "俩 means two people (e.g. 我们俩)."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which adverb means \"only / merely\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "全都",
+              "pinyin": "quándōu",
+              "meaning_en": "all"
+            },
+            {
+              "id": "b",
+              "hanzi": "仅仅",
+              "pinyin": "jǐnjǐn",
+              "meaning_en": "only / merely"
+            },
+            {
+              "id": "c",
+              "hanzi": "够",
+              "pinyin": "gòu",
+              "meaning_en": "enough"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "仅仅 means only or merely."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Checking Recipes and Class Lists",
+        "context_en": "Two friends check baking weights and look at a club roster.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "做这个蛋糕需要五百克面粉和两片黄油，家里够吗？",
+            "pinyin": "Zuò zhège dàngāo xūyào wǔbǎi kè miànfěn hé liǎng piàn huángyóu, jiālǐ gòu ma?",
+            "english": "Making this cake needs 500 grams of flour and two slices of butter—do we have enough at home?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "面粉有一千克，肯定够！咱们俩一会儿一起量一下重量。",
+            "pinyin": "Miànfěn yǒu yì qiānkè, kěndìng gòu! Zánmen liǎ yíhuìr yìqǐ liáng yíxià zhòngliàng.",
+            "english": "We have one kilogram of flour, definitely enough! The two of us will weigh it together in a bit."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "好！对了，这期读书会报名人数一共有多少？",
+            "pinyin": "Hǎo! Duìle, zhè qī dúshūhuì bàomíng rénshù yígòng yǒu duōshao?",
+            "english": "Okay! By the way, how many people registered for this session of the reading club altogether?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "共二十人，年龄都在二十岁左右，而且全部交了读后感，一共二十篇文章。",
+            "pinyin": "Gòng èrshí rén, niánlíng dōu zài èrshí suì zuǒyòu, érqiě quánbù jiāo le dúhòugǎn, yígòng èrshí piān wénzhāng.",
+            "english": "Twenty people in total, all around age twenty, and all of them handed in reading notes—twenty articles altogether."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Colloquial \"two people\" with 俩",
+          "explanation_en": "俩 (liǎ) already means 两个 (\"two\"), so NEVER add 个 after 俩.",
+          "pattern_hanzi": "我们俩 / 他们俩 / 姐妹俩 + <Verb>",
+          "pattern_pinyin": "wǒmen liǎ / tāmen liǎ / jiěmèi liǎ + <Verb>",
+          "pattern_pseudo_translation": "we two / they two / sisters two + <Verb>",
+          "examples": [
+            {
+              "hanzi": "他们俩是大学时的好朋友。",
+              "pinyin": "Tāmen liǎ shì dàxué shí de hǎo péngyou.",
+              "english": "The two of them were good friends in university."
+            },
+            {
+              "hanzi": "这件事咱们俩商量一下就决定了。",
+              "pinyin": "Zhè jiàn shì zánmen liǎ shāngliang yíxià jiù juédìng le.",
+              "english": "The two of us can talk this over and decide."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Emphasizing totality with 全部 / 全都",
+          "explanation_en": "全部 (quánbù) can be a noun or adverb (\"all / entire\"); 全都 (quándōu) is an adverb placed before the verb.",
+          "pattern_hanzi": "<Noun> + 全部 / 全都 + <Verb>",
+          "pattern_pinyin": "<Noun> + quánbù / quándōu + <Verb>",
+          "pattern_pseudo_translation": "<Noun> + all / completely + <Verb>",
+          "examples": [
+            {
+              "hanzi": "所有的试题他全都答对了。",
+              "pinyin": "Suǒyǒu de shìtí tā quándōu dá duì le.",
+              "english": "He answered every single exam question correctly."
+            },
+            {
+              "hanzi": "我把全部资料都整理好了。",
+              "pinyin": "Wǒ bǎ quánbù zīliào dōu zhěnglǐ hǎo le.",
+              "english": "I have organized all of the materials."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice classifiers and \"only / merely\" with 仅仅.",
+        "model": {
+          "hanzi": "公园里种着一百多棵树，绿油油的一片。",
+          "pinyin": "Gōngyuán lǐ zhòng zhe yìbǎi duō kē shù, lǜyóuyóu de yí piàn.",
+          "english": "Over a hundred trees are planted in the park, a lush green expanse."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say he finished the task in only ten minutes.",
+            "model_answer": {
+              "hanzi": "他仅仅用了十分钟就完成了任务。",
+              "pinyin": "Tā jǐnjǐn yòng le shí fēnzhōng jiù wánchéng le rènwu.",
+              "english": "He finished the task using only ten minutes."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say please measure your height first.",
+            "model_answer": {
+              "hanzi": "请先量一下你的身高。",
+              "pinyin": "Qǐng xiān liáng yíxià nǐ de shēngāo.",
+              "english": "Please measure your height first."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say I wrote two articles this month.",
+            "model_answer": {
+              "hanzi": "这个月我一共写了两篇文章。",
+              "pinyin": "Zhège yuè wǒ yígòng xiě le liǎng piān wénzhāng.",
+              "english": "This month I wrote two articles in total."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Planting Trees in Spring",
+        "paragraphs": [
+          {
+            "hanzi": "上周末，学校组织学生去郊外植树。参加活动的人数共有一百多人，大家的年龄从十八岁到二十五岁不等。",
+            "pinyin": "Shàng zhōumò, xuéxiào zǔzhī xuéshēng qù jiāowài zhíshù. Cānjiā huódòng de rénshù gòng yǒu yìbǎi duō rén, dàjiā de niánlíng cóng shíbā suì dào èrshíwǔ suì bù děng.",
+            "english": "Last weekend, the school organized students to go plant trees in the suburbs. The total number of participants was over 100, with ages ranging from 18 to 25."
+          },
+          {
+            "hanzi": "同学们分成小组干活儿，仅仅一个上午，就把三百多棵小树苗全都种好了。看着那一大片新绿，大家心里都觉得很满足。",
+            "pinyin": "Tóngxuémen fēnchéng xiǎozǔ gànhuór, jǐnjǐn yí ge shàngwǔ, jiù bǎ sānbǎi duō kē xiǎo shùmiáo quándōu zhòng hǎo le. Kàn zhe nà yí dà piàn xīnlǜ, dàjiā xīnlǐ dōu juéde hěn mǎnzú.",
+            "english": "The students split into small groups to work, and in just one morning they planted all 300+ young saplings. Looking at that large expanse of fresh green, everyone felt very fulfilled."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "How many young trees did the students plant?",
+            "answer_en": "Over 300 young saplings."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "How long did it take them to plant all the trees?",
+            "answer_en": "Just one morning."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Talk about something you and a friend did using 俩.",
+          "model_answer": {
+            "hanzi": "周末我们俩一起去超市买了一千克苹果和两片面包。",
+            "pinyin": "Zhōumò wǒmen liǎ yìqǐ qù chāoshì mǎi le yì qiānkè píngguǒ hé liǎng piàn miànbāo.",
+            "english": "On the weekend the two of us went to the supermarket to buy a kilogram of apples and two slices of bread."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Describe a group event using 人数, 共, or 全都.",
+          "model_answer": {
+            "hanzi": "这次比赛参加人数共三十人，大家全都拿到了纪念品。",
+            "pinyin": "Zhè cì bǐsài cānjiā rénshù gòng sānshí rén, dàjiā quándōu nádào le jìniànpǐn.",
+            "english": "Thirty people in total joined this contest, and everyone got a souvenir."
+          }
+        }
+      ],
+      "common_pitfall": "量 as a verb (\"measure\" length/height/weight) is read liáng (second tone), whereas in 重量 / 数量 it is read liàng (fourth tone).",
+      "pronunciation_focus": "仅仅 (jǐnjǐn) shifts the first 仅 to rising jínjǐn; 年龄 (niánlíng) has two rising second tones.",
+      "review": {
+        "can_do": [
+          "Use 克, 千克, 棵, 篇, 片, and 期.",
+          "Use 俩, 仅仅, 共, 全部, and 全都.",
+          "Talk about age, headcount, and measuring."
+        ],
+        "entry_ids": [
+          1258,
+          1262,
+          1389,
+          1426,
+          1430,
+          1468,
+          1472,
+          1473,
+          1536,
+          1554,
+          1555,
+          1564,
+          1574,
+          1599,
+          1600,
+          1611
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-amounts-ratios-and-counts--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-amounts-ratios-and-counts--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-amounts-ratios-and-counts--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-amounts-ratios-and-counts--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Colloquial \"two people\" with 俩",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-amounts-ratios-and-counts--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Emphasizing totality with 全部 / 全都",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-amounts-ratios-and-counts--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-amounts-ratios-and-counts--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say he finished the task in only ten minutes.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-amounts-ratios-and-counts--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say please measure your height first.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-amounts-ratios-and-counts--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say I wrote two articles this month.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-amounts-ratios-and-counts--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-amounts-ratios-and-counts--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: How many young trees did the students plant?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-amounts-ratios-and-counts--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: How long did it take them to plant all the trees?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-amounts-ratios-and-counts--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-amounts-ratios-and-counts--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Talk about something you and a friend did using 俩.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-amounts-ratios-and-counts--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Describe a group event using 人数, 共, or 全都.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-amounts-ratios-and-counts--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-amounts-ratios-and-counts--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-amounts-ratios-and-counts--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-amounts-ratios-and-counts--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-amounts-ratios-and-counts--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-amounts-ratios-and-counts--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which classifier is used for trees?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-amounts-ratios-and-counts--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which word means \"the two of (people)\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-amounts-ratios-and-counts--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which adverb means \"only / merely\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-amounts-ratios-and-counts--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-amounts-ratios-and-counts--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

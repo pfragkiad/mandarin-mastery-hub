@@ -1,0 +1,1671 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-family-and-social-ties",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Marriage, Relatives & Social Ties",
+    "subtitle": "Parents, grandparents, siblings, love, and friendship",
+    "description": "Talk about parents, children, grandparents, relatives, love, compassion, and lasting friendship.",
+    "slug": "hsk4-family-and-social-ties"
+  },
+  "classification": {
+    "primary_topic_id": "family-relationships",
+    "topic_ids": [
+      "family-relationships"
+    ],
+    "tags": [
+      "family",
+      "relatives",
+      "friendship"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Use formal family terms: 父母, 父亲, 母亲, 家长, 家庭, 亲戚, 兄弟, 孙子, and 孙女.",
+    "Name paired relationships: 父子, 父女, 母子, 母女, and 儿童.",
+    "Express affection and bonds: 爱情, 爱心, 友情, and 友谊."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "不": "Characters:不",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "义": "Characters:义",
+    "之": "Characters:之",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "二": "Characters:二",
+    "亲": "Characters:亲",
+    "人": "Characters:人",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "们": "Characters:们",
+    "份": "Characters:份",
+    "会": "Characters:会",
+    "位": "Characters:位",
+    "体": "Characters:体",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "保": "Characters:保",
+    "信": "Characters:信",
+    "俩": "Characters:俩",
+    "候": "Characters:候",
+    "做": "Characters:做",
+    "儿": "Characters:儿",
+    "兄": "Characters:兄",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "几": "Characters:几",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "区": "Characters:区",
+    "医": "Characters:医",
+    "十": "Characters:十",
+    "卖": "Characters:卖",
+    "厚": "Characters:厚",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "友": "Characters:友",
+    "叔": "Characters:叔",
+    "吃": "Characters:吃",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "告": "Characters:告",
+    "呢": "Characters:呢",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "啊": "Characters:啊",
+    "园": "Characters:园",
+    "在": "Characters:在",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "女": "Characters:女",
+    "奶": "Characters:奶",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "妈": "Characters:妈",
+    "妹": "Characters:妹",
+    "姨": "Characters:姨",
+    "子": "Characters:子",
+    "孙": "Characters:孙",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "定": "Characters:定",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "居": "Characters:居",
+    "工": "Characters:工",
+    "己": "Characters:己",
+    "已": "Characters:已",
+    "师": "Characters:师",
+    "带": "Characters:带",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "年": "Characters:年",
+    "幸": "Characters:幸",
+    "应": "Characters:应",
+    "庭": "Characters:庭",
+    "开": "Characters:开",
+    "弟": "Characters:弟",
+    "张": "Characters:张",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "总": "Characters:总",
+    "您": "Characters:您",
+    "情": "Characters:情",
+    "惜": "Characters:惜",
+    "懂": "Characters:懂",
+    "我": "Characters:我",
+    "戚": "Characters:戚",
+    "打": "Characters:打",
+    "抱": "Characters:抱",
+    "拍": "Characters:拍",
+    "拜": "Characters:拜",
+    "持": "Characters:持",
+    "挂": "Characters:挂",
+    "支": "Characters:支",
+    "故": "Characters:故",
+    "教": "Characters:教",
+    "旅": "Characters:旅",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "末": "Characters:末",
+    "本": "Characters:本",
+    "来": "Characters:来",
+    "极": "Characters:极",
+    "林": "Characters:林",
+    "样": "Characters:样",
+    "正": "Characters:正",
+    "母": "Characters:母",
+    "每": "Characters:每",
+    "气": "Characters:气",
+    "氛": "Characters:氛",
+    "汉": "Characters:汉",
+    "沟": "Characters:沟",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "浪": "Characters:浪",
+    "深": "Characters:深",
+    "温": "Characters:温",
+    "照": "Characters:照",
+    "爱": "Characters:爱",
+    "父": "Characters:父",
+    "爷": "Characters:爷",
+    "爸": "Characters:爸",
+    "片": "Characters:片",
+    "猫": "Characters:猫",
+    "献": "Characters:献",
+    "玩": "Characters:玩",
+    "现": "Characters:现",
+    "珍": "Characters:珍",
+    "班": "Characters:班",
+    "球": "Characters:球",
+    "用": "Characters:用",
+    "的": "Characters:的",
+    "直": "Characters:直",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "福": "Characters:福",
+    "秋": "Characters:秋",
+    "童": "Characters:童",
+    "笑": "Characters:笑",
+    "系": "Characters:系",
+    "经": "Characters:经",
+    "老": "Characters:老",
+    "耍": "Characters:耍",
+    "聊": "Characters:聊",
+    "聚": "Characters:聚",
+    "能": "Characters:能",
+    "脸": "Characters:脸",
+    "自": "Characters:自",
+    "节": "Characters:节",
+    "苦": "Characters:苦",
+    "行": "Characters:行",
+    "街": "Characters:街",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "认": "Characters:认",
+    "让": "Characters:让",
+    "讲": "Characters:讲",
+    "识": "Characters:识",
+    "诉": "Characters:诉",
+    "该": "Characters:该",
+    "语": "Characters:语",
+    "谁": "Characters:谁",
+    "谊": "Characters:谊",
+    "贵": "Characters:贵",
+    "起": "Characters:起",
+    "足": "Characters:足",
+    "踢": "Characters:踢",
+    "身": "Characters:身",
+    "轻": "Characters:轻",
+    "辛": "Characters:辛",
+    "边": "Characters:边",
+    "过": "Characters:过",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "适": "Characters:适",
+    "通": "Characters:通",
+    "逛": "Characters:逛",
+    "那": "Characters:那",
+    "邻": "Characters:邻",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "长": "Characters:长",
+    "间": "Characters:间",
+    "阿": "Characters:阿",
+    "院": "Characters:院",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "顾": "Characters:顾",
+    "饭": "Characters:饭",
+    "馨": "Characters:馨"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Formal kinship terms, multi-generational family words, and emotional bond nouns.",
+      "focus": "Contrast conversational 爸爸/妈妈 with formal 父亲/母亲 and collective 父母/家长."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1002",
+          "hanzi": "爱情",
+          "pinyin": "àiqíng",
+          "meaning_en": "love; romance",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1002-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你相信爱情吗？",
+              "pinyin": "Nǐ xiāngxìn àiqíng ma?",
+              "english": "Do you believe in love?",
+              "teaching_note": "Short Anki-focused spoken use of 爱情; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1002-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这本书讲的是爱情。",
+              "pinyin": "Zhè běn shū jiǎng de shì àiqíng.",
+              "english": "This book is about love.",
+              "teaching_note": "Plain descriptive or narrative use of 爱情; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1002
+            }
+          ]
+        },
+        {
+          "id": "w-1003",
+          "hanzi": "爱心",
+          "pinyin": "àixīn",
+          "meaning_en": "kindness; compassion",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1003-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你真有爱心！",
+              "pinyin": "Nǐ zhēn yǒu àixīn!",
+              "english": "You are so caring!",
+              "teaching_note": "Short Anki-focused spoken use of 爱心; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1003-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她用爱心帮助孩子。",
+              "pinyin": "Tā yòng àixīn bāngzhù háizi.",
+              "english": "She helps children with compassion.",
+              "teaching_note": "Plain descriptive or narrative use of 爱心; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1003
+            }
+          ]
+        },
+        {
+          "id": "w-1183",
+          "hanzi": "儿童",
+          "pinyin": "értóng",
+          "meaning_en": "children",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1183-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "儿童能进来吗？",
+              "pinyin": "Értóng néng jìnlái ma?",
+              "english": "Can children come in?",
+              "teaching_note": "Short Anki-focused spoken use of 儿童; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1183-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个公园很适合儿童。",
+              "pinyin": "Zhège gōngyuán hěn shìhé értóng.",
+              "english": "This park is well suited to children.",
+              "teaching_note": "Plain descriptive or narrative use of 儿童; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1183
+            }
+          ]
+        },
+        {
+          "id": "w-1209",
+          "hanzi": "父母",
+          "pinyin": "fùmǔ",
+          "meaning_en": "parents",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1209-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "父母在家吗？",
+              "pinyin": "Fùmǔ zài jiā ma?",
+              "english": "Are your parents home?",
+              "teaching_note": "Short Anki-focused spoken use of 父母; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1209-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "父母很关心孩子的学习。",
+              "pinyin": "Fùmǔ hěn guānxīn háizi de xuéxí.",
+              "english": "Parents care about their children's studies.",
+              "teaching_note": "Plain descriptive or narrative use of 父母; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1209
+            }
+          ]
+        },
+        {
+          "id": "w-1210",
+          "hanzi": "父女",
+          "pinyin": "fùnǚ",
+          "meaning_en": "father and daughter",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1210-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他们是父女吗？",
+              "pinyin": "Tāmen shì fùnǚ ma?",
+              "english": "Are they father and daughter?",
+              "teaching_note": "Short Anki-focused spoken use of 父女; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1210-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这对父女一起去旅行。",
+              "pinyin": "Zhè duì fùnǚ yìqǐ qù lǚxíng.",
+              "english": "This father and daughter went traveling together.",
+              "teaching_note": "Plain descriptive or narrative use of 父女; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1210
+            }
+          ]
+        },
+        {
+          "id": "w-1211",
+          "hanzi": "父亲",
+          "pinyin": "fùqīn",
+          "meaning_en": "father",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1211-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "父亲今天在吗？",
+              "pinyin": "Fùqīn jīntiān zài ma?",
+              "english": "Is your father here today?",
+              "teaching_note": "Short Anki-focused spoken use of 父亲; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1211-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我的父亲每天早上去上班。",
+              "pinyin": "Wǒ de fùqīn měi tiān zǎoshang qù shàngbān.",
+              "english": "My father goes to work every morning.",
+              "teaching_note": "Plain descriptive or narrative use of 父亲; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1211
+            }
+          ]
+        },
+        {
+          "id": "w-1212",
+          "hanzi": "父子",
+          "pinyin": "fùzǐ",
+          "meaning_en": "father and son",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1212-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他们是父子吗？",
+              "pinyin": "Tāmen shì fùzǐ ma?",
+              "english": "Are they father and son?",
+              "teaching_note": "Short Anki-focused spoken use of 父子; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1212-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "父子两人一起做饭。",
+              "pinyin": "Fùzǐ liǎng rén yìqǐ zuò fàn.",
+              "english": "The father and son cook together.",
+              "teaching_note": "Plain descriptive or narrative use of 父子; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1212
+            }
+          ]
+        },
+        {
+          "id": "w-1342",
+          "hanzi": "家庭",
+          "pinyin": "jiātíng",
+          "meaning_en": "family; household",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1342-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你有自己的家庭吗？",
+              "pinyin": "Nǐ yǒu zìjǐ de jiātíng ma?",
+              "english": "Do you have a family of your own?",
+              "teaching_note": "Short Anki-focused spoken use of 家庭; editorial revision, not independently native-certified."
+            },
+            {
+              "id": "ex-1342-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "一个幸福的家庭很重要。",
+              "pinyin": "Yí ge xìngfú de jiātíng hěn zhòngyào.",
+              "english": "A happy family is important.",
+              "teaching_note": "Plain descriptive or narrative use of 家庭; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1342
+            }
+          ]
+        },
+        {
+          "id": "w-1344",
+          "hanzi": "家长",
+          "pinyin": "jiāzhǎng",
+          "meaning_en": "parent; guardian",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships",
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1344-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "家长都来了吗？",
+              "pinyin": "Jiāzhǎng dōu lái le ma?",
+              "english": "Have all the parents arrived?",
+              "teaching_note": "Short Anki-focused spoken use of 家长; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1344-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师今天和家长开会。",
+              "pinyin": "Lǎoshī jīntiān hé jiāzhǎng kāihuì.",
+              "english": "The teacher met with parents today.",
+              "teaching_note": "Plain descriptive or narrative use of 家长; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1344
+            }
+          ]
+        },
+        {
+          "id": "w-1514",
+          "hanzi": "母女",
+          "pinyin": "mǔnǚ",
+          "meaning_en": "mother and daughter",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1514-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "她们是母女吗？",
+              "pinyin": "Tāmen shì mǔnǚ ma?",
+              "english": "Are they mother and daughter?",
+              "teaching_note": "Short Anki-focused spoken use of 母女; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1514-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "母女两人一起做了晚饭。",
+              "pinyin": "Mǔnǚ liǎng rén yìqǐ zuò le wǎnfàn.",
+              "english": "The mother and daughter cooked dinner together.",
+              "teaching_note": "Plain descriptive or narrative use of 母女; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1514
+            }
+          ]
+        },
+        {
+          "id": "w-1515",
+          "hanzi": "母亲",
+          "pinyin": "mǔqīn",
+          "meaning_en": "mother",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1515-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你母亲身体好吗？",
+              "pinyin": "Nǐ mǔqīn shēntǐ hǎo ma?",
+              "english": "Is your mother in good health?",
+              "teaching_note": "Short Anki-focused spoken use of 母亲; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1515-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他的母亲是一名教师。",
+              "pinyin": "Tā de mǔqīn shì yì míng jiàoshī.",
+              "english": "His mother is a teacher.",
+              "teaching_note": "Plain descriptive or narrative use of 母亲; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1515
+            }
+          ]
+        },
+        {
+          "id": "w-1516",
+          "hanzi": "母子",
+          "pinyin": "mǔzǐ",
+          "meaning_en": "mother and son",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1516-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这对母子是谁？",
+              "pinyin": "Zhè duì mǔzǐ shì shéi?",
+              "english": "Who are this mother and son?",
+              "teaching_note": "Short Anki-focused spoken use of 母子; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1516-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "母子俩每天一起吃早饭。",
+              "pinyin": "Mǔzǐ liǎ měi tiān yìqǐ chī zǎofàn.",
+              "english": "The mother and son have breakfast together daily.",
+              "teaching_note": "Plain descriptive or narrative use of 母子; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1516
+            }
+          ]
+        },
+        {
+          "id": "w-1584",
+          "hanzi": "亲戚",
+          "pinyin": "qīnqi",
+          "meaning_en": "relative; family relation",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1584-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "亲戚来了吗？",
+              "pinyin": "Qīnqi lái le ma?",
+              "english": "Have the relatives arrived?",
+              "teaching_note": "Short Anki-focused spoken use of 亲戚; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1584-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "过年时很多亲戚来我家。",
+              "pinyin": "Guònián shí hěn duō qīnqi lái wǒ jiā.",
+              "english": "Many relatives visit my home at New Year.",
+              "teaching_note": "Plain descriptive or narrative use of 亲戚; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1584
+            }
+          ]
+        },
+        {
+          "id": "w-1711",
+          "hanzi": "孙女",
+          "pinyin": "sūnnǚ",
+          "meaning_en": "granddaughter",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1711-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是你孙女吗？",
+              "pinyin": "Zhè shì nǐ sūnnǚ ma?",
+              "english": "Is this your granddaughter?",
+              "teaching_note": "Short Anki-focused spoken use of 孙女; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1711-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他的孙女今年上小学。",
+              "pinyin": "Tā de sūnnǚ jīnnián shàng xiǎoxué.",
+              "english": "His granddaughter started primary school this year.",
+              "teaching_note": "Plain descriptive or narrative use of 孙女; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1711
+            }
+          ]
+        },
+        {
+          "id": "w-1712",
+          "hanzi": "孙子",
+          "pinyin": "sūnzi",
+          "meaning_en": "grandson",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1712-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你孙子多大了？",
+              "pinyin": "Nǐ sūnzi duō dà le?",
+              "english": "How old is your grandson?",
+              "teaching_note": "Short Anki-focused spoken use of 孙子; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1712-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她的孙子正在学习汉语。",
+              "pinyin": "Tā de sūnzi zhèngzài xuéxí Hànyǔ.",
+              "english": "Her grandson is learning Chinese.",
+              "teaching_note": "Plain descriptive or narrative use of 孙子; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1712
+            }
+          ]
+        },
+        {
+          "id": "w-1832",
+          "hanzi": "兄弟",
+          "pinyin": "xiōngdì",
+          "meaning_en": "brothers; siblings",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1832-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你们是兄弟吗？",
+              "pinyin": "Nǐmen shì xiōngdì ma?",
+              "english": "Are you two brothers?",
+              "teaching_note": "Short Anki-focused spoken use of 兄弟; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1832-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们兄弟俩经常一起打球。",
+              "pinyin": "Tāmen xiōngdì liǎ jīngcháng yìqǐ dǎ qiú.",
+              "english": "The two brothers often play ball together.",
+              "teaching_note": "Plain written/descriptive use of 兄弟; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1832
+            }
+          ]
+        },
+        {
+          "id": "w-1890",
+          "hanzi": "友情",
+          "pinyin": "yǒuqíng",
+          "meaning_en": "friendship; affection between friends",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1890-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "友情很重要。",
+              "pinyin": "Yǒuqíng hěn zhòngyào.",
+              "english": "Friendship matters.",
+              "teaching_note": "Short Anki-focused spoken use of 友情; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1890-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "多年的友情让他们很开心。",
+              "pinyin": "Duō nián de yǒuqíng ràng tāmen hěn kāixīn.",
+              "english": "Years of friendship make them happy.",
+              "teaching_note": "Plain descriptive or narrative use of 友情; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1890
+            }
+          ]
+        },
+        {
+          "id": "w-1891",
+          "hanzi": "友谊",
+          "pinyin": "yǒuyì",
+          "meaning_en": "friendship; lasting friendship",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1891-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们的友谊很深。",
+              "pinyin": "Wǒmen de yǒuyì hěn shēn.",
+              "english": "Our friendship is deep.",
+              "teaching_note": "Short Anki-focused spoken use of 友谊; editorial revision, not independently native-certified."
+            },
+            {
+              "id": "ex-1891-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这份友谊已经有十年了。",
+              "pinyin": "Zhè fèn yǒuyì yǐjīng yǒu shí nián le.",
+              "english": "This friendship has lasted ten years.",
+              "teaching_note": "Plain descriptive or narrative use of 友谊; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1891
+            }
+          ]
+        },
+        {
+          "id": "w-0501",
+          "hanzi": "阿姨",
+          "pinyin": "āyí",
+          "meaning_en": "auntie; aunt; woman addressed politely",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0501-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "阿姨，您好！",
+              "pinyin": "āyí, nín hǎo!",
+              "english": "Hello, auntie!",
+              "teaching_note": "Short everyday spoken use of 阿姨."
+            },
+            {
+              "id": "ex-0501-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "阿姨今天来我家做客。",
+              "pinyin": "āyí jīntiān lái wǒ jiā zuòkè.",
+              "english": "My aunt is visiting our home today.",
+              "teaching_note": "Simple descriptive or narrative use of 阿姨."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 501
+            }
+          ]
+        },
+        {
+          "id": "w-0758",
+          "hanzi": "邻居",
+          "pinyin": "línjū",
+          "meaning_en": "neighbor",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0758-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你认识邻居吗？",
+              "pinyin": "nǐ rènshi línjū ma?",
+              "english": "Do you know your neighbors?",
+              "teaching_note": "Short everyday spoken use of 邻居."
+            },
+            {
+              "id": "ex-0758-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我们的邻居人很好。",
+              "pinyin": "wǒmen de línjū rén hěn hǎo.",
+              "english": "Our neighbors are very nice.",
+              "teaching_note": "Editorially revised for a cumulative HSK 1–3 vocabulary ceiling while preserving the intended headword sense."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 758
+            }
+          ]
+        },
+        {
+          "id": "w-0841",
+          "hanzi": "叔叔",
+          "pinyin": "shūshu",
+          "meaning_en": "uncle; younger male elder",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0841-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "叔叔来了！",
+              "pinyin": "shūshu lái le!",
+              "english": "Uncle is here!",
+              "teaching_note": "Short everyday spoken use of 叔叔."
+            },
+            {
+              "id": "ex-0841-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "叔叔在医院工作。",
+              "pinyin": "shūshu zài yīyuàn gōngzuò.",
+              "english": "My uncle works at the hospital.",
+              "teaching_note": "Simple descriptive or narrative use of 叔叔."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 841
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 爱情 (àiqíng)",
+        "explanation": "爱情 (àiqíng) means “love; romance” (noun).",
+        "example_id": "ex-1002-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 爱心 (àixīn)",
+        "explanation": "爱心 (àixīn) means “kindness; compassion” (noun).",
+        "example_id": "ex-1003-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1002-1",
+      "ex-1003-1",
+      "ex-1183-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "Why do the elders smile when watching the courtyard at Mid-Autumn?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They are watching their grandsons and granddaughters playing.",
+          "explanation": "The passage says 老人看着孙子和孙女在院子里玩耍."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 家庭 or 父母 and 友谊 or 爱心.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "父母从小就告诉我，要对别人有爱心，还要珍惜和朋友之间的友谊。",
+          "explanation": "Combine family and friendship vocabulary."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which word means \"relatives\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "亲戚",
+              "pinyin": "qīnqi",
+              "meaning_en": "relatives"
+            },
+            {
+              "id": "b",
+              "hanzi": "家长",
+              "pinyin": "jiāzhǎng",
+              "meaning_en": "parent/guardian"
+            },
+            {
+              "id": "c",
+              "hanzi": "兄弟",
+              "pinyin": "xiōngdì",
+              "meaning_en": "brothers"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "亲戚 means relatives."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which word means \"compassion / kindness\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "爱情",
+              "pinyin": "àiqíng",
+              "meaning_en": "romantic love"
+            },
+            {
+              "id": "b",
+              "hanzi": "爱心",
+              "pinyin": "àixīn",
+              "meaning_en": "kindness / compassion"
+            },
+            {
+              "id": "c",
+              "hanzi": "友情",
+              "pinyin": "yǒuqíng",
+              "meaning_en": "friendship"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "爱心 means kindness or compassion."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which word means \"granddaughter\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "孙子",
+              "pinyin": "sūnzi",
+              "meaning_en": "grandson"
+            },
+            {
+              "id": "b",
+              "hanzi": "孙女",
+              "pinyin": "sūnnǚ",
+              "meaning_en": "granddaughter"
+            },
+            {
+              "id": "c",
+              "hanzi": "母女",
+              "pinyin": "mǔnǚ",
+              "meaning_en": "mother and daughter"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "孙女 means granddaughter."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Looking at a Family Photo Album",
+        "context_en": "Two friends look at photos from a family reunion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "这张照片拍得真温馨！前面这对母女是你阿姨和表妹吗？",
+            "pinyin": "Zhè zhāng zhàopiàn pāi de zhēn wēnxīn! Qiánmiàn zhè duì mǔnǚ shì nǐ āyí hé biǎomèi ma?",
+            "english": "This photo looks so warm! Are this mother and daughter in front your aunt and cousin?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "对，后面还有我父母和几位亲戚。爷爷奶奶抱着小孙子和小孙女呢。",
+            "pinyin": "Duì, hòumiàn hái yǒu wǒ fùmǔ hé jǐ wèi qīnqi. Yéye nǎinai bào zhe xiǎo sūnzi hé xiǎo sūnnǚ ne.",
+            "english": "Yes, and behind them are my parents and several relatives. Grandpa and Grandma are holding their little grandson and granddaughter."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "你们家庭气氛真好！你父亲和母亲年轻时一定很有故事。",
+            "pinyin": "Nǐmen jiātíng qìfēn zhēn hǎo! Nǐ fùqīn hé mǔqīn niánqīng shí yídìng hěn yǒu gùshi.",
+            "english": "Your family atmosphere is wonderful! Your father and mother must have great stories from their youth."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是啊，他们不仅有深厚的爱情，还一直教我们兄弟要有爱心、珍惜友谊。",
+            "pinyin": "Shì a, tāmen bùjǐn yǒu shēnhòu de àiqíng, hái yìzhí jiāo wǒmen xiōngdì yào yǒu àixīn, zhēnxī yǒuyì.",
+            "english": "Yes, they not only share deep love, they’ve also taught us brothers to be kind-hearted and cherish friendship."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Referring to parent-child pairs",
+          "explanation_en": "Mandarin pairs 父/母 with 子/女 (父子, 父女, 母子, 母女) to refer to a parent and child together.",
+          "pattern_hanzi": "这对 + 父子 / 父女 / 母子 / 母女",
+          "pattern_pinyin": "zhè duì + fùzǐ / fùnǚ / mǔzǐ / mǔnǚ",
+          "pattern_pseudo_translation": "this pair of + father-son / father-daughter / mother-son / mother-daughter",
+          "examples": [
+            {
+              "hanzi": "那对父子周末常常一起去踢足球。",
+              "pinyin": "Nà duì fùzǐ zhōumò chángcháng yìqǐ qù tī zúqiú.",
+              "english": "That father and son often go play soccer together on weekends."
+            },
+            {
+              "hanzi": "母女俩一边逛街一边聊天儿，开心极了。",
+              "pinyin": "Mǔnǚ liǎ yìbiān guàngjiē yìbiān liáotiānr, kāixīn jíle.",
+              "english": "The mother and daughter chatted while shopping, extremely happy."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Showing kindness with 有爱心",
+          "explanation_en": "Use 很有爱心 (compassionate / kind-hearted) or 献爱心 (donate / do charity) for caring for others.",
+          "pattern_hanzi": "<Person> + 很 + 有爱心",
+          "pattern_pinyin": "<Person> + hěn + yǒu àixīn",
+          "pattern_pseudo_translation": "<Person> + very + has compassion",
+          "examples": [
+            {
+              "hanzi": "她很有爱心，经常照顾小区里的流浪猫。",
+              "pinyin": "Tā hěn yǒu àixīn, jīngcháng zhàogù xiǎoqū lǐ de liúlàng māo.",
+              "english": "She is very kind-hearted and often takes care of stray cats in the neighborhood."
+            },
+            {
+              "hanzi": "很多家长带着儿童参加爱心义卖活动。",
+              "pinyin": "Hěn duō jiāzhǎng dài zhe értóng cānjiā àixīn yìmài huódòng.",
+              "english": "Many parents brought their children to join the charity sale."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Talk about family, relatives, and friendship.",
+        "model": {
+          "hanzi": "我们两家的友谊已经保持二十多年了。",
+          "pinyin": "Wǒmen liǎng jiā de yǒuyì yǐjīng bǎochí èrshí duō nián le.",
+          "english": "The friendship between our two families has lasted over twenty years."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say parents should communicate more with their children.",
+            "model_answer": {
+              "hanzi": "父母应该多和孩子沟通。",
+              "pinyin": "Fùmǔ yīnggāi duō hé háizi gōutōng.",
+              "english": "Parents should communicate more with their children."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say during New Year we visit relatives.",
+            "model_answer": {
+              "hanzi": "过年的时候，我们去亲戚家拜年。",
+              "pinyin": "Guònián de shíhou, wǒmen qù qīnqi jiā bàinián.",
+              "english": "During New Year, we visit relatives’ homes."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say the two brothers are very close.",
+            "model_answer": {
+              "hanzi": "他们兄弟俩的关系一直很好。",
+              "pinyin": "Tāmen xiōngdì liǎ de guānxì yìzhí hěn hǎo.",
+              "english": "The relationship between the two brothers has always been great."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "A Warm Family Tradition",
+        "paragraphs": [
+          {
+            "hanzi": "每年中秋节，林家的亲戚都会聚在一起。老人看着孙子和孙女在院子里玩耍，脸上总是挂着笑容。",
+            "pinyin": "Měi nián Zhōngqiūjié, Lín jiā de qīnqi dōu huì jù zài yìqǐ. Lǎorén kàn zhe sūnzi hé sūnnǚ zài yuànzi lǐ wánshuǎ, liǎnshàng zǒngshì guà zhe xiàoróng.",
+            "english": "Every Mid-Autumn Festival, the Lin family’s relatives gather together. The elders watch their grandsons and granddaughters playing in the courtyard, always with smiles on their faces."
+          },
+          {
+            "hanzi": "在这样的家庭里长大，孩子们懂得了父母的辛苦，也学会了珍惜亲情和友情。",
+            "pinyin": "Zài zhèyàng de jiātíng lǐ zhǎngdà, háizimen dǒngde le fùmǔ de xīnkǔ, yě xuéhuì le zhēnxī qīnqíng hé yǒuqíng.",
+            "english": "Growing up in a family like this, the children came to understand their parents’ hard work and learned to cherish family affection and friendship."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "When do the Lin family’s relatives gather together?",
+            "answer_en": "Every Mid-Autumn Festival."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What did the children learn growing up in this family?",
+            "answer_en": "To understand their parents’ hard work and cherish family affection and friendship."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Talk about your family or relatives using 父母, 家庭, or 亲戚.",
+          "model_answer": {
+            "hanzi": "我有一个幸福的家庭，父母都很支持我的学习。",
+            "pinyin": "Wǒ yǒu yí ge xìngfú de jiātíng, fùmǔ dōu hěn zhīchí wǒ de xuéxí.",
+            "english": "I have a happy family; both my parents support my studies."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Describe a lasting friendship using 友情 or 友谊.",
+          "model_answer": {
+            "hanzi": "我和小学同学的友谊一直保持到现在，非常珍贵。",
+            "pinyin": "Wǒ hé xiǎoxué tóngxué de yǒuyì yìzhí bǎochí dào xiànzài, fēicháng zhēnguì.",
+            "english": "My friendship with my elementary school classmate has lasted until now and is very precious."
+          }
+        }
+      ],
+      "common_pitfall": "家长 specifically means a child’s parent or guardian in a school/education context (家长会 \"parent-teacher meeting\"), while 父母 means one’s mother and father.",
+      "pronunciation_focus": "亲戚 (qīnqi) and 孙子 (sūnzi) both end in neutral tones; 友谊 (yǒuyì) moves from third tone to fourth tone.",
+      "review": {
+        "can_do": [
+          "Use formal family terms like 父母, 父亲, 母亲, and 亲戚.",
+          "Name parent-child pairs like 父子 and 母女.",
+          "Talk about love, kindness, and friendship."
+        ],
+        "entry_ids": [
+          1002,
+          1003,
+          1183,
+          1209,
+          1210,
+          1211,
+          1212,
+          1342,
+          1344,
+          1514,
+          1515,
+          1516,
+          1584,
+          1711,
+          1712,
+          1832,
+          1890,
+          1891
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-family-and-social-ties--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-family-and-social-ties--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-family-and-social-ties--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-family-and-social-ties--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Referring to parent-child pairs",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-family-and-social-ties--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Showing kindness with 有爱心",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-family-and-social-ties--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-family-and-social-ties--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say parents should communicate more with their children.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-family-and-social-ties--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say during New Year we visit relatives.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-family-and-social-ties--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say the two brothers are very close.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-family-and-social-ties--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-family-and-social-ties--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: When do the Lin family’s relatives gather together?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-family-and-social-ties--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What did the children learn growing up in this family?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-family-and-social-ties--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-family-and-social-ties--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Talk about your family or relatives using 父母, 家庭, or 亲戚.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-family-and-social-ties--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Describe a lasting friendship using 友情 or 友谊.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-family-and-social-ties--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-family-and-social-ties--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-family-and-social-ties--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-family-and-social-ties--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-family-and-social-ties--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-family-and-social-ties--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which word means \"relatives\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-family-and-social-ties--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which word means \"compassion / kindness\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-family-and-social-ties--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which word means \"granddaughter\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-family-and-social-ties--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-family-and-social-ties--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

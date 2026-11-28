@@ -62,7 +62,7 @@ describe('topic-lesson words and Vocabulary records', () => {
       expect(hit?.simplified, `${s.id} ${item.hanzi}`).toBe(item.hanzi);
       checked++;
     }
-    expect(checked).toBe(1179); // 300 Level 1 + 274 Level 2 + 605 Level 3 lesson items
+    expect(checked).toBe(2359); // 300 Level 1 + 274 Level 2 + 605 Level 3 + 1180 Level 4 lesson items
   });
   it('all Level 1–3 word-card examples and recorded topic/subtopic IDs match the vocabulary', async () => {
     let checked = 0;
@@ -78,7 +78,7 @@ describe('topic-lesson words and Vocabulary records', () => {
         checked += item.examples.length;
       }
     }
-    expect(checked).toBe(2358);
+    expect(checked).toBe(4718);
   });
   it('点 #33 and 点 #336 stay separate records', () => {
     const a = syllabusEntryFor({ hanzi: '点', syllabus_refs: [{ curriculum_id: 'hsk3-2025', entry_id: 33 }] }, entries);
@@ -121,7 +121,7 @@ describe('course lessons on word cards', () => {
     const at = (n: number) => wordLessonPlacements(courses, level2.find(w => w.entry!.hsk_index === n)!.entry!)[0]?.placement.lesson.id;
     expect(at(302)).toBe('topic-sports-games-and-hobbies'); // 爱好
     expect(at(313)).toBe('topic-asking-for-help-and-making-introductions'); // 不好意思, a syllabus phrase
-    expect(courses.find(c => c.id === 'hsk3-2025')!.sections.map(s => sectionPlacements(s).length)).toEqual([21, 25, 35]);
+    expect(courses.find(c => c.id === 'hsk3-2025')!.sections.map(s => sectionPlacements(s).length)).toEqual([21, 25, 35, 60]);
   });
   it('example phrases with their parent word\'s number, other editions and unnumbered words get no lessons', () => {
     expect(wordLessonPlacements(courses, word(82, { entryKind: 'phrase' }))).toEqual([]);

@@ -1,0 +1,1819 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-past-present-and-future",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Past, Present, Future & Dates",
+    "subtitle": "In time, on time, holidays, and life stages",
+    "description": "Talk about being on time or in time, winter break, holidays, future plans, and time expressions like 目前 and 当时.",
+    "slug": "hsk4-past-present-and-future"
+  },
+  "classification": {
+    "primary_topic_id": "time-calendar",
+    "topic_ids": [
+      "time-calendar"
+    ],
+    "tags": [
+      "time",
+      "punctuality",
+      "holidays"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Talk about punctuality and timing: 按时, 及时, 来得及, 来不及, 接着, and 秒.",
+    "Refer to past, present, and future: 当时, 目前, 将来, 今后, 年底, 末, 前后, and 此次.",
+    "Name breaks, daily life, and age stages: 寒假, 假日, 节假日, 到来, 老年, 平常, and 日常."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "业": "Characters:业",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "举": "Characters:举",
+    "久": "Characters:久",
+    "么": "Characters:么",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "份": "Characters:份",
+    "休": "Characters:休",
+    "会": "Characters:会",
+    "伴": "Characters:伴",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "保": "Characters:保",
+    "假": "Characters:假",
+    "做": "Characters:做",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "内": "Characters:内",
+    "再": "Characters:再",
+    "决": "Characters:决",
+    "况": "Characters:况",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "划": "Characters:划",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "剩": "Characters:剩",
+    "力": "Characters:力",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "努": "Characters:努",
+    "医": "Characters:医",
+    "十": "Characters:十",
+    "半": "Characters:半",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "及": "Characters:及",
+    "只": "Characters:只",
+    "司": "Characters:司",
+    "吃": "Characters:吃",
+    "合": "Characters:合",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "告": "Characters:告",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "哪": "Characters:哪",
+    "商": "Characters:商",
+    "回": "Characters:回",
+    "因": "Characters:因",
+    "园": "Characters:园",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坐": "Characters:坐",
+    "备": "Characters:备",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "好": "Characters:好",
+    "始": "Characters:始",
+    "学": "Characters:学",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "寒": "Characters:寒",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "山": "Characters:山",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "己": "Characters:己",
+    "已": "Characters:已",
+    "希": "Characters:希",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "幸": "Characters:幸",
+    "床": "Characters:床",
+    "应": "Characters:应",
+    "底": "Characters:底",
+    "开": "Characters:开",
+    "张": "Characters:张",
+    "当": "Characters:当",
+    "待": "Characters:待",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "忙": "Characters:忙",
+    "快": "Characters:快",
+    "怎": "Characters:怎",
+    "急": "Characters:急",
+    "总": "Characters:总",
+    "息": "Characters:息",
+    "情": "Characters:情",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "慢": "Characters:慢",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "打": "Characters:打",
+    "把": "Characters:把",
+    "报": "Characters:报",
+    "持": "Characters:持",
+    "按": "Characters:按",
+    "排": "Characters:排",
+    "接": "Characters:接",
+    "放": "Characters:放",
+    "新": "Characters:新",
+    "旅": "Characters:旅",
+    "日": "Characters:日",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "春": "Characters:春",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "更": "Characters:更",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "望": "Characters:望",
+    "期": "Characters:期",
+    "末": "Characters:末",
+    "本": "Characters:本",
+    "束": "Characters:束",
+    "来": "Characters:来",
+    "校": "Characters:校",
+    "次": "Characters:次",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "汉": "Characters:汉",
+    "没": "Characters:没",
+    "注": "Characters:注",
+    "活": "Characters:活",
+    "海": "Characters:海",
+    "消": "Characters:消",
+    "游": "Characters:游",
+    "点": "Characters:点",
+    "照": "Characters:照",
+    "玩": "Characters:玩",
+    "现": "Characters:现",
+    "班": "Characters:班",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "着": "Characters:着",
+    "离": "Characters:离",
+    "秒": "Characters:秒",
+    "站": "Characters:站",
+    "答": "Characters:答",
+    "算": "Characters:算",
+    "紧": "Characters:紧",
+    "终": "Characters:终",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "继": "Characters:继",
+    "续": "Characters:续",
+    "老": "Characters:老",
+    "考": "Characters:考",
+    "职": "Characters:职",
+    "肯": "Characters:肯",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "节": "Characters:节",
+    "要": "Characters:要",
+    "觉": "Characters:觉",
+    "解": "Characters:解",
+    "计": "Characters:计",
+    "诉": "Characters:诉",
+    "试": "Characters:试",
+    "该": "Characters:该",
+    "语": "Characters:语",
+    "请": "Characters:请",
+    "课": "Characters:课",
+    "赛": "Characters:赛",
+    "走": "Characters:走",
+    "赶": "Characters:赶",
+    "起": "Characters:起",
+    "车": "Characters:车",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "遇": "Characters:遇",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "铁": "Characters:铁",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "院": "Characters:院",
+    "陪": "Characters:陪",
+    "需": "Characters:需",
+    "面": "Characters:面",
+    "顾": "Characters:顾",
+    "题": "Characters:题",
+    "饭": "Characters:饭"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "HSK 4 time nouns, timing complements, and punctuality adverbs.",
+      "focus": "Use 来得及 (\"there is still time / can make it\") vs. 来不及 (\"too late / can’t make it\")."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1007",
+          "hanzi": "按时",
+          "pinyin": "ànshí",
+          "meaning_en": "on time",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1007-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你按时到了！",
+              "pinyin": "Nǐ ànshí dào le!",
+              "english": "You arrived on time!",
+              "teaching_note": "Short Anki-focused spoken use of 按时; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1007-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生应该按时上课。",
+              "pinyin": "Xuéshēng yīnggāi ànshí shàngkè.",
+              "english": "Students should attend class on time.",
+              "teaching_note": "Plain descriptive or narrative use of 按时; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1007
+            }
+          ]
+        },
+        {
+          "id": "w-1100",
+          "hanzi": "此次",
+          "pinyin": "cǐ cì",
+          "meaning_en": "this time",
+          "primary_pos_id": "fixed-expression",
+          "pos_ids": [
+            "fixed-expression"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1100-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "此次比赛你参加吗？",
+              "pinyin": "Cǐ cì bǐsài nǐ cānjiā ma?",
+              "english": "Will you take part in this competition?",
+              "teaching_note": "Short Anki-focused spoken use of 此次; editorial revision, not independently native-certified."
+            },
+            {
+              "id": "ex-1100-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "此次比赛有很多学生参加。",
+              "pinyin": "Cǐ cì bǐsài yǒu hěn duō xuéshēng cānjiā.",
+              "english": "Many students participated in this competition.",
+              "teaching_note": "Plain descriptive or narrative use of 此次; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1100
+            }
+          ]
+        },
+        {
+          "id": "w-1136",
+          "hanzi": "当时",
+          "pinyin": "dāngshí",
+          "meaning_en": "at that time",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1136-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "当时你在哪里？",
+              "pinyin": "Dāngshí nǐ zài nǎlǐ?",
+              "english": "Where were you then?",
+              "teaching_note": "Short Anki-focused spoken use of 当时; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1136-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "当时大家都很紧张。",
+              "pinyin": "Dāngshí dàjiā dōu hěn jǐnzhāng.",
+              "english": "Everyone was nervous at that time.",
+              "teaching_note": "Plain descriptive or narrative use of 当时; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1136
+            }
+          ]
+        },
+        {
+          "id": "w-1140",
+          "hanzi": "到来",
+          "pinyin": "dàolái",
+          "meaning_en": "arrival; coming",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1140-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "春天快到来了。",
+              "pinyin": "Chūntiān kuài dàolái le.",
+              "english": "Spring is almost here.",
+              "teaching_note": "Short Anki-focused spoken use of 到来; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1140-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我们期待假期的到来。",
+              "pinyin": "Wǒmen qī dāi jiàqī de dàolái.",
+              "english": "We look forward to the holiday's arrival.",
+              "teaching_note": "Plain descriptive or narrative use of 到来; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1140
+            }
+          ]
+        },
+        {
+          "id": "w-1285",
+          "hanzi": "寒假",
+          "pinyin": "hánjià",
+          "meaning_en": "winter vacation",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1285-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "寒假去哪儿？",
+              "pinyin": "Hánjià qù nǎr?",
+              "english": "Where are you going for winter break?",
+              "teaching_note": "Short Anki-focused spoken use of 寒假; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1285-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生们寒假回家休息。",
+              "pinyin": "Xuéshēng men hánjià huí jiā xiūxi.",
+              "english": "Students go home to rest during winter break.",
+              "teaching_note": "Plain descriptive or narrative use of 寒假; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1285
+            }
+          ]
+        },
+        {
+          "id": "w-1325",
+          "hanzi": "及时",
+          "pinyin": "jíshí",
+          "meaning_en": "in time; promptly",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "adverb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1325-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "及时告诉我！",
+              "pinyin": "Jíshí gàosu wǒ!",
+              "english": "Tell me promptly!",
+              "teaching_note": "Short Anki-focused spoken use of 及时; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1325-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他及时到了医院。",
+              "pinyin": "Tā jíshí dào le yīyuàn.",
+              "english": "He arrived at the hospital in time.",
+              "teaching_note": "Plain descriptive or narrative use of 及时; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1325
+            }
+          ]
+        },
+        {
+          "id": "w-1348",
+          "hanzi": "假日",
+          "pinyin": "jiàrì",
+          "meaning_en": "holiday; day off",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1348-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "假日有什么安排？",
+              "pinyin": "Jiàrì yǒu shénme ānpái?",
+              "english": "What are your holiday plans?",
+              "teaching_note": "Short Anki-focused spoken use of 假日; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1348-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "假日里公园有很多游客。",
+              "pinyin": "Jiàrì lǐ gōngyuán yǒu hěn duō yóukè.",
+              "english": "The park has many visitors on holidays.",
+              "teaching_note": "Plain descriptive or narrative use of 假日; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1348
+            }
+          ]
+        },
+        {
+          "id": "w-1357",
+          "hanzi": "将来",
+          "pinyin": "jiānglái",
+          "meaning_en": "future",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1357-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "将来想做什么？",
+              "pinyin": "Jiānglái xiǎng zuò shénme?",
+              "english": "What do you want to do in the future?",
+              "teaching_note": "Short Anki-focused spoken use of 将来; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1357-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我将来想成为一名医生。",
+              "pinyin": "Wǒ jiānglái xiǎng chéngwéi yì míng yīshēng.",
+              "english": "I hope to become a doctor one day.",
+              "teaching_note": "Plain descriptive or narrative use of 将来; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1357
+            }
+          ]
+        },
+        {
+          "id": "w-1380",
+          "hanzi": "接着",
+          "pinyin": "jiēzhe",
+          "meaning_en": "then; following",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adverb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1380-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "接着做什么？",
+              "pinyin": "Jiēzhe zuò shénme?",
+              "english": "What do we do next?",
+              "teaching_note": "Short Anki-focused spoken use of 接着; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1380-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他先吃饭，接着去上课。",
+              "pinyin": "Tā xiān chī fàn, jiēzhe qù shàngkè.",
+              "english": "He eats first and then goes to class.",
+              "teaching_note": "Plain descriptive or narrative use of 接着; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1380
+            }
+          ]
+        },
+        {
+          "id": "w-1382",
+          "hanzi": "节假日",
+          "pinyin": "jiéjiàrì",
+          "meaning_en": "holidays; public holidays",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1382-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "节假日去哪儿玩？",
+              "pinyin": "Jiéjiàrì qù nǎr wán?",
+              "english": "Where do you go on holidays?",
+              "teaching_note": "Short Anki-focused spoken use of 节假日; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1382-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "节假日有很多人外出旅游。",
+              "pinyin": "Jiéjiàrì yǒu hěn duō rén wàichū lǚyóu.",
+              "english": "Many people travel during holidays.",
+              "teaching_note": "Plain descriptive or narrative use of 节假日; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1382
+            }
+          ]
+        },
+        {
+          "id": "w-1387",
+          "hanzi": "今后",
+          "pinyin": "jīnhòu",
+          "meaning_en": "from now on; hereafter",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1387-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今后你有什么计划？",
+              "pinyin": "Jīnhòu nǐ yǒu shénme jìhuà?",
+              "english": "What are your plans from now on?",
+              "teaching_note": "Short Anki-focused spoken use of 今后; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1387-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "今后我们会更加努力学习。",
+              "pinyin": "Jīnhòu wǒmen huì gèngjiā nǔlì xuéxí.",
+              "english": "From now on, we'll study even harder.",
+              "teaching_note": "Plain descriptive or narrative use of 今后; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1387
+            }
+          ]
+        },
+        {
+          "id": "w-1450",
+          "hanzi": "来不及",
+          "pinyin": "láibují",
+          "meaning_en": "too late; can't make it",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1450-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "来不及了！",
+              "pinyin": "Láibují le!",
+              "english": "It's too late!",
+              "teaching_note": "Short Anki-focused spoken use of 来不及; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1450-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他出门晚了，来不及赶车。",
+              "pinyin": "Tā chūmén wǎn le, láibují gǎn chē.",
+              "english": "He left late and couldn't catch the bus.",
+              "teaching_note": "Plain descriptive or narrative use of 来不及; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1450
+            }
+          ]
+        },
+        {
+          "id": "w-1451",
+          "hanzi": "来得及",
+          "pinyin": "láidejí",
+          "meaning_en": "in time; can make it",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1451-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "还来得及吗？",
+              "pinyin": "Huán láidejí ma?",
+              "english": "Is there still time?",
+              "teaching_note": "Short Anki-focused spoken use of 来得及; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1451-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "早点出门就来得及。",
+              "pinyin": "Zǎo diǎn chūmén jiù láidejí.",
+              "english": "If you leave early, you'll make it.",
+              "teaching_note": "Plain descriptive or narrative use of 来得及; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1451
+            }
+          ]
+        },
+        {
+          "id": "w-1457",
+          "hanzi": "老年",
+          "pinyin": "lǎonián",
+          "meaning_en": "old age; elderly",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1457-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "老年人需要照顾。",
+              "pinyin": "Lǎonián rén xūyào zhàogù.",
+              "english": "Older people need care.",
+              "teaching_note": "Short Anki-focused spoken use of 老年; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1457-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个公园有很多老年人。",
+              "pinyin": "Zhège gōngyuán yǒu hěn duō lǎonián rén.",
+              "english": "Many elderly people use this park.",
+              "teaching_note": "Plain descriptive or narrative use of 老年; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1457
+            }
+          ]
+        },
+        {
+          "id": "w-1511",
+          "hanzi": "秒",
+          "pinyin": "miǎo",
+          "meaning_en": "second (time unit)",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1511-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "只要三秒！",
+              "pinyin": "Zhǐyào sān miǎo!",
+              "english": "Just three seconds!",
+              "teaching_note": "Short Anki-focused spoken use of 秒; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1511-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他十秒内回答了问题。",
+              "pinyin": "Tā shí miǎo nèi huídá le wèntí.",
+              "english": "He answered the question within ten seconds.",
+              "teaching_note": "Plain descriptive or narrative use of 秒; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1511
+            }
+          ]
+        },
+        {
+          "id": "w-1513",
+          "hanzi": "末",
+          "pinyin": "mò",
+          "meaning_en": "end; last part",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1513-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "到月末了吗？",
+              "pinyin": "Dào yuè mò le ma?",
+              "english": "Is it the end of the month?",
+              "teaching_note": "Short Anki-focused spoken use of 末; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1513-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他在学期末参加考试。",
+              "pinyin": "Tā zài xuéqī mò cānjiā kǎoshì.",
+              "english": "He takes exams at the end of the semester.",
+              "teaching_note": "Plain descriptive or narrative use of 末; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1513
+            }
+          ]
+        },
+        {
+          "id": "w-1520",
+          "hanzi": "目前",
+          "pinyin": "mùqián",
+          "meaning_en": "at present; currently",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1520-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你目前在哪儿工作？",
+              "pinyin": "Nǐ mùqián zài nǎr gōngzuò?",
+              "english": "Where do you work at present?",
+              "teaching_note": "Short Anki-focused spoken use of 目前; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1520-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "目前没有新的消息。",
+              "pinyin": "Mùqián méiyǒu xīn de xiāoxi.",
+              "english": "There is no new information at present.",
+              "teaching_note": "Plain descriptive or narrative use of 目前; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1520
+            }
+          ]
+        },
+        {
+          "id": "w-1535",
+          "hanzi": "年底",
+          "pinyin": "niándǐ",
+          "meaning_en": "year-end",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1535-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "年底忙吗？",
+              "pinyin": "Niándǐ máng ma?",
+              "english": "Are you busy at year-end?",
+              "teaching_note": "Short Anki-focused spoken use of 年底; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1535-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公司计划在年底举办活动。",
+              "pinyin": "Gōngsī jìhuà zài niándǐ jǔbàn huódòng.",
+              "english": "The company plans to hold an event at year-end.",
+              "teaching_note": "Plain descriptive or narrative use of 年底; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1535
+            }
+          ]
+        },
+        {
+          "id": "w-1557",
+          "hanzi": "平常",
+          "pinyin": "píngcháng",
+          "meaning_en": "ordinary; usual",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1557-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你平常几点起床？",
+              "pinyin": "Nǐ píngcháng jǐ diǎn qǐchuáng?",
+              "english": "When do you usually get up?",
+              "teaching_note": "Short Anki-focused spoken use of 平常; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1557-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他平常坐地铁上班。",
+              "pinyin": "Tā píngcháng zuò dìtiě shàngbān.",
+              "english": "He usually takes the subway to work.",
+              "teaching_note": "Plain written/descriptive use of 平常; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1557
+            }
+          ]
+        },
+        {
+          "id": "w-1578",
+          "hanzi": "前后",
+          "pinyin": "qiánhòu",
+          "meaning_en": "before and after; around",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1578-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "前后需要多久？",
+              "pinyin": "Qiánhòu xūyào duō jiǔ?",
+              "english": "About how long will it take?",
+              "teaching_note": "Short Anki-focused spoken use of 前后; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1578-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他从开始到结束前后用了两小时。",
+              "pinyin": "Tā cóng kāishǐ dào jiéshù qiánhòu yòng le liǎng xiǎoshí.",
+              "english": "It took him two hours from start to finish.",
+              "teaching_note": "Plain descriptive or narrative use of 前后; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1578
+            }
+          ]
+        },
+        {
+          "id": "w-1618",
+          "hanzi": "日常",
+          "pinyin": "rìcháng",
+          "meaning_en": "daily; everyday",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1618-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "日常生活很忙吗？",
+              "pinyin": "Rìcháng shēnghuó hěn máng ma?",
+              "english": "Is daily life busy?",
+              "teaching_note": "Short Anki-focused spoken use of 日常; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1618-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "运动是他日常生活的一部分。",
+              "pinyin": "Yùndòng shì tā rìcháng shēnghuó de yí bùfen.",
+              "english": "Exercise is part of his daily life.",
+              "teaching_note": "Plain descriptive or narrative use of 日常; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1618
+            }
+          ]
+        },
+        {
+          "id": "w-0625",
+          "hanzi": "放假",
+          "pinyin": "fàngjià",
+          "meaning_en": "have a holiday; be on break",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0625-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们放假了！",
+              "pinyin": "wǒmen fàngjià le!",
+              "english": "Our holiday has started!",
+              "teaching_note": "Editorially revised for a cumulative HSK 1–3 vocabulary ceiling while preserving the intended headword sense."
+            },
+            {
+              "id": "ex-0625-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校下周开始放假。",
+              "pinyin": "xuéxiào xià zhōu kāishǐ fàngjià.",
+              "english": "The school break starts next week.",
+              "teaching_note": "Simple descriptive or narrative use of 放假."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 625
+            }
+          ]
+        },
+        {
+          "id": "w-0696",
+          "hanzi": "假期",
+          "pinyin": "jiàqī",
+          "meaning_en": "holiday; vacation",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0696-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "假期你去哪儿？",
+              "pinyin": "jiàqī nǐ qù nǎr?",
+              "english": "Where are you going on holiday?",
+              "teaching_note": "Short everyday spoken use of 假期."
+            },
+            {
+              "id": "ex-0696-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "假期我们有很多时间休息。",
+              "pinyin": "jiàqī wǒmen yǒu hěn duō shíjiān xiūxi.",
+              "english": "During the holiday, we have plenty of time to rest.",
+              "teaching_note": "Simple descriptive or narrative use of 假期."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 696
+            }
+          ]
+        },
+        {
+          "id": "w-0986",
+          "hanzi": "周末",
+          "pinyin": "zhōumò",
+          "meaning_en": "weekend",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0986-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "周末有时间吗？",
+              "pinyin": "zhōumò yǒu shíjiān ma?",
+              "english": "Do you have time this weekend?",
+              "teaching_note": "Editorially revised for a cumulative HSK 1–3 vocabulary ceiling while preserving the intended headword sense."
+            },
+            {
+              "id": "ex-0986-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我们周末常去公园运动。",
+              "pinyin": "wǒmen zhōumò cháng qù gōngyuán yùndòng.",
+              "english": "We often exercise in the park on weekends.",
+              "teaching_note": "Simple descriptive or narrative use of 周末."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 986
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 按时 (ànshí)",
+        "explanation": "按时 (ànshí) means “on time” (adverb).",
+        "example_id": "ex-1007-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 此次 (cǐ cì)",
+        "explanation": "此次 (cǐ cì) means “this time” (fixed-expression).",
+        "example_id": "ex-1100-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1007-1",
+      "ex-1100-1",
+      "ex-1136-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "When did Xiao Zhang review his year of work and study?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "At the end of last year (去年年底).",
+          "explanation": "The passage opens with 去年年底."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 目前 or 将来 and 来得及 or 按时.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "目前我还来得及按时完成这份作业，将来我也会继续保持好习惯。",
+          "explanation": "Use time words naturally."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which verb phrase means \"too late / cannot make it in time\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "来得及",
+              "pinyin": "láidejí",
+              "meaning_en": "in time"
+            },
+            {
+              "id": "b",
+              "hanzi": "来不及",
+              "pinyin": "láibují",
+              "meaning_en": "too late"
+            },
+            {
+              "id": "c",
+              "hanzi": "按时",
+              "pinyin": "ànshí",
+              "meaning_en": "on time"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "来不及 means too late."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which noun means \"winter vacation\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "寒假",
+              "pinyin": "hánjià",
+              "meaning_en": "winter vacation"
+            },
+            {
+              "id": "b",
+              "hanzi": "假日",
+              "pinyin": "jiàrì",
+              "meaning_en": "holiday"
+            },
+            {
+              "id": "c",
+              "hanzi": "年底",
+              "pinyin": "niándǐ",
+              "meaning_en": "year-end"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "寒假 means winter vacation."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which word means \"currently / at present\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "当时",
+              "pinyin": "dāngshí",
+              "meaning_en": "at that time"
+            },
+            {
+              "id": "b",
+              "hanzi": "目前",
+              "pinyin": "mùqián",
+              "meaning_en": "currently"
+            },
+            {
+              "id": "c",
+              "hanzi": "将来",
+              "pinyin": "jiānglái",
+              "meaning_en": "future"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "目前 means currently."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Catching the Train for Winter Break",
+        "context_en": "Two students hurry to the station as winter vacation begins.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "快点儿！现在已经两点半了，咱们还来得及赶上三点的车吗？",
+            "pinyin": "Kuài diǎnr! Xiànzài yǐjīng liǎng diǎn bàn le, zánmen hái láidejí gǎnshàng sān diǎn de chē ma?",
+            "english": "Hurry! It’s already 2:30—can we still make the three o’clock train?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "来得及！地铁站就在前面，按时到站肯定没问题。",
+            "pinyin": "Láidejí! Dìtiězhàn jiù zài qiánmiàn, ànshí dào zhàn kěndìng méi wèntí.",
+            "english": "We can make it! The subway station is right ahead; arriving at the station on time is definitely no problem."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "太好了！寒假终于到来了，这次回家你想怎么过节假日？",
+            "pinyin": "Tài hǎo le! Hánjià zhōngyú dàolái le, zhè cì huí jiā nǐ xiǎng zěnme guò jiéjiàrì?",
+            "english": "Great! Winter break has finally arrived—how do you want to spend the holidays home this time?"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "目前我只打算好好休息，接着陪陪家里人，以后的事今后慢慢再想。",
+            "pinyin": "Mùqián wǒ zhǐ dǎsuàn hǎohāo xiūxi, jiēzhe péipei jiālǐrén, yǐhòu de shì jīnhòu mànmàn zài xiǎng.",
+            "english": "Currently I just plan to rest well, then spend time with family; future things I’ll think about slowly from now on."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Having enough time or not: 来得及 / 来不及",
+          "explanation_en": "来得及 (láidejí) and 来不及 (láibují) can stand alone or precede a verb phrase.",
+          "pattern_hanzi": "来得及 / 来不及 + (<Verb Phrase>)",
+          "pattern_pinyin": "láidejí / láibují + (<Verb Phrase>)",
+          "pattern_pseudo_translation": "in time / too late + (<Verb Phrase>)",
+          "examples": [
+            {
+              "hanzi": "快走吧，再不走就来不及上车了。",
+              "pinyin": "Kuài zǒu ba, zài bù zǒu jiù láibují shàngchē le.",
+              "english": "Hurry up—if we don’t leave now we won’t make it onto the bus."
+            },
+            {
+              "hanzi": "现在开始准备，完全来得及。",
+              "pinyin": "Xiànzài kāishǐ zhǔnbèi, wánquán láidejí.",
+              "english": "Starting to prepare now, there is plenty of time."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Pointing to time frames: 当时, 目前, 将来",
+          "explanation_en": "当时 (dāngshí) = at that past moment; 目前 (mùqián) = currently/at present; 将来 (jiānglái) = in the future.",
+          "pattern_hanzi": "当时 / 目前 / 将来 + ，<Clause>",
+          "pattern_pinyin": "dāngshí / mùqián / jiānglái + , <Clause>",
+          "pattern_pseudo_translation": "at that time / currently / in the future + , <Clause>",
+          "examples": [
+            {
+              "hanzi": "当时情况很紧急，幸好医生及时赶到了。",
+              "pinyin": "Dāngshí qíngkuàng hěn jǐnjí, xìnghǎo yīshēng jíshí gǎndào le.",
+              "english": "The situation was urgent at that time; fortunately the doctor arrived in time."
+            },
+            {
+              "hanzi": "你将来想从事什么职业？",
+              "pinyin": "Nǐ jiānglái xiǎng cóngshì shénme zhíyè?",
+              "english": "What profession do you want to pursue in the future?"
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice punctuality, holidays, and time periods.",
+        "model": {
+          "hanzi": "每年年底前后，商场里总是人山人海。",
+          "pinyin": "Měi nián niándǐ qiánhòu, shāngchǎng lǐ zǒngshì rénshān-rénhǎi.",
+          "english": "Around the end of every year, shopping malls are always packed with people."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say please hand in your report on time.",
+            "model_answer": {
+              "hanzi": "请大家按时把报告交上来。",
+              "pinyin": "Qǐng dàjiā ànshí bǎ bàogào jiāo shànglái.",
+              "english": "Please hand in your reports on time."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say we should pay attention to daily safety.",
+            "model_answer": {
+              "hanzi": "日常生活中我们要注意安全。",
+              "pinyin": "Rìcháng shēnghuó zhōng wǒmen yào zhùyì ānquán.",
+              "english": "In daily life we should pay attention to safety."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say there are only ten seconds left before the game ends.",
+            "model_answer": {
+              "hanzi": "离比赛结束只剩下十秒了。",
+              "pinyin": "Lí bǐsài jiéshù zhǐ shèngxià shí miǎo le.",
+              "english": "There are only ten seconds left until the match ends."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "From Now On",
+        "paragraphs": [
+          {
+            "hanzi": "去年年底，小张回顾了自己一年来的日常工作和学习。当时他觉得时间过得太快，有些计划差点儿来不及完成。",
+            "pinyin": "Qùnián niándǐ, Xiǎo Zhāng huígù le zìjǐ yì nián lái de rìcháng gōngzuò hé xuéxí. Dāngshí tā juéde shíjiān guò de tài kuài, yǒuxiē jìhuà chàdiǎnr láibují wánchéng.",
+            "english": "At the end of last year, Xiao Zhang reviewed his daily work and study over the year. At that time he felt time passed too fast, and some plans were almost too late to finish."
+          },
+          {
+            "hanzi": "因此，他决定今后一定要把工作安排得更合理：平常按时休息，遇到问题及时解决，节假日也好好陪伴家人。",
+            "pinyin": "Yīncǐ, tā juédìng jīnhòu yídìng yào bǎ gōngzuò ānpái de gèng hélǐ: píngshí ànshí xiūxi, yùdào wèntí jíshí jiějué, jiéjiàrì yě hǎohāo péibàn jiārén.",
+            "english": "Therefore, he decided that from now on he must organize his work more reasonably: rest on time normally, solve problems promptly, and spend good time with family on holidays."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What did Xiao Zhang feel at the end of last year?",
+            "answer_en": "That time passed too fast and some plans were almost too late to finish."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What three habits did he decide to adopt from now on?",
+            "answer_en": "Rest on time normally, solve problems promptly, and spend holidays with family."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Talk about your current plans and future goals using 目前 and 将来.",
+          "model_answer": {
+            "hanzi": "目前我正在努力学习汉语，将来希望能去中国工作。",
+            "pinyin": "Mùqián wǒ zhèngzài nǔlì xuéxí Hànyǔ, jiānglái xīwàng néng qù Zhōngguó gōngzuò.",
+            "english": "Currently I’m working hard on learning Chinese, and in the future I hope to work in China."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Describe a time you almost missed something using 来得及 or 来不及.",
+          "model_answer": {
+            "hanzi": "早上起晚了，我本来以为来不及吃早饭，幸好公交车晚点了。",
+            "pinyin": "Zǎoshang qǐ wǎn le, wǒ běnlái yǐwéi láibují chī zǎofàn, xìnghǎo gōngjiāochē wǎndiǎn le.",
+            "english": "I got up late this morning and thought I wouldn’t have time for breakfast, luckily the bus was delayed."
+          }
+        }
+      ],
+      "common_pitfall": "按时 means \"on schedule / on time\" (as planned), whereas 及时 means \"promptly / in time\" (before it’s too late to fix or catch something).",
+      "pronunciation_focus": "寒假 (hánjià) moves from second tone to fourth tone; 来不及 (láibují) keeps neutral bu between lái and jí.",
+      "review": {
+        "can_do": [
+          "Use 来得及 and 来不及.",
+          "Contrast 按时 and 及时.",
+          "Use 当时, 目前, 将来, 今后, and 寒假."
+        ],
+        "entry_ids": [
+          1007,
+          1100,
+          1136,
+          1140,
+          1285,
+          1325,
+          1348,
+          1357,
+          1380,
+          1382,
+          1387,
+          1450,
+          1451,
+          1457,
+          1511,
+          1513,
+          1520,
+          1535,
+          1557,
+          1578,
+          1618
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-past-present-and-future--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-past-present-and-future--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-past-present-and-future--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-past-present-and-future--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Having enough time or not: 来得及 / 来不及",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-past-present-and-future--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Pointing to time frames: 当时, 目前, 将来",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-past-present-and-future--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-past-present-and-future--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say please hand in your report on time.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-past-present-and-future--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say we should pay attention to daily safety.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-past-present-and-future--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say there are only ten seconds left before the game ends.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-past-present-and-future--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-past-present-and-future--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What did Xiao Zhang feel at the end of last year?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-past-present-and-future--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What three habits did he decide to adopt from now on?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-past-present-and-future--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-past-present-and-future--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Talk about your current plans and future goals using 目前 and 将来.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-past-present-and-future--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Describe a time you almost missed something using 来得及 or 来不及.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-past-present-and-future--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-past-present-and-future--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-past-present-and-future--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-past-present-and-future--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-past-present-and-future--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-past-present-and-future--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which verb phrase means \"too late / cannot make ",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-past-present-and-future--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"winter vacation\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-past-present-and-future--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which word means \"currently / at present\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-past-present-and-future--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-past-present-and-future--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}

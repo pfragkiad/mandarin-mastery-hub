@@ -1,0 +1,1877 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-situations-and-impressions",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Situations, Pace & Impressions",
+    "subtitle": "Similarity, detail, bravery, humor, and carefulness",
+    "description": "Compare similarities and opposites, describe personality traits like bravery and humor, and express carefulness and timing.",
+    "slug": "hsk4-situations-and-impressions"
+  },
+  "classification": {
+    "primary_topic_id": "qualities-feelings",
+    "topic_ids": [
+      "qualities-feelings"
+    ],
+    "tags": [
+      "personality",
+      "comparison",
+      "qualities"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Compare sameness and difference: 同样, 完全, 相反, 相同, and 真正.",
+    "Describe character and mindset: 细心, 想法, 信心, 性格, 印象, 勇敢, 幽默, 友好, and 仔细.",
+    "Express detail, timing, and scope: 危险, 无聊, 详细, 整, 整个, 正好, and 直接."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "且": "Characters:且",
+    "两": "Characters:两",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "互": "Characters:互",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "仔": "Characters:仔",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "份": "Characters:份",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "但": "Characters:但",
+    "位": "Characters:位",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "保": "Characters:保",
+    "信": "Characters:信",
+    "俩": "Characters:俩",
+    "候": "Characters:候",
+    "做": "Characters:做",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "全": "Characters:全",
+    "关": "Characters:关",
+    "兴": "Characters:兴",
+    "写": "Characters:写",
+    "决": "Characters:决",
+    "况": "Characters:况",
+    "冷": "Characters:冷",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "划": "Characters:划",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "动": "Characters:动",
+    "勇": "Characters:勇",
+    "医": "Characters:医",
+    "十": "Characters:十",
+    "午": "Characters:午",
+    "印": "Characters:印",
+    "危": "Characters:危",
+    "却": "Characters:却",
+    "历": "Characters:历",
+    "原": "Characters:原",
+    "去": "Characters:去",
+    "又": "Characters:又",
+    "友": "Characters:友",
+    "反": "Characters:反",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "可": "Characters:可",
+    "史": "Characters:史",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "吗": "Characters:吗",
+    "否": "Characters:否",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "员": "Characters:员",
+    "周": "Characters:周",
+    "味": "Characters:味",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "啊": "Characters:啊",
+    "喜": "Characters:喜",
+    "回": "Characters:回",
+    "团": "Characters:团",
+    "困": "Characters:困",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "城": "Characters:城",
+    "处": "Characters:处",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "失": "Characters:失",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "姐": "Characters:姐",
+    "子": "Characters:子",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "官": "Characters:官",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "山": "Characters:山",
+    "工": "Characters:工",
+    "己": "Characters:己",
+    "已": "Characters:已",
+    "市": "Characters:市",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "年": "Characters:年",
+    "并": "Characters:并",
+    "幽": "Characters:幽",
+    "建": "Characters:建",
+    "开": "Characters:开",
+    "弯": "Characters:弯",
+    "强": "Characters:强",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "心": "Characters:心",
+    "忙": "Characters:忙",
+    "怎": "Characters:怎",
+    "性": "Characters:性",
+    "恰": "Characters:恰",
+    "情": "Characters:情",
+    "想": "Characters:想",
+    "愁": "Characters:愁",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "户": "Characters:户",
+    "才": "Characters:才",
+    "找": "Characters:找",
+    "把": "Characters:把",
+    "抹": "Characters:抹",
+    "拐": "Characters:拐",
+    "择": "Characters:择",
+    "持": "Characters:持",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "搬": "Characters:搬",
+    "搭": "Characters:搭",
+    "敢": "Characters:敢",
+    "整": "Characters:整",
+    "料": "Characters:料",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "无": "Characters:无",
+    "既": "Characters:既",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "更": "Characters:更",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "未": "Characters:未",
+    "末": "Characters:末",
+    "本": "Characters:本",
+    "来": "Characters:来",
+    "极": "Characters:极",
+    "查": "Characters:查",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "格": "Characters:格",
+    "桌": "Characters:桌",
+    "档": "Characters:档",
+    "检": "Characters:检",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "正": "Characters:正",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "测": "Characters:测",
+    "深": "Characters:深",
+    "游": "Characters:游",
+    "灯": "Characters:灯",
+    "点": "Characters:点",
+    "热": "Characters:热",
+    "特": "Characters:特",
+    "猜": "Characters:猜",
+    "现": "Characters:现",
+    "班": "Characters:班",
+    "甚": "Characters:甚",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "留": "Characters:留",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "直": "Characters:直",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "神": "Characters:神",
+    "秀": "Characters:秀",
+    "积": "Characters:积",
+    "程": "Characters:程",
+    "空": "Characters:空",
+    "站": "Characters:站",
+    "笔": "Characters:笔",
+    "第": "Characters:第",
+    "答": "Characters:答",
+    "精": "Characters:精",
+    "细": "Characters:细",
+    "终": "Characters:终",
+    "经": "Characters:经",
+    "给": "Characters:给",
+    "继": "Characters:继",
+    "绩": "Characters:绩",
+    "续": "Characters:续",
+    "老": "Characters:老",
+    "考": "Characters:考",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "聊": "Characters:聊",
+    "肃": "Characters:肃",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "至": "Characters:至",
+    "色": "Characters:色",
+    "节": "Characters:节",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "觉": "Characters:觉",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "计": "Characters:计",
+    "讨": "Characters:讨",
+    "让": "Characters:让",
+    "议": "Characters:议",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "试": "Characters:试",
+    "诚": "Characters:诚",
+    "话": "Characters:话",
+    "详": "Characters:详",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "读": "Characters:读",
+    "象": "Characters:象",
+    "败": "Characters:败",
+    "资": "Characters:资",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "趣": "Characters:趣",
+    "跟": "Characters:跟",
+    "路": "Characters:路",
+    "车": "Characters:车",
+    "较": "Characters:较",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "这": "Characters:这",
+    "选": "Characters:选",
+    "遇": "Characters:遇",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "释": "Characters:释",
+    "里": "Characters:里",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "队": "Characters:队",
+    "险": "Characters:险",
+    "难": "Characters:难",
+    "雨": "Characters:雨",
+    "静": "Characters:静",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "项": "Characters:项",
+    "题": "Characters:题",
+    "颜": "Characters:颜",
+    "高": "Characters:高",
+    "默": "Characters:默"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Final general qualities lesson covering 21 HSK 4 personality, comparison, and precision words.",
+      "focus": "Contrast 相同 (identical/same in nature) with 同样 (similarly/the same way), and 细心 (attentive/thoughtful) with 仔细 (careful/thorough when checking)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1747",
+          "hanzi": "同样",
+          "pinyin": "tóngyàng",
+          "meaning_en": "the same; similarly",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1747-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我也有同样的问题。",
+              "pinyin": "Wǒ yě yǒu tóngyàng de wèntí.",
+              "english": "I have the same problem.",
+              "teaching_note": "Short Anki-focused spoken use of 同样; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1747-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "两个人用了同样的方法。",
+              "pinyin": "Liǎng ge rén yòng le tóngyàng de fāngfǎ.",
+              "english": "The two people used the same method.",
+              "teaching_note": "Plain descriptive or narrative use of 同样; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1747
+            }
+          ]
+        },
+        {
+          "id": "w-1762",
+          "hanzi": "完全",
+          "pinyin": "wánquán",
+          "meaning_en": "completely; entirely",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "adverb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1762-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我完全同意。",
+              "pinyin": "Wǒ wánquán tóngyì.",
+              "english": "I completely agree.",
+              "teaching_note": "Short Anki-focused spoken use of 完全; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1762-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个问题现在已经完全解决了。",
+              "pinyin": "Zhège wèntí xiànzài yǐjīng wánquán jiějué le.",
+              "english": "This problem has now been completely solved.",
+              "teaching_note": "Plain descriptive or narrative use of 完全; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1762
+            }
+          ]
+        },
+        {
+          "id": "w-1770",
+          "hanzi": "危险",
+          "pinyin": "wēixiǎn",
+          "meaning_en": "dangerous; danger",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "noun"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1770-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里很危险！",
+              "pinyin": "Zhèlǐ hěn wēixiǎn!",
+              "english": "It's dangerous here!",
+              "teaching_note": "Short Anki-focused spoken use of 危险; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1770-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "下大雨时开车比较危险。",
+              "pinyin": "Xià dà yǔ shí kāichē bǐjiào wēixiǎn.",
+              "english": "Driving in heavy rain is rather dangerous.",
+              "teaching_note": "Plain descriptive or narrative use of 危险; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1770
+            }
+          ]
+        },
+        {
+          "id": "w-1783",
+          "hanzi": "无聊",
+          "pinyin": "wúliáo",
+          "meaning_en": "boring; bored",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1783-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我觉得很无聊。",
+              "pinyin": "Wǒ juéde hěn wúliáo.",
+              "english": "I'm really bored.",
+              "teaching_note": "Short Anki-focused spoken use of 无聊; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1783-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他觉得这个节目很无聊，就没有继续看。",
+              "pinyin": "Tā juéde zhège jiémù hěn wúliáo, jiù méiyǒu jìxù kàn.",
+              "english": "He found the show boring, so he stopped watching.",
+              "teaching_note": "Written use of 无聊; editorial revision, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1783
+            }
+          ]
+        },
+        {
+          "id": "w-1792",
+          "hanzi": "细心",
+          "pinyin": "xìxīn",
+          "meaning_en": "careful; attentive",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1792-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你做事真细心。",
+              "pinyin": "Nǐ zuò shì zhēn xìxīn.",
+              "english": "You're very careful in your work.",
+              "teaching_note": "Short Anki-focused spoken use of 细心; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1792-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她是一位细心的医生。",
+              "pinyin": "Tā shì yí wèi xìxīn de yīshēng.",
+              "english": "She is a careful doctor.",
+              "teaching_note": "Plain descriptive or narrative use of 细心; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1792
+            }
+          ]
+        },
+        {
+          "id": "w-1803",
+          "hanzi": "相反",
+          "pinyin": "xiāngfǎn",
+          "meaning_en": "on the contrary; opposite",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "conjunction"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1803-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "情况正好相反。",
+              "pinyin": "Qíngkuàng zhènghǎo xiāngfǎn.",
+              "english": "It's exactly the opposite.",
+              "teaching_note": "Short Anki-focused spoken use of 相反; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1803-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他喜欢热，我正好相反，喜欢冷。",
+              "pinyin": "Tā xǐhuan rè, wǒ zhènghǎo xiāngfǎn, xǐhuan lěng.",
+              "english": "He likes hot weather; I am the opposite and prefer cold weather.",
+              "teaching_note": "Plain written/descriptive use of 相反; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1803
+            }
+          ]
+        },
+        {
+          "id": "w-1805",
+          "hanzi": "相同",
+          "pinyin": "xiāngtóng",
+          "meaning_en": "the same; identical",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1805-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这两个相同吗？",
+              "pinyin": "Zhè liǎng ge xiāngtóng ma?",
+              "english": "Are these two the same?",
+              "teaching_note": "Short Anki-focused spoken use of 相同; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1805-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们选择了相同的颜色。",
+              "pinyin": "Tāmen xuǎnzé le xiāngtóng de yánsè.",
+              "english": "They chose the same color.",
+              "teaching_note": "Plain descriptive or narrative use of 相同; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1805
+            }
+          ]
+        },
+        {
+          "id": "w-1807",
+          "hanzi": "详细",
+          "pinyin": "xiángxì",
+          "meaning_en": "detailed; in detail",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1807-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "说得详细一点。",
+              "pinyin": "Shuō de xiángxì yì diǎn.",
+              "english": "Explain it in more detail.",
+              "teaching_note": "Short Anki-focused spoken use of 详细; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1807-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师给了我们详细的说明。",
+              "pinyin": "Lǎoshī gěi le wǒmen xiángxì de shuōmíng.",
+              "english": "The teacher gave us detailed instructions.",
+              "teaching_note": "Plain descriptive or narrative use of 详细; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1807
+            }
+          ]
+        },
+        {
+          "id": "w-1809",
+          "hanzi": "想法",
+          "pinyin": "xiǎngfǎ",
+          "meaning_en": "idea; thought",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1809-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你有什么想法？",
+              "pinyin": "Nǐ yǒu shénme xiǎngfǎ?",
+              "english": "What do you think?",
+              "teaching_note": "Short Anki-focused spoken use of 想法; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1809-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她对这个问题有新的想法。",
+              "pinyin": "Tā duì zhège wèntí yǒu xīn de xiǎngfǎ.",
+              "english": "She has a new idea about this issue.",
+              "teaching_note": "Plain descriptive or narrative use of 想法; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1809
+            }
+          ]
+        },
+        {
+          "id": "w-1824",
+          "hanzi": "信心",
+          "pinyin": "xìnxīn",
+          "meaning_en": "confidence; faith",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1824-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我很有信心。",
+              "pinyin": "Wǒ hěn yǒu xìnxīn.",
+              "english": "I'm very confident.",
+              "teaching_note": "Short Anki-focused spoken use of 信心; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1824-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "考试前她对自己很有信心。",
+              "pinyin": "Kǎoshì qián tā duì zìjǐ hěn yǒu xìnxīn.",
+              "english": "She was confident before the exam.",
+              "teaching_note": "Plain descriptive or narrative use of 信心; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1824
+            }
+          ]
+        },
+        {
+          "id": "w-1831",
+          "hanzi": "性格",
+          "pinyin": "xìnggé",
+          "meaning_en": "personality; character",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1831-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的性格怎么样？",
+              "pinyin": "Nǐ de xìnggé zěnmeyàng?",
+              "english": "What's your personality like?",
+              "teaching_note": "Short Anki-focused spoken use of 性格; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1831-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她的性格很热情，朋友很多。",
+              "pinyin": "Tā de xìnggé hěn rèqíng, péngyou hěn duō.",
+              "english": "She is warm and has many friends.",
+              "teaching_note": "Plain descriptive or narrative use of 性格; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1831
+            }
+          ]
+        },
+        {
+          "id": "w-1873",
+          "hanzi": "印象",
+          "pinyin": "yìnxiàng",
+          "meaning_en": "impression",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1873-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你有什么印象？",
+              "pinyin": "Nǐ yǒu shénme yìnxiàng?",
+              "english": "What's your impression?",
+              "teaching_note": "Short Anki-focused spoken use of 印象; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1873-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个城市给他留下了很好的印象。",
+              "pinyin": "Zhège chéngshì gěi tā liúxia le hěn hǎo de yìnxiàng.",
+              "english": "This city left him with a good impression.",
+              "teaching_note": "Plain descriptive or narrative use of 印象; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1873
+            }
+          ]
+        },
+        {
+          "id": "w-1878",
+          "hanzi": "勇敢",
+          "pinyin": "yǒnggǎn",
+          "meaning_en": "brave; courageous",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1878-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你真勇敢！",
+              "pinyin": "Nǐ zhēn yǒnggǎn!",
+              "english": "You're really brave!",
+              "teaching_note": "Short Anki-focused spoken use of 勇敢; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1878-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "那个小孩儿很勇敢。",
+              "pinyin": "Nàge xiǎoháir hěn yǒnggǎn.",
+              "english": "That child is very brave.",
+              "teaching_note": "Plain descriptive or narrative use of 勇敢; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1878
+            }
+          ]
+        },
+        {
+          "id": "w-1883",
+          "hanzi": "幽默",
+          "pinyin": "yōumò",
+          "meaning_en": "humorous; funny",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1883-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你真幽默！",
+              "pinyin": "Nǐ zhēn yōumò!",
+              "english": "You're really funny!",
+              "teaching_note": "Short Anki-focused spoken use of 幽默; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1883-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "那位老师说话很幽默。",
+              "pinyin": "Nà wèi lǎoshī shuōhuà hěn yōumò.",
+              "english": "That teacher speaks in a humorous way.",
+              "teaching_note": "Plain descriptive or narrative use of 幽默; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1883
+            }
+          ]
+        },
+        {
+          "id": "w-1889",
+          "hanzi": "友好",
+          "pinyin": "yǒuhǎo",
+          "meaning_en": "friendly; amicable",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1889-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他们很友好。",
+              "pinyin": "Tāmen hěn yǒuhǎo.",
+              "english": "They are very friendly.",
+              "teaching_note": "Short Anki-focused spoken use of 友好; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1889-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这里的人对游客很友好。",
+              "pinyin": "Zhèlǐ de rén duì yóukè hěn yǒuhǎo.",
+              "english": "People here are friendly to tourists.",
+              "teaching_note": "Plain descriptive or narrative use of 友好; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1889
+            }
+          ]
+        },
+        {
+          "id": "w-1927",
+          "hanzi": "真正",
+          "pinyin": "zhēnzhèng",
+          "meaning_en": "real; genuine",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "adverb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1927-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是真正的朋友。",
+              "pinyin": "Zhè shì zhēnzhèng de péngyou.",
+              "english": "This is a true friend.",
+              "teaching_note": "Short Anki-focused spoken use of 真正; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1927-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她终于找到了真正喜欢的工作。",
+              "pinyin": "Tā zhōngyú zhǎo dào le zhēnzhèng xǐhuan de gōngzuò.",
+              "english": "She finally found work she truly enjoys.",
+              "teaching_note": "Plain descriptive or narrative use of 真正; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1927
+            }
+          ]
+        },
+        {
+          "id": "w-1928",
+          "hanzi": "整",
+          "pinyin": "zhěng",
+          "meaning_en": "whole; complete; tidy",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1928-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我忙了整整一天！",
+              "pinyin": "Wǒ máng le zhěngzhěng yì tiān!",
+              "english": "I was busy all day long!",
+              "teaching_note": "Short Anki-focused spoken use of 整; editorial revision, not independently native-certified."
+            },
+            {
+              "id": "ex-1928-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他用了整整一天的时间。",
+              "pinyin": "Tā yòng le zhěngzhěng yì tiān de shíjiān.",
+              "english": "He spent an entire day.",
+              "teaching_note": "Plain descriptive or narrative use of 整; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1928
+            }
+          ]
+        },
+        {
+          "id": "w-1929",
+          "hanzi": "整个",
+          "pinyin": "zhěnggè",
+          "meaning_en": "the whole; entire",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1929-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "整个班都来了。",
+              "pinyin": "Zhěnggè bān dōu lái le.",
+              "english": "The whole class came.",
+              "teaching_note": "Short Anki-focused spoken use of 整个; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1929-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "整个下午他都在学习。",
+              "pinyin": "Zhěnggè xiàwǔ tā dōu zài xuéxí.",
+              "english": "He spent the entire afternoon studying.",
+              "teaching_note": "Plain descriptive or narrative use of 整个; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1929
+            }
+          ]
+        },
+        {
+          "id": "w-1932",
+          "hanzi": "正好",
+          "pinyin": "zhènghǎo",
+          "meaning_en": "just right; happen to",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "adverb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1932-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你来得正好！",
+              "pinyin": "Nǐ lái de zhènghǎo!",
+              "english": "You've come at just the right time!",
+              "teaching_note": "Short Anki-focused spoken use of 正好; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1932-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我们到车站时正好下雨。",
+              "pinyin": "Wǒmen dào chēzhàn shí zhènghǎo xià yǔ.",
+              "english": "It started raining just as we reached the station.",
+              "teaching_note": "Plain descriptive or narrative use of 正好; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1932
+            }
+          ]
+        },
+        {
+          "id": "w-1946",
+          "hanzi": "直接",
+          "pinyin": "zhíjiē",
+          "meaning_en": "direct; directly",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1946-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "直接去学校吧。",
+              "pinyin": "Zhíjiē qù xuéxiào ba.",
+              "english": "Go straight to school.",
+              "teaching_note": "Short Anki-focused spoken use of 直接; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1946-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他直接回答了老师的问题。",
+              "pinyin": "Tā zhíjiē huídá le lǎoshī de wèntí.",
+              "english": "He answered the teacher's question directly.",
+              "teaching_note": "Plain descriptive or narrative use of 直接; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1946
+            }
+          ]
+        },
+        {
+          "id": "w-1979",
+          "hanzi": "仔细",
+          "pinyin": "zǐxì",
+          "meaning_en": "careful; attentive",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-1979-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "看仔细一点！",
+              "pinyin": "Kàn zǐxì yì diǎn!",
+              "english": "Look more carefully!",
+              "teaching_note": "Short Anki-focused spoken use of 仔细; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1979-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请仔细检查每一个问题。",
+              "pinyin": "Qǐng zǐxì jiǎnchá měi yí ge wèntí.",
+              "english": "Please check each question carefully.",
+              "teaching_note": "Plain descriptive or narrative use of 仔细; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1979
+            }
+          ]
+        },
+        {
+          "id": "w-0508",
+          "hanzi": "搬",
+          "pinyin": "bān",
+          "meaning_en": "move; carry",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "examples": [
+            {
+              "id": "ex-0508-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "帮我搬一下桌子。",
+              "pinyin": "bāng wǒ bān yíxià zhuōzi.",
+              "english": "Help me move the table.",
+              "teaching_note": "Short everyday spoken use of 搬."
+            },
+            {
+              "id": "ex-0508-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们正在搬桌子。",
+              "pinyin": "tāmen zhèngzài bān zhuōzi.",
+              "english": "They are moving the table.",
+              "teaching_note": "Simple descriptive or narrative use of 搬."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 508
+            }
+          ]
+        },
+        {
+          "id": "w-0639",
+          "hanzi": "感兴趣",
+          "pinyin": "gǎn xìngqù",
+          "meaning_en": "be interested in",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "examples": [
+            {
+              "id": "ex-0639-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你对什么感兴趣？",
+              "pinyin": "nǐ duì shénme gǎn xìngqù?",
+              "english": "What are you interested in?",
+              "teaching_note": "Short everyday spoken use of 感兴趣."
+            },
+            {
+              "id": "ex-0639-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "姐姐对中国历史感兴趣。",
+              "pinyin": "jiějie duì Zhōngguó lìshǐ gǎn xìngqù.",
+              "english": "My older sister is interested in Chinese history.",
+              "teaching_note": "Simple descriptive or narrative use of 感兴趣."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 639
+            }
+          ]
+        },
+        {
+          "id": "w-0954",
+          "hanzi": "遇见",
+          "pinyin": "yùjiàn",
+          "meaning_en": "meet unexpectedly; run into",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0954-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "遇见你真高兴！",
+              "pinyin": "yùjiàn nǐ zhēn gāoxìng!",
+              "english": "I'm so happy to see you!",
+              "teaching_note": "Editorially revised for a cumulative HSK 1–3 vocabulary ceiling while preserving the intended headword sense."
+            },
+            {
+              "id": "ex-0954-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们在中国遇见了老朋友。",
+              "pinyin": "tāmen zài Zhōngguó yùjiàn le lǎo péngyou.",
+              "english": "They met an old friend in China.",
+              "teaching_note": "Editorially revised for a cumulative HSK 1–3 vocabulary ceiling while preserving the intended headword sense."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 954
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 同样 (tóngyàng)",
+        "explanation": "同样 (tóngyàng) means “the same; similarly” (adjective).",
+        "example_id": "ex-1747-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 完全 (wánquán)",
+        "explanation": "完全 (wánquán) means “completely; entirely” (adjective).",
+        "example_id": "ex-1762-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1747-1",
+      "ex-1762-1",
+      "ex-1770-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "Why doesn’t having different personalities mean teamwork will fail?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Because what matters is whether everyone is friendly and sincere.",
+          "explanation": "Paragraph 1 states 关键在于大家是否友好、真诚."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 性格, 细心 or 幽默, and 印象.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "他性格幽默又细心，第一次见面就给我们留下了很好的印象。",
+          "explanation": "Combine personality nouns and adjectives."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which word means \"on the contrary / opposite\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "相同",
+              "pinyin": "xiāngtóng",
+              "meaning_en": "identical"
+            },
+            {
+              "id": "b",
+              "hanzi": "相反",
+              "pinyin": "xiāngfǎn",
+              "meaning_en": "opposite"
+            },
+            {
+              "id": "c",
+              "hanzi": "同样",
+              "pinyin": "tóngyàng",
+              "meaning_en": "similarly"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "相反 means opposite or on the contrary."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which adjective means \"detailed\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "详细",
+              "pinyin": "xiángxì",
+              "meaning_en": "detailed"
+            },
+            {
+              "id": "b",
+              "hanzi": "危险",
+              "pinyin": "wēixiǎn",
+              "meaning_en": "dangerous"
+            },
+            {
+              "id": "c",
+              "hanzi": "无聊",
+              "pinyin": "wúliáo",
+              "meaning_en": "boring"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "详细 means detailed."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which adjective means \"brave / courageous\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "友好",
+              "pinyin": "yǒuhǎo",
+              "meaning_en": "friendly"
+            },
+            {
+              "id": "b",
+              "hanzi": "勇敢",
+              "pinyin": "yǒnggǎn",
+              "meaning_en": "brave"
+            },
+            {
+              "id": "c",
+              "hanzi": "幽默",
+              "pinyin": "yōumò",
+              "meaning_en": "humorous"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "勇敢 means brave or courageous."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "First Impressions of a New Teammate",
+        "context_en": "Two colleagues talk about a new teammate’s friendly personality, careful work, and humor.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "新来的同事性格真友好，说话又幽默，给人的第一印象特别好！",
+            "pinyin": "Xīn lái de tóngshì xìnggé zhēn yǒuhǎo, shuōhuà yòu yōumò, gěi rén de dì-yī yìnxiàng tèbié hǎo!",
+            "english": "The new colleague has such a friendly personality and speaks humorously—he makes a great first impression!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "是啊，我原以为他很严肃，没想到完全相反，和整个团队都处得来。",
+            "pinyin": "Shì a, wǒ yuán yǐwéi tā hěn yánsù, méi xiǎngdào wánquán xiāngfǎn, hé zhěnggè tuánduì dōu chǔdelái.",
+            "english": "Yes! I originally thought he was serious, but it turned out completely the opposite—he gets along with the whole team."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "而且他做事情非常细心、仔细，把项目计划写得十分详细，让人很有信心。",
+            "pinyin": "Érqiě tā zuò shìqing fēicháng xìxīn, zǐxì, bǎ xiàngmù jìhuà xiě de shífēn xiángxì, ràng rén hěn yǒu xìnxīn.",
+            "english": "Plus he’s very attentive and careful in his work, writing the project plan in great detail so everyone feels confident."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "正好下午咱们要开讨论会，可以直接听听他真正的想法。",
+            "pinyin": "Zhènghǎo xiàwǔ zánmen yào kāi tǎolùnhuì, kěyǐ zhíjiē tīngting tā zhēnzhèng de xiǎngfǎ.",
+            "english": "As luck would have it, we have a discussion meeting this afternoon, so we can directly hear his genuine thoughts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Comparing sameness and opposition with 相同 / 同样 / 相反",
+          "explanation_en": "Use 相同 (\"identical/the same\") as a predicate/modifier, 同样 (\"the same / similarly\") before verbs or nouns, and 相反 (\"on the contrary / opposite\") for contrast.",
+          "pattern_hanzi": "<A> + 和 + <B> + 相同 / 相反 ； 同样 + 的 + <Noun>",
+          "pattern_pinyin": "<A> + hé + <B> + xiāngtóng / xiāngfǎn ; tóngyàng + de + <Noun>",
+          "pattern_pseudo_translation": "<A> + and + <B> + identical / opposite ; same + <Noun>",
+          "examples": [
+            {
+              "hanzi": "我们俩的性格不太相同，但对未来的想法却同样积极。",
+              "pinyin": "Wǒmen liǎ de xìnggé bú tài xiāngtóng, dàn duì wèilái de xiǎngfǎ què tóngyàng jījí.",
+              "english": "Our personalities aren’t quite the same, yet our thoughts about the future are equally positive."
+            },
+            {
+              "hanzi": "跟他的猜测完全相反，这次户外活动一点儿也不无聊。",
+              "pinyin": "Gēn tā de cāicè wánquán xiāngfǎn, zhè cì hùwài huódòng yìdiǎnr yě bù wúliáo.",
+              "english": "Completely opposite to his guess, this outdoor activity wasn’t boring at all."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Expressing timing and scope with 正好 / 整 / 整个",
+          "explanation_en": "Use 正好 (\"just right / happen to\"), 整 (\"whole\" directly before measure words like 整天, 整年), and 整个 (\"the entire\" before nouns).",
+          "pattern_hanzi": "正好 + <Verb> ； 整 + <Measure> / 整个 + <Noun>",
+          "pattern_pinyin": "zhènghǎo + <Verb> ; zhěng + <Measure> / zhěnggè + <Noun>",
+          "pattern_pseudo_translation": "happen to + <Verb> ; whole + <Measure> / entire + <Noun>",
+          "examples": [
+            {
+              "hanzi": "今天正好有空，我们可以把整本小说仔细读完。",
+              "pinyin": "Jīntiān zhènghǎo yǒukòng, wǒmen kěyǐ bǎ zhěng běn xiǎoshuō zǐxì dúwán.",
+              "english": "I happen to be free today, so we can carefully finish reading the whole novel."
+            },
+            {
+              "hanzi": "在危险面前保持勇敢，才是真正的强者。",
+              "pinyin": "Zài wēixiǎn miànqián bǎochí yǒnggǎn, cái shì zhēnzhèng de qiángzhě.",
+              "english": "Staying brave in the face of danger is what makes a truly strong person."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 危险, 无聊, 印象, 勇敢, and 直接.",
+        "model": {
+          "hanzi": "有什么建议可以直接提出来，不用拐弯抹角。",
+          "pinyin": "Yǒu shénme jiànyì kěyǐ zhíjiē tí chūlái, bú yòng guǎiwānmòjiǎo.",
+          "english": "If you have any suggestions you can bring them up directly without beating around the bush."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say walking alone on an unlit mountain road at night is dangerous.",
+            "model_answer": {
+              "hanzi": "晚上一个人在没有路灯的山路上走很危险。",
+              "pinyin": "Wǎnshang yí ge rén zài méiyǒu lùdēng de shānlù shàng zǒu hěn wēixiǎn.",
+              "english": "Walking alone on an unlit mountain road at night is dangerous."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say when feeling bored on weekends, reading or sports can lift your spirits.",
+            "model_answer": {
+              "hanzi": "周末觉得无聊时，看看书或者运动一下能让人精神起来。",
+              "pinyin": "Zhōumò juéde wúliáo shí, kànkan shū huòzhě yùndòng yíxià néng ràng rén jīngshen qǐlái.",
+              "english": "When feeling bored on weekends, reading or exercising can perk you up."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say she is brave and left a deep impression on the interviewers.",
+            "model_answer": {
+              "hanzi": "她既勇敢又自信，给面试官留下了很深的印象。",
+              "pinyin": "Tā jì yǒnggǎn yòu zìxìn, gěi miànshìguān liúxia le hěn shēn de yìnxiàng.",
+              "english": "She is both brave and confident, leaving a deep impression on the interviewers."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "What Makes a Good Team Partner",
+        "paragraphs": [
+          {
+            "hanzi": "一个团队里，成员的性格不可能完全相同。有人热情幽默，有人安静细心，甚至有时候两个人的看法正好相反。但这并不意味着合作会失败，关键在于大家是否友好、真诚。",
+            "pinyin": "Yí ge tuánduì lǐ, chéngyuán de xìnggé bù kěnéng wánquán xiāngtóng. Yǒu rén rèqíng yōumò, yǒu rén ānjìng xìxīn, shènzhì yǒu shíhou liǎng ge rén de kànfǎ zhènghǎo xiāngfǎn. Dàn zhè bìng bú yìwèizhe hézuò huì shībài, guānjiàn zàiyú dàjiā shìfǒu yǒuhǎo, zhēnchéng.",
+            "english": "In a team, members’ personalities cannot be completely identical. Some are warm and humorous, some are quiet and attentive, and sometimes two people’s views are even directly opposite. Yet that doesn’t mean cooperation will fail; what matters is whether everyone is friendly and sincere."
+          },
+          {
+            "hanzi": "真正优秀的搭档，既敢直接说出自己的想法，也会仔细听取别人的详细解释。整个合作过程中，大家互相给信心、勇敢面对困难，同样能取得出色的成绩。",
+            "pinyin": "Zhēnzhèng yōuxiù de dādàng, jì gǎn zhíjiē shuōchū zìjǐ de xiǎngfǎ, yě huì zǐxì tīngqǔ biérén de xiángxì jiěshì. Zhěnggè hézuò guòchéng zhōng, dàjiā hùxiāng gěi xìnxīn, yǒnggǎn miànduì kùnnan, tóngyàng néng qǔdé chūsè de chéngjì.",
+            "english": "Truly outstanding partners both dare to speak their thoughts directly and listen carefully to others’ detailed explanations. Throughout the whole collaboration, giving each other confidence and bravely facing difficulties can equally achieve outstanding results."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What matters most when team members have different or opposite views?",
+            "answer_en": "Whether everyone is friendly and sincere (大家是否友好、真诚)."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What two things do truly outstanding partners do?",
+            "answer_en": "They dare to speak their thoughts directly and listen carefully to others’ detailed explanations."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe your own personality or a close friend’s using 性格, 幽默, 细心, or 勇敢.",
+          "model_answer": {
+            "hanzi": "我性格比较细心，做事前喜欢先写详细计划；我好朋友恰恰相反，他特别幽默，也更勇敢。",
+            "pinyin": "Wǒ xìnggé bǐjiào xìxīn, zuòshì qián xǐhuan xiān xiě xiángxì jìhuà; wǒ hǎo péngyou qiàqià xiāngfǎn, tā tèbié yōumò, yě gèng yǒnggǎn.",
+            "english": "My personality is fairly attentive—I like writing detailed plans first; my best friend is the opposite, super humorous and braver."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Share a time something happened at just the right moment using 正好, 印象, and 信心.",
+          "model_answer": {
+            "hanzi": "上周我正愁找不到资料，学长正好发来一份详细笔记，让我对考试一下子有了信心。",
+            "pinyin": "Shàngzhōu wǒ zhèng chóu zhǎo bu dào zīliào, xuézhǎng zhènghǎo fālái yí fèn xiángxì bǐjì, ràng wǒ duì kǎoshì yíxiàzi yǒu le xìnxīn.",
+            "english": "Last week while I was worried about finding materials, an older student happened to send detailed notes, giving me instant confidence for the exam."
+          }
+        }
+      ],
+      "common_pitfall": "整 goes directly before measure words (整天, 整本书), while 整个 goes before nouns or noun phrases (整个城市, 整个过程).",
+      "pronunciation_focus": "仔细 (zǐxì) moves from 3rd to 4th tone; 详细 (xiángxì) moves from 2nd to 4th tone.",
+      "review": {
+        "can_do": [
+          "Compare similarity and contrast with 相同, 同样, and 相反.",
+          "Describe personality with 性格, 幽默, 友好, 细心, and 勇敢.",
+          "Use 正好, 整, 整个, and 直接 naturally."
+        ],
+        "entry_ids": [
+          1747,
+          1762,
+          1770,
+          1783,
+          1792,
+          1803,
+          1805,
+          1807,
+          1809,
+          1824,
+          1831,
+          1873,
+          1878,
+          1883,
+          1889,
+          1927,
+          1928,
+          1929,
+          1932,
+          1946,
+          1979
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-situations-and-impressions--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-situations-and-impressions--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-situations-and-impressions--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-situations-and-impressions--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Comparing sameness and opposition with 相同 / 同样 / 相反",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-situations-and-impressions--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Expressing timing and scope with 正好 / 整 / 整个",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-situations-and-impressions--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-situations-and-impressions--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say walking alone on an unlit mountain road at night is dangerous.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-situations-and-impressions--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say when feeling bored on weekends, reading or sports can lift your spirits.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-situations-and-impressions--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say she is brave and left a deep impression on the interviewers.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-situations-and-impressions--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-situations-and-impressions--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What matters most when team members have different or opposite views?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-situations-and-impressions--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What two things do truly outstanding partners do?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-situations-and-impressions--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-situations-and-impressions--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe your own personality or a close friend’s using 性格, 幽默, 细心, or 勇敢.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-situations-and-impressions--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Share a time something happened at just the right moment using 正好, 印象, and 信心.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-situations-and-impressions--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-situations-and-impressions--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-situations-and-impressions--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-situations-and-impressions--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-situations-and-impressions--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-situations-and-impressions--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which word means \"on the contrary / opposite\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-situations-and-impressions--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which adjective means \"detailed\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-situations-and-impressions--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which adjective means \"brave / courageous\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-situations-and-impressions--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-situations-and-impressions--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 24
+}

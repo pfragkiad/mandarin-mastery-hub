@@ -1,0 +1,1488 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-society-law-and-rules",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Law, Rules & Public Life",
+    "subtitle": "Laws, rules, IDs, embassies, and public order",
+    "description": "Talk about laws, regulations, permissions, prohibitions, security checks, ID documents, embassies, and society.",
+    "slug": "hsk4-society-law-and-rules"
+  },
+  "classification": {
+    "primary_topic_id": "society-government-law",
+    "topic_ids": [
+      "society-government-law"
+    ],
+    "tags": [
+      "law",
+      "rules",
+      "documents"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "law-rights",
+    "subtopic_ids": [
+      "law-rights",
+      "society-community",
+      "government-politics"
+    ]
+  },
+  "learning_objectives": [
+    "Talk about laws and rules: 法, 法律, 规定, 禁止, and 允许.",
+    "Handle travel and civic formalities: 安检, 身份证, 证件, and 使馆.",
+    "Discuss public and cultural life: 公共, 国际, 民族, and 社会."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "不": "Characters:不",
+    "且": "Characters:且",
+    "东": "Characters:东",
+    "丢": "Characters:丢",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "丰": "Characters:丰",
+    "么": "Characters:么",
+    "也": "Characters:也",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "份": "Characters:份",
+    "会": "Characters:会",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "假": "Characters:假",
+    "停": "Characters:停",
+    "允": "Characters:允",
+    "先": "Characters:先",
+    "入": "Characters:入",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "共": "Characters:共",
+    "内": "Characters:内",
+    "准": "Characters:准",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "则": "Characters:则",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "化": "Characters:化",
+    "医": "Characters:医",
+    "危": "Characters:危",
+    "厢": "Characters:厢",
+    "去": "Characters:去",
+    "受": "Characters:受",
+    "变": "Characters:变",
+    "只": "Characters:只",
+    "司": "Characters:司",
+    "吃": "Characters:吃",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "吸": "Characters:吸",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "哗": "Characters:哗",
+    "哪": "Characters:哪",
+    "喝": "Characters:喝",
+    "喧": "Characters:喧",
+    "回": "Characters:回",
+    "国": "Characters:国",
+    "图": "Characters:图",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坐": "Characters:坐",
+    "城": "Characters:城",
+    "境": "Characters:境",
+    "声": "Characters:声",
+    "备": "Characters:备",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "学": "Characters:学",
+    "守": "Characters:守",
+    "安": "Characters:安",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "室": "Characters:室",
+    "家": "Characters:家",
+    "富": "Characters:富",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "市": "Characters:市",
+    "带": "Characters:带",
+    "并": "Characters:并",
+    "序": "Characters:序",
+    "应": "Characters:应",
+    "座": "Characters:座",
+    "很": "Characters:很",
+    "律": "Characters:律",
+    "得": "Characters:得",
+    "必": "Characters:必",
+    "意": "Characters:意",
+    "我": "Characters:我",
+    "所": "Characters:所",
+    "手": "Characters:手",
+    "才": "Characters:才",
+    "把": "Characters:把",
+    "护": "Characters:护",
+    "拍": "Characters:拍",
+    "拿": "Characters:拿",
+    "按": "Characters:按",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "携": "Characters:携",
+    "效": "Characters:效",
+    "教": "Characters:教",
+    "文": "Characters:文",
+    "料": "Characters:料",
+    "旅": "Characters:旅",
+    "族": "Characters:族",
+    "无": "Characters:无",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "更": "Characters:更",
+    "有": "Characters:有",
+    "机": "Characters:机",
+    "条": "Characters:条",
+    "果": "Characters:果",
+    "查": "Characters:查",
+    "校": "Characters:校",
+    "格": "Characters:格",
+    "检": "Characters:检",
+    "次": "Characters:次",
+    "止": "Characters:止",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "民": "Characters:民",
+    "水": "Characters:水",
+    "法": "Characters:法",
+    "注": "Characters:注",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "液": "Characters:液",
+    "火": "Characters:火",
+    "烟": "Characters:烟",
+    "照": "Characters:照",
+    "爱": "Characters:爱",
+    "物": "Characters:物",
+    "环": "Characters:环",
+    "现": "Characters:现",
+    "班": "Characters:班",
+    "瓶": "Characters:瓶",
+    "生": "Characters:生",
+    "申": "Characters:申",
+    "白": "Characters:白",
+    "的": "Characters:的",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "知": "Characters:知",
+    "确": "Characters:确",
+    "示": "Characters:示",
+    "社": "Characters:社",
+    "禁": "Characters:禁",
+    "站": "Characters:站",
+    "等": "Characters:等",
+    "能": "Characters:能",
+    "航": "Characters:航",
+    "补": "Characters:补",
+    "装": "Characters:装",
+    "西": "Characters:西",
+    "要": "Characters:要",
+    "规": "Characters:规",
+    "览": "Characters:览",
+    "解": "Characters:解",
+    "许": "Characters:许",
+    "论": "Characters:论",
+    "证": "Characters:证",
+    "该": "Characters:该",
+    "请": "Characters:请",
+    "课": "Characters:课",
+    "谈": "Characters:谈",
+    "赛": "Characters:赛",
+    "路": "Characters:路",
+    "身": "Characters:身",
+    "车": "Characters:车",
+    "轻": "Characters:轻",
+    "过": "Characters:过",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "迟": "Characters:迟",
+    "道": "Characters:道",
+    "遵": "Characters:遵",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "铁": "Characters:铁",
+    "阅": "Characters:阅",
+    "际": "Characters:际",
+    "院": "Characters:院",
+    "险": "Characters:险",
+    "需": "Characters:需",
+    "须": "Characters:须",
+    "飞": "Characters:飞",
+    "饭": "Characters:饭",
+    "饮": "Characters:饮",
+    "馆": "Characters:馆",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Civic, legal, and public-regulation vocabulary in HSK 4.",
+      "focus": "Use 禁止 for \"prohibit / forbid\" (common on signs) and 按照规定 for \"according to regulations\"."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1004",
+          "hanzi": "安检",
+          "pinyin": "ānjiǎn",
+          "meaning_en": "security check",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "examples": [
+            {
+              "id": "ex-1004-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "安检在哪里？",
+              "pinyin": "Ānjiǎn zài nǎlǐ?",
+              "english": "Where is the security check?",
+              "teaching_note": "Short Anki-focused spoken use of 安检; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1004-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "进站前要先安检。",
+              "pinyin": "Jìn zhàn qián yào xiān ānjiǎn.",
+              "english": "You must pass through security before entering the station.",
+              "teaching_note": "Plain descriptive or narrative use of 安检; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1004
+            }
+          ]
+        },
+        {
+          "id": "w-1187",
+          "hanzi": "法",
+          "pinyin": "fǎ",
+          "meaning_en": "method; law",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "examples": [
+            {
+              "id": "ex-1187-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "有什么办法？",
+              "pinyin": "Yǒu shénme bàn fǎ?",
+              "english": "What method is there?",
+              "teaching_note": "Short Anki-focused spoken use of 法; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1187-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我们应该按照法律办事。",
+              "pinyin": "Wǒmen yīnggāi ànzhào fǎ lǜ bànshì.",
+              "english": "We should act in accordance with the law.",
+              "teaching_note": "Plain descriptive or narrative use of 法; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1187
+            }
+          ]
+        },
+        {
+          "id": "w-1188",
+          "hanzi": "法律",
+          "pinyin": "fǎlǜ",
+          "meaning_en": "law",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "examples": [
+            {
+              "id": "ex-1188-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你学法律吗？",
+              "pinyin": "Nǐ xué fǎlǜ ma?",
+              "english": "Are you studying law?",
+              "teaching_note": "Short Anki-focused spoken use of 法律; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1188-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "每个人都要了解法律。",
+              "pinyin": "Měi ge rén dōu yào liǎojiě fǎlǜ.",
+              "english": "Everyone should understand the law.",
+              "teaching_note": "Plain descriptive or narrative use of 法律; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1188
+            }
+          ]
+        },
+        {
+          "id": "w-1253",
+          "hanzi": "公共",
+          "pinyin": "gōnggòng",
+          "meaning_en": "public; communal",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "examples": [
+            {
+              "id": "ex-1253-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是公共座位吗？",
+              "pinyin": "Zhè shì gōnggòng zuòwèi ma?",
+              "english": "Is this a public seat?",
+              "teaching_note": "Short Anki-focused spoken use of 公共; editorial revision, not independently native-certified."
+            },
+            {
+              "id": "ex-1253-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公共环境很重要。",
+              "pinyin": "Gōnggòng huánjìng hěn zhòngyào.",
+              "english": "The public environment is important.",
+              "teaching_note": "Plain descriptive or narrative use of 公共; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1253
+            }
+          ]
+        },
+        {
+          "id": "w-1278",
+          "hanzi": "规定",
+          "pinyin": "guīdìng",
+          "meaning_en": "rule; regulation",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "examples": [
+            {
+              "id": "ex-1278-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "有什么规定？",
+              "pinyin": "Yǒu shénme guīdìng?",
+              "english": "What are the rules?",
+              "teaching_note": "Short Anki-focused spoken use of 规定; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1278-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校规定上课不能迟到。",
+              "pinyin": "Xuéxiào guīdìng shàngkè bù néng chídào.",
+              "english": "The school requires students not to be late for class.",
+              "teaching_note": "Plain descriptive or narrative use of 规定; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1278
+            }
+          ]
+        },
+        {
+          "id": "w-1280",
+          "hanzi": "国际",
+          "pinyin": "guójì",
+          "meaning_en": "international",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "government-politics",
+          "subtopic_ids": [
+            "government-politics"
+          ],
+          "examples": [
+            {
+              "id": "ex-1280-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是国际比赛吗？",
+              "pinyin": "Zhè shì guójì bǐsài ma?",
+              "english": "Is this an international competition?",
+              "teaching_note": "Short Anki-focused spoken use of 国际; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1280-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个城市有国际机场。",
+              "pinyin": "Zhège chéngshì yǒu guójì jīchǎng.",
+              "english": "This city has an international airport.",
+              "teaching_note": "Plain descriptive or narrative use of 国际; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1280
+            }
+          ]
+        },
+        {
+          "id": "w-1394",
+          "hanzi": "禁止",
+          "pinyin": "jìnzhǐ",
+          "meaning_en": "prohibit; forbid",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "examples": [
+            {
+              "id": "ex-1394-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里禁止停车。",
+              "pinyin": "Zhèlǐ jìnzhǐ tíngchē.",
+              "english": "Parking is prohibited here.",
+              "teaching_note": "Short Anki-focused spoken use of 禁止; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1394-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校禁止学生在教室里吃饭。",
+              "pinyin": "Xuéxiào jìnzhǐ xuéshēng zài jiàoshì lǐ chī fàn.",
+              "english": "The school forbids students from eating in classrooms.",
+              "teaching_note": "Plain descriptive or narrative use of 禁止; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1394
+            }
+          ]
+        },
+        {
+          "id": "w-1512",
+          "hanzi": "民族",
+          "pinyin": "mínzú",
+          "meaning_en": "ethnic group; nationality",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "examples": [
+            {
+              "id": "ex-1512-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你知道这个民族吗？",
+              "pinyin": "Nǐ zhīdào zhège mínzú ma?",
+              "english": "Do you know this ethnic group?",
+              "teaching_note": "Short Anki-focused spoken use of 民族; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1512-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个国家有很多民族。",
+              "pinyin": "Zhège guójiā yǒu hěn duō mínzú.",
+              "english": "This country has many ethnic groups.",
+              "teaching_note": "Plain descriptive or narrative use of 民族; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1512
+            }
+          ]
+        },
+        {
+          "id": "w-1639",
+          "hanzi": "社会",
+          "pinyin": "shèhuì",
+          "meaning_en": "society",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "examples": [
+            {
+              "id": "ex-1639-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "社会变化真大。",
+              "pinyin": "Shèhuì biànhuà zhēn dà.",
+              "english": "Society is changing so much.",
+              "teaching_note": "Short Anki-focused spoken use of 社会; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1639-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校也是社会的一部分。",
+              "pinyin": "Xuéxiào yě shì shèhuì de yí bùfen.",
+              "english": "Schools are also part of society.",
+              "teaching_note": "Plain descriptive or narrative use of 社会; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1639
+            }
+          ]
+        },
+        {
+          "id": "w-1643",
+          "hanzi": "身份证",
+          "pinyin": "shēnfènzhèng",
+          "meaning_en": "identity card; ID card",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law",
+            "people-identity"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "examples": [
+            {
+              "id": "ex-1643-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "带身份证了吗？",
+              "pinyin": "Dài shēnfènzhèng le ma?",
+              "english": "Did you bring your ID card?",
+              "teaching_note": "Short Anki-focused spoken use of 身份证; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1643-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "入住时要带身份证。",
+              "pinyin": "Rùzhù shí yào dài shēnfènzhèng.",
+              "english": "Bring your identity card when checking in.",
+              "teaching_note": "Plain descriptive or narrative use of 身份证; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1643
+            }
+          ]
+        },
+        {
+          "id": "w-1667",
+          "hanzi": "使馆",
+          "pinyin": "shǐguǎn",
+          "meaning_en": "embassy; diplomatic mission",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law",
+            "places-directions"
+          ],
+          "primary_subtopic_id": "government-politics",
+          "subtopic_ids": [
+            "government-politics"
+          ],
+          "examples": [
+            {
+              "id": "ex-1667-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "使馆在哪里？",
+              "pinyin": "Shǐguǎn zài nǎlǐ?",
+              "english": "Where is the embassy?",
+              "teaching_note": "Short Anki-focused spoken use of 使馆; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1667-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他明天要去使馆办事。",
+              "pinyin": "Tā míngtiān yào qù shǐguǎn bànshì.",
+              "english": "He needs to go to the embassy tomorrow.",
+              "teaching_note": "Plain descriptive or narrative use of 使馆; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1667
+            }
+          ]
+        },
+        {
+          "id": "w-1912",
+          "hanzi": "允许",
+          "pinyin": "yǔnxǔ",
+          "meaning_en": "allow; permit",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "examples": [
+            {
+              "id": "ex-1912-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里允许拍照吗？",
+              "pinyin": "Zhèlǐ yǔnxǔ pāizhào ma?",
+              "english": "Can we take photos here?",
+              "teaching_note": "Short Anki-focused spoken use of 允许; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1912-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校不允许学生迟到。",
+              "pinyin": "Xuéxiào bù yǔnxǔ xuéshēng chídào.",
+              "english": "The school doesn't allow students to be late.",
+              "teaching_note": "Plain descriptive or narrative use of 允许; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1912
+            }
+          ]
+        },
+        {
+          "id": "w-1936",
+          "hanzi": "证件",
+          "pinyin": "zhèngjiàn",
+          "meaning_en": "identification documents",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law",
+            "people-identity"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "examples": [
+            {
+              "id": "ex-1936-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "证件带了吗？",
+              "pinyin": "Zhèngjiàn dài le ma?",
+              "english": "Did you bring your documents?",
+              "teaching_note": "Short Anki-focused spoken use of 证件; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1936-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "入住时请带好身份证等证件。",
+              "pinyin": "Rùzhù shí qǐng dài hǎo shēnfènzhèng děng zhèngjiàn.",
+              "english": "Bring your ID and other documents when checking in.",
+              "teaching_note": "Plain descriptive or narrative use of 证件; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1936
+            }
+          ]
+        },
+        {
+          "id": "w-0505",
+          "hanzi": "安全",
+          "pinyin": "ānquán",
+          "meaning_en": "safe; safety",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "examples": [
+            {
+              "id": "ex-0505-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这条路安全吗？",
+              "pinyin": "zhè tiáo lù ānquán ma?",
+              "english": "Is this road safe?",
+              "teaching_note": "Short everyday spoken use of 安全."
+            },
+            {
+              "id": "ex-0505-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "晚上一个人回家要注意安全。",
+              "pinyin": "wǎnshang yí ge rén huí jiā yào zhùyì ānquán.",
+              "english": "Pay attention to safety when going home alone at night.",
+              "teaching_note": "Simple descriptive or narrative use of 安全."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 505
+            }
+          ]
+        },
+        {
+          "id": "w-0658",
+          "hanzi": "国家",
+          "pinyin": "guójiā",
+          "meaning_en": "country; nation",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions",
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "examples": [
+            {
+              "id": "ex-0658-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你去过哪个国家？",
+              "pinyin": "nǐ qù guo nǎge guójiā?",
+              "english": "Which countries have you been to?",
+              "teaching_note": "Short everyday spoken use of 国家."
+            },
+            {
+              "id": "ex-0658-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "中国是一个很大的国家。",
+              "pinyin": "Zhōngguó shì yí ge hěn dà de guójiā.",
+              "english": "China is a very large country.",
+              "teaching_note": "Simple descriptive or narrative use of 国家."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 658
+            }
+          ]
+        },
+        {
+          "id": "w-0674",
+          "hanzi": "护照",
+          "pinyin": "hùzhào",
+          "meaning_en": "passport",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport",
+            "society-government-law"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0674-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "护照带了吗？",
+              "pinyin": "hùzhào dài le ma?",
+              "english": "Did you bring your passport?",
+              "teaching_note": "Short everyday spoken use of 护照."
+            },
+            {
+              "id": "ex-0674-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "出国时必须带护照。",
+              "pinyin": "chūguó shí bìxū dài hùzhào.",
+              "english": "You must bring your passport when going abroad.",
+              "teaching_note": "Simple descriptive or narrative use of 护照."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 674
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 安检 (ānjiǎn)",
+        "explanation": "安检 (ānjiǎn) means “security check” (verb).",
+        "example_id": "ex-1004-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 法 (fǎ)",
+        "explanation": "法 (fǎ) means “method; law” (noun).",
+        "example_id": "ex-1187-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1004-1",
+      "ex-1187-1",
+      "ex-1188-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "Why does the passage say everyone should follow public rules?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "So that everyone’s life is safer and more orderly.",
+          "explanation": "The passage concludes with 遵守这些规则，大家的生活才会更加安全有序."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 规定 or 禁止 and 身份证 or 安检.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "按照机场的规定，过安检时必须出示身份证，并且禁止携带危险物品。",
+          "explanation": "Use civic/rule terms naturally."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which verb means \"to prohibit / forbid\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "允许",
+              "pinyin": "yǔnxǔ",
+              "meaning_en": "allow"
+            },
+            {
+              "id": "b",
+              "hanzi": "禁止",
+              "pinyin": "jìnzhǐ",
+              "meaning_en": "prohibit"
+            },
+            {
+              "id": "c",
+              "hanzi": "安检",
+              "pinyin": "ānjiǎn",
+              "meaning_en": "security check"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "禁止 means to prohibit or forbid."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which noun means \"ID card\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "身份证",
+              "pinyin": "shēnfènzhèng",
+              "meaning_en": "ID card"
+            },
+            {
+              "id": "b",
+              "hanzi": "使馆",
+              "pinyin": "shǐguǎn",
+              "meaning_en": "embassy"
+            },
+            {
+              "id": "c",
+              "hanzi": "民族",
+              "pinyin": "mínzú",
+              "meaning_en": "ethnic group"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "身份证 means identity card."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which noun means \"law\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "社会",
+              "pinyin": "shèhuì",
+              "meaning_en": "society"
+            },
+            {
+              "id": "b",
+              "hanzi": "法律",
+              "pinyin": "fǎlǜ",
+              "meaning_en": "law"
+            },
+            {
+              "id": "c",
+              "hanzi": "公共",
+              "pinyin": "gōnggòng",
+              "meaning_en": "public"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "法律 means law."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "At the Airport and Embassy",
+        "context_en": "Two travelers check their IDs and follow airport security rules.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "过安检以前，请把身份证和护照等证件准备好。",
+            "pinyin": "Guò ānjiǎn yǐqián, qǐng bǎ shēnfènzhèng hé hùzhào děng zhèngjiàn zhǔnbèi hǎo.",
+            "english": "Before going through security check, please have your ID card, passport, and other documents ready."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "都拿在手里了。对了，按照规定，这里禁止带大瓶液体，对吧？",
+            "pinyin": "Dōu ná zài shǒu lǐ le. Duìle, ànzhào guīdìng, zhèlǐ jìnzhǐ dài dà píng yètǐ, duì ba?",
+            "english": "I have them in hand. By the way, according to the rules, bringing large bottles of liquid is prohibited here, right?"
+          },
+          {
+            "speaker": "A",
+            "hanzi": "是的，不过小瓶装是允许的。国际航班检查会更严格一些。",
+            "pinyin": "Shìde, búguò xiǎo píngzhuāng shì yǔnxǔ de. Guójì hángbān jiǎnchá huì gèng yángé yìxiē.",
+            "english": "Yes, though small bottles are allowed. International flights have stricter checks."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "明白，如果证件丢了还要去使馆补办，确实得遵守法律和规定。",
+            "pinyin": "Míngbai, rúguǒ zhèngjiàn diū le hái yào qù shǐguǎn bǔbàn, quèshí děi zūnshǒu fǎlǜ hé guīdìng.",
+            "english": "Got it—if documents are lost you’d even have to go to the embassy to replace them, so we really must follow the laws and rules."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Prohibiting and permitting with 禁止 / 允许",
+          "explanation_en": "禁止 (jìnzhǐ, \"forbid\") and 允许 (yǔnxǔ, \"allow\") are used in public rules and polite permissions.",
+          "pattern_hanzi": "<Place> + 禁止 / 允许 + <Action>",
+          "pattern_pinyin": "<Place> + jìnzhǐ / yǔnxǔ + <Action>",
+          "pattern_pseudo_translation": "<Place> + forbids / allows + <Action>",
+          "examples": [
+            {
+              "hanzi": "公共场所禁止大声喧哗和吸烟。",
+              "pinyin": "Gōnggòng chǎngsuǒ jìnzhǐ dàshēng xuānhuá hé xīyān.",
+              "english": "Public places prohibit loud noise and smoking."
+            },
+            {
+              "hanzi": "图书馆不允许把饮料带进阅览室。",
+              "pinyin": "Túshūguǎn bù yǔnxǔ bǎ yǐnliào dài jìn yuèlǎnshì.",
+              "english": "The library does not allow bringing drinks into the reading room."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Following regulations with 规定",
+          "explanation_en": "规定 (guīdìng) works as a noun (\"rule / regulation\") after 按照 / 遵守, or as a verb (\"stipulate\").",
+          "pattern_hanzi": "按照 + <Place> + 的 + 规定 + ，<Clause>",
+          "pattern_pinyin": "ànzhào + <Place> + de + guīdìng + , <Clause>",
+          "pattern_pseudo_translation": "according to + <Place> + ’s + rules + , <Clause>",
+          "examples": [
+            {
+              "hanzi": "按照公司的规定，请假需要提前申请。",
+              "pinyin": "Ànzhào gōngsī de guīdìng, qǐngjià xūyào tíqián shēnqǐng.",
+              "english": "According to company regulations, leave must be requested in advance."
+            },
+            {
+              "hanzi": "法律规定每个人都应该爱护公共环境。",
+              "pinyin": "Fǎlǜ guīdìng měi ge rén dōu yīnggāi àihù gōnggòng huánjìng.",
+              "english": "The law stipulates that everyone should protect the public environment."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Talk about civic life, documents, and international diversity.",
+        "model": {
+          "hanzi": "中国是一个多民族、有着丰富文化的国家。",
+          "pinyin": "Zhōngguó shì yí ge duō mínzú, yǒu zhe fēngfù wénhuà de guójiā.",
+          "english": "China is a multi-ethnic country with rich culture."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say everyone in society should follow the law.",
+            "model_answer": {
+              "hanzi": "社会上的每个人都应该遵守法律。",
+              "pinyin": "Shèhuì shàng de měi ge rén dōu yīnggāi zūnshǒu fǎlǜ.",
+              "english": "Everyone in society should obey the law."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say this is an international cultural exchange event.",
+            "model_answer": {
+              "hanzi": "这是一次重要的国际文化交流活动。",
+              "pinyin": "Zhè shì yí cì zhòngyào de guójì wénhuà jiāoliú huódòng.",
+              "english": "This is an important international cultural exchange event."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say you need to pass through security check before entering the station.",
+            "model_answer": {
+              "hanzi": "进火车站以前，所有旅客都要过安检。",
+              "pinyin": "Jìn huǒchēzhàn yǐqián, suǒyǒu lǚkè dōu yào guò ānjiǎn.",
+              "english": "Before entering the train station, all passengers must pass through security check."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Rules in Public Spaces",
+        "paragraphs": [
+          {
+            "hanzi": "在现代社会里，无论是坐高铁、坐飞机，还是去医院和图书馆，都有明确的公共规定。",
+            "pinyin": "Zài xiàndài shèhuì lǐ, wúlùn shì zuò gāotiě, zuò fēijī, háishi qù yīyuàn hé túshūguǎn, dōu yǒu míngquè de gōnggòng guīdìng.",
+            "english": "In modern society, whether taking high-speed rail, flying, or going to a hospital or library, there are clear public regulations."
+          },
+          {
+            "hanzi": "比如进站前要出示身份证等有效证件并接受安检，馆内禁止吸烟，只允许轻声交谈。遵守这些规则，大家的生活才会更加安全有序。",
+            "pinyin": "Bǐrú jìnzhàn qián yào chūshì shēnfènzhèng děng yǒuxiào zhèngjiàn bìng jiēshòu ānjiǎn, guǎn nèi jìnzhǐ xīyān, zhǐ yǔnxǔ qīngshēng jiāotán. Zūnshǒu zhèxiē guīzé, dàjiā de shēnghuó cái huì gèngjiā ānquán yǒuxù.",
+            "english": "For example, before entering a station you must show a valid ID such as an ID card and go through security check; smoking is prohibited inside venues and only quiet conversation is allowed. Following these rules makes everyone’s life safer and more orderly."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What must you do before entering a train station according to the passage?",
+            "answer_en": "Show a valid ID such as an ID card and undergo security check."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What is prohibited and what is allowed inside public venues?",
+            "answer_en": "Smoking is prohibited, and only quiet conversation is allowed."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "State one public rule using 禁止 or 允许.",
+          "model_answer": {
+            "hanzi": "在地铁车厢里禁止吃东西，只允许喝水。",
+            "pinyin": "Zài dìtiě chēxiāng lǐ jìnzhǐ chī dōngxi, zhǐ yǔnxǔ hē shuǐ.",
+            "english": "Eating is prohibited inside subway cars; only drinking water is allowed."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Say what documents you carry when traveling using 身份证 or 证件.",
+          "model_answer": {
+            "hanzi": "去外地出差时，我一定会带好身份证和工作证件。",
+            "pinyin": "Qù wàidì chūchāi shí, wǒ yídìng huì dài hǎo shēnfènzhèng hé gōngzuò zhèngjiàn.",
+            "english": "When going on a business trip out of town, I definitely bring my ID card and work ID."
+          }
+        }
+      ],
+      "common_pitfall": "身份证 is specifically the national identity card, whereas 证件 is the general word for all official IDs and certificates (passport, driver’s license, student ID, etc.).",
+      "pronunciation_focus": "法律 (fǎlǜ) pairs third-tone fǎ with fourth-tone lǜ (rounded ü); 允许 (yǔnxǔ) has two third tones, shifting 允 to yúnxǔ.",
+      "review": {
+        "can_do": [
+          "Talk about laws, rules, prohibitions, and permissions.",
+          "Handle security checks and ID documents.",
+          "Discuss society, nationalities, and international topics."
+        ],
+        "entry_ids": [
+          1004,
+          1187,
+          1188,
+          1253,
+          1278,
+          1280,
+          1394,
+          1512,
+          1639,
+          1643,
+          1667,
+          1912,
+          1936
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-society-law-and-rules--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-society-law-and-rules--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-society-law-and-rules--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-society-law-and-rules--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Prohibiting and permitting with 禁止 / 允许",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-society-law-and-rules--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Following regulations with 规定",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-society-law-and-rules--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-society-law-and-rules--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say everyone in society should follow the law.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-society-law-and-rules--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say this is an international cultural exchange event.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-society-law-and-rules--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say you need to pass through security check before entering the station.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-society-law-and-rules--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-society-law-and-rules--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What must you do before entering a train station according to the passage?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-society-law-and-rules--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What is prohibited and what is allowed inside public venues?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-society-law-and-rules--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-society-law-and-rules--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: State one public rule using 禁止 or 允许.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-society-law-and-rules--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Say what documents you carry when traveling using 身份证 or 证件.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-society-law-and-rules--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-society-law-and-rules--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-society-law-and-rules--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-society-law-and-rules--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-society-law-and-rules--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-society-law-and-rules--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to prohibit / forbid\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-society-law-and-rules--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"ID card\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-society-law-and-rules--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which noun means \"law\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-society-law-and-rules--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-society-law-and-rules--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

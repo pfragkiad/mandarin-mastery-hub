@@ -1,0 +1,1487 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-physical-properties-and-states",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Physical Properties & States",
+    "subtitle": "Coarse vs. fine, thick vs. light, empty vs. full, and fresh",
+    "description": "Describe physical properties of objects, spaces, weather, and flavors using twelve core HSK 4 adjectives.",
+    "slug": "hsk4-physical-properties-and-states"
+  },
+  "classification": {
+    "primary_topic_id": "qualities-feelings",
+    "topic_ids": [
+      "qualities-feelings"
+    ],
+    "tags": [
+      "adjectives",
+      "physical",
+      "descriptions"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "physical-properties",
+    "subtopic_ids": [
+      "physical-properties"
+    ]
+  },
+  "learning_objectives": [
+    "Contrast thickness and texture: 粗 vs. 细, 厚 vs. 轻.",
+    "Describe states of containers and spaces: 干, 空, 亮, and 满.",
+    "Describe temperature, depth, level, and freshness: 低, 凉, 深, and 鲜."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "丝": "Characters:丝",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "乎": "Characters:乎",
+    "也": "Characters:也",
+    "乡": "Characters:乡",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "亮": "Characters:亮",
+    "人": "Characters:人",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "但": "Characters:但",
+    "位": "Characters:位",
+    "低": "Characters:低",
+    "你": "Characters:你",
+    "便": "Characters:便",
+    "倒": "Characters:倒",
+    "候": "Characters:候",
+    "停": "Characters:停",
+    "儿": "Characters:儿",
+    "充": "Characters:充",
+    "先": "Characters:先",
+    "公": "Characters:公",
+    "六": "Characters:六",
+    "兴": "Characters:兴",
+    "典": "Characters:典",
+    "再": "Characters:再",
+    "写": "Characters:写",
+    "凉": "Characters:凉",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "刚": "Characters:刚",
+    "别": "Characters:别",
+    "包": "Characters:包",
+    "北": "Characters:北",
+    "医": "Characters:医",
+    "却": "Characters:却",
+    "厚": "Characters:厚",
+    "原": "Characters:原",
+    "去": "Characters:去",
+    "又": "Characters:又",
+    "友": "Characters:友",
+    "发": "Characters:发",
+    "可": "Characters:可",
+    "合": "Characters:合",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "味": "Characters:味",
+    "和": "Characters:和",
+    "哪": "Characters:哪",
+    "喝": "Characters:喝",
+    "回": "Characters:回",
+    "因": "Characters:因",
+    "园": "Characters:园",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坐": "Characters:坐",
+    "块": "Characters:块",
+    "墙": "Characters:墙",
+    "壮": "Characters:壮",
+    "声": "Characters:声",
+    "外": "Characters:外",
+    "夜": "Characters:夜",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "头": "Characters:头",
+    "套": "Characters:套",
+    "奶": "Characters:奶",
+    "她": "Characters:她",
+    "嫩": "Characters:嫩",
+    "子": "Characters:子",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "它": "Characters:它",
+    "完": "Characters:完",
+    "实": "Characters:实",
+    "室": "Characters:室",
+    "家": "Characters:家",
+    "宽": "Characters:宽",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "屏": "Characters:屏",
+    "已": "Characters:已",
+    "巾": "Characters:巾",
+    "市": "Characters:市",
+    "带": "Characters:带",
+    "幕": "Characters:幕",
+    "干": "Characters:干",
+    "座": "Characters:座",
+    "张": "Characters:张",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "忘": "Characters:忘",
+    "快": "Characters:快",
+    "感": "Characters:感",
+    "我": "Characters:我",
+    "房": "Characters:房",
+    "手": "Characters:手",
+    "才": "Characters:才",
+    "披": "Characters:披",
+    "拎": "Characters:拎",
+    "挑": "Characters:挑",
+    "提": "Characters:提",
+    "摆": "Characters:摆",
+    "摊": "Characters:摊",
+    "摘": "Characters:摘",
+    "摸": "Characters:摸",
+    "撑": "Characters:撑",
+    "支": "Characters:支",
+    "放": "Characters:放",
+    "教": "Characters:教",
+    "敞": "Characters:敞",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "星": "Characters:星",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "晨": "Characters:晨",
+    "暖": "Characters:暖",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "服": "Characters:服",
+    "本": "Characters:本",
+    "李": "Characters:李",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "杯": "Characters:杯",
+    "果": "Characters:果",
+    "架": "Characters:架",
+    "柱": "Characters:柱",
+    "树": "Characters:树",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "根": "Characters:根",
+    "桌": "Characters:桌",
+    "桥": "Characters:桥",
+    "棒": "Characters:棒",
+    "棵": "Characters:棵",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汤": "Characters:汤",
+    "没": "Characters:没",
+    "河": "Characters:河",
+    "泳": "Characters:泳",
+    "洗": "Characters:洗",
+    "海": "Characters:海",
+    "深": "Characters:深",
+    "清": "Characters:清",
+    "温": "Characters:温",
+    "游": "Characters:游",
+    "湿": "Characters:湿",
+    "源": "Characters:源",
+    "满": "Characters:满",
+    "灯": "Characters:灯",
+    "点": "Characters:点",
+    "炼": "Characters:炼",
+    "热": "Characters:热",
+    "爽": "Characters:爽",
+    "特": "Characters:特",
+    "现": "Characters:现",
+    "球": "Characters:球",
+    "瓜": "Characters:瓜",
+    "甜": "Characters:甜",
+    "生": "Characters:生",
+    "由": "Characters:由",
+    "电": "Characters:电",
+    "的": "Characters:的",
+    "盘": "Characters:盘",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "石": "Characters:石",
+    "碗": "Characters:碗",
+    "秋": "Characters:秋",
+    "稍": "Characters:稍",
+    "空": "Characters:空",
+    "笔": "Characters:笔",
+    "等": "Characters:等",
+    "箱": "Characters:箱",
+    "篮": "Characters:篮",
+    "粗": "Characters:粗",
+    "索": "Characters:索",
+    "线": "Characters:线",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "能": "Characters:能",
+    "脑": "Characters:脑",
+    "腐": "Characters:腐",
+    "臂": "Characters:臂",
+    "舒": "Characters:舒",
+    "茶": "Characters:茶",
+    "菜": "Characters:菜",
+    "薄": "Characters:薄",
+    "行": "Characters:行",
+    "衣": "Characters:衣",
+    "衫": "Characters:衫",
+    "衬": "Characters:衬",
+    "装": "Characters:装",
+    "要": "Characters:要",
+    "觉": "Characters:觉",
+    "让": "Characters:让",
+    "记": "Characters:记",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "说": "Characters:说",
+    "豆": "Characters:豆",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "足": "Characters:足",
+    "踢": "Characters:踢",
+    "轻": "Characters:轻",
+    "较": "Characters:较",
+    "边": "Characters:边",
+    "过": "Characters:过",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "适": "Characters:适",
+    "道": "Characters:道",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "采": "Characters:采",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "钢": "Characters:钢",
+    "锻": "Characters:锻",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "间": "Characters:间",
+    "闹": "Characters:闹",
+    "阳": "Characters:阳",
+    "院": "Characters:院",
+    "雨": "Characters:雨",
+    "零": "Characters:零",
+    "音": "Characters:音",
+    "风": "Characters:风",
+    "食": "Characters:食",
+    "饭": "Characters:饭",
+    "馆": "Characters:馆",
+    "高": "Characters:高",
+    "鱼": "Characters:鱼",
+    "鲜": "Characters:鲜",
+    "鸡": "Characters:鸡",
+    "黄": "Characters:黄"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "12 paired and high-frequency physical property adjectives.",
+      "focus": "Note 空 (kōng, empty: 空房间) vs. lesson 34’s 空 (kòng, free time), and 干 (gān, dry) vs. 湿 (wet)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1105",
+          "hanzi": "粗",
+          "pinyin": "cū",
+          "meaning_en": "coarse; rough",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-1105-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这棵树真粗！",
+              "pinyin": "Zhè kē shù zhēn cū!",
+              "english": "This tree is really thick!",
+              "teaching_note": "Short Anki-focused spoken use of 粗; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1105-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公园里有一棵很粗的树。",
+              "pinyin": "Gōngyuán lǐ yǒu yì kē hěn cū de shù.",
+              "english": "There is a very thick tree in the park.",
+              "teaching_note": "Plain descriptive or narrative use of 粗; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1105
+            }
+          ]
+        },
+        {
+          "id": "w-1149",
+          "hanzi": "低",
+          "pinyin": "dī",
+          "meaning_en": "low",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-1149-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "太低了！",
+              "pinyin": "Tài dī le!",
+              "english": "It's too low!",
+              "teaching_note": "Short Anki-focused spoken use of 低; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1149-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "今天的气温很低。",
+              "pinyin": "Jīntiān de qìwēn hěn dī.",
+              "english": "Today's temperature is very low.",
+              "teaching_note": "Plain descriptive or narrative use of 低; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1149
+            }
+          ]
+        },
+        {
+          "id": "w-1220",
+          "hanzi": "干",
+          "pinyin": "gān",
+          "meaning_en": "dry",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "noun"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-1220-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "衣服干了吗？",
+              "pinyin": "Yīfu gān le ma?",
+              "english": "Are the clothes dry?",
+              "teaching_note": "Short Anki-focused spoken use of 干; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1220-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "衣服洗完后，很快就干了。",
+              "pinyin": "Yīfu xǐ wán hòu, hěn kuài jiù gān le.",
+              "english": "The clothes dried quickly after being washed.",
+              "teaching_note": "Written use of 干; editorial revision, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1220
+            }
+          ]
+        },
+        {
+          "id": "w-1297",
+          "hanzi": "厚",
+          "pinyin": "hòu",
+          "meaning_en": "thick",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-1297-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这本书太厚了。",
+              "pinyin": "Zhè běn shū tài hòu le.",
+              "english": "This book is too thick.",
+              "teaching_note": "Short Anki-focused spoken use of 厚; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1297-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这件大衣很厚很暖和。",
+              "pinyin": "Zhè jiàn dàyī hěn hòu hěn nuǎnhuo.",
+              "english": "This coat is thick and warm.",
+              "teaching_note": "Plain descriptive or narrative use of 厚; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1297
+            }
+          ]
+        },
+        {
+          "id": "w-1436",
+          "hanzi": "空",
+          "pinyin": "kōng",
+          "meaning_en": "empty; vacant",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "adverb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-1436-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个房间空吗？",
+              "pinyin": "Zhège fángjiān kōng ma?",
+              "english": "Is this room empty?",
+              "teaching_note": "Short Anki-focused spoken use of 空; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1436-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "教室里还有两个空座位。",
+              "pinyin": "Jiàoshì lǐ hái yǒu liǎng ge kōng zuòwèi.",
+              "english": "There are still two empty seats in the classroom.",
+              "teaching_note": "Plain descriptive or narrative use of 空; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1436
+            }
+          ]
+        },
+        {
+          "id": "w-1471",
+          "hanzi": "凉",
+          "pinyin": "liáng",
+          "meaning_en": "cool (temperature)",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-1471-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今天很凉。",
+              "pinyin": "Jīntiān hěn liáng.",
+              "english": "It's cool today.",
+              "teaching_note": "Short Anki-focused spoken use of 凉; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1471-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "秋天早上的天气有点儿凉。",
+              "pinyin": "Qiūtiān zǎoshang de tiānqì yǒudiǎnr liáng.",
+              "english": "Autumn mornings are a little cool.",
+              "teaching_note": "Plain descriptive or narrative use of 凉; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1471
+            }
+          ]
+        },
+        {
+          "id": "w-1474",
+          "hanzi": "亮",
+          "pinyin": "liàng",
+          "meaning_en": "bright; shine",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-1474-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "灯太亮了。",
+              "pinyin": "Dēng tài liàng le.",
+              "english": "The light is too bright.",
+              "teaching_note": "Short Anki-focused spoken use of 亮; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1474-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "夜晚的星星很亮。",
+              "pinyin": "Yèwǎn de xīngxing hěn liàng.",
+              "english": "The stars are bright at night.",
+              "teaching_note": "Plain descriptive or narrative use of 亮; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1474
+            }
+          ]
+        },
+        {
+          "id": "w-1496",
+          "hanzi": "满",
+          "pinyin": "mǎn",
+          "meaning_en": "full; filled",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-1496-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个杯子满了！",
+              "pinyin": "Zhège bēizi mǎn le!",
+              "english": "This cup is full!",
+              "teaching_note": "Short Anki-focused spoken use of 满; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1496-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "房间里坐满了学生。",
+              "pinyin": "Fángjiān lǐ zuò mǎn le xuéshēng.",
+              "english": "The room is full of students.",
+              "teaching_note": "Plain descriptive or narrative use of 满; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1496
+            }
+          ]
+        },
+        {
+          "id": "w-1587",
+          "hanzi": "轻",
+          "pinyin": "qīng",
+          "meaning_en": "light (not heavy)",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-1587-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个包很轻。",
+              "pinyin": "Zhège bāo hěn qīng.",
+              "english": "This bag is light.",
+              "teaching_note": "Short Anki-focused spoken use of 轻; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1587-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这件衣服很轻也很舒服。",
+              "pinyin": "Zhè jiàn yīfu hěn qīng yě hěn shūfu.",
+              "english": "This garment is light and comfortable.",
+              "teaching_note": "Plain descriptive or narrative use of 轻; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1587
+            }
+          ]
+        },
+        {
+          "id": "w-1644",
+          "hanzi": "深",
+          "pinyin": "shēn",
+          "meaning_en": "deep; profound",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "adverb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-1644-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里的水深吗？",
+              "pinyin": "Zhèlǐ de shuǐ shēn ma?",
+              "english": "Is the water deep here?",
+              "teaching_note": "Short Anki-focused spoken use of 深; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1644-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这条河的水很深。",
+              "pinyin": "Zhè tiáo hé de shuǐ hěn shēn.",
+              "english": "The water in this river is deep.",
+              "teaching_note": "Plain descriptive or narrative use of 深; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1644
+            }
+          ]
+        },
+        {
+          "id": "w-1791",
+          "hanzi": "细",
+          "pinyin": "xì",
+          "meaning_en": "thin; fine; careful",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-1791-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他的头发很细。",
+              "pinyin": "Tā de tóufa hěn xì.",
+              "english": "His hair is very fine.",
+              "teaching_note": "Short Anki-focused spoken use of 细; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1791-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她的头发又长又细。",
+              "pinyin": "Tā de tóufa yòu cháng yòu xì.",
+              "english": "Her hair is long and fine.",
+              "teaching_note": "Plain descriptive or narrative use of 细; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1791
+            }
+          ]
+        },
+        {
+          "id": "w-1794",
+          "hanzi": "鲜",
+          "pinyin": "xiān",
+          "meaning_en": "fresh; bright",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "examples": [
+            {
+              "id": "ex-1794-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这鱼很鲜！",
+              "pinyin": "Zhè yú hěn xiān!",
+              "english": "This fish is really fresh!",
+              "teaching_note": "Short Anki-focused spoken use of 鲜; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1794-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家饭馆的鸡汤味道很鲜。",
+              "pinyin": "Zhè jiā fànguǎn de jītāng wèidao hěn xiān.",
+              "english": "The chicken soup at this restaurant has a rich, savory flavor.",
+              "teaching_note": "Written use of 鲜; editorial revision, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1794
+            }
+          ]
+        },
+        {
+          "id": "w-0517",
+          "hanzi": "北",
+          "pinyin": "běi",
+          "meaning_en": "north",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "position-direction",
+          "subtopic_ids": [
+            "position-direction"
+          ],
+          "examples": [
+            {
+              "id": "ex-0517-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们往北走吧。",
+              "pinyin": "wǒmen wǎng běi zǒu ba.",
+              "english": "Let's go north.",
+              "teaching_note": "Short everyday spoken use of 北."
+            },
+            {
+              "id": "ex-0517-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校的北边有一家医院。",
+              "pinyin": "xuéxiào de běi biān yǒu yì jiā yīyuàn.",
+              "english": "There is a hospital north of the school.",
+              "teaching_note": "Simple descriptive or narrative use of 北."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 517
+            }
+          ]
+        },
+        {
+          "id": "w-0687",
+          "hanzi": "几乎",
+          "pinyin": "jīhū",
+          "meaning_en": "almost; nearly",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0687-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我几乎忘了！",
+              "pinyin": "wǒ jīhū wàng le!",
+              "english": "I almost forgot!",
+              "teaching_note": "Short everyday spoken use of 几乎."
+            },
+            {
+              "id": "ex-0687-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他几乎每天都锻炼。",
+              "pinyin": "tā jīhū měi tiān dōu duànliàn.",
+              "english": "He exercises almost every day.",
+              "teaching_note": "Simple descriptive or narrative use of 几乎."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 687
+            }
+          ]
+        },
+        {
+          "id": "w-0811",
+          "hanzi": "球场",
+          "pinyin": "qiúchǎng",
+          "meaning_en": "ball court; sports field",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "examples": [
+            {
+              "id": "ex-0811-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "球场在哪儿？",
+              "pinyin": "qiúchǎng zài nǎr?",
+              "english": "Where is the sports field?",
+              "teaching_note": "Short everyday spoken use of 球场."
+            },
+            {
+              "id": "ex-0811-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "孩子们在球场上踢足球。",
+              "pinyin": "háizimen zài qiúchǎng shàng tī zúqiú.",
+              "english": "The children are playing soccer on the field.",
+              "teaching_note": "Simple descriptive or narrative use of 球场."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 811
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 粗 (cū)",
+        "explanation": "粗 (cū) means “coarse; rough” (adjective).",
+        "example_id": "ex-1105-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 低 (dī)",
+        "explanation": "低 (dī) means “low” (adjective).",
+        "example_id": "ex-1149-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1105-1",
+      "ex-1149-1",
+      "ex-1220-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "Why did Grandma Zhang’s full basket feel light on the way home?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Because her heart was filled with a sense of satisfaction.",
+          "explanation": "Paragraph 2 ends with 因为心里装满了满足感."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 满, 空, and 凉 or 鲜.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "刚摘的鲜水果摆满了桌子，原本空着的盘子一下子就满了。",
+          "explanation": "Use physical adjectives naturally."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which adjective is the opposite of 细 (thin/fine)?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "粗",
+              "pinyin": "cū",
+              "meaning_en": "thick/coarse"
+            },
+            {
+              "id": "b",
+              "hanzi": "轻",
+              "pinyin": "qīng",
+              "meaning_en": "light"
+            },
+            {
+              "id": "c",
+              "hanzi": "低",
+              "pinyin": "dī",
+              "meaning_en": "low"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "粗 means thick (in diameter) or coarse."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which adjective means \"cool (temperature)\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "亮",
+              "pinyin": "liàng",
+              "meaning_en": "bright"
+            },
+            {
+              "id": "b",
+              "hanzi": "凉",
+              "pinyin": "liáng",
+              "meaning_en": "cool"
+            },
+            {
+              "id": "c",
+              "hanzi": "干",
+              "pinyin": "gān",
+              "meaning_en": "dry"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "凉 means cool."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which adjective means \"full / filled\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "空",
+              "pinyin": "kōng",
+              "meaning_en": "empty"
+            },
+            {
+              "id": "b",
+              "hanzi": "满",
+              "pinyin": "mǎn",
+              "meaning_en": "full"
+            },
+            {
+              "id": "c",
+              "hanzi": "深",
+              "pinyin": "shēn",
+              "meaning_en": "deep"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "满 means full."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Packing for a Trip and Choosing Clothes",
+        "context_en": "Two friends talk about packing a light suitcase, checking weather, and picking fresh fruit.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "明天去海边，你行李箱还是空的吗？别带太厚、太重的衣服了！",
+            "pinyin": "Míngtiān qù hǎibiān, nǐ xínglixiāng háishi kōng de ma? Bié dài tài hòu, tài zhòng de yīfu le!",
+            "english": "We’re going to the seaside tomorrow—is your suitcase still empty? Don’t bring clothes that are too thick or heavy!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "我挑了几件又轻又干爽的衬衫，晚上风凉的时候再披一件薄外套就行。",
+            "pinyin": "Wǒ tiāo le jǐ jiàn yòu qīng yòu gānshuǎng de chènshān, wǎnshang fēng liáng de shíhou zài pī yí jiàn báo wàitào jiù xíng.",
+            "english": "I picked a few shirts that are both light and dry-feeling; when the evening breeze turns cool, I’ll just put on a thin jacket."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "那边太阳亮得很，海水也比较深，听说海鲜特别鲜！",
+            "pinyin": "Nàbiān tàiyáng liàng de hěn, hǎishuǐ yě bǐjiào shēn, tīngshuō hǎixiān tèbié xiān!",
+            "english": "The sun over there is super bright, the seawater is fairly deep, and I heard the seafood is extraordinarily fresh!"
+          },
+          {
+            "speaker": "B",
+            "hanzi": "太棒了！那我带一根细一点儿的充电线，不要那根粗的，这样包里还能装满零食。",
+            "pinyin": "Tài bàng le! Nà wǒ dài yì gēn xì yìdiǎnr de chōngdiànxiàn, bú yào nà gēn cū de, zhèyàng bāo lǐ hái néng zhuāngmǎn língshí.",
+            "english": "Awesome! Then I’ll bring a thinner charging cable instead of that thick/coarse one, so the bag can still be packed full of snacks."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Pairing physical contrasts with 又 + Adj1 + 又 + Adj2",
+          "explanation_en": "Combine two compatible physical qualities (又轻又薄, 又鲜又嫩, 又亮又宽敞) using 又……又…….",
+          "pattern_hanzi": "又 + <Adj 1> + 又 + <Adj 2>",
+          "pattern_pinyin": "yòu + <Adj 1> + yòu + <Adj 2>",
+          "pattern_pseudo_translation": "both + <Adj 1> + and + <Adj 2>",
+          "examples": [
+            {
+              "hanzi": "这条丝巾又轻又细，摸起来特别舒服。",
+              "pinyin": "Zhè tiáo sījīn yòu qīng yòu xì, mō qǐlái tèbié shūfu.",
+              "english": "This silk scarf is both light and fine, and feels especially comfortable to touch."
+            },
+            {
+              "hanzi": "刚从树上摘下来的水果又鲜又甜。",
+              "pinyin": "Gāng cóng shù shàng zhāi xiàlái de shuǐguǒ yòu xiān yòu tián.",
+              "english": "Fruit freshly picked from the tree is both fresh and sweet."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Resultative fullness and emptiness with 装满 / 空着",
+          "explanation_en": "Use 满 as a resultative complement (装满, 坐满, 写满) and 空 with 着 or 的 for empty spaces.",
+          "pattern_hanzi": "<Verb> + 满 + <Contents> ； <Container / Seat> + 空着",
+          "pattern_pinyin": "<Verb> + mǎn + <Contents> ; <Container / Seat> + kōngzhe",
+          "pattern_pseudo_translation": "<Verb> + full of + <Contents> ; <Container / Seat> + is empty",
+          "examples": [
+            {
+              "hanzi": "桌上的书架已经放满了中文书，没有空地方了。",
+              "pinyin": "Zhuōshang de shūjià yǐjīng fàngmǎn le Zhōngwén shū, méiyǒu kōng dìfang le.",
+              "english": "The bookshelf on the desk is already filled with Chinese books; there’s no empty space left."
+            },
+            {
+              "hanzi": "雨停了，太阳一出来，地上的水很快就干了。",
+              "pinyin": "Yǔ tíng le, tàiyáng yì chūlái, dìshang de shuǐ hěn kuài jiù gān le.",
+              "english": "The rain stopped, and as soon as the sun came out, the water on the ground dried quickly."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 低, 粗, 细, 厚, 凉, and 深.",
+        "model": {
+          "hanzi": "这条河的水很深，不太适合小朋友游泳。",
+          "pinyin": "Zhè tiáo hé de shuǐ hěn shēn, bú tài shìhé xiǎo péngyou yóuyǒng.",
+          "english": "The water in this river is very deep, not very suitable for young children to swim."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say the bridge is supported by thick stone pillars and fine steel cables.",
+            "model_answer": {
+              "hanzi": "这座桥由粗壮的石柱和细长的钢索支撑着。",
+              "pinyin": "Zhè zuò qiáo yóu cūzhuàng de shízhù hé xìcháng de gāngsuǒ zhīchēngzhe.",
+              "english": "This bridge is supported by thick stone pillars and slender steel cables."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say the dictionary is thick, and his voice sounded low.",
+            "model_answer": {
+              "hanzi": "这本词典很厚，他说话的声音却很低。",
+              "pinyin": "Zhè běn cídiǎn hěn hòu, tā shuōhuà de shēngyīn què hěn dī.",
+              "english": "This dictionary is very thick, yet his speaking voice was very low."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say the soup has turned cool; warm it up before drinking.",
+            "model_answer": {
+              "hanzi": "这碗汤已经凉了，热一下再喝吧。",
+              "pinyin": "Zhè wǎn tāng yǐjīng liáng le, rè yíxià zài hē ba.",
+              "english": "This bowl of soup has already turned cool; warm it up before drinking."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Morning at the Village Market",
+        "paragraphs": [
+          {
+            "hanzi": "清晨六点，天刚亮，乡下的早市就已经热闹起来了。空气有点儿凉，但摊位上摆满了刚采摘的鲜菜和水果，看着就让人高兴。",
+            "pinyin": "Qīngchén liù diǎn, tiān gāng liàng, xiāngxia de zǎoshì jiù yǐjīng rènao qǐlái le. Kōngqì yǒudiǎnr liáng, dàn tānwèi shàng bǎimǎn le gāng cǎizhāi de xiāncài hé shuǐguǒ, kànzhe jiù ràng rén gāoxìng.",
+            "english": "At six in the morning, just as the sky grew bright, the countryside morning market was already lively. The air was a bit cool, but the stalls were packed with freshly picked vegetables and fruit, making you happy just looking at them."
+          },
+          {
+            "hanzi": "张奶奶提着一个空篮子走过来，先挑了几根细嫩的黄瓜，又买了一块厚实的干豆腐。回去的时候篮子装得满满的，拎起来却觉得很轻，因为心里装满了满足感。",
+            "pinyin": "Zhāng nǎinai tízhe yí ge kōng lánzi zǒu guòlái, xiān tiāo le jǐ gēn xìnèn de huánggua, yòu mǎi le yí kuài hòushí de gān dòufu. Huíqù de shíhou lánzi zhuāng de mǎnmǎn de, līn qǐlái què juéde hěn qīng, yīnwèi xīnli zhuāngmǎn le mǎnzúgǎn.",
+            "english": "Grandma Zhang walked over carrying an empty basket, first picking a few slender tender cucumbers and then buying a thick piece of dried tofu. On the way back her basket was packed full, yet felt very light in her hand because her heart was filled with satisfaction."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "What was the air like at six in the morning?",
+            "answer_en": "A bit cool (有点儿凉)."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What did Grandma Zhang buy at the market?",
+            "answer_en": "A few slender tender cucumbers and a thick piece of dried tofu."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe an object you use every day using 厚 or 轻, 粗 or 细, and 亮.",
+          "model_answer": {
+            "hanzi": "我新买的笔记本电脑又轻又薄，屏幕特别亮，电源线也很细，带着出门很方便。",
+            "pinyin": "Wǒ xīn mǎi de bǐjìběn diànnǎo yòu qīng yòu báo, píngmù tèbié liàng, diànyuánxiàn yě hěn xì, dàizhe chūmén hěn fāngbiàn.",
+            "english": "My newly bought laptop is both light and thin, the screen is super bright, and the power cord is thin too, very convenient to carry out."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Describe a room, cup, or meal using 空, 满, 干, 凉, or 鲜.",
+          "model_answer": {
+            "hanzi": "刚才还空着的茶杯现在倒满了热茶，等它稍微凉一点儿喝，味道可鲜了。",
+            "pinyin": "Gāngcái hái kōngzhe de chábēi xiànzài dàomǎn le rèchá, děng tā shāowēi liáng yìdiǎnr hē, wèidào kě xiān le.",
+            "english": "The teacup that was just empty is now poured full of hot tea; wait until it cools slightly to drink and the taste is so fresh."
+          }
+        }
+      ],
+      "common_pitfall": "粗 vs. 细 describes diameter/thickness of cylindrical things (线, 树干, 手臂) or coarseness of texture, whereas 厚 vs. 薄 describes flat objects (书, 衣服, 墙).",
+      "pronunciation_focus": "空 is kōng (1st tone) when meaning \"empty / vacant\" (空房间), and 干 is gān (1st tone) for \"dry\" (干衣服).",
+      "review": {
+        "can_do": [
+          "Contrast 粗/细, 厚/轻, 空/满, and 深/低.",
+          "Describe states with 干, 凉, 亮, and 鲜.",
+          "Use 又……又…… to combine physical qualities."
+        ],
+        "entry_ids": [
+          1105,
+          1149,
+          1220,
+          1297,
+          1436,
+          1471,
+          1474,
+          1496,
+          1587,
+          1644,
+          1791,
+          1794
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-physical-properties-and-states--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-physical-properties-and-states--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-physical-properties-and-states--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-physical-properties-and-states--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Pairing physical contrasts with 又 + Adj1 + 又 + Adj2",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-physical-properties-and-states--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Resultative fullness and emptiness with 装满 / 空着",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-physical-properties-and-states--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-physical-properties-and-states--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say the bridge is supported by thick stone pillars and fine steel cables.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-physical-properties-and-states--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say the dictionary is thick, and his voice sounded low.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-physical-properties-and-states--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say the soup has turned cool; warm it up before drinking.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-physical-properties-and-states--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-physical-properties-and-states--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: What was the air like at six in the morning?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-physical-properties-and-states--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What did Grandma Zhang buy at the market?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-physical-properties-and-states--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-physical-properties-and-states--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe an object you use every day using 厚 or 轻, 粗 or 细, and 亮.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-physical-properties-and-states--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Describe a room, cup, or meal using 空, 满, 干, 凉, or 鲜.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-physical-properties-and-states--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-physical-properties-and-states--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-physical-properties-and-states--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-physical-properties-and-states--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-physical-properties-and-states--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-physical-properties-and-states--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which adjective is the opposite of 细 (thin/fine)",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-physical-properties-and-states--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which adjective means \"cool (temperature)\"?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-physical-properties-and-states--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which adjective means \"full / filled\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-physical-properties-and-states--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-physical-properties-and-states--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

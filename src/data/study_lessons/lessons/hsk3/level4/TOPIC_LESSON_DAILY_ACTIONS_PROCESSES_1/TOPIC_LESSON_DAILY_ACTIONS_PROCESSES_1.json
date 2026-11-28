@@ -1,0 +1,1575 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk4-changes-growth-and-results",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Changes, Growth & Outcomes",
+    "subtitle": "Changing, continuing, reducing, and carrying out actions",
+    "description": "Describe ongoing processes, improvements, reductions, and investigations using key HSK 4 action verbs.",
+    "slug": "hsk4-changes-growth-and-results"
+  },
+  "classification": {
+    "primary_topic_id": "daily-actions",
+    "topic_ids": [
+      "daily-actions"
+    ],
+    "tags": [
+      "actions",
+      "change",
+      "process"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "processes-change",
+    "subtopic_ids": [
+      "processes-change"
+    ]
+  },
+  "learning_objectives": [
+    "Talk about initiating and carrying out work: 产生, 达到, 调查, 发出, 改, 继续, and 进行.",
+    "Express acceleration and strengthening: 加快 and 加强.",
+    "Express reduction and lowering: 减, 减轻, 减少, 降, and 降低."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 4 learners with Level 1-3 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "么": "Characters:么",
+    "之": "Characters:之",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "了": "Characters:了",
+    "争": "Characters:争",
+    "二": "Characters:二",
+    "于": "Characters:于",
+    "产": "Characters:产",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "今": "Characters:今",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "价": "Characters:价",
+    "休": "Characters:休",
+    "会": "Characters:会",
+    "低": "Characters:低",
+    "体": "Characters:体",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "保": "Characters:保",
+    "儿": "Characters:儿",
+    "元": "Characters:元",
+    "公": "Characters:公",
+    "再": "Characters:再",
+    "决": "Characters:决",
+    "准": "Characters:准",
+    "减": "Characters:减",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "到": "Characters:到",
+    "刻": "Characters:刻",
+    "力": "Characters:力",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "劳": "Characters:劳",
+    "化": "Characters:化",
+    "十": "Characters:十",
+    "压": "Characters:压",
+    "去": "Characters:去",
+    "又": "Characters:又",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "只": "Characters:只",
+    "司": "Characters:司",
+    "吃": "Characters:吃",
+    "各": "Characters:各",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "员": "Characters:员",
+    "周": "Characters:周",
+    "咖": "Characters:咖",
+    "咱": "Characters:咱",
+    "品": "Characters:品",
+    "啡": "Characters:啡",
+    "喝": "Characters:喝",
+    "回": "Characters:回",
+    "团": "Characters:团",
+    "图": "Characters:图",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坚": "Characters:坚",
+    "堂": "Characters:堂",
+    "声": "Characters:声",
+    "备": "Characters:备",
+    "复": "Characters:复",
+    "多": "Characters:多",
+    "夜": "Characters:夜",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "学": "Characters:学",
+    "定": "Characters:定",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "工": "Characters:工",
+    "市": "Characters:市",
+    "师": "Characters:师",
+    "希": "Characters:希",
+    "帮": "Characters:帮",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "并": "Characters:并",
+    "应": "Characters:应",
+    "度": "Characters:度",
+    "建": "Characters:建",
+    "强": "Characters:强",
+    "很": "Characters:很",
+    "律": "Characters:律",
+    "得": "Characters:得",
+    "必": "Characters:必",
+    "忙": "Characters:忙",
+    "快": "Characters:快",
+    "怎": "Characters:怎",
+    "息": "Characters:息",
+    "惫": "Characters:惫",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "户": "Characters:户",
+    "手": "Characters:手",
+    "才": "Characters:才",
+    "担": "Characters:担",
+    "持": "Characters:持",
+    "掉": "Characters:掉",
+    "摄": "Characters:摄",
+    "收": "Characters:收",
+    "改": "Characters:改",
+    "效": "Characters:效",
+    "数": "Characters:数",
+    "斤": "Characters:斤",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "族": "Characters:族",
+    "既": "Characters:既",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "易": "Characters:易",
+    "昨": "Characters:昨",
+    "显": "Characters:显",
+    "晚": "Characters:晚",
+    "更": "Characters:更",
+    "月": "Characters:月",
+    "服": "Characters:服",
+    "望": "Characters:望",
+    "本": "Characters:本",
+    "机": "Characters:机",
+    "来": "Characters:来",
+    "松": "Characters:松",
+    "果": "Characters:果",
+    "染": "Characters:染",
+    "查": "Characters:查",
+    "标": "Characters:标",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "格": "Characters:格",
+    "案": "Characters:案",
+    "检": "Characters:检",
+    "次": "Characters:次",
+    "正": "Characters:正",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "氏": "Characters:氏",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "求": "Characters:求",
+    "汉": "Characters:汉",
+    "污": "Characters:污",
+    "沟": "Characters:沟",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "流": "Characters:流",
+    "消": "Characters:消",
+    "温": "Characters:温",
+    "游": "Characters:游",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "现": "Characters:现",
+    "班": "Characters:班",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "疲": "Characters:疲",
+    "疼": "Characters:疼",
+    "痛": "Characters:痛",
+    "百": "Characters:百",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "看": "Characters:看",
+    "眠": "Characters:眠",
+    "睡": "Characters:睡",
+    "知": "Characters:知",
+    "程": "Characters:程",
+    "突": "Characters:突",
+    "立": "Characters:立",
+    "第": "Characters:第",
+    "答": "Characters:答",
+    "练": "Characters:练",
+    "终": "Characters:终",
+    "继": "Characters:继",
+    "续": "Characters:续",
+    "老": "Characters:老",
+    "考": "Characters:考",
+    "职": "Characters:职",
+    "背": "Characters:背",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "菜": "Characters:菜",
+    "行": "Characters:行",
+    "衣": "Characters:衣",
+    "要": "Characters:要",
+    "规": "Characters:规",
+    "讨": "Characters:讨",
+    "让": "Characters:让",
+    "训": "Characters:训",
+    "议": "Characters:议",
+    "论": "Characters:论",
+    "试": "Characters:试",
+    "该": "Characters:该",
+    "语": "Characters:语",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "读": "Characters:读",
+    "课": "Characters:课",
+    "谁": "Characters:谁",
+    "调": "Characters:调",
+    "负": "Characters:负",
+    "质": "Characters:质",
+    "费": "Characters:费",
+    "起": "Characters:起",
+    "车": "Characters:车",
+    "轻": "Characters:轻",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "通": "Characters:通",
+    "速": "Characters:速",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "错": "Characters:错",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "队": "Characters:队",
+    "降": "Characters:降",
+    "音": "Characters:音",
+    "须": "Characters:须",
+    "题": "Characters:题",
+    "食": "Characters:食",
+    "骑": "Characters:骑",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "Core process and change verbs for describing improvement, reduction, and ongoing projects.",
+      "focus": "Compare 减少 (decrease in number/amount), 减轻 (lighten weight or pressure), and 降低 (lower level, price, or speed)."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-1071",
+          "hanzi": "产生",
+          "pinyin": "chǎnshēng",
+          "meaning_en": "produce; give rise to",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-1071-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "怎么会产生这个问题？",
+              "pinyin": "Zěnme huì chǎnshēng zhège wèntí?",
+              "english": "How did this problem arise?",
+              "teaching_note": "Short Anki-focused spoken use of 产生; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1071-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个变化产生了新的问题。",
+              "pinyin": "Zhège biànhuà chǎnshēng le xīn de wèntí.",
+              "english": "This change created a new problem.",
+              "teaching_note": "Plain written/descriptive use of 产生; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1071
+            }
+          ]
+        },
+        {
+          "id": "w-1112",
+          "hanzi": "达到",
+          "pinyin": "dádào",
+          "meaning_en": "reach; achieve",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-1112-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "达到目标了吗？",
+              "pinyin": "Dádào mùbiāo le ma?",
+              "english": "Have you achieved your goal?",
+              "teaching_note": "Short Anki-focused spoken use of 达到; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1112-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他终于达到了学习目标。",
+              "pinyin": "Tā zhōngyú dádào le xuéxí mùbiāo.",
+              "english": "He finally achieved his learning goal.",
+              "teaching_note": "Plain descriptive or narrative use of 达到; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1112
+            }
+          ]
+        },
+        {
+          "id": "w-1161",
+          "hanzi": "调查",
+          "pinyin": "diàochá",
+          "meaning_en": "investigate; survey",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-1161-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你调查过吗？",
+              "pinyin": "Nǐ diàochá guò ma?",
+              "english": "Have you investigated it?",
+              "teaching_note": "Short Anki-focused spoken use of 调查; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1161-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们调查了学生的看法。",
+              "pinyin": "Tāmen diàochá le xuéshēng de kànfǎ.",
+              "english": "They surveyed students' opinions.",
+              "teaching_note": "Plain descriptive or narrative use of 调查; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1161
+            }
+          ]
+        },
+        {
+          "id": "w-1185",
+          "hanzi": "发出",
+          "pinyin": "fāchū",
+          "meaning_en": "emit; produce",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-1185-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "谁发出这个声音？",
+              "pinyin": "Shéi fāchū zhège shēngyīn?",
+              "english": "Who made that sound?",
+              "teaching_note": "Short Anki-focused spoken use of 发出; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1185-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "手机突然发出了声音。",
+              "pinyin": "Shǒujī tūrán fāchū le shēngyīn.",
+              "english": "The phone suddenly made a sound.",
+              "teaching_note": "Plain descriptive or narrative use of 发出; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1185
+            }
+          ]
+        },
+        {
+          "id": "w-1218",
+          "hanzi": "改",
+          "pinyin": "gǎi",
+          "meaning_en": "change; correct",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-1218-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "改一下吧。",
+              "pinyin": "Gǎi yíxià ba.",
+              "english": "Change it a little.",
+              "teaching_note": "Short Anki-focused spoken use of 改; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1218-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师让学生改一下答案。",
+              "pinyin": "Lǎoshī ràng xuéshēng gǎi yíxià dá’àn.",
+              "english": "The teacher asked the students to revise their answers.",
+              "teaching_note": "Plain written/descriptive use of 改; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1218
+            }
+          ]
+        },
+        {
+          "id": "w-1332",
+          "hanzi": "继续",
+          "pinyin": "jìxù",
+          "meaning_en": "continue",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-1332-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "继续说吧！",
+              "pinyin": "Jìxù shuō ba!",
+              "english": "Go on speaking!",
+              "teaching_note": "Short Anki-focused spoken use of 继续; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1332-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "休息以后我们继续学习。",
+              "pinyin": "Xiūxi yǐhòu wǒmen jìxù xuéxí.",
+              "english": "We'll continue studying after the break.",
+              "teaching_note": "Plain descriptive or narrative use of 继续; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1332
+            }
+          ]
+        },
+        {
+          "id": "w-1335",
+          "hanzi": "加快",
+          "pinyin": "jiākuài",
+          "meaning_en": "speed up",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-1335-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "加快速度吧！",
+              "pinyin": "Jiākuài sùdù ba!",
+              "english": "Pick up the pace!",
+              "teaching_note": "Short Anki-focused spoken use of 加快; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1335-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我们要加快学习的速度。",
+              "pinyin": "Wǒmen yào jiākuài xuéxí de sùdù.",
+              "english": "We need to increase the pace of our studies.",
+              "teaching_note": "Plain written/descriptive use of 加快; editorial revision, not independently native-certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1335
+            }
+          ]
+        },
+        {
+          "id": "w-1336",
+          "hanzi": "加强",
+          "pinyin": "jiāqiáng",
+          "meaning_en": "strengthen; reinforce",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-1336-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "加强练习吧！",
+              "pinyin": "Jiāqiáng liànxí ba!",
+              "english": "Let's practice more intensively!",
+              "teaching_note": "Short Anki-focused spoken use of 加强; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1336-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师要求大家加强听力练习。",
+              "pinyin": "Lǎoshī yāoqiú dàjiā jiāqiáng tīnglì liànxí.",
+              "english": "The teacher asked everyone to strengthen listening practice.",
+              "teaching_note": "Plain descriptive or narrative use of 加强; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1336
+            }
+          ]
+        },
+        {
+          "id": "w-1349",
+          "hanzi": "减",
+          "pinyin": "jiǎn",
+          "meaning_en": "reduce; subtract",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-1349-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "再减十元吧。",
+              "pinyin": "Zài jiǎn shí yuán ba.",
+              "english": "Take off another ten yuan.",
+              "teaching_note": "Short Anki-focused spoken use of 减; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1349-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他希望减一点儿体重。",
+              "pinyin": "Tā xīwàng jiǎn yìdiǎnr tǐzhòng.",
+              "english": "He wants to lose a little weight.",
+              "teaching_note": "Plain descriptive or narrative use of 减; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1349
+            }
+          ]
+        },
+        {
+          "id": "w-1350",
+          "hanzi": "减轻",
+          "pinyin": "jiǎnqīng",
+          "meaning_en": "lessen; reduce",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-1350-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "疼痛减轻了吗？",
+              "pinyin": "Téng tòng jiǎnqīng le ma?",
+              "english": "Has the pain eased?",
+              "teaching_note": "Short Anki-focused spoken use of 减轻; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1350-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "休息以后他的压力减轻了。",
+              "pinyin": "Xiūxi yǐhòu tā de yālì jiǎnqīng le.",
+              "english": "His stress decreased after resting.",
+              "teaching_note": "Plain descriptive or narrative use of 减轻; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1350
+            }
+          ]
+        },
+        {
+          "id": "w-1351",
+          "hanzi": "减少",
+          "pinyin": "jiǎnshǎo",
+          "meaning_en": "decrease; reduce",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-1351-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "游客减少了吗？",
+              "pinyin": "Yóukè jiǎnshǎo le ma?",
+              "english": "Has the number of tourists decreased?",
+              "teaching_note": "Short Anki-focused spoken use of 减少; editorial revision, not independently native-certified."
+            },
+            {
+              "id": "ex-1351-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "今年的游客人数减少了。",
+              "pinyin": "Jīnnián de yóukè rénshù jiǎnshǎo le.",
+              "english": "The number of visitors decreased this year.",
+              "teaching_note": "Plain descriptive or narrative use of 减少; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1351
+            }
+          ]
+        },
+        {
+          "id": "w-1362",
+          "hanzi": "降",
+          "pinyin": "jiàng",
+          "meaning_en": "fall; descend",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-1362-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "温度降了吗？",
+              "pinyin": "Wēndù jiàng le ma?",
+              "english": "Has the temperature dropped?",
+              "teaching_note": "Short Anki-focused spoken use of 降; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1362-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "今天晚上气温会降到十摄氏度。",
+              "pinyin": "Jīntiān wǎnshang qìwēn huì jiàng dào shí shèshìdù.",
+              "english": "The temperature will drop to ten degrees Celsius tonight.",
+              "teaching_note": "Written use of 降; editorial revision, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1362
+            }
+          ]
+        },
+        {
+          "id": "w-1363",
+          "hanzi": "降低",
+          "pinyin": "jiàngdī",
+          "meaning_en": "lower; reduce",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-1363-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "价格能降低吗？",
+              "pinyin": "Jiàgé néng jiàngdī ma?",
+              "english": "Can the price be lowered?",
+              "teaching_note": "Short Anki-focused spoken use of 降低; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1363-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新办法降低了费用。",
+              "pinyin": "Xīn bànfǎ jiàngdī le fèiyong.",
+              "english": "The new method reduced the cost.",
+              "teaching_note": "Plain descriptive or narrative use of 降低; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1363
+            }
+          ]
+        },
+        {
+          "id": "w-1393",
+          "hanzi": "进行",
+          "pinyin": "jìnxíng",
+          "meaning_en": "carry out; conduct",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "examples": [
+            {
+              "id": "ex-1393-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "正在进行什么？",
+              "pinyin": "Zhèngzài jìnxíng shénme?",
+              "english": "What's going on?",
+              "teaching_note": "Short Anki-focused spoken use of 进行; editorial example, not independently certified."
+            },
+            {
+              "id": "ex-1393-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校正在进行考试。",
+              "pinyin": "Xuéxiào zhèngzài jìnxíng kǎoshì.",
+              "english": "The school is holding exams.",
+              "teaching_note": "Plain descriptive or narrative use of 进行; editorial example, not independently certified."
+            }
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 1393
+            }
+          ]
+        },
+        {
+          "id": "w-0525",
+          "hanzi": "必须",
+          "pinyin": "bìxū",
+          "meaning_en": "must; have to",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0525-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你必须去吗？",
+              "pinyin": "nǐ bìxū qù ma?",
+              "english": "Do you have to go?",
+              "teaching_note": "Short everyday spoken use of 必须."
+            },
+            {
+              "id": "ex-0525-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生必须上课。",
+              "pinyin": "xuéshēng bìxū shàngkè.",
+              "english": "Students must attend class.",
+              "teaching_note": "Editorially revised for a cumulative HSK 1–3 vocabulary ceiling while preserving the intended headword sense."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 525
+            }
+          ]
+        },
+        {
+          "id": "w-0622",
+          "hanzi": "方向",
+          "pinyin": "fāngxiàng",
+          "meaning_en": "direction",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "position-direction",
+          "subtopic_ids": [
+            "position-direction"
+          ],
+          "examples": [
+            {
+              "id": "ex-0622-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "方向对吗？",
+              "pinyin": "fāngxiàng duì ma?",
+              "english": "Is the direction right?",
+              "teaching_note": "Short everyday spoken use of 方向."
+            },
+            {
+              "id": "ex-0622-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请看地图上的方向。",
+              "pinyin": "qǐng kàn dìtú shàng de fāngxiàng.",
+              "english": "Please look at the directions on the map.",
+              "teaching_note": "Simple descriptive or narrative use of 方向."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 622
+            }
+          ]
+        },
+        {
+          "id": "w-0860",
+          "hanzi": "同意",
+          "pinyin": "tóngyì",
+          "meaning_en": "agree; consent",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "examples": [
+            {
+              "id": "ex-0860-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我同意！",
+              "pinyin": "wǒ tóngyì!",
+              "english": "I agree!",
+              "teaching_note": "Short everyday spoken use of 同意."
+            },
+            {
+              "id": "ex-0860-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师同意了我们的办法。",
+              "pinyin": "lǎoshī tóngyì le wǒmen de bànfǎ.",
+              "english": "The teacher agreed to our approach.",
+              "teaching_note": "Simple descriptive or narrative use of 同意."
+            }
+          ],
+          "learning_role": "reviewed",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 860
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 产生 (chǎnshēng)",
+        "explanation": "产生 (chǎnshēng) means “produce; give rise to” (verb).",
+        "example_id": "ex-1071-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 达到 (dádào)",
+        "explanation": "达到 (dádào) means “reach; achieve” (verb).",
+        "example_id": "ex-1112-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-1071-1",
+      "ex-1112-1",
+      "ex-1161-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "Name two small habits mentioned in the reading that help lighten stress.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "Speeding up morning preparation, reducing phone screen time, and continuing regular exercise.",
+          "explanation": "Paragraph 2 lists 加快准备速度, 减少看手机的时间, and 继续保持规律运动."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write two sentences using 进行调查 and 减轻 or 降低.",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "学校对食堂进行了调查，决定降低部分菜品的价格来减轻学生的负担。",
+          "explanation": "Pair 进行 with a two-syllable noun and choose the right reduction verb."
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which verb means \"to conduct / carry out\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "产生",
+              "pinyin": "chǎnshēng",
+              "meaning_en": "produce"
+            },
+            {
+              "id": "b",
+              "hanzi": "进行",
+              "pinyin": "jìnxíng",
+              "meaning_en": "carry out"
+            },
+            {
+              "id": "c",
+              "hanzi": "达到",
+              "pinyin": "dádào",
+              "meaning_en": "reach"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "进行 means to carry out or conduct."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which verb best pairs with 压力 (stress) or 负担 (burden)?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "减轻",
+              "pinyin": "jiǎnqīng",
+              "meaning_en": "lighten"
+            },
+            {
+              "id": "b",
+              "hanzi": "加快",
+              "pinyin": "jiākuài",
+              "meaning_en": "speed up"
+            },
+            {
+              "id": "c",
+              "hanzi": "发出",
+              "pinyin": "fāchū",
+              "meaning_en": "emit"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "减轻 means to lighten or relieve pressure/burden."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which verb means \"to continue\"?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "继续",
+              "pinyin": "jìxù",
+              "meaning_en": "continue"
+            },
+            {
+              "id": "b",
+              "hanzi": "改",
+              "pinyin": "gǎi",
+              "meaning_en": "change"
+            },
+            {
+              "id": "c",
+              "hanzi": "降",
+              "pinyin": "jiàng",
+              "meaning_en": "drop"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "继续 means to continue."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Improving the Project Schedule",
+        "context_en": "Two colleagues discuss survey results and how to speed up their team’s work while reducing stress.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "上周咱们对用户进行了调查，发现大家希望能加快回复速度。",
+            "pinyin": "Shàngzhōu zánmen duì yònghù jìnxíng le diàochá, fāxiàn dàjiā xīwàng néng jiākuài huífù sùdù.",
+            "english": "Last week we conducted a survey of users and found everyone hopes we can speed up response times."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "那我们得改一下流程，加强各部门之间的沟通，这样才能达到目标。",
+            "pinyin": "Nà wǒmen děi gǎi yíxià liúchéng, jiāqiáng gè bùmén zhījiān de gōutōng, zhèyàng cái néng dádào mùbiāo.",
+            "english": "Then we need to revise the workflow and strengthen communication between departments so we can reach the goal."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "没错，同时也要减少不必要的会议，帮大家减轻工作负担。",
+            "pinyin": "Méicuò, tóngshí yě yào jiǎnshǎo bú bìyào de huìyì, bāng dàjiā jiǎnqīng gōngzuò fùdān.",
+            "english": "Right, and at the same time we should reduce unnecessary meetings to help lighten everyone’s workload."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "只要继续坚持下去，成本降下来了，好效果自然会产生。",
+            "pinyin": "Zhǐyào jìxù jiānchí xiàqù, chéngběn jiàng xiàlái le, hǎo xiàoguǒ zìrán huì chǎnshēng.",
+            "english": "As long as we keep going and bring costs down, good results will naturally follow."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Conducting an activity with 对 + Object + 进行 + Action",
+          "explanation_en": "Use 进行 before formal two-syllable action nouns or nominalized verbs such as 调查, 讨论, or 检查.",
+          "pattern_hanzi": "对 + <Target> + 进行 + <Action Noun>",
+          "pattern_pinyin": "duì + <Target> + jìnxíng + <Action Noun>",
+          "pattern_pseudo_translation": "toward + <Target> + carry out + <Action>",
+          "examples": [
+            {
+              "hanzi": "公司每年都会对新产品进行市场调查。",
+              "pinyin": "Gōngsī měinián dōu huì duì xīn chǎnpǐn jìnxíng shìchǎng diàochá.",
+              "english": "The company conducts market research on new products every year."
+            },
+            {
+              "hanzi": "老师建议大家继续对这个问题进行讨论。",
+              "pinyin": "Lǎoshī jiànyì dàjiā jìxù duì zhège wèntí jìnxíng tǎolùn.",
+              "english": "The teacher suggested everyone continue discussing this issue."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Reducing different things with 减少 / 减轻 / 降低",
+          "explanation_en": "Pair 减少 with countable amounts, 减轻 with pressure or weight, and 降低 with prices, standards, or risk.",
+          "pattern_hanzi": "减少 / 减轻 / 降低 + <Object>",
+          "pattern_pinyin": "jiǎnshǎo / jiǎnqīng / jiàngdī + <Object>",
+          "pattern_pseudo_translation": "decrease / lighten / lower + <Object>",
+          "examples": [
+            {
+              "hanzi": "骑车上班既能减少污染，又能降低出行费用。",
+              "pinyin": "Qíchē shàngbān jì néng jiǎnshǎo wūrǎn, yòu néng jiàngdī chūxíng fèiyòng.",
+              "english": "Cycling to work can both reduce pollution and lower commuting costs."
+            },
+            {
+              "hanzi": "这件衣服减了两公斤重量，背起来轻松多了。",
+              "pinyin": "Zhè jiàn yīfu jiǎn le liǎng gōngjīn zhòngliàng, bēi qǐlái qīngsōng duō le.",
+              "english": "This pack has two kilograms less weight, so it feels much lighter to carry."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice describing improvements, reductions, and signals.",
+        "model": {
+          "hanzi": "收到消息以后，他立刻发出了通知。",
+          "pinyin": "Shōudào xiāoxi yǐhòu, tā lìkè fāchū le tōngzhī.",
+          "english": "After receiving the news, he immediately sent out a notice."
+        },
+        "substitutions": [
+          {
+            "id": "build-1",
+            "cue_en": "Say we should speed up our reading pace and strengthen practice.",
+            "model_answer": {
+              "hanzi": "我们应该加快阅读速度，加强口语练习。",
+              "pinyin": "Wǒmen yīnggāi jiākuài yuèdú sùdù, jiāqiáng kǒuyǔ liànxí.",
+              "english": "We should speed up our reading pace and strengthen speaking practice."
+            }
+          },
+          {
+            "id": "build-2",
+            "cue_en": "Say this method helped the team reach its target.",
+            "model_answer": {
+              "hanzi": "这个方法帮团队达到了今年的目标。",
+              "pinyin": "Zhège fāngfǎ bāng tuánduì dádào le jīnnián de mùbiāo.",
+              "english": "This method helped the team reach this year’s target."
+            }
+          },
+          {
+            "id": "build-3",
+            "cue_en": "Say the temperature dropped suddenly last night.",
+            "model_answer": {
+              "hanzi": "昨天夜里气温突然降了很多。",
+              "pinyin": "Zuótiān yèlǐ qìwēn tūrán jiàng le hěn duō.",
+              "english": "Last night the air temperature dropped a lot suddenly."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Small Changes That Lower Stress",
+        "paragraphs": [
+          {
+            "hanzi": "很多上班族每天都很忙，时间长了容易产生疲劳感。专家对三百名职员进行调查后发现，只要改掉几个小习惯，就能明显减轻压力。",
+            "pinyin": "Hěn duō shàngbānzú měitiān dōu hěn máng, shíjiān cháng le róngyì chǎnshēng píláo gǎn. Zhuānjiā duì sānbǎi míng zhíyuán jìnxíng diàochá hòu fāxiàn, zhǐyào gǎidiào jǐ ge xiǎo xíguàn, jiù néng míngxiǎn jiǎnqīng yālì.",
+            "english": "Many office workers are busy every day and easily develop fatigue over time. After surveying three hundred staff members, experts found that simply changing a few small habits can noticeably lighten stress."
+          },
+          {
+            "hanzi": "比如，加快早上出门的准备速度，减少看手机的时间，并且继续保持规律运动。坚持一个月后，多数人的睡眠质量都达到了更好的水平。",
+            "pinyin": "Bǐrú, jiākuài zǎoshang chūmén de zhǔnbèi sùdù, jiǎnshǎo kàn shǒujī de shíjiān, bìngqiě jìxù bǎochí guīlǜ yùndòng. Jiānchí yí ge yuè hòu, duōshù rén de shuìmián zhìliàng dōu dádào le gèng hǎo de shuǐpíng.",
+            "english": "For example, speed up morning preparation, reduce screen time, and keep up regular exercise. After sticking with it for a month, most people’s sleep quality reached a better level."
+          }
+        ],
+        "questions": [
+          {
+            "id": "reading-1",
+            "prompt_en": "How many office staff did the experts survey?",
+            "answer_en": "Three hundred staff members."
+          },
+          {
+            "id": "reading-2",
+            "prompt_en": "What happened after most people kept up these habits for a month?",
+            "answer_en": "Their sleep quality reached a better level."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speaking-1",
+          "scenario_en": "Describe one habit you want to change or reduce using 改, 减少, or 降低.",
+          "model_answer": {
+            "hanzi": "我想改掉晚睡的习惯，减少晚上喝咖啡的次数，好让第二天的疲惫感降低。",
+            "pinyin": "Wǒ xiǎng gǎidiào wǎnshuì de xíguàn, jiǎnshǎo wǎnshang hē kāfēi de cìshù, hǎo ràng dì-èr tiān de píbèi gǎn jiàngdī.",
+            "english": "I want to change my habit of sleeping late and reduce evening coffee so the next day’s tiredness drops."
+          }
+        },
+        {
+          "id": "speaking-2",
+          "scenario_en": "Talk about a skill you want to strengthen using 加强 and 继续.",
+          "model_answer": {
+            "hanzi": "今年我要继续学习汉语，还要加强听力训练，争取达到更高的水平。",
+            "pinyin": "Jīnnián wǒ yào jìxù xuéxí Hànyǔ, hái yào jiāqiáng tīnglì xùnliàn, zhēngqǔ dádào gèng gāo de shuǐpíng.",
+            "english": "This year I will continue studying Chinese and strengthen listening practice to reach a higher level."
+          }
+        }
+      ],
+      "common_pitfall": "进行 is used with formal two-syllable action nouns (进行调查, 进行讨论), not single-syllable verbs like *进行吃 or *进行看.",
+      "pronunciation_focus": "加强 (jiāqiáng) and 加快 (jiākuài) keep the first-tone jiā clear before rising or falling second syllables.",
+      "review": {
+        "can_do": [
+          "Use 进行 and 调查 to talk about surveys and ongoing work.",
+          "Distinguish 减少, 减轻, and 降低.",
+          "Express continuation and improvement with 继续, 加快, and 加强."
+        ],
+        "entry_ids": [
+          1071,
+          1112,
+          1161,
+          1185,
+          1218,
+          1332,
+          1335,
+          1336,
+          1349,
+          1350,
+          1351,
+          1362,
+          1363,
+          1393
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk4-changes-growth-and-results--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-changes-growth-and-results--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-changes-growth-and-results--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-changes-growth-and-results--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Conducting an activity with 对 + Object + 进行 + Action",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk4-changes-growth-and-results--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Reducing different things with 减少 / 减轻 / 降低",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-changes-growth-and-results--section--guided-building",
+        "section_key": "guided-building",
+        "title": "Build new sentences",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-changes-growth-and-results--reveal-build-1",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say we should speed up our reading pace and strengthen practice.",
+            "optional": false,
+            "target_id": "build-1"
+          },
+          {
+            "id": "topic-hsk4-changes-growth-and-results--reveal-build-2",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say this method helped the team reach its target.",
+            "optional": false,
+            "target_id": "build-2"
+          },
+          {
+            "id": "topic-hsk4-changes-growth-and-results--reveal-build-3",
+            "kind": "reveal",
+            "label": "Say in Mandarin: Say the temperature dropped suddenly last night.",
+            "optional": false,
+            "target_id": "build-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-changes-growth-and-results--section--reading",
+        "section_key": "reading",
+        "title": "Read in context",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-changes-growth-and-results--reveal-reading-1",
+            "kind": "reveal",
+            "label": "Answer: How many office staff did the experts survey?",
+            "optional": false,
+            "target_id": "reading-1"
+          },
+          {
+            "id": "topic-hsk4-changes-growth-and-results--reveal-reading-2",
+            "kind": "reveal",
+            "label": "Answer: What happened after most people kept up these habits for a month?",
+            "optional": false,
+            "target_id": "reading-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-changes-growth-and-results--section--speaking",
+        "section_key": "speaking",
+        "title": "Speak and personalize",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-changes-growth-and-results--reveal-speaking-1",
+            "kind": "reveal",
+            "label": "Respond: Describe one habit you want to change or reduce using 改, 减少, or 降低.",
+            "optional": false,
+            "target_id": "speaking-1"
+          },
+          {
+            "id": "topic-hsk4-changes-growth-and-results--reveal-speaking-2",
+            "kind": "reveal",
+            "label": "Respond: Talk about a skill you want to strengthen using 加强 and 继续.",
+            "optional": false,
+            "target_id": "speaking-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-changes-growth-and-results--section--pitfall",
+        "section_key": "pitfall",
+        "title": "Watch out & pronunciation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-changes-growth-and-results--pitfall",
+            "kind": "section",
+            "label": "Review common pitfall and pronunciation",
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-changes-growth-and-results--section--practice",
+        "section_key": "practice",
+        "title": "Check what you can do",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-changes-growth-and-results--practice-applied-reading",
+            "kind": "practice",
+            "label": "Answer the reading comprehension check",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk4-changes-growth-and-results--practice-applied-production",
+            "kind": "practice",
+            "label": "Write your own response",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk4-changes-growth-and-results--practice-recall-1",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to conduct / carry out\"?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk4-changes-growth-and-results--practice-recall-2",
+            "kind": "practice",
+            "label": "Optional recall: Which verb best pairs with 压力 (stress) or 负担 (bu",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk4-changes-growth-and-results--practice-recall-3",
+            "kind": "practice",
+            "label": "Optional recall: Which verb means \"to continue\"?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk4-changes-growth-and-results--section--review",
+        "section_key": "review",
+        "title": "Review",
+        "checkpoints": [
+          {
+            "id": "topic-hsk4-changes-growth-and-results--review",
+            "kind": "section",
+            "label": "Confirm you can use these expressions",
+            "optional": false
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 22
+}
