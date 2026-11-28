@@ -16,7 +16,7 @@
  * manifests; the Lessons pages and the Vocabulary word cards (lessonsForWord: which course
  * lessons teach this exact HSK word) import this module.
  */
-import { DISABLED_HSK_LEVELS, SYLLABUS_VERSION, isSyllabusRecord, syllabusIndexForReference, lessonSummaries, lessonSummary, type LessonSummary, type SyllabusRecordFields } from './lessons';
+import { DISABLED_LESSON_HSK_LEVELS, SYLLABUS_VERSION, isSyllabusRecord, syllabusIndexForReference, lessonSummaries, lessonSummary, type LessonSummary, type SyllabusRecordFields } from './lessons';
 
 /** Syllabus edition each course teaches, by course (curriculum) ID. The HSK 3.0 levels are
  *  one course (hsk3-2025) whose sections are the levels (Level 1, Level 2, …) and teach the
@@ -63,7 +63,7 @@ export function sectionHskLevel(s: { section_id?: string; title?: string; level_
 }
 
 /** One manifest → a Course, resolving lesson IDs through `find`; unknown IDs go to `unresolved`. */
-export function buildCourse(raw: RawCurriculum, find: (id: string) => LessonSummary | undefined, unresolved: string[] = [], disabledHskLevels: ReadonlySet<number> = DISABLED_HSK_LEVELS): Course | null {
+export function buildCourse(raw: RawCurriculum, find: (id: string) => LessonSummary | undefined, unresolved: string[] = [], disabledHskLevels: ReadonlySet<number> = DISABLED_LESSON_HSK_LEVELS): Course | null {
   if (!raw.curriculum_id || !(raw.schema_version ?? '').startsWith('mandarin-curriculum/')) return null;
   const isHskCourse = COURSE_SYLLABUS[raw.curriculum_id] != null;
   const sections = (raw.sections ?? [])

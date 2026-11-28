@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { buildCourse, courses, independentLessons, lessonCoursePills, lessonPositions, projectIndependentLessons, sectionPlacements, unresolvedPlacements, wordLessonPlacements } from './lesson-curricula';
-import { loadLesson, lessonSummaries, parseDisabledHskLevels, syllabusEntryFor, type LessonSummary } from './lessons';
+import { loadLesson, lessonSummaries, parseDisabledLessonHskLevels, syllabusEntryFor, type LessonSummary } from './lessons';
 import { words } from './mandarin';
 
 // Course rules: order and prerequisites come only from the curriculum manifest, lessons are
@@ -69,7 +69,7 @@ describe('course building', () => {
     expect(independentLessons([course], [...known.values()]).map(s => s.id)).toEqual(['c']);
   });
   it('filters disabled HSK levels without reporting them as unresolved', () => {
-    const disabled = parseDisabledHskLevels('4, 5');
+    const disabled = parseDisabledLessonHskLevels('4, 5');
     expect([...disabled].sort()).toEqual([4, 5]);
     const hskRaw = {
       schema_version: 'mandarin-curriculum/3.0.0', curriculum_id: 'hsk3-2025',
