@@ -25,12 +25,12 @@ import { useWorkspace } from './workspace';
  */
 export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChange: (open: boolean) => void }) {
   const navigate = useNavigate();
-  const { preferences, items, catalogVersion, ensureVocabulary } = useWorkspace();
+  const { preferences, items, catalogVersion, vocabularySearchWords, ensureVocabularySearch } = useWorkspace();
   const [expanded, setExpanded] = useState(false);
   useEffect(() => {
-    if (open) ensureVocabulary();
+    if (open) ensureVocabularySearch();
     else setExpanded(false);
-  }, [open, ensureVocabulary]);
+  }, [open, ensureVocabularySearch]);
   const [query, setQuery] = useState('');
   // Pinyin/Exact toggles inside the global search box, mirroring the library filters.
   const [py, setPy] = useState<GlobalPinyinMode>('any');
@@ -44,8 +44,9 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
   };
   // Keep one ordered result set for both window sizes, including lazy catalogue
   // hydration. Expansion removes only the preview cap, not matching or ordering.
+  const searchItems = vocabularySearchWords ?? items;
   // eslint-disable-next-line react-hooks/exhaustive-deps -- catalogVersion re-runs the search when lazy catalogue data lands
-  const allHits = useMemo(() => searchAll(items, applied.query, preferences.includeTraditional, Infinity, applied.py), [items, applied, preferences.includeTraditional, catalogVersion]);
+  const allHits = useMemo(() => searchAll(searchItems, applied.query, preferences.includeTraditional, Infinity, applied.py), [searchItems, applied, preferences.includeTraditional, catalogVersion]);
   const hits = expanded ? allHits : allHits.slice(0, 50);
   const close = () => { onOpenChange(false); setQuery(''); setApplied({ query: '', py }); };
   const openHit = (hit: (typeof hits)[number]) => {

@@ -44,6 +44,45 @@ let cachedSummary: VocabularySummary | null = null;
 let pendingSummary: Promise<VocabularySummary> | null = null;
 export const getVocabularySummary = () => cachedSummary;
 
+type SearchIndexTuple = [string, string, string, string, string, string, 0 | 1, number | null];
+let cachedSearchWords: Word[] | null = null;
+let pendingSearchIndex: Promise<Word[]> | null = null;
+export const getVocabularySearchWords = () => (vocabularyLoaded ? words : cachedSearchWords);
+
+/** Load the compact all-HSK search index (27k words & sentence phrases, ~2.3 MB gzipped vs 45 MB full). */
+export function loadVocabularySearchIndex(): Promise<Word[]> {
+  if (vocabularyLoaded) return Promise.resolve(words);
+  if (cachedSearchWords) return Promise.resolve(cachedSearchWords);
+  if (!pendingSearchIndex) {
+    const loadRaw = async (): Promise<{ rows: SearchIndexTuple[] }> => {
+      if (import.meta.env?.['VITEST']) {
+        const { readFile } = await import('node:fs/promises');
+        const { resolve } = await import('node:path');
+        return JSON.parse(await readFile(resolve(process.cwd(), 'public/data/vocabulary/search-index.json'), 'utf8'));
+      }
+      const res = await fetch('/data/vocabulary/search-index.json');
+      if (!res.ok) throw new Error(`Failed to load vocabulary search index (${res.status})`);
+      return res.json();
+    };
+    pendingSearchIndex = loadRaw().then(({ rows }) => {
+      cachedSearchWords = rows.map(([id, hanzi, pinyin, meaning, translation, type, kindCode, hskLevel]) => {
+        const entryKind = kindCode === 1 ? 'phrase' : 'word';
+        return {
+          id, hanzi, pinyin, meaning, translation, type,
+          collection: '', level: '', sentence: '',
+          entryKind,
+          ...(hskLevel != null ? { entry: { entryKind, hskLevel } as Entry } : {}),
+        };
+      });
+      return cachedSearchWords;
+    }).catch((err) => {
+      pendingSearchIndex = null;
+      throw err;
+    });
+  }
+  return pendingSearchIndex;
+}
+
 /** Load the compact Level 1–3 seed + exact word/phrase counts for the Start screen (~30 KB gzipped),
  *  deferring the full 45+ MB vocabulary download until Vocabulary, Flashcards, Games, or Search opens. */
 export function loadVocabularySummary(): Promise<VocabularySummary> {
