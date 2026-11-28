@@ -8,7 +8,11 @@ export function SearchHitContent({ hit }: { hit: SearchHit }) {
   const record = hit.kind === 'Word' ? hit.word : hit;
   const traditional = record.script === 'Traditional';
   const hskLevel = hit.kind === 'Word' ? hit.word.entry?.hskLevel ?? null : null;
-  const pos = hit.kind === 'Word' && hit.word.type && hit.word.type !== 'Unspecified' ? hit.word.type : null;
+  // Only ordinary words print their recorded part of speech. Phrases and idioms never do:
+  // their type is the placeholder "Example Phrase" (derived sentences) or a borrowed label, and
+  // the meaning line is one clamped row, so the prefix would eat the translation's space.
+  const kind = hit.kind === 'Word' ? vocabularyKind(hit.word) : hit.kind;
+  const pos = hit.kind === 'Word' && kind === 'word' && hit.word.type && hit.word.type !== 'Unspecified' ? hit.word.type : null;
   return <>
     <strong lang="zh-CN" className={traditional ? 'traditional-character' : undefined}>{record.hanzi}</strong>
     <span className="pinyin">{record.pinyin}</span>

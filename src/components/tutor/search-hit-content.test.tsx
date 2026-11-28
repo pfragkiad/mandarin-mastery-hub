@@ -18,4 +18,16 @@ describe('SearchHitContent', () => {
     const c = render(<SearchHitContent hit={{ kind: 'Characters', hanzi: '点', pinyin: 'diǎn', meaning: 'dot', note: '' } as never}/>).container;
     expect(c.querySelector('.hsk-level-pill')).toBeNull();
   });
+  // Phrases and idioms never print a type before the meaning: their label is the placeholder
+  // "Example Phrase" / "Unspecified", and the meaning line is one clamped row whose whole width
+  // belongs to the translation.
+  it('phrase and idiom hits print no type, so the translation keeps the whole line', () => {
+    const phrase = { id: 'p1', hanzi: '爸爸爱看中文电影。', pinyin: 'bàba ài kàn Zhōngwén diànyǐng.', meaning: 'Dad loves watching Chinese-language movies', type: 'Example Phrase', collection: '', level: '', sentence: '', translation: '', entryKind: 'phrase' };
+    const idiom = { id: 'i1', hanzi: '坚定不移', pinyin: 'jiān dìng bù yí', meaning: 'firm and unwavering', type: 'Unspecified', collection: '', level: '', sentence: '', translation: '', entryKind: 'idiom' };
+    for (const word of [phrase, idiom]) {
+      const c = render(<SearchHitContent hit={{ kind: 'Word', word } as never}/>).container;
+      expect(c.querySelector('.hit-pos')).toBeNull();
+      expect(c.querySelector('.hit-meaning')?.textContent).toBe(word.meaning);
+    }
+  });
 });
