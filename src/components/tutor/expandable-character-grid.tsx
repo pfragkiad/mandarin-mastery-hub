@@ -3,6 +3,36 @@ import { ChevronDown, Search } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { exampleSearchMatches } from '@/lib/example-search';
 
+/** Measure the border-box height needed to display up to `maxRows` rendered
+ * grid rows inside `element`, so expanding on small screens reserves a readable
+ * 3-row scroll window instead of shrinking the detail sheet. */
+function measureRowFloor(element: HTMLElement, maxRows = 3): number {
+  const children = Array.from(element.children).filter((node): node is HTMLElement => node instanceof HTMLElement);
+  if (!children.length) return 0;
+  const rows: { top: number; bottom: number }[] = [];
+  for (const child of children) {
+    const top = child.offsetTop;
+    const bottom = top + child.offsetHeight;
+    if (bottom <= top) continue;
+    const last = rows[rows.length - 1];
+    if (last && Math.abs(top - last.top) <= 2) {
+      if (bottom > last.bottom) last.bottom = bottom;
+    } else {
+      if (rows.length >= maxRows) break;
+      rows.push({ top, bottom });
+    }
+  }
+  const first = rows[0];
+  const last = rows[rows.length - 1];
+  if (!first || !last) return 0;
+  const style = getComputedStyle(element);
+  const chrome = (Number.parseFloat(style.paddingTop) || 0)
+    + (Number.parseFloat(style.paddingBottom) || 0)
+    + (Number.parseFloat(style.borderTopWidth) || 0)
+    + (Number.parseFloat(style.borderBottomWidth) || 0);
+  return Math.ceil(last.bottom - first.top + chrome);
+}
+
 /** Shared detail-card parent grid. Inputs keep exact rendered records and source order;
  * local expansion reveals all rows; the grid uses the window's available screen-height
  * space and owns example scrolling. Key by the selected
@@ -56,7 +86,7 @@ export function ExpandableCharacterGrid({ cards, initialCount, totalCount = card
   useEffect(() => {
     if (defaultExpanded && canExpand) setExpanded(true);
   }, [defaultExpanded, canExpand]);
-  useEffect(() => {
+  useLayoutEffect(() => {
     const element = grid.current;
     if (!expanded || !element) return;
     const body = element.closest<HTMLElement>('.detail-sheet-body');
@@ -76,7 +106,8 @@ export function ExpandableCharacterGrid({ cards, initialCount, totalCount = card
       } else {
         height -= element.nextElementSibling?.getBoundingClientRect().height ?? 0;
       }
-      if (Number.isFinite(height)) setAvailableHeight(Math.max(120, Math.floor(height)));
+      const floor = Math.max(120, measureRowFloor(element, 3));
+      if (Number.isFinite(height)) setAvailableHeight(Math.max(floor, Math.floor(height)));
     };
     measure();
     const observer = typeof ResizeObserver === 'undefined' ? undefined : new ResizeObserver(measure);
