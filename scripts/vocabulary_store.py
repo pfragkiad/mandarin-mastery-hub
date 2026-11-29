@@ -13,6 +13,7 @@ and every part stays under the repository's 10 MB per-file limit, which the inde
 layout exceeded once Level 5 arrived. The Node twin writes byte-identical files.
 """
 import json
+import math
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -36,20 +37,23 @@ def dump_entries(entries):
 
 
 def vocabulary_parts(entries):
-    """Match the Node writer: split oversized levels into two ordered parts."""
+    """Match the Node writer: split oversized levels into ordered parts under MAX_PART_BYTES."""
     levels = {}
     for entry in entries:
         levels.setdefault(part_name(entry), []).append(entry)
     parts = {}
     for name, rows in levels.items():
-        if len(dump_entries(rows).encode('utf-8')) < MAX_PART_BYTES:
+        total_bytes = len(dump_entries(rows).encode('utf-8'))
+        if total_bytes < MAX_PART_BYTES:
             parts[name] = rows
         else:
-            middle = (len(rows) + 1) // 2
-            for index, half in enumerate((rows[:middle], rows[middle:]), 1):
-                if not half or len(dump_entries(half).encode('utf-8')) >= MAX_PART_BYTES:
+            count = max(2, math.ceil(total_bytes / 8_000_000))
+            chunk_size = math.ceil(len(rows) / count)
+            for index in range(count):
+                chunk = rows[index * chunk_size:(index + 1) * chunk_size]
+                if not chunk or len(dump_entries(chunk).encode('utf-8')) >= MAX_PART_BYTES:
                     raise ValueError(f'Vocabulary part exceeds {MAX_PART_BYTES} bytes: {name}')
-                parts[f'{name[:-5]}-part-{index}.json'] = half
+                parts[f'{name[:-5]}-part-{index + 1}.json'] = chunk
     return parts
 
 
