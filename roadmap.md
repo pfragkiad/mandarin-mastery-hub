@@ -1,5 +1,10 @@
 # Roadmap
 
+## Global Search detail return
+- [x] Preserve applied Search results and expanded state while details are open; use the exact originating history entry for Close/Back.
+- [x] Audit every active Search destination: Words/Idioms/Phrases use Vocabulary details; Characters/Components/Radicals use glyph details. Exact kind-qualified glyph IDs prevent duplicate forms from missing their detail window; vocabulary links select their recorded kind.
+- [x] Verified real word Close, same-page character Escape and phrase Back restore the query, expanded results and scroll position; 25 focused tests pass and preview build is clean. Read both active library close handlers; the unused OverviewSearch is not mounted on Start, and Search has no background/database flow.
+
 ## Search expansion and partial vocabulary loading
 - [x] Make Show all results expand despite remembered manual window dimensions, preserving compact dimensions; live check: 610×700 → 1040×1471 → 610×700.
 - [x] Show loaded vocabulary parts instead of Start seeds and refresh vocabulary-led meanings as parts arrive; card sound links resolve only their own word instead of downloading every level.

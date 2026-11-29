@@ -234,6 +234,18 @@ describe('Close returns where the window was opened from', () => {
     expect(go).toHaveBeenCalledWith(-1);
   });
 
+  it('opened from global Search on its own library: Close returns to Search instead of clearing the selection to the grid', () => {
+    const go = vi.spyOn(window.history, 'go').mockImplementation(() => {});
+    visit('/characters', 700);
+    detailTrail.replace({ label: 'Search results', href: window.location.href });
+    visit('/characters?character=水', 701);
+    const onClose = vi.fn();
+    render(sheet(onClose));
+    fireEvent.click(closeButton());
+    expect(go).toHaveBeenCalledWith(-1);
+    expect(onClose).not.toHaveBeenCalled();
+  });
+
   it('opened from its own grid: Close returns to the grid and the arrows stay, even after form switches', () => {
     const go = vi.spyOn(window.history, 'go').mockImplementation(() => {});
     visit('/characters?tab=Radicals', 400);
