@@ -1,5 +1,7 @@
 import type { LibraryEntry } from '@/lib/character-library';
 import { includeScript } from '@/lib/learning-preferences';
+import { radicalParentCharacters, type EnrichmentLoader } from '@/lib/glyph-usage';
+import { sortByUsage } from '@/lib/usage-frequency';
 
 /** Presentation-only stable partition: exact single-glyph records precede the
  * existing HSK/rank order without changing that order or the imported records. */
@@ -8,7 +10,7 @@ export function exactGlyphFirst<T extends { hanzi: string }>(glyph: string, rows
   return [...rows.filter(row => row.hanzi === glyph), ...rows.filter(row => row.hanzi !== glyph)];
 }
 
-/** A component's standalone Character record is an exact-form reference, not a
+/** A component or radical's standalone record is an exact-form reference, not a
  * sourced parent relationship. Add only existing, script-visible records and
  * deduplicate by ID; all other parent membership and rank order stay untouched. */
 export function componentCharacterExamples(glyph: string, parents: readonly LibraryEntry[], characters: readonly LibraryEntry[], includeTraditional: boolean): LibraryEntry[] {
@@ -21,4 +23,15 @@ export function componentCharacterExamples(glyph: string, parents: readonly Libr
     seen.add(row.id);
     return true;
   }));
+}
+
+/** Radical component examples reuse dictionary assignment and exact-form checks.
+ * Adapt only the matching input, then restore original Components records so
+ * labels, readings, provenance and navigation never inherit Character identity. */
+export async function radicalComponentExamples(entry: LibraryEntry, components: readonly LibraryEntry[], assignments: Readonly<Record<string, string>>, includeTraditional: boolean, familyGlyph?: string, load?: EnrichmentLoader): Promise<LibraryEntry[]> {
+  const candidates = components.filter(row => assignments[row.hanzi]).map(row => ({ ...row, note: `· ${assignments[row.hanzi]} radical` }));
+  const matches = await radicalParentCharacters(entry, candidates, includeTraditional, familyGlyph, load);
+  const ids = new Set(matches.map(row => row.id));
+  const parents = sortByUsage(components.filter(row => ids.has(row.id)), 'Components', includeTraditional);
+  return componentCharacterExamples(entry.hanzi, parents, components, includeTraditional);
 }

@@ -1,5 +1,10 @@
 # Roadmap
 
+## Radical detail examples
+- [x] Include the exact Character record first with the shared self-record border.
+- [x] Add In a component using recorded radical assignments and exact-form source checks; preserve original Components IDs and metadata.
+- [x] Passed 28 focused tests; browser-verified 一 first and highlighted in both tabs, exact Components navigation, direct-tab restoration and 390px layout with no page errors. Preview build OK.
+
 ## Exact-form detail examples
 - [x] Put every eligible same-single-glyph Word record first, with the shared highlighted border; preserve other HSK order.
 - [x] Add existing exact Character records first to Components' In a character grid, with that same border; keep parent source relationships and other rank order unchanged. Owner confirmed changing self-exclusion for these exact-form references.

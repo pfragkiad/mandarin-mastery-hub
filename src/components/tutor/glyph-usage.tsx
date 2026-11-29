@@ -16,7 +16,7 @@ import { MoreExamples, SentenceHints, SentenceSection, ExampleCardMeta, useSente
 import { wordHskPill } from './word-identity-pills';
 import { ExamplePronunciation } from './example-pronunciation';
 import { MultiReadingSpeakers, isMultiReading } from './reading-speakers';
-import { characterAudioRequest } from '@/lib/catalog-store';
+import { catalog, characterAudioRequest } from '@/lib/catalog-store';
 import { usageOrder, usageRank } from '@/lib/usage-frequency';
 import { UsageLabel } from './usage-label';
 import { SectionPlaceholder } from './section-placeholder';
@@ -30,7 +30,7 @@ import { sectionIcons } from '@/lib/section-icons';
 import { wordTileFit } from './word-card';
 import { ExampleSection } from './example-tabs';
 import { lineCount, MEANING_FONT_FLOOR, sideTextMaxStep, useSideFit } from './use-side-fit';
-import { componentCharacterExamples, exactGlyphFirst } from './exact-glyph-examples';
+import { componentCharacterExamples, exactGlyphFirst, radicalComponentExamples } from './exact-glyph-examples';
 
 /**
  * Before wrapping pinyin or translation (or pushing facts below the hanzi box) on an
@@ -189,8 +189,19 @@ export function GlyphUsageExamples({ entry, kind, familyGlyph }: { entry: Librar
   const tatoeba = fallback?.tatoeba && isLearningExample(fallback.tatoeba) ? fallback.tatoeba : null;
   const gSourceParents = useGSourceParents(entry, kind, preferences.includeTraditional, catalogVersion);
   const radicalParents = useRadicalParents(entry, kind, preferences.includeTraditional, catalogVersion, familyGlyph);
+  // Resolve only recorded component candidates when a radical detail opens;
+  // sidecars remain lazy, and a record change cancels the previous result.
+  const [componentParents, setComponentParents] = useState<LibraryEntry[] | null>(null);
+  useEffect(() => {
+    setComponentParents(null);
+    if (kind !== 'Radicals') return;
+    let cancelled = false;
+    void radicalComponentExamples(entry, libraryEntries('Components'), catalog.componentRadicals, preferences.includeTraditional, familyGlyph)
+      .then(rows => { if (!cancelled) setComponentParents(rows); });
+    return () => { cancelled = true; };
+  }, [entry, kind, preferences.includeTraditional, catalogVersion, familyGlyph]);
   const loadedParents = kind === 'Components' ? gSourceParents : radicalParents;
-  const parents = useMemo(() => kind === 'Components'
+  const parents = useMemo(() => kind === 'Components' || kind === 'Radicals'
     ? componentCharacterExamples(entry.hanzi, loadedParents ?? [], libraryEntries('Characters'), preferences.includeTraditional)
     : loadedParents ?? [], [kind, entry.hanzi, loadedParents, preferences.includeTraditional, catalogVersion]);
   // Reading lookup for the Tatoeba sentence's own pinyin line: exact glyph → recorded
@@ -208,14 +219,13 @@ export function GlyphUsageExamples({ entry, kind, familyGlyph }: { entry: Librar
   // While the BabelStone sidecars load (up to ~20s on a first component card), show a pulsing
   // placeholder in the section's own shape; once loaded with no sourced parent characters, hide
   // the whole "In a character" section (owner choice).
-  if (kind === 'Components' || kind === 'Radicals') return <ExampleSection id="character" label="In a character" icon={Puzzle} available={loadedParents === null || parents.length > 0}>
-    {loadedParents === null ? <SectionPlaceholder heading={null} label="In a character" shape="tiles"/> : <ExpandableCharacterGrid key={`${kind}:${entry.id}:${familyGlyph ?? ''}:${preferences.includeTraditional}`} initialCount={6} cards={parents.map(parent => {
-      const rank = usageOrder.loaded ? usageRank(parent, 'Characters', preferences.includeTraditional) : null;
-      return <div className={`glyph-usage-example glyph-parent-card${kind === 'Components' && parent.hanzi === entry.hanzi ? ' is-exact-glyph' : ''}`} key={parent.id}>
-        <ExampleCardMeta identity={<><UsageLabel rank={rank} kind="Characters" compact/>{parent.script === 'Traditional' && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}</>} link={<Link to="/characters" search={{ tab: 'Characters', id: parent.id }} resetScroll={false} className="detail-arrow-link" title={openDetailsHint(parent.hanzi, 'Characters')} aria-label={openDetailsHint(parent.hanzi, 'Characters')}><ArrowUpRight aria-hidden="true"/></Link>}/>
+  const parentGrid = (rows: LibraryEntry[], targetKind: 'Characters' | 'Components') => <ExpandableCharacterGrid key={`${targetKind}:${entry.id}:${familyGlyph ?? ''}:${preferences.includeTraditional}`} initialCount={6} cards={rows.map(parent => {
+      const rank = usageOrder.loaded ? usageRank(parent, targetKind, preferences.includeTraditional) : null;
+      return <div className={`glyph-usage-example glyph-parent-card${parent.hanzi === entry.hanzi ? ' is-exact-glyph' : ''}`} key={parent.id}>
+        <ExampleCardMeta identity={<><UsageLabel rank={rank} kind={targetKind} compact/>{parent.script === 'Traditional' && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}</>} link={<Link to="/characters" search={{ tab: targetKind, id: parent.id }} resetScroll={false} className="detail-arrow-link" title={openDetailsHint(parent.hanzi, targetKind)} aria-label={openDetailsHint(parent.hanzi, targetKind)}><ArrowUpRight aria-hidden="true"/></Link>}/>
         <div className="glyph-usage-reference">
           {/* Traditional parents keep the purple tile used everywhere else; script comes from exact record metadata, never shape inference. A parent that is itself a sourced Kangxi radical wears the gold 部 stamp. */}
-          <Button asChild variant="ghost" className={`decomposition-glyph${parent.script === 'Traditional' ? ' traditional-character' : ''}${glyphRadicalLinks(parent.hanzi).length ? ' is-radical' : ''}`}><Link to="/characters" search={{ tab: 'Characters', id: parent.id }} resetScroll={false} title={openDetailsHint(parent.hanzi, 'Characters')} aria-label={openDetailsHint(parent.hanzi, 'Characters')}><strong lang="zh-CN">{parent.hanzi}</strong></Link></Button>
+          <Button asChild variant="ghost" className={`decomposition-glyph${parent.script === 'Traditional' ? ' traditional-character' : ''}${glyphRadicalLinks(parent.hanzi).length ? ' is-radical' : ''}`}><Link to="/characters" search={{ tab: targetKind, id: parent.id }} resetScroll={false} title={openDetailsHint(parent.hanzi, targetKind)} aria-label={openDetailsHint(parent.hanzi, targetKind)}><strong lang="zh-CN">{parent.hanzi}</strong></Link></Button>
           {/* Two lines beside the tile: reading + speaker on top, meaning below. Rank (+ Traditional
               pill) sits in the card header above, matching phrase and idiom small grid cards. */}
           <span className="glyph-usage-facts">
@@ -226,8 +236,15 @@ export function GlyphUsageExamples({ entry, kind, familyGlyph }: { entry: Librar
           </span>
         </div>
       </div>;
-    })}/>}
-  </ExampleSection>;
+    })}/>;
+  if (kind === 'Components' || kind === 'Radicals') return <>
+    <ExampleSection id="character" label="In a character" icon={Puzzle} available={loadedParents === null || parents.length > 0}>
+      {loadedParents === null ? <SectionPlaceholder heading={null} label="In a character" shape="tiles"/> : parentGrid(parents, 'Characters')}
+    </ExampleSection>
+    {kind === 'Radicals' && <ExampleSection id="component" label="In a component" icon={sectionIcons.Components} available={componentParents === null || componentParents.length > 0}>
+      {componentParents === null ? <SectionPlaceholder heading={null} label="In a component" shape="tiles"/> : parentGrid(componentParents, 'Components')}
+    </ExampleSection>}
+  </>;
   // Register actual content separately from loading, so the shared detail drawer can
   // hide word/phrase tabs only after both exact sources settle empty. External search
   // remains in the independent action row.

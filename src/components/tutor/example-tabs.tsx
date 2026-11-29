@@ -8,7 +8,7 @@ import { exampleTabSearch, type ExampleTab } from '@/lib/detail-example-tabs';
 type Section = { id: ExampleTab; label: string; icon: LucideIcon; hasContent: boolean };
 type ExampleContext = { active: ExampleTab | undefined; panelId: string; register: (section: Section) => () => void };
 const Context = stableContext<ExampleContext | null>('detailExampleTabs', null);
-const order: ExampleTab[] = ['character', 'word', 'phrase', 'idiom'];
+const order: ExampleTab[] = ['character', 'component', 'word', 'phrase', 'idiom'];
 /** Layout observers re-arm after a previously hidden example body mounts. */
 export const useExampleTab = () => useContext(Context)?.active;
 
