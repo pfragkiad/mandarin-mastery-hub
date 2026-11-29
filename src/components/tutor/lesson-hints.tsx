@@ -80,7 +80,7 @@ export function LessonHintsProvider({ enabled, backLabel = 'Lesson', characterRe
         onInteractOutside={e => { if ((e.target as Element | null)?.closest?.('[data-lesson-hint]')) e.preventDefault(); }}
         onOpenAutoFocus={e => { e.preventDefault(); (e.currentTarget as HTMLElement | null)?.focus({ preventScroll: true }); }}
         onCloseAutoFocus={e => { e.preventDefault(); anchorRef.current?.focus({ preventScroll: true }); }}>
-        <HintCard key={`${state.glyph}-${state.word?.hanzi ?? ''}`} glyph={state.glyph} word={state.word} onClose={close}/>
+        <HintCard key={`${state.glyph}-${state.word?.hanzi ?? ''}`} glyph={state.glyph} word={state.word ?? wordFor(state.glyph)} onClose={close}/>
       </PopoverContent>}
     </Popover>
   </Ctx.Provider>;
@@ -142,7 +142,10 @@ export function HintGlyphs({ text, focusable = true, wordHanzi }: { text: string
  *  already appears in the word entry. A one-character word (我) is the head entry itself;
  *  glyph rank/strokes then sit on the row of the record they belong to. */
 function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | null; onClose: () => void }) {
-  const { preferences, catalogVersion } = useWorkspace();
+  const { preferences, catalogVersion, ensureVocabulary } = useWorkspace();
+  // Quick cards can open on a direct glyph detail visit before full vocabulary
+  // has loaded; trigger it so single-character word entries (e.g. 地) appear.
+  useEffect(() => { ensureVocabulary?.(); }, [ensureVocabulary]);
   const hints = useLessonHints();
   const location = useLocation();
   const currentSearch = location.search as Record<string, unknown>;
