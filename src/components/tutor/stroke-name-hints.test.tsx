@@ -35,6 +35,25 @@ vi.mock('./workspace', () => ({
 beforeAll(() => hydrateCatalog(readCatalog()));
 afterEach(() => { cleanup(); preferences.lessonHints = undefined; });
 
+describe('Single-glyph detail heading quick cards', () => {
+  const entry: LibraryEntry = { id: 'Characters:天', hanzi: '天', pinyin: 'tiān', meaning: 'sky', note: '' };
+
+  it.each(['Characters', 'Components', 'Radicals'] as const)('opens the exact glyph hint from a %s heading', kind => {
+    render(<CharacterDetails entry={entry} kind={kind}/>);
+    fireEvent.click(screen.getByRole('button', { name: '天: quick card' }));
+    expect(screen.getByText('As a character')).toBeVisible();
+    expect(screen.getByText('As a component')).toBeVisible();
+    fireEvent.click(screen.getByRole('button', { name: 'Close' }));
+    expect(screen.queryByText('As a character')).toBeNull();
+  });
+
+  it('respects the existing detail hint preference', () => {
+    preferences.lessonHints = false;
+    render(<CharacterDetails entry={entry} kind="Characters"/>);
+    expect(screen.queryByRole('button', { name: '天: quick card' })).toBeNull();
+  });
+});
+
 /** The real recorded stroke row for ㇌ (name 横撇弯钩), presented exactly as the library builds it. */
 function strokeDetails(): HTMLElement {
   const row = catalog.strokes.find(item => item[0] === '㇌')!;
