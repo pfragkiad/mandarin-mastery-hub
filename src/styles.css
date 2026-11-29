@@ -4527,8 +4527,16 @@ html[data-display-size='comfortable'] .lesson-hints-toggle.is-toolbar strong { f
 .lesson-hint-meaning { font-size: 14px; line-height: 1.45; margin: 0; overflow-wrap: anywhere; }
 .lesson-hint-meaning.is-absent { color: var(--muted-foreground); }
 .lesson-hint-facts { font-size: 12px; color: var(--muted-foreground); margin: 0; }
-.lesson-hint-word { display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border: 1px solid transparent; border-radius: var(--control-radius); background: var(--secondary); color: var(--foreground); cursor: pointer; text-decoration: none; transition: border-color .12s ease; }
+.lesson-hint-word { position: relative; display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border: 1px solid transparent; border-radius: var(--control-radius); background: var(--secondary); color: var(--foreground); cursor: pointer; text-decoration: none; transition: border-color .12s ease; }
 .lesson-hint-word:is(:hover, :focus-visible) { border-color: var(--glyph-hint-ink); outline: none; }
+/* Each small card is one navigation target: an invisible link laid under the whole card,
+   the same pattern as .word-strip-select and .tone-matrix-cell-trigger. The card's text sits
+   above that link and ignores pointer events, while the speaker beside the pinyin keeps its
+   own — so hearing a record never navigates, and clicking anywhere else still opens it. */
+.lesson-hint-word-target { position: absolute; inset: 0; z-index: 0; border-radius: inherit; }
+.lesson-hint-word > :not(.lesson-hint-word-target) { position: relative; z-index: 1; pointer-events: none; }
+.lesson-hint-word .example-listen { pointer-events: auto; }
+.lesson-hint-word:has(.lesson-hint-word-target:focus-visible) { border-color: var(--glyph-hint-ink); outline: none; }
 .lesson-hint-word-label { font-size: 11px; color: var(--muted-foreground); }
 .lesson-hint-word-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .lesson-hint-word-link { align-items: baseline; gap: 8px; border-radius: var(--control-radius); }

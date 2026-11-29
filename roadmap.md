@@ -1,5 +1,9 @@
 # Roadmap
 
+## Quick-card speakers
+- [x] Speak the reading beside the pinyin in every small card of the quick-card popup (the containing word and each character/component/radical row), so a hint can be heard before opening the record.
+- [x] Keep each card one navigation target through an invisible card link, so listening never navigates; verified the word speaker leaves the page unchanged while a body click opens the exact word record.
+
 ## Global Search detail return
 - [x] Preserve applied Search results and expanded state while details are open; use the exact originating history entry for Close/Back.
 - [x] Audit every active Search destination: Words/Idioms/Phrases use Vocabulary details; Characters/Components/Radicals use glyph details. Exact kind-qualified glyph IDs prevent duplicate forms from missing their detail window; vocabulary links select their recorded kind.

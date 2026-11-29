@@ -132,7 +132,9 @@ export function HintGlyphs({ text, focusable = true, wordHanzi }: { text: string
  *  character/component/radical", lessonGlyphHints) next to the word row, so 八 offers
  *  all three of its cards. A row that points at the card the popup sits on (the same
  *  word or glyph record in the URL) still links to that exact destination.
- *  Small cards are single navigation links with pinyin and no nested audio controls.
+ *  Small cards are one navigation target each (an invisible link under the whole card,
+ *  styles.css .lesson-hint-word-target) and carry the reading's own speaker beside the
+ *  pinyin, so hearing a record never navigates.
  *  Kind rows show their own pinyin and translation unless that exact text
  *  already appears in the word entry. A one-character word (我) is the head entry itself;
  *  glyph rank/strokes then sit on the row of the record they belong to. */
@@ -205,13 +207,18 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
           </>}
       </div>
     </div>
-    {word && !wordLeads && <Link to="/vocabulary" search={word.search} className="lesson-hint-word" title={`Open the word ${word.hanzi}`} onClick={rememberReturn}>
+    {word && !wordLeads && <div className="lesson-hint-word">
+      {/* The card's own navigation sits under the whole card, so the word's speaker is a
+          sibling control above it (styles.css .lesson-hint-word-target): listening to the
+          containing word never opens the Vocabulary card, and clicking anywhere else still does. */}
+      <Link to="/vocabulary" search={word.search} className="lesson-hint-word-target" title={`Open the word ${word.hanzi}`} aria-label={`Open the word ${word.hanzi}`} onClick={rememberReturn}/>
       <span className="lesson-hint-word-label">In the word</span>
       <span className="lesson-hint-word-row">
         <span lang="zh-CN" className={`lesson-hint-word-hanzi ${wordHanziInk}`.trim()}>{word.hanzi}</span><span className="pinyin">{word.pinyin}</span>
+        {word.pinyin && <ExamplePronunciation request={{ text: word.hanzi, reading: word.pinyin, audio: word.audio ?? null }} label={word.hanzi}/>}
       </span>
       {word.meaning && <span className="lesson-hint-word-meaning"><MeaningText text={word.meaning}/></span>}
-    </Link>}
+    </div>}
     {allHints.map(row => {
       // Each kind row carries its own reading and translation, except a
       // field that is exactly the same text as the word row's — 一 as a character keeps
@@ -220,21 +227,30 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
       const showPinyin = Boolean(row.pinyin) && row.pinyin !== word?.pinyin;
       const showName = !row.pinyin && Boolean(row.componentName);
       const showMeaning = Boolean(row.meaning) && row.meaning.trim() !== word?.meaning.trim();
-      // Keep joined recorded readings intact; the whole card is the only interaction.
-      const inlineReading = showPinyin ? <span className="pinyin">{row.pinyin}</span>
+      // Each reading gets its own speaker, exactly as in the popup's head: joined readings
+      // speak one part at a time (reading-speakers.ts), and a pure component's recorded name
+      // has no reading of its own, so it stays text only.
+      const inlineReading = showPinyin
+        ? (isMultiReading(row.pinyin)
+          ? <MultiReadingSpeakers spoken={row.spoken} reading={row.pinyin} variant="example"/>
+          : <><span className="pinyin">{row.pinyin}</span><GlyphReadingSpeaker spoken={row.spoken} reading={row.pinyin} variant="example"/></>)
         : showName ? <span className="pinyin">Name · {row.componentName}</span> : null;
       const glyphEl = <span lang="zh-CN" className={`lesson-hint-word-hanzi ${row.ink}`.trim()}>{row.glyph}</span>;
       // With the word in the head, rank and stroke count (glyph facts, never word facts)
       // move to the row of the record they were read from.
       const rowFacts = wordLeads && row.id === hint?.id ? facts : '';
-      return <Link key={row.id} to="/characters" search={row.search} className="lesson-hint-word" title={`Open the ${row.kind === 'Components' ? 'component' : row.kind === 'Radicals' ? 'radical' : 'character'} ${row.glyph}`} onClick={rememberReturn}>
+      const rowLabel = `Open the ${row.kind === 'Components' ? 'component' : row.kind === 'Radicals' ? 'radical' : 'character'} ${row.glyph}`;
+      return <div key={row.id} className="lesson-hint-word">
+        {/* One invisible link under the whole card keeps the card a single navigation target,
+            so the speaker beside the pinyin is a sibling control, never a nested one. */}
+        <Link to="/characters" search={row.search} className="lesson-hint-word-target" title={rowLabel} aria-label={rowLabel} onClick={rememberReturn}/>
         <span className="lesson-hint-word-label">{kindLabel(row.kind)}</span>
         <span className="lesson-hint-word-row">
           {glyphEl}{inlineReading}
         </span>
         {showMeaning && <span className="lesson-hint-word-meaning"><MeaningText text={row.meaning}/></span>}
         {rowFacts && <span className="lesson-hint-facts">{rowFacts}</span>}
-      </Link>;
+      </div>;
     })}
   </div>;
 }
