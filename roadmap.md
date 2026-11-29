@@ -1,5 +1,29 @@
 # Roadmap
 
+## Proxy-address lesson loading
+- [x] Resolve preview server asset requests using the internal host/protocol rather than the forwarded public address; keep published URLs unchanged.
+- [x] Reproduced the reported HSK 5 lesson's 500 with forwarded proxy headers; the same request now returns 200. Browser-verified that lesson and a character lesson with proxy headers and reloads, no page errors; 34 regression tests pass and preview build OK.
+- [x] Rule: every lesson opens from any link or refresh in the preview and published site. Read course/topic/search cards, Continue, Previous/Next/finish, character/word detail links, flashcards and glyph-example source links: all use the same repaired route. Search background reads share the helper and run after browser mount; no lesson database functions or scheduled jobs exist. Source records, preferences and permissions remain unchanged.
+
+## Lesson direct-visit loading
+- [x] Resolve lazy lesson asset URLs against the current request during server rendering; preserve browser lazy loading and source files.
+- [x] Verified direct lesson visit, reload and list navigation without page errors; 55 loading/search/course tests and three representative lesson-page tests pass, preview build OK. The full lesson-page suite exceeded its existing memory limit; the bounded representative run passed.
+- [x] Read all lesson entry points: course/topic/search cards, Continue, Previous/Next/finish, character and word detail links, flashcard links and glyph example source links all use the repaired route. Search's background lesson reads share the repaired fetch; no lesson database function or scheduled job exists. Rule: a lesson must open from any link or direct visit without losing lazy loading.
+
+## Quick-card speakers
+- [x] Speak the reading beside the pinyin in every small card of the quick-card popup (the containing word and each character/component/radical row), so a hint can be heard before opening the record.
+- [x] Keep each card one navigation target through an invisible card link, so listening never navigates; verified the word speaker leaves the page unchanged while a body click opens the exact word record.
+
+## Global Search detail return
+- [x] Preserve applied Search results and expanded state while details are open; use the exact originating history entry for Close/Back.
+- [x] Audit every active Search destination: Words/Idioms/Phrases use Vocabulary details; Characters/Components/Radicals use glyph details. Exact kind-qualified glyph IDs prevent duplicate forms from missing their detail window; vocabulary links select their recorded kind.
+- [x] Verified real word Close, same-page character Escape and phrase Back restore the query, expanded results and scroll position; 25 focused tests pass and preview build is clean. Read both active library close handlers; the unused OverviewSearch is not mounted on Start, and Search has no background/database flow.
+
+## Search expansion and partial vocabulary loading
+- [x] Make Show all results expand despite remembered manual window dimensions, preserving compact dimensions; live check: 610×700 → 1040×1471 → 610×700.
+- [x] Show loaded vocabulary parts instead of Start seeds and refresh vocabulary-led meanings as parts arrive; card sound links resolve only their own word instead of downloading every level.
+- [x] Verify level-filtered Vocabulary shows all 300 Level 1 records while requesting only level-1.json; 34 focused tests plus 19 detail-sheet tests pass, live Search and Vocabulary have no page errors and preview build is clean.
+
 ## Topic lesson level pills
 - [x] Show recorded HSK L1–L4 pills at the bottom of By topic cards; Conversational never receives an HSK assignment. Verified exact lesson opening, pills and no overflow at 1416/390px; 21 curriculum tests pass and preview build is clean.
 

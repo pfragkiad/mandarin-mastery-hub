@@ -64,7 +64,6 @@ export function OverviewPage() {
  */
 export function OverviewSearch({ items, includeTraditional, catalogVersion }: { items: ReturnType<typeof useWorkspace>['items']; includeTraditional: boolean; catalogVersion: unknown }) {
   const navigate = useNavigate();
-  const resize = useDetailSheetResize('tutor-search-width', 'tutor-search-height');
   const [query, setQuery] = useState('');
   // English is the default so meaning searches ("water") keep working as before.
   const [language, setLanguage] = useState<'pinyin' | 'english'>('english');
@@ -74,6 +73,7 @@ export function OverviewSearch({ items, includeTraditional, catalogVersion }: { 
   const [applied, setApplied] = useState<{ query: string; py: SearchMode }>({ query: '', py: 'english' });
   const [open, setOpen] = useState(false);
   const [expanded, setExpanded] = useState(true);
+  const resize = useDetailSheetResize('tutor-search-width', 'tutor-search-height', expanded);
   // A mode toggle alone filters nothing while the box is empty, so it never offers Apply.
   const searchable = isSearchableQuery(query);
   const changed = searchable && (query !== applied.query || py !== applied.py);

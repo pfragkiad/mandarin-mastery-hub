@@ -10,10 +10,11 @@
  * prerequisites) lives separately in lessons/curricula/*.json (src/lib/lesson-curricula.ts).
  *
  * Two ways in:
- * - Summaries (title, topics, headword, status, objectives) are read eagerly through Vite's
- *   named-key JSON imports, so only those few top-level keys reach the page bundle;
+ * - Precompiled summaries (title, topics, headword, status, objectives) are read eagerly,
+ *   so only the summary index reaches the page bundle;
  *   the index page, the menu and the character cards can list lessons synchronously.
- * - A whole lesson is loaded lazily (one chunk per lesson) only when its page opens.
+ * - A whole lesson is fetched lazily from public/data only when its page opens,
+ *   with a request-origin URL during SSR and a same-origin path in the browser.
  *
  * Lesson kinds come only from the explicit schema id (mandarin-character-lesson → character,
  * mandarin-word-lesson → word, …), never from the headword's length or shape. A lesson
@@ -30,6 +31,7 @@ import categoryRegistry from '@/data/study_lessons/core/lesson_categories.json';
 import lessonCards from '@/data/study_lessons/lessons/lesson-cards.json';
 import lessonSummariesData from '@/data/study_lessons/lessons/lesson-summaries.json';
 import { toLessonProgress, type LessonProgressSection } from './lesson-checkpoints';
+import { fetchStaticData } from './static-data-fetch';
 
 export type LessonKind = 'character' | 'word' | 'phrase' | 'topic';
 export type LessonStatus = 'draft' | 'reviewed' | 'approved';
@@ -375,7 +377,7 @@ async function loadLessonRaw(path: string): Promise<Record<string, unknown>> {
     const { resolve } = await import('node:path');
     return JSON.parse(await readFile(resolve(process.cwd(), 'src/data/study_lessons/lessons', rel), 'utf8')) as Record<string, unknown>;
   }
-  const res = await fetch(`/data/study_lessons/lessons/${rel}`);
+  const res = await fetchStaticData(`/data/study_lessons/lessons/${rel}`);
   if (!res.ok) throw new Error(`Failed to load lesson ${rel} (${res.status})`);
   return res.json() as Promise<Record<string, unknown>>;
 }

@@ -13,8 +13,9 @@ import { words } from '@/lib/mandarin';
 vi.mock('@tanstack/react-router', () => ({
   Link: ({ to, search, children, ...props }: { to: string; search: Record<string, string>; children: React.ReactNode }) => <a href={`${to}?${new URLSearchParams(search)}`} {...props}>{children}</a>,
   useNavigate: () => vi.fn(),
+  useRouter: () => ({ subscribe: () => () => {} }),
 }));
-vi.mock('./workspace', () => ({ useWorkspace: () => ({ items: words, saved: [], preferences: { includeTraditional: false }, catalogVersion: 1 }) }));
+vi.mock('./workspace', () => ({ useWorkspace: () => ({ items: words, saved: [], preferences: { includeTraditional: false }, catalogVersion: 1, ensureVocabularySearch: vi.fn() }) }));
 vi.mock('@/lib/character-library', async importOriginal => ({ ...(await importOriginal<object>()), libraryDestination: () => null }));
 // Long result lists render through an IntersectionObserver sentinel that jsdom lacks.
 vi.mock('./incremental-list', () => ({ IncrementalList: ({ items, renderItem }: { items: unknown[]; renderItem: (item: unknown) => React.ReactNode }) => <>{items.map((item, index) => <div key={index}>{renderItem(item)}</div>)}</> }));

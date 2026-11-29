@@ -1,0 +1,101 @@
+// ============= File header =============
+// The quick-card popup is where a learner hears a hint before deciding to open the record,
+// so every small card that shows a reading must carry its own speaker, and that speaker must
+// sit beside the reading it speaks. This test opens the popup for 今 inside the recorded word
+// 今天 and checks both halves: the word card speaks the word's recording, and every kind card
+// that prints a pinyin can speak that exact reading.
+//
+// The popup's cards are navigation targets, so the speaker is a sibling control above an
+// invisible card link rather than a control nested inside an anchor (see .lesson-hint-word-target).
+
+import { afterEach, describe, expect, it, vi } from 'vitest';
+import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
+import { HintGlyphs, LessonHintsProvider } from './lesson-hints';
+import * as audio from '@/lib/audio';
+import * as catalogStore from '@/lib/catalog-store';
+import { hydrateCatalog } from '@/lib/catalog-store';
+import { readCatalog } from '@/test/catalog-fixture';
+
+vi.mock('@tanstack/react-router', () => ({
+  // Links keep their destination as data attributes so a test can see which exact record the
+  // card itself would open, independently of the speaker beside its reading.
+  Link: ({ children, className, to, search, ...rest }: { children?: React.ReactNode; className?: string; to?: string; search?: unknown; [key: string]: unknown }) =>
+    <a className={className} data-to={to} data-search={typeof search === 'object' ? JSON.stringify(search) : undefined} {...rest}>{children}</a>,
+  useLocation: () => ({ pathname: '/lessons', search: {} }),
+  useNavigate: () => () => {},
+}));
+vi.mock('./workspace', () => ({
+  useWorkspace: () => ({
+    items: [{ id: 'jintian', hanzi: '今天', pinyin: 'jīntiān', meaning: 'today', collection: 'Time', level: 'Level 1', audio: { url: 'https://example.com/jintian.mp3', source: 'Test', license: 'Test' } }],
+    saved: [], toggleSaved: () => {},
+    preferences: { includeTraditional: false, pinyin: true, slow: false },
+    catalogVersion: 1, theme: 'light',
+  }),
+}));
+// A recorded reading is always speakable here; the test is about where the control sits,
+// not about whether this machine has a Mandarin voice installed.
+vi.mock('./use-pronunciation-availability', () => ({ usePronunciationAvailability: (recording: boolean, reading: string | null) => recording || Boolean(reading) }));
+vi.mock('@/lib/audio', async importOriginal => ({
+  ...(await importOriginal<object>()),
+  playPronunciation: vi.fn(async () => ({ ok: true })),
+}));
+vi.mock('@/lib/catalog-store', async importOriginal => ({
+  ...(await importOriginal<object>()),
+  playCharacter: vi.fn(async () => ({ ok: true })),
+}));
+
+hydrateCatalog(readCatalog());
+
+function openPopupFor(hanzi: string) {
+  render(<LessonHintsProvider enabled backLabel="Lesson"><HintGlyphs text="今天"/></LessonHintsProvider>);
+  // The hint target is a span carrying role="button" and its own "…: quick card" name.
+  fireEvent.click(screen.getByRole('button', { name: `${hanzi}: quick card` }));
+  return document.querySelector<HTMLElement>('.lesson-hint-card')!;
+}
+
+function wordRow(card: HTMLElement, label: string) {
+  return Array.from(card.querySelectorAll<HTMLElement>('.lesson-hint-word'))
+    .find(row => row.querySelector('.lesson-hint-word-label')?.textContent === label);
+}
+
+afterEach(cleanup);
+
+describe('quick-card speakers', () => {
+  it('puts a speaker beside every reading a small card prints', () => {
+    const card = openPopupFor('今');
+    const rows = Array.from(card.querySelectorAll<HTMLElement>('.lesson-hint-word'));
+    // The word row plus the character/component/radical rows for 今.
+    expect(rows.length).toBeGreaterThan(1);
+    for (const row of rows) {
+      // A pure component's row prints its recorded name instead of a reading, so it has
+      // nothing to speak; every row that does print a pinyin must offer it.
+      if (!row.querySelector('.pinyin')) continue;
+      expect(row.querySelector('.example-listen'), row.querySelector('.lesson-hint-word-label')?.textContent).not.toBeNull();
+    }
+  });
+
+  it('speaks the containing word from its own recording without leaving the popup', () => {
+    const card = openPopupFor('今');
+    const row = wordRow(card, 'In the word')!;
+    fireEvent.click(within(row).getByRole('button', { name: 'Listen to 今天' }));
+    const spoken = vi.mocked(audio.playPronunciation).mock.calls[0];
+    expect(spoken?.[0]).toEqual({
+      text: '今天', reading: 'jīntiān', audio: { url: 'https://example.com/jintian.mp3', source: 'Test', license: 'Test' },
+    });
+    // The card still navigates on its own: the reading's speaker is a sibling, not the link.
+    const link = row.querySelector('a.lesson-hint-word-target')!;
+    expect(link.getAttribute('data-to')).toBe('/vocabulary');
+    expect(link.getAttribute('data-search')).toContain('jintian');
+  });
+
+  it('speaks a kind row from that exact record reading', () => {
+    const card = openPopupFor('今');
+    const row = wordRow(card, 'As a character')!;
+    fireEvent.click(within(row).getByRole('button', { name: 'Listen to 今 jīn' }));
+    // playCharacter takes (spoken, slow, reading) — the row's own recorded reading, not the word's.
+    expect(vi.mocked(catalogStore.playCharacter).mock.calls[0]).toEqual(['今', false, 'jīn']);
+    const link = row.querySelector('a.lesson-hint-word-target')!;
+    expect(link.getAttribute('data-to')).toBe('/characters');
+    expect(link.getAttribute('data-search')).toContain('今');
+  });
+});

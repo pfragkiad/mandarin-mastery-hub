@@ -17,7 +17,8 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
   // Imported records must stay live when corrected; only session additions belong in state.
   const [sessionItems, setSessionItems] = useState<Word[]>([]);
   const [vocabularySummary, setVocabularySummary] = useState<VocabularySummary | null>(() => getVocabularySummary());
-  const baseWords = isVocabularyLoaded() ? words : (vocabularySummary?.seedWords ?? words);
+  // Any loaded part supersedes the Start seed, not just a complete all-level load.
+  const baseWords = words.length > 0 ? words : (vocabularySummary?.seedWords ?? words);
   const items = [...baseWords, ...sessionItems];
   const [saved, setSaved] = useState<string[]>([]);
   const [revealed, setRevealed] = useState<ReadonlySet<string>>(() => new Set());

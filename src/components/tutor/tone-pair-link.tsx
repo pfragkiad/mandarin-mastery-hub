@@ -1,11 +1,11 @@
 import { useEffect, useState, type SyntheticEvent } from 'react';
 import { Link, useNavigate } from '@tanstack/react-router';
 import { AudioLines, ArrowUpRight } from 'lucide-react';
-import { loadTonePairs, type TonePairExample } from '@/lib/tone-pairs';
+import { loadTonePairForWord, type TonePairExample } from '@/lib/tone-pairs';
 import type { Word } from '@/lib/mandarin';
 
 /** Word counterpart of SoundChartLink: same icon/style, exact word ID and whole-word
- * recording, never a spelling-only match. The lazy bank is shared by every card. Tile
+ * recording, never a spelling-only match. Only the current word is enriched; Tile
  * activation stays inside the owning button without opening its Details as well. */
 export function TonePairLink({ word, variant }: { word: Word; variant: 'tile' | 'header' }) {
   const [row, setRow] = useState<TonePairExample | null>(null);
@@ -13,8 +13,7 @@ export function TonePairLink({ word, variant }: { word: Word; variant: 'tile' | 
   useEffect(() => {
     let live = true;
     if (Array.from(word.hanzi).length !== 2) return;
-    loadTonePairs().then(data => {
-      const exact = data.examples.find(e => e.inPairMatrix && e.vocabularyEntryId === word.id && e.headword === word.hanzi && e.sourceReading === word.pinyin && e.audio.url === word.audio?.url);
+    loadTonePairForWord(word).then(exact => {
       if (live) setRow(exact ?? null);
     }, () => {});
     return () => { live = false; };

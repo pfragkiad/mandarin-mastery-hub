@@ -1,5 +1,5 @@
 import { cardMeaning, cardReadingSplit } from './glyph-presentation';
-import { isVocabularyLoaded, vocabularyKind, words, type Word } from './mandarin';
+import { getVocabularyRevision, vocabularyKind, words, type Word } from './mandarin';
 import { TRANSLATION_SEPARATOR } from './data-contract';
 
 /**
@@ -17,16 +17,25 @@ import { TRANSLATION_SEPARATOR } from './data-contract';
  * - Records with a reviewed per-reading split (了 le / liǎo) keep that split unchanged.
  */
 let index: Map<string, Word[]> | null = null;
+let indexedRevision = -1;
 function vocabularyWords(glyph: string): Word[] {
-  if (!isVocabularyLoaded()) return [];
-  if (!index) {
+  // Parts arrive independently; rebuild even when a later load replaces records
+  // without changing their count. Never require the complete vocabulary download.
+  const revision = getVocabularyRevision();
+  if (!index || indexedRevision !== revision) {
+    indexedRevision = revision;
     index = new Map();
     for (const word of words) {
       if (vocabularyKind(word) === 'phrase' || Array.from(word.hanzi).length !== 1) continue;
       index.set(word.hanzi, [...(index.get(word.hanzi) ?? []), word]);
     }
   }
-  return index.get(glyph) ?? [];
+  const matches = index.get(glyph) ?? [];
+  // Prefer the earliest recorded HSK entry for each exact reading, so a later
+  // variant/dictionary sense cannot displace that word's primary translation.
+  return matches.filter(word => !matches.some(other =>
+    norm(other.pinyin) === norm(word.pinyin) && other.entry?.hskLevel != null &&
+    (word.entry?.hskLevel == null || other.entry.hskLevel < word.entry.hskLevel)));
 }
 
 const norm = (text: string) => text.normalize('NFC').trim().toLowerCase();
@@ -35,7 +44,7 @@ const norm = (text: string) => text.normalize('NFC').trim().toLowerCase();
 export function vocabularyLedMeaning(glyph: string, readings: string, meaning: string, vocabulary: { pinyin: string; meaning: string }[] = vocabularyWords(glyph)): string {
   const recorded = new Set(readings.split('/').map(norm).filter(Boolean));
   const leading = [...new Set(vocabulary.filter(word => recorded.has(norm(word.pinyin)) && word.meaning.trim()).map(word => word.meaning.trim()))];
-  if (!leading.length || leading.length === 1 && norm(leading[0]!) === norm(meaning)) return meaning;
+  if (!leading.length || leading.length === 1 && norm(leading[0] ?? '') === norm(meaning)) return meaning;
   const vocab = leading.join(TRANSLATION_SEPARATOR);
   const given = new Set(leading.flatMap(text => splitTopLevel(text, /[·;,]/)).map(norm));
   const rest = splitTopLevel(meaning, /[;；]/)
@@ -57,7 +66,8 @@ export function splitTopLevel(text: string, separator: RegExp): string[] {
   let depth = 0;
   let start = 0;
   for (let index = 0; index < text.length; index += 1) {
-    const ch = text[index]!;
+    const ch = text[index];
+    if (ch === undefined) continue;
     if ('(（['.includes(ch)) depth += 1;
     else if (')）]'.includes(ch) && depth > 0) depth -= 1;
     else if (depth === 0 && separator.test(ch)) { parts.push(text.slice(start, index)); start = index + 1; }
