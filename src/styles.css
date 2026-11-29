@@ -2555,8 +2555,10 @@ html[data-display-size='comfortable'] .library-page .search-field .search-toggle
    reaches portalled menus too, while named selectors leave cards/boards alone. */
 html[data-display-size='comfortable'] { --ui-label-size: 13px; --ui-control-size: 15px; }
 /* Shared Button marks both buttons and linked actions, including portalled controls.
-   Override fixed-size variants so Comfortable never leaves their text compact. */
-html[data-display-size='comfortable'] [data-ui-button]:not(.stroke-tab) { font-size: var(--ui-control-size) !important; }
+   Override fixed-size variants so Comfortable never leaves their text compact.
+   Hanzi tiles are content, not labels: linked tiles must retain the same glyph
+   size as quick-card spans when hints are disabled. */
+html[data-display-size='comfortable'] [data-ui-button]:not(.stroke-tab):not(.decomposition-glyph) { font-size: var(--ui-control-size) !important; }
 html[data-display-size='comfortable'] .daily-hero-actions [data-ui-button] { min-height: 40px; height: auto; white-space: normal; text-align: center; }
 html[data-display-size='comfortable'] :is(.filter-select, .filter-upto-toggle, .search-field input, .form-field input, .form-field select, .practice-options select) { font-size: var(--ui-control-size); min-height: 44px; }
 html[data-display-size='comfortable'] :is(.filter-bar button, .catalog-tools-row button, .vocabulary-saved-filter button, .catalog-pagination button, .catalog-pagination input, .writer-controls button, .writer-controls a, .writer-controls-arranged button, .drawing-actions button, .drawing-board-meta button, .game-setup button, .game-ready button, .settings-row button, .word-detail-actions button, .word-detail-actions a):not([role='switch']) { font-size: var(--ui-control-size); min-height: 40px; }
