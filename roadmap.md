@@ -1,5 +1,10 @@
 # Roadmap
 
+## Exact-form detail examples
+- [x] Put every eligible same-single-glyph Word record first, with the shared highlighted border; preserve other HSK order.
+- [x] Add existing exact Character records first to Components' In a character grid, with that same border; keep parent source relationships and other rank order unchanged. Owner confirmed changing self-exclusion for these exact-form references.
+- [x] Passed 34 focused tests; verified both 地 word records first and highlighted, 口 Character first despite rank #212, exact record navigation and narrow layouts.
+
 ## Proxy-address lesson loading
 - [x] Resolve preview server asset requests using the internal host/protocol rather than the forwarded public address; keep published URLs unchanged.
 - [x] Reproduced the reported HSK 5 lesson's 500 with forwarded proxy headers; the same request now returns 200. Browser-verified that lesson and a character lesson with proxy headers and reloads, no page errors; 34 regression tests pass and preview build OK.
