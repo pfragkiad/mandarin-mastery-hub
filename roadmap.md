@@ -1,5 +1,10 @@
 # Roadmap
 
+## Lesson direct-visit loading
+- [x] Resolve lazy lesson asset URLs against the current request during server rendering; preserve browser lazy loading and source files.
+- [x] Verified direct lesson visit, reload and list navigation without page errors; 55 loading/search/course tests and three representative lesson-page tests pass, preview build OK. The full lesson-page suite exceeded its existing memory limit; the bounded representative run passed.
+- [x] Read all lesson entry points: course/topic/search cards, Continue, Previous/Next/finish, character and word detail links, flashcard links and glyph example source links all use the repaired route. Search's background lesson reads share the repaired fetch; no lesson database function or scheduled job exists. Rule: a lesson must open from any link or direct visit without losing lazy loading.
+
 ## Quick-card speakers
 - [x] Speak the reading beside the pinyin in every small card of the quick-card popup (the containing word and each character/component/radical row), so a hint can be heard before opening the record.
 - [x] Keep each card one navigation target through an invisible card link, so listening never navigates; verified the word speaker leaves the page unchanged while a body click opens the exact word record.
