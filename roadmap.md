@@ -1,3 +1,8 @@
+# Universal detail-card wrapping
+- [x] Centralize two-line side-layout policy for all detail example cards and Kangxi identities.
+- [x] Keep stacking and equal heights per visual row; preserve full translations and independent audio.
+- [x] Verified the supplied idiom stacked with full-width translation in Compact/Comfortable and at 390px; checked character/component/phrase/idiom sections and Show all/fewer with no page errors. All 45 focused tests pass; preview build OK.
+
 # Roadmap
 
 ## Consistent detail example cards

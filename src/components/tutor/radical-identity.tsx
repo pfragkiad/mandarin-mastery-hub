@@ -8,6 +8,7 @@ import { glyphIndex, libraryDestination } from '@/lib/character-library';
 import { ComponentPronunciation } from './component-pronunciation';
 import { stripKangxiLabel } from './characters-page';
 import { ExampleCardMeta } from './sentence-section';
+import { DetailExampleReference } from './detail-example-reference';
 import { radicalIdentity, type RadicalLink } from '@/lib/radical-identities';
 // The Radicals library icon (section-icons.ts), so this heading's mark matches the
 // sidebar/Start card mark for the same section instead of inventing a second one.
@@ -37,9 +38,9 @@ export function RadicalIdentityNote({ glyph, fallbackRadical }: { glyph: string;
           // The shared top-right arrow opens the same radical card the tile does.
           ? <Link to="/characters" search={destination} resetScroll={false} className="detail-arrow-link" title={openDetailsHint(radical.glyph, destination.tab)} aria-label={openDetailsHint(radical.glyph, destination.tab)}><ArrowUpRight aria-hidden="true"/></Link>
           : undefined}/>
-        <div className="glyph-usage-reference kangxi-identity-item">{destination
+        <DetailExampleReference className="kangxi-identity-item">{destination
           ? <Button asChild variant="ghost" className="decomposition-glyph is-radical"><Link to="/characters" search={destination} resetScroll={false} title={openDetailsHint(radical.glyph, destination.tab)} aria-label={`Kangxi radical ${radical.number} · ${openDetailsHint(radical.glyph, destination.tab)}`}><strong lang="zh-CN">{radical.glyph}</strong></Link></Button>
-          : <strong lang="zh-CN" className="decomposition-glyph decomposition-glyph-static is-radical">{radical.glyph}</strong>}<span className="glyph-usage-facts"><span className="glyph-usage-facts-row"><ComponentPronunciation glyph={radical.glyph}/></span>{meaning && <span className="glyph-usage-meaning kangxi-identity-meaning">{stripKangxiLabel(meaning)}</span>}</span></div>
+          : <strong lang="zh-CN" className="decomposition-glyph decomposition-glyph-static is-radical">{radical.glyph}</strong>}<span className="glyph-usage-facts"><span className="glyph-usage-facts-row"><ComponentPronunciation glyph={radical.glyph}/></span>{meaning && <span className="glyph-usage-meaning kangxi-identity-meaning">{stripKangxiLabel(meaning)}</span>}</span></DetailExampleReference>
       </div>;
     })}</div> : <div className="record-gap"><p>Graphical component; no sourced Kangxi radical identity in the imported mappings.</p></div>}
   </div>;

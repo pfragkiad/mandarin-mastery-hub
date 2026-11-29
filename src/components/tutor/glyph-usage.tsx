@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { glyphRadicalLinks } from '@/lib/glyph-presentation';
 import { openDetailsHint } from '@/lib/tile-hints';
 import { Link } from '@tanstack/react-router';
@@ -29,67 +29,8 @@ import { SoundExampleGlyph } from './sound-example-glyph';
 import { sectionIcons } from '@/lib/section-icons';
 import { wordTileFit } from './word-card';
 import { ExampleSection } from './example-tabs';
-import { lineCount, MEANING_FONT_FLOOR, sideTextMaxStep, useSideFit } from './use-side-fit';
+import { DetailExampleReference } from './detail-example-reference';
 import { componentCharacterExamples, exactGlyphFirst, radicalComponentExamples } from './exact-glyph-examples';
-
-/**
- * Before wrapping pinyin or translation (or pushing facts below the hanzi box) on an
- * "In a word" card, shrink both fonts together by up to the shared side-fit budget.
- * Reverts to the view's own sizes if shrinking cannot prevent wrapping.
- */
-function WordExampleReference({ word, children }: { word: Word; children: React.ReactNode }) {
-  const ref = useRef<HTMLDivElement>(null);
-  const { preferences } = useWorkspace();
-  useSideFit(ref, true, [word.id, word.pinyin, word.meaning, preferences.pinyin, preferences.font, preferences.libraryView], {
-    rowSync: true,
-    fit: el => {
-      const glyphs = el.querySelector<HTMLElement>('.word-example-glyphs');
-      const facts = el.querySelector<HTMLElement>('.glyph-usage-facts');
-      const pinyin = facts?.querySelector<HTMLElement>('.pinyin') ?? null;
-      const meaning = facts?.querySelector<HTMLElement>('.glyph-usage-meaning') ?? null;
-      if (!glyphs || !facts) return false;
-      const reset = () => {
-        pinyin?.style.removeProperty('font-size');
-        meaning?.style.removeProperty('font-size');
-      };
-      delete el.dataset['stacked'];
-      reset();
-      const state = () => {
-        const gBox = glyphs.getBoundingClientRect();
-        const fBox = facts.getBoundingClientRect();
-        const wrapped = gBox.height > 0 && fBox.top >= gBox.bottom - 1;
-        const pinyinLines = pinyin ? lineCount(pinyin) : 1;
-        const meaningLines = meaning ? lineCount(meaning) : 1;
-        return { wrapped, pinyinLines, meaningLines };
-      };
-      const initial = state();
-      if (!initial.wrapped && initial.pinyinLines <= 1 && initial.meaningLines <= 1) return false;
-      const basePinyin = pinyin ? parseFloat(getComputedStyle(pinyin).fontSize) || 0 : 0;
-      const baseMeaning = meaning ? parseFloat(getComputedStyle(meaning).fontSize) || 0 : 0;
-      const floor = Math.min(MEANING_FONT_FLOOR, 9.5);
-      const base = basePinyin || baseMeaning;
-      const max = Math.max(sideTextMaxStep(base), Math.min(4, Math.max(0, base - floor)));
-      let bestSideStep = 0;
-      for (let step = 0.5; step <= max + 0.001; step += 0.5) {
-        if (pinyin && basePinyin) pinyin.style.fontSize = `${Math.max(floor, basePinyin - step)}px`;
-        if (meaning && baseMeaning) meaning.style.fontSize = `${Math.max(floor, baseMeaning - step)}px`;
-        const next = state();
-        if (!next.wrapped && next.pinyinLines <= 1 && next.meaningLines <= 1) return false;
-        if (!bestSideStep && !next.wrapped && next.pinyinLines <= 1) bestSideStep = step;
-      }
-      if (bestSideStep > 0) {
-        if (pinyin && basePinyin) pinyin.style.fontSize = `${Math.max(floor, basePinyin - bestSideStep)}px`;
-        if (meaning && baseMeaning) meaning.style.fontSize = `${Math.max(floor, baseMeaning - bestSideStep)}px`;
-        return false;
-      }
-      reset();
-      const wrapped = state().wrapped;
-      if (wrapped) el.dataset['stacked'] = '';
-      return wrapped;
-    },
-  });
-  return <div ref={ref} className="glyph-usage-reference">{children}</div>;
-}
 
 /** Characters-only word bank from the live workspace. Shared small cards keep
  * exact vocabulary links and whole-word audio independent of character hints;
@@ -109,13 +50,13 @@ export function CharacterWordsSection({ entry }: { entry: LibraryEntry }) {
         const own = { hanzi: word.hanzi, pinyin: word.pinyin, meaning: word.meaning, search: { tab: 'word' as const, word: word.id }, audio: word.audio };
         return <div className={`glyph-usage-example glyph-parent-card${word.hanzi === entry.hanzi ? ' is-exact-glyph' : ''}`} key={word.id}>
           <ExampleCardMeta identity={hsk ? <span className="word-hsk-id hsk-level-pill" title={hsk.title}>{hsk.label}</span> : <UsageLabel rank={null} compact/>} link={<Link to="/vocabulary" search={{ tab: 'word', word: word.id }} resetScroll={false} className="detail-arrow-link" title={hint} aria-label={hint}><ArrowUpRight aria-hidden="true"/></Link>}/>
-          <WordExampleReference word={word}>
+          <DetailExampleReference>
             <span className="pinyin-character-glyphs word-example-glyphs" style={wordTileFit(word.hanzi).style}>{Array.from(word.hanzi).map((glyph, index) => <SoundExampleGlyph key={index} glyph={glyph} word={own} className={word.script === 'Traditional' ? 'traditional-character' : ''} fallback={<Button asChild variant="ghost" className={`decomposition-glyph${word.script === 'Traditional' ? ' traditional-character' : ''}`}><Link to="/vocabulary" search={{ tab: 'word', word: word.id }} resetScroll={false} title={hint}><strong lang="zh-CN">{glyph}</strong></Link></Button>}/>)}</span>
             <span className="glyph-usage-facts">
               {preferences.pinyin && word.pinyin && <span className="glyph-usage-facts-row"><span className="example-pinyin-row"><span className="pinyin">{word.pinyin}</span><ExamplePronunciation request={{ text: word.hanzi, reading: word.pinyin, audio: word.audio ?? null }} label={word.hanzi}/></span></span>}
               <SmallGridMeaning text={word.meaning}/>
             </span>
-          </WordExampleReference>
+          </DetailExampleReference>
         </div>;
       })}/>
     </SentenceHints>}
@@ -223,7 +164,7 @@ export function GlyphUsageExamples({ entry, kind, familyGlyph }: { entry: Librar
       const rank = usageOrder.loaded ? usageRank(parent, targetKind, preferences.includeTraditional) : null;
       return <div className={`glyph-usage-example glyph-parent-card${parent.hanzi === entry.hanzi ? ' is-exact-glyph' : ''}`} key={parent.id}>
         <ExampleCardMeta identity={<><UsageLabel rank={rank} kind={targetKind} compact/>{parent.script === 'Traditional' && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}</>} link={<Link to="/characters" search={{ tab: targetKind, id: parent.id }} resetScroll={false} className="detail-arrow-link" title={openDetailsHint(parent.hanzi, targetKind)} aria-label={openDetailsHint(parent.hanzi, targetKind)}><ArrowUpRight aria-hidden="true"/></Link>}/>
-        <div className="glyph-usage-reference">
+        <DetailExampleReference>
           {/* Traditional parents keep the purple tile used everywhere else; script comes from exact record metadata, never shape inference. A parent that is itself a sourced Kangxi radical wears the gold 部 stamp. */}
           <Button asChild variant="ghost" className={`decomposition-glyph${parent.script === 'Traditional' ? ' traditional-character' : ''}${glyphRadicalLinks(parent.hanzi).length ? ' is-radical' : ''}`}><Link to="/characters" search={{ tab: targetKind, id: parent.id }} resetScroll={false} title={openDetailsHint(parent.hanzi, targetKind)} aria-label={openDetailsHint(parent.hanzi, targetKind)}><strong lang="zh-CN">{parent.hanzi}</strong></Link></Button>
           {/* Two lines beside the tile: reading + speaker on top, meaning below. Rank (+ Traditional
@@ -234,7 +175,7 @@ export function GlyphUsageExamples({ entry, kind, familyGlyph }: { entry: Librar
             </span>}
             <SmallGridMeaning text={parent.meaning}/>
           </span>
-        </div>
+        </DetailExampleReference>
       </div>;
     })}/>;
   if (kind === 'Components' || kind === 'Radicals') return <>

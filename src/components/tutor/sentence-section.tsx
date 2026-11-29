@@ -6,6 +6,8 @@ import { useWorkspace } from './workspace';
 import { ExampleSection, useExampleTab } from './example-tabs';
 import { ExpandableCharacterGrid } from './expandable-character-grid';
 import { exampleSearchText } from '@/lib/example-search';
+import { fitDetailExample } from './detail-example-reference';
+import { synchronizedRowStacks } from './use-side-fit';
 
 /**
  * The shared "In a phrase" section of word and character detail cards.
@@ -21,11 +23,8 @@ import { exampleSearchText } from '@/lib/example-search';
 export function useSentenceSectionLayout(recordKey: string, content: unknown) {
   const sectionRef = useRef<HTMLElement>(null);
   const activeTab = useExampleTab();
-  // Judge the natural side layout first, then stack the whole section if any reading
-  // falls below its hanzi, or an idiom translation exceeds two side-column lines.
-  // Pinyin moves with the translation; the existing section-wide stack keeps siblings aligned.
-  // Recheck newly revealed examples and settled web fonts;
-  // height-only observer notifications must not cause reset/stack feedback loops.
+  // Use the same two-line policy as tile/facts examples. Synchronize only visual
+  // row companions, not the whole section; newly revealed cards are measured too.
   useLayoutEffect(() => {
     const section = sectionRef.current;
     if (!section || !section.closest('.detail-sheet')) return;
@@ -33,30 +32,18 @@ export function useSentenceSectionLayout(recordKey: string, content: unknown) {
     let width = section.getBoundingClientRect().width;
     const measure = () => {
       if (!alive) return;
-      delete section.dataset['sentencesStacked'];
-      const stacked = Array.from(section.querySelectorAll<HTMLElement>('.glyph-usage-example > .sentence')).some(sentence => {
-        const hanziRow = sentence.querySelector<HTMLElement>('.sentence-hanzi-row');
-        const reading = sentence.querySelector<HTMLElement>('.sentence-reading');
-        if (!hanziRow || !reading || !reading.textContent?.trim()) return false;
-        const hanziBox = hanziRow.getBoundingClientRect();
-        const readingBox = reading.getBoundingClientRect();
-        if (section.classList.contains('idiom-examples-section')) {
-          const meaning = reading.querySelector('.sentence-meaning');
-          if (meaning) {
-            // Inline spans can produce several rectangles on one line (styled senses),
-            // so count distinct line tops rather than rectangles or guessed font heights.
-            const range = document.createRange();
-            range.selectNodeContents(meaning);
-            const tops: number[] = [];
-            for (const rect of Array.from(range.getClientRects())) {
-              if (rect.height > 0 && !tops.some(top => Math.abs(top - rect.top) < 2)) tops.push(rect.top);
-            }
-            if (tops.length > 2) return true;
-          }
+      const sentences = Array.from(section.querySelectorAll<HTMLElement>('.glyph-usage-example > .sentence'));
+      const own = sentences.map(fitDetailExample);
+      const decisions = synchronizedRowStacks(sentences.map((sentence, index) => ({
+        top: (sentence.closest('.glyph-usage-example') ?? sentence).getBoundingClientRect().top,
+        stacked: own[index] ?? false,
+      })));
+      sentences.forEach((sentence, index) => {
+        if (decisions[index] && !own[index]) {
+          sentence.dataset['stacked'] = '';
+          sentence.querySelectorAll<HTMLElement>('.sentence-pinyin > span:first-child, .sentence-meaning').forEach(node => node.style.removeProperty('font-size'));
         }
-        return hanziBox.height > 0 && readingBox.top >= hanziBox.bottom - 1;
       });
-      if (stacked) section.dataset['sentencesStacked'] = '';
     };
     measure();
     const resize = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(() => {
