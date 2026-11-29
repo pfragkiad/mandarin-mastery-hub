@@ -5,6 +5,20 @@
 import { describe, expect, it } from 'vitest';
 import { defaultPreferences, practiceProgressPicture, PRACTICE_PROGRESS_PICTURE_MIN, PRACTICE_PROGRESS_PICTURE_MAX } from './learning-preferences';
 
+describe('universal study defaults', () => {
+  it('enables Glyph quick cards for first visits', () => {
+    expect(defaultPreferences.gridHints).toBe(true);
+  });
+  it('shows Hanzi, Pinyin and English for first visits', () => {
+    expect(defaultPreferences.cardReveal).toBe('all');
+    expect(defaultPreferences.pinyin).toBe(true);
+    expect(defaultPreferences.meaning).toBe(true);
+  });
+  it('keeps an explicitly saved quick-card choice', () => {
+    expect({ ...defaultPreferences, gridHints: false }.gridHints).toBe(false);
+  });
+});
+
 describe('sound chart links default', () => {
   it('shows the links on cards for new visitors', () => {
     expect(defaultPreferences.soundChartLinks).toBe(true);

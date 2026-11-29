@@ -22,7 +22,7 @@ export function practiceProgressPicture(stored: unknown): number | null {
     ? Math.min(PRACTICE_PROGRESS_PICTURE_MAX, Math.max(PRACTICE_PROGRESS_PICTURE_MIN, Math.round(stored)))
     : null;
 }
-export const defaultPreferences: Preferences = { pinyin: true, meaning: true, slow: false, font: 'Handwritten', includeTraditional: true, cardReveal: 'all', libraryView: 'grid', animationSpeed: 0.5, confetti: true, soundChartLinks: true, cardExamplesLinks: false, discoveryRowLine: 'meaning' };
+export const defaultPreferences: Preferences = { pinyin: true, meaning: true, slow: false, font: 'Handwritten', includeTraditional: true, cardReveal: 'all', gridHints: true, libraryView: 'grid', animationSpeed: 0.5, confetti: true, soundChartLinks: true, cardExamplesLinks: false, discoveryRowLine: 'meaning' };
 export const defaultTheme = 'dark' as const;
 /** A saved layout wins over device defaults, including older preferences that
  * lack this field. Called after hydration so SSR never reads viewport state. */
