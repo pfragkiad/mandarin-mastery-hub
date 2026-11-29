@@ -17,7 +17,10 @@ import { useWorkspace } from './workspace';
  */
 export type SentenceWord = { hanzi: string; pinyin: string; meaning: string; search: { tab: 'word' | 'idiom' | 'phrase'; word: string }; audio: Word['audio']; hsk?: { label: string; title: string } | null };
 
-function toSentenceWord(w: Word): SentenceWord {
+/** Build every quick-card word context through one adapter. In particular, multi-character
+ * words must retain the same recorded HSK pill as their library card and single-character
+ * entries; callers must not reconstruct a partial HintWord and silently drop that identity. */
+export function toSentenceWord(w: Word): SentenceWord {
   return { hanzi: w.hanzi, pinyin: w.pinyin, meaning: w.meaning, search: { tab: vocabularyKind(w), word: w.id }, audio: w.audio ?? null, hsk: wordHskPill(w) };
 }
 

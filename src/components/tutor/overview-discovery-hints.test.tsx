@@ -31,4 +31,13 @@ describe('Start grid character hints', () => {
     expect(screen.queryByRole('dialog', { name: 'Quick card for 你' })).not.toBeInTheDocument();
     expect(navigate).not.toHaveBeenCalled();
   });
+
+  it('keeps the recorded HSK pill on a multi-character word hint', () => {
+    render(<DiscoveryTile category="word"/>);
+    fireEvent.click(screen.getByRole('button', { name: '你: quick card' }));
+    const dialog = screen.getByRole('dialog', { name: 'Quick card for 你' });
+    const row = Array.from(dialog.querySelectorAll<HTMLElement>('.lesson-hint-word'))
+      .find(card => card.querySelector('.lesson-hint-word-label > span:first-child')?.textContent === 'In the word');
+    expect(row?.querySelector('.hsk-level-pill')?.textContent).toBe('HSK L1/#147');
+  });
 });

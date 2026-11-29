@@ -54,6 +54,7 @@ import { SoundExampleGlyph } from './sound-example-glyph';
 import { SoundDetailHeading } from './sound-detail-heading';
 import { ExampleSection, ExampleTabs } from './example-tabs';
 import { SoundPlaybackRow } from './sound-playback-row';
+import { toSentenceWord } from './use-sentence-words';
 
 export type ToneSoundsMode = 'pairs' | 'changes';
 type Search = TonePairsSearch & ToneChangesSearch;
@@ -330,7 +331,7 @@ function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onP
     ? `${toneLabel(row.citationTones)} → ${toneLabel(row.expectedSpokenTones)} · Expected in speech · draft`
     : `Dictionary tones: ${toneLabel(row.citationTones)}`;
   const selectedRecord = row.vocabularyEntryId ? wordsById.get(row.vocabularyEntryId) : undefined;
-  const selectedWord: HintWord | null = selectedRecord ? { hanzi: selectedRecord.hanzi, pinyin: selectedRecord.pinyin, meaning: selectedRecord.meaning, search: { tab: 'word', word: selectedRecord.id }, audio: selectedRecord.audio ?? null } : null;
+  const selectedWord: HintWord | null = selectedRecord ? toSentenceWord(selectedRecord) : null;
   // Keep the selected word beside the group title; use the same exact-form hints
   // and tone colours as its grid card, and reveal nothing in Listen first.
   const titleWord = !hidden && <span className="pinyin-character-glyphs" lang="zh">
@@ -344,7 +345,7 @@ function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onP
     <ExpandableCharacterGrid key={`${mode}:${pool[0]?.id}:${hidden}`} initialCount={initialCount} defaultExpanded={selectedIndex >= initialCount} selectedKey={row.id} cards={pool.map((example, index) => {
       const record = example.vocabularyEntryId ? wordsById.get(example.vocabularyEntryId) : undefined;
       const hsk = record ? wordHskPill(record) : null;
-      const own: HintWord | null = record ? { hanzi: record.hanzi, pinyin: record.pinyin, meaning: record.meaning, search: { tab: 'word', word: record.id }, audio: record.audio ?? null } : null;
+      const own: HintWord | null = record ? toSentenceWord(record) : null;
       // Each grid card carries its own arrow to its own exact word record, never the
       // selected row's, so the header arrow always names the card it sits in.
       const ownHint = record ? openDetailsHint(record.hanzi, 'word') : '';

@@ -1,3 +1,7 @@
+# Multi-character quick-card HSK pills
+- [x] Reuse the shared word-to-hint adapter so every containing word retains its recorded HSK identity.
+- [x] Regression-test the real grid-card quick card and verify 大家 in the preview.
+
 # Hanzi copy and search whitespace
 - [x] Copy selected boxed Hanzi without layout line breaks; preserve mixed prose and editable text.
 - [x] Normalize pasted/search Hanzi whitespace with one shared policy, preserving pinyin/English spacing.

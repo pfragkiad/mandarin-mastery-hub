@@ -26,7 +26,7 @@ import { SentenceExample } from './sentence-example';
 import { WrittenFormIdiomsSection } from './glyph-usage';
 import { externalExampleSources } from '@/lib/external-examples';
 import { MoreExamples, SentenceHints, SentenceSection, TileExamplesLink } from './sentence-section';
-import { HintChar, useLessonHints, type HintWord } from './lesson-hints';
+import { HintChar, useLessonHints } from './lesson-hints';
 import { isHanziChar } from '@/lib/sentence-align';
 import { RecordDetailTitle } from './record-detail-title';
 import { WordIdentityPills, wordHskPill } from './word-identity-pills';
@@ -41,6 +41,7 @@ import { useCardTopRowFit } from './use-card-top-row-fit';
 import { useCardFooterFit } from './use-card-footer-fit';
 import { usePhrasePairing } from './phrase-pairing';
 import { examplePinyin, orderExamples, phraseStyle } from '@/lib/data-contract';
+import { toSentenceWord } from './use-sentence-words';
 
 /**
  * Detail heading glyphs of a multi-character word or phrase.
@@ -56,7 +57,7 @@ function HeadwordGlyphs({ word, pairing, text = word.hanzi }: { word: Word; pair
   const hints = useLessonHints();
   const phrase = vocabularyKind(word) === 'phrase' || vocabularyKind(word) === 'idiom';
   const chars = Array.from(text);
-  const own: HintWord = { hanzi: word.hanzi, pinyin: word.pinyin, meaning: word.meaning, search: { tab: vocabularyKind(word), word: word.id }, audio: word.audio ?? null };
+  const own = toSentenceWord(word);
   const contexts = useMemo(() => (hints?.enabled && phrase ? hints.wordsFor(text, false, text) : null), [hints, phrase, text]);
   // shows this word (unlinked, the open card) plus the Character/Component/Radical rows.
   if (!phrase && chars.length === 1) return hints?.enabled && isHanziChar(text) ? <HintChar glyph={text} word={own}/> : <>{text}</>;
@@ -77,7 +78,7 @@ function useCardHintGlyph(word: Word, pairing: ReturnType<typeof usePhrasePairin
   const hints = useLessonHints();
   const phrase = vocabularyKind(word) === 'phrase' || vocabularyKind(word) === 'idiom';
   const contexts = useMemo(() => (hints?.enabled && phrase ? hints.wordsFor(word.hanzi, false, word.hanzi) : null), [hints, phrase, word.hanzi]);
-  const own: HintWord = { hanzi: word.hanzi, pinyin: word.pinyin, meaning: word.meaning, search: { tab: vocabularyKind(word), word: word.id }, audio: word.audio ?? null };
+  const own = toSentenceWord(word);
   return (ch: string, index: number): ReactNode => hints?.enabled && isHanziChar(ch)
     ? <HintChar key={index} glyph={ch} word={phrase ? contexts?.[index] ?? null : own} focusable={false} {...pairing.glyphProps(index)}/>
     : pairing.glyph(ch, index);

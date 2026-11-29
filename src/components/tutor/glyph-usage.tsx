@@ -31,6 +31,7 @@ import { wordTileFit } from './word-card';
 import { ExampleSection } from './example-tabs';
 import { DetailExampleReference } from './detail-example-reference';
 import { componentCharacterExamples, exactGlyphFirst, radicalComponentExamples } from './exact-glyph-examples';
+import { toSentenceWord } from './use-sentence-words';
 
 /** Characters-only word bank from the live workspace. Shared small cards keep
  * exact vocabulary links and whole-word audio independent of character hints;
@@ -47,7 +48,7 @@ export function CharacterWordsSection({ entry }: { entry: LibraryEntry }) {
       <ExpandableCharacterGrid key={entry.id} initialCount={6} cards={matches.map(word => {
         const hsk = wordHskPill(word);
         const hint = openDetailsHint(word.hanzi, 'word');
-        const own = { hanzi: word.hanzi, pinyin: word.pinyin, meaning: word.meaning, search: { tab: 'word' as const, word: word.id }, audio: word.audio };
+        const own = toSentenceWord(word);
         return <div className={`glyph-usage-example glyph-parent-card${word.hanzi === entry.hanzi ? ' is-exact-glyph' : ''}`} key={word.id}>
           <ExampleCardMeta identity={hsk ? <span className="word-hsk-id hsk-level-pill" title={hsk.title}>{hsk.label}</span> : <UsageLabel rank={null} compact/>} link={<Link to="/vocabulary" search={{ tab: 'word', word: word.id }} resetScroll={false} className="detail-arrow-link" title={hint} aria-label={hint}><ArrowUpRight aria-hidden="true"/></Link>}/>
           <DetailExampleReference>
