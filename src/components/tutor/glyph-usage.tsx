@@ -98,7 +98,7 @@ export function CharacterWordsSection({ entry }: { entry: LibraryEntry }) {
   const matches = useMemo(() => characterWords(entry.hanzi, items, preferences.includeTraditional), [entry.hanzi, items, preferences.includeTraditional]);
   const WordsIcon = sectionIcons.Words;
   return <ExampleSection id="word" label="In a word" icon={WordsIcon} hasContent={matches.length > 0}>
-    {!matches.length ? <p className="library-note">No recorded multi-character words yet.</p> : <SentenceHints backLabel={entry.hanzi}>
+    {!matches.length ? <p className="library-note">No recorded words yet.</p> : <SentenceHints backLabel={entry.hanzi}>
       <ExpandableCharacterGrid key={entry.id} initialCount={6} cards={matches.map(word => {
         const hsk = wordHskPill(word);
         const hint = openDetailsHint(word.hanzi, 'word');
