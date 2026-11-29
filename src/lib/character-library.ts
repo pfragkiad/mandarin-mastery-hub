@@ -10,6 +10,7 @@ import { relatedGroup, scriptHead } from './character-variants';
 import { componentCardHead } from './component-families';
 import { glyphCardInk, isRadicalGlyph } from './card-ink';
 import { matchesStrokeFilter } from './stroke-range';
+import { normalizeHanziWhitespace } from './hanzi-whitespace';
 
 export type LibraryKind = 'Characters' | 'Radicals' | 'Components' | 'Strokes';
 export type DecompositionNode = { glyph: string; position: string; children?: DecompositionNode[] };
@@ -128,7 +129,7 @@ export function filterLibrary(entries: LibraryEntry[], query: string, strokeCoun
     // hold the stroke's own Chinese name (横折), which stays searchable.
     // Context-dependent related characters (干 ↔ 乾 / 幹, from the v1.4.0 variants file) are
     // written forms of one recorded association set, so they still find each other.
-    if (hanQuery) return [entry.hanzi, ...relatedGroup(entry.hanzi), ...(kind === 'Strokes' ? [entry.note ?? ''] : []), ...radicalSearchGlyphs(entry.hanzi), ...(entry.kangxiIndex ? radicalFamily(entry.kangxiIndex)?.forms.flatMap(form => [form.character, ...form.aliases]) ?? [] : [])].join(' ').includes(query.trim());
+    if (hanQuery) return [entry.hanzi, ...relatedGroup(entry.hanzi), ...(kind === 'Strokes' ? [entry.note ?? ''] : []), ...radicalSearchGlyphs(entry.hanzi), ...(entry.kangxiIndex ? radicalFamily(entry.kangxiIndex)?.forms.flatMap(form => [form.character, ...form.aliases]) ?? [] : [])].join(' ').includes(normalizeHanziWhitespace(query).trim());
     return normalize([entry.hanzi, entry.pinyin, entry.meaning, entry.note, ...radicalSearchGlyphs(entry.hanzi), ...(entry.kangxiIndex ? radicalFamily(entry.kangxiIndex)?.forms.flatMap(form => [form.character, ...form.aliases]) ?? [] : [])].join(' ')).includes(q) || pinyinReadingMatches(entry.pinyin, query, false);
   };
   // "Include lower ranks" widens a rank group into rank 1..group.max (usage-frequency

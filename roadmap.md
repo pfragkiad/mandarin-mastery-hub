@@ -1,3 +1,8 @@
+# Hanzi copy and search whitespace
+- [x] Copy selected boxed Hanzi without layout line breaks; preserve mixed prose and editable text.
+- [x] Normalize pasted/search Hanzi whitespace with one shared policy, preserving pinyin/English spacing.
+- [x] All 79 focused tests pass; browser verified copying 有的放矢 from the actual card and pasting blank-line-separated Hanzi into Search everything finds the entry. No page errors; preview build OK.
+
 # Detail loading placeholders
 - [x] Reuse animated section skeletons for example-tab changes and internal record links, including the radical link.
 - [x] Preserve the current card's dimensions and scroll beneath feedback; keep existing lazy-source placeholders.

@@ -1,7 +1,8 @@
 import { isValidElement, type ReactNode } from 'react';
+import { normalizeHanziWhitespace } from './hanzi-whitespace';
 
 /** Match recorded Hanzi, pinyin or English without changing record order/identity. */
-const normalize = (text: string) => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+const normalize = (text: string) => normalizeHanziWhitespace(text).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
 export function exampleSearchMatches(text: string, query: string) {
   const normalizedQuery = normalize(query);
   // Count Unicode characters after trimming/normalizing, so a tone mark is not

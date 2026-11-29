@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTitle } from '@/components/ui/sheet';
 import { useSmallLibraryScreen } from './use-small-library-screen';
 import { SavedFilterRow, SavedFilterToggle, type SavedFilter } from './saved-filter';
+import { normalizeHanziWhitespace } from '@/lib/hanzi-whitespace';
 
 /** Dashed-outline filter toggle shared by "+ lower ranks", "+ fewer strokes", and "Hide radicals". */
 export function FilterWideningToggle({ active, onToggle, label, title }: { active: boolean; onToggle: () => void; label: string; title: string }) {
@@ -30,7 +31,18 @@ export function FilterFormClearButton() {
 
 /** Shared search input with embedded Pinyin and Exact mode toggles. */
 export function PinyinSearchInput({ value, onChange, py, onPyChange, ariaLabel, placeholder, autoFocus, onKeyDown }: { value: string; onChange: (value: string) => void; py: 'pinyin' | 'exact' | undefined; onPyChange: (next: 'pinyin' | 'exact' | undefined) => void; ariaLabel: string; placeholder: string; autoFocus?: boolean; onKeyDown?: (event: KeyboardEvent<HTMLInputElement>) => void }) {
-  return <div className="search-field"><Search/><input autoFocus={autoFocus} aria-label={ariaLabel} placeholder={placeholder} value={value} onChange={e => onChange(e.target.value)} onKeyDown={onKeyDown}/><Button type="button" variant="ghost" className={`search-toggle${py ? ' on' : ''}`} aria-pressed={Boolean(py)} title="Search pinyin only" onClick={() => onPyChange(py ? undefined : 'pinyin')}>Pinyin</Button>{py && <Button type="button" variant="ghost" className={`search-toggle${py === 'exact' ? ' on' : ''}`} aria-pressed={py === 'exact'} title="Match the exact pinyin reading only" onClick={() => onPyChange(py === 'exact' ? 'pinyin' : 'exact')}>Exact</Button>}</div>;
+  return <div className="search-field"><Search/><input autoFocus={autoFocus} aria-label={ariaLabel} placeholder={placeholder} value={value} onChange={e => onChange(normalizeHanziWhitespace(e.target.value))} onPaste={e => {
+    // Read the original clipboard before single-line inputs turn newlines into spaces.
+    const pasted = e.clipboardData.getData('text/plain');
+    const clean = normalizeHanziWhitespace(pasted);
+    if (clean === pasted) return;
+    e.preventDefault();
+    const input = e.currentTarget;
+    const start = input.selectionStart ?? value.length;
+    const end = input.selectionEnd ?? start;
+    onChange(normalizeHanziWhitespace(value.slice(0, start) + clean + value.slice(end)));
+    requestAnimationFrame(() => input.setSelectionRange(start + clean.length, start + clean.length));
+  }} onKeyDown={onKeyDown}/><Button type="button" variant="ghost" className={`search-toggle${py ? ' on' : ''}`} aria-pressed={Boolean(py)} title="Search pinyin only" onClick={() => onPyChange(py ? undefined : 'pinyin')}>Pinyin</Button>{py && <Button type="button" variant="ghost" className={`search-toggle${py === 'exact' ? ' on' : ''}`} aria-pressed={py === 'exact'} title="Match the exact pinyin reading only" onClick={() => onPyChange(py === 'exact' ? 'pinyin' : 'exact')}>Exact</Button>}</div>;
 }
 
 /** Draft edits never change the applied URL or result pool. History restores the form. */

@@ -1,4 +1,5 @@
 import { rememberOrigin } from '@/lib/practice-return';
+import { copySelectedHanzi } from '@/lib/hanzi-whitespace';
 import { Link, useRouterState } from '@tanstack/react-router';
 import { useEffect, useRef, useState } from 'react';
 import { useWorkspace } from './workspace';
@@ -65,6 +66,11 @@ const phoneTabs: { key: Exclude<PhoneTab, 'more'>; to: '/' | '/characters' | '/v
   { key: 'pinyin', to: '/pinyin', label: 'Pinyin sounds', icon: AudioLines },
 ];
 export function TutorShell({ children }: { children: React.ReactNode }) {
+  // One listener covers boxed glyph selections even inside portalled detail sheets.
+  useEffect(() => {
+    document.addEventListener('copy', copySelectedHanzi);
+    return () => document.removeEventListener('copy', copySelectedHanzi);
+  }, []);
   const path = useRouterState({ select: s => s.location.pathname });
   // Track the page Practice's Back should return to (exact href incl. search).
   const fullHref = useRouterState({ select: s => s.location.href });
