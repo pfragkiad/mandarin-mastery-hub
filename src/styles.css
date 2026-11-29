@@ -2091,6 +2091,9 @@ html[data-display-size='comfortable'] .saved-filter-toggle svg { width: 18px; he
 .library-page .shared-filter-form > .search-field { flex: 1 1 190px; min-width: 150px; }
 html[data-display-size='comfortable'] .library-page .shared-filter-form > .search-field { flex-basis: 220px; }
 html[data-display-size='comfortable'] .library-page .shared-filter-form > .filter-submit { flex-basis: 330px; min-height: 48px; }
+/* Vocabulary has no range drag to stabilize: an unused Apply/Reset slot must
+   not wrap into a blank row above the sort tools. Keep populated actions intact. */
+.library-page .vocabulary-tabs .shared-filter-form > .filter-submit:empty { display: none; }
 .library-page .filter-field-row:has(.game-range-trigger) { flex: 0 0 210px; max-width: 100%; }
 .library-page .filter-field-row .game-range-trigger.filter-select { width: 100%; flex: 0 0 100%; }
 .library-page .game-range-trigger > span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
